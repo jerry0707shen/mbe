@@ -37,7 +37,8 @@
     --svg-bg: #ffffff;
     --base-font: 16px;
     --content-max: 840px;
-    --crumb-h: 26px;
+    --reading-max: 1500px;
+    --crumb-h: 31px;
     --reading-header-h: calc(var(--crumb-h) + env(safe-area-inset-top, 0px) + 1px);
     --anchor-offset: calc(var(--reading-header-h) + 12px);
     color-scheme: light;
@@ -104,10 +105,11 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    font-family: Arial, "Heiti SC", STHeiti, SimHei, "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif;
     line-height: 1.76;
     overflow-x: clip;
   }
+  button, input { font-family: inherit; }
 
   /* ===== READING PROGRESS BAR ===== */
   .progress-bar {
@@ -116,7 +118,7 @@
     inset-inline-start: 0;
     height: 2px;
     width: 0%;
-    background: linear-gradient(90deg, #1d4ed8, #38bdf8);
+    background: var(--primary);
     pointer-events: none;
     transition: width 0.08s linear;
   }
@@ -132,19 +134,42 @@
   }
   .search-wrap {
     position: relative;
-    margin: 0 0 10px;
+    margin-bottom: 8px;
+  }
+  .search-wrap::before {
+    content: "";
+    position: absolute;
+    top: 11px;
+    inset-inline-start: 12px;
+    width: 9px;
+    height: 9px;
+    border: 1.4px solid var(--muted);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .search-wrap::after {
+    content: "";
+    position: absolute;
+    top: 21px;
+    inset-inline-start: 21px;
+    width: 5px;
+    height: 1.4px;
+    background: var(--muted);
+    transform: rotate(45deg);
+    pointer-events: none;
   }
   .search-input {
     width: 100%;
     height: 36px;
-    padding: 0 32px 0 12px;
-    border-radius: 9px;
+    padding: 0 30px 0 34px;
+    border-radius: 8px;
     border: 1px solid var(--border);
     background: var(--surface-2);
     color: var(--text-strong);
     font-size: 0.88rem;
     outline: none;
   }
+  .search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
   .search-input:focus {
     border-color: var(--primary);
     background: var(--surface);
@@ -204,81 +229,127 @@
   .ctrl-group {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 10px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .font-controls {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+  .font-controls .ctrl-btn { border: 0; border-radius: 6px; }
+  .font-controls .ctrl-btn + .ctrl-btn { border-inline-start: 1px solid var(--border); }
+  .font-controls .ctrl-btn:hover { border-color: var(--border); }
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .theme-toggle::before {
+    content: "";
+    width: 11px;
+    height: 11px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: linear-gradient(90deg, currentColor 50%, transparent 50%);
   }
   .ctrl-btn {
-    height: 36px;
+    min-height: 29px;
     min-width: 36px;
     padding: 0 9px;
-    border-radius: 9px;
+    border-radius: 7px;
     border: 1px solid var(--border);
-    background: var(--surface-2);
+    background: var(--surface);
     color: var(--text-strong);
     font-size: 0.82rem;
     font-weight: 600;
     cursor: pointer;
   }
-  .ctrl-btn:hover { border-color: var(--primary); }
+  .ctrl-btn:hover { background: var(--surface-2); }
 
   /* Current reading location */
   .crumb-bar {
     height: var(--crumb-h);
-    background: var(--surface-2);
+    max-width: var(--reading-max);
+    margin-inline: auto;
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding-inline: max(14px, env(safe-area-inset-left)) max(14px, env(safe-area-inset-right));
-    font-size: 0.8rem;
+    gap: 12px;
+    padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+    font-size: 0.83rem;
+    line-height: 1.25;
+  }
+  .crumb-label {
     color: var(--muted);
+    font-size: 0.75rem;
+    flex: none;
   }
   .crumb-left {
     display: flex;
     align-items: center;
     gap: 7px;
+    flex: 1;
     min-width: 0;
     white-space: nowrap;
   }
   .crumb-badge {
-    background: #0f294a;
-    color: #fff;
-    font-weight: 800;
-    font-size: 0.72rem;
-    padding: 1px 6px;
-    border-radius: 4px;
-    flex-shrink: 0;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 0.74rem;
+    min-width: 19px;
+    padding: 2px 4px;
+    border-radius: 5px;
+    text-align: center;
+    flex: none;
   }
   .crumb-ch {
-    font-weight: 700;
-    color: var(--text-strong);
-    max-width: 45%;
+    color: var(--muted);
+    flex: 0 2 auto;
+    max-width: 44%;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .crumb-sep { color: var(--muted); flex-shrink: 0; }
+  .crumb-sep {
+    width: 5px;
+    height: 5px;
+    border-top: 1px solid var(--muted);
+    border-right: 1px solid var(--muted);
+    transform: rotate(45deg);
+    margin-inline-end: 2px;
+    flex: none;
+  }
   .crumb-sec {
-    color: var(--primary);
-    font-weight: 600;
+    color: var(--text-strong);
+    font-weight: 700;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
   .toc-button {
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
-    color: var(--primary);
-    font-size: 0.84rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 0;
+    background: var(--surface-2);
+    color: var(--text-strong);
+    font-size: 0.79rem;
     font-weight: 700;
     cursor: pointer;
-    flex-shrink: 0;
-    height: 24px;
+    flex: none;
+    height: 25px;
     padding: 0 10px;
     line-height: 1;
-    border-radius: 7px;
+    border-radius: 5px;
   }
-  .toc-button:hover { border-color: var(--primary); }
+  .toc-button:hover { color: var(--primary); background: var(--primary-soft); }
+  .toc-glyph {
+    width: 11px;
+    height: 1px;
+    background: currentColor;
+    box-shadow: 0 -3px currentColor, 0 3px currentColor;
+  }
 
   /* Table of contents */
   .reading-layout > .sidebar { display: none; }
@@ -298,44 +369,56 @@
   .toc-drawer::backdrop { background: rgba(15, 23, 42, 0.48); }
   html:has(.toc-drawer[open]) { overflow: hidden; }
   .sidebar {
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    scroll-padding-top: 56px;
+    display: flex;
+    flex-direction: column;
     background: var(--surface);
     color: var(--text);
-    padding: 0 12px 24px;
+    padding-inline-start: env(safe-area-inset-left, 0px);
+    overflow: hidden;
   }
   .toc-drawer .sidebar {
     height: 100%;
-    scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
-    padding: 0 12px calc(24px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .sidebar-tools {
+    flex: none;
+    padding: 12px 14px 10px;
+    border-bottom: 1px solid var(--border);
   }
   .sidebar-head {
-    position: sticky;
-    top: 0;
-    z-index: 75;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 6px;
-    padding-block: 8px;
-    margin-bottom: 10px;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
+    align-items: center;
+    margin-bottom: 9px;
+  }
+  .sidebar-head h2 {
+    margin: 0;
+    font-size: 1.06rem;
     font-weight: 700;
     color: var(--text-strong);
   }
-  .toc-drawer .sidebar-head { padding-top: calc(8px + env(safe-area-inset-top)); }
-  .nav-group { margin-bottom: 8px; }
+  #tocNav {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: var(--border-strong) transparent;
+    scrollbar-width: thin;
+    scroll-padding-block: 8px;
+    padding: 7px 10px calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+  .nav-group { padding-block: 7px; }
+  .nav-group + .nav-group { border-top: 1px solid var(--border); }
   .nav-l1 {
     display: flex;
     align-items: center;
-    gap: 6px;
-    padding: 5px 8px;
+    gap: 9px;
+    padding: 5px 7px;
     border-radius: 7px;
     text-decoration: none;
     font-weight: 700;
-    font-size: 0.85rem;
+    font-size: 0.91rem;
+    line-height: 1.4;
     color: var(--text-strong);
     min-width: 0;
   }
@@ -343,26 +426,32 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 19px;
-    height: 19px;
-    border-radius: 4px;
-    background: #0f294a;
-    color: #fff;
-    font-size: 0.7rem;
-    font-weight: 800;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.73rem;
+    font-weight: 700;
     flex-shrink: 0;
   }
-  .nav-ch-intro { background: #1d4ed8; }
+  .nav-group:has(.nav-active) .nav-ch-badge {
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
   .nav-sub {
     list-style: none;
-    margin: 2px 0 6px 0;
-    padding-left: 16px;
+    margin: 3px 0 0 19px;
+    padding: 0 0 0 8px;
   }
-  .nav-sub li { margin: 1px 0; }
+  .nav-sub:has(li) {
+    border-inline-start: 1px solid var(--border);
+  }
   .nav-l2, .nav-l3 {
-    display: flex;
+    display: grid;
+    grid-template-columns: 3.05em minmax(0, 1fr);
     align-items: baseline;
-    gap: 6px;
+    column-gap: 6px;
     text-decoration: none;
     color: var(--text);
     padding: 5px 8px;
@@ -370,18 +459,29 @@
     font-size: 0.81rem;
     line-height: 1.4;
   }
-  .nav-l3 { padding-left: 18px; color: var(--muted); font-size: 0.77rem; }
+  .nav-l3 {
+    grid-template-columns: 4.2em minmax(0, 1fr);
+    padding-inline-start: 14px;
+    color: var(--muted);
+    font-size: 0.77rem;
+  }
   .nav-code {
-    color: var(--primary);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
     font-weight: 700;
-    font-size: 0.76rem;
-    flex-shrink: 0;
+    font-size: 0.93em;
   }
   .nav-l1:hover, .nav-l2:hover, .nav-l3:hover { background: var(--surface-2); }
-  .nav-active {
-    background: var(--primary-soft) !important;
-    color: var(--primary) !important;
+  a.nav-active, a.nav-active:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+    box-shadow: inset 2px 0 var(--primary);
     font-weight: 700;
+  }
+  .nav-active .nav-code { color: inherit; }
+  :is(.toc-button, .ctrl-btn, #tocNav a, .sr-item):focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
   }
 
   /* ===== MAIN CONTENT ===== */
@@ -704,7 +804,6 @@
     display: block;
     width: 100%;
     height: auto;
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
   }
   .diagram-hint {
     display: none;
@@ -720,7 +819,7 @@
   article li { margin: 4px 0; }
   article strong { color: var(--text-strong); }
   article code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-family: inherit;
     font-size: 0.86em;
     background: var(--surface-2);
     color: var(--text-strong);
@@ -925,22 +1024,20 @@
   }
 
   @media screen and (min-width: 1200px) {
-    :root { --crumb-h: 24px; }
+    :root { --crumb-h: 29px; }
     .reading-layout {
       display: grid;
       grid-template-columns: clamp(270px, 22vw, 300px) minmax(0, 1fr);
-      max-width: 1500px;
+      max-width: var(--reading-max);
       margin-inline: auto;
     }
     .reading-layout > .sidebar {
-      display: block;
+      display: flex;
       position: sticky;
       top: var(--reading-header-h);
       align-self: start;
       height: calc(100dvh - var(--reading-header-h));
       border-inline-end: 1px solid var(--border);
-      padding-inline-start: max(12px, env(safe-area-inset-left));
-      padding-bottom: calc(24px + env(safe-area-inset-bottom));
     }
     .reading-layout .sidebar-head button { display: none; }
   }
@@ -951,8 +1048,12 @@
 
   @media (max-width: 767px) {
     :root { --base-font: 15.5px; }
-    .crumb-bar { gap: 6px; font-size: 0.76rem; }
-    .crumb-left { gap: 5px; }
+    .crumb-bar {
+      gap: 8px;
+      font-size: 0.78rem;
+      padding-inline: max(10px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-right));
+    }
+    .crumb-label { display: none; }
     .main {
       padding: 14px max(14px, env(safe-area-inset-right))
         calc(92px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
@@ -987,11 +1088,14 @@
   <header class="sticky-head">
     <div class="crumb-bar" id="crumbBar" aria-label="当前位置">
       <button class="toc-button" type="button" id="crumbTocBtn"
-          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">☰ 目录</button>
+          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
+        <span class="toc-glyph" aria-hidden="true"></span>目录
+      </button>
       <div class="crumb-left">
-        <span class="crumb-badge" id="crumbBadge">导览</span>
+        <span class="crumb-label" aria-hidden="true">当前位置</span>
+        <span class="crumb-badge" id="crumbBadge">导</span>
         <span class="crumb-ch" id="crumbCh">全书导航</span>
-        <span class="crumb-sep" aria-hidden="true">›</span>
+        <span class="crumb-sep" aria-hidden="true"></span>
         <span class="crumb-sec" id="crumbSec">30 秒看懂美国民事诉讼全流程</span>
       </div>
     </div>
@@ -1001,24 +1105,27 @@
   <dialog class="toc-drawer" id="tocDrawer" aria-labelledby="sidebarTitle"></dialog>
   <div class="reading-layout" id="readingLayout">
   <aside class="sidebar" id="sidebar" aria-labelledby="sidebarTitle">
-    <div class="sidebar-head">
-      <span id="sidebarTitle">全书目录（A–O 共 15 章）</span>
-      <button class="ctrl-btn" type="button" id="closeSidebarBtn" aria-label="关闭目录" autofocus>✕</button>
+    <div class="sidebar-tools">
+      <div class="sidebar-head">
+        <h2 id="sidebarTitle">全书目录</h2>
+        <button class="ctrl-btn" type="button" id="closeSidebarBtn" aria-label="关闭目录" autofocus>×</button>
+      </div>
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="search" aria-label="搜索笔记"
+            placeholder="搜索考点或术语" autocomplete="off" />
+        <button id="searchClear" class="search-clear" aria-label="清空搜索">×</button>
+        <div id="searchResults" class="search-results"></div>
+      </div>
+      <div class="ctrl-group">
+        <div class="font-controls" role="group" aria-label="字号">
+          <button class="ctrl-btn" id="fontDown" aria-label="缩小字号">A−</button>
+          <button class="ctrl-btn" id="fontUp" aria-label="放大字号">A+</button>
+        </div>
+        <button class="ctrl-btn theme-toggle" id="themeBtn" title="切换配色：浅色 / 护眼 / 夜间">浅色</button>
+      </div>
     </div>
-    <div class="search-wrap">
-      <input id="searchInput" class="search-input" type="search" aria-label="搜索笔记"
-          placeholder="搜索考点、术语或加州规则" autocomplete="off" />
-      <button id="searchClear" class="search-clear" aria-label="清空">✕</button>
-      <div id="searchResults" class="search-results"></div>
-    </div>
-    <div class="ctrl-group">
-      <button class="ctrl-btn" id="fontDown" aria-label="缩小字号">A−</button>
-      <button class="ctrl-btn" id="fontUp" aria-label="放大字号">A+</button>
-      <button class="ctrl-btn" id="themeBtn" title="切换配色：白底 / 护眼 / 夜间">☀️ 浅色</button>
-    </div>
-      <nav id="tocNav">
-        <div class="nav-group"><a href="#sec-1" class="nav-l1" data-id="sec-1"><span class="nav-ch-badge nav-ch-intro">导</span><span class="nav-l1-text">全书导航</span></a><ul class="nav-sub">
-</ul></div>
+      <nav id="tocNav" aria-label="章节目录">
+        <div class="nav-group"><a href="#sec-1" class="nav-l1" data-id="sec-1"><span class="nav-ch-badge">导</span><span class="nav-l1-text">全书导航</span></a></div>
 <div class="nav-group"><a href="#sec-2" class="nav-l1" data-id="sec-2"><span class="nav-ch-badge">A</span><span class="nav-l1-text">联邦事物管辖</span></a><ul class="nav-sub">
 <li><a href="#sec-3" class="nav-l2" data-id="sec-3"><span class="nav-code">A.1</span><span>事物管辖的三种来源</span></a></li>
 <li><a href="#sec-8" class="nav-l2" data-id="sec-8"><span class="nav-code">A.2</span><span>联邦问题管辖</span></a></li>
@@ -4785,9 +4892,9 @@
 
   // 2. Three reading themes: light -> sepia -> dark
   const THEMES = [
-    { id: "light", label: "☀️ 浅色", color: "#f6f8fb" },
-    { id: "sepia", label: "📖 护眼", color: "#f4efe4" },
-    { id: "dark",  label: "🌙 夜间", color: "#0b1220" },
+    { id: "light", label: "浅色", color: "#f6f8fb" },
+    { id: "sepia", label: "护眼", color: "#f4efe4" },
+    { id: "dark",  label: "夜间", color: "#0b1220" },
   ];
   let themeIdx = Math.max(0, THEMES.findIndex((t) => t.id === localStorage.getItem("civpro_v2_theme")));
   const applyTheme = () => {
@@ -4886,7 +4993,7 @@
     // Update sticky breadcrumb
     const m = cur.meta;
     if (m.ch === "INTRO") {
-      crumbBadge.textContent = "导览";
+      crumbBadge.textContent = "导";
       crumbCh.textContent = "全书导航";
       crumbSec.textContent = "30 秒看懂美国民事诉讼全流程";
     } else {
@@ -4894,6 +5001,7 @@
       crumbCh.textContent = META.chapters[m.ch] || m.ch;
       crumbSec.textContent = m.lvl === 1 ? "本章概览" : `${m.code} ${m.title}`;
     }
+    crumbSec.title = crumbSec.textContent;
 
     // Update sidebar active state
     const previousLink = sidebar.querySelector("a.nav-active");
