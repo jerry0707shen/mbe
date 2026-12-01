@@ -37,8 +37,9 @@
     --svg-bg: #ffffff;
     --base-font: 16px;
     --content-max: 840px;
-    --crumb-h: 46px;
-    --anchor-offset: calc(var(--crumb-h) + env(safe-area-inset-top, 0px) + 14px);
+    --crumb-h: 26px;
+    --reading-header-h: calc(var(--crumb-h) + env(safe-area-inset-top, 0px) + 1px);
+    --anchor-offset: calc(var(--reading-header-h) + 12px);
     color-scheme: light;
   }
   [data-theme="sepia"] {
@@ -272,14 +273,16 @@
     font-weight: 700;
     cursor: pointer;
     flex-shrink: 0;
-    min-height: 36px;
-    padding-inline: 10px;
+    height: 24px;
+    padding: 0 10px;
+    line-height: 1;
     border-radius: 7px;
   }
   .toc-button:hover { border-color: var(--primary); }
 
   /* Table of contents */
-  .sidebar {
+  .reading-layout > .sidebar { display: none; }
+  .toc-drawer {
     position: fixed;
     inset: 0 auto 0 0;
     margin: 0;
@@ -287,17 +290,26 @@
     max-width: none;
     height: 100dvh;
     max-height: none;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
-    background: var(--surface);
-    color: var(--text);
     border: 0;
-    padding: 0 12px calc(24px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    padding: 0;
+    background: var(--surface);
     box-shadow: 6px 0 28px rgba(0, 0, 0, 0.2);
   }
-  .sidebar::backdrop { background: rgba(15, 23, 42, 0.48); }
-  html:has(.sidebar[open]) { overflow: hidden; }
+  .toc-drawer::backdrop { background: rgba(15, 23, 42, 0.48); }
+  html:has(.toc-drawer[open]) { overflow: hidden; }
+  .sidebar {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-padding-top: 56px;
+    background: var(--surface);
+    color: var(--text);
+    padding: 0 12px 24px;
+  }
+  .toc-drawer .sidebar {
+    height: 100%;
+    scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
+    padding: 0 12px calc(24px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  }
   .sidebar-head {
     position: sticky;
     top: 0;
@@ -306,13 +318,14 @@
     align-items: center;
     justify-content: space-between;
     gap: 6px;
-    padding-block: calc(8px + env(safe-area-inset-top)) 8px;
+    padding-block: 8px;
     margin-bottom: 10px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
     font-weight: 700;
     color: var(--text-strong);
   }
+  .toc-drawer .sidebar-head { padding-top: calc(8px + env(safe-area-inset-top)); }
   .nav-group { margin-bottom: 8px; }
   .nav-l1 {
     display: flex;
@@ -911,9 +924,29 @@
     .main { padding-inline: max(26px, env(safe-area-inset-left)) max(26px, env(safe-area-inset-right)); }
   }
 
+  @media screen and (min-width: 1200px) {
+    :root { --crumb-h: 24px; }
+    .reading-layout {
+      display: grid;
+      grid-template-columns: clamp(270px, 22vw, 300px) minmax(0, 1fr);
+      max-width: 1500px;
+      margin-inline: auto;
+    }
+    .reading-layout > .sidebar {
+      display: block;
+      position: sticky;
+      top: var(--reading-header-h);
+      align-self: start;
+      height: calc(100dvh - var(--reading-header-h));
+      border-inline-end: 1px solid var(--border);
+      padding-inline-start: max(12px, env(safe-area-inset-left));
+      padding-bottom: calc(24px + env(safe-area-inset-bottom));
+    }
+    .reading-layout .sidebar-head button { display: none; }
+  }
+
   @media (pointer: coarse) {
     .search-input { font-size: 16px; }
-    .toc-button { min-height: 40px; }
   }
 
   @media (max-width: 767px) {
@@ -965,7 +998,9 @@
     <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   </header>
 
-  <dialog class="sidebar" id="sidebar" aria-labelledby="sidebarTitle">
+  <dialog class="toc-drawer" id="tocDrawer" aria-labelledby="sidebarTitle"></dialog>
+  <div class="reading-layout" id="readingLayout">
+  <aside class="sidebar" id="sidebar" aria-labelledby="sidebarTitle">
     <div class="sidebar-head">
       <span id="sidebarTitle">全书目录（A–O 共 15 章）</span>
       <button class="ctrl-btn" type="button" id="closeSidebarBtn" aria-label="关闭目录" autofocus>✕</button>
@@ -1118,7 +1153,7 @@
 <li><a href="#sec-378" class="nav-l2" data-id="sec-378"><span class="nav-code">O.2</span><span>上诉审查标准</span></a></li>
 </ul></div>
       </nav>
-  </dialog>
+  </aside>
 
     <main class="main">
       <div class="main-inner">
@@ -4678,6 +4713,7 @@
         </article>
       </div>
     </main>
+  </div>
 
   <!-- Diagram Tap-to-Zoom Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
@@ -4698,6 +4734,9 @@
   const META = {"items": [{"id": "sec-1", "lvl": 1, "code": "导览", "title": "全书导航：30 秒看懂美国民事诉讼全流程", "ch": "INTRO"}, {"id": "sec-2", "lvl": 1, "code": "A", "title": "联邦事物管辖", "ch": "A"}, {"id": "sec-3", "lvl": 2, "code": "A.1", "title": "事物管辖的三种来源", "ch": "A"}, {"id": "sec-8", "lvl": 2, "code": "A.2", "title": "联邦问题管辖", "ch": "A"}, {"id": "sec-13", "lvl": 2, "code": "A.3", "title": "分散管辖", "ch": "A"}, {"id": "sec-19", "lvl": 2, "code": "A.4", "title": "涉外当事人的分散管辖", "ch": "A"}, {"id": "sec-23", "lvl": 2, "code": "A.5", "title": "大型集团诉讼的分散管辖", "ch": "A"}, {"id": "sec-27", "lvl": 3, "code": "A.5(a)", "title": "CAFA管辖的拒绝与排除", "ch": "A"}, {"id": "sec-32", "lvl": 2, "code": "A.6", "title": "补充管辖", "ch": "A"}, {"id": "sec-36", "lvl": 3, "code": "A.6(a)", "title": "补充管辖的限制与裁量拒绝", "ch": "A"}, {"id": "sec-42", "lvl": 2, "code": "A.7", "title": "家事关系例外", "ch": "A"}, {"id": "sec-45", "lvl": 2, "code": "A.8", "title": "移送", "ch": "A"}, {"id": "sec-50", "lvl": 2, "code": "A.9", "title": "发回州法院", "ch": "A"}, {"id": "sec-55", "lvl": 2, "code": "A.10", "title": "回避审理原则", "ch": "A"}, {"id": "sec-60", "lvl": 1, "code": "B", "title": "对人管辖", "ch": "B"}, {"id": "sec-61", "lvl": 2, "code": "B.1", "title": "对人管辖的要求", "ch": "B"}, {"id": "sec-65", "lvl": 3, "code": "B.1(a)", "title": "对人管辖的传统依据", "ch": "B"}, {"id": "sec-68", "lvl": 3, "code": "B.1(b)", "title": "长臂管辖：最低联系与公平合理", "ch": "B"}, {"id": "sec-73", "lvl": 2, "code": "B.2", "title": "对物管辖与准对物管辖", "ch": "B"}, {"id": "sec-77", "lvl": 1, "code": "C", "title": "送达与通知", "ch": "C"}, {"id": "sec-78", "lvl": 2, "code": "C.1", "title": "传票与起诉状的送达", "ch": "C"}, {"id": "sec-82", "lvl": 3, "code": "C.1(a)", "title": "送达方式", "ch": "C"}, {"id": "sec-86", "lvl": 2, "code": "C.2", "title": "放弃送达", "ch": "C"}, {"id": "sec-89", "lvl": 1, "code": "D", "title": "地区管辖与移转", "ch": "D"}, {"id": "sec-90", "lvl": 2, "code": "D.1", "title": "适当地区与移转", "ch": "D"}, {"id": "sec-94", "lvl": 3, "code": "D.1(a)", "title": "地区移转与法院选择条款", "ch": "D"}, {"id": "sec-99", "lvl": 2, "code": "D.2", "title": "不方便法院", "ch": "D"}, {"id": "sec-102", "lvl": 1, "code": "E", "title": "联邦法院适用的法律", "ch": "E"}, {"id": "sec-103", "lvl": 2, "code": "E.1", "title": "联邦法院中的州法", "ch": "E"}, {"id": "sec-106", "lvl": 3, "code": "E.1(a)", "title": "实体与程序的划分", "ch": "E"}, {"id": "sec-111", "lvl": 2, "code": "E.2", "title": "联邦普通法", "ch": "E"}, {"id": "sec-114", "lvl": 1, "code": "F", "title": "禁令与临时限制令", "ch": "F"}, {"id": "sec-116", "lvl": 2, "code": "F.1", "title": "初步禁令", "ch": "F"}, {"id": "sec-119", "lvl": 2, "code": "F.2", "title": "临时限制令", "ch": "F"}, {"id": "sec-122", "lvl": 3, "code": "F.2(a)", "title": "不经通知的临时限制令", "ch": "F"}, {"id": "sec-125", "lvl": 2, "code": "F.3", "title": "永久禁令", "ch": "F"}, {"id": "sec-128", "lvl": 2, "code": "F.4", "title": "禁令的内容与受拘束的人", "ch": "F"}, {"id": "sec-131", "lvl": 1, "code": "G", "title": "诉状", "ch": "G"}, {"id": "sec-132", "lvl": 2, "code": "G.1", "title": "请求救济的诉状", "ch": "G"}, {"id": "sec-135", "lvl": 2, "code": "G.2", "title": "特别事项的诉答", "ch": "G"}, {"id": "sec-137", "lvl": 2, "code": "G.3", "title": "回应性诉状（答辩）", "ch": "G"}, {"id": "sec-140", "lvl": 2, "code": "G.4", "title": "允许的诉状与答辩期限", "ch": "G"}, {"id": "sec-144", "lvl": 2, "code": "G.5", "title": "诉状的修改", "ch": "G"}, {"id": "sec-148", "lvl": 3, "code": "G.5(a)", "title": "补入积极抗辩", "ch": "G"}, {"id": "sec-150", "lvl": 3, "code": "G.5(b)", "title": "未及时提出而放弃的抗辩", "ch": "G"}, {"id": "sec-155", "lvl": 3, "code": "G.5(c)", "title": "修改的溯及", "ch": "G"}, {"id": "sec-157", "lvl": 2, "code": "G.6", "title": "补充诉状与审理中、审理后的修改", "ch": "G"}, {"id": "sec-161", "lvl": 2, "code": "G.7", "title": "反诉", "ch": "G"}, {"id": "sec-164", "lvl": 3, "code": "G.7(a)", "title": "同一交易或事件的判断因素", "ch": "G"}, {"id": "sec-166", "lvl": 2, "code": "G.8", "title": "交叉请求", "ch": "G"}, {"id": "sec-169", "lvl": 1, "code": "H", "title": "向法院所作的证明与制裁", "ch": "H"}, {"id": "sec-170", "lvl": 2, "code": "H.1", "title": "向法院所作的证明", "ch": "H"}, {"id": "sec-174", "lvl": 2, "code": "H.2", "title": "制裁的种类与承担者", "ch": "H"}, {"id": "sec-177", "lvl": 2, "code": "H.3", "title": "制裁动议程序与安全港", "ch": "H"}, {"id": "sec-180", "lvl": 1, "code": "I", "title": "当事人与请求的合并", "ch": "I"}, {"id": "sec-181", "lvl": 2, "code": "I.1", "title": "当事人的任意合并", "ch": "I"}, {"id": "sec-185", "lvl": 2, "code": "I.2", "title": "请求合并、分离与分别审理", "ch": "I"}, {"id": "sec-189", "lvl": 2, "code": "I.3", "title": "当事人的强制合并", "ch": "I"}, {"id": "sec-191", "lvl": 3, "code": "I.3(a)", "title": "必要当事人", "ch": "I"}, {"id": "sec-194", "lvl": 3, "code": "I.3(b)", "title": "合并是否可行", "ch": "I"}, {"id": "sec-198", "lvl": 2, "code": "I.4", "title": "参加诉讼", "ch": "I"}, {"id": "sec-201", "lvl": 2, "code": "I.5", "title": "第三方诉讼", "ch": "I"}, {"id": "sec-204", "lvl": 2, "code": "I.6", "title": "互争权利诉讼", "ch": "I"}, {"id": "sec-207", "lvl": 2, "code": "I.7", "title": "集团诉讼", "ch": "I"}, {"id": "sec-209", "lvl": 3, "code": "I.7(a)", "title": "集团诉讼的三种类型", "ch": "I"}, {"id": "sec-211", "lvl": 2, "code": "I.8", "title": "集团诉讼的通知、退出、拘束力与和解", "ch": "I"}, {"id": "sec-216", "lvl": 1, "code": "J", "title": "发现程序", "ch": "J"}, {"id": "sec-217", "lvl": 2, "code": "J.1", "title": "可发现的信息", "ch": "J"}, {"id": "sec-222", "lvl": 2, "code": "J.2", "title": "发现的时间顺序、发现计划会议与当事人约定", "ch": "J"}, {"id": "sec-227", "lvl": 2, "code": "J.3", "title": "证言录取", "ch": "J"}, {"id": "sec-232", "lvl": 3, "code": "J.3(a)", "title": "录取中的异议", "ch": "J"}, {"id": "sec-237", "lvl": 2, "code": "J.4", "title": "其他发现手段", "ch": "J"}, {"id": "sec-241", "lvl": 2, "code": "J.5", "title": "传唤令与组织证言", "ch": "J"}, {"id": "sec-247", "lvl": 2, "code": "J.6", "title": "电子存储信息", "ch": "J"}, {"id": "sec-251", "lvl": 3, "code": "J.6(a)", "title": "未保存ESI的制裁", "ch": "J"}, {"id": "sec-255", "lvl": 2, "code": "J.7", "title": "发现文件的签署证明", "ch": "J"}, {"id": "sec-259", "lvl": 3, "code": "J.7(a)", "title": "违反签署证明义务的制裁", "ch": "J"}, {"id": "sec-262", "lvl": 2, "code": "J.8", "title": "保护令、强制发现与发现制裁", "ch": "J"}, {"id": "sec-269", "lvl": 2, "code": "J.9", "title": "初始披露", "ch": "J"}, {"id": "sec-274", "lvl": 2, "code": "J.10", "title": "专家披露、审前披露与补充义务", "ch": "J"}, {"id": "sec-279", "lvl": 2, "code": "J.11", "title": "律师工作成果", "ch": "J"}, {"id": "sec-284", "lvl": 3, "code": "J.11(a)", "title": "特权日志", "ch": "J"}, {"id": "sec-288", "lvl": 2, "code": "J.12", "title": "专家的发现", "ch": "J"}, {"id": "sec-292", "lvl": 1, "code": "K", "title": "审前会议与审前令", "ch": "K"}, {"id": "sec-293", "lvl": 2, "code": "K.1", "title": "审前会议", "ch": "K"}, {"id": "sec-297", "lvl": 3, "code": "K.1(a)", "title": "日程令", "ch": "K"}, {"id": "sec-301", "lvl": 3, "code": "K.1(b)", "title": "审前会议制裁与审前令的修改", "ch": "K"}, {"id": "sec-306", "lvl": 2, "code": "K.2", "title": "陪审权与陪审请求", "ch": "K"}, {"id": "sec-312", "lvl": 2, "code": "K.3", "title": "陪审员选任与陪审团指示", "ch": "K"}, {"id": "sec-316", "lvl": 1, "code": "L", "title": "动议", "ch": "L"}, {"id": "sec-317", "lvl": 2, "code": "L.1", "title": "驳回动议与诉答判决", "ch": "L"}, {"id": "sec-319", "lvl": 3, "code": "L.1(a)", "title": "驳回动议的理由与抗辩放弃", "ch": "L"}, {"id": "sec-321", "lvl": 3, "code": "L.1(b)", "title": "诉答判决动议", "ch": "L"}, {"id": "sec-323", "lvl": 2, "code": "L.2", "title": "更明确陈述动议与删除动议", "ch": "L"}, {"id": "sec-327", "lvl": 2, "code": "L.3", "title": "简易判决动议", "ch": "L"}, {"id": "sec-330", "lvl": 2, "code": "L.4", "title": "法律上判决动议", "ch": "L"}, {"id": "sec-333", "lvl": 3, "code": "L.4(a)", "title": "续提法律上判决动议", "ch": "L"}, {"id": "sec-335", "lvl": 2, "code": "L.5", "title": "新审动议", "ch": "L"}, {"id": "sec-337", "lvl": 3, "code": "L.5(a)", "title": "新审的理由", "ch": "L"}, {"id": "sec-340", "lvl": 2, "code": "L.6", "title": "变更判决与判决后救济", "ch": "L"}, {"id": "sec-343", "lvl": 1, "code": "M", "title": "裁决与判决", "ch": "M"}, {"id": "sec-344", "lvl": 2, "code": "M.1", "title": "缺席判决的效力", "ch": "M"}, {"id": "sec-346", "lvl": 2, "code": "M.2", "title": "违约登记与缺席判决程序", "ch": "M"}, {"id": "sec-348", "lvl": 2, "code": "M.3", "title": "自愿撤诉与非自愿驳回", "ch": "M"}, {"id": "sec-352", "lvl": 2, "code": "M.4", "title": "陪审团人数、裁决形式与法官审理的认定", "ch": "M"}, {"id": "sec-356", "lvl": 1, "code": "N", "title": "请求排除与争点排除", "ch": "N"}, {"id": "sec-357", "lvl": 2, "code": "N.1", "title": "请求排除（既判力）", "ch": "N"}, {"id": "sec-361", "lvl": 2, "code": "N.2", "title": "争点排除（间接禁反言）", "ch": "N"}, {"id": "sec-365", "lvl": 1, "code": "O", "title": "上诉", "ch": "O"}, {"id": "sec-366", "lvl": 2, "code": "O.1", "title": "终局判决规则及其例外", "ch": "O"}, {"id": "sec-368", "lvl": 3, "code": "O.1(a)", "title": "上诉期限与例外一览", "ch": "O"}, {"id": "sec-371", "lvl": 3, "code": "O.1(b)", "title": "部分终局判决", "ch": "O"}, {"id": "sec-372", "lvl": 3, "code": "O.1(c)", "title": "法定中间上诉", "ch": "O"}, {"id": "sec-373", "lvl": 3, "code": "O.1(d)", "title": "认证上诉", "ch": "O"}, {"id": "sec-374", "lvl": 3, "code": "O.1(e)", "title": "附带裁定原则", "ch": "O"}, {"id": "sec-375", "lvl": 3, "code": "O.1(f)", "title": "执行令与禁止令", "ch": "O"}, {"id": "sec-376", "lvl": 3, "code": "O.1(g)", "title": "牵连上诉管辖", "ch": "O"}, {"id": "sec-377", "lvl": 3, "code": "O.1(h)", "title": "集团认证裁定的上诉", "ch": "O"}, {"id": "sec-378", "lvl": 2, "code": "O.2", "title": "上诉审查标准", "ch": "O"}], "chapters": {"INTRO": "全书导航：30 秒看懂美国民事诉讼全流程", "A": "联邦事物管辖", "B": "对人管辖", "C": "送达与通知", "D": "地区管辖与移转", "E": "联邦法院适用的法律", "F": "禁令与临时限制令", "G": "诉状", "H": "向法院所作的证明与制裁", "I": "当事人与请求的合并", "J": "发现程序", "K": "审前会议与审前令", "L": "动议", "M": "裁决与判决", "N": "请求排除与争点排除", "O": "上诉"}};
   const root = document.documentElement;
   const sidebar = document.getElementById("sidebar");
+  const tocDrawer = document.getElementById("tocDrawer");
+  const readingLayout = document.getElementById("readingLayout");
+  const wideLayout = window.matchMedia("screen and (min-width: 1200px)");
   const readingHeader = document.querySelector(".sticky-head");
   const closeSidebarBtn = document.getElementById("closeSidebarBtn");
   const crumbTocBtn = document.getElementById("crumbTocBtn");
@@ -4778,16 +4817,39 @@
   document.getElementById("fontDown").addEventListener("click", () => changeFont(-1));
   document.getElementById("fontUp").addEventListener("click", () => changeFont(1));
 
+  const updateTocButton = () => {
+    if (wideLayout.matches) {
+      if (tocDrawer.open) tocDrawer.close();
+      crumbTocBtn.removeAttribute("aria-haspopup");
+      crumbTocBtn.removeAttribute("aria-expanded");
+    } else {
+      crumbTocBtn.setAttribute("aria-haspopup", "dialog");
+      crumbTocBtn.setAttribute("aria-expanded", String(tocDrawer.open));
+    }
+  };
+  updateTocButton();
+  wideLayout.addEventListener("change", updateTocButton);
   crumbTocBtn.addEventListener("click", () => {
-    sidebar.showModal();
-    crumbTocBtn.setAttribute("aria-expanded", "true");
+    if (wideLayout.matches) {
+      const link = sidebar.querySelector(".nav-active") || sidebar.querySelector(".nav-l1");
+      link.focus({ preventScroll: true });
+      link.scrollIntoView({ block: "nearest", behavior: "instant" });
+      return;
+    }
+    tocDrawer.append(sidebar);
+    tocDrawer.showModal();
+    updateTocButton();
   });
-  sidebar.addEventListener("close", () => crumbTocBtn.setAttribute("aria-expanded", "false"));
-  closeSidebarBtn.addEventListener("click", () => sidebar.close());
-  sidebar.addEventListener("click", (e) => {
+  tocDrawer.addEventListener("close", () => {
+    if (tocDrawer.open) return;
+    readingLayout.prepend(sidebar);
+    updateTocButton();
+  });
+  closeSidebarBtn.addEventListener("click", () => tocDrawer.close());
+  tocDrawer.addEventListener("click", (e) => {
     if (e.target.closest("a[href^='#']") ||
-        (e.target === sidebar && e.clientX >= sidebar.getBoundingClientRect().right)) {
-      sidebar.close();
+        (e.target === tocDrawer && e.clientX >= tocDrawer.getBoundingClientRect().right)) {
+      tocDrawer.close();
     }
   });
 
