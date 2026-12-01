@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-<meta name="theme-color" content="#ffffff" id="metaThemeColor" />
+<meta name="theme-color" content="#f6f8fb" id="metaThemeColor" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="icon-192.png" />
 <title>CA Bar 民事诉讼法通俗精讲笔记（图解版 · A–O 全 15 章）</title>
 <style>
   :root {
@@ -33,11 +35,11 @@
     --warn-fg: #78350f;
     --ca-fg: #1e3a8a;
     --svg-bg: #ffffff;
-    --sidebar-w: 296px;
     --base-font: 16px;
     --content-max: 840px;
-    --topbar-h: 52px;
-    --crumb-h: 36px;
+    --crumb-h: 46px;
+    --anchor-offset: calc(var(--crumb-h) + env(safe-area-inset-top, 0px) + 14px);
+    color-scheme: light;
   }
   [data-theme="sepia"] {
     --bg: #f4efe4;
@@ -63,6 +65,7 @@
     --svg-bg: #fffdf8;
   }
   [data-theme="dark"] {
+    color-scheme: dark;
     --bg: #0b1220;
     --surface: #131c2e;
     --surface-2: #1c283d;
@@ -91,6 +94,7 @@
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html {
+    background: var(--bg);
     scroll-behavior: smooth;
     font-size: var(--base-font);
     -webkit-text-size-adjust: 100%;
@@ -106,13 +110,13 @@
 
   /* ===== READING PROGRESS BAR ===== */
   .progress-bar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 3px;
+    position: absolute;
+    bottom: 0;
+    inset-inline-start: 0;
+    height: 2px;
     width: 0%;
     background: linear-gradient(90deg, #1d4ed8, #38bdf8);
-    z-index: 90;
+    pointer-events: none;
     transition: width 0.08s linear;
   }
 
@@ -125,62 +129,9 @@
     border-bottom: 1px solid var(--border);
     padding-top: env(safe-area-inset-top, 0px);
   }
-  .topbar {
-    height: var(--topbar-h);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0 14px;
-    max-width: 1440px;
-    margin: 0 auto;
-  }
-  .icon-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    height: 36px;
-    padding: 0 11px;
-    border-radius: 9px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text-strong);
-    font-size: 0.84rem;
-    font-weight: 600;
-    cursor: pointer;
-    flex-shrink: 0;
-    white-space: nowrap;
-  }
-  .icon-btn:active { transform: scale(0.97); }
-  .icon-btn:hover { border-color: var(--primary); }
-  .menu-btn { display: none; }
-
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 800;
-    color: var(--text-strong);
-    font-size: 0.96rem;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .brand-pill {
-    background: #0f294a;
-    color: #fff;
-    font-size: 0.7rem;
-    font-weight: 700;
-    padding: 2px 7px;
-    border-radius: 5px;
-    letter-spacing: 0.5px;
-  }
-
   .search-wrap {
-    flex: 1;
-    max-width: 380px;
-    margin-left: auto;
     position: relative;
-    min-width: 0;
+    margin: 0 0 10px;
   }
   .search-input {
     width: 100%;
@@ -216,8 +167,8 @@
     position: absolute;
     top: calc(100% + 6px);
     right: 0;
-    width: min(460px, calc(100vw - 24px));
-    max-height: 64vh;
+    width: 100%;
+    max-height: 48dvh;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     background: var(--surface);
@@ -249,7 +200,14 @@
   .sr-snippet { font-size: 0.8rem; color: var(--muted); margin-top: 2px; line-height: 1.48; }
   .sr-snippet mark { background: #fde047; color: #0f172a; padding: 0 2px; border-radius: 2px; }
 
-  .ctrl-group { display: flex; gap: 5px; flex-shrink: 0; }
+  .ctrl-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
   .ctrl-btn {
     height: 36px;
     min-width: 36px;
@@ -264,37 +222,23 @@
   }
   .ctrl-btn:hover { border-color: var(--primary); }
 
-  /* ===== DYNAMIC RUNNING BREADCRUMB (mirrors PDF dynamic header!) ===== */
+  /* Current reading location */
   .crumb-bar {
     height: var(--crumb-h);
     background: var(--surface-2);
-    border-top: 1px solid var(--border);
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 10px;
-    padding: 0 14px;
+    padding-inline: max(14px, env(safe-area-inset-left)) max(14px, env(safe-area-inset-right));
     font-size: 0.8rem;
     color: var(--muted);
-  }
-  .crumb-inner {
-    width: 100%;
-    max-width: 1412px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    min-width: 0;
   }
   .crumb-left {
     display: flex;
     align-items: center;
     gap: 7px;
     min-width: 0;
-    overflow: hidden;
     white-space: nowrap;
-    text-overflow: ellipsis;
   }
   .crumb-badge {
     background: #0f294a;
@@ -308,7 +252,9 @@
   .crumb-ch {
     font-weight: 700;
     color: var(--text-strong);
-    flex-shrink: 0;
+    max-width: 45%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .crumb-sep { color: var(--muted); flex-shrink: 0; }
   .crumb-sec {
@@ -318,92 +264,62 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-  .crumb-jump {
-    border: none;
-    background: transparent;
+  .toc-button {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
     color: var(--primary);
-    font-size: 0.78rem;
-    font-weight: 600;
+    font-size: 0.84rem;
+    font-weight: 700;
     cursor: pointer;
     flex-shrink: 0;
-    padding: 4px 6px;
-    border-radius: 6px;
+    min-height: 36px;
+    padding-inline: 10px;
+    border-radius: 7px;
   }
-  .crumb-jump:hover { background: var(--primary-soft); }
+  .toc-button:hover { border-color: var(--primary); }
 
-  /* ===== LAYOUT ===== */
-  .layout {
-    display: flex;
-    max-width: 1440px;
-    margin: 0 auto;
-    min-height: calc(100vh - var(--topbar-h) - var(--crumb-h));
-  }
-
-  /* ===== SIDEBAR ===== */
+  /* Table of contents */
   .sidebar {
-    width: var(--sidebar-w);
-    flex-shrink: 0;
-    position: sticky;
-    top: calc(var(--topbar-h) + var(--crumb-h) + env(safe-area-inset-top, 0px));
-    height: calc(100vh - var(--topbar-h) - var(--crumb-h) - env(safe-area-inset-top, 0px));
+    position: fixed;
+    inset: 0 auto 0 0;
+    margin: 0;
+    width: min(360px, 90vw);
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
     overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
     background: var(--surface);
-    border-right: 1px solid var(--border);
-    padding: 12px 10px 48px 12px;
+    color: var(--text);
+    border: 0;
+    padding: 0 12px calc(24px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    box-shadow: 6px 0 28px rgba(0, 0, 0, 0.2);
   }
-  .sidebar-mobile-head {
-    display: none;
+  .sidebar::backdrop { background: rgba(15, 23, 42, 0.48); }
+  html:has(.sidebar[open]) { overflow: hidden; }
+  .sidebar-head {
+    position: sticky;
+    top: 0;
+    z-index: 75;
+    display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 4px 4px 10px 4px;
-    margin-bottom: 8px;
+    gap: 6px;
+    padding-block: calc(8px + env(safe-area-inset-top)) 8px;
+    margin-bottom: 10px;
+    background: var(--surface);
     border-bottom: 1px solid var(--border);
     font-weight: 700;
     color: var(--text-strong);
   }
-  .nav-tools {
-    display: flex;
-    gap: 6px;
-    margin-bottom: 10px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--border);
-  }
-  .nav-tools button {
-    flex: 1;
-    height: 30px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text);
-    border-radius: 7px;
-    font-size: 0.76rem;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .nav-group { margin-bottom: 4px; }
-  .nav-group summary {
-    list-style: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 6px;
-    border-radius: 7px;
-  }
-  .nav-group summary::-webkit-details-marker { display: none; }
-  .nav-group summary::before {
-    content: "▸";
-    font-size: 0.72rem;
-    color: var(--muted);
-    transition: transform 0.15s;
-    flex-shrink: 0;
-  }
-  .nav-group[open] summary::before { transform: rotate(90deg); }
-  .nav-group summary:hover { background: var(--surface-2); }
+  .nav-group { margin-bottom: 8px; }
   .nav-l1 {
     display: flex;
     align-items: center;
     gap: 6px;
+    padding: 5px 8px;
+    border-radius: 7px;
     text-decoration: none;
     font-weight: 700;
     font-size: 0.85rem;
@@ -448,7 +364,7 @@
     font-size: 0.76rem;
     flex-shrink: 0;
   }
-  .nav-l2:hover, .nav-l3:hover { background: var(--surface-2); }
+  .nav-l1:hover, .nav-l2:hover, .nav-l3:hover { background: var(--surface-2); }
   .nav-active {
     background: var(--primary-soft) !important;
     color: var(--primary) !important;
@@ -457,9 +373,8 @@
 
   /* ===== MAIN CONTENT ===== */
   .main {
-    flex: 1;
-    min-width: 0;
-    padding: 22px 32px 96px 32px;
+    padding: 22px max(32px, env(safe-area-inset-right))
+      calc(96px + env(safe-area-inset-bottom)) max(32px, env(safe-area-inset-left));
   }
   .main-inner {
     max-width: var(--content-max);
@@ -553,7 +468,7 @@
     border-bottom: 2px solid var(--navy);
     padding-bottom: 8px;
     margin: 10px 0 14px 0;
-    scroll-margin-top: 102px;
+    scroll-margin-top: var(--anchor-offset);
   }
   .intro-kicker {
     font-size: 0.74rem;
@@ -577,7 +492,7 @@
     padding: 16px 18px 14px 18px;
     margin: 38px 0 18px 0;
     box-shadow: 0 2px 8px rgba(15, 41, 74, 0.05);
-    scroll-margin-top: 102px;
+    scroll-margin-top: var(--anchor-offset);
   }
   .ch-top { display: flex; align-items: center; gap: 14px; }
   .ch-letter {
@@ -640,7 +555,7 @@
     margin: 28px 0 10px 0;
     padding-bottom: 6px;
     border-bottom: 2px solid var(--navy);
-    scroll-margin-top: 102px;
+    scroll-margin-top: var(--anchor-offset);
   }
   .sec-pill {
     display: inline-block;
@@ -668,7 +583,7 @@
     background: var(--primary-soft);
     border-left: 4px solid var(--primary);
     border-radius: 0 7px 7px 0;
-    scroll-margin-top: 102px;
+    scroll-margin-top: var(--anchor-offset);
   }
   .sub-pill {
     font-size: 0.8rem;
@@ -920,7 +835,9 @@
     display: none;
     flex-direction: column;
     z-index: 120;
-    padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom)) 12px;
+    height: 100dvh;
+    padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
+      max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
   }
   .lightbox.open { display: flex; }
   .lb-bar {
@@ -944,6 +861,7 @@
   }
   .lb-stage {
     flex: 1;
+    min-height: 0;
     overflow: auto;
     -webkit-overflow-scrolling: touch;
     background: #ffffff;
@@ -962,8 +880,8 @@
   /* Floating Quick Actions (Thumb-friendly on iPhone/iPad) */
   .fab-stack {
     position: fixed;
-    right: 16px;
-    bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -985,46 +903,27 @@
   }
   .fab-btn.hidden { display: none; }
 
-  /* Backdrop */
-  .backdrop {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(15, 23, 42, 0.48);
-    z-index: 55;
+  @media (hover: hover) and (pointer: fine) {
+    :root { --base-font: 15px; --content-max: 1120px; }
   }
-  .backdrop.open { display: block; }
 
-  /* ===== IPAD (768px - 1099px) ===== */
   @media (max-width: 1099px) {
-    .menu-btn { display: inline-flex; }
-    .sidebar {
-      position: fixed;
-      left: 0;
-      top: 0;
-      height: 100dvh;
-      width: min(320px, 84vw);
-      z-index: 65;
-      transform: translateX(-105%);
-      transition: transform 0.22s ease;
-      padding-top: max(14px, env(safe-area-inset-top));
-      box-shadow: 6px 0 28px rgba(0,0,0,0.2);
-    }
-    .sidebar.open { transform: translateX(0); }
-    .sidebar-mobile-head { display: flex; }
-    .main { padding: 20px 26px 96px 26px; }
+    .main { padding-inline: max(26px, env(safe-area-inset-left)) max(26px, env(safe-area-inset-right)); }
   }
 
-  /* ===== IPHONE (<= 767px) ===== */
+  @media (pointer: coarse) {
+    .search-input { font-size: 16px; }
+    .toc-button { min-height: 40px; }
+  }
+
   @media (max-width: 767px) {
-    :root { --topbar-h: 50px; --crumb-h: 34px; }
-    .topbar { padding: 0 10px; gap: 6px; }
-    .brand { display: none; }
-    .search-wrap { max-width: none; }
-    .search-input { font-size: 16px; padding: 0 28px 0 10px; } /* 16px prevents iOS Safari auto-zoom! */
-    .crumb-bar { padding: 0 10px; font-size: 0.76rem; }
-    .crumb-jump { display: none; }
-    .main { padding: 14px 14px 92px 14px; }
+    :root { --base-font: 15.5px; }
+    .crumb-bar { gap: 6px; font-size: 0.76rem; }
+    .crumb-left { gap: 5px; }
+    .main {
+      padding: 14px max(14px, env(safe-area-inset-right))
+        calc(92px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+    }
     .hero { padding: 18px 16px; border-radius: 12px; }
     .hero h1 { font-size: 1.32rem; }
     .hero p { font-size: 0.85rem; }
@@ -1043,68 +942,49 @@
     th, td { padding: 6.5px 8px; }
     .resume-pill { flex-direction: column; align-items: flex-start; gap: 8px; }
   }
-  @media (max-width: 440px) {
-    #fontDown, #fontUp { display: none; }
-  }
 
   @media print {
-    .sticky-head, .sidebar, .fab-stack, .backdrop, .progress-bar, .resume-pill, .lightbox { display: none !important; }
+    .sticky-head, .sidebar, .fab-stack, .resume-pill, .lightbox { display: none !important; }
     .main { padding: 0; }
     .main-inner { max-width: none; }
   }
 </style>
 </head>
 <body>
-  <div class="progress-bar" id="progressBar"></div>
-
   <header class="sticky-head">
-    <div class="topbar">
-      <button class="icon-btn menu-btn" id="menuBtn" aria-label="打开目录">☰ 目录</button>
-      <div class="brand">
-        <span class="brand-pill">CA BAR</span>
-        <span>民诉通俗精讲</span>
-      </div>
-      <div class="search-wrap">
-        <input id="searchInput" class="search-input" type="search" placeholder="搜索考点 / 术语 / 加州（如 分散管辖、Erie）" autocomplete="off" />
-        <button id="searchClear" class="search-clear" aria-label="清空">✕</button>
-        <div id="searchResults" class="search-results"></div>
-      </div>
-      <div class="ctrl-group">
-        <button class="ctrl-btn" id="fontDown" title="缩小字号">A-</button>
-        <button class="ctrl-btn" id="fontUp" title="放大字号">A+</button>
-        <button class="ctrl-btn" id="themeBtn" title="切换配色：白底 / 护眼 / 夜间">☀️ 浅色</button>
+    <div class="crumb-bar" id="crumbBar" aria-label="当前位置">
+      <button class="toc-button" type="button" id="crumbTocBtn"
+          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">☰ 目录</button>
+      <div class="crumb-left">
+        <span class="crumb-badge" id="crumbBadge">导览</span>
+        <span class="crumb-ch" id="crumbCh">全书导航</span>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <span class="crumb-sec" id="crumbSec">30 秒看懂美国民事诉讼全流程</span>
       </div>
     </div>
-    <div class="crumb-bar" id="crumbBar">
-      <div class="crumb-inner">
-        <div class="crumb-left">
-          <span class="crumb-badge" id="crumbBadge">导览</span>
-          <span class="crumb-ch" id="crumbCh">全书导航</span>
-          <span class="crumb-sep">›</span>
-          <span class="crumb-sec" id="crumbSec">30 秒看懂美国民事诉讼全流程</span>
-        </div>
-        <button class="crumb-jump" id="crumbTocBtn">切换章节 ▾</button>
-      </div>
-    </div>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   </header>
 
-  <div class="backdrop" id="backdrop"></div>
-
-  <div class="layout">
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-mobile-head">
-        <span>全书目录（A–O 共 15 章）</span>
-        <button class="ctrl-btn" id="closeSidebarBtn" aria-label="关闭目录">✕</button>
-      </div>
-      <div class="nav-tools">
-        <button id="expandAll">全部展开</button>
-        <button id="collapseAll">全部收起</button>
-        <button id="mobileFontBtn" title="循环调整字号">字号</button>
-      </div>
+  <dialog class="sidebar" id="sidebar" aria-labelledby="sidebarTitle">
+    <div class="sidebar-head">
+      <span id="sidebarTitle">全书目录（A–O 共 15 章）</span>
+      <button class="ctrl-btn" type="button" id="closeSidebarBtn" aria-label="关闭目录" autofocus>✕</button>
+    </div>
+    <div class="search-wrap">
+      <input id="searchInput" class="search-input" type="search" aria-label="搜索笔记"
+          placeholder="搜索考点、术语或加州规则" autocomplete="off" />
+      <button id="searchClear" class="search-clear" aria-label="清空">✕</button>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+    <div class="ctrl-group">
+      <button class="ctrl-btn" id="fontDown" aria-label="缩小字号">A−</button>
+      <button class="ctrl-btn" id="fontUp" aria-label="放大字号">A+</button>
+      <button class="ctrl-btn" id="themeBtn" title="切换配色：白底 / 护眼 / 夜间">☀️ 浅色</button>
+    </div>
       <nav id="tocNav">
-        <details class="nav-group" open data-ch="INTRO"><summary><a href="#sec-1" class="nav-l1" data-id="sec-1"><span class="nav-ch-badge nav-ch-intro">导</span><span class="nav-l1-text">全书导航</span></a></summary><ul class="nav-sub">
-</ul></details>
-<details class="nav-group" open data-ch="A"><summary><a href="#sec-2" class="nav-l1" data-id="sec-2"><span class="nav-ch-badge">A</span><span class="nav-l1-text">联邦事物管辖</span></a></summary><ul class="nav-sub">
+        <div class="nav-group"><a href="#sec-1" class="nav-l1" data-id="sec-1"><span class="nav-ch-badge nav-ch-intro">导</span><span class="nav-l1-text">全书导航</span></a><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-2" class="nav-l1" data-id="sec-2"><span class="nav-ch-badge">A</span><span class="nav-l1-text">联邦事物管辖</span></a><ul class="nav-sub">
 <li><a href="#sec-3" class="nav-l2" data-id="sec-3"><span class="nav-code">A.1</span><span>事物管辖的三种来源</span></a></li>
 <li><a href="#sec-8" class="nav-l2" data-id="sec-8"><span class="nav-code">A.2</span><span>联邦问题管辖</span></a></li>
 <li><a href="#sec-13" class="nav-l2" data-id="sec-13"><span class="nav-code">A.3</span><span>分散管辖</span></a></li>
@@ -1117,36 +997,36 @@
 <li><a href="#sec-45" class="nav-l2" data-id="sec-45"><span class="nav-code">A.8</span><span>移送</span></a></li>
 <li><a href="#sec-50" class="nav-l2" data-id="sec-50"><span class="nav-code">A.9</span><span>发回州法院</span></a></li>
 <li><a href="#sec-55" class="nav-l2" data-id="sec-55"><span class="nav-code">A.10</span><span>回避审理原则</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="B"><summary><a href="#sec-60" class="nav-l1" data-id="sec-60"><span class="nav-ch-badge">B</span><span class="nav-l1-text">对人管辖</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-60" class="nav-l1" data-id="sec-60"><span class="nav-ch-badge">B</span><span class="nav-l1-text">对人管辖</span></a><ul class="nav-sub">
 <li><a href="#sec-61" class="nav-l2" data-id="sec-61"><span class="nav-code">B.1</span><span>对人管辖的要求</span></a></li>
 <li><a href="#sec-65" class="nav-l3" data-id="sec-65"><span class="nav-code">B.1(a)</span><span>对人管辖的传统依据</span></a></li>
 <li><a href="#sec-68" class="nav-l3" data-id="sec-68"><span class="nav-code">B.1(b)</span><span>长臂管辖：最低联系与公平合理</span></a></li>
 <li><a href="#sec-73" class="nav-l2" data-id="sec-73"><span class="nav-code">B.2</span><span>对物管辖与准对物管辖</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="C"><summary><a href="#sec-77" class="nav-l1" data-id="sec-77"><span class="nav-ch-badge">C</span><span class="nav-l1-text">送达与通知</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-77" class="nav-l1" data-id="sec-77"><span class="nav-ch-badge">C</span><span class="nav-l1-text">送达与通知</span></a><ul class="nav-sub">
 <li><a href="#sec-78" class="nav-l2" data-id="sec-78"><span class="nav-code">C.1</span><span>传票与起诉状的送达</span></a></li>
 <li><a href="#sec-82" class="nav-l3" data-id="sec-82"><span class="nav-code">C.1(a)</span><span>送达方式</span></a></li>
 <li><a href="#sec-86" class="nav-l2" data-id="sec-86"><span class="nav-code">C.2</span><span>放弃送达</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="D"><summary><a href="#sec-89" class="nav-l1" data-id="sec-89"><span class="nav-ch-badge">D</span><span class="nav-l1-text">地区管辖与移转</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-89" class="nav-l1" data-id="sec-89"><span class="nav-ch-badge">D</span><span class="nav-l1-text">地区管辖与移转</span></a><ul class="nav-sub">
 <li><a href="#sec-90" class="nav-l2" data-id="sec-90"><span class="nav-code">D.1</span><span>适当地区与移转</span></a></li>
 <li><a href="#sec-94" class="nav-l3" data-id="sec-94"><span class="nav-code">D.1(a)</span><span>地区移转与法院选择条款</span></a></li>
 <li><a href="#sec-99" class="nav-l2" data-id="sec-99"><span class="nav-code">D.2</span><span>不方便法院</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="E"><summary><a href="#sec-102" class="nav-l1" data-id="sec-102"><span class="nav-ch-badge">E</span><span class="nav-l1-text">联邦法院适用的法律</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-102" class="nav-l1" data-id="sec-102"><span class="nav-ch-badge">E</span><span class="nav-l1-text">联邦法院适用的法律</span></a><ul class="nav-sub">
 <li><a href="#sec-103" class="nav-l2" data-id="sec-103"><span class="nav-code">E.1</span><span>联邦法院中的州法</span></a></li>
 <li><a href="#sec-106" class="nav-l3" data-id="sec-106"><span class="nav-code">E.1(a)</span><span>实体与程序的划分</span></a></li>
 <li><a href="#sec-111" class="nav-l2" data-id="sec-111"><span class="nav-code">E.2</span><span>联邦普通法</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="F"><summary><a href="#sec-114" class="nav-l1" data-id="sec-114"><span class="nav-ch-badge">F</span><span class="nav-l1-text">禁令与临时限制令</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-114" class="nav-l1" data-id="sec-114"><span class="nav-ch-badge">F</span><span class="nav-l1-text">禁令与临时限制令</span></a><ul class="nav-sub">
 <li><a href="#sec-116" class="nav-l2" data-id="sec-116"><span class="nav-code">F.1</span><span>初步禁令</span></a></li>
 <li><a href="#sec-119" class="nav-l2" data-id="sec-119"><span class="nav-code">F.2</span><span>临时限制令</span></a></li>
 <li><a href="#sec-122" class="nav-l3" data-id="sec-122"><span class="nav-code">F.2(a)</span><span>不经通知的临时限制令</span></a></li>
 <li><a href="#sec-125" class="nav-l2" data-id="sec-125"><span class="nav-code">F.3</span><span>永久禁令</span></a></li>
 <li><a href="#sec-128" class="nav-l2" data-id="sec-128"><span class="nav-code">F.4</span><span>禁令的内容与受拘束的人</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="G"><summary><a href="#sec-131" class="nav-l1" data-id="sec-131"><span class="nav-ch-badge">G</span><span class="nav-l1-text">诉状</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-131" class="nav-l1" data-id="sec-131"><span class="nav-ch-badge">G</span><span class="nav-l1-text">诉状</span></a><ul class="nav-sub">
 <li><a href="#sec-132" class="nav-l2" data-id="sec-132"><span class="nav-code">G.1</span><span>请求救济的诉状</span></a></li>
 <li><a href="#sec-135" class="nav-l2" data-id="sec-135"><span class="nav-code">G.2</span><span>特别事项的诉答</span></a></li>
 <li><a href="#sec-137" class="nav-l2" data-id="sec-137"><span class="nav-code">G.3</span><span>回应性诉状（答辩）</span></a></li>
@@ -1159,13 +1039,13 @@
 <li><a href="#sec-161" class="nav-l2" data-id="sec-161"><span class="nav-code">G.7</span><span>反诉</span></a></li>
 <li><a href="#sec-164" class="nav-l3" data-id="sec-164"><span class="nav-code">G.7(a)</span><span>同一交易或事件的判断因素</span></a></li>
 <li><a href="#sec-166" class="nav-l2" data-id="sec-166"><span class="nav-code">G.8</span><span>交叉请求</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="H"><summary><a href="#sec-169" class="nav-l1" data-id="sec-169"><span class="nav-ch-badge">H</span><span class="nav-l1-text">向法院所作的证明与制裁</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-169" class="nav-l1" data-id="sec-169"><span class="nav-ch-badge">H</span><span class="nav-l1-text">向法院所作的证明与制裁</span></a><ul class="nav-sub">
 <li><a href="#sec-170" class="nav-l2" data-id="sec-170"><span class="nav-code">H.1</span><span>向法院所作的证明</span></a></li>
 <li><a href="#sec-174" class="nav-l2" data-id="sec-174"><span class="nav-code">H.2</span><span>制裁的种类与承担者</span></a></li>
 <li><a href="#sec-177" class="nav-l2" data-id="sec-177"><span class="nav-code">H.3</span><span>制裁动议程序与安全港</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="I"><summary><a href="#sec-180" class="nav-l1" data-id="sec-180"><span class="nav-ch-badge">I</span><span class="nav-l1-text">当事人与请求的合并</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-180" class="nav-l1" data-id="sec-180"><span class="nav-ch-badge">I</span><span class="nav-l1-text">当事人与请求的合并</span></a><ul class="nav-sub">
 <li><a href="#sec-181" class="nav-l2" data-id="sec-181"><span class="nav-code">I.1</span><span>当事人的任意合并</span></a></li>
 <li><a href="#sec-185" class="nav-l2" data-id="sec-185"><span class="nav-code">I.2</span><span>请求合并、分离与分别审理</span></a></li>
 <li><a href="#sec-189" class="nav-l2" data-id="sec-189"><span class="nav-code">I.3</span><span>当事人的强制合并</span></a></li>
@@ -1177,8 +1057,8 @@
 <li><a href="#sec-207" class="nav-l2" data-id="sec-207"><span class="nav-code">I.7</span><span>集团诉讼</span></a></li>
 <li><a href="#sec-209" class="nav-l3" data-id="sec-209"><span class="nav-code">I.7(a)</span><span>集团诉讼的三种类型</span></a></li>
 <li><a href="#sec-211" class="nav-l2" data-id="sec-211"><span class="nav-code">I.8</span><span>集团诉讼的通知、退出、拘束力与和解</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="J"><summary><a href="#sec-216" class="nav-l1" data-id="sec-216"><span class="nav-ch-badge">J</span><span class="nav-l1-text">发现程序</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-216" class="nav-l1" data-id="sec-216"><span class="nav-ch-badge">J</span><span class="nav-l1-text">发现程序</span></a><ul class="nav-sub">
 <li><a href="#sec-217" class="nav-l2" data-id="sec-217"><span class="nav-code">J.1</span><span>可发现的信息</span></a></li>
 <li><a href="#sec-222" class="nav-l2" data-id="sec-222"><span class="nav-code">J.2</span><span>发现的时间顺序、发现计划会议与当事人约定</span></a></li>
 <li><a href="#sec-227" class="nav-l2" data-id="sec-227"><span class="nav-code">J.3</span><span>证言录取</span></a></li>
@@ -1195,15 +1075,15 @@
 <li><a href="#sec-279" class="nav-l2" data-id="sec-279"><span class="nav-code">J.11</span><span>律师工作成果</span></a></li>
 <li><a href="#sec-284" class="nav-l3" data-id="sec-284"><span class="nav-code">J.11(a)</span><span>特权日志</span></a></li>
 <li><a href="#sec-288" class="nav-l2" data-id="sec-288"><span class="nav-code">J.12</span><span>专家的发现</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="K"><summary><a href="#sec-292" class="nav-l1" data-id="sec-292"><span class="nav-ch-badge">K</span><span class="nav-l1-text">审前会议与审前令</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-292" class="nav-l1" data-id="sec-292"><span class="nav-ch-badge">K</span><span class="nav-l1-text">审前会议与审前令</span></a><ul class="nav-sub">
 <li><a href="#sec-293" class="nav-l2" data-id="sec-293"><span class="nav-code">K.1</span><span>审前会议</span></a></li>
 <li><a href="#sec-297" class="nav-l3" data-id="sec-297"><span class="nav-code">K.1(a)</span><span>日程令</span></a></li>
 <li><a href="#sec-301" class="nav-l3" data-id="sec-301"><span class="nav-code">K.1(b)</span><span>审前会议制裁与审前令的修改</span></a></li>
 <li><a href="#sec-306" class="nav-l2" data-id="sec-306"><span class="nav-code">K.2</span><span>陪审权与陪审请求</span></a></li>
 <li><a href="#sec-312" class="nav-l2" data-id="sec-312"><span class="nav-code">K.3</span><span>陪审员选任与陪审团指示</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="L"><summary><a href="#sec-316" class="nav-l1" data-id="sec-316"><span class="nav-ch-badge">L</span><span class="nav-l1-text">动议</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-316" class="nav-l1" data-id="sec-316"><span class="nav-ch-badge">L</span><span class="nav-l1-text">动议</span></a><ul class="nav-sub">
 <li><a href="#sec-317" class="nav-l2" data-id="sec-317"><span class="nav-code">L.1</span><span>驳回动议与诉答判决</span></a></li>
 <li><a href="#sec-319" class="nav-l3" data-id="sec-319"><span class="nav-code">L.1(a)</span><span>驳回动议的理由与抗辩放弃</span></a></li>
 <li><a href="#sec-321" class="nav-l3" data-id="sec-321"><span class="nav-code">L.1(b)</span><span>诉答判决动议</span></a></li>
@@ -1214,18 +1094,18 @@
 <li><a href="#sec-335" class="nav-l2" data-id="sec-335"><span class="nav-code">L.5</span><span>新审动议</span></a></li>
 <li><a href="#sec-337" class="nav-l3" data-id="sec-337"><span class="nav-code">L.5(a)</span><span>新审的理由</span></a></li>
 <li><a href="#sec-340" class="nav-l2" data-id="sec-340"><span class="nav-code">L.6</span><span>变更判决与判决后救济</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="M"><summary><a href="#sec-343" class="nav-l1" data-id="sec-343"><span class="nav-ch-badge">M</span><span class="nav-l1-text">裁决与判决</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-343" class="nav-l1" data-id="sec-343"><span class="nav-ch-badge">M</span><span class="nav-l1-text">裁决与判决</span></a><ul class="nav-sub">
 <li><a href="#sec-344" class="nav-l2" data-id="sec-344"><span class="nav-code">M.1</span><span>缺席判决的效力</span></a></li>
 <li><a href="#sec-346" class="nav-l2" data-id="sec-346"><span class="nav-code">M.2</span><span>违约登记与缺席判决程序</span></a></li>
 <li><a href="#sec-348" class="nav-l2" data-id="sec-348"><span class="nav-code">M.3</span><span>自愿撤诉与非自愿驳回</span></a></li>
 <li><a href="#sec-352" class="nav-l2" data-id="sec-352"><span class="nav-code">M.4</span><span>陪审团人数、裁决形式与法官审理的认定</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="N"><summary><a href="#sec-356" class="nav-l1" data-id="sec-356"><span class="nav-ch-badge">N</span><span class="nav-l1-text">请求排除与争点排除</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-356" class="nav-l1" data-id="sec-356"><span class="nav-ch-badge">N</span><span class="nav-l1-text">请求排除与争点排除</span></a><ul class="nav-sub">
 <li><a href="#sec-357" class="nav-l2" data-id="sec-357"><span class="nav-code">N.1</span><span>请求排除（既判力）</span></a></li>
 <li><a href="#sec-361" class="nav-l2" data-id="sec-361"><span class="nav-code">N.2</span><span>争点排除（间接禁反言）</span></a></li>
-</ul></details>
-<details class="nav-group" data-ch="O"><summary><a href="#sec-365" class="nav-l1" data-id="sec-365"><span class="nav-ch-badge">O</span><span class="nav-l1-text">上诉</span></a></summary><ul class="nav-sub">
+</ul></div>
+<div class="nav-group"><a href="#sec-365" class="nav-l1" data-id="sec-365"><span class="nav-ch-badge">O</span><span class="nav-l1-text">上诉</span></a><ul class="nav-sub">
 <li><a href="#sec-366" class="nav-l2" data-id="sec-366"><span class="nav-code">O.1</span><span>终局判决规则及其例外</span></a></li>
 <li><a href="#sec-368" class="nav-l3" data-id="sec-368"><span class="nav-code">O.1(a)</span><span>上诉期限与例外一览</span></a></li>
 <li><a href="#sec-371" class="nav-l3" data-id="sec-371"><span class="nav-code">O.1(b)</span><span>部分终局判决</span></a></li>
@@ -1236,9 +1116,9 @@
 <li><a href="#sec-376" class="nav-l3" data-id="sec-376"><span class="nav-code">O.1(g)</span><span>牵连上诉管辖</span></a></li>
 <li><a href="#sec-377" class="nav-l3" data-id="sec-377"><span class="nav-code">O.1(h)</span><span>集团认证裁定的上诉</span></a></li>
 <li><a href="#sec-378" class="nav-l2" data-id="sec-378"><span class="nav-code">O.2</span><span>上诉审查标准</span></a></li>
-</ul></details>
+</ul></div>
       </nav>
-    </aside>
+  </dialog>
 
     <main class="main">
       <div class="main-inner">
@@ -4798,7 +4678,6 @@
         </article>
       </div>
     </main>
-  </div>
 
   <!-- Diagram Tap-to-Zoom Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
@@ -4819,8 +4698,7 @@
   const META = {"items": [{"id": "sec-1", "lvl": 1, "code": "导览", "title": "全书导航：30 秒看懂美国民事诉讼全流程", "ch": "INTRO"}, {"id": "sec-2", "lvl": 1, "code": "A", "title": "联邦事物管辖", "ch": "A"}, {"id": "sec-3", "lvl": 2, "code": "A.1", "title": "事物管辖的三种来源", "ch": "A"}, {"id": "sec-8", "lvl": 2, "code": "A.2", "title": "联邦问题管辖", "ch": "A"}, {"id": "sec-13", "lvl": 2, "code": "A.3", "title": "分散管辖", "ch": "A"}, {"id": "sec-19", "lvl": 2, "code": "A.4", "title": "涉外当事人的分散管辖", "ch": "A"}, {"id": "sec-23", "lvl": 2, "code": "A.5", "title": "大型集团诉讼的分散管辖", "ch": "A"}, {"id": "sec-27", "lvl": 3, "code": "A.5(a)", "title": "CAFA管辖的拒绝与排除", "ch": "A"}, {"id": "sec-32", "lvl": 2, "code": "A.6", "title": "补充管辖", "ch": "A"}, {"id": "sec-36", "lvl": 3, "code": "A.6(a)", "title": "补充管辖的限制与裁量拒绝", "ch": "A"}, {"id": "sec-42", "lvl": 2, "code": "A.7", "title": "家事关系例外", "ch": "A"}, {"id": "sec-45", "lvl": 2, "code": "A.8", "title": "移送", "ch": "A"}, {"id": "sec-50", "lvl": 2, "code": "A.9", "title": "发回州法院", "ch": "A"}, {"id": "sec-55", "lvl": 2, "code": "A.10", "title": "回避审理原则", "ch": "A"}, {"id": "sec-60", "lvl": 1, "code": "B", "title": "对人管辖", "ch": "B"}, {"id": "sec-61", "lvl": 2, "code": "B.1", "title": "对人管辖的要求", "ch": "B"}, {"id": "sec-65", "lvl": 3, "code": "B.1(a)", "title": "对人管辖的传统依据", "ch": "B"}, {"id": "sec-68", "lvl": 3, "code": "B.1(b)", "title": "长臂管辖：最低联系与公平合理", "ch": "B"}, {"id": "sec-73", "lvl": 2, "code": "B.2", "title": "对物管辖与准对物管辖", "ch": "B"}, {"id": "sec-77", "lvl": 1, "code": "C", "title": "送达与通知", "ch": "C"}, {"id": "sec-78", "lvl": 2, "code": "C.1", "title": "传票与起诉状的送达", "ch": "C"}, {"id": "sec-82", "lvl": 3, "code": "C.1(a)", "title": "送达方式", "ch": "C"}, {"id": "sec-86", "lvl": 2, "code": "C.2", "title": "放弃送达", "ch": "C"}, {"id": "sec-89", "lvl": 1, "code": "D", "title": "地区管辖与移转", "ch": "D"}, {"id": "sec-90", "lvl": 2, "code": "D.1", "title": "适当地区与移转", "ch": "D"}, {"id": "sec-94", "lvl": 3, "code": "D.1(a)", "title": "地区移转与法院选择条款", "ch": "D"}, {"id": "sec-99", "lvl": 2, "code": "D.2", "title": "不方便法院", "ch": "D"}, {"id": "sec-102", "lvl": 1, "code": "E", "title": "联邦法院适用的法律", "ch": "E"}, {"id": "sec-103", "lvl": 2, "code": "E.1", "title": "联邦法院中的州法", "ch": "E"}, {"id": "sec-106", "lvl": 3, "code": "E.1(a)", "title": "实体与程序的划分", "ch": "E"}, {"id": "sec-111", "lvl": 2, "code": "E.2", "title": "联邦普通法", "ch": "E"}, {"id": "sec-114", "lvl": 1, "code": "F", "title": "禁令与临时限制令", "ch": "F"}, {"id": "sec-116", "lvl": 2, "code": "F.1", "title": "初步禁令", "ch": "F"}, {"id": "sec-119", "lvl": 2, "code": "F.2", "title": "临时限制令", "ch": "F"}, {"id": "sec-122", "lvl": 3, "code": "F.2(a)", "title": "不经通知的临时限制令", "ch": "F"}, {"id": "sec-125", "lvl": 2, "code": "F.3", "title": "永久禁令", "ch": "F"}, {"id": "sec-128", "lvl": 2, "code": "F.4", "title": "禁令的内容与受拘束的人", "ch": "F"}, {"id": "sec-131", "lvl": 1, "code": "G", "title": "诉状", "ch": "G"}, {"id": "sec-132", "lvl": 2, "code": "G.1", "title": "请求救济的诉状", "ch": "G"}, {"id": "sec-135", "lvl": 2, "code": "G.2", "title": "特别事项的诉答", "ch": "G"}, {"id": "sec-137", "lvl": 2, "code": "G.3", "title": "回应性诉状（答辩）", "ch": "G"}, {"id": "sec-140", "lvl": 2, "code": "G.4", "title": "允许的诉状与答辩期限", "ch": "G"}, {"id": "sec-144", "lvl": 2, "code": "G.5", "title": "诉状的修改", "ch": "G"}, {"id": "sec-148", "lvl": 3, "code": "G.5(a)", "title": "补入积极抗辩", "ch": "G"}, {"id": "sec-150", "lvl": 3, "code": "G.5(b)", "title": "未及时提出而放弃的抗辩", "ch": "G"}, {"id": "sec-155", "lvl": 3, "code": "G.5(c)", "title": "修改的溯及", "ch": "G"}, {"id": "sec-157", "lvl": 2, "code": "G.6", "title": "补充诉状与审理中、审理后的修改", "ch": "G"}, {"id": "sec-161", "lvl": 2, "code": "G.7", "title": "反诉", "ch": "G"}, {"id": "sec-164", "lvl": 3, "code": "G.7(a)", "title": "同一交易或事件的判断因素", "ch": "G"}, {"id": "sec-166", "lvl": 2, "code": "G.8", "title": "交叉请求", "ch": "G"}, {"id": "sec-169", "lvl": 1, "code": "H", "title": "向法院所作的证明与制裁", "ch": "H"}, {"id": "sec-170", "lvl": 2, "code": "H.1", "title": "向法院所作的证明", "ch": "H"}, {"id": "sec-174", "lvl": 2, "code": "H.2", "title": "制裁的种类与承担者", "ch": "H"}, {"id": "sec-177", "lvl": 2, "code": "H.3", "title": "制裁动议程序与安全港", "ch": "H"}, {"id": "sec-180", "lvl": 1, "code": "I", "title": "当事人与请求的合并", "ch": "I"}, {"id": "sec-181", "lvl": 2, "code": "I.1", "title": "当事人的任意合并", "ch": "I"}, {"id": "sec-185", "lvl": 2, "code": "I.2", "title": "请求合并、分离与分别审理", "ch": "I"}, {"id": "sec-189", "lvl": 2, "code": "I.3", "title": "当事人的强制合并", "ch": "I"}, {"id": "sec-191", "lvl": 3, "code": "I.3(a)", "title": "必要当事人", "ch": "I"}, {"id": "sec-194", "lvl": 3, "code": "I.3(b)", "title": "合并是否可行", "ch": "I"}, {"id": "sec-198", "lvl": 2, "code": "I.4", "title": "参加诉讼", "ch": "I"}, {"id": "sec-201", "lvl": 2, "code": "I.5", "title": "第三方诉讼", "ch": "I"}, {"id": "sec-204", "lvl": 2, "code": "I.6", "title": "互争权利诉讼", "ch": "I"}, {"id": "sec-207", "lvl": 2, "code": "I.7", "title": "集团诉讼", "ch": "I"}, {"id": "sec-209", "lvl": 3, "code": "I.7(a)", "title": "集团诉讼的三种类型", "ch": "I"}, {"id": "sec-211", "lvl": 2, "code": "I.8", "title": "集团诉讼的通知、退出、拘束力与和解", "ch": "I"}, {"id": "sec-216", "lvl": 1, "code": "J", "title": "发现程序", "ch": "J"}, {"id": "sec-217", "lvl": 2, "code": "J.1", "title": "可发现的信息", "ch": "J"}, {"id": "sec-222", "lvl": 2, "code": "J.2", "title": "发现的时间顺序、发现计划会议与当事人约定", "ch": "J"}, {"id": "sec-227", "lvl": 2, "code": "J.3", "title": "证言录取", "ch": "J"}, {"id": "sec-232", "lvl": 3, "code": "J.3(a)", "title": "录取中的异议", "ch": "J"}, {"id": "sec-237", "lvl": 2, "code": "J.4", "title": "其他发现手段", "ch": "J"}, {"id": "sec-241", "lvl": 2, "code": "J.5", "title": "传唤令与组织证言", "ch": "J"}, {"id": "sec-247", "lvl": 2, "code": "J.6", "title": "电子存储信息", "ch": "J"}, {"id": "sec-251", "lvl": 3, "code": "J.6(a)", "title": "未保存ESI的制裁", "ch": "J"}, {"id": "sec-255", "lvl": 2, "code": "J.7", "title": "发现文件的签署证明", "ch": "J"}, {"id": "sec-259", "lvl": 3, "code": "J.7(a)", "title": "违反签署证明义务的制裁", "ch": "J"}, {"id": "sec-262", "lvl": 2, "code": "J.8", "title": "保护令、强制发现与发现制裁", "ch": "J"}, {"id": "sec-269", "lvl": 2, "code": "J.9", "title": "初始披露", "ch": "J"}, {"id": "sec-274", "lvl": 2, "code": "J.10", "title": "专家披露、审前披露与补充义务", "ch": "J"}, {"id": "sec-279", "lvl": 2, "code": "J.11", "title": "律师工作成果", "ch": "J"}, {"id": "sec-284", "lvl": 3, "code": "J.11(a)", "title": "特权日志", "ch": "J"}, {"id": "sec-288", "lvl": 2, "code": "J.12", "title": "专家的发现", "ch": "J"}, {"id": "sec-292", "lvl": 1, "code": "K", "title": "审前会议与审前令", "ch": "K"}, {"id": "sec-293", "lvl": 2, "code": "K.1", "title": "审前会议", "ch": "K"}, {"id": "sec-297", "lvl": 3, "code": "K.1(a)", "title": "日程令", "ch": "K"}, {"id": "sec-301", "lvl": 3, "code": "K.1(b)", "title": "审前会议制裁与审前令的修改", "ch": "K"}, {"id": "sec-306", "lvl": 2, "code": "K.2", "title": "陪审权与陪审请求", "ch": "K"}, {"id": "sec-312", "lvl": 2, "code": "K.3", "title": "陪审员选任与陪审团指示", "ch": "K"}, {"id": "sec-316", "lvl": 1, "code": "L", "title": "动议", "ch": "L"}, {"id": "sec-317", "lvl": 2, "code": "L.1", "title": "驳回动议与诉答判决", "ch": "L"}, {"id": "sec-319", "lvl": 3, "code": "L.1(a)", "title": "驳回动议的理由与抗辩放弃", "ch": "L"}, {"id": "sec-321", "lvl": 3, "code": "L.1(b)", "title": "诉答判决动议", "ch": "L"}, {"id": "sec-323", "lvl": 2, "code": "L.2", "title": "更明确陈述动议与删除动议", "ch": "L"}, {"id": "sec-327", "lvl": 2, "code": "L.3", "title": "简易判决动议", "ch": "L"}, {"id": "sec-330", "lvl": 2, "code": "L.4", "title": "法律上判决动议", "ch": "L"}, {"id": "sec-333", "lvl": 3, "code": "L.4(a)", "title": "续提法律上判决动议", "ch": "L"}, {"id": "sec-335", "lvl": 2, "code": "L.5", "title": "新审动议", "ch": "L"}, {"id": "sec-337", "lvl": 3, "code": "L.5(a)", "title": "新审的理由", "ch": "L"}, {"id": "sec-340", "lvl": 2, "code": "L.6", "title": "变更判决与判决后救济", "ch": "L"}, {"id": "sec-343", "lvl": 1, "code": "M", "title": "裁决与判决", "ch": "M"}, {"id": "sec-344", "lvl": 2, "code": "M.1", "title": "缺席判决的效力", "ch": "M"}, {"id": "sec-346", "lvl": 2, "code": "M.2", "title": "违约登记与缺席判决程序", "ch": "M"}, {"id": "sec-348", "lvl": 2, "code": "M.3", "title": "自愿撤诉与非自愿驳回", "ch": "M"}, {"id": "sec-352", "lvl": 2, "code": "M.4", "title": "陪审团人数、裁决形式与法官审理的认定", "ch": "M"}, {"id": "sec-356", "lvl": 1, "code": "N", "title": "请求排除与争点排除", "ch": "N"}, {"id": "sec-357", "lvl": 2, "code": "N.1", "title": "请求排除（既判力）", "ch": "N"}, {"id": "sec-361", "lvl": 2, "code": "N.2", "title": "争点排除（间接禁反言）", "ch": "N"}, {"id": "sec-365", "lvl": 1, "code": "O", "title": "上诉", "ch": "O"}, {"id": "sec-366", "lvl": 2, "code": "O.1", "title": "终局判决规则及其例外", "ch": "O"}, {"id": "sec-368", "lvl": 3, "code": "O.1(a)", "title": "上诉期限与例外一览", "ch": "O"}, {"id": "sec-371", "lvl": 3, "code": "O.1(b)", "title": "部分终局判决", "ch": "O"}, {"id": "sec-372", "lvl": 3, "code": "O.1(c)", "title": "法定中间上诉", "ch": "O"}, {"id": "sec-373", "lvl": 3, "code": "O.1(d)", "title": "认证上诉", "ch": "O"}, {"id": "sec-374", "lvl": 3, "code": "O.1(e)", "title": "附带裁定原则", "ch": "O"}, {"id": "sec-375", "lvl": 3, "code": "O.1(f)", "title": "执行令与禁止令", "ch": "O"}, {"id": "sec-376", "lvl": 3, "code": "O.1(g)", "title": "牵连上诉管辖", "ch": "O"}, {"id": "sec-377", "lvl": 3, "code": "O.1(h)", "title": "集团认证裁定的上诉", "ch": "O"}, {"id": "sec-378", "lvl": 2, "code": "O.2", "title": "上诉审查标准", "ch": "O"}], "chapters": {"INTRO": "全书导航：30 秒看懂美国民事诉讼全流程", "A": "联邦事物管辖", "B": "对人管辖", "C": "送达与通知", "D": "地区管辖与移转", "E": "联邦法院适用的法律", "F": "禁令与临时限制令", "G": "诉状", "H": "向法院所作的证明与制裁", "I": "当事人与请求的合并", "J": "发现程序", "K": "审前会议与审前令", "L": "动议", "M": "裁决与判决", "N": "请求排除与争点排除", "O": "上诉"}};
   const root = document.documentElement;
   const sidebar = document.getElementById("sidebar");
-  const backdrop = document.getElementById("backdrop");
-  const menuBtn = document.getElementById("menuBtn");
+  const readingHeader = document.querySelector(".sticky-head");
   const closeSidebarBtn = document.getElementById("closeSidebarBtn");
   const crumbTocBtn = document.getElementById("crumbTocBtn");
   const themeBtn = document.getElementById("themeBtn");
@@ -4862,13 +4740,15 @@
   };
   document.getElementById("lbClose").addEventListener("click", closeLightbox);
   lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLightbox(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+  });
 
   // 2. Three reading themes: light -> sepia -> dark
   const THEMES = [
-    { id: "light", label: "☀️ 浅色", color: "#ffffff" },
-    { id: "sepia", label: "📖 护眼", color: "#fbf8f1" },
-    { id: "dark",  label: "🌙 夜间", color: "#131c2e" },
+    { id: "light", label: "☀️ 浅色", color: "#f6f8fb" },
+    { id: "sepia", label: "📖 护眼", color: "#f4efe4" },
+    { id: "dark",  label: "🌙 夜间", color: "#0b1220" },
   ];
   let themeIdx = Math.max(0, THEMES.findIndex((t) => t.id === localStorage.getItem("civpro_v2_theme")));
   const applyTheme = () => {
@@ -4884,51 +4764,31 @@
     applyTheme();
   });
 
-  // 3. Font size controls
-  let fontSize = Number(localStorage.getItem("civpro_v2_font") || (window.innerWidth <= 767 ? 15.5 : 16));
-  const applyFont = () => {
-    root.style.setProperty("--base-font", fontSize + "px");
-    localStorage.setItem("civpro_v2_font", String(fontSize));
+  // Keep previous font choices except for the former default sizes.
+  const fontKey = "civpro_v3_font";
+  const oldFont = Number(localStorage.getItem("civpro_v2_font"));
+  const savedFont = Number(localStorage.getItem(fontKey)) || ([15.5, 16].includes(oldFont) ? 0 : oldFont);
+  if (savedFont >= 13 && savedFont <= 22) root.style.setProperty("--base-font", savedFont + "px");
+  const changeFont = (step) => {
+    const currentSize = parseFloat(getComputedStyle(root).fontSize);
+    const size = Math.min(22, Math.max(13, currentSize + step));
+    root.style.setProperty("--base-font", size + "px");
+    localStorage.setItem(fontKey, String(size));
   };
-  applyFont();
-  document.getElementById("fontDown").addEventListener("click", () => {
-    fontSize = Math.max(13, fontSize - 1);
-    applyFont();
-  });
-  document.getElementById("fontUp").addEventListener("click", () => {
-    fontSize = Math.min(22, fontSize + 1);
-    applyFont();
-  });
-  const mobileSizes = [14.5, 16, 18];
-  document.getElementById("mobileFontBtn").addEventListener("click", () => {
-    const next = mobileSizes.find((s) => s > fontSize) || mobileSizes[0];
-    fontSize = next;
-    applyFont();
-  });
+  document.getElementById("fontDown").addEventListener("click", () => changeFont(-1));
+  document.getElementById("fontUp").addEventListener("click", () => changeFont(1));
 
-  // 4. Drawer open/close
-  const openDrawer = () => {
-    sidebar.classList.add("open");
-    backdrop.classList.add("open");
-  };
-  const closeDrawer = () => {
-    sidebar.classList.remove("open");
-    backdrop.classList.remove("open");
-  };
-  menuBtn.addEventListener("click", openDrawer);
   crumbTocBtn.addEventListener("click", () => {
-    if (window.innerWidth <= 1099) openDrawer();
-    else sidebar.scrollIntoView({ behavior: "smooth" });
+    sidebar.showModal();
+    crumbTocBtn.setAttribute("aria-expanded", "true");
   });
-  closeSidebarBtn.addEventListener("click", closeDrawer);
-  backdrop.addEventListener("click", closeDrawer);
-  sidebar.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeDrawer));
-
-  document.getElementById("expandAll").addEventListener("click", () => {
-    sidebar.querySelectorAll("details.nav-group").forEach((d) => (d.open = true));
-  });
-  document.getElementById("collapseAll").addEventListener("click", () => {
-    sidebar.querySelectorAll("details.nav-group").forEach((d) => (d.open = false));
+  sidebar.addEventListener("close", () => crumbTocBtn.setAttribute("aria-expanded", "false"));
+  closeSidebarBtn.addEventListener("click", () => sidebar.close());
+  sidebar.addEventListener("click", (e) => {
+    if (e.target.closest("a[href^='#']") ||
+        (e.target === sidebar && e.clientX >= sidebar.getBoundingClientRect().right)) {
+      sidebar.close();
+    }
   });
 
   // 5. Live Scroll Spy + Dynamic Breadcrumb + Reading Progress + Resume Memory
@@ -4952,7 +4812,7 @@
     progressBar.style.width = Math.min(100, (scrollTop / maxScroll) * 100).toFixed(1) + "%";
     topFab.classList.toggle("hidden", scrollTop < 420);
 
-    const probeY = scrollTop + 120;
+    const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
     let cur = targets[0];
     for (const t of targets) {
       if (t.el.offsetTop <= probeY) cur = t;
@@ -4974,13 +4834,12 @@
     }
 
     // Update sidebar active state
-    sidebar.querySelectorAll("a.nav-active").forEach((a) => a.classList.remove("nav-active"));
+    const previousLink = sidebar.querySelector("a.nav-active");
+    previousLink?.classList.remove("nav-active");
+    previousLink?.removeAttribute("aria-current");
     const link = navMap.get(activeId);
-    if (link) {
-      link.classList.add("nav-active");
-      const details = link.closest("details.nav-group");
-      if (details) details.open = true;
-    }
+    link?.classList.add("nav-active");
+    link?.setAttribute("aria-current", "location");
 
     // Persist reading position
     clearTimeout(saveTimer);
@@ -4993,6 +4852,7 @@
   };
 
   window.addEventListener("scroll", updateScrollState, { passive: true });
+  window.addEventListener("resize", updateScrollState);
   updateScrollState();
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
@@ -5061,6 +4921,9 @@
   };
 
   searchInput.addEventListener("input", runSearch);
+  searchInput.addEventListener("focus", () => {
+    if (searchInput.value) runSearch();
+  });
   searchClear.addEventListener("click", () => {
     searchInput.value = "";
     runSearch();
