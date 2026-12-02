@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>CA Bar 笔记</title>
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1c416b"/>
+      <stop offset="1" stop-color="#102543"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#cover)" d="M0 0h512v512H0z"/>
+  <path fill="#d8e4f1" d="M107 173c48-18 98-16 139 7v172c-42-21-94-24-139-8z"/>
+  <path fill="#f6f8fc" d="M266 180c41-23 91-25 139-7v171c-45-16-97-13-139 8z"/>
+  <path fill="none" stroke="#7692b1" stroke-linecap="round" stroke-width="13" d="M138 221c28-5 53-4 77 6m-77 35c28-5 53-4 77 6m82-2c24-10 49-11 77-6"/>
+  <path fill="#fcc654" d="M319 154c17-2 34-2 51 0v88l-26-19-25 19z"/>
+</svg>
