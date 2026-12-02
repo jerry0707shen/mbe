@@ -1293,6 +1293,17 @@
   article :is(td, th) .reading-lines > li + li { margin-block-start: 0.5em; }
   article .ex-list > li .reading-part:first-child { margin-block-start: 0; }
 
+
+  .heading-en {
+    display: block;
+    margin-block-start: 0.2em;
+    font-size: 0.91em;
+    font-weight: 650;
+    line-height: 1.24;
+    overflow-wrap: anywhere;
+  }
+  .ch-meta, .sec-text, .sub-text { min-inline-size: 0; }
+  :is(.sec-h2, .sub-h3) { align-items: flex-start; }
 </style>
 </head>
 <body>
@@ -1468,7 +1479,8 @@
 
         <section class="hero">
           <div class="hero-tag">CALIFORNIA BAR EXAM · EVIDENCE</div>
-          <h1>证据法通俗精讲笔记（图解版）</h1>
+          <h1>证据法通俗精讲笔记（图解版）
+<span class="heading-en" lang="en">CA Bar Study Notes: Evidence</span></h1>
           <p>完整覆盖 导论 + A–H 全 9 章 MBE 选择题 + CA Essay 申论考点、最新规则更新与加州区别。大白话拆解、生活化 ✓/✕ 案例、英文法律术语首现附中文。</p>
           <div class="hero-stats">
             <span class="hero-chip">导论 + A–H 全 9 章</span>
@@ -1481,7 +1493,8 @@
 
 
         <article id="articleBody">
-<section class="intro-opener" id="sec-1">  <div class="intro-kicker">STUDY ROADMAP · 全流程总览</div>  <h1 class="intro-heading">全书导航：30 秒看懂证据法全流程</h1></section>
+<section class="intro-opener" id="sec-1">  <div class="intro-kicker">STUDY ROADMAP · 全流程总览</div>  <h1 class="intro-heading">全书导航：30 秒看懂证据法全流程
+<span class="heading-en" lang="en">Study Roadmap: Evidence Law at a Glance</span></h1></section>
 <p class="reading-part"><strong>Evidence（证据法）</strong> 回答一个法庭上最直接的问题：<strong>“这份证据法官让不让陪审团看到？”</strong> 全书按检验证据能否进法庭的 <strong>5 道安检门</strong> 编排（含联邦 FRE 与加州 CEC 核心差异）：</p>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -1621,7 +1634,8 @@
 </tr>
 </tbody></table></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>阅读提示</strong>：证据法是 MBE 与加州申论的超高频大户，尤其 <strong>D 章品格、E 章弹劾、G 章传闻</strong> 与 <strong>加州 Proposition 8（刑事真相条款）</strong> 务必结合流程图对比记忆。</p></div></div>
-<section class="chapter-opener" id="sec-2" data-chapter="PRE_定义">  <div class="ch-top">    <div class="ch-letter">序</div>    <div class="ch-meta">      <div class="ch-kicker">FOUNDATION · 基础导论</div>      <h1 class="ch-heading">定义</h1>    </div>  </div>  </section>
+<section class="chapter-opener" id="sec-2" data-chapter="PRE_定义">  <div class="ch-top">    <div class="ch-letter">序</div>    <div class="ch-meta">      <div class="ch-kicker">FOUNDATION · 基础导论</div>      <h1 class="ch-heading">定义
+<span class="heading-en" lang="en">Definitions</span></h1>    </div>  </div>  </section>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证据法不是帮你判断“谁说的是真话”，而是先决定“哪些材料有资格端上法庭给陪审团看”，以及“端上去之后只能用来证明什么”。</span></div>
 <div class="block-label" data-chapter="PRE_定义">1. 适用规则体系：联邦与加州的分工</div>
 <ul><li><strong>Federal Rules of Evidence（联邦证据规则，简称 FRE）</strong>：MBE 选择题<strong>统一按现行有效的联邦证据规则</strong>作答。复习和答题时要按规则名称和实质构成来记，不要死背条号。</li><li><strong>California Evidence Code（加州证据法典）</strong>：其特别规定<strong>不适用于选择题</strong>，只在加州 Essay 作文题中与联邦规则对比作答。</li></ul>
@@ -1652,10 +1666,12 @@
 <ul><li>证据的<span class="key-emphasis">可采纳</span>往往是<strong>按用途切割的</strong>：同一份证据，为甲用途提出<span class="key-emphasis">可以采纳</span>，为乙用途提出则<span class="key-emphasis">必须排除</span>。</li><li><strong>limiting instruction（限制性指示）</strong>：当一份证据仅对特定用途可采时，受不利影响的一方可以请求法官向陪审团发出限制性指示，告诫陪审团只能为允许的用途考虑该证据。<strong>只要受不利方提出请求，法官就必须给</strong>。</li><li><strong>做题第一问</strong>：面对任何证据题，先问“<strong>提出方想用这份证据证明什么？</strong>”——用途一变，结论可能完全翻转。</li></ul>
 <div class="rule-examples"><ul class="ex-list"><li id="example-2-1"><span class="example-heading"><strong>例 1（车祸后换刹车维修单——过失用途）</strong>：</span>原告诉称被告刹车失修导致追尾，拿出被告车祸第二天更换刹车的维修单，想证明被告车祸前疏于保养有过失。<ul><li><span class="badge-no">✕</span> <strong>不可采纳</strong>：用于证明过失触发 B 章的事后补救措施排除规则。</li></ul></li><li id="example-2-2"><span class="example-heading"><strong>例 2（同一张维修单——所有权用途）</strong>：</span>同上案，被告在庭上矢口否认那辆肇事车是自己的，原告拿出同一张由被告签字付费的刹车维修单，证明被告就是车主。<ul><li><span class="badge-ok">✓</span> <strong>可以采纳</strong>：用于证明陷入争议的所有权，属于允许用途；只要被告请求，法官<strong>必须</strong>向陪审团发出限制性指示，说明不能据此推断被告车祸前有过失。</li></ul></li><li id="example-2-3"><span class="example-heading"><strong>例 3（模糊的目击证言——可采性 vs 分量）</strong>：</span>目击证人称自己当晚没戴眼镜，在十米外看到撞人的是“一辆深色 SUV”。被告以“证人视力差、根本证明不了是我撞的”为由要求排除。<ul><li><span class="badge-ok">✓</span> <strong>可以采纳</strong>：证人视力差影响的是证言的可信度与分量，交由陪审团评判，不影响其进入法庭的资格。</li></ul></li></ul></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：选择题问“法院应否采纳”时，凡是选项说“<span class="key-emphasis">不可采纳</span>，因为这份证据单独无法说服陪审团 / 不足以证明被告有罪”，几乎都是把可采性和证明力混为一谈的干扰项。</p></div></div>
-<section class="chapter-opener" id="sec-7" data-chapter="A">  <div class="ch-top">    <div class="ch-letter">A</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER A · 共 2 节</div>      <h1 class="ch-heading">A 证明价值</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-8"><b>A.1</b> 相关性与不公平偏见排除</a><a class="ch-chip" href="#sec-19"><b>A.2</b> 示范性证据与实验</a></div></section>
+<section class="chapter-opener" id="sec-7" data-chapter="A">  <div class="ch-top">    <div class="ch-letter">A</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER A · 共 2 节</div>      <h1 class="ch-heading">A 证明价值
+<span class="heading-en" lang="en">Probative Value</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-8"><b>A.1</b> 相关性与不公平偏见排除</a><a class="ch-chip" href="#sec-19"><b>A.2</b> 示范性证据与实验</a></div></section>
 <p class="reading-part">证据分析的第一道关卡是相关性：相关的证据原则上<span class="key-emphasis">可以采纳</span>，但即便相关，法院仍可因其带来的不公平偏见等危险实质性地超过证明价值而将其排除。</p>
 <p class="reading-part">本章包含两节：第一节讲相关性与不公平偏见排除（利弊权衡），第二节讲示范性证据与实验（含 2024 年新增的示意材料规则）。</p>
-<h2 class="sec-h2" id="sec-8" data-chapter="A"><span class="sec-pill">A.1</span><span class="sec-text">相关性与不公平偏见排除</span></h2>
+<h2 class="sec-h2" id="sec-8" data-chapter="A"><span class="sec-pill">A.1</span><span class="sec-text">相关性与不公平偏见排除
+<span class="heading-en" lang="en">Relevance and Exclusion for Unfair Prejudice</span></span></h2>
 <p class="reading-part">相关性与不公平偏见排除是所有证据分析的共同起点：前者决定证据能不能跨进第一道门，后者决定跨进门之后会不会因为弊大于利被法官请出去。</p>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -1788,7 +1804,8 @@
 <text x="360" y="296" text-anchor="middle" fill="#0f294a" font-size="8.9" font-weight="700">配套补充：示范性实验须「实质相似条件」｜2024 新增示意材料（Illustrative Aid）非证据，除同意/正当理由不入评议室</text>
   </svg>
 </figure>
-<h3 class="sub-h3" id="sec-9" data-chapter="A"><span class="sub-pill">A.1(a)</span><span class="sub-text">相关性</span></h3>
+<h3 class="sub-h3" id="sec-9" data-chapter="A"><span class="sub-pill">A.1(a)</span><span class="sub-text">相关性
+<span class="heading-en" lang="en">Relevance</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">只要这份证据能让某个对判案有关系的事实稍微“更像真的”或“更不像真的”，哪怕只推进了百分之一，它就是相关的。</span></div>
 <div class="block-label" data-chapter="A">1. 相关性的双要件</div>
 <p class="reading-part"><strong>relevance（相关性）</strong> <span class="key-emphasis">必须同时满足</span>两个条件：</p>
@@ -1817,7 +1834,8 @@
 <p class="reading-part">2. <strong>Proposition 8（第八号提案）与 Truth-in-Evidence（证据求真条款）</strong>：加州宪法规定，在<strong>刑事案件</strong>中，相关证据不得被排除。</p>
 <p class="reading-part">该条款保留了若干重要例外：<strong>特权</strong>、<strong><span class="key-emphasis">传闻规则</span></strong>、<strong>加州版利弊权衡规则</strong>、<strong>有关被害人品格和性侵被害人性经历的规则</strong>，以及加州立法机关以<strong><span class="key-emphasis">三分之二多数</span></strong>通过的排除规则。</p>
 <p class="reading-part">加州作文题分析<strong>刑事案件</strong>证据时，通常先点出第八号提案，再分析是否落入上述例外。切记：<strong>第八号提案不适用于民事案件</strong>。</p></div></div>
-<h3 class="sub-h3" id="sec-13" data-chapter="A"><span class="sub-pill">A.1(b)</span><span class="sub-text">不公平偏见排除</span></h3>
+<h3 class="sub-h3" id="sec-13" data-chapter="A"><span class="sub-pill">A.1(b)</span><span class="sub-text">不公平偏见排除
+<span class="heading-en" lang="en">Exclusion for Unfair Prejudice</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">就算证据相关，但如果它带来的“副作用”（比如纯靠血腥煽动情绪、把陪审团绕晕或纯属车轱辘话浪费时间）远远压过了它的“有用程度”，法官可以拍板把它拦在门外。</span></div>
 <div class="block-label" data-chapter="A">1. 核心规则与六种危险</div>
 <p class="reading-part">法院 <strong>may exclude（可以排除）</strong> 相关证据，前提是该证据的 <strong>probative value（证明价值）</strong> 被下列六种危险中的任何一种或几种 <strong>substantially outweighed（实质性地超过）</strong>：</p>
@@ -1853,7 +1871,8 @@
 <div class="rule-examples"><ul class="ex-list"><li id="example-13-1"><span class="example-heading"><strong>例 1（尸检照片——死因无争议）</strong>：</span>谋杀案中，被告承认死者死于枪击，唯一争点是“开枪的是不是被告”。检方要求向陪审团展示 <strong>30 张</strong>血腥的特写彩色尸检照片。<ul><li><span class="badge-no">✕</span> <strong>法院可裁量排除大部分</strong>：死因无争议，海量血腥照证明价值很低，煽动愤怒与累积重复的风险极高；法官<strong>可以</strong>只准使用一两张说明伤口位置，其余排除（注意是裁量，非强制）。</li></ul></li><li id="example-13-2"><span class="example-heading"><strong>例 2（同一批尸检照片——死因有争议）</strong>：</span>同上案，被告抗辩称死者是酒后自己从楼梯摔倒磕死的。检方提出展示多角度近距伤口照片，由法医说明伤口形态只可能是钝器反复击打所致。<ul><li><span class="badge-ok">✓</span> <strong>倾向采纳</strong>：死因和伤口特征成了核心争点，照片的证明价值大幅飙升，不再被不公平偏见实质性地超过。</li></ul></li></ul></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州证据法典有几乎完全对应的规则（证明价值被不当耗费时间，或不当偏见、混淆争点、误导陪审团的重大危险实质性地超过时，法院可以排除）。</p>
 <p class="reading-part">加州作文题里几乎<strong>每一份</strong>证据分析完最后都要过一遍这条，写作文时可以把联邦规则与加州规则合并论述。</p></div></div>
-<h2 class="sec-h2" id="sec-19" data-chapter="A"><span class="sec-pill">A.2</span><span class="sec-text">示范性证据与实验</span></h2>
+<h2 class="sec-h2" id="sec-19" data-chapter="A"><span class="sec-pill">A.2</span><span class="sec-text">示范性证据与实验
+<span class="heading-en" lang="en">Demonstrative Evidence and Experiments</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">照片、录像、模型、还原实验都是帮陪审团“眼见为实”的工具，但实验必须跟事发当时“差不多一个条件”，不然就像拿晴天平路刹车的录像来证明雨天陡坡没问题，只会误导人。</span></div>
 <div class="block-label" data-chapter="A">1. 示范性证据的准入门槛</div>
 <p class="reading-part"><strong>demonstrative evidence（示范性证据）</strong> 包括照片、录像、模型、图表、模拟实验等，用于帮助事实认定者理解争议事实。</p>
@@ -1887,13 +1906,15 @@
 </tr>
 <tr class="rule-example-row"><td colspan="3"><div class="rule-examples"><ul class="ex-list"><li id="example-19-3"><span class="example-heading"><strong>例 3（结案陈词的时间轴动画）</strong>：</span>复杂的商业欺诈案中，原告律师在结案陈词时播放了一段 3 分钟动画，把庭审中已经采纳的十几笔转账记录按时间顺序可视化。被告反对称“它不是证据，不能放”。<ul><li><span class="badge-ok">✓</span> <strong>法院可准许展示，但不带入评议室</strong>：属于 2024 年新规下的示意材料，只要助于理解且未被偏见/误导等危险实质性超过即可使用，并可行时记入案卷；但除非双方同意或法院另有正当理由，不得交给陪审团带进评议室。</li></ul></li></ul></div></td></tr></tbody></table></div>
 <div class="rule-examples"><ul class="ex-list"><li id="example-19-1"><span class="example-heading"><strong>例 1（条件不相似的刹车录像）</strong>：</span>原告诉称某车型刹车设计缺陷导致车辆在湿滑下坡路段失控撞墙。被告车企播放一段录像：同款新车在干燥平坦的跑道上以同样时速急刹，稳稳停住。<ul><li><span class="badge-no">✕</span> <strong>应当排除</strong>：路面湿滑与下坡坡度恰恰是本案核心争点，实验条件与争议事件缺乏实质相似性，极易误导陪审团。</li></ul></li><li id="example-19-2"><span class="example-heading"><strong>例 2（条件实质相似、仅有微小差异的实验）</strong>：</span>同上案，被告车企改在湿滑坡道上，使用同型号、同载重的车辆以同车速测试并录像，只是测试当天的气温比事发当天高了 3 度。<ul><li><span class="badge-ok">✓</span> <strong>通常可以采纳</strong>：核心条件已实质相似；气温相差 3 度属于细微差异，由原告律师在交叉询问中指出，仅影响分量。</li></ul></li></ul></div>
-<section class="chapter-opener" id="sec-25" data-chapter="B">  <div class="ch-top">    <div class="ch-letter">B</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER B · 共 5 节</div>      <h1 class="ch-heading">B 政策性排除</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-26"><b>B.1</b> 事后补救措施</a><a class="ch-chip" href="#sec-31"><b>B.2</b> 和解要约与和解谈判</a><a class="ch-chip" href="#sec-36"><b>B.3</b> 答辩与认罪协商</a><a class="ch-chip" href="#sec-41"><b>B.4</b> 支付或表示支付医疗费</a><a class="ch-chip" href="#sec-45"><b>B.5</b> 责任保险</a></div></section>
+<section class="chapter-opener" id="sec-25" data-chapter="B">  <div class="ch-top">    <div class="ch-letter">B</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER B · 共 5 节</div>      <h1 class="ch-heading">B 政策性排除
+<span class="heading-en" lang="en">Policy-Based Exclusions</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-26"><b>B.1</b> 事后补救措施</a><a class="ch-chip" href="#sec-31"><b>B.2</b> 和解要约与和解谈判</a><a class="ch-chip" href="#sec-36"><b>B.3</b> 答辩与认罪协商</a><a class="ch-chip" href="#sec-41"><b>B.4</b> 支付或表示支付医疗费</a><a class="ch-chip" href="#sec-45"><b>B.5</b> 责任保险</a></div></section>
 <p class="reading-part">本章五条规则拥有完全相同的底层逻辑：这些证据往往<strong>高度相关</strong>，但法律出于<strong>社会政策</strong>（鼓励修缮隐患、鼓励和解、鼓励<span class="key-emphasis">认罪协商</span>、鼓励救助伤者、鼓励投保），刻意切断其用来证明“过错/责任”的通道。<strong>每一条都只禁止特定用途</strong>，为其他用途提出仍可能采纳（同时仍受利弊权衡约束）。做题固定两问：</p>
 <ol class="reading-lines" role="list">
 <li><span class="reading-index" aria-hidden="true">①</span> <div>提出方想证明什么？</div></li>
 <li><span class="reading-index" aria-hidden="true">②</span> <div>该用途是不是被禁止的那一种？</div></li>
 </ol>
-<h2 class="sec-h2" id="sec-26" data-chapter="B"><span class="sec-pill">B.1</span><span class="sec-text"><span class="key-emphasis">事后补救措施</span></span></h2>
+<h2 class="sec-h2" id="sec-26" data-chapter="B"><span class="sec-pill">B.1</span><span class="sec-text"><span class="key-emphasis">事后补救措施</span>
+<span class="heading-en" lang="en">Subsequent Remedial Measures</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">出了事之后赶紧把坑填上、把护栏装上，是法律想鼓励的好事；如果一修就被当成“认罪书”，那谁还敢修？所以不能拿“事后补救”来证明你当初有过错。</span></div>
 <div class="block-label block-label-exception" data-chapter="B">1. 规则范围与禁止用途</div>
 <p class="reading-part"><strong>subsequent remedial measures（<span class="key-emphasis">事后补救措施</span>）</strong>：指伤害或损害发生<strong>之后</strong>采取的、若事先采取本可使伤害不太可能发生的措施（如修缮楼梯、加装护栏、召回产品、增加警示、修改操作规程、甚至解雇肇事员工）。</p>
@@ -1907,7 +1928,8 @@
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州的<span class="key-emphasis">事后补救措施</span>规则<strong>只排除</strong>用其证明过失或可归责行为，加州法院认定该规则<strong>不适用于严格产品责任案件</strong>。</p>
 <p class="reading-part">因此，在加州<strong>严格产品责任</strong>诉讼中，原告<strong>可以</strong>用制造商事后修改设计的证据来证明原产品有缺陷！</p>
 <p class="reading-part">加州作文题只要遇到产品责任，<strong>必须把联邦（排除）和加州（可采）的结论分开写</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-31" data-chapter="B"><span class="sec-pill">B.2</span><span class="sec-text"><span class="key-emphasis">和解要约</span>与和解谈判</span></h2>
+<h2 class="sec-h2" id="sec-31" data-chapter="B"><span class="sec-pill">B.2</span><span class="sec-text"><span class="key-emphasis">和解要约</span>与和解谈判
+<span class="heading-en" lang="en">Settlement Offers and Negotiations</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法律鼓励大家坐下来把官司谈妥，所以在有争议的赔偿谈判桌上，你开的价、你顺口承认的事实，事后都不能拿来打你的脸——甚至连用来证明你“前后说话矛盾”弹劾你都不行。</span></div>
 <div class="block-label block-label-exception" data-chapter="B">1. 保护对象与禁止用途</div>
 <p class="reading-part">本条保护两类材料：<strong>compromise offer（<span class="key-emphasis">和解要约</span>，含提出或接受）</strong>，以及在 <strong>compromise negotiations（和解谈判）</strong> 中作出的陈述或行为（包括谈判中顺带说出的事实承认！）。</p>
@@ -1920,7 +1942,8 @@
 <ul><li>双方必须对<strong>责任是否成立</strong>或<strong>赔偿金额多少</strong>存在真实分歧。若债务人完全承认欠款全额，只是央求宽限几个月或分期付款，不存在争议，不受保护。</li><li><strong>时间线关键点</strong>：在请求提出或以请求相威胁<strong>之前</strong>作出的陈述，不受本条保护，<span class="key-emphasis">可以采纳</span>（如作为对方当事人陈述，见 G 章）。</li></ul>
 <div class="block-label" data-chapter="B">3. 允许的其他用途与两项关键细节</div>
 <ul><li><strong>允许的其他用途</strong>：<ol><li>证明证人的 <strong>bias or prejudice（偏见或成见）</strong>（例如和解协议中一方向证人付钱换取有利证言）；</li><li>反驳对方关于不当拖延的主张；</li><li>证明 <strong>obstruction（妨碍刑事调查或起诉）</strong>。</li></ol></li><li><strong>刑事案件中的公共机构谈判例外</strong>：在<strong>刑事案件</strong>中，当事人和公共机构在其监管、调查或执法职权范围内就某项请求谈判时作出的陈述，<strong><span class="key-emphasis">可以采纳</span></strong>（例如公司在民事监管程序中与政府机构谈判时说的话，后续在刑事起诉中可用于对付该公司）。</li><li><strong>补充规则——既存文件不因出示而获得保护</strong>：本条只保护<span class="key-emphasis">和解要约</span>及谈判中的陈述/行为。一份在谈判前为其他目的早已制作好的<strong>既存文件</strong>（如施工期间照常制作的质量检验报告），不会因为一方在谈判桌上拿出来或引用了它就“洗白”受保护（其可采性另按传闻、鉴真等判断）；相反，<strong>专门为和解谈判准备的材料</strong>（如为谈判编写的损失估算报告）属于谈判中的陈述，受本条保护。<div class="rule-examples"><ul class="ex-list"><li id="example-31-4"><span class="example-heading"><strong>例 4（谈判桌上拿出的既存质检报告）</strong>：</span>工程纠纷和解会上，承包商把施工期间按例行流程做的一份不合格质检报告复印件摊在桌上讨论赔偿方案。谈判破裂后，业主想把这份质检报告作为证据提交。<ul><li><span class="badge-ok">✓</span> <strong>不受和解规则排除</strong>：这是谈判前为正常施工目的制作的既存文件，不能靠在谈判桌上“过一遍手”就让它免于采纳（仍需另检传闻与鉴真）。</li></ul></li></ul></div></li></ul>
-<h2 class="sec-h2" id="sec-36" data-chapter="B"><span class="sec-pill">B.3</span><span class="sec-text">答辩与<span class="key-emphasis">认罪协商</span></span></h2>
+<h2 class="sec-h2" id="sec-36" data-chapter="B"><span class="sec-pill">B.3</span><span class="sec-text">答辩与<span class="key-emphasis">认罪协商</span>
+<span class="heading-en" lang="en">Pleas and Plea Discussions</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">检方和被告谈认罪交易就像刑事版的“和解谈判”，没谈拢或者撤回了，桌上摊的牌不能拿去当呈堂证供——但前提是必须找<strong>检察官</strong>谈，你半夜在警局跟警察唠嗑可不算数。</span></div>
 <div class="block-label" data-chapter="B">1. 四类<span class="key-emphasis">不可采纳</span>的材料（针对该被告的后续民事或刑事案件）</div>
 <ol><li><strong><span class="key-emphasis">认罪协商</span>中的陈述</strong>：前提必须是与 <strong>an attorney for the prosecuting authority（检方律师，即检察官）</strong> 进行的协商，且协商<strong>未产生有罪答辩</strong>，或者产生的有罪答辩后来被撤回；</li><li><strong>nolo contendere plea（不争辩答辩）</strong>：被告不承认也不否认指控，但接受定罪；</li><li>后来撤回的 <strong>guilty plea（有罪答辩）</strong>；</li><li>在法院就上述两种答辩举行的正式程序中所作的陈述。</li></ol>
@@ -1949,7 +1972,8 @@
 <div class="block-label block-label-exception" data-chapter="B">3. 放弃保护（Waiver）</div>
 <ul><li>被告可以 <strong>waiver（放弃）</strong> 本条规则的保护，前提是放弃必须<strong>明知且自愿</strong>。</li><li>常见实务：检察官要求被告签署协议，同意“若协商破裂且被告庭上作出相反证言，检方可用协商中的陈述弹劾他”，以此作为开启谈判的前提。被告在律师协助下同意后，该放弃有效。</li><li><strong>切记反面</strong>：如果没有有效放弃，协商谈崩本身<strong>绝不会</strong>导致保护丧失——本条保护的恰恰就是没谈拢或撤回的协商。</li></ul>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州对 <strong>nolo contendere plea（不争辩答辩）</strong> 按罪名轻重区别对待： - 对<strong>可判重罪的罪名</strong>作出的不争辩答辩，法律效果等同于有罪答辩，<strong>可以</strong>在后续民事诉讼中作为被告的自认使用； - 对<strong>轻罪</strong>作出的不争辩答辩，<strong>不能</strong>在基于同一行为的民事诉讼中用来对付被告。</p></div></div>
-<h2 class="sec-h2" id="sec-41" data-chapter="B"><span class="sec-pill">B.4</span><span class="sec-text">支付或表示<span class="key-emphasis">支付医疗费</span></span></h2>
+<h2 class="sec-h2" id="sec-41" data-chapter="B"><span class="sec-pill">B.4</span><span class="sec-text">支付或表示<span class="key-emphasis">支付医疗费</span>
+<span class="heading-en" lang="en">Payments or Offers to Pay Medical Expenses</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法律鼓励事故后热心帮伤者垫医药费，所以“我包你医药费”不能用来告你有责任；但你顺嘴秃噜出来的“都怪我忘了关门”，法律可不替你捂嘴！</span></div>
 <div class="block-label" data-chapter="B">1. 核心规则</div>
 <p class="reading-part">支付、承诺支付或表示愿意支付<strong>医疗、住院或类似费用</strong>的证据，不得用来证明对伤害负有责任；<strong>但是，伴随提出的事实陈述或认错承认，<span class="key-emphasis">可以采纳</span></strong>。</p>
@@ -1983,7 +2007,8 @@
 </tbody></table></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州在“同情心保护”上范围更广——事故后对他人的痛苦、伤害或死亡表达<strong>同情或善意的话语和举动</strong>（例如“我真的很抱歉你受伤了”），同样<strong>不能</strong>用来证明责任；但是与这些话一起说出的<strong>认错陈述</strong>（例如“都怪我没看路”），<strong>仍然<span class="key-emphasis">可以采纳</span></strong>。</p>
 <p class="reading-part">同时，加州也排除出于人道动机提出<span class="key-emphasis">支付医疗费</span>的证据。</p></div></div>
-<h2 class="sec-h2" id="sec-45" data-chapter="B"><span class="sec-pill">B.5</span><span class="sec-text"><span class="key-emphasis">责任保险</span></span></h2>
+<h2 class="sec-h2" id="sec-45" data-chapter="B"><span class="sec-pill">B.5</span><span class="sec-text"><span class="key-emphasis">责任保险</span>
+<span class="heading-en" lang="en">Liability Insurance</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">买没买保险跟开车小不小心没半毛钱关系，更怕陪审团一听“反正有保险公司买单”就大笔一挥狂判赔偿，所以不能拿保险证过错；但拿保单证明“司机是公司员工”或“证人拿保险公司工资”，完全没问题。</span></div>
 <div class="block-label block-label-exception" data-chapter="B">1. 核心规则与禁止理由</div>
 <p class="reading-part">一个人<strong>有或没有</strong> <strong>liability insurance（<span class="key-emphasis">责任保险</span>）</strong> 的证据，不得用来证明其有过失或其他过错行为。</p>
@@ -2012,10 +2037,12 @@
 <td>是（法院仍会权衡暴露保险带来的不公平偏见）</td>
 </tr>
 </tbody></table></div>
-<section class="chapter-opener" id="sec-50" data-chapter="C">  <div class="ch-top">    <div class="ch-letter">C</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER C · 共 3 节</div>      <h1 class="ch-heading">C 实物与书证</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-51"><b>C.1</b> 证据的鉴真</a><a class="ch-chip" href="#sec-57"><b>C.2</b> 最佳证据规则</a><a class="ch-chip" href="#sec-64"><b>C.3</b> 完整性规则</a></div></section>
+<section class="chapter-opener" id="sec-50" data-chapter="C">  <div class="ch-top">    <div class="ch-letter">C</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER C · 共 3 节</div>      <h1 class="ch-heading">C 实物与书证
+<span class="heading-en" lang="en">Physical and Documentary Evidence</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-51"><b>C.1</b> 证据的鉴真</a><a class="ch-chip" href="#sec-57"><b>C.2</b> 最佳证据规则</a><a class="ch-chip" href="#sec-64"><b>C.3</b> 完整性规则</a></div></section>
 <p class="reading-part">实物、录音录像与文书跨入法庭前，必须先过两道专属门槛：第一道是 <strong>authentication（鉴真）</strong>（证明它就是你说的那件东西）；第二道是 <strong>best evidence rule（<span class="key-emphasis">最佳证据规则</span>）</strong>（证明文书、录音或照片内容时原则上交原件）。</p>
 <p class="reading-part">注意：过了这两道只代表可以交给陪审团，相关性、传闻等其他规则仍须逐一过关。本章最后还会补充一项极高频的<strong>完整性规则</strong>。</p>
-<h2 class="sec-h2" id="sec-51" data-chapter="C"><span class="sec-pill">C.1</span><span class="sec-text">证据的鉴真</span></h2>
+<h2 class="sec-h2" id="sec-51" data-chapter="C"><span class="sec-pill">C.1</span><span class="sec-text">证据的鉴真
+<span class="heading-en" lang="en">Authentication of Evidence</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">你往法庭桌上拍一把刀、放一段录音，得先给法官一个最起码的交代，让普通陪审团相信“这玩意儿不是你随便找来糊弄人的”；法官不用自己百分百确信，觉得合理陪审团能信就放行。</span></div>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -2158,7 +2185,8 @@
 </tr>
 <tr class="rule-example-row"><td colspan="2"><div class="rule-examples"><ul class="ex-list"><li id="example-51-3"><span class="example-heading"><strong>例 3（接进来电话的“自报家门”）</strong>：</span>原告接到一个陌生来电，对方在电话里说：“喂，我是老王，我决定取消咱俩的供货合同。”原告之前从未听过老王声音，对方也没说只有老王知道的内部细节。<ul><li><span class="badge-no">✕</span> <strong>鉴真失败</strong>：接进来的电话不能仅凭来电者自报身份就认定是老王。</li></ul></li></ul></div></td></tr></tbody></table></div>
 <ol><li><strong>公共记录</strong>：证明文书依法在公共机关登记或存档，或证明该公共记录来自保管这类记录的机关。</li><li><strong>过程或系统</strong>：针对 X 光片、红外线照片等肉眼不可见影像，以及无人目击的监控录像，通过证据描述该过程或系统并证明其能产生准确结果（如设备运转正常、操作员合格）。</li></ol>
-<h2 class="sec-h2" id="sec-57" data-chapter="C"><span class="sec-pill">C.2</span><span class="sec-text"><span class="key-emphasis">最佳证据规则</span></span></h2>
+<h2 class="sec-h2" id="sec-57" data-chapter="C"><span class="sec-pill">C.2</span><span class="sec-text"><span class="key-emphasis">最佳证据规则</span>
+<span class="heading-en" lang="en">Best Evidence Rule</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">当你想证明合同、录音或照片里“到底写了啥、录了啥、拍了啥”时，老老实实把原件或可靠复印件拿出来，别光靠一张嘴瞎复述；但如果你只是讲自己亲眼看见的事，哪怕恰好有收据或录音，也压根不触发这条规则。</span></div>
 <div class="block-label" data-chapter="C">1. 触发条件：是否证明“内容”？（第一大高频坑！）</div>
 <p class="reading-part">现行联邦规则称“原件要求”，考试习惯仍称 <strong>best evidence rule（<span class="key-emphasis">最佳证据规则</span>）</strong>。</p>
@@ -2200,7 +2228,8 @@
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州已经废除了<span class="key-emphasis">最佳证据规则</span>，改为 <strong>secondary evidence rule（次要证据规则）</strong>： 1. <strong>复印件等次要证据</strong>：原则上<strong>可以</strong>用来证明文书内容；只有在对文书重要条款存在真正争议且为公平起见需要排除，或者采纳会不公平时，才予排除。</p>
 <p class="reading-part">2. <strong>口头证言限制更严</strong>：用<strong>口头证言</strong>证明文书内容，原则上只有在提出方手里<strong>既没有原件、也没有副本</strong>，且原件<strong>不是因提出方的欺诈意图</strong>而遗失或毁损时，才可以。</p>
 <p class="reading-part">3. 加州作文题遇最佳证据考点时，<strong>必须同时写出联邦原件要求与加州次要证据规则</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-64" data-chapter="C"><span class="sec-pill">C.3</span><span class="sec-text">完整性规则</span></h2>
+<h2 class="sec-h2" id="sec-64" data-chapter="C"><span class="sec-pill">C.3</span><span class="sec-text">完整性规则
+<span class="heading-en" lang="en">Rule of Completeness</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">如果对方在庭上搞“断章取义”，故意只念对你不利的半句话误导陪审团，你不用干等到自己举证阶段，<strong>当场</strong>就可以把能解释上下文的另一半拍出来——哪怕那半句话本来算传闻，也拦不住你！</span></div>
 <div class="block-label" data-chapter="C">1. 核心规则与关键词</div>
 <p class="reading-part"><strong>rule of completeness（完整性规则）</strong>：当一方提出一项陈述的全部或一部分时，对方可以要求<strong>在当时（当场）</strong>一并提出该陈述的其他部分，或者另一项相关陈述，只要这些内容<strong>为了公平应当同时考虑</strong>。</p>
@@ -2213,11 +2242,13 @@
 <div class="block-label block-label-exception" data-chapter="C">3. 门槛限制：“为了公平应当同时考虑”</div>
 <p class="reading-part">完整性规则不是“搭便车通道”：补足部分必须真正起到<strong>解释、限定或纠正</strong>已提出部分所造成误解的作用；与已提出部分无关、仅仅是对提出方有利的其他内容，不得借本条混入。</p>
 <div class="rule-examples"><ul class="ex-list"><li id="example-64-1"><span class="example-heading"><strong>例 1（信件断章取义——穿透传闻当场宣读）</strong>：</span>车祸案交叉询问中，原告拿出证人写给保险公司的信，故意只念一句“我当时没看清红绿灯”。信的紧接下一段写着“因为当时我正蹲在路边扶起一名摔倒的行人”。<ul><li><span class="badge-ok">✓</span> <strong>被告可当场要求宣读下一段</strong>：下一段直接解释了前一句为何没看清，为公平起见应当同时考虑，原告<strong>不能以传闻为由阻止</strong>。</li></ul></li><li id="example-64-2"><span class="example-heading"><strong>例 2（试图塞进无关评价）</strong>：</span>同上案，这封信的最后一段写着“我觉得原告这个人平时就爱碰瓷、人品不行”。被告要求借完整性规则把这一段也一并念出来。<ul><li><span class="badge-no">✕</span> <strong>不可借本条采纳</strong>：该段与证人为何没看清红绿灯毫无关系，不属于为纠正误导而应当同时考虑的部分。</li></ul></li></ul></div>
-<section class="chapter-opener" id="sec-69" data-chapter="D">  <div class="ch-top">    <div class="ch-letter">D</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER D · 共 7 节</div>      <h1 class="ch-heading">D 品格证据</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-70"><b>D.1</b> 品格证据的一般规则</a><a class="ch-chip" href="#sec-74"><b>D.2</b> 刑事案件</a><a class="ch-chip" href="#sec-88"><b>D.3</b> 民事案件</a><a class="ch-chip" href="#sec-96"><b>D.4</b> 证明品格的方法</a><a class="ch-chip" href="#sec-100"><b>D.5</b> 其他犯罪、不法行为或行为</a><a class="ch-chip" href="#sec-104"><b>D.6</b> 性侵与儿童猥亵案件的例外</a><a class="ch-chip" href="#sec-107"><b>D.7</b> 习惯与惯常做法</a></div></section>
+<section class="chapter-opener" id="sec-69" data-chapter="D">  <div class="ch-top">    <div class="ch-letter">D</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER D · 共 7 节</div>      <h1 class="ch-heading">D 品格证据
+<span class="heading-en" lang="en">Character Evidence</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-70"><b>D.1</b> 品格证据的一般规则</a><a class="ch-chip" href="#sec-74"><b>D.2</b> 刑事案件</a><a class="ch-chip" href="#sec-88"><b>D.3</b> 民事案件</a><a class="ch-chip" href="#sec-96"><b>D.4</b> 证明品格的方法</a><a class="ch-chip" href="#sec-100"><b>D.5</b> 其他犯罪、不法行为或行为</a><a class="ch-chip" href="#sec-104"><b>D.6</b> 性侵与儿童猥亵案件的例外</a><a class="ch-chip" href="#sec-107"><b>D.7</b> 习惯与惯常做法</a></div></section>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法律不想让陪审团凭着“他本来就不是好东西”直接给一个人判输或定罪，所以原则上把品格推理挡在门外，整章都在讲这道门什么时候能开、由谁开、怎么开。</span></div>
 <p class="reading-part">品格证据规则针对一种特定推理——<strong>Propensity（倾向推理）</strong>：某人有某种品格特点，所以这一次他也是照着这种品格行事的。</p>
 <p class="reading-part">联邦规则<span class="key-emphasis">原则上禁止</span>倾向推理，全章按“总规则 → 刑事案件 → 民事案件 → 证明方法 → 其他不良行为 → 性侵与儿童猥亵特别例外 → 习惯”层层展开，每一节都是在划定这条禁令的边界和例外。</p>
-<h2 class="sec-h2" id="sec-70" data-chapter="D"><span class="sec-pill">D.1</span><span class="sec-text">品格证据的一般规则</span></h2>
+<h2 class="sec-h2" id="sec-70" data-chapter="D"><span class="sec-pill">D.1</span><span class="sec-text">品格证据的一般规则
+<span class="heading-en" lang="en">General Rules for Character Evidence</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">平时脾气差不代表这次就一定动手打人，但如果你告的就是“他是不是骗子”或“车主把车借给鲁莽司机”，那品格本身就是官司的核心，当然要查。</span></div>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -2372,10 +2403,12 @@
 <tr class="rule-example-row"><td colspan="2"><div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-70-4"><p class="reading-part"><span class="badge-ok">✓</span> 刑事被告被控贩毒，提出诱陷抗辩称“全是卧底警察诱导我的”，检方提出被告原本就有贩毒倾向的证据。</p>
 <p class="reading-part"><strong>可采纳</strong>：提出诱陷抗辩使被告本来的犯罪倾向直接成为争点。</p></li></ul></div></td></tr></tbody></table></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-70-1"><span class="badge-no">✕</span> 被告被控 8 月 5 日在酒吧打伤甲，检方想传同事作证说“被告脾气极其暴躁，动不动就跟人动手”，以证明当晚是他打了人。<strong>不可采纳</strong>：典型的倾向推理，法律原则上禁止。</li></ul></div>
-<h2 class="sec-h2" id="sec-74" data-chapter="D"><span class="sec-pill">D.2</span><span class="sec-text">刑事案件</span></h2>
+<h2 class="sec-h2" id="sec-74" data-chapter="D"><span class="sec-pill">D.2</span><span class="sec-text">刑事案件
+<span class="heading-en" lang="en">Criminal Cases</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">刑事案件是品格规则的主战场，核心规则就六个字——“谁先开门，开哪扇”。</span></div>
 <p class="reading-part">刑事案件分四种情形：被告的品格、非性犯罪案件中被害人的品格、杀人案件中被害人的品格，以及性犯罪案件中被害人的品格。</p>
-<h3 class="sub-h3" id="sec-75" data-chapter="D"><span class="sub-pill">D.2(a)</span><span class="sub-text">被告的品格</span></h3>
+<h3 class="sub-h3" id="sec-75" data-chapter="D"><span class="sub-pill">D.2(a)</span><span class="sub-text">被告的品格
+<span class="heading-en" lang="en">The Defendant's Character</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">刑事被告赌的是自由甚至生命，法律特许他先说“我不是那种人”，但门一推开，检方就能顺着同一扇门反打回来。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>被告的特权</strong>：刑事被告可以率先提出自己与指控相关的品格特点——<strong>Pertinent Trait（相关品格特点）</strong>，来证明自己不太可能犯下被控罪行。<ul><li>被控欺诈 → 提出自己“诚实”；被控伤害 → 提出自己 <strong>Peacefulness（平和）</strong>。</li><li>不相关的品格特点不能提（如被控欺诈却证明自己“平和”）。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-75-2"><p class="reading-part"><span class="badge-no">✕</span> 被告被控商业诈骗，辩方想传邻居作证“被告为人极其平和，从来不跟人吵架打架”。</p>
@@ -2388,7 +2421,8 @@
 <p class="reading-part"><strong>不可采纳</strong>：被告尚未开门，且本案不属于性侵或儿童猥亵例外。</p></li></ul></div></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：开门只开“那一扇”。被告被控伤害，传证人证明自己诚实（若相关），检方不能顺势证明被告暴力；反之，被告只提“诚实”，检方就只能反驳“诚实”。</p></div></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州规则与联邦基本相同——刑事被告可以用意见或名声证明自己的相关品格，检方在被告开门后可以反驳。</p></div></div>
-<h3 class="sub-h3" id="sec-78" data-chapter="D"><span class="sub-pill">D.2(b)</span><span class="sub-text">被害人的品格（非性犯罪案件）</span></h3>
+<h3 class="sub-h3" id="sec-78" data-chapter="D"><span class="sub-pill">D.2(b)</span><span class="sub-text">被害人的品格（非性犯罪案件）
+<span class="heading-en" lang="en">The Victim's Character in Cases Other Than Sex Offenses</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">被告可以借“被害人一向暴力”来佐证正当防卫，但代价极高——你只要指着被害人骂他暴力，检方立马就能反过来扒你自己有多暴力。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>被告开门</strong>：在非性犯罪案件中（性犯罪适用强奸保护规则），被告可以提出被害人的相关品格证据（最典型如伤害案主张正当防卫，证明被害人一向暴力，以佐证是被害人先动手）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-78-3"><p class="reading-part"><span class="badge-ok">✓</span> 在加州法院审理的伤害案中，被告为支持正当防卫，提出证人证明被害人半年前曾在酒吧无故殴打陌生人。</p>
@@ -2400,7 +2434,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-78-1"><p class="reading-part"><span class="badge-ok">✓</span> 甲被控斗殴伤害乙，甲主张正当防卫，传证人证明乙在社区里出了名的好斗。</p>
 <p class="reading-part">检方随后既传证人说乙平时性情温和，又传证人说甲本人才脾气暴躁、经常挑事。</p>
 <p class="reading-part"><strong>均采纳</strong>：甲攻击乙“好斗”，同时为检方打开了证明乙平和以及证明甲好斗两扇门。</p></li><li class="ex-no" id="example-78-2"><span class="badge-no">✕</span> 同上案，甲从未提出乙的品格，检方一开始就传证人说甲平时好斗。<strong>不可采纳</strong>：门还没开，检方无权先攻。</li></ul></div>
-<h3 class="sub-h3" id="sec-81" data-chapter="D"><span class="sub-pill">D.2(c)</span><span class="sub-text">被害人的品格（杀人案件）</span></h3>
+<h3 class="sub-h3" id="sec-81" data-chapter="D"><span class="sub-pill">D.2(c)</span><span class="sub-text">被害人的品格（杀人案件）
+<span class="heading-en" lang="en">The Victim's Character in Homicide Cases</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">杀人案里死无对证，只要被告拿证据说“是死者先动手的”，哪怕一字没提死者人品，检方也能直接证明死者生前一向平和。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>特别触发条件</strong>：在杀人案中，只要被告<strong>提出了被害人是先动手之人的证据</strong>（如主张正当防卫），检方就可以直接提出被害人<strong>平和</strong>的品格证据。</li><li><strong>关键更正与边界</strong>：<ul><li>触发门槛是“提出了被害人先动手的<strong>证据</strong>”，而不仅是口头主张；且该证据<strong>不限于品格证据</strong>——哪怕被告只是自己出庭作证说“当晚死者先拿刀冲向我”，完全没有提死者的品格，也足以触发。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-81-1"><p class="reading-part"><span class="badge-ok">✓</span> 被告被控谋杀，出庭作证称“当晚是死者先拔刀向我扑来，我被迫开枪”，辩方全程未提死者品格。</p>
@@ -2424,7 +2459,8 @@
 </tr>
 <tr class="rule-example-row"><td colspan="3"><div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-81-2"><p class="reading-part"><span class="badge-no">✕</span> 被告被控重伤害（被害人未死），出庭作证称“是被害人先拿酒瓶砸我”，辩方未提被害人品格。</p>
 <p class="reading-part">检方传同事作证“被害人一向温和”。<strong>不可采纳</strong>：本案不是杀人案，未达到开门条件。</p></li></ul></div></td></tr></tbody></table></div>
-<h3 class="sub-h3" id="sec-85" data-chapter="D"><span class="sub-pill">D.2(d)</span><span class="sub-text">被害人的品格（性犯罪案件）</span></h3>
+<h3 class="sub-h3" id="sec-85" data-chapter="D"><span class="sub-pill">D.2(d)</span><span class="sub-text">被害人的品格（性犯罪案件）
+<span class="heading-en" lang="en">The Victim's Character in Sex Offense Cases</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">性犯罪审判审的是被告有没有犯罪，不是对被害人搞道德审判，所以被害人的私生活原则上全面封杀，只有极窄的几条口子且只能拿具体事例说话。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>Rape Shield（强奸保护规则）总禁令</strong>：在性犯罪案件中，原则上<strong>禁止</strong>用证据证明以下两类内容：<ol><li><strong>Sexual Behavior（其他性行为）</strong>：被害人从事过的其他性行为；</li><li><strong>Sexual Predisposition（性倾向）</strong>：例如用被害人的衣着打扮、言谈举止或生活方式来暗示其性倾向。</li></ol></li><li><strong>刑事案件三项例外（必须同时遵守证明方式限制）</strong>：<ol><li><strong>物证来源</strong>：被害人的具体性行为，用以证明精液、伤痕或其他物证<strong>不是来自被告</strong>（即被告未参与此次犯罪）；</li><li><strong>与被告之间的性关系</strong>：<ul><li>由<strong>被告</strong>提出：仅限用来证明<strong>同意</strong>；</li><li>由<strong>检方</strong>提出：可用于<strong>任何目的</strong>；</li></ul></li><li><strong>宪法权利兜底</strong>：排除该证据会侵犯被告的宪法权利（如对质权或正当程序权利）。</li></ol></li><li><strong>证明方式</strong>：即使符合上述例外，刑事案件中也<strong>只能用具体事例</strong>证明，<strong>严禁</strong>使用名声或意见。</li><li><strong>程序门槛</strong>：打算提出这类证据的一方，通常必须在审判前<strong><span class="key-emphasis">至少 14 天</span></strong>提交书面动议，法院先召开<strong>非公开听证</strong>。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-85-1"><p class="reading-part"><span class="badge-ok">✓</span> 被告被控 3 月 3 日强奸被害人，法医在被害人身上检出精液。</p>
@@ -2436,16 +2472,19 @@
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：死死盯紧“对象是谁”！被害人<strong>与被告之间</strong>以前的性关系，可由被告用来证明同意；被害人<strong>与他人之间</strong>的性关系，只能用于证明物证来源等特定目的，<strong><span class="key-emphasis">绝对不能</span></strong>用来证明她同意了与被告的性行为。</p></div></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州同样实行强奸保护规则——被害人与被告以外之人的性经历不能用来证明她同意，与被告之间的性经历则可以。</p>
 <p class="reading-part">此外，加州有一套专门的审查程序，被告经法院审查后，可以在有限范围内用被害人的性经历来攻击其<strong>可信性</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-88" data-chapter="D"><span class="sec-pill">D.3</span><span class="sec-text">民事案件</span></h2>
+<h2 class="sec-h2" id="sec-88" data-chapter="D"><span class="sec-pill">D.3</span><span class="sec-text">民事案件
+<span class="heading-en" lang="en">Civil Cases</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">民事官司里没人坐牢，刑事被告那套“先夸自己是好人”的特权统统作废，规则简单得多。</span></div>
-<h3 class="sub-h3" id="sec-89" data-chapter="D"><span class="sub-pill">D.3(a)</span><span class="sub-text">一般规则</span></h3>
+<h3 class="sub-h3" id="sec-89" data-chapter="D"><span class="sub-pill">D.3(a)</span><span class="sub-text">一般规则
+<span class="heading-en" lang="en">General Rule</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">民事被告哪怕平时是活雷锋，也不能拿好人卡证明那天没闯红灯。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>一般禁令</strong>：民事案件中，品格证据<strong>不能</strong>用来证明倾向；刑事被告“率先提出自己良好品格”的规则<strong>绝不适用</strong>于民事案件。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-89-1"><span class="badge-no">✕</span> 运输公司货车司机被诉驾驶过失致人受伤，被告申请传老同事作证“他开了十年车一向小心谨慎”，证明事故当天也没超速。<strong>不可采纳</strong>：民事案件禁止用良好品格证明倾向。</li></ul></div></li><li><strong>民事案件中品格证据能够入场的 3 种情形</strong>：<ol><li>性犯罪类民事案件中被害人的品格（满足下节严格权衡测试）；</li><li>涉及性侵犯或儿童猥亵的民事案件中，被告以前的同类行为可用来证明倾向（详见第 6 节）；<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-89-3"><p class="reading-part"><span class="badge-ok">✓</span> 原告提起民事诉讼指控前雇主实施性侵犯，申请提出该前雇主此前曾性侵另一名员工的证据。</p>
 <p class="reading-part"><strong>可采纳</strong>：符合民事性侵犯案件被告先前同类行为的特别例外（仍受利弊权衡约束）。</p></li></ul></div></li><li><strong>Character in Issue（品格本身是争点）</strong>，如过失委托、诽谤（但这属于要件事实证明，不是倾向用途）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-89-2"><p class="reading-part"><span class="badge-ok">✓</span> 原告起诉酒吧老板过失雇用保安，提出该保安此前多次暴力伤人且老板明知的证据。</p>
 <p class="reading-part"><strong>可采纳</strong>：雇员危险品格是过失雇用的构成要件（品格本身是争点）。</p></li></ul></div></li></ol></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：MBE 选择题经典坑！题干明明是民事侵权官司（比如车祸过失赔偿、民事殴打索赔），选项却写着“<span class="key-emphasis">可采纳</span>，因为被告有权先提出自己良好品格”，这是把刑事规则张冠李戴到了民事案件，必错！</p></div></div>
-<h3 class="sub-h3" id="sec-92" data-chapter="D"><span class="sub-pill">D.3(b)</span><span class="sub-text">被害人的品格（性犯罪案件）</span></h3>
+<h3 class="sub-h3" id="sec-92" data-chapter="D"><span class="sub-pill">D.3(b)</span><span class="sub-text">被害人的品格（性犯罪案件）
+<span class="heading-en" lang="en">The Victim's Character in Civil Sex Misconduct Cases</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">民事性骚扰或性侵索赔里，想挖原告的私生活，法院先把天平死死压在“不准进”这边，提出方必须拿出压倒性的证明价值才行。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>反向严苛权衡测试</strong>：在民事案件中，被害人的性行为或性倾向证据，<strong>只有在其证明价值实质性地超过以下两项危险之和</strong>（“并且”连接，须同时超过）时才<span class="key-emphasis">可采纳</span>：<ol><li>对任何被害人造成的伤害；<strong>并且</strong></li><li>对任何一方的不公平偏见。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-92-1"><p class="reading-part"><span class="badge-no">✕</span> 原告起诉前上司性骚扰并主张精神损害赔偿，被告想提出原告曾在公司年会上与男同事开玩笑调情，证明她没受精神打击。</p>
@@ -2469,7 +2508,8 @@
 </tr>
 </tbody></table></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：写 Essay 时千万别顺手写成“除非被不公平偏见实质性地超过”！这里的天平起点和说服责任都是彻底反过来的。</p></div></div>
-<h2 class="sec-h2" id="sec-96" data-chapter="D"><span class="sec-pill">D.4</span><span class="sec-text">证明品格的方法</span></h2>
+<h2 class="sec-h2" id="sec-96" data-chapter="D"><span class="sec-pill">D.4</span><span class="sec-text">证明品格的方法
+<span class="heading-en" lang="en">Methods of Proving Character</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">夸人或贬人一般只能讲“大家怎么评价他”和“我觉得他怎么样”，讲具体黑历史太容易歪楼，除非是在盘问品格证人，或者官司本身就在查他的人品。</span></div>
 <div class="block-label" data-chapter="D">三种证明方式</div>
 <ol><li><strong>Reputation（名声）</strong>：社区或交往圈对某人的一般评价（“街坊邻居都说他老实可靠”）。</li><li><strong>Opinion（意见）</strong>：证人基于个人认识形成的看法（“我跟她共事<span class="key-emphasis">十年</span>，我认为她极诚实”）。</li><li><strong>Specific Instances of Conduct（具体行为事例）</strong>：某人做过的具体事件（“去年他把捡到的 5000 美元现金原封不动还给了失主”）。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-96-1"><span class="badge-no">✕</span> 被告被控盗窃，辩方在直接询问中让被告好友作证：“去年我在餐厅落了价值 2000 美元的手表，被告捡到立刻还给我了。”<strong>不可采纳</strong>：直接询问证明品格只能用名声或意见，不能举具体事例。</li><li class="ex-ok" id="example-96-2"><p class="reading-part"><span class="badge-ok">✓</span> 接上案，被告好友改口作证：“我认识他十年，我认为他极其诚实。”检方在交叉询问时（掌握切实线索）问：“你是否听说过被告两年前因伪造公司支票被捕？”好友答“没听说”。</p>
@@ -2479,7 +2519,8 @@
 <p class="reading-part"><strong>可采纳</strong>：司机的鲁莽品格本身是过失委托的争点，可直接用具体事例证明。</p></li></ul></div></li></ol></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：记住一个“完全相反”的特例——性犯罪案件中被害人的品格！</p>
 <p class="reading-part">一般规则是“优先名声意见、限制具体事例”，而刑事性犯罪被害人<strong>只能用具体事例</strong>，民事性犯罪被害人也以意见和具体事例为主、名声仅在被害人自己置于争议中时可用。</p></div></div>
-<h2 class="sec-h2" id="sec-100" data-chapter="D"><span class="sec-pill">D.5</span><span class="sec-text">其他犯罪、不法行为或行为</span></h2>
+<h2 class="sec-h2" id="sec-100" data-chapter="D"><span class="sec-pill">D.5</span><span class="sec-text">其他犯罪、不法行为或行为
+<span class="heading-en" lang="en">Other Crimes, Wrongs, or Acts</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">以前干过坏事，不能用来骂“他天生就是坏胚”，但如果能用来讲清“为什么杀人”“怎么一眼认出是他”“绝对不是手滑”，法律就放行。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>Prior Bad Acts（不良行为证据）</strong> 一般不能用来证明倾向，但可用于<strong>非倾向用途</strong>。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-100-3"><p class="reading-part"><span class="badge-ok">✓</span> 车祸肇事逃逸案中，检方提出被告案发次日连夜将肇事车送到外地拆解场销毁的证据。</p>
@@ -2513,7 +2554,8 @@
 <p class="reading-part">检方审前书面合理通知并说明用途，提出被告三年前也有一处刚提高保额的房子“意外”起火。</p>
 <p class="reading-part"><strong>可采纳</strong>：用于证明<strong>非意外与故意</strong>（两次同样巧合概率极低），经利弊权衡后可进；但若检方理由是“说明他一贯不诚实”，<span class="badge-no">✕</span> 则属倾向用途不可采纳。</p></li><li class="ex-no" id="example-100-2"><p class="reading-part"><span class="badge-no">✕</span> 被告被控夜间持枪抢劫便利店，检方想提出被告一年前曾夜间持枪抢劫另一家加油站，声称用来“证明身份”。</p>
 <p class="reading-part"><strong>不可采纳</strong>：夜间持枪抢劫太常见，缺乏签名般的独特性，实质是在搞倾向推理。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-104" data-chapter="D"><span class="sec-pill">D.6</span><span class="sec-text">性侵与儿童猥亵案件的例外</span></h2>
+<h2 class="sec-h2" id="sec-104" data-chapter="D"><span class="sec-pill">D.6</span><span class="sec-text">性侵与儿童猥亵案件的例外
+<span class="heading-en" lang="en">Exceptions for Sexual Assault and Child Molestation Cases</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">这是整部品格证据规则撕开的最大口子——只要被告本案被控的就是性侵或儿童猥亵，他以前干过的同类勾当可以直接拿来证明“他就是有这倾向”，根本不用等他开门。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>适用范围（三条规则）</strong>：刑事性侵犯案件、刑事儿童猥亵案件，以及涉及性侵犯或儿童猥亵的<strong>民事案件</strong>。</li><li><strong>破例力度</strong>：被告被指控这类行为时，其以前实施过的同类行为可用于任何相关事项，<strong>明确包括证明倾向</strong>，且<strong>不需要被告先开门</strong>。</li><li><strong>“儿童”精确门槛</strong>：<strong><span class="key-emphasis">未满 14 岁</span></strong>（即 <strong><span class="key-emphasis">13 岁</span>及以下</strong>；<span class="key-emphasis">满 14 岁</span>的人不属于本条所称的“儿童”，但若行为构成性侵犯，可另按性侵犯规则分析）。<div class="rule-examples"><ul class="ex-list"><li id="example-104-3">⚠️ 同上猥亵案中，若检方想提出的六年前受害人当时已满 15 岁，则<strong>不符合</strong>“儿童猥亵”中未满 14 岁的门槛，但可另行检视该行为是否构成“性侵犯”并按性侵犯规则分析。</li></ul></div></li><li><strong>三项适用限制</strong>：<ol><li><strong>本案指控匹配</strong>：只有被告本案被指控的就是性侵犯或儿童猥亵时才适用（本案被控入室盗窃则不适用）。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-104-2"><span class="badge-no">✕</span> 被告被控入室盗窃，检方想依据本条规则提出被告五年前的性侵前科证明其犯罪倾向。<strong>不可采纳</strong>：本案指控不是性侵或儿童猥亵。</li></ul></div></li><li><strong>仍受利弊权衡</strong>：若不公平偏见实质性地超过证明价值，法院仍可排除。</li><li><strong><span class="key-emphasis">15 天</span>披露期限</strong>：提出方必须在审判前<strong><span class="key-emphasis">至少 15 天</span></strong>向对方披露该证据（包括证人陈述或预期证言摘要）；有正当理由时，法院可允许稍后披露。</li></ol></li></ul>
@@ -2521,7 +2563,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-104-1"><p class="reading-part"><span class="badge-ok">✓</span> 被告被控猥亵一名 12 岁儿童，检方在开庭前 20 天向辩方披露证据摘要，拟提出被告六年前曾猥亵另一名 10 岁儿童的事实，用以证明其倾向。</p>
 <p class="reading-part"><strong>可采纳</strong>（通过利弊权衡后）：指控匹配、被害人未满 14 岁、满足 15 天前披露要求，无需被告开门。</p></li><li class="ex-ok" id="example-104-4"><p class="reading-part"><span class="badge-ok">✓</span> 在加州法院审理的刑事家庭暴力案件中，检方提出被告两年前殴打前伴侣的家庭暴力行为，用以证明其家暴倾向（且通过加州利弊权衡）。</p>
 <p class="reading-part"><strong>可采纳</strong>：加州特别允许刑事家暴案用先前家暴行为证明倾向。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-107" data-chapter="D"><span class="sec-pill">D.7</span><span class="sec-text">习惯与惯常做法</span></h2>
+<h2 class="sec-h2" id="sec-107" data-chapter="D"><span class="sec-pill">D.7</span><span class="sec-text">习惯与惯常做法
+<span class="heading-en" lang="en">Habit and Routine Practice</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">说一个人“平时开车很小心”是虚无缥缈的性格评价，法律不让用；但说他“每天过那个铁道口都像机器一样先刹车再摇窗左右看”，这是肌肉记忆，法律信得过。</span></div>
 <div class="block-label" data-chapter="D">核心规则</div>
 <ul><li><strong>定义与主体</strong>：个人对反复出现的情境作出的固定反应叫 <strong>Habit（习惯）</strong>；组织的固定操作流程叫 <strong>Routine Practice（惯常做法）</strong>。</li><li><strong>法律效果</strong>：可以用来证明个人或组织在某一特定场合正是按照其习惯或惯常做法行事。推理结构虽然和品格倾向一样，但因针对特定情境的自动化反应可靠度高得多，故法律予以允许。</li><li><strong>无需附加证明</strong>：采纳习惯证据<strong>不需要佐证</strong>，也<strong>不需要有目击证人</strong>。</li><li><strong>唯一核心考点——区分习惯与品格</strong>：抓住三个关键词：<strong>具体、反复、近乎反射性</strong>。法院通常看三个因素：<ol><li>是否针对一个<strong>具体的、反复出现的情境</strong>；</li><li>反应是否固定、<strong>几乎不假思索</strong>；</li><li>发生的<strong>次数</strong>是否足以说明规律。</li></ol><div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-107-1"><p class="reading-part"><span class="badge-ok">✓</span> 原告在铁路道口被火车撞伤，坚称自己停车观察过。</p>
@@ -2554,11 +2597,13 @@
 </tr>
 <tr class="rule-example-row"><td colspan="3"><div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-107-3"><p class="reading-part"><span class="badge-ok">✓</span> 合同纠纷中，原告否认收到解约通知，被告行政主管作证称“公司每份解约函签字后都会立刻放进前台专用篮，由快递员每天下午 4 点统一取走寄出”。</p>
 <p class="reading-part"><strong>可采纳</strong>：组织的惯常做法，可证明该信件按流程寄出。</p></li></ul></div></td></tr></tbody></table></div>
-<section class="chapter-opener" id="sec-111" data-chapter="E">  <div class="ch-top">    <div class="ch-letter">E</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER E · 共 8 节</div>      <h1 class="ch-heading">E 弹劾</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-112"><b>E.1</b> 先前不一致陈述</a><a class="ch-chip" href="#sec-118"><b>E.2</b> 先前定罪</a><a class="ch-chip" href="#sec-127"><b>E.3</b> 具体行为事例</a><a class="ch-chip" href="#sec-130"><b>E.4</b> 诚实品格</a><a class="ch-chip" href="#sec-133"><b>E.5</b> 感知、记忆与表达能力</a><a class="ch-chip" href="#sec-136"><b>E.6</b> 偏见</a><a class="ch-chip" href="#sec-139"><b>E.7</b> 以矛盾弹劾与枝节问题</a><a class="ch-chip" href="#sec-142"><b>E.8</b> 弹劾传闻陈述人</a></div></section>
+<section class="chapter-opener" id="sec-111" data-chapter="E">  <div class="ch-top">    <div class="ch-letter">E</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER E · 共 8 节</div>      <h1 class="ch-heading">E 弹劾
+<span class="heading-en" lang="en">Impeachment</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-112"><b>E.1</b> 先前不一致陈述</a><a class="ch-chip" href="#sec-118"><b>E.2</b> 先前定罪</a><a class="ch-chip" href="#sec-127"><b>E.3</b> 具体行为事例</a><a class="ch-chip" href="#sec-130"><b>E.4</b> 诚实品格</a><a class="ch-chip" href="#sec-133"><b>E.5</b> 感知、记忆与表达能力</a><a class="ch-chip" href="#sec-136"><b>E.6</b> 偏见</a><a class="ch-chip" href="#sec-139"><b>E.7</b> 以矛盾弹劾与枝节问题</a><a class="ch-chip" href="#sec-142"><b>E.8</b> 弹劾传闻陈述人</a></div></section>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">弹劾不是为了证明案子本身怎么回事，而是当庭拆证人的台——让陪审团知道“这个人说的话靠不住”；学这一章，每招都要紧盯两个问题：能不能用？能不能上外部证据？</span></div>
 <p class="reading-part"><strong>Impeachment（弹劾）</strong> 是在审判中攻击证人的 <strong>Credibility（可信性）</strong>。贯穿全章的两大核心区分：</p>
 <ol><li><strong>弹劾用途 vs Substantive Evidence（实体证据）</strong>：弹劾证据只用来帮陪审团决定该不该相信证人；同一份材料能否同时作为实体证据证明案件事实本身，须另按传闻等规则判断。</li><li><strong>内部询问 vs Extrinsic Evidence（外部证据）</strong>：外部证据是指证人本人证言以外的证明方式（例如另传一名证人，或者出示一份文件、录音）。</li></ol>
-<h2 class="sec-h2" id="sec-112" data-chapter="E"><span class="sec-pill">E.1</span><span class="sec-text">先前不一致陈述</span></h2>
+<h2 class="sec-h2" id="sec-112" data-chapter="E"><span class="sec-pill">E.1</span><span class="sec-text">先前不一致陈述
+<span class="heading-en" lang="en">Prior Inconsistent Statements</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">你今天在法庭上说灯是绿的，去年却跟保险调查员说灯是红的，两张嘴两套话，陪审团凭什么信你？</span></div>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -2702,14 +2747,16 @@
 <p class="reading-part"><strong>程序完全合法</strong>：无需先给证人看，但对方律师要求时必须给对方律师看。</p></li></ul></div></li><li><strong>弹劾 vs 实体证据（必考区分）</strong>：<ul><li><strong>仅作弹劾用</strong>：不证明陈述内容为真，只证明前后矛盾 → <strong>不受<span class="key-emphasis">传闻规则</span>排除</strong>，无需任何<span class="key-emphasis">传闻例外</span>（对方可请求限制性指示）。</li><li><strong>作实体证据用</strong>（如拿“灯是红的”证明当时确实是红灯）：必须满足 G 章“证人先前陈述”条件或其他<span class="key-emphasis">传闻例外</span>（注意：该条件即将大幅放宽，自 <strong><span class="key-emphasis">2026 年 12 月 1 日</span></strong>起生效，详后 G 章）。</li></ul></li><li><strong>两项重要补充</strong>：<ol><li><strong>谁可以弹劾</strong>：<strong>任何一方</strong>，包括传唤该证人的<strong>己方</strong>，都可以弹劾（旧普通法“不能弹劾己方证人”已废除）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-112-3"><span class="badge-ok">✓</span> 原告传唤的目击证人在庭上突然反水改口，原告律师当庭拿出该证人早先的相反证词进行弹劾。<strong>可采纳</strong>：己方同样可以弹劾己方证人。</li></ul></div></li><li><strong>以遗漏构成的不一致</strong>：先前陈述漏掉了庭上证言的关键细节，而按当时情境本来自然会提到，这种<strong>沉默/遗漏本身</strong>即构成先前不一致陈述。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-112-2"><p class="reading-part"><span class="badge-ok">✓</span> 辩方证人在庭上称“被告被捕时当场大喊自己有不在场证明”，检方查出警察案发当晚专门问过该证人被告有没有提不在场证明，她当时只字未提。</p>
 <p class="reading-part">检方就此遗漏发问弹劾。<strong>可采纳</strong>：该情境下本应自然提及却遗漏，构成先前不一致陈述。</p></li></ul></div></li></ol></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：选择题里只要看到“不可弹劾，因为该证人是提问方自己传唤的”，直接划掉！联邦规则允许任何一方弹劾任何证人。</p></div></div>
-<h3 class="sub-h3" id="sec-115" data-chapter="E"><span class="sub-pill">E.1(a)</span><span class="sub-text">外部证据</span></h3>
+<h3 class="sub-h3" id="sec-115" data-chapter="E"><span class="sub-pill">E.1(a)</span><span class="sub-text">外部证据
+<span class="heading-en" lang="en">Extrinsic Evidence</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">想另传证人或放录音打脸说他前后不一，新规下必须先当面给人家一个解释或否认的机会，<span class="key-emphasis">绝不能</span>等他走下证人席再搞偷袭——除非他就是对方当事人本人。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>两个同时满足的条件</strong>（除非法院另有决定）：用 <strong>Extrinsic Evidence（外部证据）</strong>（另传听见那句话的人、出示书面记录或录音）证明先前不一致陈述，<span class="key-emphasis">必须同时满足</span>：<ol><li>证人<strong>先</strong>获得了<strong>解释或否认</strong>该陈述的机会；<strong>并且</strong></li><li>对方当事人获得了就此<strong>询问证人</strong>的机会。</li></ol></li><li><strong><span class="key-emphasis">2024 年 12 月 1 日</span>规则更新（必背！）</strong>：<ul><li><strong>现行规则</strong>：强调时间先后——外部证据只有在证人<strong>先</strong>获得解释或否认机会<strong>之后</strong>才<span class="key-emphasis">可以采纳</span>，除非法院另有命令。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-115-1"><p class="reading-part"><span class="badge-no">✕</span> 证人在庭上说是红灯，被告律师交叉询问时一字未提证人事故当晚对路人说过“是绿灯”，等证人作证完毕离开后，被告直接传该路人作证揭穿。</p>
 <p class="reading-part"><strong>按现行规则不可采纳</strong>（除非法院另有命令）：未先给证人解释或否认的机会。</p></li><li class="ex-ok" id="example-115-2"><p class="reading-part"><span class="badge-ok">✓</span> 同上案，被告律师先在交叉询问中问证人“你当晚是不是跟路人甲说灯是绿的”，证人坚决否认，原告律师也获得了再询问机会，随后被告传路人甲作证。</p>
 <p class="reading-part"><strong>可采纳</strong>：满足先给机会及对方询问两条件，且红绿灯是核心事实非枝节问题。</p></li></ul></div></li><li><strong>旧规则对比</strong>：<span class="key-emphasis">2024 年 12 月 1 日</span>修订前，条文只要求在审判中“某个时间”给机会即可、不限先后，且公正需要时可免除。做 2024 年以前的旧题时别被旧答案带偏，考试一律按现行新规！</li><li><strong>法院裁量保留</strong>：委员会说明保留了法院推迟甚至免除的裁量权（如之前疏忽未给机会且证人尚可召回，或该陈述在证人作证后才被发现）。</li></ul></li><li><strong>两大例外与边界</strong>：<ol><li><strong>对方当事人的陈述</strong>：上述程序要求<strong>不适用</strong>！对方当事人的陈述本身就不是传闻，可直接作为实体证据提出，无需走弹劾程序。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-115-3"><p class="reading-part"><span class="badge-ok">✓</span> 说出“是绿灯”的恰好是本案被告本人，原告未在交叉询问中先问被告，直接传路人甲出庭作证。</p>
 <p class="reading-part"><strong>可采纳</strong>：对方当事人的陈述不受此程序要求限制，且可直接作实体证据。</p></li></ul></div></li><li><strong>Collateral Matter（枝节问题）限制</strong>：若先前不一致陈述仅涉及与本案无关的枝节事项（如当天午饭吃了什么），通常<strong>不能用外部证据</strong>证明，只能在交叉询问中问（详见第 7 节）。</li></ol></li><li><strong>证人当庭承认的处理</strong>：如果证人在交叉询问中直接爽快承认自己说过相反的话，许多法院会基于利弊权衡认为再传外部证人属浪费时间、重复举证而不予准许（属法院裁量，非条文明文禁止）。</li></ul>
-<h2 class="sec-h2" id="sec-118" data-chapter="E"><span class="sec-pill">E.2</span><span class="sec-text">先前定罪</span></h2>
+<h2 class="sec-h2" id="sec-118" data-chapter="E"><span class="sec-pill">E.2</span><span class="sec-text">先前定罪
+<span class="heading-en" lang="en">Prior Convictions</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">有案底就能拿来质疑人品？分三六九等：骗子撒谎类的案底必进；普通小轻罪全滚蛋；普通重罪则看你是不是刑事被告本人——被告本人的护盾更厚。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>前提</strong>：用 <strong>Prior Conviction（先前定罪）</strong> 弹劾证人的 <strong>Character for Truthfulness（诚实品格）</strong>，必须<strong>已经定罪</strong>；仅被逮捕或起诉不算。</li><li><strong><span class="key-emphasis">10 年以内</span>定罪的三分类速查表</strong>：</li></ul>
@@ -2752,7 +2799,8 @@
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州规则与联邦差异巨大，务必分清民刑： - <strong>民事案件</strong>：只能用<strong>重罪</strong>定罪弹劾，轻罪一律不行。</p>
 <p class="reading-part">- <strong>刑事案件</strong>：依 <strong>Proposition 8（第八号提案）</strong>，可用涉及 <strong>Moral Turpitude（道德败坏）</strong> 的重罪定罪弹劾（如诈骗、盗窃、故意伤害等显示随时准备作恶的犯罪），也可用涉及道德败坏的<strong>轻罪行为</strong>弹劾；两者仍受加州版利弊权衡约束。</p>
 <p class="reading-part"><strong>核心区别</strong>：加州的“道德败坏”比联邦的“不诚实”宽得多，所以在加州，<strong>盗窃可以用来弹劾</strong>！</p></div></div>
-<h3 class="sub-h3" id="sec-121" data-chapter="E"><span class="sub-pill">E.2(a)</span><span class="sub-text"><span class="key-emphasis">超过十年</span>的定罪</span></h3>
+<h3 class="sub-h3" id="sec-121" data-chapter="E"><span class="sub-pill">E.2(a)</span><span class="sub-text"><span class="key-emphasis">超过十年</span>的定罪
+<span class="heading-en" lang="en">Convictions More Than Ten Years Old</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text"><span class="key-emphasis">超过十年</span>的陈年旧案底，哪怕当年犯的是欺诈罪，也彻底失去“必进绿灯”，想翻旧账必须过全证据法最严苛的门槛还得提前书面打招呼。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong><span class="key-emphasis">10 年</span>起算点</strong>：从<strong>定罪之日</strong>或者<strong>出狱之日</strong>起算，<strong>以较晚者为准</strong>，至今已经超过 <strong><span class="key-emphasis">10 年</span></strong>。</li><li><strong>两项极严苛条件（含关键更正！）</strong>：<span class="key-emphasis">超过 10 年</span>的定罪原则上<strong>不能采纳</strong>，除非同时满足：<ol><li>证明价值<strong>有具体事实和情况的支持</strong>，并且<strong>实质性地超过</strong>其偏见影响（全证据规则中最偏向排除的测试之一！）；</li><li>提出方向对方发出了<strong>合理的书面通知</strong>，让对方有公平机会反驳。</li></ol></li><li><strong>适用范围</strong>：<strong>适用于所有类型的定罪，包括不诚实类犯罪</strong>（前文“不诚实类定罪总是可用”仅指 <span class="key-emphasis">10 年以内</span>）。</li></ul>
@@ -2760,7 +2808,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-121-1"><p class="reading-part"><span class="badge-no">✕</span> 证人 14 年前因电信诈骗定罪，13 年前出狱，今年出庭作证，对方在未发书面通知的情况下直接拿这份诈骗定罪弹劾。</p>
 <p class="reading-part"><strong>不可采纳</strong>：距出狱已超 10 年，哪怕是诈骗罪也须满足“具体事实支持+证明价值实质性超过偏见+合理书面通知”。</p></li><li class="ex-ok" id="example-121-2"><p class="reading-part"><span class="badge-ok">✓</span> 证人 14 年前因诈骗定罪，服刑 5 年后于 9 年前出狱。</p>
 <p class="reading-part">对方今天拿该诈骗定罪弹劾。<strong>必须采纳</strong>：以较晚的出狱之日算仅过 9 年，仍在 10 年之内，适用不诚实类犯罪必进规则。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-124" data-chapter="E"><span class="sub-pill">E.2(b)</span><span class="sub-text">赦免或撤销定罪</span></h3>
+<h3 class="sub-h3" id="sec-124" data-chapter="E"><span class="sub-pill">E.2(b)</span><span class="sub-text">赦免或撤销定罪
+<span class="heading-en" lang="en">Pardons or Annulments of Convictions</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">如果国家已经正式认定你是清白的，或者正式表彰你改过自新且你后来没再犯重罪，这笔旧账就彻底翻篇，不准拿来弹劾；未成年人的黑历史一般也封存不动。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>赦免或撤销定罪（两类禁用情形，<span class="key-emphasis">缺一不可</span>）</strong>：定罪不得用于弹劾，若：<ol><li>基于<strong>无罪认定</strong>而被赦免或撤销；<strong>或者</strong></li><li>基于 <strong>Rehabilitation（改过自新）</strong> 的认定而被赦免、撤销定罪或经过其他同等程序，<strong>并且此人之后没有再被判处重罪</strong>。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-124-1"><p class="reading-part"><span class="badge-no">✕</span> 证人 6 年前因入室盗窃定罪，3 年前州长认定其在服刑期间表现优异、已彻底改过自新而予以赦免，此后他未再犯任何重罪。</p>
@@ -2770,7 +2819,8 @@
 <p class="reading-part"><strong>可采纳</strong>：法定可处 1 年以上监禁即为重罪，不论实际是否坐牢。</p></li></ul></div></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：判定是不是重罪，看的是<strong>法定最高可判刑罚</strong>，绝不是法官<strong>实际判了多少</strong>！</p>
 <p class="reading-part">一条法定最高刑 <span class="key-emphasis">2 年</span>、但实际只判了缓刑或 <span class="key-emphasis">3 个月</span>监禁的罪，依然是重罪。</p></div></div>
-<h2 class="sec-h2" id="sec-127" data-chapter="E"><span class="sec-pill">E.3</span><span class="sec-text">具体行为事例</span></h2>
+<h2 class="sec-h2" id="sec-127" data-chapter="E"><span class="sec-pill">E.3</span><span class="sec-text">具体行为事例
+<span class="heading-en" lang="en">Specific Instances of Conduct</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">没被定罪的撒谎黑历史，交叉询问时可以拿来当面戳他，但他只要硬着头皮否认，你就只能认栽吞下，绝不准搬救兵或拿文件打脸。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>适用对象</strong>：<strong>没有定罪</strong>的具体行为，英文也常叫 <strong>Prior Bad Acts（先前不良行为）</strong>。</li><li><strong>准入条件</strong>：只有当该具体行为对证人<strong>诚实与否</strong>具有证明力（如简历造假、虚报差旅报销、伪造签名、对保险公司谎报损失），才可在<strong>交叉询问</strong>中发问（须有善意事实基础）。打架斗殴、酗酒等与诚实无关的行为不能问。</li><li><strong>严禁外部证据</strong>：<strong>Extrinsic Evidence（外部证据）</strong> 不能用来证明此类攻击或支持诚实品格的具体事例（唯一例外是上一节的刑事定罪可用定罪记录证明）。证人否认时，提问方被证人的回答“困住了”——<strong>Stuck with the Answer（必须接受回答）</strong>，不能另传证人或出示文件。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-127-1"><p class="reading-part"><span class="badge-ok">✓</span> / <span class="badge-no">✕</span> 证人作证后，律师凭善意线索在交叉询问中问：“你两年前求职时，是否在简历上谎称自己是名校硕士？”（<span class="badge-ok">✓</span> <strong>允许发问</strong>，涉及诚实）。</p>
@@ -2778,7 +2828,8 @@
 <p class="reading-part">（<span class="badge-no">✕</span> <strong>严禁外部证据</strong>，必须接受回答；也不能追问“公司是不是因此开除了你”）。</p></li></ul></div></li><li><strong>范围边界</strong>：该禁令仅针对以“证明诚实品格”为目的的具体事例。若同一件事能证明<strong>偏见</strong>，或与<strong>本案争点</strong>有关（作为实体证据/非枝节矛盾），则可以用外部证据。</li><li><strong>三条必记延伸边界</strong>：<ol><li><strong>不得借他人认定/后果绕过禁令</strong>：证人否认伪造签名后，不能接着问“那公司是不是因为这件事罚你停职 <span class="key-emphasis">30 天</span>”，这等于偷渡外部证据。</li><li><strong>逮捕不是行为本身</strong>：单纯“被逮捕”不能用来弹劾证人诚实品格（只代表警察怀疑）；<strong>可以问导致逮捕的行为本身</strong>（“你是否挪用过雇主的钱”），不能问“你是否因挪用被捕过”。<ul><li><strong>与 D 章关键对比</strong>：交叉询问被告的品格证人时，<strong>可以</strong>问“你是否听说他被捕过”，因为那是在检验品格证人对社区名声的了解程度，不是弹劾该证人本人。</li></ul><div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-127-2"><span class="badge-no">✕</span> 律师在交叉询问中问证人：“你去年是不是在酒吧跟人打架？”或“你去年是不是因涉嫌挪用公款被警察逮捕过？”<strong>均不可采纳</strong>：前者与诚实无关，后者问的是“逮捕”而非“挪用行为本身”。</li></ul></div></li><li><strong>可交叉询问诚实品格证人</strong>：若丁出庭作证称“丙很诚实”，对方可在交叉询问中问丁：“你知道丙伪造过报销单吗？”以检验丁的判断依据。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-127-3"><span class="badge-no">✕</span> 在加州民事车祸索赔案中，律师在交叉询问中问目击证人：“你去年是不是虚报过公司报销单？”<strong>不可采纳</strong>：加州民事案件连在交叉询问中用具体事例弹劾都不允许。</li></ul></div></li></ol></li></ul>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州规则分民刑且与联邦大相径庭： - <strong>民事案件</strong>：<strong>完全禁止</strong>用具体行为事例攻击证人可信性——<strong>连交叉询问都不行</strong>！</p>
 <p class="reading-part">- <strong>刑事案件</strong>：依 <strong>Proposition 8（第八号提案）</strong>，涉及 <strong>Moral Turpitude（道德败坏）</strong> 的具体行为可以用来弹劾，但仍受加州版利弊权衡约束。</p></div></div>
-<h2 class="sec-h2" id="sec-130" data-chapter="E"><span class="sec-pill">E.4</span><span class="sec-text">诚实品格</span></h2>
+<h2 class="sec-h2" id="sec-130" data-chapter="E"><span class="sec-pill">E.4</span><span class="sec-text">诚实品格
+<span class="heading-en" lang="en">Character for Truthfulness</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">没人质疑你家证人是个骗子之前，不准先拉一帮亲友团上台夸他“一诺千金”；只有对方先攻击了他的人品诚实度，你才能派人来洗白修复。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>证明方式</strong>：另传一名证人就某证人的诚实或不诚实品格作证，只能用 <strong>Reputation（名声）</strong> 或 <strong>Opinion（意见）</strong>，<strong>不能</strong>用具体事例。</li><li><strong>修复顺序（先攻后修）</strong>：证明证人<strong>诚实品格</strong>的好证据，只有在他的诚实品格已经受到攻击以后，才<span class="key-emphasis">可采纳</span>进行 <strong>Rehabilitation（修复）</strong>；无人攻击前不得抢先“加固”。</li><li><strong>什么算“攻击了诚实品格”？</strong><ul><li><strong>算攻击（开门允许修复）</strong>：用名声/意见说他不诚实；用不诚实的具体事例交叉询问他；用先前定罪弹劾他。</li><li><strong>一般不算攻击（不开修复门）</strong>：仅用先前不一致陈述弹劾（可能只是记错）；仅用偏见弹劾（可能只是无意偏向）；对方证人作出相反证言（仅是证言冲突）。至于以矛盾弹劾，视具体情形而定（如对方是否直指其故意撒谎）。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-130-2"><p class="reading-part"><span class="badge-no">✕</span> 被告仅在交叉询问中指出原告证人是原告的表弟（偏见），并出示其先前不一致的路口描述；原告随即传证人夸赞原告证人“为人极其诚实”。</p>
@@ -2786,19 +2837,22 @@
 <p class="reading-part"><strong>均采纳</strong>：前者有品格名声传闻例外放行，后者在诚实品格受攻击后合法修复，且意见证言无传闻问题。</p></li></ul></div></li></ul>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-130-1"><p class="reading-part"><span class="badge-no">✕</span> 原告的关键目击证人刚作完证，被告还没开口攻击其诚实，原告就传牧师作证“他在社区里素以诚实闻名”。</p>
 <p class="reading-part"><strong>不可采纳</strong>：诚实品格尚未受攻击，不能预先加固。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-133" data-chapter="E"><span class="sec-pill">E.5</span><span class="sec-text">感知、记忆与表达能力</span></h2>
+<h2 class="sec-h2" id="sec-133" data-chapter="E"><span class="sec-pill">E.5</span><span class="sec-text">感知、记忆与表达能力
+<span class="heading-en" lang="en">Capacity to Perceive, Remember, and Communicate</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">就算他是个一辈子不撒谎的老实人，大黑天没戴眼镜站在 50 米外，照样可能看走眼——这直接关系到证言准不准，所以完全可以用外部证据拆穿。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>攻击范围</strong>：证人准确观察、记忆或者陈述事实的能力（如案发时未戴眼镜、距离极远、光线昏暗、当晚醉酒、患有影响记忆的疾病、叙述表达能力受限）。</li><li><strong>核心考点</strong>：<strong>可以使用外部证据</strong>证明！感知和记忆能力直接决定证言准确度，绝非枝节问题，不受“具体行为事例禁用外部证据”的限制。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-133-1"><span class="badge-ok">✓</span> 目击证人在庭上信誓旦旦说自己在 50 米外看清了劫匪的脸，被告传唤该证人的眼科医生作证称其不戴眼镜只能看清约 5 米以内的物体，并提出当晚证人没戴眼镜的证据及路灯故障记录。<strong>均可采纳</strong>：感知能力可用外部证据证明。</li><li class="ex-ok" id="example-133-2"><p class="reading-part"><span class="badge-ok">✓</span> 车祸证人在庭上声称记忆清晰，被告传急诊医生并出示病历，证明证人车祸当晚血液酒精浓度极高、处于严重醉酒状态。</p>
 <p class="reading-part"><strong>可采纳</strong>：案发时醉酒影响观察与记忆能力，可用外部证据。</p></li></ul></div></li></ul>
-<h2 class="sec-h2" id="sec-136" data-chapter="E"><span class="sec-pill">E.6</span><span class="sec-text">偏见</span></h2>
+<h2 class="sec-h2" id="sec-136" data-chapter="E"><span class="sec-pill">E.6</span><span class="sec-text">偏见
+<span class="heading-en" lang="en">Bias</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">拿了钱、签了减刑协议、是对方亲爹或死对头——只要存在立场偏心，永远相关，而且当面不承认照样能拿外部证据拍桌上。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>四大类型</strong>：<strong>Bias（偏向）</strong>、<strong>Motive（动机）</strong>、<strong>Partiality（偏袒）</strong>、<strong>Corruption（被收买）</strong>，在弹劾中<strong>始终相关</strong>。<ul><li>常见场景：亲属、雇佣、恋人关系；与一方结仇；能从案件胜负中获利；与检方达成减刑或不起诉合作协议；收受贿赂。</li></ul></li><li><strong>核心考点——允许外部证据</strong>：联邦证据规则虽无专门条文，但联邦最高法院明确承认偏见弹劾，联邦通行做法<strong>允许使用外部证据</strong>证明偏见，不受“具体行为事例禁用外部证据”的限制。</li><li><strong>询问基础</strong>：联邦规则条文未强制要求先在交叉询问中给证人承认或否认的机会，但许多法院和州证据法要求先打基础；<strong>写 Essay 最稳妥的做法</strong>：先在交叉询问中提问，证人否认后再用外部证据证明。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-136-1"><p class="reading-part"><span class="badge-ok">✓</span> 刑事案中检方证人指认被告，辩方在交叉询问中问“检方是不是答应撤销你自己的毒品案，换你今天来指认”，证人否认。</p>
 <p class="reading-part">辩方随即出示检方与该证人签署的合作不起诉协议。<strong>可采纳</strong>：偏见与动机可用外部证据证明。</p></li><li class="ex-ok" id="example-136-3"><p class="reading-part"><span class="badge-ok">✓</span> 某教会因土地纠纷起诉开发商，被告在交叉询问中问原告证人“你是不是该教会的财务长老，并且出资认购了这块地的建设债券”，证人否认后被告出示认购凭据。</p>
 <p class="reading-part"><strong>可采纳</strong>：这证明的是经济利益与偏见，并非攻击宗教信仰本身。</p></li></ul></div></li><li><strong>宗教信仰的红线（补充考点）</strong>：<ul><li>证人的宗教信仰或观点<strong>不能</strong>用来攻击或支持其可信性（例如不能说“他是无神论者，宣誓对他没约束力”）。宗教信仰也不影响作证资格（详见 F 章）。</li><li><strong>例外</strong>：如果同一事实能显示<strong>偏见或利益</strong>（例如证人与一方同属某教会，而该教会与本案诉讼结果有直接利害关系），则<strong>可以</strong>用来证明偏见。</li></ul></li></ul>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-136-2"><span class="badge-no">✕</span> 辩方在交叉询问中问证人“你是不是从来不信神，所以根本不在乎法庭宣誓”。<strong>不可采纳</strong>：不得用宗教信仰攻击证人可信性。</li></ul></div>
-<h2 class="sec-h2" id="sec-139" data-chapter="E"><span class="sec-pill">E.7</span><span class="sec-text">以矛盾弹劾与枝节问题</span></h2>
+<h2 class="sec-h2" id="sec-139" data-chapter="E"><span class="sec-pill">E.7</span><span class="sec-text">以矛盾弹劾与枝节问题
+<span class="heading-en" lang="en">Impeachment by Contradiction and Collateral Matters</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证人吹牛说错话当然能拆台，但如果他只是记错了当天外套颜色这种鸡毛蒜皮的小事，只能嘴上问两句，法院绝不陪你另传证人扯皮。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>Impeachment by Contradiction（以矛盾弹劾）</strong>：用证据证明证人所述的某个事实不真实，从而削弱其整体证言的可信性。既可通过交叉询问让证人自认——<strong>Intrinsic Evidence（内部证据）</strong>，也可在允许时通过外部证据反驳。</li><li><strong>Collateral-Evidence Rule（枝节问题规则）</strong>：<ul><li><strong>枝节问题</strong>：与本案争点无关、也没有独立弹劾用途、仅仅用来说明“证人记错了/说错了”的细枝末节。对枝节问题<strong>不能用外部证据</strong>反驳，只能在交叉询问中发问并接受回答。（第 1 节中“先前不一致陈述不得就枝节问题提外部证据”正是此规则的应用。）</li><li><strong>非枝节问题（<span class="key-emphasis">可用外部证据</span>）</strong>：被矛盾的事实<strong>与本案核心争点有关</strong>，或者本身具有<strong>独立弹劾用途</strong>（如显示偏见、影响感知能力）。</li></ul></li><li><strong>核心区分：具体行为事例 vs 以矛盾弹劾</strong>：<ul><li>同一件过去的行为，如果只为说明“证人品格不诚实” → 按第 3 节，<strong>不能用外部证据</strong>。</li><li>如果用来<strong>直接反驳证人在本案中就与争点有关的事项所作的证言</strong> → 属于以矛盾弹劾，<strong>可以用外部证据</strong>（典型情形：被告自己说了过头的话，等于主动开门）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-139-3"><p class="reading-part"><span class="badge-ok">✓</span> 刑事毒品案中，被告在直接询问中主动宣称“我这辈子从来没有碰过毒品”，检方随即传证人出庭作证被告去年曾向其购买过毒品。</p>
@@ -2807,7 +2861,8 @@
 <p class="reading-part">被告想传超市店员出庭证明证人那天穿的是蓝色羽绒服。</p>
 <p class="reading-part"><strong>不可采纳</strong>：衣服颜色与事故争点和感知能力无关，属枝节问题，禁止使用外部证据。</p></li><li class="ex-ok" id="example-139-2"><p class="reading-part"><span class="badge-ok">✓</span> 同上案，被告传证人的外地同事出庭作证，并出示航空登机记录，证明事故当天证人根本在另一座城市出差。</p>
 <p class="reading-part"><strong>可采纳</strong>：证人是否在现场直接关系其感知能力与核心事实，不是枝节问题，可用外部证据。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-142" data-chapter="E"><span class="sec-pill">E.8</span><span class="sec-text">弹劾传闻陈述人</span></h2>
+<h2 class="sec-h2" id="sec-142" data-chapter="E"><span class="sec-pill">E.8</span><span class="sec-text">弹劾传闻陈述人
+<span class="heading-en" lang="en">Impeaching a Hearsay Declarant</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">人没到法庭，但他的话靠<span class="key-emphasis">传闻例外</span>进了法庭，对方总不能吃哑巴亏——照样能像弹劾活生生坐堂上的证人一样拆他的台，而且根本不用先问他同不同意。</span></div>
 <div class="block-label" data-chapter="E">核心规则</div>
 <ul><li><strong>适用情形</strong>：一方依据某个<span class="key-emphasis">传闻例外</span>，或依据代理人、雇员、共谋者陈述等<span class="key-emphasis">非传闻</span>规则，将某人的庭外陈述采纳为证据，而该 <strong>Declarant（陈述人）</strong> 本人并未出庭。</li><li><strong>同等攻击与修复</strong>：因为陪审团实际在评估这位未出庭陈述人的可信度，对方可以像弹劾出庭证人一样攻击他（凡假如其出庭作证时<span class="key-emphasis">可采纳</span>的任何弹劾证据，皆可使用）；其可信性受攻击后，提出方也可以相应修复。</li><li><strong>两大特别优待</strong>：<ol><li><strong>豁免“先给机会”要件</strong>：可以用陈述人的其他不一致陈述或行为弹劾他，<strong>不论这些陈述是什么时候作出的</strong>（庭外陈述之前或之后皆可），也<strong>不论陈述人是否有机会解释或否认</strong>（第 1 节 a 款的程序门槛不适用）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-142-1"><p class="reading-part"><span class="badge-ok">✓</span> 车祸现场甲惊恐地对警察大喊“是黑车闯红灯”，该话作为激动陈述被采纳，甲本人因故未出庭。</p>
@@ -2815,12 +2870,14 @@
 <p class="reading-part"><strong>可采纳</strong>：无需先让甲有机会解释或否认，且丙转述的甲第二天的话即便属传闻也可用作弹劾。</p></li><li class="ex-ok" id="example-142-2"><p class="reading-part"><span class="badge-ok">✓</span> 同上案，原告随后针对被告揭露甲有诈骗定罪的弹劾，提出证人就甲在社区里诚实的名声作证。</p>
 <p class="reading-part"><strong>可采纳</strong>：未出庭陈述人的诚实品格受攻击后，提出方同样有权修复。</p></li></ul></div></li><li><strong>弹劾材料本身可以是传闻</strong>：用来弹劾的不一致陈述即使本身是传闻也<span class="key-emphasis">可采纳</span>，因为此时不是用来证明内容为真，只是用来揭示陈述人前后矛盾。</li></ol></li><li><strong>不诚实具体行为的延伸（补充）</strong>：未出庭陈述人的诚实品格，同样可以用不诚实的具体行为来攻击（例如在交叉询问转述其话语的在庭证人时，发问该陈述人是否曾在求职申请上撒谎）。至于陈述人未出庭时“禁止外部证据”的限制具体如何适用，联邦法院看法不一，无需背诵。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-142-3"><p class="reading-part"><span class="badge-ok">✓</span> 某未出庭共谋者的庭外陈述被检方依共谋者规则采纳，辩方在交叉询问转述该陈述的在庭证人时，追问该未出庭共谋者是否曾在贷款申请表上伪造收入证明。</p>
 <p class="reading-part"><strong>可采纳</strong>：未出庭陈述人的诚实品格亦可用不诚实具体行为攻击。</p></li></ul></div></li></ul>
-<section class="chapter-opener" id="sec-145" data-chapter="F">  <div class="ch-top">    <div class="ch-letter">F</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER F · 共 8 节</div>      <h1 class="ch-heading">F 证据的提出</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-146"><b>F.1</b> 唤起记忆</a><a class="ch-chip" href="#sec-151"><b>F.2</b> 询问的方式与顺序</a><a class="ch-chip" href="#sec-155"><b>F.3</b> 司法认知</a><a class="ch-chip" href="#sec-160"><b>F.4</b> 推定</a><a class="ch-chip" href="#sec-164"><b>F.5</b> 普通证人的证言</a><a class="ch-chip" href="#sec-168"><b>F.6</b> 作证资格</a><a class="ch-chip" href="#sec-171"><b>F.7</b> 专家证言</a><a class="ch-chip" href="#sec-177"><b>F.8</b> 异议、前提问题与规则适用范围</a></div></section>
+<section class="chapter-opener" id="sec-145" data-chapter="F">  <div class="ch-top">    <div class="ch-letter">F</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER F · 共 8 节</div>      <h1 class="ch-heading">F 证据的提出
+<span class="heading-en" lang="en">Presentation of Evidence</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-146"><b>F.1</b> 唤起记忆</a><a class="ch-chip" href="#sec-151"><b>F.2</b> 询问的方式与顺序</a><a class="ch-chip" href="#sec-155"><b>F.3</b> 司法认知</a><a class="ch-chip" href="#sec-160"><b>F.4</b> 推定</a><a class="ch-chip" href="#sec-164"><b>F.5</b> 普通证人的证言</a><a class="ch-chip" href="#sec-168"><b>F.6</b> 作证资格</a><a class="ch-chip" href="#sec-171"><b>F.7</b> 专家证言</a><a class="ch-chip" href="#sec-177"><b>F.8</b> 异议、前提问题与规则适用范围</a></div></section>
 <p class="reading-part">这一章专门讲证据在法庭上究竟是怎么“端上桌”的：证人突然卡壳记不起来怎么办？</p>
 <p class="reading-part">律师提问有哪些规矩和红线？哪些板上钉钉的常识不用举证、哪些推定能直接帮你省力？</p>
 <p class="reading-part">普通老百姓和专业大牛分别能发表什么意见？谁有资格站上证人席？</p>
 <p class="reading-part">最后，如果对证据裁定不服该怎么提异议、哪些门槛问题归法官拍板、哪些归陪审团判断，以及这套证据规则到底在哪些程序里作数。</p>
-<h2 class="sec-h2" id="sec-146" data-chapter="F"><span class="sec-pill">F.1</span><span class="sec-text">唤起记忆</span></h2>
+<h2 class="sec-h2" id="sec-146" data-chapter="F"><span class="sec-pill">F.1</span><span class="sec-text">唤起记忆
+<span class="heading-en" lang="en">Refreshing Recollection</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证人脑子一时短路，律师拿张纸条帮他“点醒”记忆，真正算证据的是证人想起来后亲口说的话，不是那张纸条。</span></div>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -2971,7 +3028,8 @@
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：考题如果说“检方把警官用来唤起记忆的笔记作为证据提交，法院应采纳”，<strong>直接排除</strong>！</p>
 <p class="reading-part">提出方<span class="key-emphasis">绝对不能</span>靠唤起记忆的便车把文件塞进证据卷宗，只有对方才有这个权利。</p></div></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州对唤起记忆文书的披露比联邦<strong>更严</strong>——无论证人是在<strong>作证时</strong>还是<strong>作证之前</strong>用文书唤起记忆，只要对方要求，就<strong>必须</strong>提出这份文书（不需要像联邦那样对“作证前”的材料再去衡量公正需要）；如果不提出，证人就这一事项的证言将被<strong>删除</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-151" data-chapter="F"><span class="sec-pill">F.2</span><span class="sec-text">询问的方式与顺序</span></h2>
+<h2 class="sec-h2" id="sec-151" data-chapter="F"><span class="sec-pill">F.2</span><span class="sec-text">询问的方式与顺序
+<span class="heading-en" lang="en">Mode and Order of Examination</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法庭问话不是菜市场吵架，法官握着“控场遥控器”，谁先问、能不能诱导、哪些证人必须出去回避，全都有章法。</span></div>
 <div class="block-label block-label-procedure" data-chapter="F">控场总原则与询问顺序</div>
 <p class="reading-part">法院对询问证人和提出证据的方式与顺序进行合理控制，服务于<strong>三大目标</strong>：</p>
@@ -3012,7 +3070,8 @@
 <p class="reading-part"><strong>结论：法院有权另行命令禁止向被排除证人透露或使其接触庭审证言。</strong>（符合 2023 年 12 月修订规则。）</p></li></ul></div></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：遇到“某证人已经作完证了，所以不能被命令退庭”的选项，<strong>立刻排雷</strong>！</p>
 <p class="reading-part">只要他还有可能被再次传唤，就不属于四大例外，法官依然可以让他退庭。</p></div></div>
-<h2 class="sec-h2" id="sec-155" data-chapter="F"><span class="sec-pill">F.3</span><span class="sec-text">司法认知</span></h2>
+<h2 class="sec-h2" id="sec-155" data-chapter="F"><span class="sec-pill">F.3</span><span class="sec-text">司法认知
+<span class="heading-en" lang="en">Judicial Notice</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">大家闭着眼都知道的常识、或者翻个权威工具书就能秒查的铁事实，别浪费时间举证了，法官直接“盖章认证”——但刑事案件里<span class="key-emphasis">绝不能</span>剥夺陪审团说“不”的权利。</span></div>
 <div class="block-label block-label-procedure" data-chapter="F">适用要件与程序</div>
 <p class="reading-part"><strong>Judicial Notice（司法认知）</strong> 是指法院不经举证直接认定某个 <strong>Adjudicative Fact（裁判事实）</strong>。</p>
@@ -3046,7 +3105,8 @@
 <p class="reading-part"><strong>结论：不当。</strong>（法官个人知识不等于辖区众所周知或权威可查。）</p></li></ul></div></li><li><strong>刑事案件的上诉时间禁区</strong>：在<strong>刑事陪审团审判</strong>中，上诉法院<strong>不能在上诉阶段第一次认知对被告不利的事实</strong>——因为一审刑事陪审团本来有权拒绝接受该事实，上诉时首次认知会直接剥夺这项宪法保护。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-155-4"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>刑事上诉法院首次补认不利事实</strong>：</span>一审检方忘了证明案发地归属某县，被告被定罪后上诉，检方请上诉法院直接司法认知案发地在县界内。</p>
 <p class="reading-part"><strong>结论：刑事陪审团审判中不得在上诉时首次认知对被告不利的事实。</strong>（剥夺了陪审团拒绝接受的机会。）</p></li></ul></div></li><li><strong>认知不是提交证据</strong>：法院翻阅权威日历、地图或年鉴进行司法认知时，这些资料并没有作为证据提交，因此<strong>不受<span class="key-emphasis">传闻规则</span>审查</strong>。</li></ol>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：看到刑事案件里法官说“本庭已司法认知 X 事实，陪审团必须视其为已证明”，<strong>百分之百违宪错误</strong>！记住口诀：<strong>民必认、刑可拒</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-160" data-chapter="F"><span class="sec-pill">F.4</span><span class="sec-text">推定</span></h2>
+<h2 class="sec-h2" id="sec-160" data-chapter="F"><span class="sec-pill">F.4</span><span class="sec-text">推定
+<span class="heading-en" lang="en">Presumptions</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法律帮你搭个“逻辑跳板”——你只要把前一步基础事实证明了，法律就先替你假定后一步结论成立；但在联邦民事案里，只要对方掏出反证，这层假定就像泡泡一样“啪”地破掉。</span></div>
 <div class="block-label" data-chapter="F">基础概念与分类</div>
 <p class="reading-part"><strong>Presumption（推定）</strong> 是指一方证明了<strong>基础事实</strong>后，事实认定者必须认定<strong>推定事实</strong>，除非对方提出相反证据。</p>
@@ -3081,7 +3141,8 @@
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：联邦民事推定题，盯着两个极端选项杀——既不能说“转移了说服责任”，也不能说“一有反证法官就直接判对方赢”。</p>
 <p class="reading-part">正解永远是：<strong>推定消失，交由陪审团权衡全部证据</strong>。</p></div></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州把可反驳的推定明确拆成两类： 1. <strong>影响提出证据责任的推定</strong>：机制与联邦“泡沫破裂”一致，对方提出反证，推定即消失； 2. <strong>影响证明责任的推定</strong>：基于<strong>公共政策</strong>而设立，会真正把<strong>说服责任</strong>转移给对方，对方必须切实证明推定事实不存在才能推翻。</p></div></div>
-<h2 class="sec-h2" id="sec-164" data-chapter="F"><span class="sec-pill">F.5</span><span class="sec-text">普通证人的证言</span></h2>
+<h2 class="sec-h2" id="sec-164" data-chapter="F"><span class="sec-pill">F.5</span><span class="sec-text">普通证人的证言
+<span class="heading-en" lang="en">Lay Witness Testimony</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">普通证人上台只准说自己亲眼看到、亲耳听到的事；想顺带发表点“大白话看法”也行，但<span class="key-emphasis">绝不能</span>冒充法官下法律结论，也不能冒充专家讲专业知识。</span></div>
 <div class="block-label" data-chapter="F">普通证人的两大基本门票</div>
 <p class="reading-part"><strong>Lay Witness（普通证人）</strong> 是指案件中任何不是作为专家被传唤作证的人。其证言可采必须先满足两项门槛：</p>
@@ -3113,7 +3174,8 @@
 </tbody></table></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-164-1"><span class="example-heading"><span class="badge-ok">✓</span> <strong>酒吧目击者判断“喝醉了”</strong>：</span>证人作证说：“车祸前我在酒吧看见被告，他说话大舌头、走路直晃悠，我觉得他喝醉了。”<strong>结论：可采。</strong>（基于亲身感知、对陪审团有帮助且无需专门知识。）</li></ul></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：普通证人辨认笔迹有个高频暗坑——必须是“原本就熟悉”（如共事多年的同事、家人），如果是<strong>为了这次诉讼才专门去熟悉</strong>的，普通证人就没资格发表笔迹意见，那属于笔迹鉴定专家的活儿。</p></div></div>
-<h2 class="sec-h2" id="sec-168" data-chapter="F"><span class="sec-pill">F.6</span><span class="sec-text">作证资格</span></h2>
+<h2 class="sec-h2" id="sec-168" data-chapter="F"><span class="sec-pill">F.6</span><span class="sec-text">作证资格
+<span class="heading-en" lang="en">Witness Competency</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">现代证据法对证人席极度宽容——小孩、病人、有前科的人通常都能上台讲，真假让陪审团去判；唯独主审法官和正在办这案子的陪审员不能客串证人，而且陪审团关门评议的“内部秘密”绝不准外泄。</span></div>
 <div class="block-label" data-chapter="F">四大作证资格规则</div>
 <ol><li><strong>总原则：推定人人有资格</strong><ul><li>除非规则另有规定，每个人都被推定具备作证资格。</li><li><strong>四大绝不当然剥夺资格的因素</strong>：<strong>年龄</strong>（如五岁孩童）、<strong>精神障碍</strong>、<strong>曾被定罪（有前科）</strong>、<strong>宗教信仰</strong>。</li><li>证人能否准确感知、记忆和叙述，或是否理解必须说真话，原则上只影响<strong>可信性</strong>（交由陪审团判断）。只有当证人连<strong>最低底线</strong>都达不到（完全无法回忆并叙述所感知之事，或完全不理解如实作证义务）时，法院才会排除。</li><li><strong>州法规则</strong>：民事案件中，若请求或抗辩的裁判规则由州法提供，证人资格<strong>依州法</strong>决定（与特权、推定的联邦/州法划分逻辑一致）。</li><li><strong>重申宗教信仰禁区</strong>（呼应 E 章）：宗教信仰既不影响作证资格，也<span class="key-emphasis">绝不能</span>用来攻击或支持证人的可信性。</li></ul></li><li><strong>宣誓（Oath）或郑重声明（Affirmation）</strong><ul><li>作证前，证人必须通过 <strong>Oath（宣誓）</strong> 或 <strong>Affirmation（郑重声明）</strong> 承诺如实作证。</li><li>形式只要能唤起如实作证的责任感即可，<strong>不要求任何特定宗教形式</strong>；不信教的人可用郑重声明替代宣誓。</li></ul></li><li><strong>主审法官<span class="key-emphasis">绝对不能</span>作证</strong><ul><li>主审法官不得在其主持的审判中作为证人作证。</li><li><strong>自动保全</strong>：当事人<strong>无需当场提出异议</strong>，即可在上诉时主张该错误。</li></ul></li><li><strong>陪审员的双重禁止与三大例外</strong><ul><li><strong>审判中禁作证</strong>：陪审员不能在自己所属的陪审团面前作为证人作证；若被传唤作证，法院必须给当事人在<strong>陪审团不在场时</strong>提出异议的机会。</li><li><strong>裁决后查验禁令（高频必考）</strong>：在对裁决效力进行调查时，陪审员<strong>不得</strong>就以下内容作证，法院也不得接受此类宣誓书或陈述：<ol><li>评议中的任何陈述或事件；</li><li>任何事物对自己或其他陪审员投票的影响；</li><li>任何陪审员作出裁决的心理过程。</li></ol><div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-168-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>陪审员事后反悔说理解错了法律</strong>：</span>被告败诉后找来两名陪审员写宣誓书，称他们误把民事“优势证据”理解成了“排除合理怀疑”，还有人因赶飞机才勉强妥协投票。</p>
@@ -3141,7 +3203,8 @@
 <p class="reading-part"><strong>结论：两人均有作证资格。</strong>（年龄、精神病史和前科不剥夺资格，只影响陪审团对其可信性的评价。）</p></li></ul></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：MBE 遇到“五岁小孩 / 精神疾病患者 / 重罪前科犯有没有资格作证”，选项只要说“没有作证资格（incompetent）”，<strong>十有八九是错的</strong>！</p>
 <p class="reading-part">另外，陪审团内部再离谱（比如急着回家、误解法条），只要没有<strong>外来信息</strong>、<strong>外部施压</strong>或<strong>填表笔误</strong>，一律不准翻旧账。</p></div></div>
-<h2 class="sec-h2" id="sec-171" data-chapter="F"><span class="sec-pill">F.7</span><span class="sec-text">专家证言</span></h2>
+<h2 class="sec-h2" id="sec-171" data-chapter="F"><span class="sec-pill">F.7</span><span class="sec-text">专家证言
+<span class="heading-en" lang="en">Expert Testimony</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法官是科学法庭的“安检守门人”，专家不能光靠头衔唬人，方法必须靠谱、落地必须扎实；而且专家能看不可采的材料来形成观点，但刑事案里<span class="key-emphasis">绝不能</span>替陪审团给被告的“主观心理状态”定性。</span></div>
 <div class="block-label" data-chapter="F">五项准入条件与 <span class="key-emphasis">2023 年 12 月</span>修订重点</div>
 <p class="reading-part"><strong>Expert Testimony（专家证言）</strong> 必须<strong>全部满足</strong>以下五项条件方<span class="key-emphasis">可采纳</span>：</p>
@@ -3164,7 +3227,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-171-4"><span class="example-heading"><span class="badge-no">✕</span> <strong>骨科专家跨界点评心脏病</strong>：</span>原告请资深骨科主任在庭上评价车祸是否诱发了原告的冠心病发作。<strong>结论：不可采。</strong>（专家资格按具体议题判断，不得越界。）</li></ul></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p class="reading-part"><strong>加州考生注意</strong>：加州在专家证言上有<strong>两大核心区别</strong>： 1. <strong>Kelly-Frye Standard（凯利-弗莱标准）</strong>：对于<strong>新的科学方法</strong>，加州不采用联邦 Daubert 多因素测试，而要求该方法在相关科学界已被<strong>普遍接受</strong>；此外，加州法官对专家意见同样负有守门职责。</p>
 <p class="reading-part">2. <strong>庭外具体事实转述禁令</strong>：在加州，专家<strong>不能</strong>把与本案<strong>具体事实</strong>有关的庭外陈述，当作真实的依据转述给陪审团，除非这些陈述本身<span class="key-emphasis">可以采纳</span>，或符合某项<span class="key-emphasis">传闻例外</span>。</p></div></div>
-<h2 class="sec-h2" id="sec-177" data-chapter="F"><span class="sec-pill">F.8</span><span class="sec-text">异议、前提问题与规则适用范围</span></h2>
+<h2 class="sec-h2" id="sec-177" data-chapter="F"><span class="sec-pill">F.8</span><span class="sec-text">异议、前提问题与规则适用范围
+<span class="heading-en" lang="en">Objections, Preliminary Questions, and Scope of the Rules</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">程序细节定成败——庭上没留痕上诉就吃哑巴亏；门槛问题分清“法官自己拍板”还是“只看够不够给陪审团看”；最后记住，出了正式庭审，很多程序里只有特权规则还在岗。</span></div>
 <div class="block-label" data-chapter="F">一、异议与举证说明（上诉保全规则）</div>
 <p class="reading-part">一方要以证据裁定有误为由上诉，<span class="key-emphasis">必须同时满足</span>：<strong>错误影响了实质权利</strong>，且<strong>在记录上得到适当保全</strong>：</p>
@@ -3206,11 +3270,13 @@
 <ul><li><strong>特权规则</strong>：<strong>无处不在</strong>，适用于<strong>所有程序和所有阶段</strong>。</li><li><strong>除特权外，证据规则不适用于以下场合</strong>：<ol><li>法院决定前提事实；</li><li><strong>Grand Jury（大陪审团）</strong> 程序；</li><li>杂项程序：<strong>引渡、签发逮捕令或搜查令、刑事预审、量刑、缓刑或监外监管的准许与撤销、保释</strong>等程序。</li></ol><div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-177-4"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>量刑听证中采用传闻</strong>：</span>被告被定罪后进入量刑听证，检方提交了一份未出庭邻居的书面投诉信（纯传闻）说明被告平时品行恶劣。</p>
 <p class="reading-part"><strong>结论：不违反证据规则。</strong>（量刑程序不适用除特权以外的证据规则。）</p></li></ul></div></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：记住两个常考反转——第一，法官审理前提问题时<strong>可以</strong>看传闻，但<strong><span class="key-emphasis">绝不能</span></strong>强行看受特权保护的材料（比如律师-客户保密邮件）；第二，<strong>大陪审团和量刑听证</strong>都可以用传闻，但特权规则照样锁死，谁也不能碰！</p></div></div>
-<section class="chapter-opener" id="sec-183" data-chapter="G">  <div class="ch-top">    <div class="ch-letter">G</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER G · 共 4 节</div>      <h1 class="ch-heading">G 传闻</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-184"><b>G.1</b> 传闻与非传闻</a><a class="ch-chip" href="#sec-195"><b>G.2</b> 不属于传闻的陈述</a><a class="ch-chip" href="#sec-208"><b>G.3</b> 传闻例外</a><a class="ch-chip" href="#sec-258"><b>G.4</b> 对质权</a></div></section>
+<section class="chapter-opener" id="sec-183" data-chapter="G">  <div class="ch-top">    <div class="ch-letter">G</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER G · 共 4 节</div>      <h1 class="ch-heading">G 传闻
+<span class="heading-en" lang="en">Hearsay</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-184"><b>G.1</b> 传闻与非传闻</a><a class="ch-chip" href="#sec-195"><b>G.2</b> 不属于传闻的陈述</a><a class="ch-chip" href="#sec-208"><b>G.3</b> 传闻例外</a><a class="ch-chip" href="#sec-258"><b>G.4</b> 对质权</a></div></section>
 <p class="reading-part">传闻是证据法篇幅最大、也是选择题与作文双料重头戏的一章。</p>
 <p class="reading-part">面对任何一句庭外的话，千万别凭语感乱猜，严格按以下<strong>四步固定骨架</strong>推进：</p>
 <ol><li><strong>定性</strong>：提出方用这句话证明什么？推理链是否依赖这句话的内容为真？不依赖就是<span class="key-emphasis">非传闻</span>，直接过关。</li><li><strong>找排除</strong>：如果属于传闻，先查它是否落入联邦规则明文规定的三类<strong>Hearsay Exclusions（不属于传闻的陈述）</strong>。</li><li><strong>找例外</strong>：如果不属于排除，再按“陈述人是否需要不能出庭”两大战营寻找<strong>Hearsay Exception（<span class="key-emphasis">传闻例外</span>）</strong>。</li><li><strong>查宪法</strong>：如果是<strong>刑事案件</strong>且由<strong>检方</strong>提出，无论前面找到多完美的<span class="key-emphasis">传闻例外</span>，最后必须单独加测一道宪法门槛——<strong>Confrontation Clause（<span class="key-emphasis">对质条款</span>）</strong>。</li></ol>
-<h2 class="sec-h2" id="sec-184" data-chapter="G"><span class="sec-pill">G.1</span><span class="sec-text">传闻与<span class="key-emphasis">非传闻</span></span></h2>
+<h2 class="sec-h2" id="sec-184" data-chapter="G"><span class="sec-pill">G.1</span><span class="sec-text">传闻与<span class="key-emphasis">非传闻</span>
+<span class="heading-en" lang="en">Hearsay and Nonhearsay</span></span></h2>
 <p class="reading-part">这一节解决最根本的问题：究竟什么叫传闻，多层嵌套怎么拆，以及哪些看似庭外的话其实根本不是传闻。</p>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -3307,7 +3373,8 @@
 <text x="360" y="298" text-anchor="middle" fill="#92400e" font-size="8.6" font-weight="700">加州区别：801(d)归为「传闻例外」｜雇员陈述更窄(须替代责任或授权)｜无剩余例外｜共谋须独立证据｜先不一致早不需宣誓</text>
   </svg>
 </figure>
-<h3 class="sub-h3" id="sec-185" data-chapter="G"><span class="sub-pill">G.1(a)</span><span class="sub-text">传闻的定义</span></h3>
+<h3 class="sub-h3" id="sec-185" data-chapter="G"><span class="sub-pill">G.1(a)</span><span class="sub-text">传闻的定义
+<span class="heading-en" lang="en">Definition of Hearsay</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法庭不让随便拿别人私下说过的话当实锤，是因为说话的人没坐在证人席上接受交叉询问，陪审团没法检验他当时到底看清了没有、记错了没有、有没有撒谎、话说得清不清楚。</span></div>
 <div class="block-label" data-chapter="G">核心构成要件</div>
 <p class="reading-part"><strong>Hearsay（传闻）</strong><span class="key-emphasis">必须同时满足</span>两个要件，<span class="key-emphasis">原则上不可采纳</span>，除非落入排除或例外：</p>
@@ -3325,7 +3392,8 @@
 <p class="reading-part">——仍是传闻（虽然说话人就在庭上，但这句旧话是在庭外说的），必须另找排除或例外。</p></li><li class="ex-no" id="example-185-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>指认嫌疑人</strong>：</span>警察问“谁抢了你的包”，被害人一句话没说，直接伸手指向被告。</p>
 <p class="reading-part">检方用来证明被告就是抢劫犯。——属于陈述（有明确主张意图的非言语行为），构成传闻，需找辨认陈述等依据。</p></li><li class="ex-ok" id="example-185-4"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>船长登船出海</strong>：</span>海难赔偿案中，船东证明经验丰富的船长仔细检查船体后，带着妻子和孩子一起登船出海，用来证明船当时是适航的。</p>
 <p class="reading-part">——不是陈述也不是传闻（船长登船是为了航行，不是为了向别人“宣称”船很安全，缺乏主张意图）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-189" data-chapter="G"><span class="sub-pill">G.1(b)</span><span class="sub-text">多重传闻</span></h3>
+<h3 class="sub-h3" id="sec-189" data-chapter="G"><span class="sub-pill">G.1(b)</span><span class="sub-text">多重传闻
+<span class="heading-en" lang="en">Hearsay Within Hearsay</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">套娃式的转述，外层包装合法不代表里层货色合格，必须一层一层剥开，每一层都拿到“通行证”，最里面的话才能用来证明是真的。</span></div>
 <div class="block-label" data-chapter="G">核心规则</div>
 <p class="reading-part"><strong>Hearsay within Hearsay（多重传闻）</strong>是指一份证据里包含两层或更多层的庭外陈述。</p>
@@ -3337,7 +3405,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-189-1"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>病历里记录追究责任的话</strong>：</span>医院病历写着“病人称是被告把他推下楼梯的”。</p>
 <p class="reading-part">——外层病历可走业务记录例外；但内层“是被告推的”是在追究过错责任，通常与医疗诊断或治疗无关，进不了医疗例外，整句关于“被告推人”的部分不可采。</p></li><li class="ex-ok" id="example-189-3"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>双层通行证都齐全</strong>：</span>医院急诊护理记录写着“病人捂着胸口大叫‘我心口像被刀扎一样剧痛’”。</p>
 <p class="reading-part">——外层护理记录走业务记录例外，内层病人诉痛走医疗诊断治疗或当时身体状况例外，两层均过关，可采。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-192" data-chapter="G"><span class="sub-pill">G.1(c)</span><span class="sub-text"><span class="key-emphasis">非传闻</span>用途</span></h3>
+<h3 class="sub-h3" id="sec-192" data-chapter="G"><span class="sub-pill">G.1(c)</span><span class="sub-text"><span class="key-emphasis">非传闻</span>用途
+<span class="heading-en" lang="en">Nonhearsay Uses of Statements</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">如果我不靠这句话“是真的”就能完成逻辑推理，只在乎“这句话被说过”，那它压根不是传闻，直接跳过传闻大门。</span></div>
 <div class="block-label" data-chapter="G">四种高频<span class="key-emphasis">非传闻</span>用途</div>
 <p class="reading-part">判断秘诀：把提出方的推理链一步步写出来，看中间是否需要“这句话是真的”。</p>
@@ -3373,7 +3442,8 @@
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>： 1. <strong><span class="key-emphasis">非传闻</span>用途也有边界</strong>：用“顾客提醒三号通道有油”证明店主知情，不等于证明地上真的有油，更不等于证明店主有过失——原告仍需用监控或目击证人另行证明油确实存在，且店主知情后未在合理时间内清理。</p>
 <p class="reading-part">2. <strong>区分间接证据与心理状态例外</strong>：“我是拿破仑”是间接推断心理状态，属于<strong><span class="key-emphasis">非传闻</span></strong>；“我很害怕他”是直接陈述心理状态，属于<strong>传闻</strong>，靠“当时的心理状态例外”进来。</p>
 <p class="reading-part">3. <strong>限制性指示与利弊权衡</strong>：即便陈述以<span class="key-emphasis">非传闻</span>用途采纳，对方仍可请求限制性指示；法院也仍可适用利弊权衡，评估陪审团把它误用为实体真相的风险是否实质性超过其正当证明价值。</p></div></div>
-<h2 class="sec-h2" id="sec-195" data-chapter="G"><span class="sec-pill">G.2</span><span class="sec-text">不属于传闻的陈述</span></h2>
+<h2 class="sec-h2" id="sec-195" data-chapter="G"><span class="sec-pill">G.2</span><span class="sec-text">不属于传闻的陈述
+<span class="heading-en" lang="en">Statements Excluded from Hearsay</span></span></h2>
 <p class="reading-part">联邦证据规则明文规定，以下三类陈述虽然字面上像传闻，但依法<strong>不属于传闻</strong>，可以作为实体证据证明其内容为真。</p>
 <figure class="diagram-card">
   <div class="diagram-head">
@@ -3508,7 +3578,8 @@
   </svg>
 </figure>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：选择题的选项常常把“它是传闻，但适用例外”和“它不是传闻（属于排除）”并列放在一起。联邦规则下，这三类必须选“<strong>不是传闻</strong>”！</p></div></div>
-<h3 class="sub-h3" id="sec-196" data-chapter="G"><span class="sub-pill">G.2(a)</span><span class="sub-text">对方当事人的陈述</span></h3>
+<h3 class="sub-h3" id="sec-196" data-chapter="G"><span class="sub-pill">G.2(a)</span><span class="sub-text">对方当事人的陈述
+<span class="heading-en" lang="en">Opposing Party's Statements</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">你自己说过的话、认过的账、你手下干活时聊出的事，对方拿来打你完全天经地义——你人就在法庭上，有本事自己解释去，不许喊“传闻”。</span></div>
 <div class="block-label" data-chapter="G">两个大前提与六大类型</div>
 <p class="reading-part"><strong>Opposing Party's Statement（对方当事人的陈述，旧称 Admission by Party-Opponent）</strong><span class="key-emphasis">必须同时满足</span>：</p>
@@ -3558,7 +3629,8 @@
 <p class="reading-part">原告起诉公司时提出该话。——可采（涉及送货驾驶职责范围 + 雇佣关系仍在存续，哪怕在工作时间地点之外）。</p></li><li class="ex-no" id="example-196-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>被解雇后找记者爆料</strong>：</span>接上例，司机在事故 <strong>1 个月</strong>后被公司开除，离职后才对记者说“当时我在看手机”。</p>
 <p class="reading-part">——不可依本条对公司采纳（说话时雇佣关系已经结束）。</p></li><li class="ex-no" id="example-196-4"><span class="example-heading"><span class="badge-no">✕</span> <strong>周末开私家车惹祸</strong>：</span>接上例，司机对同事说的是他周末开自己私家车去郊游时发生的另一起车祸。——不可对公司采纳（与送货职责范围无关）。</li><li class="ex-ok" id="example-196-5"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>死者生前陈述对付遗产</strong>：</span>债权人起诉遗产管理人，提出死者生前曾说过“我确实还没还那笔五万美元的借款”。</p>
 <p class="reading-part">——可采（2024 年 12 月修订后的权利前手陈述，遗产请求/责任直接派生自死者，且陈述在权利义务转移前作出）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-200" data-chapter="G"><span class="sub-pill">G.2(b)</span><span class="sub-text">证人的先前陈述</span></h3>
+<h3 class="sub-h3" id="sec-200" data-chapter="G"><span class="sub-pill">G.2(b)</span><span class="sub-text">证人的先前陈述
+<span class="heading-en" lang="en">Prior Statements by a Witness</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证人本尊就坐在法庭上接受质询，所以他以前的三种特定发言——改口、认人、洗白——联邦规则直接放行当实体证据，不按传闻拦路。</span></div>
 <div class="block-label" data-chapter="G">共同前提条件</div>
 <p class="reading-part">三类陈述都必须先满足两个门槛：</p>
@@ -3596,7 +3668,8 @@
 </tr>
 </tbody></table></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州早就走在联邦前面，一直允许先前不一致陈述直接作为实体证据，<strong>从来不要求宣誓或在程序中作出</strong>；条件是证人在作证时获得了解释或否认的机会，或者他尚未被解除出庭义务、可以再被传唤回庭。</p></div></div>
-<h3 class="sub-h3" id="sec-205" data-chapter="G"><span class="sub-pill">G.2(c)</span><span class="sub-text">共谋者的陈述</span></h3>
+<h3 class="sub-h3" id="sec-205" data-chapter="G"><span class="sub-pill">G.2(c)</span><span class="sub-text">共谋者的陈述
+<span class="heading-en" lang="en">Coconspirator Statements</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">犯罪团伙在“合伙干活期间”为了推进业务说的话，算整个团伙的账；一旦有人被抓撂挑子，或者事后喝酒吹牛，就不能算到其他同伙头上。</span></div>
 <div class="block-label" data-chapter="G">四个构成要件与证明标准</div>
 <p class="reading-part"><strong>Co-conspirator Statement（共谋者的陈述）</strong>本质上是对方当事人陈述的第五类，用来对付另一名共谋者时，需满足：</p>
@@ -3610,7 +3683,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-205-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>安排交货的电话</strong>：</span>甲乙共谋贩毒，甲给买家打电话说“货在乙的仓库，明天他开车送去”。</p>
 <p class="reading-part">检方另举证在乙仓库搜出毒品且乙的车次日现身交货点。</p>
 <p class="reading-part">——对乙可采（共谋期间 + 推进交易 + 有外部印证证据支持前提事实）。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-208" data-chapter="G"><span class="sec-pill">G.3</span><span class="sec-text"><span class="key-emphasis">传闻例外</span></span></h2>
+<h2 class="sec-h2" id="sec-208" data-chapter="G"><span class="sec-pill">G.3</span><span class="sec-text"><span class="key-emphasis">传闻例外</span>
+<span class="heading-en" lang="en">Hearsay Exceptions</span></span></h2>
 <p class="reading-part"><span class="key-emphasis">传闻例外</span>按<strong>“陈述人是否需要不能出庭”</strong>切为两大阵营，做题先看陈述人在不在庭上：</p>
 <div class="table-wrap"><table><thead><tr>
 <th>阵营</th>
@@ -3629,7 +3703,8 @@
 </tr>
 </tbody></table></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：只要题干写着“陈述人现在就坐在旁听席/法庭里且愿意作证”，<strong>瞬间排除第二阵营所有例外</strong>，省时又防错！</p></div></div>
-<h3 class="sub-h3" id="sec-209" data-chapter="G"><span class="sub-pill">G.3(a)</span><span class="sub-text">即时感觉印象</span></h3>
+<h3 class="sub-h3" id="sec-209" data-chapter="G"><span class="sub-pill">G.3(a)</span><span class="sub-text">即时感觉印象
+<span class="heading-en" lang="en">Present Sense Impression</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">一边亲眼看着一边现场直播，或者刚看完几分钟顺嘴描述，大脑压根没来得及编剧本、也没来得及忘，所以靠谱。</span></div>
 <div class="block-label" data-chapter="G">核心规则</div>
 <p class="reading-part"><strong>Present Sense Impression（即时感觉印象）</strong>要求陈述人在<strong>正在观察或感知</strong>某一事件/状况时，或者<strong>紧接其后</strong>（稍有几分钟间隔通常可以接受），<strong>描述或解释</strong>该事件或状况。</p>
@@ -3638,7 +3713,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-209-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>电话里的实时直播</strong>：</span>甲正和朋友通话，突然平静地说“窗外有辆蓝色卡车刚刚闯红灯撞了路边自行车”。</p>
 <p class="reading-part">朋友出庭复述证明卡车闯红灯。——可采（正在或紧接感知之后描述事件，无需激动）。</p></li><li class="ex-ok" id="example-209-2"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>几分钟后的顺口描述</strong>：</span>目击者看完两车剐蹭，走回 3 分钟路程外的咖啡店，平静地对店员说“刚才路口那辆白车变道没打灯”。</p>
 <p class="reading-part">——可采（紧接其后几分钟内描述刚刚感知的事件）。</p></li><li class="ex-no" id="example-209-3"><span class="example-heading"><span class="badge-no">✕</span> <strong>第二天的追述</strong>：</span>甲第二天吃早饭时才跟朋友聊起“昨天路口有辆蓝色卡车闯了红灯”。——不可采（时间间隔太长，已有编造和遗忘空间）。</li></ul></div>
-<h3 class="sub-h3" id="sec-212" data-chapter="G"><span class="sub-pill">G.3(b)</span><span class="sub-text">激动陈述</span></h3>
+<h3 class="sub-h3" id="sec-212" data-chapter="G"><span class="sub-pill">G.3(b)</span><span class="sub-text">激动陈述
+<span class="heading-en" lang="en">Excited Utterance</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">吓懵了、急哭了、肾上腺素飙升的时候脱口而出的话，理智来不及编谎话，哪怕事发已经过了十几二十分钟，只要人还处于惊魂未定中照样可采。</span></div>
 <div class="block-label block-label-compare" data-chapter="G">核心规则与对比</div>
 <p class="reading-part"><strong>Excited Utterance（激动陈述）</strong><span class="key-emphasis">必须同时满足</span>两个要件：</p>
@@ -3677,7 +3753,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-212-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>惊魂未定的受害人</strong>：</span>甲被抢包后狂奔进邻居家，事发约 <strong>20 分钟</strong>仍浑身发抖、放声大哭地说“是隔壁那家伙抢了我的包！”。</p>
 <p class="reading-part">——可采（令人震惊的事件 + 仍处于激动压力之下）。</p></li><li class="ex-no" id="example-212-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>情绪平复后的次日报案</strong>：</span>甲第二天睡醒冷静下来，去派出所平静地向警察陈述“是隔壁那个人抢了我”。</p>
 <p class="reading-part">——不可采（激动压力已消退；且在刑事案中向警察追述还触碰对质权红线）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-215" data-chapter="G"><span class="sub-pill">G.3(c)</span><span class="sub-text">业务记录</span></h3>
+<h3 class="sub-h3" id="sec-215" data-chapter="G"><span class="sub-pill">G.3(c)</span><span class="sub-text">业务记录
+<span class="heading-en" lang="en">Business Records</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">公司、医院、学校每天按章办事记下的流水账，因为大家靠这套账本干活吃饭，不太会专门为了打官司造假，所以原则上可信。</span></div>
 <div class="block-label" data-chapter="G">六项构成要件</div>
 <p class="reading-part"><strong>Business Records（业务记录，条文正式名称：定期进行的活动的记录）</strong>中的“业务”极广，涵盖商业、机构、组织、职业等，不论是否营利（医院、学校、教会均算）。须同时满足六项条件：</p>
@@ -3689,7 +3766,8 @@
 <p class="reading-part">至于“业务记录中没有记载某事”的例外，见下文 m 小节补充。</p>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>：做业务记录题紧盯两大杀手： 1. <strong>信息来源断层</strong>：记录里如果夹杂了<strong>路人或家属</strong>（没有业务职责的外人）告诉员工的话，这部分是多重传闻，必须另找例外！</p>
 <p class="reading-part">2. <strong>为诉讼而作</strong>：事故发生后，公司为了应对即将到来的官司专门撰写的内部调查报告，不属于正常业务惯常记录，或会被认定缺乏可信性。</p></div></div>
-<h3 class="sub-h3" id="sec-218" data-chapter="G"><span class="sub-pill">G.3(d)</span><span class="sub-text">为医疗诊断或治疗所作的陈述</span></h3>
+<h3 class="sub-h3" id="sec-218" data-chapter="G"><span class="sub-pill">G.3(d)</span><span class="sub-text">为医疗诊断或治疗所作的陈述
+<span class="heading-en" lang="en">Statements Made for Medical Diagnosis or Treatment</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">没人会拿自己的小命开玩笑，看病时为了治好病通常会对医护说实话；但顺嘴告状“是谁害的我”跟治病没关系，法庭照样切掉。</span></div>
 <div class="block-label" data-chapter="G">核心规则</div>
 <p class="reading-part"><strong>Statements Made for Medical Diagnosis or Treatment（为医疗诊断或治疗所作的陈述）</strong>满足两要件即不受传闻排除：</p>
@@ -3702,7 +3780,8 @@
 <p class="reading-part">因此在加州作文里，成年病人对医生说“我现在胸口剧痛”，必须改走“当时的身体状况例外”！</p></div></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-218-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>急诊室描述摔伤部位与一般原因</strong>：</span>病人在急诊室对护士说“我从梯子上摔下来，右手腕着地，现在肿得很疼”。</p>
 <p class="reading-part">——可采（向医务人员作出，描述症状及与诊疗合理相关的一般原因）。</p></li><li class="ex-no" id="example-218-2"><span class="example-heading"><span class="badge-no">✕</span> <strong>顺嘴指认责任人</strong>：</span>接上例，病人紧接着补了一句“都是黑心房东一直不肯修那把破梯子”。——不可采（追究房东过错与医生治手腕无关）。</li></ul></div>
-<h3 class="sub-h3" id="sec-221" data-chapter="G"><span class="sub-pill">G.3(e)</span><span class="sub-text">心理、情绪或身体状况的陈述</span></h3>
+<h3 class="sub-h3" id="sec-221" data-chapter="G"><span class="sub-pill">G.3(e)</span><span class="sub-text">心理、情绪或身体状况的陈述
+<span class="heading-en" lang="en">Statements of Mental, Emotional, or Physical Condition</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">人说自己“此刻正在痛、正在怕、打算干嘛”，直接反映当下内心和身体状态，准进；但说“我记得昨天发生了啥”，那是回放过去，<span class="key-emphasis">绝不能</span>靠这扇门蒙混过关（自己立遗嘱的事除外）。</span></div>
 <div class="block-label" data-chapter="G">核心规则</div>
 <p class="reading-part"><strong>Then-Existing Mental, Emotional, or Physical Condition（当时的心理、情绪或身体状况的陈述）</strong>可采内容包括：</p>
@@ -3719,7 +3798,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-221-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>表达意图证明随后赴约</strong>：</span>被害人失踪当天对朋友说“我今晚八点要去老王的仓库拿钱”，随后失踪遇害。</p>
 <p class="reading-part">——可采（当时的意图，可支持推论他当晚确实去了老王仓库）。</p></li><li class="ex-no" id="example-221-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>回忆过去事实</strong>：</span>接上例，被害人还对朋友说“老王上周打了我一顿”，检方用来证明老王上周动过手。</p>
 <p class="reading-part">——不可采（对过去事实的记忆陈述，被本条明文排除）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-224" data-chapter="G"><span class="sub-pill">G.3(f)</span><span class="sub-text">临终陈述</span></h3>
+<h3 class="sub-h3" id="sec-224" data-chapter="G"><span class="sub-pill">G.3(f)</span><span class="sub-text">临终陈述
+<span class="heading-en" lang="en">Dying Declarations</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">人在以为自己马上要咽气的时候，通常会放下恩怨说句实话；但联邦法院把这扇门管得很紧——案子类型卡死，死没死透倒不强求。</span></div>
 <div class="block-label" data-chapter="G">核心规则（进入第二阵营：要求不能出庭）</div>
 <p class="reading-part"><strong>Dying Declaration（临终陈述）</strong>须同时满足三要件 + 一范围限制：</p>
@@ -3745,7 +3825,8 @@
 <p class="reading-part">在乙的谋杀案审判中检方提出该话。——可采（符合全部要件且属刑事杀人案）。</p></li><li class="ex-no" id="example-224-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>非杀人刑事案踩大坑</strong>：</span>接上例，甲说完后被抢救活下来但成了植物人，乙被控的是<strong>持械抢劫罪</strong>（非杀人案），检方企图用甲这句话走临终陈述。</p>
 <p class="reading-part">——联邦规则下不可采（联邦不允许在非杀人刑事案中使用临终陈述）。</p></li></ul></div></td></tr></tbody></table></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：联邦与加州在临终陈述的两大核心门槛上<strong>完全反着来</strong>！作文碰到临终陈述，把上表两行一对比，直接稳拿差异分。</p></div></div>
-<h3 class="sub-h3" id="sec-228" data-chapter="G"><span class="sub-pill">G.3(g)</span><span class="sub-text">陈述人不能出庭</span></h3>
+<h3 class="sub-h3" id="sec-228" data-chapter="G"><span class="sub-pill">G.3(g)</span><span class="sub-text">陈述人不能出庭
+<span class="heading-en" lang="en">Unavailability of the Declarant</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">法律上的“不能出庭”不只是人死了或找不着，哪怕人就端坐在证人席上，只要他合法闭嘴（特权）、宁死不答或失忆忘光了，都算不能出庭。</span></div>
 <div class="block-label" data-chapter="G">五种法定情形（满足任一即可）</div>
 <p class="reading-part"><strong>Unavailability（陈述人不能出庭）</strong>涵盖五种情形：</p>
@@ -3759,7 +3840,8 @@
 <ul><li><strong>提出方</strong>自己搞鬼让证人不到庭 → 提出方不能主张“不能出庭”；</li><li><strong>被对付的一方</strong>搞鬼让证人不到庭且意在灭口防作证 → 被对付方丧失传闻异议权，且在刑事案中同时<strong>丧失宪法对质权</strong>！如果被告杀害被害人只是因为感情纠纷，<strong>并非为了阻止被害人日后作证</strong>，那么本例外不适用，被告也不丧失对质权。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-228-3"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>威胁证人致其失踪</strong>：</span>抢劫案开庭前，被告托小弟放话“敢出庭就弄死你”，目击者吓得人间蒸发。</p>
 <p class="reading-part">检方以优势证据证明被告的威胁意图。——目击者笔录可依不法行为例外对付被告，被告同时丧失对质权。</p></li><li class="ex-no" id="example-228-4"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>无关车祸或非防作证杀人</strong>：</span>接上例，目击者在开庭前因一起与被告毫无关系的车祸身亡（或因别的私仇被杀，并非为阻止出庭）。</p>
 <p class="reading-part">——不适用本例外，笔录仍受传闻和对质权双重拦截。</p></li></ul></div></li></ul>
-<h3 class="sub-h3" id="sec-232" data-chapter="G"><span class="sub-pill">G.3(h)</span><span class="sub-text">违背利益的陈述</span></h3>
+<h3 class="sub-h3" id="sec-232" data-chapter="G"><span class="sub-pill">G.3(h)</span><span class="sub-text">违背利益的陈述
+<span class="heading-en" lang="en">Statements Against Interest</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">普通人不会平白无故往自己身上泼脏水、认罚认罪认赔钱；如果一个不能出庭的局外人当年说了砸自己脚的话，大概率是真的——但在刑事案里帮人顶罪的，还得拿硬佐证防串供。</span></div>
 <div class="block-label" data-chapter="G">四个构成要件</div>
 <p class="reading-part"><strong>Statement Against Interest（违背利益的陈述）</strong><span class="key-emphasis">必须同时满足</span>：</p>
@@ -3775,7 +3857,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-232-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>酒吧认罪 + 硬核佐证</strong>：</span>被告被控抢银行，提出下落不明的第三人曾在酒吧对朋友说“银行是我抢的”，且佐证显示该第三人案发后突然拥有大量连号现金、体貌与监控高度吻合。</p>
 <p class="reading-part">——可采（违背刑事利益 + 不能出庭 + 经综合审查有充分佐证）。</p></li><li class="ex-ok" id="example-232-2"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>承认闯红灯损害民事利益</strong>：</span>车祸重伤者在抢救前对路人说“全怪我闯了红灯”，随后不治身亡。</p>
 <p class="reading-part">——可采（既使其面临民事赔偿责任，又削弱其对另一方的索赔权，属于违背金钱与民事利益）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-237" data-chapter="G"><span class="sub-pill">G.3(i)</span><span class="sub-text">公共记录</span></h3>
+<h3 class="sub-h3" id="sec-237" data-chapter="G"><span class="sub-pill">G.3(i)</span><span class="sub-text">公共记录
+<span class="heading-en" lang="en">Public Records</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">政府机关干活留下的官方档案原则上可信，但刑事审判里检方休想甩一份警察报告或官方定责调查就打发被告——想抓人坐牢，请让警察亲自上庭接受质询。</span></div>
 <div class="block-label" data-chapter="G">三类记录与“刑事三问法”</div>
 <p class="reading-part"><strong>Public Records（公共记录）</strong>不要求制作者出庭，涵盖公共机关的三类记录（反对采纳方承担证明缺乏可信性的责任，与业务记录一致）：</p>
@@ -3804,7 +3887,8 @@
 <p class="reading-part">——不可采（刑事案中调查事实认定不得用来对付被告）。</p></li><li class="ex-ok" id="example-237-3"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>刑事案被告拿有利报告打政府</strong>：</span>若州环保局的调查结论是“排放完全达标”，化工厂作为刑事被告在庭上提交该报告反击检方。</p>
 <p class="reading-part">——可采（刑事案中允许用来对付政府）。</p></li></ul></div></td></tr></tbody></table></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：看到公共记录题，立刻连问三句话——<strong>①是不是刑事案件？②谁提出的？③用来对付谁？</strong> 只要是检方在刑事案里拿警察观察报告或官方调查结论来钉死被告，直接否决！</p></div></div>
-<h3 class="sub-h3" id="sec-240" data-chapter="G"><span class="sub-pill">G.3(j)</span><span class="sub-text">记录的过去回忆</span></h3>
+<h3 class="sub-h3" id="sec-240" data-chapter="G"><span class="sub-pill">G.3(j)</span><span class="sub-text">记录的过去回忆
+<span class="heading-en" lang="en">Recorded Recollection</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证人看了一眼自己当年趁热打铁写的笔记，还是实在想不起来，只好把笔记内容念给陪审团听；但为了防止书面材料太抢戏，只有对方能把它当实物证物递进评议室。</span></div>
 <div class="block-label" data-chapter="G">五项构成要件</div>
 <p class="reading-part"><strong>Past Recollection Recorded（记录的过去回忆）</strong>须同时满足五项条件：</p>
@@ -3838,7 +3922,8 @@
 <p class="reading-part">庭审时他看了清单依然记不起编号，但作证称当时逐箱核对、记录准确。</p>
 <p class="reading-part">——检方可将清单内容宣读给陪审团，但清单原件只能由辩方决定是否作为证物提交。</p></li><li class="ex-ok" id="example-240-2"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>报警录音属于采纳的记录</strong>：</span>目击者案发瞬间拨打报警电话报出肇事车牌号，庭审时彻底忘了车牌，但作证称当时报警时盯着车牌一字不差念的。</p>
 <p class="reading-part">——可在法庭上播放该录音（播放相当于宣读）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-244" data-chapter="G"><span class="sub-pill">G.3(k)</span><span class="sub-text">先前证言</span></h3>
+<h3 class="sub-h3" id="sec-244" data-chapter="G"><span class="sub-pill">G.3(k)</span><span class="sub-text">先前证言
+<span class="heading-en" lang="en">Former Testimony</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">证人如今来不了了，但他以前在法庭上宣过誓、而且你（或者民事案里的上家）当时也有机会并且有差不多心思盘问过他，那份旧证词就不必浪费。</span></div>
 <div class="block-label" data-chapter="G">三个构成要件（第二阵营：要求不能出庭）</div>
 <p class="reading-part"><strong>Former Testimony（先前证言）</strong>须同时满足：</p>
@@ -3852,7 +3937,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-244-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>流审重审复用死去证人证词</strong>：</span>被告首次谋杀审判中，辩方对目击者作了交叉询问；后因陪审团僵局流审重审，重审前目击者病故。</p>
 <p class="reading-part">检方提交其一审证词。——可采（不能出庭 + 审判证言 + 被告当时有机会且动机完全一致）。</p></li><li class="ex-no" id="example-244-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>拿他案证词对付刑事被告</strong>：</span>证人在另一宗与本案被告毫无关系的抢劫案审判中作过证，现已身亡，检方想把该证词拿来对付本案被告。</p>
 <p class="reading-part">——不可采（刑事案中须被对付的被告本人当时有机会询问，没有“权利前手”一说）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-247" data-chapter="G"><span class="sub-pill">G.3(l)</span><span class="sub-text">专业论著</span></h3>
+<h3 class="sub-h3" id="sec-247" data-chapter="G"><span class="sub-pill">G.3(l)</span><span class="sub-text">专业论著
+<span class="heading-en" lang="en">Learned Treatises</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">教材和期刊再权威也不能脱离专家自己念经——必须先把书验明正身，再借着盘问专家或专家引用它的时机把相关段落念出来，且绝不让陪审团把整本大部头抱回评议室瞎翻。</span></div>
 <div class="block-label" data-chapter="G">两个核心条件与呈现方式</div>
 <p class="reading-part"><strong>Learned Treatise（专业论著）</strong>（含专业论著、期刊或小册子）中的陈述作为实体证据，须同时满足两个条件（注：源稿引用的大纲原文曾误将这两项编号印作第四、第五，实为全部两项条件）：</p>
@@ -3863,7 +3949,8 @@
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州一般<strong>不允许</strong>把专业论著作为证明其内容的实体证据（仅在涉及众所周知的一般事实时例外）；在加州，专业论著主要用于<strong>交叉询问专家、攻击其意见</strong>。</p></div></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-247-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>绕开专家自己念期刊</strong>：</span>一方没有传唤任何专家，也没有在询问对方专家时提及，直接自己拿出一本权威医学杂志念给陪审团听。</p>
 <p class="reading-part">——不可采（缺少专家环节的第二个条件）。</p></li></ul></div>
-<h3 class="sub-h3" id="sec-250" data-chapter="G"><span class="sub-pill">G.3(m)</span><span class="sub-text">古旧文书</span></h3>
+<h3 class="sub-h3" id="sec-250" data-chapter="G"><span class="sub-pill">G.3(m)</span><span class="sub-text">古旧文书
+<span class="heading-en" lang="en">Ancient Documents</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">1998 年以前就留存下来的老文件，当时根本没人能预料到今天这场官司，造假动机低；但切记别把“鉴真看 <span class="key-emphasis">20 年</span>”和“传闻看 1998 年”混为一谈！</span></div>
 <div class="block-label block-label-exception" data-chapter="G">核心规则与日期陷阱</div>
 <p class="reading-part"><strong>Ancient Documents（古旧文书）</strong>的<span class="key-emphasis">传闻例外</span>须同时满足两个条件：</p>
@@ -3898,7 +3985,8 @@
 <ol><li><strong>记录中没有记载</strong>：<ul><li><strong>业务记录无记载</strong>：用来证明某事未发生或不存在，条件是这类事项通常都会被记录，且对方未证明缺乏可信性。</li><li><strong>公共记录无记载</strong>：以证言或证明书证明经过勤勉查找未发现某项公共记录，证明该记录不存在（或在机关通常记录时证明该事未发生）。<strong>刑事案件特殊期限</strong>：检方提出此类证明书时，必须在审判前<strong><span class="key-emphasis">至少 14 天</span></strong>书面通知被告，且被告收到通知后 <strong><span class="key-emphasis">7 天内</span></strong>没有书面反对（法院可另定期限）。<strong>不触发<span class="key-emphasis">最佳证据规则</span></strong>（因为证明“查不到”不是证明记录内容）。<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-250-3"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>查无狩猎许可证不需原件</strong>：</span>被告被控无证狩猎，许可证管理处职员作证称查遍当年全部许可证档案均无被告名字。</p>
 <p class="reading-part">——可采（公共记录无记载例外，且不触发最佳证据规则，无需把全套档案原件搬上庭）。</p></li></ul></div></li></ul></li><li><strong>个人或家族历史</strong>：<ul><li>宗教组织正常保存的关于出生、婚姻、离婚、死亡、血缘等记录；</li><li>家族记录（家族圣经、族谱、戒指刻字、肖像题字、骨灰瓮或墓碑刻字）；</li><li>家人、交往者或社区关于此类事实的名声；</li><li>陈述人<strong>不能出庭</strong>时，<span class="key-emphasis">可采纳</span>其关于自己出生、婚姻、血缘等陈述（无需亲身知识，如自己生日），以及关于亲属的陈述（要求与该亲属有血缘、收养或婚姻关系，或与该家庭关系密切到信息可能准确）。</li></ul></li><li><strong>影响财产权益的文书</strong>：依法在公共机关登记的文书记录（如登记的房屋转让契据），可证明原文书内容、签署和交付；其中与文书目的相关的陈述亦可采，除非此后对财产的处理与陈述真实性或文书意旨不一致。</li><li><strong>先前定罪的判决</strong>：经审判或有罪答辩作出的终局定罪判决（<strong>不包括不争辩答辩</strong>），所涉犯罪可判处<strong>死刑或 <span class="key-emphasis">1 年以上</span>监禁</strong>，可证明判决所必需的任何事实。刑事案件中，检方为弹劾以外目的提出时，判决必须是针对<strong>被告本人</strong>的。上诉未决可提出但不影响可采性；另一宗<strong>民事案件的判决</strong>不在此项之内。（注：品格的名声例外见 E 章诚实品格节。）<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-250-4"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>重罪有罪答辩用于民事索赔</strong>：</span>被告因重罪伤害（可判 1 年以上监禁）作有罪答辩被定罪，被害人在随后民事诉讼中提交该定罪判决证明被告实施了殴打。</p>
 <p class="reading-part">——可采（非不争辩答辩的重罪终局判决）。</p></li></ul></div></li></ol>
-<h3 class="sub-h3" id="sec-255" data-chapter="G"><span class="sub-pill">G.3(n)</span><span class="sub-text">剩余例外</span></h3>
+<h3 class="sub-h3" id="sec-255" data-chapter="G"><span class="sub-pill">G.3(n)</span><span class="sub-text">剩余例外
+<span class="heading-en" lang="en">Residual Exception</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">实在套不进任何具体例外的稀罕证据，只要足够靠谱、无可替代、提前书面打招呼，联邦法官还能开最后一道窄门——但加州压根没这道门。</span></div>
 <div class="block-label" data-chapter="G">三个构成要件（2019 年 12 月修订更新）</div>
 <p class="reading-part"><strong>Residual Exception（剩余例外）</strong>是兜底条款，须同时满足三项严格条件：</p>
@@ -3912,10 +4000,12 @@
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：<strong>加州没有剩余例外！</strong> 在加州，一项传闻如果不符合任何具体法定例外，就直接出局，不能借兜底条款强行进场。</p></div></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-255-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>年幼被害人自发详述</strong>：</span>一名 <strong>7 岁</strong>孩子事发次日情绪已平静，对老师自发说出了受侵害细节（不算激动陈述，也不为诊疗），细节与法医检查高度吻合、孩子因年幼无法作证、无其他更有力证据，检方已在审前书面通知辩方。</p>
 <p class="reading-part">——法院可依剩余例外考虑采纳（刑事案中仍须另查对质权）。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-258" data-chapter="G"><span class="sec-pill">G.4</span><span class="sec-text">对质权</span></h2>
+<h2 class="sec-h2" id="sec-258" data-chapter="G"><span class="sec-pill">G.4</span><span class="sec-text">对质权
+<span class="heading-en" lang="en">Right of Confrontation</span></span></h2>
 <p class="reading-part">记住刑事传闻题的终极铁律：<strong>先走完传闻，再单查对质权</strong>。</p>
 <p class="reading-part">传闻是证据规则，对质权是宪法第六修正案，两道大门互相独立，<span class="key-emphasis">缺一不可</span>。</p>
-<h3 class="sub-h3" id="sec-259" data-chapter="G"><span class="sub-pill">G.4(a)</span><span class="sub-text">对质权的一般规则</span></h3>
+<h3 class="sub-h3" id="sec-259" data-chapter="G"><span class="sub-pill">G.4(a)</span><span class="sub-text">对质权的一般规则
+<span class="heading-en" lang="en">General Confrontation Clause Rule</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">在刑事案里，检方如果想拿一份用来告状打官司的庭外证词定被告的罪，要么把说话人请上庭让被告当面盘问，要么证明人实在来不了且被告以前已经盘问过——否则直接违宪。</span></div>
 <div class="block-label" data-chapter="G">核心规则（Crawford 规则）</div>
 <p class="reading-part">第六修正案的<strong>Confrontation Clause（<span class="key-emphasis">对质条款</span>）</strong>赋予刑事被告与不利于己的证人对质的权利（<strong>Right of Confrontation</strong>）。</p>
@@ -3929,7 +4019,8 @@
 </ol></li></ul>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>： 1. <strong>两个方向看“出庭”</strong>：陈述人明明能出庭、检方偷懒不传，一样违宪；只要陈述人<strong>出庭作证并接受了交叉询问</strong>，<span class="key-emphasis">对质条款</span>立刻归零不构成障碍，剩下的纯属传闻问题。</p>
 <p class="reading-part">2. <strong>因不法行为丧失对质权</strong>：若被告实施不法行为让证人不能出庭且<strong>意在阻止其作证</strong>，则丧失对质权；若杀人并非为了阻止作证，被害人的<span class="key-emphasis">证言性陈述</span>仍受对质权保护。</p></div></div>
-<h3 class="sub-h3" id="sec-262" data-chapter="G"><span class="sub-pill">G.4(b)</span><span class="sub-text"><span class="key-emphasis">证言性陈述</span></span></h3>
+<h3 class="sub-h3" id="sec-262" data-chapter="G"><span class="sub-pill">G.4(b)</span><span class="sub-text"><span class="key-emphasis">证言性陈述</span>
+<span class="heading-en" lang="en">Testimonial Statements</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">判断一句话是不是“证言性”，别听事后扯皮，就看说话那一刻客观上的头号目的——是在帮警察抓现行、救急救命，还是在替将来的法庭攒证据。</span></div>
 <div class="block-label" data-chapter="G">三类<span class="key-emphasis">证言性陈述</span>与主要目的测试</div>
 <p class="reading-part">属于<span class="key-emphasis">证言性陈述</span>的三大典型：</p>
@@ -3940,7 +4031,8 @@
 <p class="reading-part">——非证言性（主要目的为应对正在发生的紧急情况，不受对质权拦截，且通常可走激动陈述）。</p></li></ul></div></li><li><strong>非执法对象</strong>：向<strong>朋友、家人或医生</strong>作出的陈述，一般<strong>不是证言性的</strong>，不受对质权限制（只查传闻）。</li><li><strong>前沿考法（严禁“借壳转述”）</strong>：检方专家如果把另一名<strong>未出庭化验员</strong>的<span class="key-emphasis">证言性陈述</span>作为自己意见的基础告诉陪审团，且这些陈述<strong>只有在为真时</strong>才能支持他的意见，那就等同于为证明真实性而提出，<strong>同样受<span class="key-emphasis">对质条款</span>约束</strong>——检方休想靠换个专家上庭念别人的化验报告来绕开化验员出庭！<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-262-4"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>换个专家念未出庭化验员的报告</strong>：</span>化验员甲离职未出庭，检方传同实验室的专家乙上庭，让乙依据甲的化验数据宣称“样品系海洛因”。</p>
 <p class="reading-part">——违反对质权（专家意见依赖未出庭化验员陈述的真实性，不得绕过对质条款）。</p></li></ul></div></li></ul>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-262-3"><span class="example-heading"><span class="badge-ok">✓</span> <strong>回家哭着告诉妈妈</strong>：</span>被害人脱险后哭着对母亲说出遭殴打的经过。——非证言性（对家人陈述不触及对质权，只需找传闻例外如激动陈述）。</li></ul></div>
-<h3 class="sub-h3" id="sec-265" data-chapter="G"><span class="sub-pill">G.4(c)</span><span class="sub-text">正在发生的紧急情况</span></h3>
+<h3 class="sub-h3" id="sec-265" data-chapter="G"><span class="sub-pill">G.4(c)</span><span class="sub-text">正在发生的紧急情况
+<span class="heading-en" lang="en">Ongoing Emergencies</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">危险解除没有？枪还在不在坏人手里？嫌犯跑没跑掉？危险还在路上，警察问话就是救急；人已戴铐、枪已收缴，警察再问就是在攒起诉卷宗。</span></div>
 <div class="block-label" data-chapter="G">六大综合判断因素</div>
 <p class="reading-part">判断是否存在正在发生的紧急情况，无单一决定项，须综合考量六项因素：</p>
@@ -3950,13 +4042,15 @@
 <p class="reading-part">做题两步走：先锁定说话那一刻<strong>危险是否仍在持续</strong>，再看警察提问是在<strong>消除眼前威胁</strong>还是在<strong>固定未来证据</strong>。</p>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-265-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>嫌犯已被铐且缴枪</strong>：</span>警察冲进客厅夺下乙的手枪并给乙戴上手铐押入警车后，返回屋内问受伤的甲“你们之前有什么矛盾，详细说说他怎么开枪的”。</p>
 <p class="reading-part">——证言性陈述（威胁已完全解除，属于事后侦查取证）。</p></li></ul></div>
-<section class="chapter-opener" id="sec-268" data-chapter="H">  <div class="ch-top">    <div class="ch-letter">H</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER H · 共 7 节</div>      <h1 class="ch-heading">H 特权</h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-271"><b>H.1</b> 配偶特权</a><a class="ch-chip" href="#sec-282"><b>H.2</b> 律师与当事人特权</a><a class="ch-chip" href="#sec-287"><b>H.3</b> 律师工作成果</a><a class="ch-chip" href="#sec-290"><b>H.4</b> 医师与病人特权</a><a class="ch-chip" href="#sec-293"><b>H.5</b> 心理治疗师与病人特权</a><a class="ch-chip" href="#sec-297"><b>H.6</b> 反对自证其罪特权</a><a class="ch-chip" href="#sec-301"><b>H.7</b> 政府线人特权与神职人员特权</a></div></section>
+<section class="chapter-opener" id="sec-268" data-chapter="H">  <div class="ch-top">    <div class="ch-letter">H</div>    <div class="ch-meta">      <div class="ch-kicker">CHAPTER H · 共 7 节</div>      <h1 class="ch-heading">H 特权
+<span class="heading-en" lang="en">Privileges</span></h1>    </div>  </div>  <div class="ch-strip"><a class="ch-chip" href="#sec-271"><b>H.1</b> 配偶特权</a><a class="ch-chip" href="#sec-282"><b>H.2</b> 律师与当事人特权</a><a class="ch-chip" href="#sec-287"><b>H.3</b> 律师工作成果</a><a class="ch-chip" href="#sec-290"><b>H.4</b> 医师与病人特权</a><a class="ch-chip" href="#sec-293"><b>H.5</b> 心理治疗师与病人特权</a><a class="ch-chip" href="#sec-297"><b>H.6</b> 反对自证其罪特权</a><a class="ch-chip" href="#sec-301"><b>H.7</b> 政府线人特权与神职人员特权</a></div></section>
 <p class="reading-part"><strong>Privilege（特权）</strong>保护的往往是既相关又极其靠谱的证据，但法律为了守护婚姻稳定、律师辩护、心理医治等更珍贵的社会信任，宁可牺牲真相也要允许<strong>Holder（持有人）</strong>拒绝披露。</p>
 <div class="block-label" data-chapter="H">联邦法院适用哪套特权法？</div>
 <ul><li><strong>一般原则</strong>：适用<strong>联邦普通法</strong>（由联邦法院依“理性与经验”逐步发展）；</li><li><strong>民事州法例外</strong>：在联邦法院审理的民事案件中，如果<strong>州法</strong>为某项请求或抗辩提供裁判规则（最典型如异籍管辖中的州法侵权/合同请求），则适用<strong>州法上的特权</strong>！</li></ul>
 <div class="block-label" data-chapter="H">特权题三问固定骨架</div>
 <ol><li><strong>有没有特权</strong>（关系 + 保密意图 + 目的要件）？</li><li><strong>谁是持有人</strong>（谁有权拒绝、谁有权放弃）？</li><li><strong>有没有例外，或者是否已发生 Waiver（放弃）</strong>？</li></ol>
-<h2 class="sec-h2" id="sec-271" data-chapter="H"><span class="sec-pill">H.1</span><span class="sec-text">配偶特权</span></h2>
+<h2 class="sec-h2" id="sec-271" data-chapter="H"><span class="sec-pill">H.1</span><span class="sec-text">配偶特权
+<span class="heading-en" lang="en">Spousal Privileges</span></span></h2>
 <p class="reading-part">婚姻特权分两种——一个保“当下婚姻别散伙”，一个保“枕边悄悄话不外泄”。</p>
 <p class="reading-part">两者持有人、适用案件、离婚后命运和保护范围全不一样，务必对照记忆！</p>
 <figure class="diagram-card">
@@ -4145,7 +4239,8 @@
 <td>不保护（非婚内交流）</td>
 </tr>
 </tbody></table></div>
-<h3 class="sub-h3" id="sec-273" data-chapter="H"><span class="sub-pill">H.1(a)</span><span class="sub-text">配偶免证特权</span></h3>
+<h3 class="sub-h3" id="sec-273" data-chapter="H"><span class="sub-pill">H.1(a)</span><span class="sub-text">配偶免证特权
+<span class="heading-en" lang="en">Adverse Spousal Testimony Privilege</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">两口子正过日子呢，法律不逼着妻子上刑事法庭亲手把丈夫送进大牢；但如果妻子自己铁了心要大义灭亲，丈夫可拦不住——既然她自己都愿意作证，这婚姻也没啥可保的了。</span></div>
 <div class="block-label" data-chapter="H">核心规则</div>
 <p class="reading-part"><strong>Spousal Immunity（配偶免证特权，又称不利<span class="key-emphasis">配偶证言特权</span>）</strong>保护正在存续的婚姻关系，具备三大特点：</p>
@@ -4156,7 +4251,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-273-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>邻居听到妻子大喊</strong>：</span>邻居在庭上作证自己案发当晚透过窗户听到妻子大喊“你居然真杀了他！”。</p>
 <p class="reading-part">丈夫以配偶免证特权反对。——不适用免证特权（仅限配偶本人拒证，不拦第三人；且大喊让邻居听见也无保密意图）。</p></li></ul></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州的配偶免证特权在<strong>民事和刑事案件中都适用</strong>，同样由证人配偶持有；不仅如此，加州的证人配偶还可以直接拒绝被对其配偶不利的一方<strong>传唤为证人</strong>！</p></div></div>
-<h3 class="sub-h3" id="sec-276" data-chapter="H"><span class="sub-pill">H.1(b)</span><span class="sub-text">婚内秘密交流特权</span></h3>
+<h3 class="sub-h3" id="sec-276" data-chapter="H"><span class="sub-pill">H.1(b)</span><span class="sub-text">婚内秘密交流特权
+<span class="heading-en" lang="en">Confidential Marital Communications Privilege</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">关起门来两口子说过的体己话，就算以后撕破脸离了婚，也不能拿到法庭上抖落出来——民事刑事都护着，谁想保密谁就能喊停。</span></div>
 <div class="block-label" data-chapter="H">核心规则</div>
 <p class="reading-part"><strong>Marital Communications Privilege（婚内秘密交流特权）</strong>须同时满足两个条件：</p>
@@ -4172,7 +4268,8 @@
 <p class="reading-part">离婚后前妻出庭作证。——不受婚内秘密交流特权保护（单纯观察到的行为，不是交流）。</p></li></ul></div></li>
 </ol>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p><strong>避坑提醒</strong>：做配偶特权题固定走两步——第一步看“作证时还结着婚吗 + 是刑事案吗”，定夺免证特权；第二步看“内容是婚内悄悄话吗”，定夺婚内秘密交流特权。两者可同时中，也可只中其一！</p></div></div>
-<h3 class="sub-h3" id="sec-279" data-chapter="H"><span class="sub-pill">H.1(c)</span><span class="sub-text">配偶特权不适用的情形</span></h3>
+<h3 class="sub-h3" id="sec-279" data-chapter="H"><span class="sub-pill">H.1(c)</span><span class="sub-text">配偶特权不适用的情形
+<span class="heading-en" lang="en">Exceptions to the Spousal Privileges</span></span></h3>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">夫妻自己对簿公堂，或者一方对另一方、对家里孩子施暴犯罪，婚姻特权瞬间失效——法律绝不允许特权沦为家暴的保护伞。</span></div>
 <div class="block-label block-label-exception" data-chapter="H">两种共同例外</div>
 <p class="reading-part">在以下两种情形下，<strong>配偶免证特权</strong>与<strong>婚内秘密交流特权</strong>均不适用：</p>
@@ -4180,7 +4277,8 @@
 <p class="reading-part">两人仍是夫妻，丈夫援引两种婚姻特权。</p>
 <p class="reading-part">——均不适用（对另一方配偶的子女犯罪，两种特权统统失效）。</p></li></ul></div></li></ol>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-279-2"><span class="example-heading"><span class="badge-no">✕</span> <strong>离婚官司互相举证</strong>：</span>夫妻起诉离婚争夺房产，丈夫想用婚内秘密交流特权阻止妻子透露两人婚内商量隐匿财产的谈话。——不适用（夫妻之间的诉讼）。</li></ul></div>
-<h2 class="sec-h2" id="sec-282" data-chapter="H"><span class="sec-pill">H.2</span><span class="sec-text">律师与当事人特权</span></h2>
+<h2 class="sec-h2" id="sec-282" data-chapter="H"><span class="sec-pill">H.2</span><span class="sec-text">律师与当事人特权
+<span class="heading-en" lang="en">Attorney–Client Privilege</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">为了让客户敢把底裤都交代给律师以便获得靠谱辩护，你和律师私下谈的每一句法律咨询都受死保——但它只护“聊了什么”，不护“客观事实本身”，也绝不帮着策划新犯罪。</span></div>
 <div class="block-label" data-chapter="H">构成要件与核心铁律</div>
 <p class="reading-part"><strong>Attorney-Client Privilege（律师与当事人特权）</strong>须同时满足两条件：①交流<strong>意在保密</strong>；②为了<strong>促成法律服务</strong>。</p>
@@ -4202,7 +4300,8 @@
 <ol><li><strong>Crime-Fraud Exception（犯罪欺诈例外）</strong>：当事人寻求法律服务是为了<strong>实施或推进</strong>未来的或正在进行的犯罪或欺诈（只看<strong>当事人当时的目的</strong>，律师是否知情不影响；若是为<strong>已经完成</strong>的违法行为寻求辩护，仍受保护！）。<div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-282-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>帮着设计骗局（犯罪欺诈例外）</strong>：</span>卖家请律师帮忙起草一份合同，暗中目的是在卖公司时隐瞒巨额债务欺骗买家，律师毫不知情。</p>
 <p class="reading-part">买方告欺诈传律师作证。——特权不适用（寻求法律服务用于推进欺诈，不问律师是否知情；若交易完被告后才找律师辩护则受保护）。</p></li></ul></div></li><li><strong>律师与当事人之间违反义务的诉讼</strong>：如当事人告律师执业过失，或律师告当事人追讨律师费，律师可在必要范围内披露。</li><li><strong>Joint Clients（共同当事人）</strong>：两人一起找同一律师咨询，日后在民事诉讼中反目对立时，他们在共同咨询中与律师的交流在彼此之间不受保护。</li></ol>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州规则基本相同，同样有犯罪欺诈例外；此外加州明确规定，当律师合理相信披露是为了<strong>防止一项可能造成他人死亡或重大身体伤害的犯罪</strong>所必需时，律师<strong>可以披露</strong>。</p></div></div>
-<h2 class="sec-h2" id="sec-287" data-chapter="H"><span class="sec-pill">H.3</span><span class="sec-text">律师工作成果</span></h2>
+<h2 class="sec-h2" id="sec-287" data-chapter="H"><span class="sec-pill">H.3</span><span class="sec-text">律师工作成果
+<span class="heading-en" lang="en">Attorney Work Product</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">律师为了打官司辛辛苦苦跑腿调查攒下的底稿，不能让对方躺着抄作业；普通调查记录在对方实在山穷水尽时还能勉强给看，但律师脑子里的战术笔记和心证评论死活不能碰。</span></div>
 <div class="block-label block-label-compare" data-chapter="H">核心规则与对比</div>
 <p class="reading-part"><strong>Work Product Doctrine（工作成果原则）</strong>保护律师或其代理人（在联邦民事诉讼中，还包括<strong>当事人本人或其代表</strong>，如保险人、调查员）<strong>为预期诉讼或在诉讼中</strong>准备的所有材料（如证人访谈记录、调查报告、律师备忘录）。</p>
@@ -4230,7 +4329,8 @@
 <div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-287-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>唯一目击者去世拆开处理</strong>：</span>被告律师派调查员访谈了车祸唯一目击者并做成记录，律师在页边批注“此人证词极不利，庭上必须狠攻他的视力”。</p>
 <p class="reading-part">目击者随后突发心梗去世。——原告可凭借实质需要与不当困难获取<strong>目击者陈述的事实部分</strong>；但页边批注属意见性工作成果，必须删去保护。</p></li><li class="ex-no" id="example-287-2"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>嫌麻烦懒得自己找活人证人</strong>：</span>目击者明明健在且住在本地，原告律师图省事，直接要求被告律师交出对方花钱做的目击者访谈记录。</p>
 <p class="reading-part">——不可披露（完全不存在不当困难）。</p></li></ul></div>
-<h2 class="sec-h2" id="sec-290" data-chapter="H"><span class="sec-pill">H.4</span><span class="sec-text">医师与病人特权</span></h2>
+<h2 class="sec-h2" id="sec-290" data-chapter="H"><span class="sec-pill">H.4</span><span class="sec-text">医师与病人特权
+<span class="heading-en" lang="en">Physician–Patient Privilege</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">多数州护着病人看病说的悄悄话，但联邦刑事法庭压根不认这一套；而且不管在哪个州，只要你自己跑去法院告别人撞伤了你的腿，就别想把腿伤病历藏起来。</span></div>
 <div class="block-label" data-chapter="H">双层规则结构</div>
 <ol><li><strong>多数州规则</strong>：承认<strong>Physician-Patient Privilege（医师与病人特权）</strong>，保护病人为医疗诊断或治疗目的向医师作出的秘密交流。<strong>病人持有特权</strong>；但若病人主动把自己的医疗状况置于争议之中（如提起人身伤害诉讼），触发<strong>Patient-Litigant Exception（病人与诉讼的例外）</strong>，视为放弃特权。</li><li><strong>联邦法院规则</strong>：<strong>联邦普通法不承认</strong>医师与病人特权！因此：<ul><li>联邦刑事案件或联邦法诉因案件 → <strong>没有</strong>这项特权；</li><li>联邦法院审理的<strong>民事案件</strong>，且由<strong>州法提供请求或抗辩裁判规则</strong>（如异籍管辖） → <strong>适用州法上的特权</strong>！<div class="rule-examples"><ul class="ex-list"><li class="ex-ok" id="example-290-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>异籍管辖纯财产索赔护住病历</strong>：</span>原告在联邦法院以异籍管辖起诉州法交通过失，<strong>只索赔修车费</strong>（未主张人身伤害），被告企图传原告家庭医生披露病史。</p>
@@ -4240,7 +4340,8 @@
 <p class="reading-part">特权管的是“能不能<strong>拒绝披露</strong>”，<span class="key-emphasis">传闻例外</span>管的是“披露出来后能不能<strong>克服传闻障碍</strong>”——同一句病历话完全可能同时既受州特权保护，又符合<span class="key-emphasis">传闻例外</span>。</p></div></div>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州承认医师与病人特权，但<strong>仅适用于民事案件</strong>，在<strong>刑事案件中不适用</strong>；且病人把自身身体状况置于争议中时，同样不能主张。</p></div></div>
 <div class="rule-examples"><ul class="ex-list"><li class="ex-no" id="example-290-3"><span class="example-heading"><span class="badge-no">✕</span> <strong>告人撞断腿却想藏骨科病历</strong>：</span>原告在州法院起诉被告撞伤自己右腿，却援引特权阻止被告调取其右腿伤病历。——特权已放弃（病人与诉讼例外）。</li></ul></div>
-<h2 class="sec-h2" id="sec-293" data-chapter="H"><span class="sec-pill">H.5</span><span class="sec-text">心理治疗师与病人特权</span></h2>
+<h2 class="sec-h2" id="sec-293" data-chapter="H"><span class="sec-pill">H.5</span><span class="sec-text">心理治疗师与病人特权
+<span class="heading-en" lang="en">Psychotherapist–Patient Privilege</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">看内科医生在联邦法庭没特权，但看心理医生、精神科医生或持证临床社工，连联邦最高法院都点头保护；不过要是病人放话要杀人，心理医生得先按州法预警救命，事后能不能上联邦刑事庭作证却还打着官司。</span></div>
 <div class="block-label" data-chapter="H">核心规则与联邦限定</div>
 <p class="reading-part"><strong>Psychotherapist-Patient Privilege（心理治疗师与病人特权）</strong>与医师特权的最大区别在于：<strong>所有州和联邦法院全部承认</strong>！</p>
@@ -4252,7 +4353,8 @@
 <div class="block-label block-label-compare" data-chapter="H">需审慎区分的几项例外与联邦分歧</div>
 <ol><li><strong>非统一联邦清单</strong>：大纲常见例外并非最高法院确立的一套统一联邦标准，须逐项核查。</li><li><strong>法院命令的检查</strong>：为法院所作的司法评估本来就不是为了治疗、也无保密预期，自然不受保护。</li><li><strong>民事强制住院程序</strong>：是否例外须核对具体适用法。</li><li><strong>把心理状况置于争议中</strong>：病人主动拿治疗记录佐证请求或抗辩时可能放弃；但<strong>仅仅请求一般精神痛苦赔偿</strong>是否自动放弃，联邦各法院做法不一，不能一刀切推定放弃。</li><li><strong>危险病人例外（重点区分两种披露！）</strong>：<ul><li><strong>事前警告</strong>：治疗师知道或应当知道病人对可预见受害人构成严重暴力威胁，向受害人或警方发出警告 → 依<strong>州法上的保护义务</strong>处理；</li><li><strong>事后出庭作证</strong>：发出警告<strong>不当然允许</strong>治疗师在后来的联邦刑事审判中出庭作证治疗交流——最高法院仅在脚注中提示严重危险时特权可能让步，未定统一标准，联邦各巡回法院至今存在分歧。</li></ul></li></ol>
 <div class="callout callout-ca"><div class="callout-badge">加州区别</div><div class="callout-body"><p><strong>加州考生注意</strong>：加州的心理治疗师与病人特权在<strong>民事和刑事案件中都适用</strong>；同时加州明文确立了<strong>危险病人例外</strong>——治疗师有合理理由相信病人对自己或他人的人身或财产构成危险，且披露是防止该危险所必需时，特权不适用。</p></div></div>
-<h2 class="sec-h2" id="sec-297" data-chapter="H"><span class="sec-pill">H.6</span><span class="sec-text">反对自证其罪特权</span></h2>
+<h2 class="sec-h2" id="sec-297" data-chapter="H"><span class="sec-pill">H.6</span><span class="sec-text">反对自证其罪特权
+<span class="heading-en" lang="en">Privilege Against Self-Incrimination</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">宪法第五修正案不许逼人亲口把自己送进监狱，但民事官司里你不肯开口，对方照样可以让陪审团顺理成章往坏处想。</span></div>
 <div class="block-label" data-chapter="H">两层保护与持有人</div>
 <p class="reading-part">第五修正案的<strong>Privilege Against Self-Incrimination（反对自证其罪特权）</strong>提供两层保护：</p>
@@ -4280,7 +4382,8 @@
 <p class="reading-part">原告律师请陪审团据此作不利推论。——允许（民事案件允许作不利推论）。</p></li></ul></div></td></tr></tbody></table></div>
 <div class="callout callout-warn"><div class="callout-badge">避坑提醒</div><div class="callout-body"><p class="reading-part"><strong>避坑提醒</strong>： 1. 顺带一记：一方<strong>故意毁灭相关证据</strong>，同样支持陪审团作出“该证据对其不利”的推论。</p>
 <p class="reading-part">2. <strong>与传闻联动</strong>：证人合法援引本特权并获法院认可后，就其拒绝回答的事项，他在<span class="key-emphasis">传闻规则</span>下立刻变成<strong>“不能出庭的陈述人”</strong>，其先前陈述可顺势考虑违背利益的陈述等例外！</p></div></div>
-<h2 class="sec-h2" id="sec-301" data-chapter="H"><span class="sec-pill">H.7</span><span class="sec-text">政府线人特权与神职人员特权</span></h2>
+<h2 class="sec-h2" id="sec-301" data-chapter="H"><span class="sec-pill">H.7</span><span class="sec-text">政府线人特权与神职人员特权
+<span class="heading-en" lang="en">Government Informant and Clergy Privileges</span></span></h2>
 <div class="tldr-box"><span class="tldr-tag">一句话人话</span><span class="tldr-text">保护线人是为了让线民敢通风报信，但如果线人自己就是交易现场的关键人物，为了公正审判必须掀开面纱；向神父忏悔求指引的话受保护，但到了加州，就算信徒自己点头，神父依然有权闭口不谈。</span></div>
 <div class="block-label" data-chapter="H">一、政府线人特权</div>
 <p class="reading-part"><strong>Informant's Privilege（政府线人特权）</strong>允许政府拒绝披露向执法机关提供犯罪信息的线人身份，以鼓励公众提供线索。</p>
