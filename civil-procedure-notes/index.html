@@ -1129,9 +1129,14 @@
     background: #0f294a;
     color: #ffffff;
     text-align: left;
-    padding: 8px 10px;
+    padding: 6px 10px;
+    font-size: inherit;
     font-weight: 700;
-    font-size: 1.02rem;
+    line-height: 1.3;
+  }
+  thead th {
+    min-inline-size: 8em;
+    text-wrap: balance;
   }
   th strong, th code { color: #ffffff !important; background: transparent !important; }
   td {
@@ -1275,7 +1280,8 @@
     .diagram-svg { min-width: 560px; }
     .diagram-hint { display: block; }
     table { min-width: 480px; font-size: 0.84rem; }
-    th, td { padding: 6.5px 8px; }
+    th, td { padding-inline: 8px; }
+    td { padding-block: 6.5px; }
     .resume-pill { flex-direction: column; align-items: flex-start; gap: 8px; }
   }
 
