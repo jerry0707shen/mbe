@@ -392,7 +392,6 @@
         if (version !== navigation) return;
         mountCourse(course);
         readerMessage.textContent = "";
-        if (searchResults.classList.contains("open") && searchScope.value === "course") runSearch();
       } catch {
         if (version !== navigation) return;
         readerMessage.textContent = `${subject.name}加载失败，请重试。`;
@@ -412,142 +411,9 @@
     showDirectoryLink(navMap.get(activeId));
   };
 
-  const searchInput = document.getElementById("searchInput");
-  const searchScope = document.getElementById("searchScope");
-  const searchClear = document.getElementById("searchClear");
-  const searchResults = document.getElementById("searchResults");
-  let searchVersion = 0;
-  let allSearchIndex;
-
-  const courseIndex = (course) => {
-    if (course.index) return course.index;
-    const { name } = subjects.get(course.key);
-    const itemById = new Map(course.meta.items.map((item) => [item.id, item]));
-    const index = [];
-    let entry;
-    for (const el of course.content.children) {
-      const item = itemById.get(el.id);
-      if (item) {
-        const caption = [item.code, item.title].filter(Boolean).join(" ");
-        const title = item.kind === "book" ? name : `${name} · ${caption}`;
-        entry = { id: item.id, title, text: title };
-        index.push(entry);
-      }
-      if (entry) entry.text += " " + el.textContent.replace(/\s+/g, " ").trim();
-    }
-    course.index = index;
-    return index;
-  };
-
-  const loadFullIndex = () => {
-    if (!allSearchIndex) {
-      allSearchIndex = Promise.all(Array.from(subjects.keys(), async (key) => courseIndex(await loadCourse(key))))
-        .then((indexes) => indexes.flat())
-        .catch((error) => {
-          allSearchIndex = undefined;
-          throw error;
-        });
-    }
-    return allSearchIndex;
-  };
-
-  const searchHeading = (text) => {
-    const heading = document.createElement("div");
-    heading.className = "sr-head";
-    heading.textContent = text;
-    return heading;
-  };
-  const closeSearch = () => {
-    searchVersion++;
-    searchResults.classList.remove("open");
-  };
-  const runSearch = async () => {
-    const version = ++searchVersion;
-    const query = searchInput.value.trim();
-    searchClear.style.display = query ? "block" : "none";
-    searchResults.replaceChildren();
-    searchResults.classList.toggle("open", Boolean(query));
-    if (!query) return;
-
-    let sections;
-    if (searchScope.value === "all") {
-      searchResults.append(searchHeading("正在准备七科全文搜索…"));
-      try {
-        sections = await loadFullIndex();
-      } catch {
-        if (version === searchVersion) {
-          searchResults.replaceChildren(searchHeading("七科搜索加载失败，请修改或重新输入关键词。"));
-        }
-        return;
-      }
-      if (version !== searchVersion) return;
-    } else {
-      if (!currentCourse) {
-        searchResults.append(searchHeading("请先加载当前科目。"));
-        return;
-      }
-      sections = courseIndex(currentCourse);
-    }
-
-    const needle = query.toLowerCase();
-    const hits = [];
-    let matches = 0;
-    for (const section of sections) {
-      const offset = section.text.toLowerCase().indexOf(needle);
-      if (offset < 0) continue;
-      matches++;
-      if (hits.length === 30) continue;
-
-      const link = document.createElement("a");
-      link.href = "#" + section.id;
-      link.className = "sr-item";
-      const title = document.createElement("div");
-      title.className = "sr-title";
-      title.textContent = section.title;
-      const snippet = document.createElement("div");
-      snippet.className = "sr-snippet";
-      const start = Math.max(0, offset - 28);
-      const endOfMatch = offset + query.length;
-      const end = Math.min(section.text.length, endOfMatch + 64);
-      const mark = document.createElement("mark");
-      mark.textContent = section.text.slice(offset, endOfMatch);
-      snippet.append((start > 0 ? "…" : "") + section.text.slice(start, offset),
-        mark, section.text.slice(endOfMatch, end) + (end < section.text.length ? "…" : ""));
-      link.append(title, snippet);
-      hits.push(link);
-    }
-    const heading = matches
-      ? `找到 ${matches} 处相关小节${matches > 30 ? "（显示前 30 条）" : ""}`
-      : "未找到匹配考点";
-    searchResults.replaceChildren(searchHeading(heading), ...hits);
-  };
-
-  searchScope.addEventListener("change", () => {
-    const full = searchScope.value === "all";
-    searchInput.placeholder = full ? "搜索七科考点或术语" : "搜索当前科目";
-    runSearch();
-  });
-  searchInput.addEventListener("input", runSearch);
-  searchInput.addEventListener("focus", () => {
-    if (searchInput.value.trim()) runSearch();
-  });
-  searchClear.addEventListener("click", () => {
-    searchInput.value = "";
-    runSearch();
-    searchInput.focus();
-  });
-  document.addEventListener("click", (event) => {
-    if (!(event.target instanceof Element)) return;
-    if (!event.target.closest(".search-area") || event.target.closest(".sr-item")) closeSearch();
-    if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const anchor = event.target.closest("a[href^='#']");
-    if (!anchor) return;
-    if (anchor.hasAttribute("data-subject") || anchor.classList.contains("sr-item")) {
-      searchInput.value = "";
-      searchClear.style.display = "none";
-      closeSearch();
-    }
-    if (sidebar.contains(anchor) && tocDrawer.open) tocDrawer.close();
+  sidebar.addEventListener("click", (event) => {
+    if (!tocDrawer.open || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.target instanceof Element && event.target.closest("a[href^='#']")) tocDrawer.close();
   });
 
   resumeLink.addEventListener("click", () => resumePill.classList.remove("show"));
