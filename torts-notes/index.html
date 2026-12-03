@@ -1212,7 +1212,8 @@
     bottom: max(18px, env(safe-area-inset-bottom));
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    align-items: flex-end;
+    gap: 6px;
     z-index: 45;
   }
   .fab-btn {
@@ -1230,6 +1231,22 @@
     place-items: center;
   }
   .fab-btn.hidden { display: none; }
+  .reading-progress {
+    display: grid;
+    place-items: center;
+    min-inline-size: 44px;
+    padding: 4px 7px;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text-strong);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    font-size: 0.78rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+    pointer-events: none;
+  }
 
   @media (hover: hover) and (pointer: fine) {
     :root { --base-font: 15px; }
@@ -4749,6 +4766,8 @@
   <!-- Floating Buttons -->
   <div class="fab-stack">
     <button class="fab-btn hidden" id="topFab" title="回到顶部">↑</button>
+    <div class="reading-progress" id="readingProgress" role="progressbar" aria-label="阅读进度"
+         aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
   </div>
 
 <script>
@@ -4767,6 +4786,13 @@
   const metaTheme = document.getElementById("metaThemeColor");
   const topFab = document.getElementById("topFab");
   const progressBar = document.getElementById("progressBar");
+  const readingProgress = document.getElementById("readingProgress");
+  const setReadingProgress = (percent) => {
+    const value = String(Math.floor(percent));
+    if (readingProgress.getAttribute("aria-valuenow") === value) return;
+    readingProgress.textContent = value + "%";
+    readingProgress.setAttribute("aria-valuenow", value);
+  };
 
   // 1. Wrap every diagram SVG in a touch-scrollable zoomable viewport + mobile hint
   document.querySelectorAll(".diagram-card").forEach((card) => {
@@ -4968,9 +4994,16 @@
   let saveTimer = null;
 
   const updateScrollState = () => {
-    const scrollTop = window.scrollY;
-    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    progressBar.style.width = Math.min(100, (scrollTop / maxScroll) * 100).toFixed(1) + "%";
+    const scrollTop = Math.max(0, window.scrollY);
+    const viewport = document.documentElement;
+    const maxScroll = viewport.scrollHeight - viewport.clientHeight;
+    let progress = 0;
+    if (maxScroll > 0) {
+      progress = Math.min(100, (scrollTop / maxScroll) * 100);
+      if (scrollTop > 0 && maxScroll - scrollTop <= 1) progress = 100;
+    }
+    progressBar.style.width = progress.toFixed(1) + "%";
+    setReadingProgress(progress);
     topFab.classList.toggle("hidden", scrollTop < 420);
 
     const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
@@ -5017,6 +5050,7 @@
 
   window.addEventListener("scroll", updateScrollState, { passive: true });
   window.addEventListener("resize", updateScrollState);
+  new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
   updateScrollState();
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 

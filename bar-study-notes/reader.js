@@ -12,6 +12,13 @@
   const metaTheme = document.getElementById("metaThemeColor");
   const topFab = document.getElementById("topFab");
   const progressBar = document.getElementById("progressBar");
+  const readingProgress = document.getElementById("readingProgress");
+  const setReadingProgress = (percent) => {
+    const value = String(Math.floor(percent));
+    if (readingProgress.getAttribute("aria-valuenow") === value) return;
+    readingProgress.textContent = value + "%";
+    readingProgress.setAttribute("aria-valuenow", value);
+  };
 
   // 1. Wrap every diagram SVG in a touch-scrollable zoomable viewport + mobile hint
   const prepareDiagrams = (article) => article.querySelectorAll(".diagram-card").forEach((card) => {
@@ -270,9 +277,16 @@
   };
 
   const updateScrollState = () => {
-    const scrollTop = window.scrollY;
-    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    progressBar.style.width = Math.min(100, scrollTop / maxScroll * 100).toFixed(1) + "%";
+    const scrollTop = Math.max(0, window.scrollY);
+    const viewport = document.documentElement;
+    const maxScroll = viewport.scrollHeight - viewport.clientHeight;
+    let progress = 0;
+    if (maxScroll > 0) {
+      progress = Math.min(100, (scrollTop / maxScroll) * 100);
+      if (scrollTop > 0 && maxScroll - scrollTop <= 1) progress = 100;
+    }
+    progressBar.style.width = progress.toFixed(1) + "%";
+    setReadingProgress(progress);
     topFab.classList.toggle("hidden", scrollTop < 420);
 
     if (!currentCourse) return;
@@ -355,6 +369,7 @@
     crumbSec.textContent = "";
     crumbSec.title = "";
     progressBar.style.width = "0%";
+    setReadingProgress(0);
     topFab.classList.add("hidden");
     window.scrollTo({ top: 0, behavior: "instant" });
   };
@@ -421,6 +436,7 @@
   readerRetry.addEventListener("click", navigate);
   window.addEventListener("scroll", updateScrollState, { passive: true });
   window.addEventListener("resize", updateScrollState);
+  new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
   window.addEventListener("hashchange", navigate);
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   history.scrollRestoration = "manual";
