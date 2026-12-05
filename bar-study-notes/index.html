@@ -1310,6 +1310,119 @@
   }
   .ch-meta, .sec-text, .sub-text { min-inline-size: 0; }
   :is(.sec-h2, .sub-h3) { align-items: flex-start; }
+
+  /* Exam weight badges & visual card grids */
+  .nav-l1-text { flex: 1; min-width: 0; }
+  .nav-weight {
+    font-size: 0.72rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--chapter-ink, var(--primary)) 15%, var(--surface));
+    color: var(--chapter-accent, var(--primary));
+    border: 1px solid color-mix(in srgb, var(--chapter-ink, var(--primary)) 26%, transparent);
+    flex-shrink: 0;
+  }
+  .exam-weight-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    padding: 9px 18px;
+    background: color-mix(in srgb, var(--chapter-tint, var(--surface-2)) 55%, var(--surface));
+    border-bottom: 1px solid var(--chapter-line, var(--border));
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+  .ew-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: var(--text-strong);
+    background: var(--surface);
+    border: 1px solid var(--chapter-line, var(--border-strong));
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+  .ew-pill b { color: var(--chapter-accent, var(--primary)); font-weight: 800; }
+  .ew-meter {
+    display: inline-block;
+    width: 48px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--border);
+    overflow: hidden;
+    vertical-align: middle;
+  }
+  .ew-fill {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--chapter-ink, var(--primary));
+  }
+  .ew-focus {
+    color: var(--text);
+    font-size: 0.81rem;
+    flex: 1 1 240px;
+    min-width: 0;
+  }
+  .visual-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 11px;
+    margin: 12px 0 16px;
+  }
+  .visual-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+    margin: 12px 0 16px;
+  }
+  .vcard {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-top: 3.5px solid var(--vcard-accent, var(--chapter-ink, var(--primary)));
+    border-radius: 9px;
+    padding: 11px 13px;
+    font-size: 0.89rem;
+    line-height: 1.48;
+    min-width: 0;
+  }
+  .vcard-ca { --vcard-accent: var(--ca-accent); background: color-mix(in srgb, var(--ca-bg) 42%, var(--surface)); border-color: var(--ca-border); }
+  .vcard-ok { --vcard-accent: #16a34a; }
+  .vcard-warn { --vcard-accent: #d97706; }
+  .vcard-danger { --vcard-accent: #dc2626; }
+  .vcard-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-weight: 800;
+    font-size: 0.96rem;
+    color: var(--text-strong);
+    margin-bottom: 6px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--border);
+  }
+  .vcard-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: var(--surface-2);
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .vcard ul, .vcard ol { margin: 5px 0 0; padding-inline-start: 1.2em; }
+  .vcard li + li { margin-block-start: 0.35em; }
+  @media (max-width: 767px) {
+    .exam-weight-bar { padding: 8px 12px; gap: 6px 10px; }
+    .visual-grid-2 { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
