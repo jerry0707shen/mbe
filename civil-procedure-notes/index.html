@@ -1587,6 +1587,79 @@
     .block-label:has(.subtopic-num) { font-size: 1.06rem; margin: 22px 0 10px 0; }
     .subtopic-num { width: 24px; height: 24px; font-size: 0.85rem; }
   }
+  /* ===== LOW-FREQUENCY (低频) SECTIONS ===== */
+  .lowfreq-tag {
+    flex: none;
+    margin-inline-start: auto;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+  }
+  .nav-lowfreq {
+    display: inline-block;
+    margin-inline-start: 5px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: #e2e8f0;
+    color: #64748b;
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.45;
+    vertical-align: 1px;
+  }
+  details.lowfreq-body {
+    margin: 4px 0 22px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--surface-2, #f8fafc) 70%, transparent);
+  }
+  details.lowfreq-body > summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--muted, #64748b);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  details.lowfreq-body > summary::-webkit-details-marker { display: none; }
+  .lowfreq-sum-tag {
+    flex: none;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  .lowfreq-sum-note { flex: 1 1 16em; color: var(--text, #1e293b); }
+  .lowfreq-sum-act {
+    flex: none;
+    margin-inline-start: auto;
+    color: var(--primary, #2563eb);
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  .lowfreq-sum-act::after { content: " ▾"; }
+  details.lowfreq-body[open] .lowfreq-sum-act { font-size: 0; }
+  details.lowfreq-body[open] .lowfreq-sum-act::after { content: "收起 ▴"; font-size: 0.8rem; }
+  details.lowfreq-body[open] > summary { border-bottom: 1px dashed #cbd5e1; }
+  .lowfreq-inner { padding: 4px 14px 12px; }
+  [data-theme="dark"] .lowfreq-tag,
+  [data-theme="dark"] .nav-lowfreq,
+  [data-theme="dark"] .lowfreq-sum-tag { background: #334155; border-color: #475569; color: #cbd5e1; }
+  [data-theme="dark"] details.lowfreq-body,
+  [data-theme="dark"] details.lowfreq-body[open] > summary { border-color: #475569; }
+  @media print { details.lowfreq-body > summary { display: none; } }
 </style>
 </head>
 <body>
@@ -1655,13 +1728,13 @@
 <li><a href="#sec-13" class="nav-l2" data-id="sec-13"><span class="nav-code">A.3</span><span>分散管辖</span></a></li>
 <li><a href="#sec-19" class="nav-l2" data-id="sec-19"><span class="nav-code">A.4</span><span>涉外当事人的分散管辖</span></a></li>
 <li><a href="#sec-23" class="nav-l2" data-id="sec-23"><span class="nav-code">A.5</span><span>大型集团诉讼的分散管辖</span></a></li>
-<li><a href="#sec-27" class="nav-l3" data-id="sec-27"><span class="nav-code">A.5(a)</span><span>CAFA管辖的拒绝与排除</span></a></li>
+<li><a href="#sec-27" class="nav-l3" data-id="sec-27"><span class="nav-code">A.5(a)</span><span>CAFA管辖的拒绝与排除<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-32" class="nav-l2" data-id="sec-32"><span class="nav-code">A.6</span><span>补充管辖</span></a></li>
 <li><a href="#sec-36" class="nav-l3" data-id="sec-36"><span class="nav-code">A.6(a)</span><span>补充管辖的限制与裁量拒绝</span></a></li>
-<li><a href="#sec-42" class="nav-l2" data-id="sec-42"><span class="nav-code">A.7</span><span>家事关系例外</span></a></li>
+<li><a href="#sec-42" class="nav-l2" data-id="sec-42"><span class="nav-code">A.7</span><span>家事关系例外<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-45" class="nav-l2" data-id="sec-45"><span class="nav-code">A.8</span><span>移送</span></a></li>
 <li><a href="#sec-50" class="nav-l2" data-id="sec-50"><span class="nav-code">A.9</span><span>发回州法院</span></a></li>
-<li><a href="#sec-55" class="nav-l2" data-id="sec-55"><span class="nav-code">A.10</span><span>回避审理原则</span></a></li>
+<li><a href="#sec-55" class="nav-l2" data-id="sec-55"><span class="nav-code">A.10</span><span>回避审理原则<span class="nav-lowfreq">低频</span></span></a></li>
 </ul></div>
 <div class="nav-group" data-chapter="B"><a href="#sec-60" class="nav-l1" data-id="sec-60"><span class="nav-ch-badge">B</span><span class="nav-l1-text">对人管辖</span><span class="nav-weight" title="MBE 分值占比 4%">4%</span></a><ul class="nav-sub">
 <li><a href="#sec-61" class="nav-l2" data-id="sec-61"><span class="nav-code">B.1</span><span>对人管辖的要求</span></a></li>
@@ -1682,13 +1755,13 @@
 <div class="nav-group" data-chapter="E"><a href="#sec-102" class="nav-l1" data-id="sec-102"><span class="nav-ch-badge">E</span><span class="nav-l1-text">联邦法院适用的法律</span><span class="nav-weight" title="MBE 分值占比 9%">9%</span></a><ul class="nav-sub">
 <li><a href="#sec-103" class="nav-l2" data-id="sec-103"><span class="nav-code">E.1</span><span>联邦法院中的州法</span></a></li>
 <li><a href="#sec-106" class="nav-l3" data-id="sec-106"><span class="nav-code">E.1(a)</span><span>实体与程序的划分</span></a></li>
-<li><a href="#sec-111" class="nav-l2" data-id="sec-111"><span class="nav-code">E.2</span><span>联邦普通法</span></a></li>
+<li><a href="#sec-111" class="nav-l2" data-id="sec-111"><span class="nav-code">E.2</span><span>联邦普通法<span class="nav-lowfreq">低频</span></span></a></li>
 </ul></div>
 <div class="nav-group" data-chapter="F"><a href="#sec-114" class="nav-l1" data-id="sec-114"><span class="nav-ch-badge">F</span><span class="nav-l1-text">禁令与临时限制令</span><span class="nav-weight" title="MBE 分值占比 2%">2%</span></a><ul class="nav-sub">
 <li><a href="#sec-116" class="nav-l2" data-id="sec-116"><span class="nav-code">F.1</span><span>初步禁令</span></a></li>
 <li><a href="#sec-119" class="nav-l2" data-id="sec-119"><span class="nav-code">F.2</span><span>临时限制令</span></a></li>
 <li><a href="#sec-122" class="nav-l3" data-id="sec-122"><span class="nav-code">F.2(a)</span><span>不经通知的临时限制令</span></a></li>
-<li><a href="#sec-125" class="nav-l2" data-id="sec-125"><span class="nav-code">F.3</span><span>永久禁令</span></a></li>
+<li><a href="#sec-125" class="nav-l2" data-id="sec-125"><span class="nav-code">F.3</span><span>永久禁令<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-128" class="nav-l2" data-id="sec-128"><span class="nav-code">F.4</span><span>禁令的内容与受拘束的人</span></a></li>
 </ul></div>
 <div class="nav-group" data-chapter="G"><a href="#sec-131" class="nav-l1" data-id="sec-131"><span class="nav-ch-badge">G</span><span class="nav-l1-text">诉状</span><span class="nav-weight" title="MBE 分值占比 6%">6%</span></a><ul class="nav-sub">
@@ -1732,19 +1805,19 @@
 <li><a href="#sec-241" class="nav-l2" data-id="sec-241"><span class="nav-code">J.5</span><span>传唤令与组织证言</span></a></li>
 <li><a href="#sec-247" class="nav-l2" data-id="sec-247"><span class="nav-code">J.6</span><span>电子存储信息</span></a></li>
 <li><a href="#sec-251" class="nav-l3" data-id="sec-251"><span class="nav-code">J.6(a)</span><span>未保存ESI的制裁</span></a></li>
-<li><a href="#sec-255" class="nav-l2" data-id="sec-255"><span class="nav-code">J.7</span><span>发现文件的签署证明</span></a></li>
-<li><a href="#sec-259" class="nav-l3" data-id="sec-259"><span class="nav-code">J.7(a)</span><span>违反签署证明义务的制裁</span></a></li>
+<li><a href="#sec-255" class="nav-l2" data-id="sec-255"><span class="nav-code">J.7</span><span>发现文件的签署证明<span class="nav-lowfreq">低频</span></span></a></li>
+<li><a href="#sec-259" class="nav-l3" data-id="sec-259"><span class="nav-code">J.7(a)</span><span>违反签署证明义务的制裁<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-262" class="nav-l2" data-id="sec-262"><span class="nav-code">J.8</span><span>保护令、强制发现与发现制裁</span></a></li>
 <li><a href="#sec-269" class="nav-l2" data-id="sec-269"><span class="nav-code">J.9</span><span>初始披露</span></a></li>
 <li><a href="#sec-274" class="nav-l2" data-id="sec-274"><span class="nav-code">J.10</span><span>专家披露、审前披露与补充义务</span></a></li>
 <li><a href="#sec-279" class="nav-l2" data-id="sec-279"><span class="nav-code">J.11</span><span>律师工作成果</span></a></li>
-<li><a href="#sec-284" class="nav-l3" data-id="sec-284"><span class="nav-code">J.11(a)</span><span>特权日志</span></a></li>
+<li><a href="#sec-284" class="nav-l3" data-id="sec-284"><span class="nav-code">J.11(a)</span><span>特权日志<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-288" class="nav-l2" data-id="sec-288"><span class="nav-code">J.12</span><span>专家的发现</span></a></li>
 </ul></div>
 <div class="nav-group" data-chapter="K"><a href="#sec-292" class="nav-l1" data-id="sec-292"><span class="nav-ch-badge">K</span><span class="nav-l1-text">审前会议与审前令</span><span class="nav-weight" title="MBE 分值占比 9%">9%</span></a><ul class="nav-sub">
 <li><a href="#sec-293" class="nav-l2" data-id="sec-293"><span class="nav-code">K.1</span><span>审前会议</span></a></li>
-<li><a href="#sec-297" class="nav-l3" data-id="sec-297"><span class="nav-code">K.1(a)</span><span>日程令</span></a></li>
-<li><a href="#sec-301" class="nav-l3" data-id="sec-301"><span class="nav-code">K.1(b)</span><span>审前会议制裁与审前令的修改</span></a></li>
+<li><a href="#sec-297" class="nav-l3" data-id="sec-297"><span class="nav-code">K.1(a)</span><span>日程令<span class="nav-lowfreq">低频</span></span></a></li>
+<li><a href="#sec-301" class="nav-l3" data-id="sec-301"><span class="nav-code">K.1(b)</span><span>审前会议制裁与审前令的修改<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-306" class="nav-l2" data-id="sec-306"><span class="nav-code">K.2</span><span>陪审权与陪审请求</span></a></li>
 <li><a href="#sec-312" class="nav-l2" data-id="sec-312"><span class="nav-code">K.3</span><span>陪审员选任与陪审团指示</span></a></li>
 </ul></div>
@@ -1752,7 +1825,7 @@
 <li><a href="#sec-317" class="nav-l2" data-id="sec-317"><span class="nav-code">L.1</span><span>驳回动议与诉答判决</span></a></li>
 <li><a href="#sec-319" class="nav-l3" data-id="sec-319"><span class="nav-code">L.1(a)</span><span>驳回动议的理由与抗辩放弃</span></a></li>
 <li><a href="#sec-321" class="nav-l3" data-id="sec-321"><span class="nav-code">L.1(b)</span><span>诉答判决动议</span></a></li>
-<li><a href="#sec-323" class="nav-l2" data-id="sec-323"><span class="nav-code">L.2</span><span>更明确陈述动议与删除动议</span></a></li>
+<li><a href="#sec-323" class="nav-l2" data-id="sec-323"><span class="nav-code">L.2</span><span>更明确陈述动议与删除动议<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-327" class="nav-l2" data-id="sec-327"><span class="nav-code">L.3</span><span>简易判决动议</span></a></li>
 <li><a href="#sec-330" class="nav-l2" data-id="sec-330"><span class="nav-code">L.4</span><span>法律上判决动议</span></a></li>
 <li><a href="#sec-333" class="nav-l3" data-id="sec-333"><span class="nav-code">L.4(a)</span><span>续提法律上判决动议</span></a></li>
@@ -1777,9 +1850,9 @@
 <li><a href="#sec-372" class="nav-l3" data-id="sec-372"><span class="nav-code">O.1(c)</span><span>法定中间上诉</span></a></li>
 <li><a href="#sec-373" class="nav-l3" data-id="sec-373"><span class="nav-code">O.1(d)</span><span>认证上诉</span></a></li>
 <li><a href="#sec-374" class="nav-l3" data-id="sec-374"><span class="nav-code">O.1(e)</span><span>附带裁定原则</span></a></li>
-<li><a href="#sec-375" class="nav-l3" data-id="sec-375"><span class="nav-code">O.1(f)</span><span>执行令与禁止令</span></a></li>
-<li><a href="#sec-376" class="nav-l3" data-id="sec-376"><span class="nav-code">O.1(g)</span><span>牵连上诉管辖</span></a></li>
-<li><a href="#sec-377" class="nav-l3" data-id="sec-377"><span class="nav-code">O.1(h)</span><span>集团认证裁定的上诉</span></a></li>
+<li><a href="#sec-375" class="nav-l3" data-id="sec-375"><span class="nav-code">O.1(f)</span><span>执行令与禁止令<span class="nav-lowfreq">低频</span></span></a></li>
+<li><a href="#sec-376" class="nav-l3" data-id="sec-376"><span class="nav-code">O.1(g)</span><span>牵连上诉管辖<span class="nav-lowfreq">低频</span></span></a></li>
+<li><a href="#sec-377" class="nav-l3" data-id="sec-377"><span class="nav-code">O.1(h)</span><span>集团认证裁定的上诉<span class="nav-lowfreq">低频</span></span></a></li>
 <li><a href="#sec-378" class="nav-l2" data-id="sec-378"><span class="nav-code">O.2</span><span>上诉审查标准</span></a></li>
 </ul></div>
       </nav>
@@ -3260,8 +3333,9 @@
 <li class="ex-no" id="example-23-2"><span class="example-heading"><span class="badge-no">✕</span> <strong>总额不超过 500 万美元，两种管辖都不成立</strong>：</span>在<a class="example-reference" href="#example-23-1">上例</a>中，如果每人只被多扣 40 美元，总额为 <strong>480 万美元</strong>，没有超过 500 万美元，CAFA 不成立；再看普通分散管辖，也没有任何具名原告个人的请求超过 7.5 万美元 → <strong>联邦法院没有管辖权</strong>。</li>
 </ul></div>
 
-<h3 class="sub-h3" id="sec-27" data-chapter="A"><span class="sub-pill">A.5(a)</span><span class="sub-text">CAFA管辖的拒绝与排除
-<span class="heading-en" lang="en">CAFA Exceptions and Discretion to Decline Jurisdiction</span></span></h3>
+<h3 class="sub-h3" id="sec-27" data-lowfreq data-chapter="A"><span class="sub-pill">A.5(a)</span><span class="sub-text">CAFA管辖的拒绝与排除
+<span class="heading-en" lang="en">CAFA Exceptions and Discretion to Decline Jurisdiction</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只需记住：本州成员超过三分之二时法院必须拒绝管辖；在三分之一到三分之二之间时由法院裁量。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text">
   <ul class="pt-list">
     <li><span class="pt-num">1</span><div><strong>案件集中在本州时联邦法院可以或必须拒绝</strong>：CAFA 的目的是把真正跨州的全国性集团诉讼交给联邦法院。如果原告集团的大多数成员和主要被告都集中在起诉地州，联邦法院会根据本州成员所占比例<strong>酌情拒绝</strong>或<strong>必须拒绝</strong>管辖；</div></li>
@@ -3413,6 +3487,7 @@
     <text x="360" y="202" text-anchor="middle" fill="#64748b" font-size="9.4">完全不适用 CAFA：主要被告是州政府或州官员 ｜ 成员<tspan class="key-emphasis">不到 100 人</tspan> ｜ 只涉及特定证券或公司内部治理请求</text>
   </svg>
 </figure>
+</div></details>
 
 
 <h2 class="sec-h2" id="sec-32" data-chapter="A"><span class="sec-pill">A.6</span><span class="sec-text">补充管辖
@@ -3701,8 +3776,9 @@
 </tr>
 </tbody></table></div>
 
-<h2 class="sec-h2" id="sec-42" data-chapter="A"><span class="sec-pill">A.7</span><span class="sec-text">家事关系例外与遗嘱认证例外
-<span class="heading-en" lang="en">Domestic Relations &amp; Probate Exceptions</span></span></h2>
+<h2 class="sec-h2" id="sec-42" data-lowfreq data-chapter="A"><span class="sec-pill">A.7</span><span class="sec-text">家事关系例外与遗嘱认证例外
+<span class="heading-en" lang="en">Domestic Relations &amp; Probate Exceptions</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只考一个陷阱：离婚、赡养、子女监护的判令联邦法院不能作出，但当事人之间的侵权之诉照常可以审理。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text">
   <ul class="pt-list">
     <li><span class="pt-num">1</span><div><strong>联邦法院不能处理的两类事项</strong>：即使当事人完全跨州、金额远超 $75,000，联邦法院也不能依分散管辖作出离婚、扶养费、子女监护判令，也不能认证遗嘱或管理遗产；</div></li>
@@ -3748,6 +3824,7 @@
 <li class="ex-no" id="example-42-1"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>跨州请求变更子女监护权和扶养费判令</strong>：</span>一对父母在加州离婚，子女监护权判给了住在加州的父亲。母亲搬到纽约并取得新住所后，在联邦法院起诉加州的父亲，请求改判由自己行使监护权，并判令父亲按月支付扶养费，合计超过 10 万美元。虽然双方跨州、金额超过 7.5 万美元，但她请求的救济直接针对监护和扶养费判令，属于家事关系例外 → <strong>必须以欠缺 SMJ 驳回</strong>。</p></li>
 <li class="ex-ok" id="example-42-2"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>离异父母交接孩子时发生的人身侵权索赔</strong>：</span>还是这对离异父母，纽约的母亲在联邦法院起诉加州的父亲，称他在交接孩子时故意把她推下台阶致其骨折，索赔医疗费和精神损害共 15 万美元。这是普通州法上的<strong>人身侵权金钱赔偿</strong>，不要求作出或变更离婚、扶养费或监护判令 → 家事关系例外不适用，<strong>联邦法院应当受理</strong>。</p></li>
 </ul></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-45" data-chapter="A"><span class="sec-pill">A.8</span><span class="sec-text">移送
 <span class="heading-en" lang="en">Removal to Federal Court</span></span></h2>
@@ -4060,8 +4137,9 @@
 </tbody></table></div>
 </div></div>
 
-<h2 class="sec-h2" id="sec-55" data-chapter="A"><span class="sec-pill">A.10</span><span class="sec-text">回避审理原则
-<span class="heading-en" lang="en">Abstention Doctrines</span></span></h2>
+<h2 class="sec-h2" id="sec-55" data-lowfreq data-chapter="A"><span class="sec-pill">A.10</span><span class="sec-text">回避审理原则
+<span class="heading-en" lang="en">Abstention Doctrines</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">考到时通常只问联邦法院能否拒绝审理已有管辖权的案件；原则上必须审理，例外很窄。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text">
   <ul class="pt-list">
     <li><span class="pt-num">1</span><div><strong>原则上必须审理</strong>：联邦法院对有管辖权的案件，原则上负有“不可推卸的审理义务”；</div></li>
@@ -4198,6 +4276,7 @@
     </ul>
   </div>
 </div>
+</div></details>
 <section class="chapter-opener" id="sec-60" data-chapter="B">
   <div class="ch-top">
     <div class="ch-letter">B</div>
@@ -6264,8 +6343,9 @@
   </ul>
 </div></div>
 
-<h2 class="sec-h2" id="sec-111" data-chapter="E"><span class="sec-pill">E.2</span><span class="sec-text">联邦普通法
-<span class="heading-en" lang="en">Federal Common Law</span></span></h2>
+<h2 class="sec-h2" id="sec-111" data-lowfreq data-chapter="E"><span class="sec-pill">E.2</span><span class="sec-text">联邦普通法
+<span class="heading-en" lang="en">Federal Common Law</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">属于 Erie 一章的附属内容，记住结论即可。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>仅限四类特定领域</strong>：Erie 原则只废除了“一般性联邦普通法”，联邦法院在<strong>涉及独特联邦利益、个人诉联邦官员违宪索赔（Bivens）、填补联邦成文法空白、以及解释联邦法律与维护联邦法院运作</strong>这四类特定领域，仍有权创设并适用<strong>联邦普通法（Federal Common Law）</strong>；</div></li>
   <li><span class="pt-num">2</span><div><strong>对联邦与州法院同等拘束</strong>：有效的联邦普通法属于联邦法的一部分，依宪法至上条款对全国所有联邦法院和州法院均具有最高拘束力。</div></li>
@@ -6317,6 +6397,7 @@
 <li class="ex-no" id="example-111-3"><p class="reading-part"><span class="example-heading"><span class="badge-no">✕</span> <strong>起诉联邦安检人员侵犯第一修正案言论自由：不承认 Bivens 诉因</strong>：</span>公民起诉联邦机场安检人员侵犯其第一修正案言论自由并请求金钱赔偿。</p>
 <p class="reading-part">该情形不属于最高法院已承认的第四、第五或第八修正案三类传统情形，联邦法院拒绝扩展 Bivens，默示赔偿诉因<strong>不能成立</strong>。</p></li>
 </ul></div>
+</div></details>
 
 <section class="chapter-opener" id="sec-114" data-chapter="F">
   <div class="ch-top">
@@ -6764,8 +6845,9 @@
 </ul></div></td></tr>
 </tbody></table></div>
 
-<h2 class="sec-h2" id="sec-125" data-chapter="F"><span class="sec-pill">F.3</span><span class="sec-text">永久禁令
-<span class="heading-en" lang="en">Permanent Injunctions</span></span></h2>
+<h2 class="sec-h2" id="sec-125" data-lowfreq data-chapter="F"><span class="sec-pill">F.3</span><span class="sec-text">永久禁令
+<span class="heading-en" lang="en">Permanent Injunctions</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">属于救济法（Remedies）的内容；民诉主要考初步禁令和临时限制令（TRO）。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>实体终局胜诉后仍须满足四项衡平条件</strong>：<strong>永久禁令（Permanent Injunction）</strong>在原告取得实体终局胜诉后随终局判决签发（不需要担保金），但<strong>赢了实体官司并不自动获得永久禁令</strong>——原告还必须证明已遭不可弥补损害、金钱赔偿不足以弥补、双方实际困难权衡合理且不损害公共利益；</div></li>
   <li><span class="pt-num">2</span><div><strong>共同事实争点先交陪审团审理</strong>：同一案件既有金钱赔偿请求又有永久禁令请求时，两者的共同事实争点必须<strong>先交给陪审团审理</strong>。</div></li>
@@ -6816,6 +6898,7 @@
     </div></li>
   </ul>
 </div></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-128" data-chapter="F"><span class="sec-pill">F.4</span><span class="sec-text">禁令的内容与受拘束的人
 <span class="heading-en" lang="en">Contents of an Injunction and Persons Bound</span></span></h2>
@@ -10446,8 +10529,9 @@
   </ul>
 </div></div>
 
-<h2 class="sec-h2" id="sec-255" data-chapter="J"><span class="sec-pill">J.7</span><span class="sec-text">发现文件的签署证明
-<span class="heading-en" lang="en">Signing and Certifying Discovery Papers</span></span></h2>
+<h2 class="sec-h2" id="sec-255" data-lowfreq data-chapter="J"><span class="sec-pill">J.7</span><span class="sec-text">发现文件的签署证明
+<span class="heading-en" lang="en">Signing and Certifying Discovery Papers</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">很少单独考，和 Rule 11 对比着记即可。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>每份发现文件都必须签字担保</strong>：每一份初始披露、审前披露以及每一项发现请求、回复和异议，均须由律师（无律师时由当事人本人）亲笔或电子签署，签字即构成法定的 <strong>Discovery Certification（发现签署证明）</strong>；</div></li>
   <li><span class="pt-num">2</span><div><strong>不适用 Rule 11，无安全港且违规必罚</strong>：发现文件完全不适用 Rule 11，<strong>没有 <span class="key-emphasis">21 天</span>撤回安全港</strong>，一旦违规且无实质正当理由，法院<strong>必须施以制裁</strong>。</div></li>
@@ -10532,9 +10616,11 @@
     <li><span class="pt-num">2</span><div><strong>J.7 发现签署证明（针对披露、发现请求、回复与异议）</strong>：<strong>完全没有 21 天安全港</strong>，且一旦认定违规又无实质正当理由，法院<strong>必须施以制裁（Mandatory，通常直接判令赔偿对方因此多花的合理律师费）</strong>。</div></li>
   </ul>
 </div></div>
+</div></details>
 
-<h3 class="sub-h3" id="sec-259" data-chapter="J"><span class="sub-pill">J.7(a)</span><span class="sub-text">违反签署证明义务的制裁
-<span class="heading-en" lang="en">Sanctions for Violating Discovery Certification Requirements</span></span></h3>
+<h3 class="sub-h3" id="sec-259" data-lowfreq data-chapter="J"><span class="sub-pill">J.7(a)</span><span class="sub-text">违反签署证明义务的制裁
+<span class="heading-en" lang="en">Sanctions for Violating Discovery Certification Requirements</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">很少单独考，和 Rule 11 的制裁对比着记即可。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>无实质正当理由必须罚</strong>：违反发现签署证明且没有 <strong>Substantial Justification（实质正当理由）</strong> 时，法院依当事人动议或依职权主动，<strong>必须</strong>对违规律师、其代理的当事人或双方共同施以适当制裁（包括赔偿对方合理律师费）；</div></li>
   <li><span class="pt-num">2</span><div><strong>打赢全案官司也不能免除违规罚款</strong>：签署违规制裁独立于案件最终胜败，哪怕违规方最后赢得了全案实体判决，先前因发现违规被判赔的费用仍须照付。</div></li>
@@ -10564,6 +10650,7 @@
 <li class="ex-ok" id="example-259-1"><p class="reading-part"><span class="example-heading"><strong>例子 1（最终胜诉仍须支付违规制裁费）</strong>：</span>某门店员工起诉连锁超市不当解雇，原告律师签署文件请求调取全国所有门店十年全部员工档案。</p>
 <p class="reading-part">法院驳回强制动议并认定构成过度负担。<span class="badge-ok">✓</span> 法院<strong>必须</strong>制裁（如判原告或律师赔偿超市律师费），即使原告最终实体胜诉，该制裁费用仍须支付。</p></li>
 </ul></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-262" data-chapter="J"><span class="sec-pill">J.8</span><span class="sec-text">保护令、强制发现与发现制裁
 <span class="heading-en" lang="en">Protective Orders, Motions to Compel, and Discovery Sanctions</span></span></h2>
@@ -11190,8 +11277,9 @@
 </tbody></table></div>
 </div></div>
 
-<h3 class="sub-h3" id="sec-284" data-chapter="J"><span class="sub-pill">J.11(a)</span><span class="sub-text">特权日志
-<span class="heading-en" lang="en">Privilege Logs</span></span></h3>
+<h3 class="sub-h3" id="sec-284" data-lowfreq data-chapter="J"><span class="sub-pill">J.11(a)</span><span class="sub-text">特权日志
+<span class="heading-en" lang="en">Privilege Logs</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只需知道：以特权为由拒绝提供文件时，必须列明拒绝的理由。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>扣留受保护材料必须交特权日志（Privilege Log）</strong>：当事人以特权或工作成果为由扣留本应提交的材料时，不能闷声不响直接藏起来，必须明确提出主张并逐件描述文件基本信息，供对方核查特权是否属实；</div></li>
   <li><span class="pt-num">2</span><div><strong>不小心把特权文件发给对方的补救（Clawback）</strong>：在海量发现移交中误把特权或工作成果材料发给对方后，发件方一经通知，收件方必须立即停止使用并返还/封存/销毁；只要满足无意误交、事前合理防范、事后及时补救三项条件，就不会丧失特权。</div></li>
@@ -11255,6 +11343,7 @@
 <p class="reading-part"><span class="badge-ok">✓</span> <strong>被告做法完全合规</strong>；<span class="badge-no">✕</span> 原告在法院就特权是否放弃作出裁决前，无权强制要求被告必须立即销毁该邮件。</p></li>
 </ul></div></td></tr>
 </tbody></table></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-288" data-chapter="J"><span class="sec-pill">J.12</span><span class="sec-text">专家的发现
 <span class="heading-en" lang="en">Discovery Concerning Experts</span></span></h2>
@@ -11442,8 +11531,9 @@
 <p class="reading-part">但若法官下令“本案改由前员工自证未曾使用商业秘密”，则 <span class="badge-no">✕</span> <strong>越权违法</strong>——擅自改变了实体法分配的举证责任。</p></li>
 </ul></div>
 
-<h3 class="sub-h3" id="sec-297" data-chapter="K"><span class="sub-pill">K.1(a)</span><span class="sub-text">日程令
-<span class="heading-en" lang="en">Scheduling Orders</span></span></h3>
+<h3 class="sub-h3" id="sec-297" data-lowfreq data-chapter="K"><span class="sub-pill">K.1(a)</span><span class="sub-text">日程令
+<span class="heading-en" lang="en">Scheduling Orders</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只需记住：日程令定下的期限，要证明有正当理由（Good Cause）才能修改。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>日程令（Scheduling Order）的作用</strong>：由法院在案件初期签发，统一规定追加当事人、修改诉状、完成发现和提出审前动议的截止日期；</div></li>
   <li><span class="pt-num">2</span><div><strong>如何修改日程令</strong>：<strong>双方当事人私下协议延期无效</strong>，必须向法院证明存在<strong>正当理由（Good Cause）</strong>并取得<strong>法官同意（Judge's Consent）</strong>才能修改。</div></li>
@@ -11539,9 +11629,11 @@
     <li><span class="pt-num">3</span><div><strong>第三阶段——最终审前令签发后申请修改（K.1(b)）</strong>：双方已按最终审前令完成开庭准备，此时只有在<strong>不修改就会造成明显不公（Prevent Manifest Injustice）</strong>时才允许改动（门槛最高，防止临开庭搞突袭）。</div></li>
   </ul>
 </div></div>
+</div></details>
 
-<h3 class="sub-h3" id="sec-301" data-chapter="K"><span class="sub-pill">K.1(b)</span><span class="sub-text">审前会议制裁与审前令的修改
-<span class="heading-en" lang="en">Pretrial Conference Sanctions and Modification of Pretrial Orders</span></span></h3>
+<h3 class="sub-h3" id="sec-301" data-lowfreq data-chapter="K"><span class="sub-pill">K.1(b)</span><span class="sub-text">审前会议制裁与审前令的修改
+<span class="heading-en" lang="en">Pretrial Conference Sanctions and Modification of Pretrial Orders</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只需记住：审前会议后的最终审前令，只有为防止明显不公（Manifest Injustice）才能修改。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>原则上必须判赔对方费用</strong>：当事人或律师缺席审前会议、实质上未作准备、未善意参会或违反审前命令时，除非违规有实质正当理由或判赔费用显失公平，法院<strong>必须判令违规方或律师赔偿对方因此支出的合理费用（含律师费）</strong>；</div></li>
   <li><span class="pt-num">2</span><div><strong>直接判败诉仅限恶意或屡次违规</strong>：驳回起诉或判令缺席败诉属于最严厉的终局处罚，只能在当事人<strong>故意、恶意或一再拒不遵守命令</strong>时使用。</div></li>
@@ -11623,6 +11715,7 @@
 <div class="rule-examples"><ul class="ex-list">
 <li class="ex-no" id="example-301-3"><span class="example-heading"><strong>例子 3（最终审前令漏列已知证人却未正式动议修改）</strong>：</span>最终审前令漏列了一名原告早就掌握的目击证人。开庭前一周原告发现后仅口头向法官抱怨，既没有正式提交动议申请修改最终审前令，也没有证明排除该证人会造成明显不公。<span class="badge-no">✕</span> <strong>法院不予修改，该证人不得出庭作证</strong>。</li>
 </ul></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-306" data-chapter="K"><span class="sec-pill">K.2</span><span class="sec-text">陪审权与陪审请求
 <span class="heading-en" lang="en">The Right to a Jury Trial and Jury Demands</span></span></h2>
@@ -12319,8 +12412,9 @@
   </ul>
 </div></div>
 
-<h2 class="sec-h2" id="sec-323" data-chapter="L"><span class="sec-pill">L.2</span><span class="sec-text">更明确陈述动议与删除动议
-<span class="heading-en" lang="en">Motions for a More Definite Statement and Motions to Strike</span></span></h2>
+<h2 class="sec-h2" id="sec-323" data-lowfreq data-chapter="L"><span class="sec-pill">L.2</span><span class="sec-text">更明确陈述动议与删除动议
+<span class="heading-en" lang="en">Motions for a More Definite Statement and Motions to Strike</span></span><span class="lowfreq-tag">低频</span></h2>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">很少单独考，通常和 Rule 12(b) 抗辩的放弃规则一起出现。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><div class="tldr-text"><ul class="pt-list">
   <li><span class="pt-num">1</span><div><strong>更明确陈述动议（Motion for a More Definite Statement）</strong>：当对方提交的诉状写得过于含糊、导致己方根本无法合理撰写回应诉状时，必须在<strong>提交回应诉状之前</strong>提出；</div></li>
   <li><span class="pt-num">2</span><div><strong>删除动议（Motion to Strike）</strong>：用于请求法院从诉状中删去法律上不充分的抗辩，或冗余、无关、具侮辱中伤性的文字；</div></li>
@@ -12481,6 +12575,7 @@
     </div></li>
   </ul>
 </div></div>
+</div></details>
 
 <h2 class="sec-h2" id="sec-327" data-chapter="L"><span class="sec-pill">L.3</span><span class="sec-text">简易判决动议
 <span class="heading-en" lang="en">Motions for Summary Judgment</span></span></h2>
@@ -14517,8 +14612,9 @@
 <li class="ex-no" id="example-374-3"><span class="example-heading"><span class="badge-no">✕</span> <strong>承包商的实体抗辩被驳回，不能依附带裁定原则立即上诉</strong>：</span>运营联邦设施的承包商主张自己按政府授权和指示履约，享有派生免责抗辩，但被地区法院驳回——这属于实体抗辩，而不是免于受审的豁免，必须等终局判决后再上诉。</li>
 </ul></div>
 
-<h3 class="sub-h3" id="sec-375" data-chapter="O"><span class="sub-pill">O.1(f)</span><span class="sub-text">执行令与禁止令
-<span class="heading-en" lang="en">Writs of Mandamus and Prohibition</span></span></h3>
+<h3 class="sub-h3" id="sec-375" data-lowfreq data-chapter="O"><span class="sub-pill">O.1(f)</span><span class="sub-text">执行令与禁止令
+<span class="heading-en" lang="en">Writs of Mandamus and Prohibition</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">联邦法院里极少考；加州申论偶尔出现 Writ，知道是例外救济即可。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><span class="tldr-text"><span class="inum">1</span> 执行令（命令下级法院履行职责）和禁止令（制止下级法院越权）只适用于司法越权、明显剥夺宪法第七修正案陪审权等极端情形；<span class="inum">2</span> 它们不能代替一般上诉，用来纠正普通的证据裁定错误或发现程序中的裁量错误。</span></div>
 
 <div class="block-label" data-chapter="O"><span class="subtopic-num">1</span>非常救济令状的签发条件和适用情形</div>
@@ -14549,9 +14645,11 @@
 <li class="ex-ok" id="example-375-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>法官剥夺了第七修正案陪审团审理权，可以申请执行令</strong>：</span>果园主起诉邻近养殖场排放废水，同时请求 5 万美元损害赔偿（普通法救济）和永久禁令（衡平法救济）。养殖场及时要求陪审团审理，法官却以禁令是主要救济为由，决定全案由法官独任审理——这剥夺了当事人在共同事实问题上的陪审权，等到终局判决后再上诉已无法补救，因此可以向上诉法院申请执行令。</p></li>
 <li class="ex-no" id="example-375-2"><span class="example-heading"><span class="badge-no">✕</span> <strong>普通的证据采纳争议，不能申请特别令状</strong>：</span>法官采纳了一份水质检测报告，养殖场认为该报告与案件没有关联——这属于普通的审判错误，必须等终局判决后再上诉。</li>
 </ul></div>
+</div></details>
 
-<h3 class="sub-h3" id="sec-376" data-chapter="O"><span class="sub-pill">O.1(g)</span><span class="sub-text">牵连上诉管辖
-<span class="heading-en" lang="en">Pendent Appellate Jurisdiction</span></span></h3>
+<h3 class="sub-h3" id="sec-376" data-lowfreq data-chapter="O"><span class="sub-pill">O.1(g)</span><span class="sub-text">牵连上诉管辖
+<span class="heading-en" lang="en">Pendent Appellate Jurisdiction</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">考试大纲没有列这一项，基本不考。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><span class="tldr-text">牵连上诉管辖不是一条独立的上诉途径，它的前提是<strong>上诉法院已经合法受理了主上诉</strong>。只有当本身不能上诉的裁定 <span class="inum">1</span> 与主裁定<strong>密不可分</strong>，或者 <span class="inum">2</span> 是<strong>有效审查主裁定所必需的</strong>，上诉法院才可以从严裁量，一并审理。</span></div>
 
 <div class="block-label" data-chapter="O"><span class="subtopic-num">1</span>适用前提和两种可以一并审理的情形</div>
@@ -14565,9 +14663,11 @@
 <li class="ex-ok" id="example-376-1"><p class="reading-part"><span class="example-heading"><span class="badge-ok">✓</span> <strong>两项裁定取决于同一个法律问题，密不可分</strong>：</span>地区法院以“某项联邦法规适用于被告”为由，准许了原告的初步禁令申请；同一天又以完全相同的理由，驳回了被告的驳回动议。被告就初步禁令合法上诉时，上诉法院审查禁令必须判断该法规是否适用，所以可以一并审查驳回动议的裁定。</p></li>
 <li class="ex-no" id="example-376-2"><span class="example-heading"><span class="badge-no">✕</span> <strong>与主上诉无关的地区管辖异议裁定，不能一并审查</strong>：</span>同案被告想借初步禁令上诉的机会，一并挑战“驳回地区管辖异议”的裁定——地区管辖问题与禁令是否适当没有关联，上诉法院应当拒绝行使牵连管辖。</li>
 </ul></div>
+</div></details>
 
-<h3 class="sub-h3" id="sec-377" data-chapter="O"><span class="sub-pill">O.1(h)</span><span class="sub-text">集团认证裁定的上诉
-<span class="heading-en" lang="en">Permissive Appeals of Class Certification Orders</span></span></h3>
+<h3 class="sub-h3" id="sec-377" data-lowfreq data-chapter="O"><span class="sub-pill">O.1(h)</span><span class="sub-text">集团认证裁定的上诉
+<span class="heading-en" lang="en">Permissive Appeals of Class Certification Orders</span></span><span class="lowfreq-tag">低频</span></h3>
+<details class="lowfreq-body"><summary><span class="lowfreq-sum-tag">低频考点</span><span class="lowfreq-sum-note">只需记住：可以申请中间上诉，由上诉法院自行决定是否受理。</span><span class="lowfreq-sum-act">展开全文</span></summary><div class="lowfreq-inner">
 <div class="tldr-box"><span class="tldr-tag">核心要点</span><span class="tldr-text">对于准许或拒绝集团认证的裁定（不包括只是向集团成员发出拟议和解通知的初步裁定）：<span class="inum">1</span> 当事人必须在裁定登记后 <strong><span class="key-emphasis">14 天</span>内</strong>（有联邦政府方时 <strong><span class="key-emphasis">45 天</span></strong>）向<strong>上诉法院书记官</strong>申请许可；<span class="inum">2</span> 是否受理完全由上诉法院自由裁量，在此期间原审不会自动中止。</span></div>
 
 <div class="block-label" data-chapter="O"><span class="subtopic-num">1</span>集团认证许可上诉的程序和三项规则</div>
@@ -14674,6 +14774,7 @@
     <text x="360" y="215" text-anchor="middle" fill="#581c87" font-size="9.2" font-weight="700">加州可直接上诉的中间裁定：超 $5,000 金钱制裁 · 准许新审 · 驳回 JNOV · 禁令 · Anti-SLAPP · 准许撤销送达（驳回撤销送达须 10 天内申请执行令）</text>
   </svg>
 </figure>
+</div></details>
 
 <h2 class="sec-h2" id="sec-378" data-chapter="O"><span class="sec-pill">O.2</span><span class="sec-text">上诉审查标准
 <span class="heading-en" lang="en">Standards of Appellate Review</span></span></h2>
@@ -15140,6 +15241,25 @@
   new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
   updateScrollState();
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  const openDetailsFor = (id) => {
+    const el = id && document.getElementById(decodeURIComponent(id));
+    if (!el) return null;
+    for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
+    return el;
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest?.('a[href^="#"]');
+    if (a) openDetailsFor(a.getAttribute("href").slice(1));
+  }, true);
+  window.addEventListener("hashchange", () => {
+    const el = openDetailsFor(location.hash.slice(1));
+    el?.scrollIntoView({ block: "start", behavior: "instant" });
+  });
+  if (location.hash) {
+    const el = openDetailsFor(location.hash.slice(1));
+    if (el && el.closest("details")) el.scrollIntoView({ block: "start", behavior: "instant" });
+  }
 
   const stepSection = (delta) => {
     if (!targets.length) return;

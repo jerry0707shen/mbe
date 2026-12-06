@@ -1579,6 +1579,79 @@
     .block-label:has(.subtopic-num) { font-size: 1.06rem; margin: 22px 0 10px 0; }
     .subtopic-num { width: 24px; height: 24px; font-size: 0.85rem; }
   }
+  /* ===== LOW-FREQUENCY (低频) SECTIONS ===== */
+  .lowfreq-tag {
+    flex: none;
+    margin-inline-start: auto;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+  }
+  .nav-lowfreq {
+    display: inline-block;
+    margin-inline-start: 5px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: #e2e8f0;
+    color: #64748b;
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.45;
+    vertical-align: 1px;
+  }
+  details.lowfreq-body {
+    margin: 4px 0 22px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--surface-2, #f8fafc) 70%, transparent);
+  }
+  details.lowfreq-body > summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--muted, #64748b);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  details.lowfreq-body > summary::-webkit-details-marker { display: none; }
+  .lowfreq-sum-tag {
+    flex: none;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  .lowfreq-sum-note { flex: 1 1 16em; color: var(--text, #1e293b); }
+  .lowfreq-sum-act {
+    flex: none;
+    margin-inline-start: auto;
+    color: var(--primary, #2563eb);
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  .lowfreq-sum-act::after { content: " ▾"; }
+  details.lowfreq-body[open] .lowfreq-sum-act { font-size: 0; }
+  details.lowfreq-body[open] .lowfreq-sum-act::after { content: "收起 ▴"; font-size: 0.8rem; }
+  details.lowfreq-body[open] > summary { border-bottom: 1px dashed #cbd5e1; }
+  .lowfreq-inner { padding: 4px 14px 12px; }
+  [data-theme="dark"] .lowfreq-tag,
+  [data-theme="dark"] .nav-lowfreq,
+  [data-theme="dark"] .lowfreq-sum-tag { background: #334155; border-color: #475569; color: #cbd5e1; }
+  [data-theme="dark"] details.lowfreq-body,
+  [data-theme="dark"] details.lowfreq-body[open] > summary { border-color: #475569; }
+  @media print { details.lowfreq-body > summary { display: none; } }
 </style>
 </head>
 <body>
@@ -1685,6 +1758,6 @@
          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
   </div>
 
-<script src="reader.js?v=arrow-nav" defer></script>
+<script src="reader.js?v=lowfreq" defer></script>
 </body>
 </html>

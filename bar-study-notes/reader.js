@@ -257,7 +257,7 @@
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
-      const request = fetch(`subjects/${key}.html`)
+      const request = fetch(`subjects/${key}.html?v=lowfreq`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
@@ -435,6 +435,7 @@
 
     const target = overview ? null : document.getElementById(id);
     if (target && article.contains(target)) {
+      for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
       target.scrollIntoView({ block: "start", behavior: "instant" });
       pinnedTarget = targets.find((t) => t.meta.id === id) || null;
       pinnedScrollY = Math.max(0, window.scrollY);
