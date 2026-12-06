@@ -1,0 +1,89 @@
+{
+  "version": "20261205-1",
+  "total": 2003,
+  "diagrams": 966,
+  "compares": 1641,
+  "banks": [
+    {
+      "code": "CIV",
+      "url": "explanations/CIV.json",
+      "count": 297,
+      "diagrams": 150,
+      "compares": 245,
+      "bytes": 1527164,
+      "sha256": "b31330e30caad4409e85a918cd340f229ef772e1932c519378cb94babb7d253c"
+    },
+    {
+      "code": "CL",
+      "url": "explanations/CL.json",
+      "count": 243,
+      "diagrams": 113,
+      "compares": 202,
+      "bytes": 1331107,
+      "sha256": "84ffecf878c966b0c90c6f684c1978f46a0fb01783c1df6a6e5f212fa7d7b787"
+    },
+    {
+      "code": "CON",
+      "url": "explanations/CON.json",
+      "count": 273,
+      "diagrams": 135,
+      "compares": 215,
+      "bytes": 1538600,
+      "sha256": "94fc8224223778c8124bc102925a1f554816d44cec635dafac507d004dbb2e67"
+    },
+    {
+      "code": "CRL",
+      "url": "explanations/CRL.json",
+      "count": 163,
+      "diagrams": 73,
+      "compares": 132,
+      "bytes": 847507,
+      "sha256": "b8ec0911c35e48cf87ad65a0359df3d39b0467b2f63602adfb50c7909d617b51"
+    },
+    {
+      "code": "CRP",
+      "url": "explanations/CRP.json",
+      "count": 85,
+      "diagrams": 37,
+      "compares": 68,
+      "bytes": 447182,
+      "sha256": "ac5143d0272889bbdf1ddcee1508c65443ef311c8fd9a8aaa4774516a2dbf97f"
+    },
+    {
+      "code": "EVI",
+      "url": "explanations/EVI.json",
+      "count": 265,
+      "diagrams": 132,
+      "compares": 223,
+      "bytes": 1418152,
+      "sha256": "c4260daa707a47e8ac408492895d74ef81d6bbf39518f201ccc03073acb866bf"
+    },
+    {
+      "code": "NCBE",
+      "url": "explanations/NCBE.json",
+      "count": 200,
+      "diagrams": 96,
+      "compares": 168,
+      "bytes": 1119778,
+      "sha256": "439fe5c8b75a6622c50f4341abef58eb787cd8d1de17e9cb101a045e12021c38"
+    },
+    {
+      "code": "RP",
+      "url": "explanations/RP.json",
+      "count": 248,
+      "diagrams": 129,
+      "compares": 202,
+      "bytes": 1247691,
+      "sha256": "c639308003b1e841987eb9ad6447db4483a6ba5abb517aa555b23c3d87c636c1"
+    },
+    {
+      "code": "TOR",
+      "url": "explanations/TOR.json",
+      "count": 229,
+      "diagrams": 101,
+      "compares": 186,
+      "bytes": 1174393,
+      "sha256": "2f4c0e2d589f0a269456303f3d55a128fb365cd113cacb10a1d074efcb830824"
+    }
+  ]
+}
