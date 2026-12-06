@@ -1419,9 +1419,142 @@
   }
   .vcard ul, .vcard ol { margin: 5px 0 0; padding-inline-start: 1.2em; }
   .vcard li + li { margin-block-start: 0.35em; }
+
+  /* 6-Level Visual Hierarchy: Dark Solid Circle Sub-topics (❶ ❷ ❸) & White Hollow Circle Points (① ② ③) */
+  .block-label:has(.subtopic-num) {
+    --subtopic-solid: var(--chapter-ink, #0f294a);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    background: transparent;
+    border-inline-start: 0;
+    border-bottom: 2px solid color-mix(in srgb, var(--label-accent) 45%, var(--border-strong));
+    border-radius: 0;
+    padding: 0 2px 7px 0;
+    font-size: 1.14rem;
+    font-weight: 800;
+    color: var(--text-strong);
+    margin: 28px 0 13px 0;
+    line-height: 1.38;
+  }
+  .block-label-compare:has(.subtopic-num) { --subtopic-solid: #6d289d; }
+  .block-label-procedure:has(.subtopic-num) { --subtopic-solid: #116466; }
+  .block-label-exception:has(.subtopic-num) { --subtopic-solid: #9a3412; }
+  .block-label-ex:has(.subtopic-num) { --subtopic-solid: #15803d; }
+  .subtopic-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: var(--subtopic-solid);
+    color: #ffffff !important;
+    font-size: 0.92rem;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    box-shadow: 0 1.5px 4px rgba(15, 23, 42, 0.22);
+    flex-shrink: 0;
+    user-select: none;
+  }
+  [data-theme="dark"] .subtopic-num {
+    border: 1px solid rgba(255, 255, 255, 0.34);
+  }
+  :is(.pt-num, .inum, .row-num) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--chapter-ink, #0f294a);
+    border: 1.6px solid currentColor;
+    font-size: 0.74rem;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+    user-select: none;
+  }
+  .row-num {
+    margin-inline-end: 5px;
+    vertical-align: -2px;
+  }
+  .inum {
+    margin-inline: 2px 3px;
+    vertical-align: -2px;
+  }
+  .pt-num {
+    margin-top: 2px;
+  }
+  :is(.callout-ca, .vcard-ca) :is(.pt-num, .inum, .row-num) { color: #6d289d; }
+  :is(.callout-warn, .vcard-warn) :is(.pt-num, .inum, .row-num) { color: #a24d12; }
+  :is(.callout-tip) :is(.pt-num, .inum, .row-num) { color: #116466; }
+  .vcard-ok :is(.pt-num, .inum, .row-num) { color: #15803d; }
+  .vcard-danger :is(.pt-num, .inum, .row-num) { color: #b91c1c; }
+  tbody > tr:not(.rule-example-row) > td:first-child {
+    border-inline-end: 1px solid var(--border-strong);
+    background: color-mix(in srgb, var(--surface-2) 52%, var(--surface));
+  }
+  .pt-lead {
+    font-weight: 700;
+    color: var(--text-strong);
+    margin: 0 0 6px 0;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed var(--border-strong);
+    font-size: 0.92em;
+    line-height: 1.4;
+  }
+  :is(article, .vcard, .callout-body, td) ul.pt-list {
+    list-style: none;
+    padding-inline-start: 0;
+    margin: 0;
+    display: grid;
+    gap: 6.5px;
+  }
+  :is(.vcard, .callout-body) p + ul.pt-list,
+  article > ul.pt-list {
+    margin-block: 6px 12px;
+  }
+  ul.pt-list > li {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    column-gap: 6px;
+    align-items: start;
+    margin: 0 !important;
+    line-height: 1.5;
+  }
+  :is(article, .vcard, .callout-body, td) ul.pt-sub {
+    list-style: none;
+    margin: 4px 0 1px 0;
+    padding: 3px 0 2px 9px;
+    border-inline-start: 2px solid var(--border-strong);
+    display: grid;
+    gap: 3.5px;
+    font-size: 0.94em;
+  }
+  ul.pt-sub > li {
+    display: grid;
+    grid-template-columns: 0.95em minmax(0, 1fr);
+    column-gap: 4px;
+    align-items: baseline;
+    margin: 0 !important;
+    line-height: 1.44;
+  }
+  .pt-sub-mark {
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.85em;
+  }
+
   @media (max-width: 767px) {
     .exam-weight-bar { padding: 8px 12px; gap: 6px 10px; }
     .visual-grid-2 { grid-template-columns: 1fr; }
+    .block-label:has(.subtopic-num) { font-size: 1.06rem; margin: 22px 0 10px 0; }
+    .subtopic-num { width: 24px; height: 24px; font-size: 0.85rem; }
   }
 </style>
 </head>
