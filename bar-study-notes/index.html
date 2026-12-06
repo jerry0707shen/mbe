@@ -1495,6 +1495,25 @@
   :is(.callout-tip) :is(.pt-num, .inum, .row-num) { color: #116466; }
   .vcard-ok :is(.pt-num, .inum, .row-num) { color: #15803d; }
   .vcard-danger :is(.pt-num, .inum, .row-num) { color: #b91c1c; }
+  .plain-num {
+    display: inline-block;
+    min-width: 1.35em;
+    color: var(--chapter-ink, #0f294a);
+    font-size: 0.88em;
+    font-weight: 800;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    padding-inline-end: 2px;
+    flex-shrink: 0;
+    user-select: none;
+  }
+  :is(.callout-ca, .vcard-ca) .plain-num { color: #6d289d; }
+  :is(.callout-warn, .vcard-warn) .plain-num { color: #a24d12; }
+  :is(.callout-tip) .plain-num { color: #116466; }
+  .vcard-ok .plain-num { color: #15803d; }
+  .vcard-danger .plain-num { color: #b91c1c; }
+  [data-theme="dark"] .plain-num { color: var(--text-strong); }
   tbody > tr:not(.rule-example-row) > td:first-child {
     border-inline-end: 1px solid var(--border-strong);
     background: color-mix(in srgb, var(--surface-2) 52%, var(--surface));
@@ -1543,6 +1562,10 @@
     align-items: baseline;
     margin: 0 !important;
     line-height: 1.44;
+  }
+  ul.pt-sub.pt-sub-plain > li {
+    grid-template-columns: 1.45em minmax(0, 1fr);
+    column-gap: 5px;
   }
   .pt-sub-mark {
     color: var(--muted);
@@ -1662,6 +1685,6 @@
          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
   </div>
 
-<script src="reader.js?v=reading-progress" defer></script>
+<script src="reader.js?v=arrow-nav" defer></script>
 </body>
 </html>

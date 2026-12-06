@@ -237,6 +237,8 @@
   let targets = [];
   let navMap = new Map();
   let activeId = null;
+  let pinnedTarget = null;
+  let pinnedScrollY = -1;
   let navigation = 0;
   let saveTimer;
   const lastCourseKey = "barstudy_last_course";
@@ -276,26 +278,7 @@
     return requestInFlight.get(key);
   };
 
-  const updateScrollState = () => {
-    const scrollTop = Math.max(0, window.scrollY);
-    const viewport = document.documentElement;
-    const maxScroll = viewport.scrollHeight - viewport.clientHeight;
-    let progress = 0;
-    if (maxScroll > 0) {
-      progress = Math.min(100, (scrollTop / maxScroll) * 100);
-      if (scrollTop > 0 && maxScroll - scrollTop <= 1) progress = 100;
-    }
-    progressBar.style.width = progress.toFixed(1) + "%";
-    setReadingProgress(progress);
-    topFab.classList.toggle("hidden", scrollTop < 420);
-
-    if (!currentCourse) return;
-    const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
-    let cur = targets[0];
-    for (const target of targets) {
-      if (target.el.offsetTop > probeY) break;
-      cur = target;
-    }
+  const applyActiveTarget = (cur, scrollTop = Math.max(0, window.scrollY)) => {
     if (!cur || cur.meta.id === activeId) return;
 
     const previousLink = navMap.get(activeId);
@@ -330,6 +313,34 @@
     }
   };
 
+  const updateScrollState = () => {
+    const scrollTop = Math.max(0, window.scrollY);
+    const viewport = document.documentElement;
+    const maxScroll = viewport.scrollHeight - viewport.clientHeight;
+    let progress = 0;
+    if (maxScroll > 0) {
+      progress = Math.min(100, (scrollTop / maxScroll) * 100);
+      if (scrollTop > 0 && maxScroll - scrollTop <= 1) progress = 100;
+    }
+    progressBar.style.width = progress.toFixed(1) + "%";
+    setReadingProgress(progress);
+    topFab.classList.toggle("hidden", scrollTop < 420);
+
+    if (!currentCourse || !targets.length) return;
+    if (pinnedTarget && Math.abs(scrollTop - pinnedScrollY) <= 4) {
+      applyActiveTarget(pinnedTarget, scrollTop);
+      return;
+    }
+    pinnedTarget = null;
+    const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
+    let cur = targets[0];
+    for (const target of targets) {
+      if (target.el.offsetTop > probeY) break;
+      cur = target;
+    }
+    applyActiveTarget(cur, scrollTop);
+  };
+
   const showResume = (course) => {
     const legacyBookmark = localStorage.getItem("barstudy_v2_last_id");
     const bookmark = localStorage.getItem(bookmarkKey(course.key)) || legacyBookmark;
@@ -357,6 +368,8 @@
     targets = [];
     navMap.clear();
     activeId = null;
+    pinnedTarget = null;
+    pinnedScrollY = -1;
     closeLightbox();
     article.replaceChildren();
     article.setAttribute("aria-busy", "true");
@@ -380,7 +393,9 @@
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
     tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
-    targets = course.meta.items.map((meta) => ({ meta, el: document.getElementById(meta.id) }));
+    targets = course.meta.items
+      .map((meta) => ({ meta, el: document.getElementById(meta.id) }))
+      .filter((x) => x.el);
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     article.removeAttribute("aria-busy");
     localStorage.setItem(lastCourseKey, course.key);
@@ -419,12 +434,44 @@
     }
 
     const target = overview ? null : document.getElementById(id);
-    if (target && article.contains(target)) target.scrollIntoView({ block: "start", behavior: "instant" });
-    else window.scrollTo({ top: 0, behavior: "instant" });
+    if (target && article.contains(target)) {
+      target.scrollIntoView({ block: "start", behavior: "instant" });
+      pinnedTarget = targets.find((t) => t.meta.id === id) || null;
+      pinnedScrollY = Math.max(0, window.scrollY);
+    } else {
+      pinnedTarget = null;
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
     if (overview) showResume(currentCourse);
     updateScrollState();
     showDirectoryLink(navMap.get(activeId));
   };
+
+  const stepSection = (delta) => {
+    if (!currentCourse || !targets.length) return;
+    let idx = targets.findIndex((t) => t.meta.id === activeId);
+    if (idx < 0) idx = 0;
+    const nextIdx = idx + delta;
+    if (nextIdx < 0 || nextIdx >= targets.length) return;
+    const next = targets[nextIdx];
+    resumePill.classList.remove("show");
+    if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
+    else next.el.scrollIntoView({ block: "start", behavior: "instant" });
+    pinnedTarget = next;
+    pinnedScrollY = Math.max(0, window.scrollY);
+    history.replaceState(null, "", "#" + next.meta.id);
+    updateScrollState();
+    showDirectoryLink(navMap.get(activeId));
+  };
+
+  document.addEventListener("keydown", (e) => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    if (lightbox.classList.contains("open") || tocDrawer.open) return;
+    if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
+    e.preventDefault();
+    stepSection(e.key === "ArrowRight" ? 1 : -1);
+  });
 
   sidebar.addEventListener("click", (event) => {
     if (!tocDrawer.open || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

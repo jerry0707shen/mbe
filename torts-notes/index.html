@@ -4991,6 +4991,8 @@
   const crumbSec = document.getElementById("crumbSec");
 
   let activeId = null;
+  let pinnedTarget = null;
+  let pinnedScrollY = -1;
   let saveTimer = null;
 
   const updateScrollState = () => {
@@ -5006,11 +5008,17 @@
     setReadingProgress(progress);
     topFab.classList.toggle("hidden", scrollTop < 420);
 
-    const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
-    let cur = targets[0];
-    for (const t of targets) {
-      if (t.el.offsetTop <= probeY) cur = t;
-      else break;
+    let cur = null;
+    if (pinnedTarget && Math.abs(scrollTop - pinnedScrollY) <= 4) {
+      cur = pinnedTarget;
+    } else {
+      pinnedTarget = null;
+      const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
+      cur = targets[0];
+      for (const t of targets) {
+        if (t.el.offsetTop <= probeY) cur = t;
+        else break;
+      }
     }
     if (!cur || cur.meta.id === activeId) return;
     activeId = cur.meta.id;
@@ -5053,6 +5061,32 @@
   new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
   updateScrollState();
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  const stepSection = (delta) => {
+    if (!targets.length) return;
+    let idx = targets.findIndex((t) => t.meta.id === activeId);
+    if (idx < 0) idx = 0;
+    const nextIdx = idx + delta;
+    if (nextIdx < 0 || nextIdx >= targets.length) return;
+    const next = targets[nextIdx];
+    document.getElementById("resumePill")?.classList.remove("show");
+    if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
+    else next.el.scrollIntoView({ block: "start", behavior: "instant" });
+    pinnedTarget = next;
+    pinnedScrollY = Math.max(0, window.scrollY);
+    history.replaceState(null, "", "#" + next.meta.id);
+    updateScrollState();
+    const link = navMap.get(activeId);
+    link?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  };
+  document.addEventListener("keydown", (e) => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    if (lightbox.classList.contains("open") || tocDrawer.open) return;
+    if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
+    e.preventDefault();
+    stepSection(e.key === "ArrowRight" ? 1 : -1);
+  });
 
   // Show resume banner if saved section exists and user opened from top
   const lastId = localStorage.getItem("torts_v2_last_id");
