@@ -1652,6 +1652,460 @@
   [data-theme="dark"] details.lowfreq-body,
   [data-theme="dark"] details.lowfreq-body[open] > summary { border-color: #475569; }
   @media print { details.lowfreq-body > summary { display: none; } }
+
+  /* === CIVPRO OUTLINE V5 START === */
+  /* Crisp single-column linear outline (SmartBarPrep-inspired) */
+  #tocNav a.nav-l2:has(.nav-freq) {
+    grid-template-columns: 3.05em minmax(0, 1fr) 17px;
+    align-items: center;
+  }
+  #tocNav a.nav-l3:has(.nav-freq) {
+    grid-template-columns: 4.2em minmax(0, 1fr) 17px;
+    align-items: center;
+  }
+  .nav-freq {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    font-size: 0.62rem;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+    flex: none;
+    justify-self: end;
+    font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+  .nav-freq-h { background: #b91c1c; }
+  .nav-freq-m { background: #d97706; }
+  .nav-freq-l { background: #94a3b8; }
+
+  .ol-intro, .ol-ch {
+    scroll-margin-top: var(--anchor-offset, 68px);
+    margin: 42px 0 18px;
+  }
+  .ol-intro { margin-top: 12px; }
+  .ol-ch-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 14px;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: #18202c;
+    color: #f8fafc;
+    border-left: 5px solid var(--chapter-accent, #3b82f6);
+    letter-spacing: 0.01em;
+  }
+  .ol-ch-bar-intro {
+    background: #0f172a;
+    border-left-color: #3b82f6;
+  }
+  .ol-ch-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.35;
+    color: #ffffff;
+  }
+  .ol-ch-meta {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #cbd5e1;
+    white-space: nowrap;
+  }
+  .ol-ch-thread {
+    margin: 8px 0 0;
+    padding: 7px 12px;
+    border-left: 3px solid var(--chapter-line, #cbd5e1);
+    background: var(--surface-2, #f8fafc);
+    color: var(--text, #1e293b);
+    font-size: 0.91rem;
+    line-height: 1.65;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .ol-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin: 12px 0 14px;
+    padding: 8px 12px;
+    border: 1px solid var(--border, #e2e8f0);
+    border-radius: 6px;
+    background: var(--surface, #ffffff);
+    font-size: 0.84rem;
+    color: var(--muted, #475569);
+  }
+  .ol-legend > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  /* Frequency circles (H / M / L) */
+  .ol-freq {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1;
+    color: #ffffff;
+    flex: none;
+    font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+    letter-spacing: 0;
+  }
+  .ol-freq-h { background: #b91c1c; }
+  .ol-freq-m { background: #d97706; }
+  .ol-freq-l { background: #64748b; }
+
+  /* Section & Subsection Headings */
+  .ol-h2 {
+    scroll-margin-top: var(--anchor-offset, 68px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 28px 0 8px;
+    padding: 0 0 6px;
+    border-bottom: 1.5px solid var(--border-strong, #cbd5e1);
+    font-size: 1.08rem;
+    font-weight: 800;
+    line-height: 1.4;
+    color: var(--text-strong, #0f172a);
+  }
+  .ol-h3 {
+    scroll-margin-top: var(--anchor-offset, 68px);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 20px 0 6px;
+    padding: 2px 0 2px 10px;
+    border-left: 3px solid var(--chapter-accent, #3b82f6);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.42;
+    color: var(--text-strong, #0f172a);
+  }
+  .ol-h3 .ol-freq {
+    width: 18px;
+    height: 18px;
+    font-size: 0.66rem;
+  }
+  .ol-code {
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+    font-size: 0.84em;
+    color: var(--chapter-accent, #2563eb);
+    flex: none;
+  }
+  .ol-htext {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 8px;
+  }
+  .ol-hen {
+    font-size: 0.8em;
+    font-weight: 500;
+    color: var(--muted, #64748b);
+  }
+
+  /* Core 1-sentence rule definition */
+  .ol-def {
+    margin: 4px 0 10px 29px;
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: var(--text, #1e293b);
+  }
+
+  /* Underlined linear sub-heading (SmartBarPrep style) */
+  .ol-sub {
+    margin: 12px 0 5px 29px;
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--text-strong, #0f172a);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--border-strong, #94a3b8);
+    text-decoration-thickness: 1.25px;
+    line-height: 1.55;
+  }
+
+  /* Logical connectors 且 / 或 / 除非 */
+  .ol-logic {
+    font-weight: 800;
+    font-style: italic;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1.5px;
+    color: var(--text-strong, #0f172a);
+    padding: 0 1px;
+  }
+
+  /* Distinct multi-level lists: 1) -> a) / – -> ▸ */
+  ol.ol-num, ol.ol-alpha, ul.ol-dash, ul.ol-dot {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 10px 29px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text, #1e293b);
+  }
+  ol.ol-num { counter-reset: olnum; }
+  ol.ol-num > li {
+    counter-increment: olnum;
+    position: relative;
+    padding-left: 1.85em;
+    margin: 5px 0;
+  }
+  ol.ol-num > li::before {
+    content: counter(olnum) ")";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1.6em;
+    text-align: right;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    color: var(--chapter-ink, var(--text-strong, #0f172a));
+  }
+
+  ol.ol-alpha { counter-reset: olalpha; margin: 4px 0 4px 0; }
+  ol.ol-alpha > li {
+    counter-increment: olalpha;
+    position: relative;
+    padding-left: 1.65em;
+    margin: 3.5px 0;
+  }
+  ol.ol-alpha > li::before {
+    content: counter(olalpha, lower-alpha) ")";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1.4em;
+    text-align: right;
+    font-weight: 700;
+    color: var(--muted, #475569);
+  }
+
+  ul.ol-dash { margin: 4px 0 4px 0; }
+  li > ul.ol-dash, li > ol.ol-alpha, li > ul.ol-dot { margin-left: 0; }
+  .ol-h2 + ul.ol-dash, .ol-h3 + ul.ol-dash, .ol-def + ul.ol-dash, .ol-sub + ul.ol-dash,
+  .ol-h2 + ol.ol-alpha, .ol-sub + ol.ol-alpha, .ol-def + ol.ol-alpha {
+    margin-left: 29px;
+  }
+  ul.ol-dash > li {
+    position: relative;
+    padding-left: 1.25em;
+    margin: 3.5px 0;
+  }
+  ul.ol-dash > li::before {
+    content: "–";
+    position: absolute;
+    left: 0.15em;
+    top: 0;
+    font-weight: 700;
+    color: var(--muted, #64748b);
+  }
+
+  ul.ol-dot { margin: 3px 0 3px 0; }
+  ul.ol-dot > li {
+    position: relative;
+    padding-left: 1.1em;
+    margin: 2.5px 0;
+    font-size: 0.93em;
+  }
+  ul.ol-dot > li::before {
+    content: "▸";
+    position: absolute;
+    left: 0.05em;
+    top: 0;
+    color: var(--muted, #94a3b8);
+  }
+
+  /* Star notes (* key takeaway) */
+  .ol-star {
+    position: relative;
+    margin: 6px 0 8px 29px;
+    padding-left: 1em;
+    font-size: 0.91rem;
+    line-height: 1.65;
+    color: var(--muted, #475569);
+  }
+  .ol-star::before {
+    content: "*";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 900;
+    color: #b91c1c;
+  }
+  .ol-star strong { color: var(--text-strong, #0f172a); }
+
+  /* California distinction inline bar */
+  .ol-ca {
+    margin: 8px 0 10px 29px;
+    padding: 6px 11px;
+    border-left: 3px solid #7e22ce;
+    background: var(--ca-bg, #f5f0fa);
+    color: var(--ca-fg, #3b1d5a);
+    border-radius: 0 5px 5px 0;
+    font-size: 0.91rem;
+    line-height: 1.65;
+  }
+  .ol-ca ul.ol-dash, .ol-ca ol.ol-alpha, .ol-ca ol.ol-num {
+    margin: 3px 0 2px 0;
+    font-size: 0.9rem;
+    color: inherit;
+  }
+  .ol-ca-tag {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 5px;
+    border-radius: 3px;
+    background: #7e22ce;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    line-height: 1.5;
+    vertical-align: 1px;
+  }
+
+  /* Cross-topic memory contrast link */
+  .ol-link {
+    margin: 6px 0 10px 29px;
+    padding: 5px 11px;
+    border-left: 3px solid #0f766e;
+    background: var(--tip-bg, #ecf7f5);
+    color: var(--text, #1e293b);
+    border-radius: 0 5px 5px 0;
+    font-size: 0.89rem;
+    line-height: 1.6;
+  }
+  .ol-link a { color: var(--primary, #1d4ed8); font-weight: 600; }
+  .ol-link-tag {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 5px;
+    border-radius: 3px;
+    background: #0f766e;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1.5;
+    vertical-align: 1px;
+  }
+
+  /* Concise 1-line trap example */
+  .ol-ex {
+    margin: 5px 0 8px 29px;
+    padding: 4px 10px;
+    border-left: 2px solid var(--border-strong, #cbd5e1);
+    color: var(--muted, #475569);
+    font-size: 0.88rem;
+    line-height: 1.6;
+  }
+  .ol-ex strong { color: var(--text-strong, #0f172a); }
+  .ol-ex-tag {
+    display: inline-block;
+    margin-right: 5px;
+    padding: 0 5px;
+    border-radius: 3px;
+    background: var(--surface-2, #e2e8f0);
+    border: 1px solid var(--border-strong, #cbd5e1);
+    color: var(--text-strong, #334155);
+    font-size: 0.69rem;
+    font-weight: 700;
+    line-height: 1.45;
+    vertical-align: 1px;
+  }
+  .ol-ok { color: #15803d; font-weight: 800; margin-right: 3px; }
+  .ol-no { color: #b91c1c; font-weight: 800; margin-right: 3px; }
+
+  /* Compact comparison tables */
+  table.ol-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+    line-height: 1.55;
+    margin: 6px 0 4px;
+  }
+  table.ol-table th {
+    background: #1e293b;
+    color: #f8fafc;
+    font-weight: 700;
+    text-align: left;
+    padding: 7px 10px;
+    border: 1px solid #334155;
+    white-space: nowrap;
+  }
+  table.ol-table td {
+    padding: 6px 10px;
+    border: 1px solid var(--border, #cbd5e1);
+    vertical-align: top;
+    color: var(--text, #1e293b);
+    background: var(--surface, #ffffff);
+  }
+  table.ol-table tbody tr:nth-child(even) td {
+    background: var(--surface-2, #f8fafc);
+  }
+
+  /* Inside collapsed low-frequency <details> keep indentation tight */
+  .lowfreq-inner > .ol-def,
+  .lowfreq-inner > .ol-sub,
+  .lowfreq-inner > ol.ol-num,
+  .lowfreq-inner > ol.ol-alpha,
+  .lowfreq-inner > ul.ol-dash,
+  .lowfreq-inner > .ol-star,
+  .lowfreq-inner > .ol-ca,
+  .lowfreq-inner > .ol-link,
+  .lowfreq-inner > .ol-ex {
+    margin-left: 4px;
+  }
+
+  /* Dark mode polish */
+  .diagram-head .diagram-badge {
+    display: inline-block;
+    padding: 1.5px 7px;
+    border-radius: 4px;
+    background: #1e293b;
+    color: #f8fafc;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  [data-theme="dark"] .diagram-head .diagram-badge { background: #334155; color: #f1f5f9; }
+  [data-theme="dark"] .ol-ch-bar { background: #1e293b; border-color: var(--chapter-accent, #60a5fa); }
+  [data-theme="dark"] .ol-freq-h, [data-theme="dark"] .nav-freq-h { background: #dc2626; }
+  [data-theme="dark"] .ol-freq-m, [data-theme="dark"] .nav-freq-m { background: #d97706; }
+  [data-theme="dark"] .ol-freq-l, [data-theme="dark"] .nav-freq-l { background: #475569; }
+  [data-theme="dark"] .ol-star::before { color: #f87171; }
+  [data-theme="dark"] .ol-ca { border-left-color: #a855f7; }
+  [data-theme="dark"] .ol-ca-tag { background: #9333ea; }
+  [data-theme="dark"] .ol-link { border-left-color: #2dd4bf; }
+  [data-theme="dark"] .ol-link-tag { background: #0d9488; }
+  [data-theme="dark"] .ol-ok { color: #4ade80; }
+  [data-theme="dark"] .ol-no { color: #f87171; }
+  [data-theme="dark"] table.ol-table th { background: #0f172a; border-color: #334155; }
+
+  /* Mobile spacing */
+  @media (max-width: 720px) {
+    .ol-def, .ol-sub, ol.ol-num, .ol-h2 + ul.ol-dash, .ol-h3 + ul.ol-dash,
+    .ol-def + ul.ol-dash, .ol-sub + ul.ol-dash, .ol-star, .ol-ca, .ol-link, .ol-ex {
+      margin-left: 8px;
+    }
+    .ol-ch-bar { padding: 8px 12px; }
+    .ol-ch-title { font-size: 1.03rem; }
+  }
+  /* === CIVPRO OUTLINE V5 END === */
 </style>
 </head>
 <body>
@@ -1758,6 +2212,6 @@
          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
   </div>
 
-<script src="reader.js?v=lowfreq" defer></script>
+<script src="reader.js?v=v5-outline" defer></script>
 </body>
 </html>
