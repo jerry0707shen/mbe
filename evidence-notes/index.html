@@ -1329,6 +1329,10 @@
   }
   .ch-meta, .sec-text, .sub-text { min-inline-size: 0; }
   :is(.sec-h2, .sub-h3) { align-items: flex-start; }
+  /* === NO HORIZONTAL SWIPE NAV === */
+  html, body { overscroll-behavior-x: none; }
+  .main { touch-action: pan-y pinch-zoom; }
+  .table-wrap, .diagram-viewport { overscroll-behavior-x: contain; touch-action: pan-x pan-y pinch-zoom; }
 </style>
 </head>
 <body>
@@ -4761,6 +4765,24 @@
     e.preventDefault();
     stepSection(e.key === "ArrowRight" ? 1 : -1);
   });
+
+  // Disable horizontal trackpad/mouse swipe navigation (browser Back/Forward) while keeping horizontal scroll inside wide tables/diagrams.
+  window.addEventListener("wheel", (e) => {
+    if (e.ctrlKey || e.metaKey || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    let el = e.target instanceof Element ? e.target : null;
+    while (el && el !== document.documentElement && el !== document.body) {
+      if (el.scrollWidth > el.clientWidth + 1) {
+        const ox = getComputedStyle(el).overflowX;
+        if (ox === "auto" || ox === "scroll") {
+          const canScroll = e.deltaX < 0 ? el.scrollLeft > 0 : el.scrollLeft + el.clientWidth < el.scrollWidth - 1;
+          if (canScroll) return;
+        }
+      }
+      el = el.parentElement;
+    }
+    e.preventDefault();
+  }, { passive: false });
+
 
   // Show resume banner if saved section exists and user opened from top
   const lastId = localStorage.getItem("evidence_v2_last_id");

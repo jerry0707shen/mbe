@@ -257,7 +257,7 @@
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
-      const request = fetch(`subjects/${key}.html?v=v5-headings`)
+      const request = fetch(`subjects/${key}.html?v=v5-clean`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
@@ -473,6 +473,23 @@
     e.preventDefault();
     stepSection(e.key === "ArrowRight" ? 1 : -1);
   });
+
+  // Disable horizontal trackpad/mouse swipe navigation (browser Back/Forward) while keeping horizontal scroll inside wide tables/diagrams.
+  window.addEventListener("wheel", (e) => {
+    if (e.ctrlKey || e.metaKey || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    let el = e.target instanceof Element ? e.target : null;
+    while (el && el !== document.documentElement && el !== document.body) {
+      if (el.scrollWidth > el.clientWidth + 1) {
+        const ox = getComputedStyle(el).overflowX;
+        if (ox === "auto" || ox === "scroll") {
+          const canScroll = e.deltaX < 0 ? el.scrollLeft > 0 : el.scrollLeft + el.clientWidth < el.scrollWidth - 1;
+          if (canScroll) return;
+        }
+      }
+      el = el.parentElement;
+    }
+    e.preventDefault();
+  }, { passive: false });
 
   sidebar.addEventListener("click", (event) => {
     if (!tocDrawer.open || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
