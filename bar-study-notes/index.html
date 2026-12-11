@@ -1715,6 +1715,11 @@
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
     border-left-color: #60a5fa;
   }
+  .ol-ch-bar:has(+ .ol-ch-thread),
+  .ol-ch-bar-intro:has(+ .ol-def) {
+    border-radius: 10px 10px 0 0;
+    box-shadow: none;
+  }
   .ol-ch-title {
     font-size: 1.42rem;
     font-weight: 900;
@@ -1735,14 +1740,28 @@
     white-space: nowrap;
   }
   .ol-ch-thread {
-    margin: 10px 0 0;
-    padding: 9px 14px;
-    border-left: 4px solid var(--chapter-accent, #3b82f6);
-    background: color-mix(in srgb, var(--chapter-tint, #f1f5f9) 55%, var(--surface, #ffffff));
-    color: var(--text, #1e293b);
-    font-size: 0.93rem;
+    margin: 0;
+    padding: 11px 18px 12px;
+    border: 1.5px solid var(--chapter-line, #bfdbfe);
+    border-top: none;
+    border-left: 6px solid var(--chapter-accent, #3b82f6);
+    background: color-mix(in srgb, var(--chapter-tint, #eff6ff) 84%, var(--surface, #ffffff));
+    color: var(--text-strong, #0f172a);
+    font-size: 0.94rem;
     line-height: 1.68;
-    border-radius: 0 7px 7px 0;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 14px var(--chapter-shadow, rgba(15, 23, 42, 0.12));
+  }
+  .ol-ch-bar-intro + .ol-def {
+    margin: 0 0 14px 0;
+    padding: 11px 18px 12px;
+    border: 1.5px solid #bfdbfe;
+    border-top: none;
+    border-left: 6px solid #3b82f6;
+    background: #eff6ff;
+    color: var(--text-strong, #0f172a);
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 14px rgba(30, 58, 138, 0.1);
   }
 
   .ol-legend {
@@ -1785,7 +1804,7 @@
   .ol-freq-m { background: #d97706; }
   .ol-freq-l { background: #64748b; }
 
-  /* ===== LEVEL 2: SECTION HEADING (H2) ===== */
+  /* ===== LEVEL 2: SECTION HEADING (H2) + FUSED SUMMARY BOX ===== */
   .ol-h2 {
     scroll-margin-top: var(--anchor-offset, 68px);
     display: flex;
@@ -1804,6 +1823,14 @@
     line-height: 1.38;
     color: var(--text-strong, #0f172a);
   }
+  .ol-h2:has(+ .ol-def),
+  .ol-h2:has(+ details.lowfreq-body) {
+    margin-bottom: 0;
+    padding-bottom: 9px;
+    border-bottom: 1px dashed var(--chapter-line, #bfdbfe);
+    border-radius: 8px 8px 0 0;
+    box-shadow: none;
+  }
   .ol-h2 .ol-code {
     display: inline-flex;
     align-items: center;
@@ -1818,7 +1845,7 @@
     flex: none;
   }
 
-  /* ===== LEVEL 3: SUBSECTION HEADING (H3) ===== */
+  /* ===== LEVEL 3: SUBSECTION HEADING (H3) + FUSED SUMMARY BOX ===== */
   .ol-h3 {
     scroll-margin-top: var(--anchor-offset, 68px);
     display: flex;
@@ -1827,14 +1854,21 @@
     gap: 8px;
     margin: 26px 0 10px 8px;
     padding: 8px 14px;
-    background: color-mix(in srgb, var(--chapter-tint, #eff6ff) 56%, var(--surface, #ffffff));
-    border: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 75%, transparent);
+    background: color-mix(in srgb, var(--chapter-tint, #eff6ff) 64%, var(--surface, #ffffff));
+    border: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 80%, transparent);
     border-left: 4px solid var(--chapter-accent, #2563eb);
     border-radius: 0 7px 7px 0;
     font-size: 1.13rem;
     font-weight: 800;
     line-height: 1.4;
     color: var(--text-strong, #0f172a);
+  }
+  .ol-h3:has(+ .ol-def),
+  .ol-h3:has(+ details.lowfreq-body) {
+    margin-bottom: 0;
+    padding-bottom: 7px;
+    border-bottom: 1px dashed color-mix(in srgb, var(--chapter-line, #cbd5e1) 78%, transparent);
+    border-radius: 0 7px 0 0;
   }
   .ol-h3 .ol-freq {
     width: 21px;
@@ -1855,7 +1889,7 @@
     flex: none;
   }
 
-  /* Low-frequency headings stay clearly readable yet visually calmer than H/M */
+  /* Low-frequency headings + fused collapsed drawer */
   .ol-h2[data-lowfreq], .ol-h3[data-lowfreq] {
     background: var(--surface-2, #f1f5f9);
     border-color: var(--border-strong, #cbd5e1);
@@ -1869,6 +1903,22 @@
   .ol-h3[data-lowfreq] .ol-code {
     border-color: #94a3b8;
     color: #475569;
+  }
+  .ol-h2[data-lowfreq] + details.lowfreq-body {
+    margin: 0 0 22px 0;
+    border: 1.5px solid var(--border-strong, #cbd5e1);
+    border-top: none;
+    border-left: 5px solid #64748b;
+    border-radius: 0 0 8px 8px;
+    background: color-mix(in srgb, var(--surface-2, #f1f5f9) 75%, var(--surface, #ffffff));
+  }
+  .ol-h3[data-lowfreq] + details.lowfreq-body {
+    margin: 0 0 20px 8px;
+    border: 1px solid var(--border-strong, #cbd5e1);
+    border-top: none;
+    border-left: 4px solid #64748b;
+    border-radius: 0 0 7px 0;
+    background: color-mix(in srgb, var(--surface-2, #f1f5f9) 65%, var(--surface, #ffffff));
   }
 
   .ol-code {
@@ -1889,26 +1939,64 @@
   }
   [data-lowfreq] .ol-hen { color: var(--muted, #64748b); }
 
-  /* Core 1-sentence rule definition */
+  /* Core 1-sentence rule summary — fused inside the same box & color family as its heading! */
   .ol-def {
     margin: 6px 0 11px 16px;
-    font-size: 0.96rem;
-    line-height: 1.72;
+    font-size: 0.95rem;
+    line-height: 1.7;
     color: var(--text, #1e293b);
   }
+  .ol-h2 + .ol-def {
+    margin: 0 0 16px 0;
+    padding: 10px 16px 12px;
+    background: color-mix(in srgb, var(--chapter-tint, #eff6ff) 64%, var(--surface, #ffffff));
+    border: 1.5px solid var(--chapter-line, #bfdbfe);
+    border-top: none;
+    border-left: 5px solid var(--chapter-accent, #2563eb);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 7px color-mix(in srgb, var(--chapter-ink, #1e3a8a) 10%, transparent);
+    color: var(--text-strong, #0f172a);
+  }
+  .ol-h3 + .ol-def {
+    margin: 0 0 14px 8px;
+    padding: 8px 14px 10px;
+    background: color-mix(in srgb, var(--chapter-tint, #eff6ff) 42%, var(--surface, #ffffff));
+    border: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 80%, transparent);
+    border-top: none;
+    border-left: 4px solid var(--chapter-accent, #2563eb);
+    border-radius: 0 0 7px 0;
+    color: var(--text-strong, #0f172a);
+  }
 
-  /* ===== LEVEL 4: KNOWLEDGE-POINT SUBHEADING (.ol-sub) ===== */
+  /* ===== LEVEL 4: KNOWLEDGE-POINT SUBHEADING (.ol-sub) + FUSED SUMMARY ===== */
   .ol-sub {
     margin: 20px 0 9px 14px;
     padding: 6px 13px;
     border-left: 4px solid var(--chapter-accent, #2563eb);
     border-radius: 0 6px 6px 0;
-    background: color-mix(in srgb, var(--chapter-tint, #e2e8f0) 46%, var(--surface-2, #f8fafc));
+    background: color-mix(in srgb, var(--chapter-tint, #e2e8f0) 48%, var(--surface-2, #f8fafc));
     font-size: 1.03rem;
     font-weight: 800;
     color: var(--chapter-accent, var(--text-strong, #0f172a));
     text-decoration: none;
     line-height: 1.5;
+  }
+  .ol-sub:has(+ .ol-def) {
+    margin-bottom: 0;
+    border-top: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 60%, transparent);
+    border-right: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 60%, transparent);
+    border-bottom: 1px dashed color-mix(in srgb, var(--chapter-line, #cbd5e1) 70%, transparent);
+    border-radius: 0 6px 0 0;
+  }
+  .ol-sub + .ol-def {
+    margin: 0 0 11px 14px;
+    padding: 7px 13px 9px;
+    background: color-mix(in srgb, var(--chapter-tint, #e2e8f0) 30%, var(--surface, #ffffff));
+    border: 1px solid color-mix(in srgb, var(--chapter-line, #cbd5e1) 60%, transparent);
+    border-top: none;
+    border-left: 4px solid var(--chapter-accent, #2563eb);
+    border-radius: 0 0 6px 0;
+    color: var(--text, #1e293b);
   }
 
   /* Logical connectors 且 / 或 / 除非 */
@@ -2214,6 +2302,33 @@
     border-color: #64748b;
     color: #cbd5e1;
   }
+  [data-theme="dark"] .ol-ch-bar-intro + .ol-def {
+    background: #14223b;
+    border-color: #2c4a7c;
+    border-left-color: #60a5fa;
+    color: #e2e8f0;
+  }
+  [data-theme="dark"] .ol-ch-thread {
+    background: color-mix(in srgb, var(--chapter-tint, #1e293b) 72%, var(--surface, #131c2e));
+    color: #e2e8f0;
+  }
+  [data-theme="dark"] .ol-h2 + .ol-def {
+    background: color-mix(in srgb, var(--chapter-tint, #1e293b) 66%, var(--surface, #131c2e));
+    color: #e2e8f0;
+  }
+  [data-theme="dark"] .ol-h3 + .ol-def {
+    background: color-mix(in srgb, var(--chapter-tint, #1e293b) 44%, var(--surface, #131c2e));
+    color: #dce4f0;
+  }
+  [data-theme="dark"] .ol-sub + .ol-def {
+    background: color-mix(in srgb, var(--chapter-tint, #1e293b) 34%, var(--surface, #131c2e));
+    color: #dce4f0;
+  }
+  [data-theme="dark"] .ol-h2[data-lowfreq] + details.lowfreq-body,
+  [data-theme="dark"] .ol-h3[data-lowfreq] + details.lowfreq-body {
+    border-color: #475569;
+    border-left-color: #64748b;
+  }
   [data-theme="dark"] .ol-sub {
     background: color-mix(in srgb, var(--chapter-tint, #1e293b) 55%, var(--surface-2, #1c283d));
     color: var(--chapter-fill, #e2e8f0);
@@ -2241,9 +2356,14 @@
     .ol-def + ul.ol-dash, .ol-sub + ul.ol-dash, .ol-star, .ol-ca, .ol-link, .ol-ex {
       margin-left: 6px;
     }
-    .ol-h3 { margin-left: 4px; padding: 7px 11px; font-size: 1.06rem; }
+    .ol-h2 + .ol-def, .ol-h2[data-lowfreq] + details.lowfreq-body { margin-left: 0; padding: 9px 12px; }
+    .ol-h3, .ol-h3 + .ol-def, .ol-h3[data-lowfreq] + details.lowfreq-body { margin-left: 4px; }
+    .ol-h3 { padding: 7px 11px; font-size: 1.06rem; }
+    .ol-h3 + .ol-def { padding: 7px 11px; }
+    .ol-sub + .ol-def { margin-left: 6px; }
     .ol-h2 { padding: 9px 12px; font-size: 1.15rem; }
     .ol-ch-bar { padding: 12px 14px; }
+    .ol-ch-thread { padding: 9px 14px; }
     .ol-ch-title { font-size: 1.2rem; }
   }
   /* === CIVPRO OUTLINE V5 END === */
@@ -2353,6 +2473,6 @@
          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
   </div>
 
-<script src="reader.js?v=v5-42svgs" defer></script>
+<script src="reader.js?v=v5-boxhead" defer></script>
 </body>
 </html>
