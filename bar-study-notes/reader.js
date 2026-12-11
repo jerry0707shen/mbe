@@ -257,7 +257,7 @@
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
-      const request = fetch(`subjects/${key}.html?v=v5-clean`)
+      const request = fetch(`subjects/${key}.html?v=v5-42svgs`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
