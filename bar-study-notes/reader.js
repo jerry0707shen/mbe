@@ -19,6 +19,17 @@
   const closeSidebarBtn = document.getElementById("closeSidebarBtn");
   const crumbTocBtn = document.getElementById("crumbTocBtn");
   const themeBtn = document.getElementById("themeBtn");
+  const refreshBtn = document.getElementById("refreshBtn");
+  const refreshError = document.getElementById("refreshError");
+  const refreshNotice = document.getElementById("refreshNotice");
+  const assetQuery = new URL(document.currentScript.src).search;
+  const pageURL = new URL(location.href);
+  const refreshStamp = pageURL.searchParams.get("_refresh");
+  let refreshing = /^\d{13}$/.test(refreshStamp);
+  if (refreshing) {
+    pageURL.searchParams.delete("_refresh");
+    history.replaceState(history.state, "", pageURL);
+  }
   const metaTheme = document.getElementById("metaThemeColor");
   const topFab = document.getElementById("topFab");
   const progressBar = document.getElementById("progressBar");
@@ -329,10 +340,11 @@
   const restorePlace = place => {
     if (!place?.id) return false;
     if (Array.isArray(place.open)) folds.forEach((el,i) => { el.open = place.open.includes(i); });
-    const block = blocks.find(b => b.id === place.id && b.n === (place.n || 0));
+    const exact = blocks.find(b => b.id === place.id && b.n === (place.n || 0));
+    const block = exact || blocks.find(b => b.id === place.id);
     if (!block) return false;
     const box = block.el.getBoundingClientRect();
-    const dy = Number.isFinite(place.offset) ? place.offset * box.height : 0;
+    const dy = exact && Number.isFinite(place.offset) ? place.offset * box.height : 0;
     const top = place.top ? 0 : place.end ? document.documentElement.scrollHeight :
       scrollY + box.top + dy - lineY();
     window.scrollTo({top, behavior: 'instant'});
@@ -343,7 +355,7 @@
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
-      const request = fetch(`subjects/${key}.html?v=r6.1212`)
+      const request = fetch(`subjects/${key}.html${assetQuery}`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
@@ -482,7 +494,7 @@
     const place = readPlace(key);
     const reload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
     const resume = !id || mode === "subject" || (mode === "start" &&
-      (reload || history.state?.reader) && place.hash === location.hash);
+      (refreshing || reload || history.state?.reader) && place.hash === location.hash);
     clearTimeout(saveTimer);
     if (currentCourse && currentCourse.key !== key && settled && mode !== "link") savePlace();
     settled = false;
@@ -525,6 +537,12 @@
     centerDirectory();
     settled = true;
     savePlace();
+    if (refreshing) {
+      refreshing = false;
+      put("barstudy_refresh", refreshStamp);
+      refreshNotice.textContent = "笔记已刷新";
+      setTimeout(() => { refreshNotice.textContent = ""; }, 2000);
+    }
   };
 
   const stepSection = (delta) => {
@@ -581,6 +599,30 @@
     if (tocDrawer.open) tocDrawer.close();
     if (location.hash !== link.hash) history.pushState({reader:true}, "", link.hash);
     navigate(link.hasAttribute("data-subject") ? "subject" : "link");
+  });
+  refreshBtn.addEventListener("click", async () => {
+    if (refreshBtn.disabled) return;
+    refreshBtn.disabled = true;
+    refreshError.textContent = "";
+    const url = new URL(location.href);
+    url.searchParams.set("_refresh", String(Date.now()));
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    try {
+      // Keep the current notes usable if the site cannot be reached.
+      const response = await fetch(url, { cache: "reload", signal: controller.signal });
+      if (!response.ok || !(await response.text()).includes('id="articleBody"')) {
+        throw new Error("Reader unavailable");
+      }
+      savePlace();
+      url.hash = location.hash;
+      location.replace(url.href);
+    } catch {
+      refreshBtn.disabled = false;
+      refreshError.textContent = "刷新失败，已保留当前页面。请检查网络后重试。";
+    } finally {
+      clearTimeout(timeout);
+    }
   });
   readerRetry.addEventListener("click", () => navigate("start"));
   window.addEventListener("scroll", () => { updateScrollState(); scheduleSave(); }, { passive: true });
