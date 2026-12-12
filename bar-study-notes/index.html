@@ -969,13 +969,6 @@
   .callout-body { flex: 1; min-width: 0; }
   .callout-body p { margin: 3px 0; }
   .callout-body p + p { margin-block-start: 0.65em; }
-  .callout-ca {
-    --box-border: var(--ca-border);
-    --box-accent: var(--ca-accent);
-    background: var(--ca-bg);
-    color: var(--ca-fg);
-  }
-  .callout-ca .callout-badge { background: #6d289d; color: #fff; }
   .callout-warn {
     --box-border: var(--warn-border);
     --box-accent: var(--warn-accent);
@@ -1472,7 +1465,7 @@
   .pt-num {
     margin-top: 2px;
   }
-  :is(.callout-ca, .vcard-ca) :is(.pt-num, .inum, .row-num) { color: #6d289d; }
+  .vcard-ca :is(.pt-num, .inum, .row-num) { color: #6d289d; }
   :is(.callout-warn, .vcard-warn) :is(.pt-num, .inum, .row-num) { color: #a24d12; }
   :is(.callout-tip) :is(.pt-num, .inum, .row-num) { color: #116466; }
   .vcard-ok :is(.pt-num, .inum, .row-num) { color: #15803d; }
@@ -1490,7 +1483,7 @@
     flex-shrink: 0;
     user-select: none;
   }
-  :is(.callout-ca, .vcard-ca) .plain-num { color: #6d289d; }
+  .vcard-ca .plain-num { color: #6d289d; }
   :is(.callout-warn, .vcard-warn) .plain-num { color: #a24d12; }
   :is(.callout-tip) .plain-num { color: #116466; }
   .vcard-ok .plain-num { color: #15803d; }
@@ -2130,22 +2123,7 @@
   }
   .ol-star strong { color: var(--text-strong, #0f172a); }
 
-  /* California distinction inline bar */
-  .ol-ca {
-    margin: 9px 0 11px 18px;
-    padding: 7px 12px;
-    border-left: 3.5px solid #7e22ce;
-    background: var(--ca-bg, #f5f0fa);
-    color: var(--ca-fg, #3b1d5a);
-    border-radius: 0 6px 6px 0;
-    font-size: 0.91rem;
-    line-height: 1.65;
-  }
-  .ol-ca ul.ol-dash, .ol-ca ol.ol-alpha, .ol-ca ol.ol-num {
-    margin: 3px 0 2px 0;
-    font-size: 0.9rem;
-    color: inherit;
-  }
+  /* California legend */
   .ol-ca-tag {
     display: inline-block;
     margin-right: 6px;
@@ -2246,7 +2224,6 @@
   .lowfreq-inner > ol.ol-alpha,
   .lowfreq-inner > ul.ol-dash,
   .lowfreq-inner > .ol-star,
-  .lowfreq-inner > .ol-ca,
   .lowfreq-inner > .ol-link,
   .lowfreq-inner > .ol-ex {
     margin-left: 4px;
@@ -2324,7 +2301,6 @@
   [data-theme="dark"] .ol-freq-m, [data-theme="dark"] .nav-freq-m { background: #d97706; }
   [data-theme="dark"] .ol-freq-l, [data-theme="dark"] .nav-freq-l { background: #475569; }
   [data-theme="dark"] .ol-star::before { color: #f87171; }
-  [data-theme="dark"] .ol-ca { border-left-color: #a855f7; }
   [data-theme="dark"] .ol-ca-tag { background: #9333ea; }
   [data-theme="dark"] .ol-link { border-left-color: #2dd4bf; }
   [data-theme="dark"] .ol-link-tag { background: #0d9488; }
@@ -2335,7 +2311,7 @@
   /* Mobile spacing */
   @media (max-width: 720px) {
     .ol-def, .ol-sub, ol.ol-num, .ol-h2 + ul.ol-dash, .ol-h3 + ul.ol-dash,
-    .ol-def + ul.ol-dash, .ol-sub + ul.ol-dash, .ol-star, .ol-ca, .ol-link, .ol-ex {
+    .ol-def + ul.ol-dash, .ol-sub + ul.ol-dash, .ol-star, .ol-link, .ol-ex {
       margin-left: 6px;
     }
     .ol-h2 + .ol-def, .ol-h2[data-lowfreq] + details.lowfreq-body { margin-left: 0; padding: 9px 12px; }
@@ -2437,6 +2413,67 @@
   .diagram-viewport:focus-visible {outline:2px solid var(--primary);}
   @media (max-height:475px) and (max-width:1199px) {
     .sidebar-tools {max-height:48dvh;overflow:auto;}
+  }
+  /* Side-by-side rules retain both columns even on a narrow phone. */
+  .ca-pair, .ca-reference {
+    --ca-rule-line: color-mix(in srgb,var(--ca-border) 67%,var(--surface));
+    --ca-shade: color-mix(in srgb,var(--ca-bg) 37%,var(--surface));
+    margin: 1rem 0 1.3rem;
+    border: 1px solid var(--ca-border);
+    border-radius: 9px;
+    background: var(--surface);
+  }
+  .ca-pair { container-type: inline-size; overflow: clip; }
+  .ca-pair > table {
+    table-layout: fixed; width: 100%; min-width: 0; margin: 0;
+    font-size: .94rem; line-height: 1.65; border-spacing: 0; overflow-wrap: anywhere;
+  }
+  .ca-pair caption {
+    background: var(--ca-bg); color: var(--ca-fg); padding: .55em .85em;
+    font-size: 1.07em; font-weight: 750; text-align: left; line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .ca-pair thead th, .ca-reference table thead th {
+    min-inline-size: 0; white-space: normal; background: #584173;
+    color: #fff; padding: .48em .86em; border: 0; font-weight: 700; line-height: 1.4;
+  }
+  .ca-pair thead th {width:50%;text-wrap:wrap;}
+  .ca-pair thead th+th, .ca-reference table thead th.ca-state {
+    background: #7029a3; border-inline-start: 1px solid #ffffff50;
+  }
+  .ca-pair thead small { display:block; font-size:.83em; font-weight:450; color:#f5eafe; }
+  .ca-pair tbody th {
+    font-size: .97em; line-height:1.55; padding:.33em .83em;
+    border-top:1px solid var(--ca-rule-line); background:color-mix(in srgb,var(--ca-bg) 68%,var(--surface));
+    color:var(--ca-fg);
+  }
+  .ca-pair tr.ca-data > td {
+    padding: .6em .86em; border-top:1px solid var(--ca-rule-line);
+    vertical-align:top; color:var(--text); background:var(--surface); text-align:start; word-break:normal;
+  }
+  .ca-pair tr.ca-data > td+td, .ca-reference table tbody tr td.ca-state {
+    color:var(--ca-fg); background:var(--ca-shade); border-inline-start:1px solid var(--ca-rule-line);
+  }
+  .ca-pair tr.ca-data td strong { color:var(--ca-fg);font-weight:750; }
+  .ca-pair tr.ca-data td+td strong, .ca-pair a { color:var(--ca-accent); }
+  .ca-pair a { font-weight:600; text-underline-offset:.16em; }
+  .ca-pair .ca-related {font-size:.88em;color:var(--ca-fg);border-top:1px solid var(--ca-rule-line);background:var(--ca-shade);}
+  .ca-pair .ca-related a+a { margin-inline-start:.85em; }
+  .ca-pair .rule-example-row td { background:var(--surface);border-top:1px solid var(--ca-rule-line); }
+  .ca-reference table { margin:0; }
+  .ca-reference table td.ca-state strong { color:var(--ca-fg); }
+  @container (max-width:33rem) {
+    .ca-pair > table { font-size:.91rem; line-height:1.6; }
+    .ca-pair caption, .ca-pair thead th, .ca-pair tbody th { padding-inline:.64em; }
+    .ca-pair tr.ca-data > td { padding:.55em .57em; }
+  }
+  @media print {
+    .ca-pair { overflow:visible; }
+    .ca-pair tbody {break-inside:avoid;}
+    .ca-pair thead th, .ca-reference table thead th {print-color-adjust:exact;}
+  }
+  @media screen {
+    .ca-pair thead { position:sticky; top:var(--reading-header-h); z-index:2; }
   }
 </style>
 </head>
@@ -2546,7 +2583,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "r7.1212" });
+    const params = new URLSearchParams({ v: "r8.1212" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
