@@ -1,4 +1,14 @@
 (() => {
+  // Private browsing and disabled site storage must not break navigation.
+  const memory = new Map();
+  function get(name) {
+    try { return localStorage.getItem(name) ?? memory.get(name); }
+    catch { return memory.get(name); }
+  }
+  function put(name, value) {
+    memory.set(name, value);
+    try { localStorage.setItem(name, value); } catch {}
+  }
   const root = document.documentElement;
   const sidebar = document.getElementById("sidebar");
   const tocDrawer = document.getElementById("tocDrawer");
@@ -28,13 +38,24 @@
     vp.className = "diagram-viewport";
     svg.parentNode.insertBefore(vp, svg);
     vp.appendChild(svg);
+    const width = svg.viewBox.baseVal.width || 720;
+    const sizes = Array.from(svg.querySelectorAll("text[font-size]"), t => parseFloat(t.getAttribute("font-size"))).filter(Boolean).sort((a,b) => a-b);
+    const size = sizes[Math.floor(sizes.length * 0.25)] || 10;
+    svg.style.setProperty("--diagram-width", Math.round(width * Math.min(1.45, 12 / size)) + "px");
+    svg.style.setProperty("--zoom-width", Math.round(width * Math.min(2.1, 17 / size)) + "px");
     const hint = document.createElement("div");
     hint.className = "diagram-hint";
     hint.textContent = "← 左右滑动查看 · 点击图面全屏放大 →";
     card.appendChild(hint);
 
     const title = card.querySelector(".diagram-title")?.textContent || "流程图";
+    vp.tabIndex = 0;
+    vp.setAttribute("role", "button");
+    vp.setAttribute("aria-label", "放大查看" + title);
     vp.addEventListener("click", () => openLightbox(title, svg));
+    vp.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(title, svg); }
+    });
   });
 
   // Lightbox
@@ -44,6 +65,8 @@
   const openLightbox = (title, svg) => {
     lbTitle.textContent = title;
     const copy = svg.cloneNode(true);
+    const source = svg.parentElement;
+    const fraction = source.scrollLeft / Math.max(1, source.scrollWidth - source.clientWidth);
     const ids = new Map(Array.from(copy.querySelectorAll("[id]"), (node) => [node.id, `zoom-${node.id}`]));
     copy.querySelectorAll("*").forEach((node) => {
       for (const { name, value } of Array.from(node.attributes)) {
@@ -59,6 +82,8 @@
     lbStage.replaceChildren(copy);
     lightbox.classList.add("open");
     document.body.style.overflow = "hidden";
+    lbStage.scrollTo({left: fraction * (lbStage.scrollWidth - lbStage.clientWidth), top: 0});
+    document.getElementById("lbClose").focus({preventScroll:true});
   };
   const closeLightbox = () => {
     lightbox.classList.remove("open");
@@ -77,13 +102,13 @@
     { id: "sepia", label: "护眼", color: "#f4efe4" },
     { id: "dark",  label: "夜间", color: "#0b1220" },
   ];
-  let themeIdx = Math.max(0, THEMES.findIndex((t) => t.id === localStorage.getItem("barstudy_v2_theme")));
+  let themeIdx = Math.max(0, THEMES.findIndex((t) => t.id === get("barstudy_v2_theme")));
   const applyTheme = () => {
     const t = THEMES[themeIdx];
     root.setAttribute("data-theme", t.id);
     themeBtn.textContent = t.label;
     metaTheme.setAttribute("content", t.color);
-    localStorage.setItem("barstudy_v2_theme", t.id);
+    put("barstudy_v2_theme", t.id);
   };
   applyTheme();
   themeBtn.addEventListener("click", () => {
@@ -93,14 +118,14 @@
 
   // Keep previous font choices except for the former default sizes.
   const fontKey = "barstudy_v3_font";
-  const oldFont = Number(localStorage.getItem("barstudy_v2_font"));
-  const savedFont = Number(localStorage.getItem(fontKey)) || ([15.5, 16].includes(oldFont) ? 0 : oldFont);
+  const oldFont = Number(get("barstudy_v2_font"));
+  const savedFont = Number(get(fontKey)) || ([15.5, 16].includes(oldFont) ? 0 : oldFont);
   if (savedFont >= 13 && savedFont <= 22) root.style.setProperty("--base-font", savedFont + "px");
   const changeFont = (step) => {
     const currentSize = parseFloat(getComputedStyle(root).fontSize);
     const size = Math.min(22, Math.max(13, currentSize + step));
     root.style.setProperty("--base-font", size + "px");
-    localStorage.setItem(fontKey, String(size));
+    put(fontKey, String(size));
   };
   document.getElementById("fontDown").addEventListener("click", () => changeFont(-1));
   document.getElementById("fontUp").addEventListener("click", () => changeFont(1));
@@ -110,14 +135,14 @@
     ["readingWidth", "barstudy_reading_width"],
   ]) {
     const select = document.getElementById(id);
-    const savedValue = localStorage.getItem(storageKey);
+    const savedValue = get(storageKey);
     if (Array.from(select.options).some((option) => option.value === savedValue)) {
       select.value = savedValue;
     }
     root.dataset[id] = select.value;
     select.addEventListener("change", () => {
       root.dataset[id] = select.value;
-      localStorage.setItem(storageKey, select.value);
+      put(storageKey, select.value);
       requestAnimationFrame(updateScrollState);
     });
   }
@@ -136,9 +161,11 @@
   wideLayout.addEventListener("change", updateTocButton);
   const openTocDrawer = () => {
     if (wideLayout.matches || tocDrawer.open) return;
+    updateScrollState();
     tocDrawer.append(sidebar);
     tocDrawer.showModal();
-    showDirectoryLink(navMap.get(activeId));
+    centerDirectory();
+    requestAnimationFrame(() => { if (tocDrawer.open) centerDirectory(); });
     updateTocButton();
   };
   let drawerExit = null;
@@ -156,6 +183,7 @@
   };
   crumbTocBtn.addEventListener("click", () => {
     if (wideLayout.matches) {
+      updateScrollState();
       const link = navMap.get(activeId) || sidebar.querySelector("[data-subject][aria-current]");
       link?.focus({ preventScroll: true });
       showDirectoryLink(link);
@@ -230,9 +258,6 @@
   const readerMessage = document.getElementById("readerMessage");
   const readerRetry = document.getElementById("readerRetry");
   const readerStandalone = document.getElementById("readerStandalone");
-  const resumePill = document.getElementById("resumePill");
-  const resumeLink = document.getElementById("resumeLink");
-
   let currentCourse = null;
   let targets = [];
   let navMap = new Map();
@@ -244,20 +269,81 @@
   const lastCourseKey = "barstudy_last_course";
   const bookmarkKey = (key) => `barstudy_bookmark_${key}`;
 
-  const showDirectoryLink = (link) => {
-    if (!link || !tocNav.contains(link) || !tocNav.clientHeight) return;
-    const inset = tocNav.getBoundingClientRect();
-    const linkBounds = link.getBoundingClientRect();
-    if (linkBounds.top < inset.top + 8 || linkBounds.bottom > inset.bottom - 8) {
-      tocNav.scrollTop += linkBounds.top - inset.top - 8;
+  const positionKey = key => 'barstudy_place_1_' + key;
+  let blocks = [];
+  let folds = [];
+  let settled = false;
+  const showDirectoryLink = (link, follow = false) => {
+    if (!link || !tocNav.clientHeight) return;
+    const rect = link.getBoundingClientRect();
+    const offset = rect.top - tocNav.getBoundingClientRect().top;
+    if (follow && offset >= 8 && offset + rect.height <= tocNav.clientHeight - 8) return;
+    tocNav.scrollTop += offset - (tocNav.clientHeight - rect.height) / 2;
+  };
+  const centerDirectory = () => showDirectoryLink(navMap.get(activeId));
+  const readPlace = key => {
+    try {
+      const p = JSON.parse(get(positionKey(key)) || 'null');
+      if (typeof p?.id === "string" && subjectForAnchor(p.id) === key) return p;
+    } catch {}
+    const id = get(bookmarkKey(key)) || get("barstudy_v2_last_id");
+    return {id: subjectForAnchor(id) === key ? id : null};
+  };
+
+  // Course headings and their sibling blocks appear in document order.
+  // Store a position within a block so a different font or screen width can reflow it.
+  const locate = (list, y) => {
+    let lo = 0, hi = list.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >>> 1;
+      if (list[mid].el.getBoundingClientRect().top <= y) lo = mid + 1;
+      else hi = mid;
     }
+    return list[Math.max(0, lo - 1)];
+  };
+  const lineY = () => readingHeader.getBoundingClientRect().bottom + 12;
+  const savePlace = () => {
+    clearTimeout(saveTimer);
+    saveTimer = null;
+    if (!settled || !currentCourse || !blocks.length) return;
+    const line = lineY();
+    const block = locate(blocks, line + 1);
+    const rect = block.el.getBoundingClientRect();
+    const key = currentCourse.key;
+    const y = Math.max(0, scrollY);
+    const p = {
+      id: block.id, n: block.n, offset: (line - rect.top) / Math.max(1, rect.height),
+      top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
+      open: folds.flatMap((el, i) => el.open ? [i] : []),
+      hash: location.hash
+    };
+    put(positionKey(key), JSON.stringify(p));
+    put(bookmarkKey(key), activeId || p.id);
+    put(lastCourseKey, key);
+  };
+  const scheduleSave = () => {
+    if (!settled || document.hidden) return;
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(savePlace, 160);
+  };
+  const restorePlace = place => {
+    if (!place?.id) return false;
+    if (Array.isArray(place.open)) folds.forEach((el,i) => { el.open = place.open.includes(i); });
+    const block = blocks.find(b => b.id === place.id && b.n === (place.n || 0));
+    if (!block) return false;
+    const box = block.el.getBoundingClientRect();
+    const dy = Number.isFinite(place.offset) ? place.offset * box.height : 0;
+    const top = place.top ? 0 : place.end ? document.documentElement.scrollHeight :
+      scrollY + box.top + dy - lineY();
+    window.scrollTo({top, behavior: 'instant'});
+    return true;
   };
 
   const requestInFlight = new Map();
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
-      const request = fetch(`subjects/${key}.html?v=v5-boxhead`)
+      const request = fetch(`subjects/${key}.html?v=r6.1212`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
@@ -278,7 +364,7 @@
     return requestInFlight.get(key);
   };
 
-  const applyActiveTarget = (cur, scrollTop = Math.max(0, window.scrollY)) => {
+  const applyActiveTarget = cur => {
     if (!cur || cur.meta.id === activeId) return;
 
     const previousLink = navMap.get(activeId);
@@ -306,11 +392,7 @@
     }
     crumbSec.title = crumbSec.textContent;
 
-    clearTimeout(saveTimer);
-    if (scrollTop > 300 && m.kind !== "book") {
-      const key = currentCourse.key;
-      saveTimer = setTimeout(() => localStorage.setItem(bookmarkKey(key), m.id), 300);
-    }
+    if (wideLayout.matches) showDirectoryLink(link, true);
   };
 
   const updateScrollState = () => {
@@ -328,28 +410,12 @@
 
     if (!currentCourse || !targets.length) return;
     if (pinnedTarget && Math.abs(scrollTop - pinnedScrollY) <= 4) {
-      applyActiveTarget(pinnedTarget, scrollTop);
+      applyActiveTarget(pinnedTarget);
       return;
     }
     pinnedTarget = null;
-    const probeY = scrollTop + readingHeader.getBoundingClientRect().bottom + 20;
-    let cur = targets[0];
-    for (const target of targets) {
-      if (target.el.offsetTop > probeY) break;
-      cur = target;
-    }
-    applyActiveTarget(cur, scrollTop);
-  };
-
-  const showResume = (course) => {
-    const legacyBookmark = localStorage.getItem("barstudy_v2_last_id");
-    const bookmark = localStorage.getItem(bookmarkKey(course.key)) || legacyBookmark;
-    const last = course.meta.items.find((item) => item.id === bookmark && item.kind !== "book");
-    if (!last) return;
-    document.getElementById("resumeText").textContent =
-      `上次阅读进度：${[last.code, last.title].filter(Boolean).join(" ")}`;
-    resumeLink.href = "#" + last.id;
-    resumePill.classList.add("show");
+    const cur = maxScroll - scrollTop <= 1 ? targets.at(-1) : locate(targets, lineY() + 8);
+    applyActiveTarget(cur);
   };
 
   const showCourseSelection = (key) => {
@@ -361,9 +427,9 @@
 
   const clearCourse = (subject) => {
     clearTimeout(saveTimer);
-    if (currentCourse && activeId && window.scrollY > 300) {
-      localStorage.setItem(bookmarkKey(currentCourse.key), activeId);
-    }
+    settled = false;
+    blocks = [];
+    folds = [];
     currentCourse = null;
     targets = [];
     navMap.clear();
@@ -398,18 +464,28 @@
       .filter((x) => x.el);
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     article.removeAttribute("aria-busy");
-    localStorage.setItem(lastCourseKey, course.key);
+    folds = Array.from(article.querySelectorAll("details"));
+    let id = "", n = 0;
+    blocks = Array.from(article.children, el => {
+      if (navMap.has(el.id)) { id = el.id; n = 0; }
+      return {id, n: n++, el};
+    });
   };
 
-  const navigate = async () => {
+  const navigate = async (mode = "link") => {
     const version = ++navigation;
     const id = location.hash.slice(1);
-    const savedKey = localStorage.getItem(lastCourseKey);
+    const savedKey = get(lastCourseKey);
     const key = subjectForAnchor(id) || (subjects.has(savedKey) ? savedKey : null) ||
-      subjectForAnchor(localStorage.getItem("barstudy_v2_last_id")) || "civpro";
+      subjectForAnchor(get("barstudy_v2_last_id")) || "civpro";
     const subject = subjects.get(key);
-    const overview = !id || id === `${key}-overview`;
-    resumePill.classList.remove("show");
+    const place = readPlace(key);
+    const reload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+    const resume = !id || mode === "subject" || (mode === "start" &&
+      (reload || history.state?.reader) && place.hash === location.hash);
+    clearTimeout(saveTimer);
+    if (currentCourse && currentCourse.key !== key && settled && mode !== "link") savePlace();
+    settled = false;
 
     if (currentCourse?.key !== key) {
       clearCourse(subject);
@@ -433,19 +509,22 @@
       }
     }
 
-    const target = overview ? null : document.getElementById(id);
-    if (target && article.contains(target)) {
-      for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
-      target.scrollIntoView({ block: "start", behavior: "instant" });
-      pinnedTarget = targets.find((t) => t.meta.id === id) || null;
-      pinnedScrollY = Math.max(0, window.scrollY);
-    } else {
-      pinnedTarget = null;
-      window.scrollTo({ top: 0, behavior: "instant" });
+    pinnedTarget = null;
+    const target = document.getElementById(id);
+    if (!(resume && restorePlace(place))) {
+      if (target && article.contains(target) && id !== key + "-overview") {
+        for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
+        target.scrollIntoView({ block: "start", behavior: "instant" });
+        pinnedTarget = targets.find(t => t.meta.id === id) || null;
+        pinnedScrollY = Math.max(0, scrollY);
+      } else {
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
     }
-    if (overview) showResume(currentCourse);
     updateScrollState();
-    showDirectoryLink(navMap.get(activeId));
+    centerDirectory();
+    settled = true;
+    savePlace();
   };
 
   const stepSection = (delta) => {
@@ -455,14 +534,14 @@
     const nextIdx = idx + delta;
     if (nextIdx < 0 || nextIdx >= targets.length) return;
     const next = targets[nextIdx];
-    resumePill.classList.remove("show");
     if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
     else next.el.scrollIntoView({ block: "start", behavior: "instant" });
     pinnedTarget = next;
     pinnedScrollY = Math.max(0, window.scrollY);
-    history.replaceState(null, "", "#" + next.meta.id);
+    history.replaceState({reader:true}, "", "#" + next.meta.id);
     updateScrollState();
-    showDirectoryLink(navMap.get(activeId));
+    centerDirectory();
+    savePlace();
   };
 
   document.addEventListener("keydown", (e) => {
@@ -491,19 +570,27 @@
     e.preventDefault();
   }, { passive: false });
 
-  sidebar.addEventListener("click", (event) => {
-    if (!tocDrawer.open || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (event.target instanceof Element && event.target.closest("a[href^='#']")) tocDrawer.close();
+  document.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest?.("a[href^='#']");
+    if (!link || (!sidebar.contains(link) && !article.contains(link))) return;
+    if (!subjectForAnchor(link.hash.slice(1)) && !document.getElementById(link.hash.slice(1))) return;
+    event.preventDefault();
+    savePlace();
+    settled = false;
+    if (tocDrawer.open) tocDrawer.close();
+    if (location.hash !== link.hash) history.pushState({reader:true}, "", link.hash);
+    navigate(link.hasAttribute("data-subject") ? "subject" : "link");
   });
-
-  resumeLink.addEventListener("click", () => resumePill.classList.remove("show"));
-  document.getElementById("resumeDismiss").addEventListener("click", () => resumePill.classList.remove("show"));
-  readerRetry.addEventListener("click", navigate);
-  window.addEventListener("scroll", updateScrollState, { passive: true });
-  window.addEventListener("resize", updateScrollState);
+  readerRetry.addEventListener("click", () => navigate("start"));
+  window.addEventListener("scroll", () => { updateScrollState(); scheduleSave(); }, { passive: true });
+  article.addEventListener("toggle", scheduleSave, true);
+  window.addEventListener("resize", () => { updateScrollState(); if (wideLayout.matches) centerDirectory(); });
   new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
-  window.addEventListener("hashchange", navigate);
+  window.addEventListener("hashchange", () => navigate());
+  document.addEventListener("visibilitychange", () => { if (document.hidden) savePlace(); });
+  window.addEventListener("pagehide", () => { if (!document.hidden || saveTimer) savePlace(); });
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   history.scrollRestoration = "manual";
-  navigate();
+  navigate("start");
 })();
