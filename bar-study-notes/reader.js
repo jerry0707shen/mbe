@@ -56,7 +56,7 @@
     svg.style.setProperty("--zoom-width", Math.round(width * Math.min(2.1, 17 / size)) + "px");
     const hint = document.createElement("div");
     hint.className = "diagram-hint";
-    hint.textContent = "← 左右滑动查看 · 点击图面全屏放大 →";
+    hint.textContent = "点按查看大图，放大后可滑动";
     card.appendChild(hint);
 
     const title = card.querySelector(".diagram-title")?.textContent || "流程图";
@@ -322,8 +322,18 @@
     const rect = block.el.getBoundingClientRect();
     const key = currentCourse.key;
     const y = Math.max(0, scrollY);
+    // Store coordinates in the default (California comparisons closed) layout.
+    // A reader inside a disclosure returns to its summary, even inside a long list.
+    let yWithin = line - rect.top, baseHeight = rect.height;
+    for (const panel of block.el.querySelectorAll("details.ca-fold[open]")) {
+      const frame = panel.getBoundingClientRect(), bar = panel.firstElementChild.getBoundingClientRect();
+      const extra = Math.max(0, frame.height - bar.height - 2);
+      baseHeight -= extra;
+      if (line >= frame.bottom) yWithin -= extra;
+      else if (line >= frame.top) yWithin -= line - frame.top;
+    }
     const p = {
-      id: block.id, n: block.n, offset: (line - rect.top) / Math.max(1, rect.height),
+      layout: 9, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
       hash: location.hash
@@ -340,7 +350,11 @@
   const restorePlace = place => {
     if (!place?.id) return false;
     if (Array.isArray(place.open)) folds.forEach((el,i) => { el.open = place.open.includes(i); });
-    const exact = blocks.find(b => b.id === place.id && b.n === (place.n || 0));
+    const ordinal = place.n || 0;
+    const row = blocks.filter(b => b.id === place.id);
+    const legacyOrigin = !place.layout && row.find(b => b.el.dataset.origin === String(ordinal));
+    const exact = legacyOrigin ||
+      row.find(b => b.n === ordinal);
     const block = exact || blocks.find(b => b.id === place.id);
     if (!block) return false;
     const box = block.el.getBoundingClientRect();
@@ -468,6 +482,18 @@
   const mountCourse = (course) => {
     currentCourse = course;
     const content = document.importNode(course.content, true);
+    // Preserve each example's original anchor and keep its disclosure independent
+    // from the horizontal scroll area of the comparison table.
+    for (const panel of content.querySelectorAll(".rule-example-row > td > .ca-fold")) {
+      const tr = panel.closest("tr");
+      const table = tr.closest(".table-wrap");
+      if (!table || tr.children.length !== 1 || panel.parentElement.children.length !== 1) continue;
+      const holder = document.createElement("div");
+      if (table.hasAttribute("data-origin")) holder.dataset.origin = table.dataset.origin;
+      table.replaceWith(holder);
+      holder.append(table, panel);
+      tr.remove();
+    }
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
     tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
@@ -476,7 +502,7 @@
       .filter((x) => x.el);
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     article.removeAttribute("aria-busy");
-    folds = Array.from(article.querySelectorAll("details"));
+    folds = Array.from(article.querySelectorAll("details.lowfreq-body"));
     let id = "", n = 0;
     blocks = Array.from(article.children, el => {
       if (navMap.has(el.id)) { id = el.id; n = 0; }
