@@ -313,11 +313,14 @@
     return list[Math.max(0, lo - 1)];
   };
   const lineY = () => readingHeader.getBoundingClientRect().bottom + 12;
-  const savePlace = () => {
+  // Mobile browsers can drop touch media queries during pagehide, shortening
+  // the sticky header. Reuse its last visible baseline for the final save.
+  let lastReadingLine;
+  const savePlace = (line = lineY()) => {
     clearTimeout(saveTimer);
     saveTimer = null;
     if (!settled || !currentCourse || !blocks.length) return;
-    const line = lineY();
+    lastReadingLine = line;
     const block = locate(blocks, line + 1);
     const rect = block.el.getBoundingClientRect();
     const key = currentCourse.key;
@@ -365,6 +368,95 @@
     return true;
   };
 
+  // Wrap only the matching text. Keep the source and live search trees identical,
+  // including a deadline that spans several emphasis tags or SVG tspans.
+  const dateInk = (() => {
+    const digits = "(?:[0-9０-９]+(?:[.．][0-9０-９]+)?|[一二三四五六七八九十零〇两百]{1,5}|半|几|数)";
+    const count = "(?:\\d+(?:、\\d+)+|"+digits+")(?:\\s*(?:[–—~～至/／+＋]|或|到|-)\\s*"+digits+")*";
+    const day = "(?:[0-3]?\\d|[一二三四五六七八九十]{1,3})";
+    const period = "(?:凌晨|清晨|早晨|早上|早|上午|中午|下午|傍晚|晚上|晚间|半夜|午夜|今晚|昨晚|当晚|每晚)";
+    const time = "(?:[0-2]?\\d[:：][0-5]\\d(?:[:：][0-5]\\d)?(?:\\s*[ap]\\.?m\\.?)?|"+digits+"(?:点(?:半|"+digits+"分)?|时(?!效|间|期)))";
+    const tail = "(?:之内|以内|以上|以下|以前|以后|之前|之后|之日起算|之日起|届满时|内|前|后|起算|起|截止|届满)?";
+    const unit = "(?:个?法院工作日|个?法院日|个?法庭日|个?(?:工作|营业|日历|自然)日|个?半?小时|整(?:天|年|月)|个?月(?!饼)(?:份|初|末|底|上旬|中旬|下旬)?|个?星期|周(?![一二三四五六日天])|年(?!龄|轻|幼)|天|日(?!期|程表)|分钟|秒钟?)";
+    const dates = new RegExp([
+      // Slash dates in the conveyance examples are distinct from vote shares.
+      "\\b(?:19|20)\\d{2}[./-](?:1[012]|0?[1-9])(?:[./-](?:3[01]|[12]\\d|0?[1-9]))?(?!\\d)",
+      "\\b(?:1[012]|0?[1-9])/(?:3[01]|[12]\\d|0?[1-9])(?=\\s*(?:买|登|卖|交割|过户))",
+      "(?:19|20)\\d{2}(?:[/／](?:19|20)\\d{2})?(?=\\s*(?:修订|更新|修正|新规|新增|修宪|限重罪|高教|猪肉案|[)）]))",
+      "(?:每月)?"+day+"号(?=前?交租)",
+      "(?:每|本|下|上)?(?:星期|周)[一二三四五六日天](?!直|次|份|个|种|条|名|项|人|笔|年|日|天)"+tail,
+      "(?:Day\\s*\\d+|\\d+\\s*[- ]\\s*(?:days?|weeks?|months?|years?|hours?|minutes?))\\b",
+      "(?:"+period+"\\s*"+time+"|[0-2]?\\d[:：][0-5]\\d(?:\\s*[ap]\\.?m\\.?)?)"+tail,
+      "(?:第|至少|最多|最迟|最长|提前|不满|届满|满|不足|超过|不超过|不迟于|随后|连续|每隔|每)?\\s*"+count+"\\s*"+unit+"(?:半)?"+tail,
+      "(?:每个|下一个|前一个|首个|最后一个)?(?:法院工作日|法庭日|工作日|法定假日|营业日|周末)",
+      "(?:清晨|早晨|早上|凌晨|上午|中午|正午|下午|傍晚|晚上|晚间|深夜|半夜|午夜|今早|昨晚|昨夜|今晚|明早|明晚)",
+      "(?:隔天|(?:上|下|本)个?月(?!球|饼)(?:初|底|末)?|翌日|次日|隔日|同日|当日|当天|当晚|次月|次年|当月|当年|同年(?!龄)|本周|上周|下周|明天|昨天|今天|明年|今年|去年|每月|每年|每周|每天|每日|年初|年末|月初|月底|月末|年底|最后一天|最后一日)"+tail,
+      "(?:开庭|庭审|审判|听证|审前会议|判决登记|判决生效|正式送达|收到通知|提交起诉状)(?:之日|当日|之前|之后|前|后)(?:起算|起)?",
+      "(?:时效|期限|上诉期|答辩期|通知期|租期)(?:届满|到期)(?:之日|日|前|后)?",
+      "(?:送达|寄出|提交|发出|签发|登记|起诉|交付|送交|提出|发生|发现|收到|定罪|通知|获释|判决|交割|生效|到期|签字)(?:前|后|时)(?=\\s*(?:起算|开始计算|算起|至少|最多|须在|超过|不超过|延长|满|"+count+"\\s*"+unit+"))",
+      "(?:送达完成|交房|送达|寄出|收到|签收|签字|登记|起诉|提交|发出|签发|交割|到期|届满|生效|终止|交付|起始|截止|起算|释放|定罪|付款|履行|开庭|审判|听证|归档)(?:日期|之日|日(?!期|程))(?:起算|起|前|后)?",
+      "之日起算|之日起|日起算|次日起算|重新起算|届满之日|到期之日|即时生效|即日起?|翌年",
+    ].join("|"),"gi");
+    function decorate(nodes) {
+      let raw="";
+      const start=nodes.map(n=>{ const offset=raw.length;raw+=n.data;return offset; });
+      const segments=[];
+      let i=0;
+      dates.lastIndex=0;
+      let match;
+      while ((match=dates.exec(raw))) {
+        // “四周” can refer to the area around a place.
+        if (match[0].trim()==="四周" && /^(?:私人土地|都开满|装不低于)/.test(raw.slice(dates.lastIndex))) continue;
+        const first=match.index+match[0].length-match[0].trimStart().length;
+        const end=dates.lastIndex;
+        while(i+1<nodes.length && start[i+1]<=first) i++;
+        for(let j=i; j<nodes.length && start[j]<end; ++j) {
+          const left=Math.max(0,first-start[j]), right=Math.min(nodes[j].length,end-start[j]);
+          if (!nodes[j].data.slice(left,right).trim()) continue;
+          const parts=segments[j] || (segments[j]=[]);
+          if (parts.length && parts[parts.length-1][1]===left) parts[parts.length-1][1]=right;
+          else parts.push([left,right]);
+        }
+      }
+      segments.forEach((parts,j)=>{
+        const n=nodes[j],doc=n.ownerDocument,frag=doc.createDocumentFragment();
+        const svg=n.parentElement.closest("svg text");
+        const isLight = svg && /^(?:#fff(?:fff)?|#f[0-9a-f]{5}|white)$/i.test(n.parentElement.closest("[fill]")?.getAttribute("fill")||"");
+        let left=0;
+        for(const [a,b] of parts) {
+          if (a>left) frag.append(n.data.slice(left,a));
+          const ink=svg ? doc.createElementNS("http://www.w3.org/2000/svg","tspan") : doc.createElement("mark");
+          ink.setAttribute("class","date-ink");
+          if (isLight) ink.classList.add("on-dark");
+          if (!svg && b-a<=6) ink.classList.add("brief");
+          ink.textContent=n.data.slice(a,b);
+          frag.append(ink);
+          left=b;
+        }
+        if(left<n.length)frag.append(n.data.slice(left));
+        n.replaceWith(frag);
+      });
+    }
+    return root=>{
+      const walker=root.ownerDocument.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+      let last,group=[];
+      const groups=[];
+      // Do not combine independent cells, list entries or timeline step counters.
+      while (walker.nextNode()) {
+        const n=walker.currentNode,p=n.parentElement;
+        if (p===root || p.closest("defs,style,script,.ol-code,.ol-freq,.g-no,.ch-letter,.reading-index,.ol-cnum,.diagram-badge,.ch-strip,.ol-ch-meta,.ch-kicker,.ol-legend")) continue;
+        const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span");
+        if(block!==last || !groups.length) {
+          last=block;group=[];groups.push(group);
+        }
+        group.push(n);
+      }
+      for (const nodes of groups) {
+        if (nodes.some(n=>/[日天年月周期时分秒晚夜午晨点号早昏:\d：]/.test(n.data))) decorate(nodes);
+      }
+    };
+  })();
+
   const requestInFlight = new Map();
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
@@ -382,6 +474,7 @@
           if (!toc || !content || meta?.items?.[0]?.id !== `${key}-overview`) {
             throw new Error("Invalid course content");
           }
+          dateInk(content);
           return { key, toc, content, meta };
         })
         .finally(() => requestInFlight.delete(key));
@@ -935,8 +1028,8 @@
   window.addEventListener("resize", () => { updateScrollState(); if (wideLayout.matches) centerDirectory(); });
   new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
   window.addEventListener("hashchange", () => navigate());
-  document.addEventListener("visibilitychange", () => { if (document.hidden) savePlace(); });
-  window.addEventListener("pagehide", () => { if (!document.hidden || saveTimer) savePlace(); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) savePlace(lastReadingLine); });
+  window.addEventListener("pagehide", () => { if (!document.hidden || saveTimer) savePlace(lastReadingLine); });
   topFab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   history.scrollRestoration = "manual";
   navigate("start");

@@ -2731,6 +2731,20 @@
     .ipad-window .toc-glyph {display:none;}
     .ipad-window .toc-button {padding-inline:7px;}
   }
+  /* Calendar dates, filing windows and times in the reading pane only. */
+  #articleBody mark.date-ink {
+    color:#bc1529;
+    background:transparent;
+    padding:0;
+    font:inherit;
+    text-decoration:inherit;
+  }
+  #articleBody mark.date-ink.brief {white-space:nowrap;}
+  [data-theme="dark"] #articleBody mark.date-ink {color:#ff9299;}
+  #articleBody :is(.ch-top, .ol-ch-bar, thead th, .fork-q) mark.date-ink {color:#ffb0b5;}
+  .diagram-svg .date-ink {fill:#bd1127;}
+  .diagram-svg .date-ink.on-dark {fill:#ffb0b5;}
+  @media print {#articleBody mark.date-ink {print-color-adjust:exact;}}
 </style>
 <script>
   if (/iPad/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
@@ -2863,7 +2877,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "r10.1213" });
+    const params = new URLSearchParams({ v: "r11.1213" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
