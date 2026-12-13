@@ -224,7 +224,7 @@
     if (!(event.target instanceof Element) || event.target.closest("input, select")) return;
     const touch = event.touches[0];
     const inDrawer = sidebar.contains(event.target);
-    const startingAtEdge = touch.clientX <= 32 && !event.target.closest(".table-wrap, .diagram-viewport");
+    const startingAtEdge = touch.clientX <= 32 && !event.target.closest(".table-wrap, .comparison-scroll, .diagram-viewport");
     const opening = !tocDrawer.open;
     if (opening ? !startingAtEdge : !inDrawer) return;
     drawerSwipe = { id: touch.identifier, x: touch.clientX, y: touch.clientY, opening };
@@ -723,7 +723,7 @@
     }
     const parent=(hits[0]?.startContainer || nodes[0]).parentElement;
     for(let d=parent.closest("details");d;d=d.parentElement.closest("details")) d.open=true;
-    const focus = parent.closest("svg text,td,th,li,p,summary,figcaption,figure") || parent;
+    const focus = parent.closest("svg text,td,th,.comparison-part,li,p,summary,figcaption,figure") || parent;
     const svgText=parent.closest("svg text");
     if (svgText) svgText.classList.add("find-svg");
     else if (hits.length && window.CSS?.highlights && window.Highlight) CSS.highlights.set("note-match",new Highlight(...hits));
@@ -738,7 +738,7 @@
     const reveal=()=>{
       if (navigation!==expected || !focus.isConnected) return;
       const rect = hits[0]?.getBoundingClientRect() || focus.getBoundingClientRect();
-      const box=focus.closest(".table-wrap,.diagram-viewport");
+      const box=focus.closest(".table-wrap,.comparison-scroll,.diagram-viewport");
       if (box && box.scrollWidth>box.clientWidth) {
         const bounds=box.getBoundingClientRect();
         box.scrollLeft+=rect.left-bounds.left-(bounds.width-Math.min(bounds.width,rect.width))/2;
@@ -849,6 +849,59 @@
     if(e.key==="Escape"&&!findDialog.open)clearMatch();
   });
 
+  // Keep the original cell boundaries for search. Build the visible comparisons
+  // from those same text nodes, so links and search ranges still point to them.
+  function renderComparisons(content) {
+    let section = "", ordinal = 0;
+    for (const table of content.querySelectorAll('[id*="-sec-"],table.ol-table')) {
+      if (!table.matches("table.ol-table")) {
+        section = table.id;
+        ordinal = 0;
+        continue;
+      }
+      const rows = Array.from(table.rows);
+      const columns = rows[0]?.cells.length;
+      // Use the native table for any future comparisons with merged cells.
+      if (!columns || rows.some(r => r.cells.length !== columns ||
+          Array.from(r.cells).some(c => c.colSpan !== 1 || c.rowSpan !== 1))) continue;
+
+      const grid = document.createElement("div");
+      grid.className = "rule-comparison";
+      if (section) grid.id = section + "-comparison-" + (++ordinal);
+      grid.setAttribute("role","table");
+      grid.setAttribute("aria-colcount",columns);
+      grid.style.setProperty("--fields",columns);
+      for (const row of rows) {
+        const line = document.createElement("div");
+        line.setAttribute("role","row");
+        const heading = row.parentElement === table.tHead;
+        line.className = heading ? "comparison-head" : "comparison-row";
+        for (const cell of row.cells) {
+          const part = document.createElement("div");
+          part.setAttribute("role",heading ? "columnheader" : cell.cellIndex ? "cell" : "rowheader");
+          part.className = "comparison-part";
+          if (cell.classList.contains("ca-state")) part.classList.add("ca-state");
+          part.append(...cell.childNodes);
+          line.append(part);
+        }
+        grid.append(line);
+      }
+      table.parentElement.classList.replace("table-wrap","comparison-scroll");
+      table.replaceWith(grid);
+    }
+
+    // Plain cell text needs its own ink, just like strong terms and dates.
+    for (const cell of content.querySelectorAll("th,td,.comparison-part")) {
+      for (const n of Array.from(cell.childNodes)) {
+        if (n.nodeType !== Node.TEXT_NODE || !n.data.trim()) continue;
+        const span = document.createElement("span");
+        span.className = "cell-copy";
+        n.replaceWith(span);
+        span.append(n);
+      }
+    }
+  }
+
   const mountCourse = (course) => {
     currentCourse = course;
     const content = document.importNode(course.content, true);
@@ -865,6 +918,7 @@
       holder.append(table, panel);
       tr.remove();
     }
+    renderComparisons(content);
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
     tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
