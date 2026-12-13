@@ -220,7 +220,7 @@
   let drawerSwipe = null;
   document.addEventListener("touchstart", (event) => {
     drawerSwipe = null;
-    if (wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
+    if (findDialog.open || wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
     if (!(event.target instanceof Element) || event.target.closest("input, select")) return;
     const touch = event.touches[0];
     const inDrawer = sidebar.contains(event.target);
@@ -479,9 +479,287 @@
     window.scrollTo({ top: 0, behavior: "instant" });
   };
 
+  // Build per-subject plain-text indexes on demand. Text node ordinals are
+  // captured before wrapping SVGs or moving example rows in the live reader.
+  const findDialog = document.getElementById("findNotes");
+  const findInput = document.getElementById("findQuery");
+  const findScope = document.getElementById("findScope");
+  const findInfo = document.getElementById("findInfo");
+  const findList = document.getElementById("findResults");
+  const indexes = new Map();
+  let mountedText = [], findGeneration = 0, findTimer, clearMatch = () => {};
+  const plainNodes = root => {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      const n=walker.currentNode;
+      if (!n.data.trim() || n.parentElement===root ||
+          n.parentElement.closest("defs,style,script,.ol-freq,.diagram-badge,.ol-code,.ca-fold > summary > b,.ch-strip,.ch-kicker,.ch-letter,.ol-ch-meta,.ol-legend,.ca-pair caption")) continue;
+      nodes.push(n);
+    }
+    return nodes;
+  };
+  const normalize = value => value.normalize("NFKC").toLowerCase()
+    .replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/[‐‑–—]/g,"-").replace(/\s+/g,"");
+  function buildIndex(course) {
+    const rows = [], sections = new Map(course.meta.items.map(m => [m.id,m]));
+    const nodes = plainNodes(course.content);
+    let section = course.meta.items[0], group, row, top, path, heading;
+    const seen = new Set();
+    nodes.forEach((node, index) => {
+      const parent = node.parentElement;
+      let block = parent;
+      while (block.parentElement !== course.content) block = block.parentElement;
+      if (top !== block) {
+        top = block;
+        heading = sections.has(top.id);
+        if (heading) {
+          section = sections.get(top.id);
+          const chapter = section.lvl > 1 && course.meta.chapters[section.ch];
+          path = [subjects.get(course.key).name,chapter,
+            section.kind !== "book" && [section.code,section.title].filter(Boolean).join(" ")].filter(Boolean).join(" › ");
+          seen.clear();
+        }
+        group = null;
+      }
+      const isTitle = heading && section.kind!=="intro" && !parent.closest(".ol-ch-thread");
+      const cell=parent.closest("td,th");
+      const unit = isTitle ? top : cell || parent.closest("p,li,tr,summary,caption,.map-cell,.fact-row,.mini-point,figcaption,svg,.ol-link,.ol-sub,.token-list,.block-label,.reading-part,h2,h3,h4,section,div") || top;
+      if (group !== unit) {
+        group = unit;
+        let kind = parent.closest(".ca-fold") ? "加州对照" : parent.closest(".lowfreq-body") ? "低频" :
+          parent.closest(".rule-examples,.ol-ex") ? "例题" : parent.closest("figure") ? "图解" : "";
+        if(cell && cell.tagName==="TD" && cell.colSpan===1) {
+          const label=cell.closest("table").tHead?.rows[0]?.cells[cell.cellIndex]?.textContent.trim();
+          if(label && label.length<38) kind=[kind || "表格",label].join(" › ");
+        }
+        row = {key:course.key,id:section.id,path,kind,heading:isTitle,overview:section.kind==="intro",title:normalize(section.title),svg:!!parent.closest("svg"),code:isTitle ? normalize(section.code || "") : "",start:index,end:index,raw:""};
+        rows.push(row);
+      }
+      row.raw += (row.raw && (parent.closest("svg") || parent.tagName==="DD" || isTitle) ? " " : "") + node.data;
+      row.end = index;
+    });
+    const unique = rows.filter(r => {
+      r.raw = r.raw.replace(/\s+/g," ").trim();
+      r.text = normalize(r.raw);
+      if (r.heading) seen.clear();
+      const identity=r.id+"|"+r.kind+"|"+r.text;
+      if (!r.text || seen.has(identity)) return false;
+      seen.add(identity);
+      return true;
+    });
+    for (let i=0;i<unique.length;i++) {
+      const r=unique[i], next=unique[i+1];
+      if (!next || next.id!==r.id || next.heading || next.kind!==r.kind || r.svg) continue;
+      if (r.heading || r.raw.length<26) {
+        r.after=next.raw;
+        if (r.raw.length+next.raw.length<46 && unique[i+2]?.id===r.id && unique[i+2].kind===r.kind && !unique[i+2].svg) r.after+="　"+unique[i+2].raw;
+      }
+    }
+    return unique;
+  }
+  async function indexFor(key) {
+    if (!indexes.has(key)) {
+      indexes.set(key,loadCourse(key).then(buildIndex).catch(error => {
+        indexes.delete(key);
+        throw error;
+      }));
+    }
+    return indexes.get(key);
+  }
+  // Translate a normalized hit back to offsets in the original bilingual text.
+  function positions(value) {
+    const offsets = [];
+    for (let i=0;i<value.length;) {
+      const c = String.fromCodePoint(value.codePointAt(i));
+      for (let n=normalize(c).length; n>0; n--) offsets.push(i);
+      i+=c.length;
+    }
+    offsets.push(value.length);
+    return offsets;
+  }
+  function resultNode(tag,text,cls) {
+    const el = document.createElement(tag);
+    if (cls) el.className=cls;
+    el.textContent=text;
+    return el;
+  }
+  function snippet(r,q) {
+    const span = resultNode("span","","find-text");
+    const map = positions(r.raw);
+    const first = r.text.indexOf(q);
+    const from = first < 0 ? 0 : Math.max(0,map[first]-36);
+    const until = Math.min(r.raw.length,from+Math.max(118,q.length+68));
+    if (from) span.append("…");
+    let cursor=from;
+    for (let i=first; i>=0 && map[i]<until; i=r.text.indexOf(q,i+q.length)) {
+      const end=Math.min(until,map[i+q.length] ?? until);
+      span.append(r.raw.slice(cursor,map[i]),resultNode("mark",r.raw.slice(map[i],end)));
+      cursor=end;
+    }
+    span.append(r.raw.slice(cursor,until),until<r.raw.length?"…":"");
+    if(r.after && until===r.raw.length && until<90) {
+      const count=112-until;
+      span.append("　"+r.after.slice(0,count)+(r.after.length>count?"…":""));
+    }
+    return span;
+  }
+  async function goToResult(r,q) {
+    findDialog.close();
+    clearMatch();
+    savePlace();
+    settled=false;
+    if (location.hash!=="#"+r.id) history.pushState({reader:true},"","#"+r.id);
+    const expected=navigation+1;
+    await navigate("link");
+    if (navigation!==expected || currentCourse?.key!==r.key) return;
+    const nodes=mountedText.slice(r.start,r.end+1).filter(n=>n.isConnected);
+    if (!nodes.length) return;
+    const hits=[];
+    let start=r.text.indexOf(q), limit=start+q.length, pos=0;
+    if (start>=0) for (const n of nodes) {
+      const count=normalize(n.data).length;
+      if (count && start<pos+count && limit>pos) {
+        const map=positions(n.data),range=new Range();
+        range.setStart(n,map[Math.max(0,start-pos)] ?? 0);
+        range.setEnd(n,map[Math.min(count,limit-pos)] ?? n.length);
+        hits.push(range);
+      }
+      pos+=count;
+      if (pos>=limit) break;
+    }
+    const parent=(hits[0]?.startContainer || nodes[0]).parentElement;
+    for(let d=parent.closest("details");d;d=d.parentElement.closest("details")) d.open=true;
+    const focus = parent.closest("svg text,td,th,li,p,summary,figcaption,figure") || parent;
+    const svgText=parent.closest("svg text");
+    if (svgText) svgText.classList.add("find-svg");
+    else if (hits.length && window.CSS?.highlights && window.Highlight) CSS.highlights.set("note-match",new Highlight(...hits));
+    else focus.classList.add("find-target");
+    clearMatch=()=>{
+      window.CSS?.highlights?.delete("note-match");
+      focus.classList.remove("find-target");
+      svgText?.classList.remove("find-svg");
+      clearMatch=()=>{};
+    };
+    // The iOS keyboard can still be dismissing when the result is tapped.
+    const reveal=()=>{
+      if (navigation!==expected || !focus.isConnected) return;
+      const rect = hits[0]?.getBoundingClientRect() || focus.getBoundingClientRect();
+      const box=focus.closest(".table-wrap,.diagram-viewport");
+      if (box && box.scrollWidth>box.clientWidth) {
+        const bounds=box.getBoundingClientRect();
+        box.scrollLeft+=rect.left-bounds.left-(bounds.width-Math.min(bounds.width,rect.width))/2;
+      }
+      pinnedTarget=null;
+      window.scrollBy({top:rect.top-Math.max(lineY()+52,innerHeight*.27),behavior:"instant"});
+      updateScrollState();centerDirectory();savePlace();
+    };
+    reveal();
+    const y=scrollY;
+    setTimeout(()=>{if (Math.abs(scrollY-y)<3 && !findDialog.open) reveal();},320);
+  }
+  function renderResults(rows,q) {
+    let next=0;
+    const addPage=()=>{
+      const page=document.createDocumentFragment();
+      const end=Math.min(rows.length,next+36);
+      for (;next<end;next++) {
+        const r=rows[next], item=resultNode("button","");
+        item.type="button";
+        item.append(resultNode("span",r.path+(r.kind?"  ·  "+r.kind:""),"find-path"),snippet(r,q));
+        item.addEventListener("click",()=>goToResult(r,q));
+        page.append(item);
+      }
+      if(next<rows.length) {
+        const more=resultNode("button","显示更多结果（还剩"+(rows.length-next)+"条）","find-more");
+        more.onclick=()=>{more.remove();addPage();};
+        page.append(more);
+      }
+      findList.append(page);
+    };
+    addPage();
+  }
+  function searchNotes(immediate=false) {
+    const gen=++findGeneration, q=normalize(findInput.value);
+    clearTimeout(findTimer);
+    findList.replaceChildren();findList.scrollTop=0;
+    findInfo.textContent="";
+    if(!q) {
+      findList.append(resultNode("p","可搜索正文、例题、图表和折叠内容。试试“"+(currentCourse?.key==="civpro"?"简易判决”或“Rule 12(b)(6)":"A.1")+"”。"));
+      return;
+    }
+    const key=currentCourse.key;
+    const keys=findScope.value==="here"?[key]:[key,...Array.from(subjects.keys()).filter(k=>k!==key)];
+    findInfo.textContent="正在搜索…";
+    findTimer=setTimeout(async()=>{
+      const results=await Promise.allSettled(keys.map(indexFor));
+      if(gen!==findGeneration||!findDialog.open)return;
+      const groups=Array.from({length:7},()=>[]),missed=[];
+      results.forEach((result,i)=>{
+        if(result.status==="rejected"){missed.push(subjects.get(keys[i]).short);return;}
+        for (const row of result.value) {
+          const index=row.text.indexOf(q);
+          if(index<0 && row.code!==q) continue;
+          const priority=row.overview ? 6 : row.heading && (row.title===q || row.code===q) ? 0 :
+            row.heading ? 1 : row.svg ? 5 : row.kind.startsWith("加州对照") ? 4 : index<12 && row.raw.length>12 ? 2 :
+            row.raw.length>=24 ? 3 : 4;
+          groups[priority].push(row);
+        }
+      });
+      const rows=groups.flat();
+      findInfo.textContent=rows.length+"条结果";
+      if(missed.length) {
+        const retry=resultNode("button",missed.join("、")+"加载失败，点此重试","find-more");
+        retry.onclick=()=>searchNotes(true);
+        findList.append(retry);
+      }
+      if(!rows.length&&!missed.length) findList.append(resultNode("p","没有找到相关内容。请缩短关键词"+(keys.length===1?"，或切换到“全部七科”":"")+"。"));
+      renderResults(rows,q);
+    },immediate?0:120);
+  }
+  let previousSearchKey;
+  const sizeFind=()=>{
+    if(findDialog.open) findDialog.style.setProperty("--find-h",(window.visualViewport?.height||innerHeight)+"px");
+  };
+  function openSearch() {
+    if (!currentCourse||findDialog.open||tocDrawer.open||lightbox.classList.contains("open")) return;
+    findScope.value="here";
+    if(previousSearchKey!==currentCourse.key) findInput.value="";
+    previousSearchKey=currentCourse.key;
+    findScope.options[0].textContent="当前科目 · "+subjects.get(currentCourse.key).short;
+    findDialog.showModal();sizeFind();
+    findInput.focus({preventScroll:true});findInput.select();
+    searchNotes(true);
+  }
+  document.getElementById("openFind").onclick=openSearch;
+  document.getElementById("findClose").onclick=()=>findDialog.close();
+  findDialog.addEventListener("click",e=>{if(e.target===findDialog)findDialog.close();});
+  findDialog.addEventListener("close",()=>{findGeneration++;clearTimeout(findTimer);});
+  window.visualViewport?.addEventListener("resize",sizeFind);
+  findInput.addEventListener("input",e=>{if(!e.isComposing)searchNotes();});
+  findInput.addEventListener("compositionend",()=>searchNotes());
+  findScope.addEventListener("change",()=>searchNotes(true));
+  findDialog.addEventListener("keydown",e=>{
+    if(e.isComposing)return;
+    if(e.key==="Enter" && e.target===findInput) {
+      e.preventDefault();
+      const first=findList.querySelector("button:not(.find-more)");
+      if(first)first.click();else searchNotes(true);
+    }
+    if(e.target===findScope || !["ArrowDown","ArrowUp"].includes(e.key))return;
+    e.preventDefault();
+    const items=Array.from(findList.querySelectorAll("button"));
+    (items[items.indexOf(e.target)+(e.key==="ArrowDown"?1:-1)]||findInput).focus();
+  });
+  document.addEventListener("keydown",e=>{
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"&&!tocDrawer.open&&!lightbox.classList.contains("open")){e.preventDefault();openSearch();}
+    if(e.key==="Escape"&&!findDialog.open)clearMatch();
+  });
+
   const mountCourse = (course) => {
     currentCourse = course;
     const content = document.importNode(course.content, true);
+    mountedText=plainNodes(content);
     // Preserve each example's original anchor and keep its disclosure independent
     // from the horizontal scroll area of the comparison table.
     for (const panel of content.querySelectorAll(".rule-example-row > td > .ca-fold")) {
@@ -511,6 +789,7 @@
   };
 
   const navigate = async (mode = "link") => {
+    clearMatch();
     const version = ++navigation;
     const id = location.hash.slice(1);
     const savedKey = get(lastCourseKey);
@@ -591,7 +870,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
-    if (lightbox.classList.contains("open") || tocDrawer.open) return;
+    if (findDialog.open || lightbox.classList.contains("open") || tocDrawer.open) return;
     if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
     e.preventDefault();
     stepSection(e.key === "ArrowRight" ? 1 : -1);
