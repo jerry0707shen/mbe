@@ -983,11 +983,11 @@
   }
   .callout-tip .callout-badge { background: #116466; color: #fff; }
 
-  /* Tables */
+  /* Let cells paint their own text, background and borders on the first frame.
+     Keep horizontal scrolling native without a separate touch layer per table. */
   .table-wrap {
-    container-type: inline-size;
+    max-width: 100%;
     overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
     margin: 10px 0 16px 0;
     border-radius: 9px;
     border: 1px solid var(--border-strong);
@@ -995,7 +995,10 @@
   }
   table {
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--surface);
+    color: var(--text);
     font-size: 0.88rem;
     line-height: 1.43;
   }
@@ -1009,18 +1012,39 @@
     line-height: 1.3;
   }
   thead th {
-    min-inline-size: 8em;
-    text-wrap: balance;
+    min-inline-size: clamp(6em, 12vw, 8em);
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
-  th strong, th code { color: #ffffff !important; background: transparent !important; }
+  thead th strong, thead th code { color: inherit; background: transparent; }
   td {
+    color: var(--text);
+    background: var(--surface);
     border-top: 1px solid var(--border);
     padding: 7.5px 10px;
     vertical-align: top;
   }
-  tbody > tr:nth-child(even of :not(.rule-example-row)) { background: var(--surface-2); }
+  tbody > tr:nth-child(even of :not(.rule-example-row)) > td { background: var(--surface-2); }
   .rule-example-row > td { padding-block: 1px 8px; border-top: 0; }
-  .rule-example-row .rule-examples { max-inline-size: calc(100cqi - 24px); }
+  /* Cells with an unnumbered paragraph need the entire line, not the
+     max-content column used by a numbered list. */
+  article td .reading-lines > li > div:only-child { grid-column: 1 / -1; }
+  /* Avoid nested filters and negative layers inside scrollable examples. */
+  table ul.ex-list > li {
+    isolation: auto;
+    filter: none;
+    background: var(--example-paper);
+    border: 1px solid var(--example-border);
+    border-radius: 6px;
+    box-shadow: 0 2px 4px var(--example-shadow);
+  }
+  table ul.ex-list > li::before, table ul.ex-list > li::after { content: none; }
+  @media screen and (max-width: 767px) {
+    :root[data-reading-width="compact"] { --reading-vw: 70vw; }
+    :root[data-reading-width="wide"] { --reading-vw: 90vw; }
+    :root[data-reading-width="full"] { --reading-vw: 100vw; }
+    .rule-example-row .rule-examples { max-inline-size: calc(var(--reading-vw, 80vw) - 42px); }
+  }
 
   /* Lightbox modal for zooming diagrams on iPhone/iPad */
   .lightbox {
@@ -2192,7 +2216,6 @@
   /* Compact comparison tables */
   table.ol-table {
     width: 100%;
-    border-collapse: collapse;
     font-size: 0.88rem;
     line-height: 1.56;
     margin: 6px 0 4px;
@@ -2203,16 +2226,20 @@
     font-weight: 800;
     text-align: left;
     padding: 8px 11px;
-    border: 1px solid #334155;
-    white-space: nowrap;
+    border: 0;
+    border-inline-end: 1px solid #334155;
+    white-space: normal;
   }
   table.ol-table td {
     padding: 6.5px 10px;
-    border: 1px solid var(--border, #cbd5e1);
+    border: 0;
+    border-top: 1px solid var(--border);
+    border-inline-end: 1px solid var(--border);
     vertical-align: top;
     color: var(--text, #1e293b);
     background: var(--surface, #ffffff);
   }
+  table.ol-table :is(td,th):last-child { border-inline-end: 0; }
   table.ol-table tbody tr:nth-child(even) td {
     background: var(--surface-2, #f8fafc);
   }
@@ -2423,7 +2450,7 @@
     border-radius: 9px;
     background: var(--surface);
   }
-  .ca-pair { container-type: inline-size; overflow: clip; }
+  .ca-pair { min-width: 0; }
   .ca-pair > table {
     table-layout: fixed; width: 100%; min-width: 0; margin: 0;
     font-size: .94rem; line-height: 1.65; border-spacing: 0; overflow-wrap: anywhere;
@@ -2462,18 +2489,20 @@
   .ca-pair .rule-example-row td { background:var(--surface);border-top:1px solid var(--ca-rule-line); }
   .ca-reference table { margin:0; }
   .ca-reference table td.ca-state strong { color:var(--ca-fg); }
-  @container (max-width:33rem) {
+  @media (max-width: 660px) {
     .ca-pair > table { font-size:.91rem; line-height:1.6; }
     .ca-pair caption, .ca-pair thead th, .ca-pair tbody th { padding-inline:.64em; }
     .ca-pair tr.ca-data > td { padding:.55em .57em; }
   }
   @media print {
-    .ca-pair { overflow:visible; }
+    .table-wrap { overflow:visible; }
     .ca-pair tbody {break-inside:avoid;}
     .ca-pair thead th, .ca-reference table thead th {print-color-adjust:exact;}
   }
+  /* Keep a long comparison's labels visible without lifting the whole
+     row group into a composited layer inside a disclosure. */
   @media screen {
-    .ca-pair thead { position:sticky; top:var(--reading-header-h); z-index:2; }
+    .ca-pair thead th { position:sticky; top:var(--reading-header-h); z-index:2; }
   }
   /* Responsive procedure maps, independent timelines and decision tables. */
   article {
@@ -2638,7 +2667,6 @@
   @container (max-width:48rem) {
     .diagram-hint {display:block;font-size:.82rem;text-align:center;color:var(--ink-blue);}
   }
-  .ca-fold:not([open]) > :not(summary) {display:none;}
   article .wide-sub > .full-bleed {list-style:none;}
   .ca-fold > summary:hover {background:var(--ca-bg);}
   .study-set > li:has(> .mini-list) {overflow-wrap:anywhere;}
@@ -2655,7 +2683,6 @@
     .parallel:not(.merits) > section > ul >li {padding-inline-start:1.32em;font-size:.93em;}
     .parallel.merits:has(>section > ul > li:nth-child(2)) {grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);}
   }
-  @media print { .ca-fold:not([open]) > :not(summary) {display:block;} }
   .branch-block > .study-set {grid-template-columns:repeat(2,minmax(0,1fr));}
   .branch-block > .study-set > li {padding:.65em .8em;border:1px solid var(--line-blue);background:var(--surface);border-radius:6px;}
   .branch-block > .study-set > li::before {content:none;}
@@ -2664,7 +2691,6 @@
   .study-set.set-pair > li:has(> strong + strong + .token-list) > strong:first-child {display:block;padding-bottom:.27em;border-bottom:1px solid var(--border);margin-bottom:.38em;color:var(--ink-teal);}
   @media(max-width:780px) {
     .branch-block > .study-set {grid-template-columns:minmax(0,1fr);}
-    .table-wrap:has(.mini-list) {overflow-x:auto; -webkit-overflow-scrolling:touch;}
     .table-wrap:has(.mini-list)::after {content:"左右滑动查看完整表格";position:sticky;display:block;left:0;font-size:.83rem;color:var(--muted);text-align:center;margin-top:.4rem;}
   }
 
@@ -2877,7 +2903,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "r11.1213" });
+    const params = new URLSearchParams({ v: "r12.1213" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
