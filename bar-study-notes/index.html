@@ -2706,15 +2706,41 @@
     #findResults button {padding:11px 12px;}
     #findScope {font-size:16px;}
   }
+  /* Reserve the window controls' corner even when the iPad window narrows. */
+  @media (any-pointer:coarse) and (min-width:540px) {
+    :root { --window-corner: 86px; --window-row: 48px; }
+  }
+  :root.ipad-window { --window-corner: 86px; --window-row: 48px; }
+  .crumb-bar { padding-left:max(var(--window-corner,0px),env(safe-area-inset-left),16px); }
+  .crumb-subject {flex-shrink:0;}
+  @media (any-pointer:coarse) {
+    :root {--crumb-h:38px;}
+    .toc-button {height:32px;}
+    #openFind {flex-basis:38px;}
+  }
+  .toc-drawer .sidebar {padding-top:calc(env(safe-area-inset-top,0px) + var(--window-row,0px));}
+  @media (max-width:767px) {
+    .crumb-bar {padding-left:max(var(--window-corner,0px),env(safe-area-inset-left),10px);}
+    #findNotes {top:calc(env(safe-area-inset-top,0px) + max(10px,var(--window-row,0px)));}
+    .find-inner {max-height:min(80dvh,calc(var(--find-h,100dvh) - max(38px,var(--window-row,0px)) - env(safe-area-inset-top,0px) - 12px));}
+  }
+  @media (max-width:540px) {
+    .ipad-window :is(.crumb-ch,.crumb-sep) {display:none;}
+  }
+  @media (max-width:390px) {
+    .ipad-window .toc-glyph {display:none;}
+    .ipad-window .toc-button {padding-inline:7px;}
+  }
 </style>
+<script>
+  if (/iPad/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    document.documentElement.classList.add("ipad-window");
+  }
+</script>
 </head>
 <body>
   <header class="sticky-head">
     <div class="crumb-bar" id="crumbBar" aria-label="当前位置">
-      <button class="toc-button" type="button" id="crumbTocBtn"
-          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
-        <span class="toc-glyph" aria-hidden="true"></span>目录
-      </button>
       <div class="crumb-left">
         <span class="crumb-label" aria-hidden="true">当前位置</span>
         <span class="crumb-subject" id="crumbSubject" hidden></span>
@@ -2723,6 +2749,10 @@
         <span class="crumb-sep" aria-hidden="true"></span>
         <span class="crumb-sec" id="crumbSec">科目概览</span>
       </div>
+      <button class="toc-button" type="button" id="crumbTocBtn"
+          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
+        <span class="toc-glyph" aria-hidden="true"></span>目录
+      </button>
       <button id="openFind" type="button" aria-label="搜索笔记" title="搜索笔记（Ctrl / ⌘ K）" aria-haspopup="dialog" aria-controls="findNotes">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><g id="lens" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.6 15.6 5.2 5.2"/></g></svg>
       </button>
