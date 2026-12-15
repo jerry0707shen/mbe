@@ -250,6 +250,7 @@
     ["criminal", { name: "刑法与刑事诉讼法", short: "刑法刑诉", path: "criminal-law-procedure-notes" }],
     ["evidence", { name: "证据法", short: "证据", path: "evidence-notes" }],
     ["property", { name: "不动产法", short: "不动产", path: "real-property-notes" }],
+    ["essay", { name: "Essay + PT", short: "Essay + PT", path: "bar-study-notes" }],
     ["torts", { name: "侵权法", short: "侵权", path: "torts-notes" }],
   ]);
   const subjectForAnchor = (id) => {
@@ -291,7 +292,22 @@
     if (follow && offset >= 8 && offset + rect.height <= tocNav.clientHeight - 8) return;
     tocNav.scrollTop += offset - (tocNav.clientHeight - rect.height) / 2;
   };
-  const centerDirectory = () => showDirectoryLink(navMap.get(activeId));
+  const toggleSection = (group, open) => {
+    if (!group) return;
+    group.querySelector(".ep-toggle").setAttribute("aria-expanded",String(open));
+    group.querySelector(".ep-sub").hidden = !open;
+  };
+  tocNav.addEventListener("click", e => {
+    const btn = e.target.closest(".ep-toggle");
+    if (!btn) return;
+    toggleSection(btn.closest(".ep-group"),btn.getAttribute("aria-expanded") !== "true");
+    btn.scrollIntoView({block:"nearest"});
+  });
+  const centerDirectory = () => {
+    const link=navMap.get(activeId);
+    toggleSection(link?.closest(".ep-group"),true);
+    showDirectoryLink(link);
+  };
   const readPlace = key => {
     try {
       const p = JSON.parse(get(positionKey(key)) || 'null');
@@ -336,7 +352,7 @@
       else if (line >= frame.top) yWithin -= line - frame.top;
     }
     const p = {
-      layout: 9, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
+      layout: 11, outline: key === "essay" ? 3 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
       hash: location.hash
@@ -352,12 +368,35 @@
   };
   const restorePlace = place => {
     if (!place?.id) return false;
-    if (Array.isArray(place.open)) folds.forEach((el,i) => { el.open = place.open.includes(i); });
+    if (currentCourse?.key === "essay" && place.outline !== 3) {
+      place = place.outline === 2 ? {...place, open:undefined} : {id:place.id};
+    }
+    if (Array.isArray(place.open)) {
+      const expanded = new Set(place.open);
+      folds.forEach((el,i) => { if (el.open !== expanded.has(i)) el.open = expanded.has(i); });
+    }
+    for (const bar of article.querySelectorAll(".ep-actions")) {
+      const shown = article.querySelector('.ep-item[data-unit="' + bar.dataset.unit + '"] .ep-meta[open]');
+      bar.querySelector('[data-mode="refs"]').setAttribute("aria-pressed",String(!!shown));
+    }
     const ordinal = place.n || 0;
     const row = blocks.filter(b => b.id === place.id);
-    const legacyOrigin = !place.layout && row.find(b => b.el.dataset.origin === String(ordinal));
-    const exact = legacyOrigin ||
-      row.find(b => b.n === ordinal);
+    const old = currentCourse.key !== "essay" && (place.layout === 10 || place.layout === 9);
+    let exact;
+    if (old) {
+      // Reconstruct the prior logical section without moving live DOM nodes.
+      const previous = row.filter(b => !b.el.matches(".case-lesson") &&
+        (place.layout !== 9 || !b.el.matches(".brief-rule")));
+      if (place.layout === 10) {
+        for (const b of blocks) {
+          if (b.el.dataset.oldSection === place.id) previous.splice(Number(b.el.dataset.oldIndex),0,b);
+        }
+      }
+      exact = previous[ordinal];
+    } else {
+      const legacyOrigin = !place.layout && row.find(b => b.el.dataset.origin === String(ordinal));
+      exact = legacyOrigin || row.find(b => b.n === ordinal);
+    }
     const block = exact || blocks.find(b => b.id === place.id);
     if (!block) return false;
     const box = block.el.getBoundingClientRect();
@@ -492,6 +531,8 @@
     const m = cur.meta;
     activeId = m.id;
     const link = navMap.get(activeId);
+    const currentGroup = link?.closest(".ep-group");
+    if (currentGroup && currentGroup !== previousLink?.closest(".ep-group")) toggleSection(currentGroup,true);
     link?.classList.add("nav-active");
     link?.setAttribute("aria-current", "location");
 
@@ -605,9 +646,9 @@
       while (block.parentElement !== course.content) block = block.parentElement;
       if (top !== block) {
         top = block;
-        heading = sections.has(top.id);
+        heading = sections.has(top.dataset.section || top.id);
         if (heading) {
-          section = sections.get(top.id);
+          section = sections.get(top.dataset.section || top.id);
           const chapter = section.lvl > 1 && course.meta.chapters[section.ch];
           path = [subjects.get(course.key).name,chapter,
             section.kind !== "book" && [section.code,section.title].filter(Boolean).join(" ")].filter(Boolean).join(" › ");
@@ -723,6 +764,11 @@
     }
     const parent=(hits[0]?.startContainer || nodes[0]).parentElement;
     for(let d=parent.closest("details");d;d=d.parentElement.closest("details")) d.open=true;
+    const metadata = parent.closest(".ep-meta");
+    if (metadata) {
+      const unit = metadata.closest(".ep-item").dataset.unit;
+      article.querySelector('.ep-actions[data-unit="' + unit + '"] [data-mode="refs"]').setAttribute("aria-pressed","true");
+    }
     const focus = parent.closest("svg text,td,th,.comparison-part,li,p,summary,figcaption,figure") || parent;
     const svgText=parent.closest("svg text");
     if (svgText) svgText.classList.add("find-svg");
@@ -806,7 +852,7 @@
         retry.onclick=()=>searchNotes(true);
         findList.append(retry);
       }
-      if(!rows.length&&!missed.length) findList.append(resultNode("p","没有找到相关内容。请缩短关键词"+(keys.length===1?"，或切换到“全部七科”":"")+"。"));
+      if(!rows.length&&!missed.length) findList.append(resultNode("p","没有找到相关内容。请缩短关键词"+(keys.length===1?"，或切换到“全部笔记”":"")+"。"));
       renderResults(rows,q);
     },immediate?0:120);
   }
@@ -902,7 +948,29 @@
     }
   }
 
+  article.addEventListener("click", event => {
+    const button = event.target.closest(".ep-actions button");
+    if (button) {
+      const unit = button.parentElement.dataset.unit;
+      const rules = article.querySelectorAll('.ep-item[data-unit="' + unit + '"]');
+      if (button.dataset.mode === "refs") {
+        const show = button.getAttribute("aria-pressed") !== "true";
+        for (const rule of rules) rule.querySelector(".ep-meta").open = show;
+        button.setAttribute("aria-pressed", String(show));
+        scheduleSave();
+        return;
+      }
+      for (const rule of rules) {
+        rule.open = button.dataset.mode === "all" ||
+          (button.dataset.mode === "high" && rule.querySelector(".tier").textContent === "High");
+      }
+      scheduleSave();
+      return;
+    }
+  });
+
   const mountCourse = (course) => {
+    document.querySelector(".hero h1").textContent = course.key === "essay" ? "CA Bar Prep" : "CA Bar 七科通俗精讲笔记";
     currentCourse = course;
     const content = document.importNode(course.content, true);
     mountedText=plainNodes(content);
@@ -927,10 +995,10 @@
       .filter((x) => x.el);
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     article.removeAttribute("aria-busy");
-    folds = Array.from(article.querySelectorAll("details.lowfreq-body"));
+    folds = Array.from(article.querySelectorAll("details.lowfreq-body, .ep details"));
     let id = "", n = 0;
     blocks = Array.from(article.children, el => {
-      if (navMap.has(el.id)) { id = el.id; n = 0; }
+      if (!el.dataset.section && navMap.has(el.id)) { id = el.id; n = 0; }
       return {id, n: n++, el};
     });
   };
@@ -967,7 +1035,7 @@
         readerMessage.textContent = `${subject.name}加载失败，请重试。`;
         readerRetry.hidden = false;
         readerStandalone.href = `../${subject.path}/`;
-        readerStandalone.hidden = false;
+        readerStandalone.hidden = key === "essay";
         article.removeAttribute("aria-busy");
         return;
       }
