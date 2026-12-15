@@ -196,6 +196,7 @@
     if (wideLayout.matches) {
       updateScrollState();
       const link = navMap.get(activeId) || sidebar.querySelector("[data-subject][aria-current]");
+      revealParents(link);
       link?.focus({ preventScroll: true });
       showDirectoryLink(link);
       return;
@@ -292,20 +293,99 @@
     if (follow && offset >= 8 && offset + rect.height <= tocNav.clientHeight - 8) return;
     tocNav.scrollTop += offset - (tocNav.clientHeight - rect.height) / 2;
   };
-  const toggleSection = (group, open) => {
-    if (!group) return;
-    group.querySelector(".ep-toggle").setAttribute("aria-expanded",String(open));
-    group.querySelector(".ep-sub").hidden = !open;
+  // Derive the third level from the same titles and anchors used by the lesson.
+  // Keep course.meta intact for search, reading positions and keyboard navigation.
+  function essayOutline(items) {
+    const rules = new Map();
+    let branch;
+    for (const el of article.querySelectorAll(".ep-head, .ep-branch, .ep-item")) {
+      if (el.matches(".ep-head")) branch = null;
+      else if (el.matches(".ep-branch")) {
+        branch = [];
+        rules.set(el.id, branch);
+      } else if (branch) branch.push(el);
+    }
+    const outline = [];
+    for (const parent of items) {
+      outline.push(parent);
+      if (parent.lvl !== 2) continue;
+      const children = rules.get(parent.id) || [];
+      const papers = document.getElementById(parent.id)?.querySelectorAll(".ep-paper a[href]") || [];
+      if (!children.length && !papers.length) continue;
+      const link = navMap.get(parent.id);
+      const ul = document.createElement("ul");
+      ul.className = "ep-children";
+      ul.id = parent.id + "-links";
+      ul.hidden = true;
+      link.setAttribute("aria-controls", ul.id);
+      link.setAttribute("aria-expanded", "false");
+      const appendLink = a => {
+        const li = document.createElement("li");
+        li.append(a);
+        ul.append(li);
+      };
+      for (const rule of children) {
+        const heading = rule.querySelector("summary");
+        const code = heading.querySelector(".ep-label").textContent;
+        const title = heading.querySelector(".ep-title-zh").textContent;
+        const en = resultNode("small", heading.querySelector("[lang=en]").textContent);
+        en.lang = "en";
+        const label = resultNode("span", title);
+        label.append(en);
+        const a = document.createElement("a");
+        a.className = "nav-l3";
+        a.href = "#" + rule.id;
+        a.dataset.id = rule.id;
+        a.append(resultNode("span", code, "nav-code"), label);
+        appendLink(a);
+        navMap.set(rule.id, a);
+        outline.push({...parent, id:rule.id, code, title, lvl:3, parentId:parent.id});
+      }
+      for (const source of papers) {
+        const a = source.cloneNode(true);
+        a.className = "nav-l3";
+        a.append(resultNode("span", "↗", "nav-code"));
+        appendLink(a);
+      }
+      const start = resultNode("a", "前往本节开头", "ep-start");
+      start.href = link.hash;
+      appendLink(start);
+      link.after(ul);
+    }
+    return outline;
+  }
+  const expand = (control, open) => {
+    if (!control) return;
+    control.setAttribute("aria-expanded", String(open));
+    document.getElementById(control.getAttribute("aria-controls")).hidden = !open;
+  };
+  const revealParents = link => {
+    expand(link?.closest(".ep-group")?.querySelector(".ep-toggle"), true);
+    expand(link?.closest(".ep-children")?.previousElementSibling, true);
   };
   tocNav.addEventListener("click", e => {
-    const btn = e.target.closest(".ep-toggle");
-    if (!btn) return;
-    toggleSection(btn.closest(".ep-group"),btn.getAttribute("aria-expanded") !== "true");
-    btn.scrollIntoView({block:"nearest"});
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    let control = e.target.closest(".ep-toggle, .ep-sub .nav-l2[aria-controls]");
+    // On small screens a tap on a closed subject also reveals its sections.
+    if (!control && tocDrawer.open) {
+      control = e.target.closest(".ep-group > .nav-l1")?.parentElement.querySelector('.ep-toggle[aria-expanded="false"]');
+    }
+    if (!control) return;
+    e.preventDefault();
+    const opening = control.getAttribute("aria-expanded") !== "true";
+    expand(control, opening);
+    if (opening) {
+      const list = document.getElementById(control.getAttribute("aria-controls"));
+      const pos = control.getBoundingClientRect().top - tocNav.getBoundingClientRect().top;
+      const room = tocNav.clientHeight - 12;
+      const bottom = list.getBoundingClientRect().bottom - tocNav.getBoundingClientRect().top;
+      // Show the heading and as many choices as fit, without scrolling the article.
+      tocNav.scrollTop += Math.min(pos - 8, Math.max(0, bottom - room));
+    }
   });
   const centerDirectory = () => {
     const link=navMap.get(activeId);
-    toggleSection(link?.closest(".ep-group"),true);
+    revealParents(link);
     showDirectoryLink(link);
   };
   const readPlace = key => {
@@ -385,7 +465,7 @@
     let exact;
     if (old) {
       // Reconstruct the prior logical section without moving live DOM nodes.
-      const previous = row.filter(b => !b.el.matches(".case-lesson") &&
+      const previous = row.filter(b => !b.el.matches(".case-lesson, [data-rule-detail]") &&
         (place.layout !== 9 || !b.el.matches(".brief-rule")));
       if (place.layout === 10) {
         for (const b of blocks) {
@@ -531,8 +611,10 @@
     const m = cur.meta;
     activeId = m.id;
     const link = navMap.get(activeId);
-    const currentGroup = link?.closest(".ep-group");
-    if (currentGroup && currentGroup !== previousLink?.closest(".ep-group")) toggleSection(currentGroup,true);
+    if (link?.closest(".ep-group") && (link.closest(".ep-group") !== previousLink?.closest(".ep-group") ||
+        link.closest(".ep-children") !== previousLink?.closest(".ep-children"))) {
+      revealParents(link);
+    }
     link?.classList.add("nav-active");
     link?.setAttribute("aria-current", "location");
 
@@ -990,15 +1072,18 @@
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
     tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
-    targets = course.meta.items
+    navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
+    const outline = course.key === "essay" ? essayOutline(course.meta.items) : course.meta.items;
+    targets = outline
       .map((meta) => ({ meta, el: document.getElementById(meta.id) }))
       .filter((x) => x.el);
-    navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     article.removeAttribute("aria-busy");
     folds = Array.from(article.querySelectorAll("details.lowfreq-body, .ep details"));
     let id = "", n = 0;
     blocks = Array.from(article.children, el => {
       if (!el.dataset.section && navMap.has(el.id)) { id = el.id; n = 0; }
+      // Keep existing bookmark ordinals when a summary and its details split.
+      if (el.hasAttribute("data-rule-detail")) return {id, n: n - .5, el};
       return {id, n: n++, el};
     });
   };
@@ -1067,11 +1152,13 @@
 
   const stepSection = (delta) => {
     if (!currentCourse || !targets.length) return;
-    let idx = targets.findIndex((t) => t.meta.id === activeId);
+    const sections = currentCourse.key === "essay" ? targets.filter(t => !t.meta.parentId) : targets;
+    const parent = targets.find(t => t.meta.id === activeId)?.meta.parentId;
+    let idx = sections.findIndex((t) => t.meta.id === (parent || activeId));
     if (idx < 0) idx = 0;
     const nextIdx = idx + delta;
-    if (nextIdx < 0 || nextIdx >= targets.length) return;
-    const next = targets[nextIdx];
+    if (nextIdx < 0 || nextIdx >= sections.length) return;
+    const next = sections[nextIdx];
     if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
     else next.el.scrollIntoView({ block: "start", behavior: "instant" });
     pinnedTarget = next;
