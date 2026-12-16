@@ -384,7 +384,7 @@
   }
 
   /* Table of contents */
-  .reading-layout > .sidebar { display: none; }
+  .reading-layout > .sidebar, #tocResize { display: none; }
   .toc-drawer {
     position: fixed;
     inset: 0 auto 0 0;
@@ -1149,8 +1149,23 @@
     :root { --crumb-h: 29px; }
     .reading-layout {
       display: grid;
-      grid-template-columns: clamp(270px, 22vw, 300px) minmax(0, 1fr);
+      grid-template-columns: var(--toc-width, clamp(270px, 22vw, 300px)) minmax(0, 1fr);
     }
+    .reading-layout > .sidebar {grid-area:1 / 1}
+    #tocResize {
+      display:grid;grid-area:1 / 1;align-self:start;justify-self:end;
+      position:sticky;top:var(--reading-header-h);height:calc(100dvh - var(--reading-header-h));
+      width:12px;margin-right:-9px;z-index:5;cursor:col-resize;
+      touch-action:none;user-select:none;outline:none;
+    }
+    #tocResize::before,#tocResize::after {
+      content:"";position:absolute;left:2px;border-radius:4px;
+    }
+    #tocResize::before {top:0;bottom:0;width:2px}
+    #tocResize::after {width:4px;height:38px;top:calc(50% - 19px);background:var(--border-strong)}
+    #tocResize:is(:hover,:focus-visible)::before,.resizing-toc #tocResize::before,
+    #tocResize:is(:hover,:focus-visible)::after,.resizing-toc #tocResize::after {background:var(--primary)}
+    .resizing-toc {cursor:col-resize;user-select:none;-webkit-user-select:none}
     .reading-layout > .sidebar {
       display: flex;
       position: sticky;
@@ -2860,11 +2875,12 @@
 .ep-actions button {cursor:pointer;background:var(--surface);border:1px solid var(--primary-border);color:var(--primary);font:inherit;font-weight:600;font-size:.82em;padding:.37em .7em;border-radius:.45em}
 .ep-actions button:hover {background:var(--primary-soft)}
 #articleBody .ep h3.ep-branch {scroll-margin-top:85px;margin:1.6em 0 .45em;font-size:1.14em;line-height:1.4;color:var(--primary)}
-#articleBody .ep details.ep-item {border-top:1px solid var(--border);font-size:1em;scroll-margin-top:86px}
-#articleBody .ep .ep-item>summary {font-size:1em;font-weight:680;padding:.76em 0;display:flow-root;cursor:pointer}
-.ep-item>summary:before {content:"▸";color:var(--muted);margin-right:.5em}
-.ep-item[open]>summary:before {content:"▾"}
-.ep-item>summary::-webkit-details-marker {display:none}
+#articleBody .ep .ep-item {
+  --rule-inset:clamp(4px,.6vw,.5rem);
+  --heading-edge:calc(var(--rule-inset) - var(--band-offset,0px));
+  --topic-inset:calc(2 * var(--rule-inset) + .64rem);
+  font-size:1em;scroll-margin-top:86px;
+}
 .ep-item .ep-label {color:var(--primary);margin-right:.23em}
 #articleBody .ep .ep-original {border:0;margin:0 0 1.15em;padding:0 0 0 1.18em;font-size:1em}
 #articleBody .ep .ep-tree,#articleBody .ep .ep-tree ul {list-style:none;margin:0;padding:0}
@@ -2893,7 +2909,6 @@
 #articleBody .ep .ep-tree ul {margin:.3em 0 .95em .4em}
 .ep .ep-title-zh,.ep .ep-index-zh {font-weight:500;color:var(--muted);font-size:.9em;margin-left:.42em}
 .ep .ep-index-zh {font-size:.84em}
-#articleBody .ep .ep-item>summary {padding:.77em 0 .65em}
 #articleBody .ep .ep-original .ep-meta:not([open]),#articleBody .ep .ep-original .ep-meta>summary {display:none}
 #articleBody .ep .ep-original details.ep-meta[open] {padding:.65em 1em;background:var(--surface-2);border-radius:.4em;margin-top:.75em}
 #articleBody .ep .ep-meta .pct {float:none;display:block;padding:0}
@@ -2903,7 +2918,7 @@
 @media(max-width:640px){
  .ep .ep-title-zh {display:block;margin:.15em 0 0 1.19em}
  #articleBody .ep .ep-tree ul {margin-left:.06em;padding-left:.57em}
- #articleBody .ep .ep-actions {display:grid;grid-template-columns:1fr 1fr}
+ #articleBody .ep .ep-actions {display:flex}
  #articleBody .ep .ep-actions button {min-height:36px}
  #articleBody .ep .ep-zh {font-size:.93em}
 }
@@ -2911,37 +2926,39 @@
 #articleBody .ep {
   --zh-track: 43%;
   --pair-gap: clamp(10px, 1.05vw, 18px);
-  --branch-step: .82rem;
+  --branch-step: 1.18rem;
+  --row-pad: .27rem;
   --pair-line: color-mix(in srgb, var(--border-strong) 74%, transparent);
 }
-/* Limit only the default desktop Essay measure. Leave PT and custom widths alone. */
+/* Keep chapter bands at full article width. Only the rules use the narrower desktop measure. */
 @media screen and (min-width:960px) {
-  :root[data-reading-width="standard"] #articleBody > .ep:where([id^="essay-subject-"], #essay-subject-1 ~ .ep):not(:where(#essay-pt, #essay-pt ~ .ep)) {
+  :root[data-reading-width="standard"] #articleBody > .ep:where([id^="essay-subject-"], #essay-subject-1 ~ .ep):not(:where(#essay-pt, #essay-pt ~ .ep, :has(> .ep-branch))) {
     width:94%;max-width:max(1100px,90%);margin-inline:auto;
   }
 }
-#articleBody .ep .ep-original {padding:0;margin:0 0 .34em}
+#articleBody .ep .ep-original {padding:0;margin:0 0 .24em}
 #articleBody .ep .ep-sections {gap:.22em 1.2em;margin:.72em 0}
 #articleBody .ep .ep-actions {margin:.7em 0}
-#articleBody .ep :is(.ep-tree .node, .ep-branch, .ep-call:has(> .ep-en)) {
+#articleBody .ep :is(.ep-tree .node, .ep-call:has(> .ep-en)) {
   display:grid;
   grid-template-columns:minmax(0,1fr) var(--zh-track);
   align-items:start;
   overflow-wrap:anywhere;
 }
-#articleBody .ep .ep-item > summary {
-  display:grid;align-items:start;
-  grid-template-columns:max-content max-content minmax(0,1fr) var(--zh-track);
-  padding:.56em 0 .4em;line-height:1.38;
+#articleBody .ep .ep-item > .ep-heading {
+  text-align:left;overflow-wrap:anywhere;
+  font-size:1em;font-weight:700;margin:0 0 0 var(--heading-edge);cursor:text;
+  padding:.39em 0 .36em;line-height:1.35;
+  background:color-mix(in srgb,var(--study-paper) 72%,transparent);
+  box-shadow:inset 0 -1px var(--study-rule);
 }
-#articleBody .ep .ep-item > summary::before {margin-right:.36em}
-#articleBody .ep .ep-item > summary > [lang="en"] {padding-right:var(--pair-gap)}
+
 #articleBody .ep .ep-title-zh {
   color:var(--text-strong);font-weight:600;font-size:.96em;
   margin:0;padding-left:var(--pair-gap);grid-column:2;grid-row:1;
 }
-#articleBody .ep .ep-item > summary > .ep-title-zh {grid-column:4}
-#articleBody .ep h3.ep-branch {margin:1.05em 0 .36em;line-height:1.38}
+
+#articleBody .ep h3.ep-branch {margin:.86em 0 .32em;line-height:1.35;}
 #articleBody .ep .ep-branch .ep-title-zh {color:inherit}
 #articleBody .ep .ep-tree ul {
   grid-column:1/-1;margin:0;border:0;padding:0;
@@ -2956,16 +2973,16 @@
 }
 #articleBody .ep :is(.ep-tree,.ep-call) :is(.ep-en,.ep-zh) {
   min-width:0;align-self:stretch;grid-row:1;margin:0;
-  font-size:1em;line-height:1.46;opacity:1;letter-spacing:normal;
-  padding-block:.31rem;
+  font-size:1em;line-height:1.34;opacity:1;letter-spacing:normal;
+  padding-block:var(--row-pad);
 }
 #articleBody .ep :is(.ep-tree,.ep-call) .ep-en {
   color:var(--text-strong);grid-column:1;padding-right:var(--pair-gap);
-  padding-left:var(--level,0);hyphens:manual;
+  padding-left:var(--level,0px);hyphens:manual;
 }
 #articleBody .ep :is(.ep-tree,.ep-call) .ep-zh {
   grid-column:2;padding-left:calc(var(--pair-gap) + var(--level,0px));
-  color:var(--text);font-size:.95em;line-height:1.54;
+  color:var(--text-strong);font-size:.95em;line-height:1.41;
   box-shadow:inset 1px 0 var(--pair-line);
 }
 #articleBody .ep .ep-tree ul {--level:var(--branch-step)}
@@ -2973,10 +2990,37 @@
 #articleBody .ep .ep-tree ul ul ul {--level:calc(3 * var(--branch-step))}
 #articleBody .ep .ep-tree ul ul ul ul {--level:calc(4 * var(--branch-step))}
 #articleBody .ep .ep-tree ul ul ul ul ul {--level:calc(5 * var(--branch-step))}
-#articleBody .ep .ep-tree ul .ep-en {
-  background-image:linear-gradient(var(--primary-border),var(--primary-border));
-  background-size:2px 100%;background-repeat:no-repeat;
-  background-position:calc(var(--level) - var(--branch-step) * .85) top;
+/* Keep the column boundary fixed, even in a nested rule. */
+#articleBody .ep .ep-original > .ep-tree {--base-indent:var(--topic-inset)}
+#articleBody .ep .ep-tree .ep-en {--gutter:var(--base-indent,0px)}
+#articleBody .ep .ep-tree .ep-zh {--gutter:calc(var(--pair-gap) + var(--base-indent,0px))}
+#articleBody .ep .ep-tree > .node > p {padding-left:var(--gutter)}
+/* Independent outline labels only. An introductory sentence can also have children. */
+#articleBody .ep .ep-tree .node.ep-topic > p {
+  color:var(--study-purple);font-weight:700;
+  text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.19em;
+}
+#articleBody .ep .ep-tree .node.ep-topic > p {font-style:italic}
+#articleBody .ep .ep-tree .node.ep-topic > p .ink-key {
+  color:inherit;font-weight:inherit;background:transparent;box-shadow:none;
+}
+#articleBody .ep .ep-tree ul .node > p {
+  --indent:calc(var(--gutter) + var(--level));
+  padding-left:var(--indent);
+  background-image:linear-gradient(var(--study-rule),var(--study-rule));
+  background-size:1px 100%;background-repeat:no-repeat;
+  background-position:calc(var(--indent) - var(--branch-step) * .8) top;
+}
+#articleBody .ep .ep-tree .ep-num {
+  font-size:.86rem;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+@media (min-width:761px) {
+  #articleBody .ep .ep-tree ul .node > p:has(> .ep-num) {
+    position:relative;padding-left:calc(var(--indent) + 1.65rem);
+  }
+  #articleBody .ep .ep-tree .ep-num {
+    position:absolute;left:var(--indent);top:var(--row-pad);line-height:1.34rem;
+  }
 }
 #articleBody .ep .ep-call:has(> .ep-en) {
   padding:0;border:0;box-shadow:0 0 0 5px var(--primary-soft);
@@ -2985,22 +3029,18 @@
 #articleBody .ep .ep-tree .tip {font-size:.93em}
 #articleBody .ep .ep-tree mark.date-ink.brief {white-space:normal}
 @media (max-width:760px) {
-  #articleBody .ep {--pair-gap:8px;--branch-step:.5rem;--zh-track:43%}
-  #articleBody .ep .ep-item > summary {min-height:40px;align-content:center}
+  #articleBody .ep {--pair-gap:8px;--branch-step:.82rem;--zh-track:43%}
+  #articleBody .ep .ep-tree .ep-num {vertical-align:top;line-height:1.34rem}
   #articleBody .ep .ep-branch {font-size:1.04em}
-  #articleBody .ep .ep-tree ul .ep-en {background-size:1px 100%}
 }
 @media (max-width:540px) {
   /* Let paired rows use the phone width without changing other lesson layouts. */
   :root[data-reading-width="standard"] #articleBody .ep:has(> :is(.ep-item,.ep-branch),> .ep-call > .ep-en) {margin-inline:-11%}
   :root[data-reading-width="wide"] #articleBody .ep:has(> :is(.ep-item,.ep-branch),> .ep-call > .ep-en) {margin-inline:-5%}
-  #articleBody .ep {--pair-gap:7px;--branch-step:5px}
-  #articleBody .ep .ep-tree :is(.ep-en,.ep-zh) {padding-block:.32rem}
-  #articleBody .ep .ep-item > summary {font-size:.96em}
-  #articleBody .ep .ep-item > summary [lang="en"] {hyphens:auto}
-  #articleBody .ep .ep-item > summary::before {margin-right:.18em}
-  #articleBody .ep .ep-item > summary .ep-label {font-size:.9em;line-height:1.52}
-  #articleBody .ep .ep-tree ul .ep-zh {padding-left:var(--pair-gap)}
+  #articleBody .ep {--pair-gap:6px;--branch-step:clamp(7px,2.2vw,10px);--row-pad:.25rem}
+  #articleBody .ep .ep-item > .ep-heading {font-size:.96em}
+  #articleBody .ep .ep-item > .ep-heading [lang="en"] {hyphens:auto}
+  #articleBody .ep .ep-item > .ep-heading .ep-label {font-size:.9em;line-height:1.52}
 }
 
 /* Use the top bar for the two floating controls so they never cover a translation. */
@@ -3067,12 +3107,32 @@
   #articleBody .study-h + :is(.tldr-box,.reading-part,.brief-rule){padding-inline:.75em}
 }
 /* Essay hierarchy, language pairs, exceptions and connective terms */
-#articleBody .ep h3.ep-branch{color:var(--study-blue);background:var(--study-paper);padding-block:.44em;border-radius:5px;box-shadow:inset 0 -1px var(--study-rule)}
+/* Keep the bilingual chapter title together at the start of the band. */
+#articleBody .ep h3.ep-branch{
+  overflow-wrap:anywhere;
+  --band-extra:0px;
+  width:auto;margin-inline:calc(-1 * var(--band-extra));color:var(--study-blue);
+  background:color-mix(in srgb,var(--study-blue) 9%,var(--study-paper));
+  display:block;text-align:left;padding:.44em .6em;border-radius:5px;
+  box-shadow:inset 4px 0 var(--study-blue),inset 0 -1px var(--study-rule);
+}
+@media screen {
+  :root[data-reading-width="compact"] #articleBody .ep-branch {--band-extra:min(12%, 104px)}
+  :root[data-reading-width="standard"] #articleBody .ep-branch {--band-extra:min(8.5%, 88px)}
+  :root[data-reading-width="wide"] #articleBody .ep-branch {--band-extra:min(4%, 52px)}
+  :root[data-reading-width="full"] #articleBody .ep-branch {
+    --band-extra:max(0px, var(--main-gutter) - max(6px, env(safe-area-inset-left), env(safe-area-inset-right)));
+  }
+}
+@media screen and (max-width:540px) {
+  /* On phones the bilingual rows already use most of both gutters. */
+  :root[data-reading-width="standard"] #articleBody .ep-branch {--band-extra:1.6%}
+  :root[data-reading-width="wide"] #articleBody .ep-branch {--band-extra:.8%}
+}
 #articleBody .ep h3.ep-branch::first-letter{font-weight:760}
-#articleBody .ep h3.ep-branch{padding-inline:.65em;box-shadow:inset 4px 0 var(--study-blue),inset 0 -1px var(--study-rule)}
-#articleBody .ep .ep-label{color:var(--study-blue);font-weight:760}
-#articleBody .ep .ep-item>summary{color:var(--study-blue)}
-#articleBody .ep .ep-item>summary>.ep-title-zh{color:inherit}
+#articleBody .ep .ep-label{color:var(--study-blue);font-weight:760;padding-left:.35em}
+#articleBody .ep .ep-item>.ep-heading{color:var(--study-blue)}
+#articleBody .ep .ep-item>.ep-heading>.ep-title-zh{color:inherit}
 #articleBody .ep :is(.ink-key,.ink-limit,.ink-logic,.ink-amount){font-weight:690;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 #articleBody .ep .ink-key{color:var(--study-blue);background:linear-gradient(transparent 57%,var(--study-paper) 57%);box-shadow:inset 0 -1px var(--study-rule)}
 #articleBody .ep .ink-limit{color:var(--study-red);background:var(--study-rose)}
@@ -3080,45 +3140,106 @@
 #articleBody .ep .ink-amount{color:var(--study-note);background:var(--study-warm)}
 #articleBody .ep .ep-tree .ep-num{color:var(--study-blue);font-weight:700}
 #articleBody .ep[data-section]{scroll-margin-top:var(--anchor-offset)}
-#tocNav .ep-group{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;padding-block:2px}
-#tocNav .ep-group>a{min-height:44px;line-height:1.35}
-.ep-toggle{display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:7px;background:transparent;color:var(--study-blue);cursor:pointer;touch-action:manipulation}
-.ep-toggle span{display:block;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg)}
-.ep-toggle[aria-expanded=true] span{transform:translateY(-2px) rotate(45deg)}
-.ep-toggle:is(:hover,:focus-visible),.ep-group:has(.ep-sub .nav-active)>a{background:var(--study-paper);color:var(--study-blue)}
-#tocNav .ep-sub{grid-column:1/-1;padding:0 0 5px;margin:0;list-style:none}
-.ep-sub[hidden]{display:none!important}
-#tocNav .ep-sub a{display:grid;grid-template-columns:1.8em 1fr;align-items:baseline;min-height:44px;font-size:.87rem;line-height:1.36;white-space:normal;overflow-wrap:anywhere;padding:7px 8px;margin:1px 0}
-#tocNav .ep-sub .nav-code{min-width:0;margin:0;font-weight:bold;color:inherit}
-.ep-sub small{display:block;margin-top:2px;font-weight:450;line-height:1.24;font-size:.91em;color:var(--muted)}
-#tocNav .ep-sub a[aria-current]{color:var(--study-blue);background:var(--study-paper);box-shadow:inset 3px 0 var(--study-blue)}
-#tocNav .ep-sub a[aria-current] small{color:inherit}
-#tocNav .ep-sub .nav-l2[aria-expanded]{grid-template-columns:1.8em minmax(0,1fr) 16px}
-#tocNav .ep-sub .nav-l2[aria-expanded]::after{
-  content:"";align-self:center;justify-self:center;width:7px;height:7px;
-  border:solid var(--study-blue);border-width:0 2px 2px 0;transform:rotate(-45deg)
+/* Essay directory only. Use the same badges, indents and type as the course outline. */
+#tocNav .ep-group[data-chapter="R"] {--chapter-ink:#6336a6;--chapter-fill:#e1d0ff}
+#tocNav .nav-group[data-chapter="S"]:has(> [data-id="essay-sources"]) {--chapter-ink:#334e68;--chapter-fill:#d6e4f2}
+#tocNav .ep-group {
+  display:grid;grid-template-columns:minmax(0,1fr) 34px;
+  align-items:stretch;padding-block:4px;
 }
-#tocNav .ep-sub .nav-l2[aria-expanded=true]::after{transform:translateY(-2px) rotate(45deg)}
-#tocNav .ep-sub .nav-l2[aria-expanded=true]{color:var(--study-blue)}
-#tocNav .ep-children{margin:0 0 .45rem .94rem;padding:0 0 0 .38rem;list-style:none;border-left:2px solid var(--study-rule)}
-#tocNav .ep-children .nav-l3{grid-template-columns:max-content minmax(0,1fr);font-size:.82rem;line-height:1.42;padding-inline:6px;color:var(--text)}
-#tocNav .ep-children .nav-code{color:var(--study-blue)}
-#tocNav .ep-children a[aria-current]{color:var(--study-blue)}
-#tocNav .ep-children .ep-start{display:flex;align-items:center;min-height:36px;font-size:.78rem;color:var(--study-blue);text-decoration:none}
-#tocNav .ep-children .ep-start:is(:hover,:focus-visible){text-decoration:underline}
+#tocNav .ep-group > .nav-l1 {border-radius:7px 0 0 7px}
+#tocNav .ep-toggle {
+  display:grid;place-items:center;min-height:34px;padding:0;margin:0;border:0;
+  border-radius:0 7px 7px 0;background:var(--chapter-tint,var(--surface-2));
+  color:var(--chapter-accent,var(--primary));cursor:pointer;touch-action:manipulation;
+}
+#tocNav .ep-toggle span, #tocNav .ep-sub .nav-l2[aria-expanded]::after {
+  content:"";display:block;width:7px;height:7px;align-self:center;justify-self:center;
+  border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg);
+}
+#tocNav .ep-toggle[aria-expanded=true] span,
+#tocNav .ep-sub .nav-l2[aria-expanded=true]::after {transform:translateY(-2px) rotate(45deg)}
+#tocNav .ep-toggle:is(:hover,:focus-visible) {box-shadow:inset 0 0 0 1px var(--chapter-accent)}
+#tocNav .ep-sub {grid-column:1/-1}
+#tocNav .ep-sub[hidden], #tocNav .ep-children[hidden] {display:none}
+#tocNav .ep-sub a {white-space:normal;overflow-wrap:anywhere}
+#tocNav .ep-sub .nav-l2[aria-expanded] {grid-template-columns:3.05em minmax(0,1fr) 10px}
+#tocNav .ep-sub .nav-l2[aria-expanded]::after {color:var(--chapter-accent)}
+#tocNav .ep-sub .nav-l2[aria-expanded=true] {color:var(--chapter-accent)}
+#tocNav .ep-sub .nav-code + span {
+  display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.45em;min-width:0;
+}
+#tocNav .ep-sub small {font-size:.77rem;line-height:1.25;font-weight:400;color:var(--muted);min-width:0}
+#tocNav .ep-sub .nav-active small {color:inherit}
+#tocNav .ep-children {list-style:none;margin:0;padding:0}
+#tocNav .ep-children a[target="_blank"] {
+  display:flex;align-items:center;justify-content:space-between;
+  padding:5px 8px 5px 14px;font-size:.77rem;line-height:1.4;
+  color:var(--chapter-accent);border-radius:6px;text-decoration:none;
+}
+@media (pointer:coarse) {
+  #tocNav .ep-group {grid-template-columns:minmax(0,1fr) 44px}
+  #tocNav .ep-toggle {position:relative}
+  #tocNav .ep-toggle::before {content:"";position:absolute;inset:-5px 0}
+  #tocNav .ep-sub a {min-height:36px;align-content:center}
+}
 @media(max-width:900px){
-  body:has(#essay-overview) #crumbBar:is([data-chapter]) .crumb-left{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;row-gap:0;flex:1;min-width:0;line-height:1.17}
-  body:has(#essay-overview) #crumbBar[data-chapter] :is(.crumb-label,.crumb-subject,.crumb-sep){display:none}
-  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-badge{grid-row:1/3}
-  body:has(#essay-overview) #crumbBar[data-chapter] :is(.crumb-sec,.crumb-ch){display:block;grid-column:2;max-width:none;font-size:12px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-sec{color:var(--study-blue);font-size:13px}
+  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-left {
+    gap:5px;
+  }
+  body:has(#essay-overview) #crumbBar[data-chapter] :is(.crumb-label,.crumb-subject){display:none}
+  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-ch {
+    display:block;flex:none;max-width:45%;font-size:12px;
+  }
+  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-sep {display:block}
+  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-sec {
+    display:block;flex:1;min-width:0;color:var(--study-blue);font-size:13px;
+  }
+}
+@media(max-width:355px){
+  body:has(#essay-overview) #crumbBar[data-chapter] .crumb-badge {display:none}
+}
+@media(max-width:450px){
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] .crumb-badge {display:none}
+}
+@media(max-width:365px){
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] {gap:2px}
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] #openFind {flex-basis:32px}
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] .crumb-sep {display:none}
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] .crumb-left {gap:3px}
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] .crumb-ch {max-width:calc(100% - 34px)}
+  .ipad-window body:has(#essay-overview) #crumbBar[data-chapter] .crumb-sec {font-size:12px}
 }
 #articleBody .case-lesson .case-term{font-size:.95em;line-height:1.55;margin:0;padding:0 .91em .65em;color:var(--text);text-align:left;overflow-wrap:anywhere}
 #articleBody .case-term strong{font-weight:700;color:var(--study-blue)}
 #articleBody .case-term span{font-weight:550}
 #articleBody .case-path span{background:var(--study-paper);color:var(--study-blue);-webkit-text-fill-color:currentColor}
-#articleBody .ep details.ep-item,#articleBody .ep h3.ep-branch,#articleBody .ep.ep-head,#articleBody .ep[data-section]{scroll-margin-top:var(--anchor-offset)}
-#articleBody .ep-branch .ep-title-zh{text-indent:0}
+#articleBody .ep .ep-item,#articleBody .ep h3.ep-branch,#articleBody .ep.ep-head,#articleBody .ep[data-section]{scroll-margin-top:var(--anchor-offset)}
+/* Keep both titles in one flow. Wrapped lines start at the English title. */
+#articleBody .ep h3.ep-branch,
+#articleBody .ep .ep-item > .ep-heading {
+  display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:baseline;
+  --title-gap:clamp(3em,calc(13vw - 1.5em),7.5em);
+}
+#articleBody .ep :is(.ep-branch,.ep-heading) > :first-child {
+  white-space:nowrap;margin-right:0;font-weight:760;
+}
+#articleBody .ep :is(.ep-branch,.ep-heading) > :first-child::after {
+  content:"–";display:inline-block;width:calc(var(--title-gap) / 3);text-align:center;
+  font-weight:500;
+}
+#articleBody .ep .ep-heading .ep-title-zh {color:inherit}
+#articleBody .ep :is(.ep-heading,.ep-branch) .ep-title-zh {
+  display:inline-block;max-width:100%;vertical-align:baseline;padding-left:.32em;text-indent:0;white-space:normal;margin:0;box-sizing:border-box;
+}
+@media(max-width:600px){
+  #articleBody .ep h3.ep-branch,#articleBody .ep .ep-item > .ep-heading {
+    --title-gap:clamp(1.65em,8vw,2.65em);
+  }
+  #articleBody .ep :is(.ep-branch,.ep-heading) > :first-child::after {
+    transform:scaleX(.64);
+  }
+}
 #articleBody .study-first.tldr-box{display:block}
 
 
@@ -3128,6 +3249,10 @@
 <body>
   <header class="sticky-head">
     <div class="crumb-bar" id="crumbBar" aria-label="当前位置">
+      <button class="toc-button" type="button" id="crumbTocBtn"
+          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
+        <span class="toc-glyph" aria-hidden="true"></span>目录
+      </button>
       <div class="crumb-left">
         <span class="crumb-label" aria-hidden="true">当前位置</span>
         <span class="crumb-subject" id="crumbSubject" hidden></span>
@@ -3136,10 +3261,6 @@
         <span class="crumb-sep" aria-hidden="true"></span>
         <span class="crumb-sec" id="crumbSec">科目概览</span>
       </div>
-      <button class="toc-button" type="button" id="crumbTocBtn"
-          aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
-        <span class="toc-glyph" aria-hidden="true"></span>目录
-      </button>
       <button id="openFind" type="button" aria-label="搜索笔记" title="搜索笔记（Ctrl / ⌘ K）" aria-haspopup="dialog" aria-controls="findNotes">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><g id="lens" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.6 15.6 5.2 5.2"/></g></svg>
       </button>
@@ -3212,6 +3333,9 @@
     </div>
       <nav id="tocNav" aria-label="章节目录"></nav>
   </aside>
+    <div id="tocResize" role="separator" tabindex="0" aria-orientation="vertical"
+         aria-controls="sidebar" aria-label="调整目录宽度" aria-valuemin="260"
+         title="左右拖动调整目录宽度，双击恢复默认"></div>
 
     <main class="main">
       <div class="main-inner">
@@ -3251,7 +3375,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-486988aa389f" });
+    const params = new URLSearchParams({ v: "study-c335315c325d" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);

@@ -158,6 +158,100 @@
     });
   }
 
+  // Resize only the pinned desktop sidebar. A hidden drawer has its own width.
+  const divider = document.getElementById("tocResize");
+  const widthKey = "barstudy_toc_width";
+  const minWidth = 260;
+  const maxWidth = () => Math.min(480, readingLayout.clientWidth - 820);
+  const clampWidth = px => Math.max(minWidth, Math.min(maxWidth(), Math.round(px)));
+  let preferred = Number(get(widthKey)) || 0;
+  let dragging = null, frame = 0;
+
+  function sizeSidebar(px) {
+    if (!wideLayout.matches) return;
+    if (px) readingLayout.style.setProperty("--toc-width", clampWidth(px) + "px");
+    else readingLayout.style.removeProperty("--toc-width");
+    divider.setAttribute("aria-valuemax", maxWidth());
+    divider.setAttribute("aria-valuenow", Math.round(sidebar.getBoundingClientRect().width));
+  }
+
+  // Follow the same reading block when a change of width rewraps the page.
+  function resizeAnchor() {
+    if (!settled || !blocks.length || scrollY < 1) return null;
+    const line = lineY();
+    const el = locate(blocks, line + 1).el;
+    const box = el.getBoundingClientRect();
+    return {el, offset:(line - box.top) / Math.max(1, box.height)};
+  }
+  function resizeReading(px, anchor) {
+    sizeSidebar(px);
+    alignEssayHeadings();
+    if (anchor?.el.isConnected) {
+      const box = anchor.el.getBoundingClientRect();
+      window.scrollBy({top:box.top + anchor.offset * box.height - lineY(), behavior:"instant"});
+      if (pinnedTarget) pinnedScrollY = scrollY;
+    }
+  }
+  function finishResize(event) {
+    if (!dragging || event.pointerId !== dragging.id) return;
+    const drag = dragging;
+    dragging = null;
+    cancelAnimationFrame(frame);
+    frame = 0;
+    readingLayout.classList.remove("resizing-toc");
+    if (divider.hasPointerCapture(drag.id)) divider.releasePointerCapture(drag.id);
+    if (!wideLayout.matches) return;
+    if (event.type === "pointerup" && (drag.moved || event.clientX !== drag.x)) {
+      preferred = clampWidth(drag.width + event.clientX - drag.x);
+      put(widthKey, String(preferred));
+    }
+    resizeReading(preferred, drag.anchor);
+    scheduleSave();
+  }
+  divider.addEventListener("pointerdown", event => {
+    if (!wideLayout.matches || dragging || !event.isPrimary || event.button !== 0) return;
+    event.preventDefault();
+    dragging = {id:event.pointerId, x:event.clientX, width:sidebar.getBoundingClientRect().width, anchor:resizeAnchor()};
+    divider.setPointerCapture(event.pointerId);
+    readingLayout.classList.add("resizing-toc");
+  });
+  divider.addEventListener("pointermove", event => {
+    if (!dragging || event.pointerId !== dragging.id) return;
+    dragging.moved = true;
+    dragging.next = clampWidth(dragging.width + event.clientX - dragging.x);
+    if (!frame) frame = requestAnimationFrame(() => {
+      frame = 0;
+      if (dragging && wideLayout.matches) resizeReading(dragging.next, dragging.anchor);
+    });
+  });
+  for (const type of ["pointerup","pointercancel","lostpointercapture"]) {
+    divider.addEventListener(type, finishResize);
+  }
+  function setWidth(px) {
+    preferred = px ? clampWidth(px) : 0;
+    put(widthKey, String(preferred));
+    resizeReading(preferred, resizeAnchor());
+    scheduleSave();
+  }
+  divider.addEventListener("dblclick", () => setWidth(0));
+  divider.addEventListener("keydown", event => {
+    const width = sidebar.getBoundingClientRect().width;
+    const widths = {ArrowLeft:width-12, ArrowRight:width+12, Home:minWidth, End:maxWidth(), Enter:0};
+    if (event.key in widths) {
+      event.preventDefault();
+      setWidth(widths[event.key]);
+    }
+  });
+  let layoutWidth = innerWidth, lastAnchor = null;
+  window.addEventListener("resize", () => {
+    if (dragging) finishResize({pointerId:dragging.id});
+    const reflow = preferred && layoutWidth !== innerWidth &&
+      (wideLayout.matches || layoutWidth >= 1200);
+    layoutWidth = innerWidth;
+    resizeReading(preferred, reflow ? lastAnchor : null);
+  });
+  sizeSidebar(preferred);
+
   const updateTocButton = () => {
     if (wideLayout.matches) {
       if (tocDrawer.open) tocDrawer.close();
@@ -261,6 +355,17 @@
 
   const tocNav = document.getElementById("tocNav");
   const article = document.getElementById("articleBody");
+  // Halve the visible distance from a chapter band to its rule heading.
+  // The two boxes can have different widths, depending on the reading preset.
+  let band, ruleBox;
+  const alignEssayHeadings = () => {
+    if (!band?.isConnected || !ruleBox?.isConnected) return;
+    const extra = (ruleBox.getBoundingClientRect().left - band.getBoundingClientRect().left) / 2;
+    const offset = Math.max(0, extra) + "px";
+    if (article.style.getPropertyValue("--band-offset") !== offset)
+      article.style.setProperty("--band-offset", offset);
+  };
+  const essaySizes = new ResizeObserver(alignEssayHeadings);
   const crumbBar = document.getElementById("crumbBar");
   const crumbBadge = document.getElementById("crumbBadge");
   const crumbCh = document.getElementById("crumbCh");
@@ -277,6 +382,22 @@
   let activeId = null;
   let pinnedTarget = null;
   let pinnedScrollY = -1;
+  let pinnedWidth = 0;
+  // A tab may be resized after landing on a fragment. The original pixel
+  // offset can then refer to a different rule. Follow the element until the
+  // reader scrolls away, without restoring a hash over a resumed position.
+  function alignPinnedEssay() {
+    const el = pinnedTarget?.el;
+    if (currentCourse?.key !== "essay" || !el?.isConnected ||
+        !el.matches(".ep-item, .ep-branch, .ep-head")) return;
+    if (pinnedWidth === innerWidth && Math.abs(scrollY - pinnedScrollY) > 4) return;
+    pinnedWidth = innerWidth;
+    const gap = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+    if (Math.abs(el.getBoundingClientRect().top - gap) > 1) {
+      el.scrollIntoView({block:"start", behavior:"instant"});
+    }
+    pinnedScrollY = Math.max(0, scrollY);
+  }
   let navigation = 0;
   let saveTimer;
   const lastCourseKey = "barstudy_last_course";
@@ -325,7 +446,7 @@
         ul.append(li);
       };
       for (const rule of children) {
-        const heading = rule.querySelector("summary");
+        const heading = rule.querySelector(".ep-heading");
         const code = heading.querySelector(".ep-label").textContent;
         const title = heading.querySelector(".ep-title-zh").textContent;
         const en = resultNode("small", heading.querySelector("[lang=en]").textContent);
@@ -347,9 +468,6 @@
         a.append(resultNode("span", "↗", "nav-code"));
         appendLink(a);
       }
-      const start = resultNode("a", "前往本节开头", "ep-start");
-      start.href = link.hash;
-      appendLink(start);
       link.after(ul);
     }
     return outline;
@@ -359,9 +477,18 @@
     control.setAttribute("aria-expanded", String(open));
     document.getElementById(control.getAttribute("aria-controls")).hidden = !open;
   };
+  // Follow the active subject and section, including a section heading itself.
+  // A manual selection stays put until the next reading target or explicit jump.
   const revealParents = link => {
-    expand(link?.closest(".ep-group")?.querySelector(".ep-toggle"), true);
-    expand(link?.closest(".ep-children")?.previousElementSibling, true);
+    if (currentCourse?.key !== "essay") return;
+    const subject = link?.closest(".ep-group")?.querySelector(".ep-toggle");
+    const section = link?.matches(".nav-l2[aria-controls]") ? link :
+      link?.closest(".ep-children")?.previousElementSibling;
+    for (const control of tocNav.querySelectorAll('[aria-controls][aria-expanded="true"]')) {
+      if (control !== subject && control !== section) expand(control, false);
+    }
+    expand(subject, true);
+    expand(section, true);
   };
   tocNav.addEventListener("click", e => {
     if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -373,14 +500,19 @@
     if (!control) return;
     e.preventDefault();
     const opening = control.getAttribute("aria-expanded") !== "true";
-    expand(control, opening);
+    const list = document.getElementById(control.getAttribute("aria-controls"));
     if (opening) {
-      const list = document.getElementById(control.getAttribute("aria-controls"));
+      const oldTop = control.getBoundingClientRect().top;
+      revealParents(control);
+      tocNav.scrollTop += control.getBoundingClientRect().top - oldTop;
       const pos = control.getBoundingClientRect().top - tocNav.getBoundingClientRect().top;
       const room = tocNav.clientHeight - 12;
       const bottom = list.getBoundingClientRect().bottom - tocNav.getBoundingClientRect().top;
       // Show the heading and as many choices as fit, without scrolling the article.
       tocNav.scrollTop += Math.min(pos - 8, Math.max(0, bottom - room));
+    } else {
+      expand(control, false);
+      for (const child of list.querySelectorAll('[aria-expanded="true"]')) expand(child, false);
     }
   });
   const centerDirectory = () => {
@@ -432,7 +564,7 @@
       else if (line >= frame.top) yWithin -= line - frame.top;
     }
     const p = {
-      layout: 11, outline: key === "essay" ? 3 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
+      layout: 11, outline: key === "essay" ? 4 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
       hash: location.hash
@@ -448,8 +580,15 @@
   };
   const restorePlace = place => {
     if (!place?.id) return false;
-    if (currentCourse?.key === "essay" && place.outline !== 3) {
-      place = place.outline === 2 ? {...place, open:undefined} : {id:place.id};
+    if (currentCourse?.key === "essay" && place.outline !== 4) {
+      // Version 3 counted each rule as a disclosure. Only restore optional references.
+      if (place.outline === 3) {
+        const oldSlots = article.querySelectorAll(".ep .ep-item, .ep details");
+        const opened = new Set((place.open || []).map(i => oldSlots[i]));
+        place = {...place, open:folds.flatMap((el,i) => opened.has(el) ? [i] : [])};
+      } else {
+        place = place.outline === 2 ? {...place, open:undefined} : {id:place.id};
+      }
     }
     if (Array.isArray(place.open)) {
       const expanded = new Set(place.open);
@@ -563,7 +702,7 @@
       // Do not combine independent cells, list entries or timeline step counters.
       while (walker.nextNode()) {
         const n=walker.currentNode,p=n.parentElement;
-        if (p===root || p.closest("defs,style,script,.ol-code,.ol-freq,.g-no,.ch-letter,.reading-index,.ol-cnum,.diagram-badge,.ch-strip,.ol-ch-meta,.ch-kicker,.ol-legend")) continue;
+        if (p===root || p.closest(".ep-en,.ep-zh,.ep-branch,.ep-heading,defs,style,script,.ol-code,.ol-freq,.g-no,.ch-letter,.reading-index,.ol-cnum,.diagram-badge,.ch-strip,.ol-ch-meta,.ch-kicker,.ol-legend")) continue;
         const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span");
         if(block!==last || !groups.length) {
           last=block;group=[];groups.push(group);
@@ -611,10 +750,7 @@
     const m = cur.meta;
     activeId = m.id;
     const link = navMap.get(activeId);
-    if (link?.closest(".ep-group") && (link.closest(".ep-group") !== previousLink?.closest(".ep-group") ||
-        link.closest(".ep-children") !== previousLink?.closest(".ep-children"))) {
-      revealParents(link);
-    }
+    revealParents(link);
     link?.classList.add("nav-active");
     link?.setAttribute("aria-current", "location");
 
@@ -638,6 +774,7 @@
   };
 
   const updateScrollState = () => {
+    if (pinnedTarget && pinnedWidth !== innerWidth) alignPinnedEssay();
     const scrollTop = Math.max(0, window.scrollY);
     const viewport = document.documentElement;
     const maxScroll = viewport.scrollHeight - viewport.clientHeight;
@@ -651,6 +788,7 @@
     topFab.classList.toggle("hidden", scrollTop < 420);
 
     if (!currentCourse || !targets.length) return;
+    if (preferred && layoutWidth === innerWidth && !dragging) lastAnchor = resizeAnchor();
     if (pinnedTarget && Math.abs(scrollTop - pinnedScrollY) <= 4) {
       applyActiveTarget(pinnedTarget);
       return;
@@ -679,6 +817,9 @@
     pinnedTarget = null;
     pinnedScrollY = -1;
     closeLightbox();
+    essaySizes.disconnect();
+    band = ruleBox = null;
+    article.style.removeProperty("--band-offset");
     article.replaceChildren();
     article.setAttribute("aria-busy", "true");
     tocNav.replaceChildren();
@@ -851,7 +992,7 @@
       const unit = metadata.closest(".ep-item").dataset.unit;
       article.querySelector('.ep-actions[data-unit="' + unit + '"] [data-mode="refs"]').setAttribute("aria-pressed","true");
     }
-    const focus = parent.closest("svg text,td,th,.comparison-part,li,p,summary,figcaption,figure") || parent;
+    const focus = parent.closest("svg text,td,th,.comparison-part,li,p,summary,.ep-heading,figcaption,figure") || parent;
     const svgText=parent.closest("svg text");
     if (svgText) svgText.classList.add("find-svg");
     else if (hits.length && window.CSS?.highlights && window.Highlight) CSS.highlights.set("note-match",new Highlight(...hits));
@@ -1031,24 +1172,15 @@
   }
 
   article.addEventListener("click", event => {
-    const button = event.target.closest(".ep-actions button");
-    if (button) {
-      const unit = button.parentElement.dataset.unit;
-      const rules = article.querySelectorAll('.ep-item[data-unit="' + unit + '"]');
-      if (button.dataset.mode === "refs") {
-        const show = button.getAttribute("aria-pressed") !== "true";
-        for (const rule of rules) rule.querySelector(".ep-meta").open = show;
-        button.setAttribute("aria-pressed", String(show));
-        scheduleSave();
-        return;
-      }
-      for (const rule of rules) {
-        rule.open = button.dataset.mode === "all" ||
-          (button.dataset.mode === "high" && rule.querySelector(".tier").textContent === "High");
-      }
-      scheduleSave();
-      return;
+    const button = event.target.closest('.ep-actions [data-mode="refs"]');
+    if (!button) return;
+    const unit = button.parentElement.dataset.unit;
+    const show = button.getAttribute("aria-pressed") !== "true";
+    for (const rule of article.querySelectorAll('.ep-item[data-unit="' + unit + '"]')) {
+      rule.querySelector(".ep-meta").open = show;
     }
+    button.setAttribute("aria-pressed", String(show));
+    scheduleSave();
   });
 
   const mountCourse = (course) => {
@@ -1071,6 +1203,15 @@
     renderComparisons(content);
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
+    if (course.key === "essay") {
+      band = article.querySelector(".ep-branch");
+      ruleBox = article.querySelector(".ep-item");
+      if (band && ruleBox) {
+        alignEssayHeadings();
+        essaySizes.observe(band);
+        essaySizes.observe(ruleBox);
+      }
+    }
     tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     const outline = course.key === "essay" ? essayOutline(course.meta.items) : course.meta.items;
@@ -1133,6 +1274,7 @@
         for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
         target.scrollIntoView({ block: "start", behavior: "instant" });
         pinnedTarget = targets.find(t => t.meta.id === id) || null;
+        pinnedWidth = innerWidth;
         pinnedScrollY = Math.max(0, scrollY);
       } else {
         window.scrollTo({ top: 0, behavior: "instant" });
@@ -1162,6 +1304,7 @@
     if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
     else next.el.scrollIntoView({ block: "start", behavior: "instant" });
     pinnedTarget = next;
+    pinnedWidth = innerWidth;
     pinnedScrollY = Math.max(0, window.scrollY);
     history.replaceState({reader:true}, "", "#" + next.meta.id);
     updateScrollState();
@@ -1235,7 +1378,10 @@
   window.addEventListener("scroll", () => { updateScrollState(); scheduleSave(); }, { passive: true });
   article.addEventListener("toggle", scheduleSave, true);
   window.addEventListener("resize", () => { updateScrollState(); if (wideLayout.matches) centerDirectory(); });
-  new ResizeObserver(updateScrollState).observe(document.querySelector(".main-inner"));
+  new ResizeObserver(() => {
+    alignPinnedEssay();
+    updateScrollState();
+  }).observe(document.querySelector(".main-inner"));
   window.addEventListener("hashchange", () => navigate());
   document.addEventListener("visibilitychange", () => { if (document.hidden) savePlace(lastReadingLine); });
   window.addEventListener("pagehide", () => { if (!document.hidden || saveTimer) savePlace(lastReadingLine); });
