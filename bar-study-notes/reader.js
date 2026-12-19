@@ -319,7 +319,7 @@
     if (!(event.target instanceof Element) || event.target.closest("input, select")) return;
     const touch = event.touches[0];
     const inDrawer = sidebar.contains(event.target);
-    const startingAtEdge = touch.clientX <= 32 && !event.target.closest(".table-wrap, .comparison-scroll, .diagram-viewport");
+    const startingAtEdge = touch.clientX <= 32 && !event.target.closest(".table-wrap, .comparison-scroll, .diagram-viewport, .diag-table-wrap");
     const opening = !tocDrawer.open;
     if (opening ? !startingAtEdge : !inDrawer) return;
     drawerSwipe = { id: touch.identifier, x: touch.clientX, y: touch.clientY, opening };
@@ -567,6 +567,7 @@
       layout: 11, outline: key === "essay" ? 4 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
+      visuals: Array.from(article.querySelectorAll("details.drills[open],details.drill-entry[open]"), el => el.id),
       hash: location.hash
     };
     put(positionKey(key), JSON.stringify(p));
@@ -598,13 +599,17 @@
       const shown = article.querySelector('.ep-item[data-unit="' + bar.dataset.unit + '"] .ep-meta[open]');
       bar.querySelector('[data-mode="refs"]').setAttribute("aria-pressed",String(!!shown));
     }
+    if (Array.isArray(place.visuals)) {
+      const open = new Set(place.visuals);
+      for (const el of article.querySelectorAll("details.drills,details.drill-entry")) el.open = open.has(el.id);
+    }
     const ordinal = place.n || 0;
     const row = blocks.filter(b => b.id === place.id);
     const old = currentCourse.key !== "essay" && (place.layout === 10 || place.layout === 9);
     let exact;
     if (old) {
       // Reconstruct the prior logical section without moving live DOM nodes.
-      const previous = row.filter(b => !b.el.matches(".case-lesson, [data-rule-detail]") &&
+      const previous = row.filter(b => !b.el.matches(".case-lesson, .drills, [data-rule-detail]") &&
         (place.layout !== 9 || !b.el.matches(".brief-rule")));
       if (place.layout === 10) {
         for (const b of blocks) {
@@ -715,16 +720,59 @@
     };
   })();
 
+  // Attach the same tables and comparisons the quiz renders, without importing
+  // question stems, answer keys, personal history or the quiz's runtime.
+  function addPractice(content, key, meta, groups) {
+    const formats = {matrix:"对照表", timeline:"时间线", tree:"判断图", relation:"关系图"};
+    const headings = new Set(meta.items.map(item => item.id));
+    const renderer = window.MBEVisuals;
+    for (const el of Array.from(content.children)) {
+      if (!headings.has(el.id)) continue;
+      const entries = groups[el.id];
+      if (!entries?.length) continue;
+      let end = el.nextElementSibling;
+      while (end && !headings.has(end.id)) end = end.nextElementSibling;
+      const cluster = document.createElement("details");
+      cluster.className = "drills";
+      cluster.id = key + "-drills-" + el.id.split("-").pop();
+      const head = document.createElement("summary");
+      const total = entries.filter(item => item[1]).length;
+      head.textContent = (total ? "刷题图解与对照" : "刷题对照") + " · " + entries.length + " 题";
+      cluster.append(head);
+      for (const [id, chart, comparison] of entries) {
+        const record = document.createElement("details");
+        record.className = "drill-entry";
+        record.id = key + "-drill-" + id;
+        const summary = document.createElement("summary");
+        const kind = document.createElement("span");
+        kind.className = "drill-kind";
+        kind.textContent = formats[chart?.kind] || "对照";
+        const label = document.createElement("span");
+        const title = chart?.title || comparison?.title || "关联知识点";
+        label.innerHTML = renderer.safe(title.replace(/^(易混对比|关联记忆|高频对比)[：:]\s*/, ""));
+        const source = document.createElement("small");
+        source.textContent = id;
+        summary.append(kind, " ", label, " ", source);
+        record.append(summary);
+        record.insertAdjacentHTML("beforeend", renderer.diagram(chart, true) + renderer.compare(comparison, true, !!chart));
+        cluster.append(record);
+      }
+      content.insertBefore(cluster, end);
+    }
+  }
+
   const requestInFlight = new Map();
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
+      const practice = key === "essay" || !window.MBEVisuals ? null :
+        fetch(`visuals/${key}.json${assetQuery}`).then(r => r.ok ? r.json() : null).catch(() => null);
       const request = fetch(`subjects/${key}.html${assetQuery}`)
         .then((response) => {
           if (!response.ok) throw new Error(`Course load failed (${response.status})`);
           return response.text();
         })
-        .then((html) => {
+        .then(async (html) => {
           const doc = new DOMParser().parseFromString(html, "text/html");
           const toc = doc.getElementById("courseToc");
           const content = doc.getElementById("courseContent");
@@ -732,6 +780,8 @@
           if (!toc || !content || meta?.items?.[0]?.id !== `${key}-overview`) {
             throw new Error("Invalid course content");
           }
+          const groups = await practice;
+          if (groups) addPractice(content, key, meta, groups);
           dateInk(content);
           return { key, toc, content, meta };
         })
@@ -884,7 +934,7 @@
       const unit = isTitle ? top : cell || parent.closest("p,li,tr,summary,caption,.map-cell,.fact-row,.mini-point,figcaption,svg,.ol-link,.ol-sub,.token-list,.block-label,.reading-part,h2,h3,h4,section,div") || top;
       if (group !== unit) {
         group = unit;
-        let kind = parent.closest(".ca-fold") ? "加州对照" : parent.closest(".lowfreq-body") ? "低频" :
+        let kind = parent.closest(".drills") ? "刷题图解与对照" : parent.closest(".ca-fold") ? "加州对照" : parent.closest(".lowfreq-body") ? "低频" :
           parent.closest(".rule-examples,.ol-ex") ? "例题" : parent.closest("figure") ? "图解" : "";
         if(cell && cell.tagName==="TD" && cell.colSpan===1) {
           const label=cell.closest("table").tHead?.rows[0]?.cells[cell.cellIndex]?.textContent.trim();
@@ -1007,7 +1057,7 @@
     const reveal=()=>{
       if (navigation!==expected || !focus.isConnected) return;
       const rect = hits[0]?.getBoundingClientRect() || focus.getBoundingClientRect();
-      const box=focus.closest(".table-wrap,.comparison-scroll,.diagram-viewport");
+      const box=focus.closest(".table-wrap,.comparison-scroll,.diagram-viewport,.diag-table-wrap");
       if (box && box.scrollWidth>box.clientWidth) {
         const bounds=box.getBoundingClientRect();
         box.scrollLeft+=rect.left-bounds.left-(bounds.width-Math.min(bounds.width,rect.width))/2;
@@ -1224,6 +1274,7 @@
     blocks = Array.from(article.children, el => {
       if (!el.dataset.section && navMap.has(el.id)) { id = el.id; n = 0; }
       // Keep existing bookmark ordinals when a summary and its details split.
+      if (el.matches(".drills")) return {id, n: -1, el};
       if (el.hasAttribute("data-rule-detail")) return {id, n: n - .5, el};
       return {id, n: n++, el};
     });

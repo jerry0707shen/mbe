@@ -59,6 +59,27 @@ window.MBEPractice = (() => {
     }
     return out;
   }
+  // Measure distinct gradable questions across the whole subject, not the current queue.
+  // Exam answers are provisional until submission writes the attempt records.
+  function coverage(q, session) {
+    const subject = groupOf(q.code);
+    const codes = subject.c || [q.code];
+    const liveExam = session.mode === 'exam' && !session.done;
+    let total = 0, done = 0;
+    for (const item of Q.values()) {
+      if (!item.ans || !codes.includes(item.code)) continue;
+      total++;
+      if (answered(ST.recs[item.id]) || (liveExam && /^[A-D]$/.test(session.ans?.[item.id]))) done++;
+    }
+    const percent = pctValue(done, total);
+    const name = subject.k === 'NCBE' ? 'NCBE' : subject.n;
+    return `<div class="subject-coverage" role="status" aria-atomic="true" data-subject="${subject.k}">
+      <div class="coverage-row"><strong>${esc(name)}</strong>
+        <span>已做 <b>${done}</b> 题</span><span>剩余 <b>${total - done}</b> 题</span>
+        <span class="coverage-meter" aria-hidden="true"><i style="width:${percent}%"></i></span>
+        <span class="coverage-pct">完成 <b>${percent}%</b></span>
+      </div></div>`;
+  }
   function stats() {
     const result = { all: empty(), groups: new Map(), chapters: new Map() }, t = today();
     for (const q of Q.values()) {
@@ -142,9 +163,9 @@ window.MBEPractice = (() => {
       const ix = String(companionOrder.indexOf(g.k) + 1).padStart(2,'0');
       const count = selection.filter(id => MBESections.nodes.get(id)?.group === g.k).length;
       return `<button type="button" class="study-subject" data-study-group="${g.k}" data-progress-group="${g.k}" aria-pressed="${g.k === focused.k}">
-        <span class="study-subject-top"><span class="study-number">${ix}</span><span>${count ? `已选 ${count} 章` : `${pctValue(p.done,p.total)}%`}</span></span>
+        <span class="study-subject-top"><span class="study-number">${ix}</span><span>${pctValue(p.done,p.total)}%</span></span>
         <span class="study-subject-name">${g.n}</span><span class="study-subject-en">${groupEn[g.k]}</span>
-        ${bar(p, g.n)}<span class="study-subject-foot">已做 ${p.done} / ${p.total}</span>
+        ${bar(p, g.n)}<span class="study-subject-foot">已做 ${p.done} · 剩余 ${p.total-p.done}</span>${count ? `<span class="study-subject-foot">已选 ${count} 章</span>` : ''}
       </button>`;
     }).join('');
     return `<section class="study-subjects" aria-labelledby="practice-subjects">
@@ -229,5 +250,5 @@ window.MBEPractice = (() => {
         <div class="study-detail-body"><p class="small muted study-stat-note">详细统计也计入已作答的 NCBE 模考题。</p>${viewStats()}</div>
       </details>${backupBanner()}</div>`;
   }
-  return { view, ids, launch, showGroup, goTo, answered, attempts, blockScope };
+  return { view, coverage, ids, launch, showGroup, goTo, answered, attempts, blockScope };
 })();

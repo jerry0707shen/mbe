@@ -242,3 +242,43 @@
   .qbar .in { gap: 4px; }
   .qbar .timer svg { display: none; }
 }
+
+/* Keep course coverage visible in practice, review, and the exam. */
+.subject-coverage {
+  padding: 0 max(14px,env(safe-area-inset-right)) 8px max(14px,env(safe-area-inset-left));
+  font: 13px/1.5 var(--sans); color: var(--bar-muted); font-variant-numeric: tabular-nums;
+}
+.coverage-row {
+  margin: 0 auto; width: min(100%, 635px); display: flex; align-items: center;
+  gap: clamp(8px, 2.4vw, 22px); white-space: nowrap;
+}
+.coverage-row b {color:var(--bar-ink);font-weight:650}
+.coverage-row strong,.coverage-row .coverage-pct b {color:var(--accent);font-weight:700}
+.coverage-meter {flex:1;min-width:20px;height:5px;border-radius:6px;background:var(--line);overflow:hidden}
+.coverage-meter i {display:block;background:var(--accent);height:100%;border-radius:inherit}
+.in-quiz .qnav {top:calc(var(--safe-top) + var(--quiz-height,90px) + 4px);max-height:calc(100dvh - var(--safe-top) - var(--quiz-height,90px) - 10px)}
+.in-quiz .study-analysis {scroll-margin-top:calc(var(--quiz-height,90px) - 66px)}
+@media(max-width:460px){
+  .subject-coverage{font-size:12px;padding-bottom:7px}
+  .coverage-row{gap:10px;justify-content:space-between}
+  .coverage-meter{display:none}
+  .qbar .in{flex-wrap:nowrap}
+  .qbar .pos{min-width:0;white-space:nowrap}
+  .qbar .timer{white-space:nowrap}
+  .qbar .qbtn{flex-shrink:0}
+}
+@media(max-width:370px){
+  .subject-coverage{font-size:11.5px;padding-inline:9px}
+  .coverage-row{gap:4px}
+  .qbar .in{padding-inline:4px;gap:2px}
+  .qbar .qbtn.icon{width:35px}
+  .qbar .qbtn{padding-inline:6px}
+  .qbar .timer,.qbar .pos{font-size:11.5px}
+}
+.teaching .diag-pill,.teaching .diag-node {white-space:normal;overflow-wrap:anywhere;min-width:0}
+.teaching .diag-edge{grid-template-columns:minmax(0,1fr) minmax(108px,1.35fr) minmax(0,1fr)}
+.teaching .diag-edge-text {white-space:normal;min-width:0}
+.teaching .diag-table :is(th,td){min-width:8em;overflow-wrap:anywhere}
+.teaching .diag-table td {color:var(--ink);-webkit-text-fill-color:currentColor}
+.teaching .notes-jump {display:inline-flex;align-items:center;gap:.4em;font-size:.9em;color:var(--accent);padding:9px 0;text-underline-offset:3px}
+@media(max-width:600px){.teaching .diag-edge{grid-template-columns:1fr}}

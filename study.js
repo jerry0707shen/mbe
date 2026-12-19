@@ -8,7 +8,10 @@ window.MBESections = {
       const r = await fetch('./sections-data.json?v=20261101', { cache: 'no-cache',signal:controller.signal }).finally(()=>clearTimeout(timer));
       if (!r.ok) throw new Error('目录暂不可用');
       this.data = await r.json();
-      for (const n of this.data.catalog) this.nodes.set(n.id, n);
+      for (const n of this.data.catalog) {
+        n.title = MBEConcepts.heading(n.title, n.group);
+        this.nodes.set(n.id, n);
+      }
       this.stops = new Set(this.data.model.stopwords);
     } catch (e) { this.error = e.message; }
   },

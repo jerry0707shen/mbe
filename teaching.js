@@ -32,9 +32,7 @@ window.MBETeaching = {
     return body?.answer === q.ans && body?.knowledge && typeof body?.zh?.summary === 'string' && body.zh.options;
   },
 
-  tone(t) {
-    return ['accent', 'ok', 'bad', 'flag', 'muted'].includes(t) ? 'tone-' + t : 'tone-accent';
-  },
+  ...window.MBEVisuals,
 
   read(q) {
     const bundled = this.banks.get(q.code)?.[q.id];
@@ -47,78 +45,17 @@ window.MBETeaching = {
     return state?.state === 'ready' && !this.matches(q, state.body) ? null : state;
   },
 
-  safe(s) {
-    const norm = String(s ?? '')
-      .replace(/"([^"]+)"/g, '“$1”')
-      .replace(/(\p{L})'(?=\p{L})/gu, '$1’')
-      .replace(/'([^']+)'/g, '‘$1’')
-      .replace(/\{REF:[^|}]+\|([^}]+)\}/g, '$1');
-    return esc(norm)
-      .replace(/\*\*\*([^*\n]+)\*\*\*/g, '<strong><em>$1</em></strong>')
-      .replace(/\*\*((?:[^*\n]|\*(?!\*)[^*\n]+\*)+?)\*\*/g, '<strong>$1</strong>')
-      .replace(/\*([^\s*](?:[^*\n]*?[^\s*])?)\*/g, '<em>$1</em>');
-  },
-
-  paragraphs(items) {
-    return (items || []).map(p => `<p>${this.safe(p)}</p>`).join('');
-  },
-
-  diagram(d) {
-    if (!d || typeof d !== 'object') return '';
-    const head = `<div class="diagram-head"><span class="diagram-tag">图解</span><span class="diagram-title">${this.safe(d.title || '')}</span>${d.subtitle ? `<span class="diagram-sub">${this.safe(d.subtitle)}</span>` : ''}</div>`;
-    let body = '';
-    if (d.kind === 'relation' && Array.isArray(d.nodes) && Array.isArray(d.edges)) {
-      const nodeMap = new Map(d.nodes.map(n => [n.id, n]));
-      const nodesHtml = `<div class="diag-nodes">${d.nodes.map(n => `<div class="diag-node ${this.tone(n.tone)}"><strong>${this.safe(n.label)}</strong>${n.sub ? `<span>${this.safe(n.sub)}</span>` : ''}</div>`).join('')}</div>`;
-      const edgesHtml = `<ol class="diag-edges">${d.edges.map(e => {
-        const from = nodeMap.get(e.from), to = nodeMap.get(e.to);
-        if (!from || !to) return '';
-        const dashed = e.style === 'dashed' ? ' is-dashed' : '';
-        return `<li class="diag-edge ${this.tone(e.tone)}${dashed}">
-          <span class="diag-pill ${this.tone(from.tone)}">${this.safe(from.label)}</span>
-          <span class="diag-link" aria-hidden="true"><span class="diag-line"></span><span class="diag-edge-text">${this.safe(e.label)}</span><span class="diag-line"></span><svg class="diag-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M2 2l6 4-6 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="sr">指向（${this.safe(e.label)}）</span>
-          <span class="diag-pill ${this.tone(to.tone)}">${this.safe(to.label)}</span>
-        </li>`;
-      }).join('')}</ol>`;
-      body = nodesHtml + edgesHtml;
-    } else if (d.kind === 'timeline' && Array.isArray(d.events)) {
-      body = `<ol class="diag-timeline">${d.events.map(ev => `<li class="diag-event ${this.tone(ev.tone)}">
-        <span class="diag-dot" aria-hidden="true"></span>
-        <div class="diag-ev-head"><span class="diag-time">${this.safe(ev.time)}</span><strong class="diag-ev-label">${this.safe(ev.label)}</strong></div>
-        ${ev.detail ? `<p class="diag-ev-detail">${this.safe(ev.detail)}</p>` : ''}
-      </li>`).join('')}</ol>`;
-    } else if (d.kind === 'matrix' && Array.isArray(d.headers) && Array.isArray(d.rows)) {
-      body = `<div class="diag-table-wrap"><table class="diag-table"><thead><tr>${d.headers.map(h => `<th scope="col">${this.safe(h)}</th>`).join('')}</tr></thead><tbody>${d.rows.map(r => `<tr class="${r.tone ? this.tone(r.tone) : ''}">${(r.cells || []).map(c => `<td>${this.safe(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    } else if (d.kind === 'tree' && Array.isArray(d.items)) {
-      body = `<ul class="diag-tree">${d.items.map(it => {
-        const depth = Math.max(0, Math.min(3, Number(it.depth) || 0));
-        return `<li class="diag-tree-item ${this.tone(it.tone)}" style="--depth:${depth}">
-          <div class="diag-tree-row"><strong>${this.safe(it.label)}</strong>${it.status ? `<span class="diag-badge ${this.tone(it.tone)}">${this.safe(it.status)}</span>` : ''}</div>
-          ${it.detail ? `<p class="diag-tree-detail">${this.safe(it.detail)}</p>` : ''}
-        </li>`;
-      }).join('')}</ul>`;
-    }
-    if (!body) return '';
-    const note = d.note ? `<figcaption class="diagram-note">${this.safe(d.note)}</figcaption>` : '';
-    return `<figure class="diagram-card" aria-label="图解：${esc(d.title || '')}">${head}${body}${note}</figure>`;
-  },
-
-  compare(c) {
-    if (!c || typeof c !== 'object' || !Array.isArray(c.points) || !c.points.length) return '';
-    return `<aside class="compare-box" aria-label="关联对比">
-      <div class="compare-kicker">关联对比 · 强化记忆</div>
-      ${c.title ? `<div class="compare-title">${this.safe(c.title)}</div>` : ''}
-      <ul>${c.points.map(p => `<li>${this.safe(p)}</li>`).join('')}</ul>
-    </aside>`;
-  },
-
   content(q, state) {
     if (state?.body) {
-      const b = state.body, k = b.knowledge, chapter = MBESections.nodes.get(k.chapter_id), sub = MBESections.nodes.get(k.subsection_id), zh = b.zh;
+      const bundled = state.source === 'bundled';
+      const b = MBEConcepts.explain(state.body, bundled ? q.id : '');
+      const k = b.knowledge, chapter = MBESections.nodes.get(k.chapter_id), sub = MBESections.nodes.get(k.subsection_id), zh = b.zh;
       const diagHtml = this.diagram(zh.diagram);
       const cmpHtml = this.compare(zh.compare);
-      return `<aside class="knowledge-box" aria-label="本题知识点"><div class="teaching-kicker">本题知识点</div><dl><div><dt>章节</dt><dd>${esc(chapter?.title || '待核对')}</dd></div><div><dt>子章节</dt><dd>${esc(sub?.title || '本章综合')}</dd></div><div><dt>子知识点</dt><dd>${(k.concepts || []).map(x => `<span class="concept-tag">${esc(x)}</span>`).join('')}</dd></div></dl></aside>
+      const course = MBEConcepts.sourceNames[k.chapter_id?.split('.')[0]];
+      const jump = bundled && course && (diagHtml || cmpHtml)
+        ? `<a class="notes-jump" target="_blank" rel="noopener" href="./bar-study-notes/#${course}-drill-${encodeURIComponent(q.id)}">在总笔记中查看本题${diagHtml ? (cmpHtml ? '图解和对照' : '图解') : '对照'} ↗</a>` : '';
+      return `<aside class="knowledge-box" aria-label="本题知识点"><div class="teaching-kicker">本题知识点</div><dl><div><dt>章节</dt><dd>${esc(chapter?.title || '待核对')}</dd></div><div><dt>子章节</dt><dd>${esc(sub?.title || '本章综合')}</dd></div><div><dt>子知识点</dt><dd>${(k.concepts || []).map(x => `<span class="concept-tag">${this.safe(x)}</span>`).join('')}</dd></div></dl>${jump}</aside>
         <section class="chinese-analysis" lang="zh-CN" aria-label="中文解析">
           <h3>中文解析</h3>
           <h4>一句话概述</h4><p class="teaching-summary">${this.safe(zh.summary)}</p>
@@ -144,7 +81,7 @@ window.MBETeaching = {
       error: '中文解析暂未载入，可以重试。'
     };
     const key = this.status(state);
-    return `<div class="teaching-status" role="status"><p>${messages[key] || messages.error}</p>${key === 'review' && /[一-龥]/.test(state?.reason || '') ? `<p>${this.safe(state.reason)}</p>` : ''}${!['signedout', 'loading', 'reserved', 'review', 'free_credit_limit'].includes(key) ? `<button class="btn" type="button" data-teaching-retry="${esc(q.id)}">重新载入解析</button>` : ''}</div>`;
+    return `<div class="teaching-status" role="status"><p>${messages[key] || messages.error}</p>${key === 'review' && /[一-龥]/.test(state?.reason || '') ? `<p>${this.safe(MBEConcepts.clean(state.reason))}</p>` : ''}${!['signedout', 'loading', 'reserved', 'review', 'free_credit_limit'].includes(key) ? `<button class="btn" type="button" data-teaching-retry="${esc(q.id)}">重新载入解析</button>` : ''}</div>`;
   },
 
   status(state) {

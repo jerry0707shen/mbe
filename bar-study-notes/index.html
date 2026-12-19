@@ -3245,6 +3245,7 @@
 
 #articleBody .ep .source-ref{color:var(--text);font-weight:500;overflow-wrap:anywhere;cursor:text}
 </style>
+<link rel="stylesheet" href="../visuals.css?v=20261219-1">
 </head>
 <body>
   <header class="sticky-head">
@@ -3371,11 +3372,12 @@
   </div>
 
 <div id="refreshNotice" role="status"></div>
+<script src="../visuals.js?v=20261219-1"></script>
 <script>
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-c335315c325d" });
+    const params = new URLSearchParams({ v: "study-202612190101" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
