@@ -3377,7 +3377,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-20261220-3" });
+    const params = new URLSearchParams({ v: "study-20261220-4" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);

@@ -784,6 +784,7 @@
           line.className = "drill-heading";
           const topic = document.createElement("strong");
           topic.className = "drill-title";
+          if (heading) topic.lang = "en";
           topic.textContent = heading || el.textContent.trim();
           line.append(topic, source);
           point.append(line, text);
