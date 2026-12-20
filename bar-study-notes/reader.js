@@ -567,9 +567,18 @@
       layout: 11, outline: key === "essay" ? 4 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
-      visuals: Array.from(article.querySelectorAll("details.drills[open],details.drill-entry[open]"), el => el.id),
+      visuals: Array.from(article.querySelectorAll("details.drill-entry[open]"), el => el.id),
       hash: location.hash
     };
+    // Individual entries can reflow quite differently across devices.
+    // Keep the exact question (or the group header) at the reading line.
+    if (block.el.matches(".drills")) {
+      const candidates = block.el.open ? [...block.el.children] : [block.el.firstElementChild];
+      const node = locate(candidates.map(el => ({el})), line + 1).el;
+      const frame = node.getBoundingClientRect();
+      p.drill = node.id || block.el.id;
+      p.offset = (line - frame.top) / Math.max(1, frame.height);
+    }
     put(positionKey(key), JSON.stringify(p));
     put(bookmarkKey(key), activeId || p.id);
     put(lastCourseKey, key);
@@ -601,7 +610,9 @@
     }
     if (Array.isArray(place.visuals)) {
       const open = new Set(place.visuals);
-      for (const el of article.querySelectorAll("details.drills,details.drill-entry")) el.open = open.has(el.id);
+      // Old saves list only groups the reader opened under the previous
+      // collapsed default. Restore nested diagrams without closing the lists.
+      for (const el of article.querySelectorAll("details.drill-entry")) el.open = open.has(el.id);
     }
     const ordinal = place.n || 0;
     const row = blocks.filter(b => b.id === place.id);
@@ -623,7 +634,17 @@
     }
     const block = exact || blocks.find(b => b.id === place.id);
     if (!block) return false;
-    const box = block.el.getBoundingClientRect();
+    let anchor = block.el;
+    if (anchor.matches(".drills")) {
+      const item = place.drill && document.getElementById(place.drill);
+      if (item && item.parentElement === anchor && item.matches(".drill-entry")) {
+        anchor.open = true;
+        anchor = item;
+      } else if (place.drill || !place.visuals?.includes(anchor.id)) {
+        anchor = anchor.firstElementChild;
+      }
+    }
+    const box = anchor.getBoundingClientRect();
     const dy = exact && Number.isFinite(place.offset) ? place.offset * box.height : 0;
     const top = place.top ? 0 : place.end ? document.documentElement.scrollHeight :
       scrollY + box.top + dy - lineY();
@@ -708,7 +729,7 @@
       while (walker.nextNode()) {
         const n=walker.currentNode,p=n.parentElement;
         if (p===root || p.closest(".ep-en,.ep-zh,.ep-branch,.ep-heading,defs,style,script,.ol-code,.ol-freq,.g-no,.ch-letter,.reading-index,.ol-cnum,.diagram-badge,.ch-strip,.ol-ch-meta,.ch-kicker,.ol-legend")) continue;
-        const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span,.drill-takeaway,.drill-caption");
+        const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span,.drill-title,.drill-text,.drill-takeaway,.drill-caption");
         if(block!==last || !groups.length) {
           last=block;group=[];groups.push(group);
         }
@@ -743,9 +764,9 @@
       const suffix = charts ? "图解" : compares ? "对照" : "";
       head.textContent = prefix + (points && suffix ? "与" : "") + suffix + " · " + entries.length + " 题";
       cluster.append(head);
-      // Reading a list of takeaways requires only the section disclosure.
-      // Keep each existing diagram's anchor and open state independent.
-      for (const [id, chart, comparison, takeaway] of entries) {
+      cluster.open = points;
+      // Expose the headings and takeaways. Each visual opens independently.
+      for (const [id, chart, comparison, takeaway, heading] of entries) {
         const hasVisual = !!(chart || comparison);
         const record = document.createElement(hasVisual ? "details" : "div");
         record.className = "drill-entry";
@@ -759,7 +780,13 @@
           const text = document.createElement("span");
           text.className = "drill-text";
           text.innerHTML = renderer.safe(takeaway);
-          point.append(source, " ", text);
+          const line = document.createElement("span");
+          line.className = "drill-heading";
+          const topic = document.createElement("strong");
+          topic.className = "drill-title";
+          topic.textContent = heading || el.textContent.trim();
+          line.append(topic, source);
+          point.append(line, text);
           summary.append(point);
         }
         if (hasVisual) {
@@ -968,7 +995,7 @@
         row = {key:course.key,id:drill?.id || section.id,path,kind,heading:isTitle,overview:section.kind==="intro",title:normalize(section.title),svg:!!parent.closest("svg"),code:isTitle ? normalize(section.code || "") : "",start:index,end:index,raw:""};
         rows.push(row);
       }
-      row.raw += (row.raw && (parent.closest("svg") || parent.tagName==="DD" || isTitle || (takeaway && row.end===row.start)) ? " " : "") + node.data;
+      row.raw += (row.raw && (parent.closest("svg") || parent.tagName==="DD" || isTitle || (takeaway && (row.end===row.start || parent.tagName==="SMALL" || nodes[row.end]?.parentElement.tagName==="SMALL"))) ? " " : "") + node.data;
       row.end = index;
     });
     const unique = rows.filter(r => {

@@ -105,9 +105,17 @@
 #articleBody .drill-entry>summary:is(:hover,:focus-visible){background:var(--surface-2)}
 #articleBody .drill-takeaway {display:block;color:var(--text);font-size:1.05em}
 #articleBody .drill-takeaway strong {font-weight:700;color:var(--text-strong)}
+#articleBody .drill-heading {
+  display:flex;align-items:baseline;justify-content:space-between;gap:.75em;
+  margin-bottom:.32em;line-height:1.5;
+}
+#articleBody .drill-heading .drill-title {
+  min-width:0;font-size:1.055em;font-weight:750;text-wrap:balance;overflow-wrap:anywhere;
+}
+#articleBody .drill-text {display:block}
 #articleBody .drill-entry small {
-  display:inline-block;vertical-align:.08em;font:600 .79em/1.6 var(--sans);
-  margin-right:.55em;white-space:nowrap;font-variant-numeric:tabular-nums;
+  flex:none;display:inline-block;font:600 .79em/1.6 var(--sans);
+  white-space:nowrap;font-variant-numeric:tabular-nums;
   color:var(--accent);letter-spacing:.02em;
 }
 #articleBody .drill-caption {
