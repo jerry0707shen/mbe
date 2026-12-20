@@ -356,7 +356,7 @@ input,select,textarea{font-size:16px!important;max-width:100%}
 @media(max-width:600px){.knowledge-box{padding:14px}.knowledge-box dl>div{grid-template-columns:56px 1fr;gap:8px}.knowledge-box dd{font-size:13px}.analysis-choice{padding:12px}.teaching{padding-top:20px}.teaching .etext{gap:12px}.diagram-card{padding:12px 13px}.diag-edge{grid-template-columns:1fr;gap:5px}.diag-pill{justify-self:start}.diag-link{padding-left:6px}.diag-tree-item{margin-left:calc(var(--depth,0) * 12px)}.compare-box{padding:13px 14px}}
 </style>
 <link rel="stylesheet" href="./visuals.css?v=20261220-1">
-<link rel="stylesheet" href="./practice.css?v=20261219-1">
+<link rel="stylesheet" href="./practice.css?v=20261220-2">
 </head>
 <body>
 <div id="app"></div>
@@ -368,7 +368,7 @@ input,select,textarea{font-size:16px!important;max-width:100%}
 <script src="./visuals.js?v=20261219-1"></script>
 <script src="./teaching.js?v=20261220-1"></script>
 <script src="./builtin.js?v=20261113-1"></script>
-<script src="./practice.js?v=20261219-1"></script>
+<script src="./practice.js?v=20261220-2"></script>
 <script>
 'use strict';
 // ===== MBE QBank PDF parser (shared by browser app and node tests) =====
@@ -641,7 +641,7 @@ const IDB = {
 // ================= state =================
 const ST = {
   recs: {}, sessions: {},
-  cfg: { u: 0, exit: 2, askConf: true, theme: 'auto', readingSize: 20, lastBackup: 0, ncbeOpen: false, pace: 1.8, count: 33, mode: 'exam', pool: 'unseen', groups: ['CON'], section: '', sections: null, shuffle: true, blockN: 0, backupSnooze: 0 },
+  cfg: { u: 0, exit: 2, askConf: true, theme: 'auto', readingSize: 20, lastBackup: 0, ncbeOpen: false, pace: 1.8, count: 33, mode: 'exam', pool: 'unseen', groups: [], section: '', sections: null, shuffle: true, blockN: 0, backupSnooze: 0 },
 };
 const CH = new Map(); // chunk -> Set(qid)
 const chunkOf = (qid) => { const i = qid.lastIndexOf('-'); return qid.slice(0, i) + '_' + Math.floor((parseInt(qid.slice(i + 1), 10) - 1) / 50); };
@@ -1042,7 +1042,7 @@ async function exportWrongXlsx() {
 }
 
 // ================= stats =================
-function viewStats() {
+function viewStats(subjectStats) {
   let uq = 0, att = 0, first = 0, firstOk = 0, secs = 0; const cal = [[0, 0], [0, 0], [0, 0]]; const rs = {}; const days = new Map();
   const per = {};
   for (const [qid, r] of Object.entries(ST.recs)) {
@@ -1053,12 +1053,12 @@ function viewStats() {
     if (r.r && wbState(r).wrongN) rs[r.r[0]] = (rs[r.r[0]] || 0) + 1;
   }
   const t = today(); const dl = []; let mx = 1; for (let i = 13; i >= 0; i--) { const v = days.get(t - i) || 0; dl.push(v); mx = Math.max(mx, v); }
-  const rows = GROUPS.concat([{ k: 'NCBE', n: 'NCBE 官方题', c: ['NCBE'] }]).filter((g) => g.c.some((x) => BANK[x])).map((g) => { const p = per[g.k] || { d: 0, ok: 0, last: 0, sec: 0, n: 0 }; const n = g.c.reduce((s, x) => s + (BANK[x]?.nAns || 0), 0); return `<tr><td>${g.n}</td><td>${p.d} / ${n}</td><td>${pct(p.ok, p.d)}</td><td>${pct(p.last, p.d)}</td><td>${p.n ? fmtSec(p.sec / p.n) : '—'}</td></tr>`; }).join('');
+  const rows = GROUPS.concat([{ k: 'NCBE', n: 'NCBE 官方题', c: ['NCBE'] }]).filter((g) => g.c.some((x) => BANK[x])).map((g) => { const p = per[g.k] || { d: 0, ok: 0, last: 0, sec: 0, n: 0 }; const n = g.c.reduce((s, x) => s + (BANK[x]?.nAns || 0), 0); return `<tr><td>${g.n}</td><td>${p.d} / ${n}</td><td>${MBEPractice.accuracy(subjectStats.get(g.k))}</td><td>${pct(p.ok, p.d)}</td><td>${pct(p.last, p.d)}</td><td>${p.n ? fmtSec(p.sec / p.n) : '—'}</td></tr>`; }).join('');
   const rsum = Object.values(rs).reduce((a, b) => a + b, 0);
   const rrows = REASONS.map(([c, n]) => `<div class="prog"><div class="row between small"><span>${n}</span><span class="muted">${rs[c] || 0}</span></div><div class="bar"><i style="width:${rsum ? ((rs[c] || 0) / rsum) * 100 : 0}%"></i></div></div>`).join('');
   return `<div class="stack" style="gap:16px">
     <div class="card"><div class="kpis"><div class="kpi"><span class="small muted">做过的题</span><b>${uq}</b></div><div class="kpi"><span class="small muted">作答次数</span><b>${att}</b></div><div class="kpi"><span class="small muted">首做正确率</span><b>${pct(firstOk, first)}</b></div><div class="kpi"><span class="small muted">平均每题用时</span><b>${att ? fmtSec(secs / att) : '—'}</b></div></div></div>
-    <div class="cols"><section class="colmain"><div class="card stack"><h2>分科</h2><div class="scrollx"><table class="t"><thead><tr><th>科目</th><th>做过</th><th>首做正确率</th><th>最近一次正确率</th><th>平均用时</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+    <div class="cols"><section class="colmain"><div class="card stack"><h2>分科</h2><div class="scrollx"><table class="t"><thead><tr><th>科目</th><th>做过</th><th>累计正确率</th><th>首做正确率</th><th>最近一次正确率</th><th>平均用时</th></tr></thead><tbody>${rows}</tbody></table></div></div>
       <div class="card stack"><h2>近 14 天作答量</h2><div class="days" aria-label="近 14 天每天作答题数">${dl.map((v) => `<i style="height:${(v / mx) * 100}%" title="${v}"></i>`).join('')}</div><div class="row between small muted"><span>${fmtDay(t - 13)}</span><span>今天</span></div></div></section>
     <aside class="colside"><div class="card stack"><h2>把握校准</h2><table class="t"><thead><tr><th>把握</th><th>次数</th><th>正确率</th></tr></thead><tbody>${CONF.map((n, i) => `<tr><td>${n}</td><td>${cal[i][0]}</td><td>${pct(cal[i][1], cal[i][0])}</td></tr>`).join('')}</tbody></table><p class="small muted" style="margin:0">“确定”的正确率明显低于 90%，说明有规则记错了却不自知，这类题最值得回看。</p></div>
       <div class="card stack" style="gap:12px"><h2>错因分布</h2>${rsum ? rrows : '<div class="small muted">在解析页给错题标上错因后，这里会显示分布。</div>'}</div></aside></div></div>`;
@@ -1099,8 +1099,8 @@ function bindView() {
     if (d.studyScroll) MBEPractice.goTo(d.studyScroll);
     else if (d.studyGroup) MBEPractice.showGroup(d.studyGroup);
     else if (d.launch) MBEPractice.launch(d.launch, d.studyChapter, d.practicePool);
-    else if (b.hasAttribute('data-section-reset')) { window.MBESections.setSelection([]); render(); $('#practice-chapters')?.focus({preventScroll:true}); }
-    else if (d.grp) { const scope = MBEPractice.blockScope(); const g = groupsAll().filter(g => g.c.some(c => scope.codes.includes(c))).map(g => g.k); const i = g.indexOf(d.grp); if (i >= 0 && g.length === 1) { toast('请至少选择一科'); return; } if (i >= 0) g.splice(i, 1); else g.push(d.grp); ST.cfg.groups = g; touchCfg(); render(); }
+    else if (b.hasAttribute('data-section-reset')) { MBEPractice.setChapters([]); render(); $('#practice-chapters')?.focus({preventScroll:true}); }
+    else if (d.grp) { MBEPractice.toggleTimedGroup(d.grp); render(); }
     else if (d.pool) { ST.cfg.pool = d.pool; touchCfg(); render(); }
     else if (d.mode) { ST.cfg.mode = d.mode; touchCfg(); render(); }
     else if (b.id === 'start') startBlock();
@@ -1129,7 +1129,7 @@ function bindView() {
   };
   app.onchange = (e) => {
     const t = e.target;
-    if (t.dataset.sectionCheck) { const id=t.dataset.sectionCheck,ids=window.MBESections.selection();const y=t.getBoundingClientRect().top;window.MBESections.setSelection(t.checked?ids.concat(id):ids.filter(x=>x!==id));render();const next=[...app.querySelectorAll('[data-section-check]')].find(el=>el.dataset.sectionCheck===id);if(next){window.scrollBy(0,next.getBoundingClientRect().top-y);next.focus({preventScroll:true});} }
+    if (t.dataset.sectionCheck) { const id=t.dataset.sectionCheck,ids=MBEPractice.selected();const y=t.getBoundingClientRect().top;MBEPractice.setChapters(t.checked?ids.concat(id):ids.filter(x=>x!==id));render();const next=[...app.querySelectorAll('[data-section-check]')].find(el=>el.dataset.sectionCheck===id);if(next){window.scrollBy(0,next.getBoundingClientRect().top-y);next.focus({preventScroll:true});} }
     else if (t.id === 'qcount') { ST.cfg.count = Math.max(1, Math.min(200, parseInt(t.value, 10) || 33)); touchCfg(); render(); }
     else if (t.id === 'qpace') { ST.cfg.pace = Math.max(0.5, Math.min(10, parseFloat(t.value) || 1.8)); touchCfg(); render(); }
     else if (t.id === 'shuf') { ST.cfg.shuffle = t.checked; touchCfg(); }

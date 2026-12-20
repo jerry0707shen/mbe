@@ -15,10 +15,15 @@ window.MBEPractice = (() => {
   const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const companionOrder = ['CIV', 'CL', 'CON', 'CRIM', 'EVI', 'RP', 'TOR'];
   const groupEn = { CON: 'Contracts', TOR: 'Torts', CRIM: 'Criminal Law & Procedure', EVI: 'Evidence', CIV: 'Civil Procedure', CL: 'Constitutional Law', RP: 'Real Property' };
-  const empty = () => ({ total: 0, done: 0, firstOk: 0, lastOk: 0, today: 0 });
+  const empty = () => ({ total: 0, done: 0, firstOk: 0, lastOk: 0, today: 0, submissions: 0, correct: 0 });
+  const accuracy = p => p?.submissions ? pctValue(p.correct, p.submissions) + '%' : '—';
   const sum = (m, key) => { if (!m.has(key)) m.set(key, empty()); return m.get(key); };
   const time = a => Number(a[1]) || 0;
+  // Fresh visits start without a selection, even when an older synced config
+  // still contains Contracts. Keep explicit choices through local re-renders.
   let group = '';
+  let timedKeys = null;
+  let chapterIds = [];
 
   function chapter(id) {
     const a = MBESections.assignment(id), n = MBESections.nodes.get(a.id);
@@ -27,12 +32,20 @@ window.MBEPractice = (() => {
   function chapterKey(id, code) { return id === 'unassigned' ? id + ':' + groupOf(code).k : id; }
   function groups() { return GROUPS.filter(g => g.c.some(c => BANK[c])); }
   function focusGroup() {
-    const available = groups();
-    return available.find(g => g.k === group) || available.find(g => ST.cfg.groups.includes(g.k)) || available[0];
+    return groups().find(g => g.k === group);
   }
   function selected() {
     if (!MBESections.data) return [];
-    return MBESections.selection().filter(id => id === 'unassigned' || groups().some(g => g.k === MBESections.nodes.get(id)?.group));
+    return chapterIds.filter(id => groups().some(g => g.k === MBESections.nodes.get(id)?.group));
+  }
+  function setChapters(ids) {
+    chapterIds = MBESections.selection(ids);
+  }
+  function toggleTimedGroup(key) {
+    // Until the first timed choice, follow the subject the reader actually clicked.
+    if (timedKeys === null) timedKeys = new Set(group ? [group] : []);
+    if (timedKeys.has(key)) timedKeys.delete(key);
+    else timedKeys.add(key);
   }
   function selectedScope(sections = selected()) {
     const legacy = sections.includes('unassigned');
@@ -44,9 +57,8 @@ window.MBEPractice = (() => {
     const sections = selected();
     if (sections.length) return selectedScope(sections);
     const loaded = groupsAll().filter(g => g.c.some(c => BANK[c]));
-    const chosen = loaded.filter(g => ST.cfg.groups.includes(g.k));
-    const fallback = focusGroup() || loaded[0];
-    return { codes: (chosen.length ? chosen : fallback ? [fallback] : []).flatMap(g => g.c), sections: [] };
+    const chosen = loaded.filter(g => timedKeys === null ? g.k === group : timedKeys.has(g.k));
+    return { codes: chosen.flatMap(g => g.c), sections: [] };
   }
   function ids(scope, pool) {
     const codes = new Set(scope.codes), sections = new Set(scope.sections);
@@ -83,14 +95,19 @@ window.MBEPractice = (() => {
   function stats() {
     const result = { all: empty(), groups: new Map(), chapters: new Map() }, t = today();
     for (const q of Q.values()) {
-      if (!q.ans || q.code === 'NCBE') continue;
+      if (!q.ans) continue;
+      const subject = sum(result.groups, groupOf(q.code).k);
       let first, last;
       for (const a of attempts(ST.recs[q.id])) {
+        // Accuracy counts every graded answer. Progress still counts unique questions.
+        subject.submissions++;
+        if (a[3]) subject.correct++;
         if (!first || time(a) < time(first)) first = a;
         if (!last || time(a) >= time(last)) last = a;
       }
-      const g = groupOf(q.code).k, ch = chapterKey(chapter(q.id), q.code);
-      for (const roll of [result.all, sum(result.groups, g), sum(result.chapters, ch)]) {
+      if (q.code === 'NCBE') continue;
+      const ch = chapterKey(chapter(q.id), q.code);
+      for (const roll of [result.all, subject, sum(result.chapters, ch)]) {
         roll.total++;
         if (!first) continue;
         roll.done++;
@@ -162,14 +179,15 @@ window.MBEPractice = (() => {
       const p = model.groups.get(g.k) || empty();
       const ix = String(companionOrder.indexOf(g.k) + 1).padStart(2,'0');
       const count = selection.filter(id => MBESections.nodes.get(id)?.group === g.k).length;
-      return `<button type="button" class="study-subject" data-study-group="${g.k}" data-progress-group="${g.k}" aria-pressed="${g.k === focused.k}">
-        <span class="study-subject-top"><span class="study-number">${ix}</span><span>${pctValue(p.done,p.total)}%</span></span>
+      return `<button type="button" class="study-subject" data-study-group="${g.k}" data-progress-group="${g.k}" aria-pressed="${g.k === focused?.k}">
+        <span class="study-subject-top"><span class="study-number">${ix}</span><span>完成 ${pctValue(p.done,p.total)}%</span></span>
         <span class="study-subject-name">${g.n}</span><span class="study-subject-en">${groupEn[g.k]}</span>
-        ${bar(p, g.n)}<span class="study-subject-foot">已做 ${p.done} · 剩余 ${p.total-p.done}</span>${count ? `<span class="study-subject-foot">已选 ${count} 章</span>` : ''}
+        <span class="study-subject-rate" title="${p.submissions ? `累计答对 ${num(p.correct)} 次，共作答 ${num(p.submissions)} 次` : '暂无作答记录'}"><span>累计正确率</span><strong>${accuracy(p)}</strong></span>
+        ${bar(p, g.n)}<span class="study-subject-foot"><span>已做 ${p.done}</span><span>剩余 ${p.total-p.done}</span></span>${count ? `<span class="study-subject-foot">已选 ${count} 章</span>` : ''}
       </button>`;
     }).join('');
     return `<section class="study-subjects" aria-labelledby="practice-subjects">
-      <div class="study-section-head"><h2 id="practice-subjects" tabindex="-1">各科进度</h2><p>点选科目，查看章节与练习进度。</p></div>
+      <div class="study-section-head"><h2 id="practice-subjects" tabindex="-1">各科进度</h2><p>点选科目查看章节。累计正确率计入重做，跳过的题不计。</p></div>
       <div class="study-subject-grid">${cards}</div>
     </section>`;
   }
@@ -209,7 +227,7 @@ window.MBEPractice = (() => {
       <div class="study-chapter-grid" role="group" aria-label="${focused.n}整章多选">${rows}${unmapped?.total ? chapterCard('unassigned','待分节',unmapped,selection,true) : ''}</div>` : ''}
       </section>`;
   }
-  function alternatives(p) {
+  function alternatives(p, mockStats) {
     const wb = wbItems({all:true}).length;
     const scope = blockScope(), c = ST.cfg, chapters = scope.sections.length;
     const avail = poolIds(scope.codes,c.pool,scope.sections).length;
@@ -226,7 +244,7 @@ window.MBEPractice = (() => {
       <details class="study-detail" data-home-detail="practice" ${HOME_DETAILS.practice ? 'open' : ''}><summary><span><b>定量练习与考试</b><small>自选题数、题池和时限</small></span></summary>
         <div class="stack study-detail-body">
           ${chapters ? `<p class="small muted">范围：上方勾选的 ${chapters} 章</p>` : `<div class="field"><div class="label">选择科目</div><div class="chips">${timedGroups}</div></div>`}
-          <div class="field"><div class="label">题池</div><div class="seg">${pools}</div><div class="small muted">可用 ${num(avail)} 题</div></div>
+          <div class="field"><div class="label">题池</div><div class="seg">${pools}</div><div class="small muted">${scope.codes.length ? `可用 ${num(avail)} 题` : '请先选择科目。'}</div></div>
           <div class="field"><div class="label">模式</div><div class="modes">
             <button type="button" class="mode" data-mode="practice" aria-pressed="${c.mode === 'practice'}"><b>练习</b><span>每题提交后看解析</span></button>
             <button type="button" class="mode" data-mode="exam" aria-pressed="${c.mode === 'exam'}"><b>考试</b><span>倒计时，交卷后看成绩</span></button></div></div>
@@ -236,19 +254,20 @@ window.MBEPractice = (() => {
           <label class="check"><input type="checkbox" id="askc" ${c.askConf ? 'checked' : ''}>记录作答把握</label>
           <div class="row"><button type="button" class="btn primary" id="start" ${avail ? '' : 'disabled'}>开始${c.mode === 'exam' ? '考试' : '练习'} ${arrow}</button><span class="small muted">${Math.min(avail,c.count)} 题${c.mode === 'exam' && avail ? ' · ' + fmtSec(Math.round(Math.min(avail,c.count) * c.pace * 60)) : ''}</span></div>
       </div></details>
-      <details class="study-detail" data-home-detail="mock" ${HOME_DETAILS.mock ? 'open' : ''}><summary><span><b>NCBE 全真模考</b><small>与日常题池分开</small></span></summary>
+      <details class="study-detail" data-home-detail="mock" ${HOME_DETAILS.mock ? 'open' : ''}><summary><span><b>NCBE 全真模考</b><small>累计正确率 ${accuracy(mockStats)} · 与日常题池分开</small></span></summary>
         <div class="stack study-detail-body">${BANK.NCBE ? mock : '<p class="small muted">NCBE 题库载入后可开始模考。</p>'}</div></details></div>
       </section>`;
   }
   function view() {
     const model = stats(), p = model.all, focused = focusGroup(), selection = selected();
     return `<div class="study-home">${hero(p,!bankEmpty())}${overview(p)}
-      ${focused ? subjectCards(model,focused,selection) + chapters(model,focused,selection) : ''}
-      ${!bankEmpty() ? alternatives(p) : ''}
+      ${groups().length ? subjectCards(model,focused,selection) : ''}
+      ${focused ? chapters(model,focused,selection) : ''}
+      ${!bankEmpty() ? alternatives(p,model.groups.get('NCBE')) : ''}
       <details class="study-detail study-stat-detail" data-home-detail="stats" ${HOME_DETAILS.stats || VIEW === 'stats' ? 'open' : ''}>
         <summary id="practice-stats" tabindex="-1"><span><b>详细统计</b><small>近 14 天、各科正确率与错因</small></span>${I.chart}</summary>
-        <div class="study-detail-body"><p class="small muted study-stat-note">详细统计也计入已作答的 NCBE 模考题。</p>${viewStats()}</div>
+        <div class="study-detail-body"><p class="small muted study-stat-note">详细统计也计入已作答的 NCBE 模考题。</p>${viewStats(model.groups)}</div>
       </details>${backupBanner()}</div>`;
   }
-  return { view, coverage, ids, launch, showGroup, goTo, answered, attempts, blockScope };
+  return { view, coverage, ids, launch, showGroup, goTo, answered, attempts, blockScope, selected, setChapters, toggleTimedGroup, accuracy };
 })();
