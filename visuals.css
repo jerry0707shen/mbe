@@ -97,10 +97,30 @@
 #articleBody .drills>summary{color:var(--accent);font-weight:650;background:var(--accent-weak);border-radius:8px}
 #articleBody .drills[open]>summary{border-radius:8px 8px 0 0}
 #articleBody .drill-entry{border:0;border-top:1px solid var(--border);padding:0;margin:0;background:none;border-radius:0}
-#articleBody .drill-entry>summary{font-weight:550;color:var(--text)}
+#articleBody .drill-entry>summary,#articleBody .drill-entry>p {
+  display:block;margin:0;padding:12px 14px;color:var(--text);
+  font:inherit;line-height:1.7;overflow-wrap:anywhere;
+}
+#articleBody .drill-entry>summary::before{display:none}
 #articleBody .drill-entry>summary:is(:hover,:focus-visible){background:var(--surface-2)}
-#articleBody .drill-entry>summary small{white-space:nowrap;color:var(--muted);font-size:.8em;font-variant-numeric:tabular-nums;margin-left:auto}
-#articleBody .drill-entry .drill-kind{background:var(--surface-2);color:var(--accent);font-size:12px;padding:1px 6px;white-space:nowrap;border-radius:4px}
+#articleBody .drill-takeaway {display:block;color:var(--text);font-size:1.05em}
+#articleBody .drill-takeaway strong {font-weight:700;color:var(--text-strong)}
+#articleBody .drill-entry small {
+  display:inline-block;vertical-align:.08em;font:600 .79em/1.6 var(--sans);
+  margin-right:.55em;white-space:nowrap;font-variant-numeric:tabular-nums;
+  color:var(--accent);letter-spacing:.02em;
+}
+#articleBody .drill-caption {
+  display:flex;align-items:baseline;gap:.55em;line-height:1.55;
+  font-size:.93em;color:var(--accent);font-weight:550;
+}
+#articleBody .drill-takeaway+.drill-caption {margin-top:.5em}
+#articleBody .drill-caption::before {
+  content:"";width:.42em;height:.42em;flex:none;border:solid currentColor;
+  border-width:0 1.6px 1.6px 0;transform:translateY(-.13em) rotate(-45deg);
+}
+#articleBody .drill-entry[open] .drill-caption::before {transform:translateY(-.25em) rotate(45deg)}
+#articleBody .drill-kind {padding:1px 6px;border-radius:4px;white-space:nowrap;background:var(--surface-2);font-size:.92em}
 #articleBody .drills :is(.diagram-card,.compare-box){margin:0 12px 12px;max-width:calc(100% - 24px);box-shadow:none;padding:14px}
 #articleBody .drills .diag-table{margin:0;width:100%;table-layout:auto}
 #articleBody .drills .diag-table td{color:var(--text);opacity:1;-webkit-text-fill-color:currentColor}
@@ -112,8 +132,7 @@
 #articleBody .drills .diag-pill{text-align:center}
 @media(max-width:620px){
   #articleBody .drills summary{gap:.5em;padding:11px 9px}
-  #articleBody .drill-entry>summary{display:grid;grid-template-columns:auto auto 1fr}
-  #articleBody .drill-entry>summary small{grid-column:3;margin:0;line-height:1.1}
+  #articleBody .drill-entry>summary,#articleBody .drill-entry>p{padding:11px 10px}
   #articleBody .drills :is(.diagram-card,.compare-box){margin:0 6px 9px;max-width:calc(100% - 12px);padding:10px}
   #articleBody .drills .diag-edge{grid-template-columns:1fr;gap:5px}
   #articleBody .drills .diag-edge .diag-arrow,.teaching .diag-edge .diag-arrow{transform:rotate(90deg)}
@@ -133,7 +152,7 @@
 #articleBody .drills .diagram-sub{display:block;margin:0;font-size:13px;line-height:1.6;color:var(--ink2)}
 #articleBody .drills .drill-entry .compare-box .compare-kicker {font-size:12px}
 #articleBody .drills .diag-table td:first-child{font-weight:600}
-#articleBody .drills .drill-entry:target>summary{background:var(--accent-weak);color:var(--accent)}
+#articleBody .drills .drill-entry:target>:is(summary,p){background:var(--accent-weak);box-shadow:inset 3px 0 var(--accent)}
 :is(.drills,.teaching) .diag-table-wrap{container-type:inline-size}
 @container (max-width: 460px) {
   :is(.drills,.teaching) .diag-table.multi,

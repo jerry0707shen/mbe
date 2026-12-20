@@ -708,7 +708,7 @@
       while (walker.nextNode()) {
         const n=walker.currentNode,p=n.parentElement;
         if (p===root || p.closest(".ep-en,.ep-zh,.ep-branch,.ep-heading,defs,style,script,.ol-code,.ol-freq,.g-no,.ch-letter,.reading-index,.ol-cnum,.diagram-badge,.ch-strip,.ol-ch-meta,.ch-kicker,.ol-legend")) continue;
-        const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span");
+        const block=p.closest("text,p,li,dt,dd,th,td,h1,h2,h3,h4,h5,h6,figcaption,caption,div,summary,section,.mini-point,.token-list > span,.inline-steps > span,.drill-takeaway,.drill-caption");
         if(block!==last || !groups.length) {
           last=block;group=[];groups.push(group);
         }
@@ -720,7 +720,7 @@
     };
   })();
 
-  // Attach the same tables and comparisons the quiz renders, without importing
+  // Attach the quiz takeaways, tables and comparisons without importing
   // question stems, answer keys, personal history or the quiz's runtime.
   function addPractice(content, key, meta, groups) {
     const formats = {matrix:"对照表", timeline:"时间线", tree:"判断图", relation:"关系图"};
@@ -736,25 +736,47 @@
       cluster.className = "drills";
       cluster.id = key + "-drills-" + el.id.split("-").pop();
       const head = document.createElement("summary");
-      const total = entries.filter(item => item[1]).length;
-      head.textContent = (total ? "刷题图解与对照" : "刷题对照") + " · " + entries.length + " 题";
+      const charts = entries.some(item => item[1]);
+      const compares = entries.some(item => item[2]);
+      const points = entries.some(item => item[3]);
+      const prefix = points ? "刷题判断点" : "刷题";
+      const suffix = charts ? "图解" : compares ? "对照" : "";
+      head.textContent = prefix + (points && suffix ? "与" : "") + suffix + " · " + entries.length + " 题";
       cluster.append(head);
-      for (const [id, chart, comparison] of entries) {
-        const record = document.createElement("details");
+      // Reading a list of takeaways requires only the section disclosure.
+      // Keep each existing diagram's anchor and open state independent.
+      for (const [id, chart, comparison, takeaway] of entries) {
+        const hasVisual = !!(chart || comparison);
+        const record = document.createElement(hasVisual ? "details" : "div");
         record.className = "drill-entry";
         record.id = key + "-drill-" + id;
-        const summary = document.createElement("summary");
-        const kind = document.createElement("span");
-        kind.className = "drill-kind";
-        kind.textContent = formats[chart?.kind] || "对照";
-        const label = document.createElement("span");
-        const title = chart?.title || comparison?.title || "关联知识点";
-        label.innerHTML = renderer.safe(title.replace(/^(易混对比|关联记忆|高频对比)[：:]\s*/, ""));
         const source = document.createElement("small");
         source.textContent = id;
-        summary.append(kind, " ", label, " ", source);
+        const summary = document.createElement(hasVisual ? "summary" : "p");
+        if (takeaway) {
+          const point = document.createElement("span");
+          point.className = "drill-takeaway";
+          const text = document.createElement("span");
+          text.className = "drill-text";
+          text.innerHTML = renderer.safe(takeaway);
+          point.append(source, " ", text);
+          summary.append(point);
+        }
+        if (hasVisual) {
+          const caption = document.createElement("span");
+          caption.className = "drill-caption";
+          const kind = document.createElement("span");
+          kind.className = "drill-kind";
+          kind.textContent = formats[chart?.kind] || "对照";
+          const label = document.createElement("span");
+          const title = chart?.title || comparison?.title || "关联知识点";
+          label.innerHTML = renderer.safe(title.replace(/^(易混对比|关联记忆|高频对比)[：:]\s*/, ""));
+          caption.append(kind, " ", label);
+          if (!takeaway) caption.append(" ", source);
+          summary.append(caption);
+        }
         record.append(summary);
-        record.insertAdjacentHTML("beforeend", renderer.diagram(chart, true) + renderer.compare(comparison, true, !!chart));
+        if (hasVisual) record.insertAdjacentHTML("beforeend", renderer.diagram(chart, true) + renderer.compare(comparison, true, !!chart));
         cluster.append(record);
       }
       content.insertBefore(cluster, end);
@@ -931,19 +953,22 @@
       }
       const isTitle = heading && section.kind!=="intro" && !parent.closest(".ol-ch-thread");
       const cell=parent.closest("td,th");
-      const unit = isTitle ? top : cell || parent.closest("p,li,tr,summary,caption,.map-cell,.fact-row,.mini-point,figcaption,svg,.ol-link,.ol-sub,.token-list,.block-label,.reading-part,h2,h3,h4,section,div") || top;
+      const takeaway = parent.closest(".drill-takeaway");
+      const unit = isTitle ? top : takeaway || cell || parent.closest("p,li,tr,summary,caption,.map-cell,.fact-row,.mini-point,figcaption,svg,.ol-link,.ol-sub,.token-list,.block-label,.reading-part,h2,h3,h4,section,div") || top;
       if (group !== unit) {
         group = unit;
-        let kind = parent.closest(".drills") ? "刷题图解与对照" : parent.closest(".ca-fold") ? "加州对照" : parent.closest(".lowfreq-body") ? "低频" :
+        let kind = takeaway ? "刷题判断点" : parent.closest(".drill-entry") ? "刷题图解与对照" :
+          parent.closest(".drills") ? "刷题复习" : parent.closest(".ca-fold") ? "加州对照" : parent.closest(".lowfreq-body") ? "低频" :
           parent.closest(".rule-examples,.ol-ex") ? "例题" : parent.closest("figure") ? "图解" : "";
         if(cell && cell.tagName==="TD" && cell.colSpan===1) {
           const label=cell.closest("table").tHead?.rows[0]?.cells[cell.cellIndex]?.textContent.trim();
           if(label && label.length<38) kind=[kind || "表格",label].join(" › ");
         }
-        row = {key:course.key,id:section.id,path,kind,heading:isTitle,overview:section.kind==="intro",title:normalize(section.title),svg:!!parent.closest("svg"),code:isTitle ? normalize(section.code || "") : "",start:index,end:index,raw:""};
+        const drill = parent.closest(".drill-entry");
+        row = {key:course.key,id:drill?.id || section.id,path,kind,heading:isTitle,overview:section.kind==="intro",title:normalize(section.title),svg:!!parent.closest("svg"),code:isTitle ? normalize(section.code || "") : "",start:index,end:index,raw:""};
         rows.push(row);
       }
-      row.raw += (row.raw && (parent.closest("svg") || parent.tagName==="DD" || isTitle) ? " " : "") + node.data;
+      row.raw += (row.raw && (parent.closest("svg") || parent.tagName==="DD" || isTitle || (takeaway && row.end===row.start)) ? " " : "") + node.data;
       row.end = index;
     });
     const unique = rows.filter(r => {
@@ -1097,7 +1122,7 @@
     findList.replaceChildren();findList.scrollTop=0;
     findInfo.textContent="";
     if(!q) {
-      findList.append(resultNode("p","可搜索正文、例题、图表和折叠内容。试试“"+(currentCourse?.key==="civpro"?"简易判决”或“Rule 12(b)(6)":"A.1")+"”。"));
+      findList.append(resultNode("p","可搜索正文、例题、题号、判断点和图表。试试“"+(currentCourse?.key==="civpro"?"简易判决”或“Rule 12(b)(6)":"A.1")+"”。"));
       return;
     }
     const key=currentCourse.key;

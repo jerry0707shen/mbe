@@ -53,8 +53,9 @@ window.MBETeaching = {
       const diagHtml = this.diagram(zh.diagram);
       const cmpHtml = this.compare(zh.compare);
       const course = MBEConcepts.sourceNames[k.chapter_id?.split('.')[0]];
-      const jump = bundled && course && (diagHtml || cmpHtml)
-        ? `<a class="notes-jump" target="_blank" rel="noopener" href="./bar-study-notes/#${course}-drill-${encodeURIComponent(q.id)}">在总笔记中查看本题${diagHtml ? (cmpHtml ? '图解和对照' : '图解') : '对照'} ↗</a>` : '';
+      const resources = [zh.takeaway && '判断点', diagHtml && '图解', cmpHtml && '对照'].filter(Boolean);
+      const jump = bundled && course && resources.length
+        ? `<a class="notes-jump" target="_blank" rel="noopener" href="./bar-study-notes/#${course}-drill-${encodeURIComponent(q.id)}">在总笔记中查看本题${resources.join('、')} ↗</a>` : '';
       return `<aside class="knowledge-box" aria-label="本题知识点"><div class="teaching-kicker">本题知识点</div><dl><div><dt>章节</dt><dd>${esc(chapter?.title || '待核对')}</dd></div><div><dt>子章节</dt><dd>${esc(sub?.title || '本章综合')}</dd></div><div><dt>子知识点</dt><dd>${(k.concepts || []).map(x => `<span class="concept-tag">${this.safe(x)}</span>`).join('')}</dd></div></dl>${jump}</aside>
         <section class="chinese-analysis" lang="zh-CN" aria-label="中文解析">
           <h3>中文解析</h3>
