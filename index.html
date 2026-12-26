@@ -357,6 +357,46 @@ input,select,textarea{font-size:16px!important;max-width:100%}
 </style>
 <link rel="stylesheet" href="./visuals.css?v=20261220-1">
 <link rel="stylesheet" href="./practice.css?v=20261220-2">
+<style>
+/* The current question and the overall session use separate clocks. */
+.qbar .clocks{display:flex;align-items:center;gap:14px;flex:none;white-space:nowrap}
+.qbar .question-time{display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:7px;background:#ffdf91;color:#412700;font:700 14px/1.15 var(--sans)}
+.qbar .question-time b{color:#251800;font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.qbar .question-time.finished{background:var(--accent-weak);color:var(--accent)}
+.qbar .question-time.finished b{color:inherit}
+.qbar .clocks .timer{font-size:13px;color:var(--bar-muted)}
+.qbar .clocks .timer.low{color:var(--bad)}
+.qbar .ttl{min-width:0;flex-shrink:2}
+.qbar .pos{white-space:nowrap}
+@media(max-width:1050px){
+  .qbar .in{flex-wrap:nowrap}
+  .qbar .in .ttl{flex:0 1 auto;min-width:0}
+  .qbar .in :is(.qbtn,.pos){flex-shrink:0}
+  .qbar .clocks{gap:8px}
+  .qbar .question-time{gap:5px;padding:6px 9px;font-size:13px}
+  .qbar .question-time b{font-size:22px}
+}
+@media(max-width:620px){
+  .qbar .clocks{flex-direction:column;gap:3px}
+  .qbar .question-time{padding:5px 8px;font-size:12px}
+  .qbar .question-time b{font-size:20px}
+  .qbar .question-time svg{display:none}
+  .qbar .clocks .timer{font-size:11.5px;line-height:1.2}
+}
+@media(max-width:420px){
+  .qbar .in{padding-inline:5px;gap:4px}
+  .qbar .qbtn.icon{width:36px}
+  .qbar .qbtn{padding-inline:7px}
+  .qbar .question-time{padding:5px 6px;gap:4px}
+}
+@media(max-width:355px){
+  .qbar .in{gap:2px;padding-inline:3px}
+  .qbar .qbtn.icon{width:31px}
+  .qbar .qbtn{padding-inline:5px}
+  .qbar .question-time{padding:5px 4px;font-size:11px}
+  .qbar .question-time b{font-size:18px}
+}
+</style>
 </head>
 <body>
 <div id="app"></div>
@@ -1230,7 +1270,7 @@ function openSession(s) {
   ACTIVE = { s, list, pos, view: 'quiz', keep: false };
   PAUSED = false; LASTSEL = ''; if (location.hash !== '#home') { ACTIVE.keep = true; location.hash = 'home'; } render(); window.scrollTo(0, 0);
 }
-function saveActive() { if (ACTIVE?.s && !ACTIVE.s.virtual) { touchSession(ACTIVE.s); return Local.flush(); } }
+function saveActive() { stopQuestionTimer(); if (ACTIVE?.s && !ACTIVE.s.virtual) { touchSession(ACTIVE.s); return Local.flush(); } }
 async function exitActive() {
   const current = ACTIVE;
   await saveActive();
@@ -1252,7 +1292,34 @@ function wbPanel(q) {
   const hist = (r?.a || []).slice(-8).map(x => `<span class="tag ${x[3] ? 'ok' : 'bad'}">${x[2] || '未答'}${x[3] ? ' 对' : ' 错'}${x[4] ? '·' + CONF[x[4]] : ''}</span>`).join(' ');
   return `<section class="wbp" aria-label="错题记录"><div class="row between"><b>错题记录</b><span class="small muted">${w.wrongN ? `累计做错 ${w.wrongN} 次` : '尚无错题记录'}</span></div><div class="field"><div class="label">错因</div><div class="chips">${REASONS.map(([c,n]) => `<button type="button" class="chip pill" data-q="reason" data-v="${c}" aria-pressed="${rc===c}">${n}</button>`).join('')}</div></div><div class="field"><label class="label" for="note">我的一句话规则</label><textarea id="note" placeholder="用自己的话写下这题考的规则">${esc(r?.n?.[0] || '')}</textarea></div><div class="row small muted">${hist}</div></section>`;
 }
+const questionTimeText = seconds => fmtSec(seconds || 0).padStart(5, '0');
+// Keep fractional seconds across re-renders and jumps without changing saved records.
+let stopQuestionTimer = () => {};
+function startQuestionTimer() {
+  const A = ACTIVE, display = $('#question-time');
+  if (!display || !A || A.view !== 'quiz' || PAUSED || document.hidden) return;
+  const s = A.s, id = A.list[A.pos];
+  if (s.virtual || s.done || (s.mode !== 'exam' && s.sub[id])) return;
+  const fractions = A.fractions ||= new Map();
+  const origin = performance.now() - (s.sec[id] || 0) * 1000 - (fractions.get(id) || 0);
+  let handle;
+  function update(final = false) {
+    const elapsed = Math.max(0, performance.now() - origin);
+    const whole = Math.floor(elapsed / 1000);
+    s.sec[id] = whole;
+    display.textContent = questionTimeText(whole);
+    if (final) fractions.set(id, elapsed % 1000);
+    else handle = setTimeout(update, Math.ceil(1000 - elapsed % 1000));
+  }
+  stopQuestionTimer = () => {
+    clearTimeout(handle);
+    update(true);
+    stopQuestionTimer = () => {};
+  };
+  update();
+}
 function renderActive() {
+  stopQuestionTimer();
   const A = ACTIVE; if (A.view === 'result') { renderResult(); return; }
   const s = A.s; const q = curQ(); const qid = q.id; const exam = s.mode === 'exam' && !s.done;
   const review = A.view === 'review'; const submitted = review || (!exam && !!s.sub[qid]);
@@ -1272,7 +1339,8 @@ function renderActive() {
     if (i === A.pos) cls += ' cur';
     return `<button type="button" class="${cls}" data-goto="${i}" ${i === A.pos ? 'aria-current="step"' : ''} aria-label="第 ${i + 1} 题${status}${s.fl[id] ? '，已标记' : ''}">${i + 1}${s.fl[id] ? '<span class="fl"></span>' : ''}</button>`;
   }).join('');
-  const timeTxt = submitted ? '' : exam ? `剩余 <span id="tm">${fmtSec(s.lim - s.el)}</span>` : `用时 <span id="tm">${fmtSec(s.el)}</span>`;
+  const seconds = s.virtual ? ST.recs[qid]?.a?.at(-1)?.[5] : (s.sec[qid] || 0);
+  const timeTxt = submitted ? '' : exam ? `剩余 <span id="tm">${fmtSec(s.lim - s.el)}</span>` : `总用时 <span id="tm">${fmtSec(s.el)}</span>`;
   const opts = Object.entries(q.options).map(([L, txt]) => {
     let cls = 'opt'; let mk = '';
     if (submitted) { if (L === q.ans) { cls += ' ok'; mk = `<span class="mk" style="color:var(--ok)" role="img" aria-label="正确答案">${I.check}</span>`; } else if (L === myAns) { cls += ' bad'; mk = `<span class="mk" style="color:var(--bad)" role="img" aria-label="你的选择">${I.x}</span>`; } }
@@ -1299,7 +1367,10 @@ function renderActive() {
       <div class="pos">${free ? `本轮 ${answeredCount(s)} 题` : `${A.pos + 1} / ${A.list.length}`}</div>
       <button class="qbtn icon phone-only" data-q="grid" aria-label="题号">${I.grid}</button>
       ${review ? '' : `<button class="qbtn" data-q="flag" aria-pressed="${flagged}" aria-label="标记本题">${I.flag}<span class="wide">标记</span></button>`}
-      ${timeTxt ? `<div class="timer">${I.clock}<span>${timeTxt}</span></div>` : ''}
+      <div class="clocks">
+        ${seconds == null ? '' : `<div class="question-time${submitted ? ' finished' : ''}" title="本题用时">${I.clock}本题<b id="question-time" role="timer" aria-label="本题用时">${questionTimeText(seconds)}</b></div>`}
+        ${timeTxt ? `<div class="timer"><span>${timeTxt}</span></div>` : ''}
+      </div>
       ${right}</div>
       ${MBEPractice.coverage(q, s)}</header>
     <div class="qwrap"><nav class="qnav" aria-label="题号">${compact ? '<div class="study-quiz-note">附近题号</div>' : ''}<div class="qgrid">${nav}</div><div class="legend">${review || s.mode !== 'exam' ? '<span><i style="background:var(--ok)"></i>对</span><span><i style="background:var(--bad)"></i>错</span>' : '<span><i style="background:var(--accent-weak)"></i>已作答</span>'}<span><i style="background:var(--flag);border-radius:50%;width:8px;height:8px;margin:0 8px 0 2px"></i>已标记</span></div></nav>
@@ -1319,6 +1390,7 @@ function renderActive() {
     </div></main></div>
     ${PAUSED ? `<div class="pause"><h2 style="margin:0">已暂停</h2><p class="muted" style="margin:0">计时已停止，题目已隐藏。</p><button class="btn primary big" data-q="resume">继续答题</button></div>` : ''}`;
   bindQuiz();
+  startQuestionTimer();
   // Account for wrapping, display zoom and the two rows on narrow screens.
   document.body.style.setProperty('--quiz-height', $('.qbar').offsetHeight + 'px');
 }
@@ -1344,6 +1416,7 @@ function bindQuiz() {
       case 'conf': s.cf[q.id] = +d.v; touchSession(s); renderActive(); break;
       case 'submit':
         if (s.sub[q.id] || !s.ans[q.id]) return;
+        stopQuestionTimer();
         addAttempt(q.id, s.ans[q.id], s.cf[q.id] || 0, s.sec[q.id] || 0, s.kind === 'wb' ? 2 : 0);
         s.sub[q.id] = 1; touchSession(s); Local.flush(); renderActive();
         requestAnimationFrame(() => {
@@ -1380,6 +1453,7 @@ function openSheet() {
 function closeSheet() { $('#sheet')?.remove(); }
 function submitExam(auto) {
   const s = ACTIVE.s; if (s.done) return;
+  stopQuestionTimer();
   for (const qid of s.qids) addAttempt(qid, s.ans[qid] || '', s.cf[qid] || 0, s.sec[qid] || 0, 1);
   s.done = true; touchSession(s); Local.flush(); ACTIVE.view = 'result'; PAUSED = false; render(); if (auto) toast('时间到，已自动交卷');
 }
@@ -1430,15 +1504,15 @@ function openWbItem(i) {
 let tickN = 0;
 setInterval(() => {
   const A = ACTIVE; if (!A || A.view !== 'quiz' || PAUSED || document.hidden) return; const s = A.s; if (s.virtual || s.done) return;
-  const qid = A.list[A.pos]; s.el++; if (!(s.mode !== 'exam' && s.sub[qid])) s.sec[qid] = (s.sec[qid] || 0) + 1;
+  s.el++;
   const tm = $('#tm'); if (tm) { tm.textContent = fmtSec(s.mode === 'exam' ? s.lim - s.el : s.el); if (s.mode === 'exam') tm.closest('.timer')?.classList.toggle('low', s.lim - s.el <= 300); }
   tickN++; if (tickN % 5 === 0) { s.u = now(); Local.mark('s_' + s.id); } if (tickN % 30 === 0) Sync.mark('s_' + s.id);
   if (s.mode === 'exam' && s.lim && s.el >= s.lim) submitExam(true);
 }, 1000);
 function checkpoint() { if(cfgT){clearTimeout(cfgT);cfgT=null;Sync.mark('cfg');}saveActive();Local.flush();Sync.kick(); }
-document.addEventListener('visibilitychange', () => { if(document.hidden)checkpoint();else { Local.flush();Sync.kick(); } });
+document.addEventListener('visibilitychange', () => { if(document.hidden)checkpoint();else { stopQuestionTimer();startQuestionTimer();Local.flush();Sync.kick(); } });
 window.addEventListener('pagehide',checkpoint);
-window.addEventListener('pageshow',()=>{Local.flush();Sync.kick();});
+window.addEventListener('pageshow',()=>{stopQuestionTimer();startQuestionTimer();Local.flush();Sync.kick();});
 function updateKeyboard() { const v=window.visualViewport;document.body.classList.toggle('keyboard-open',!!(v && Math.abs(v.scale-1)<.05 && /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) && innerHeight-v.height>140)); }
 window.visualViewport?.addEventListener('resize',updateKeyboard);
 document.addEventListener('focusin',updateKeyboard);document.addEventListener('focusout',()=>setTimeout(updateKeyboard,0));
