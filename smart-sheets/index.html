@@ -115,6 +115,11 @@ input.st{display:none}
 }
 @media print{#doc{overflow:visible}#doc #wrap{width:100%;max-width:none}}
 @media print{#toc,#top,#shade{display:none}#doc{margin:0}}
+#wrap .search-highlight{pointer-events:none;fill:#ffea49}
+#wrap .search-highlight.inverse{fill:#995000;stroke:#ffea49;stroke-width:.7}
+#wrap .search-highlight.selected{fill:#ffb536;stroke:#c04a00;stroke-width:.85}
+#wrap .search-highlight.inverse.selected{fill:#b03c00;stroke:#ffcb4c;stroke-width:1.15}
+@media print{#wrap .search-highlight{display:none}}
 </style></head>
 <body>
 <input class="st" type="checkbox" id="tg" aria-hidden="true" tabindex="-1">
@@ -181,10 +186,110 @@ input.st{display:none}
     return s.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[‐‑–—]/g,'-')
       .replace(/\s+/g,' ').replace(/([\u3400-\u9fff]) +(?=[\u3400-\u9fff])/g,'$1').trim();
   }
+  // Keep the mapping from normalized search offsets back to individual SVG runs.
   function readSheet(svg){
-    return Array.from(svg.querySelectorAll('text'),function(t){
-      return {x:+t.getAttribute('x'), y:Math.round(+t.getAttribute('y')), value:t.textContent};
-    }).sort(function(a,b){return a.y-b.y || a.x-b.x;}).map(function(t){return t.value;}).join(' ');
+    var runs=Array.from(svg.querySelectorAll('text'),function(t){
+      return {node:t,x:+t.getAttribute('x'),y:Math.round(+t.getAttribute('y'))};
+    }).sort(function(a,b){return a.y-b.y || a.x-b.x;});
+    var value='';
+    runs.forEach(function(run){
+      var raw=run.node.textContent, text=clean(raw);
+      if(value && !(/[\u3400-\u9fff]$/.test(value) && /^[\u3400-\u9fff]/.test(text))) value+=' ';
+      run.start=value.length;
+      value+=text;
+      run.end=value.length;
+      if(text.length!==raw.length){
+        run.offsets=[];
+        for(var j=0;j<raw.length;j++){
+          var size=raw[j].normalize('NFKC').length;
+          for(var k=0;k<size;k++) run.offsets.push(j);
+        }
+      }
+    });
+    return {svg:svg,runs:runs,value:value,key:value.toLowerCase()};
+  }
+  var layers=new Map(), activeHit=null;
+  var observer=window.IntersectionObserver && new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      var layer=layers.get(entry.target);
+      if(layer && entry.isIntersecting) paint(layer);
+    });
+  },{rootMargin:'500px 0px'});
+  function clearHighlights(){
+    if(observer) observer.disconnect();
+    layers.forEach(function(layer){layer.rects.forEach(function(rect){rect.remove();});});
+    layers.clear(); activeHit=null;
+  }
+  function collectHighlights(record,q,fallback){
+    record.first=null;
+    record.sheets.forEach(function(sheet){
+      var at=sheet.key.indexOf(q);
+      if(at<0) return;
+      var layer={sheet:sheet,hits:[],rects:[]};
+      for(;at>=0;at=sheet.key.indexOf(q,at+q.length)){
+        var hit={start:at,end:at+q.length,layer:layer,rects:[]};
+        layer.hits.push(hit);
+        if(!record.first) record.first=hit;
+      }
+      layers.set(sheet.svg,layer);
+      if(observer) observer.observe(sheet.svg);
+      else paint(layer);
+    });
+    // Some directory names (e.g. Deadlines & Numbers) exist only in translation.
+    if(!fallback && !record.first && record.isLink && record.title.includes(q)){
+      var label=clean(links[ans[record.i].dataset.o].textContent).toLowerCase().replace(/^(?:[0-9]+|[a-z]\.)\s*/,'');
+      if(label && label!==q) collectHighlights(record,label,true);
+    }
+  }
+  function paint(layer){
+    if(layer.rects.length) return;
+    var pending=[];
+    // Read the actual glyph bounds before inserting any backgrounds. The original
+    // textLength, tspan positioning, copy behavior and column alignment stay intact.
+    layer.hits.forEach(function(hit){
+      layer.sheet.runs.forEach(function(run){
+        if(run.end<=hit.start || run.start>=hit.end) return;
+        var t=run.node, start=Math.max(hit.start-run.start,0), end=Math.min(hit.end,run.end)-run.start-1;
+        if(run.offsets){start=run.offsets[start];end=run.offsets[end];}
+        var box;
+        try{
+          var first=t.getExtentOfChar(start), last=t.getExtentOfChar(end);
+          var left=Math.min(first.x,last.x), topY=Math.min(first.y,last.y);
+          box={x:left,y:topY,width:Math.max(first.x+first.width,last.x+last.width)-left,
+            height:Math.max(first.y+first.height,last.y+last.height)-topY};
+          if(!box.width || !box.height) box=t.getBBox();
+        }catch(err){box=t.getBBox();}
+        var rect=document.createElementNS('http://www.w3.org/2000/svg','rect');
+        var inverse=/^#(?:fff|ffffff)$/i.test(t.getAttribute('fill')||'');
+        rect.setAttribute('class','search-highlight'+(inverse?' inverse':'')+(hit===activeHit?' selected':''));
+        rect.setAttribute('aria-hidden','true');
+        // The font's full ascent/descent can be taller than the printed line.
+        var em=parseFloat(getComputedStyle(t).fontSize) || 10;
+        var baseline=parseFloat(t.getAttribute('y'));
+        rect.setAttribute('x',box.x-.45);rect.setAttribute('y',baseline-em*.91);
+        rect.setAttribute('width',box.width+.9);rect.setAttribute('height',em*1.13);
+        rect.setAttribute('rx',1);
+        hit.rects.push(rect);layer.rects.push(rect);
+        pending.push({text:t,rect:rect});
+      });
+    });
+    pending.forEach(function(p){p.text.parentNode.insertBefore(p.rect,p.text);});
+  }
+  function goToMatch(i){
+    var hit=index[i].first;
+    if(activeHit) activeHit.rects.forEach(function(rect){rect.classList.remove('selected');});
+    activeHit=hit;
+    if(!hit){go(i);return;}
+    paint(hit.layer);
+    hit.rects.forEach(function(rect){rect.classList.add('selected');});
+    var target=hit.rects[0];
+    if(!target){go(i);return;}
+    var box=target.getBoundingClientRect(), frame=doc.getBoundingClientRect();
+    if(box.left<frame.left+5 || box.right>frame.right-5){
+      doc.scrollLeft+=box.left+box.width/2-frame.left-frame.width/2;
+    }
+    var offset=barH()+Math.min(210,(window.innerHeight-barH())*.28);
+    window.scrollTo(0,Math.max(0,sy()+box.top-offset));
   }
   var query=document.getElementById('query'), matches=document.getElementById('matches'),
       summary=document.getElementById('summary'), bar=document.getElementById('bar'), index=null;
@@ -193,7 +298,7 @@ input.st{display:none}
     return ans.map(function(node,i){
       var owner=links[node.dataset.o], subject=owner.parentNode.querySelector('.s');
       var heading=owner===subject ? subject.textContent : subject.textContent+' · '+owner.textContent;
-      var body=[], isLink=owner.hash==='#'+node.id;
+      var body=[], sheets=[], isLink=owner.hash==='#'+node.id;
       var titles=[];
       if(isLink) titles.push(owner.textContent,owner.title);
       else node.querySelectorAll('svg text').forEach(function(t){
@@ -201,17 +306,20 @@ input.st{display:none}
       });
       for(var el=node; el && el!==ans[i+1]; el=el.nextElementSibling){
         el.querySelectorAll('svg').forEach(function(svg){
-          if(el===node && isLink && !el.classList.contains('sm')) return;
-          if(el.classList.contains('u') || svg.classList.contains('hb')) body.push(readSheet(svg));
+          if(!el.classList.contains('u') && !svg.classList.contains('hb')) return;
+          var sheet=readSheet(svg);
+          sheets.push(sheet);
+          if(el!==node || !isLink || el.classList.contains('sm')) body.push(sheet.value);
         });
       }
       var value=clean([titles.join(' · ')].concat(body).join('  |  ')).replace(/^\| /,'');
-      return {i:i,heading:heading,value:value,key:value.toLowerCase(),title:clean(titles.join(' · ')).toLowerCase(),isLink:isLink};
+      return {i:i,sheets:sheets,heading:heading,value:value,key:value.toLowerCase(),title:clean(titles.join(' · ')).toLowerCase(),isLink:isLink};
     });
   }
   function showMatches(){
     var q=clean(query.value).toLowerCase();
     toc.classList.toggle('searching',!!q);
+    clearHighlights();
     matches.replaceChildren();
     if(!q){ summary.textContent=''; revealCurrent(); return; }
     if(!index) index=buildIndex();
@@ -220,6 +328,7 @@ input.st{display:none}
     function rank(r){return r.title.split(' · ').includes(q)?0:r.title.includes(q)?1:2;}
     found.sort(function(a,b){return rank(a)-rank(b);});
     found.forEach(function(r){
+      collectHighlights(r,q);
       var at=r.key.indexOf(q);
       var a=document.createElement('a'), small=document.createElement('small'), hit=document.createElement('mark');
       a.href='#'+ans[r.i].id; a.dataset.index=r.i;
@@ -265,7 +374,10 @@ input.st{display:none}
       a.setAttribute('aria-current','location');
     }
     tg.checked=false;
-    measure(); go(i); cur=-1; mark(); note(); savePlace();
+    measure();
+    if(a.hasAttribute('data-index')) goToMatch(i);
+    else go(i);
+    cur=-1; mark(); note(); savePlace();
   });
   document.getElementById('refresh').addEventListener('click',function(){
     hold=0; mark(); note(); savePlace();
