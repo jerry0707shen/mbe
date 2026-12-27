@@ -201,13 +201,12 @@ h3 a{white-space:nowrap}
 #toc .entry a,#toc a.rule{display:flex;align-items:flex-start;gap:6px;padding:4px 1px 4px 8px;min-width:0;line-height:1.36;overflow-wrap:anywhere}
 #toc .bubble{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;flex:none;width:19px;height:19px;color:white;border-radius:50%;font:700 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:0;align-self:flex-start}
 #toc .entry .caption{padding-top:1px}
-#toc .entry:has(.cur){background:var(--cur)}
 #toc a.rule{font-size:.96em;padding:4px 5px 4px 16px;align-items:center}
 #toc a.rule .bubble{width:21px;height:21px;font-size:10px}
 #toc a.rule.cur{background:var(--cur2);font-weight:650}
 #toc .points{padding-bottom:3px}
 #toc a.rule .caption{padding-top:2px}
-#toc a.rule:hover,#toc .entry a:hover{background:var(--cur2)}
+#toc a.rule:hover{background:var(--cur2)}
 #toc :focus-visible{outline:2px solid #ce5600;outline-offset:-2px}
 #toc #matches small .bubble{margin-right:5px;width:23px;height:23px;font-size:10px}
 #wrap h1:first-of-type{margin-top:0}
@@ -228,13 +227,11 @@ h3 a{white-space:nowrap}
 }
 @media(max-height:490px){#bar{position:relative}}
 #toc .bubble{white-space:nowrap}
-#toc .entry{padding-right:12px}
 #toc a.rule .bubble,#toc #matches small .bubble{width:26px;height:26px;font-size:10px}
 #toc a.rule{padding-right:13px;align-items:flex-start}
 #toc a.rule .caption{padding-top:5px}
 @media(max-width:700px){
  #toc a.rule .bubble,#toc #matches small .bubble{width:29px;height:29px;font-size:11px}
- #toc .entry{padding-right:5px}
 }
 #toc .sj>.s.cur{background:#193e61;color:#fff;border-color:#193e61;font-weight:800}
 @media(prefers-color-scheme:dark){
@@ -250,23 +247,25 @@ h3 a{white-space:nowrap}
 #toc .sj>.s:after{content:'';flex:none;width:6px;height:6px;transform:rotate(-45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin-right:4px}
 #toc .sj>.s[aria-expanded=true]:after{transform:rotate(45deg)}
 #toc .entry a{font-size:13px;font-weight:730;padding-block:6px;align-items:center}
-#toc .entry .bubble{width:24px;height:24px;font-size:14px}
+#toc .entry .bubble{align-self:center;width:1.45em;height:1.38em;font-size:14px;font-weight:800;line-height:1;border-radius:0;padding-right:6px;border-right:1px solid #ffffff75}
+#toc .entry a.c{width:100%;color:#fff;border-radius:7px;min-height:33px;gap:8px;padding:6px 8px;align-items:center}
+#toc .entry a.c.cur{box-shadow:0 0 0 1.5px var(--ink),inset 0 0 0 1.5px var(--bg);font-weight:760}
+#toc .entry a.c:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+@media(hover:hover){#toc .entry a.c:hover .caption{text-decoration:underline;text-underline-offset:3px}}
 #toc .entry .caption{padding:0}
 #toc a.rule{font-size:12px;gap:6px;padding:4px 12px 4px 17px}
 #toc a.rule .caption{padding-top:1px}
 #toc a.rule .bubble,#toc #matches small .bubble{width:auto;min-width:27px;height:17px;padding-inline:3px;border-radius:4px;font-size:10px;font-weight:650}
-#toc .entry:has(.cur){padding-right:0}
-#toc .entry a{padding-right:10px}
-#toc .entry{padding-right:0}
+#toc .entry{padding:5px 7px 4px}
 @media(min-width:701px) and (max-width:900px){
  #toc .sj>.s{font-size:13px;padding-left:6px}
- #toc .entry a{font-size:12px}
+ #toc .entry{padding-inline:5px}#toc .entry a.c{font-size:12px;padding-inline:6px;gap:6px}
  #toc a.rule{font-size:11px;padding-left:10px;gap:4px}
 }
 @media(max-width:700px){
  #toc .sj>.s{font-size:16.5px;min-height:44px;padding-left:12px}
- #toc .entry a{font-size:15.5px;min-height:44px}
- #toc .entry .bubble{width:26px;height:26px;font-size:15px}
+ #toc .entry{padding:6px 10px 4px}#toc .entry a.c{font-size:15.5px;min-height:44px;padding:8px 11px;gap:10px;border-radius:9px}
+ #toc .entry .bubble{font-size:16px;padding-right:9px}
  #toc a.rule{font-size:14px;min-height:40px;align-items:center;padding:8px 12px 8px 25px;gap:9px}
  #toc a.rule .bubble,#toc #matches small .bubble{font-size:11.5px;height:20px;min-width:31px;align-self:center}
  #toc a.rule .caption{padding-top:0}
@@ -1194,7 +1193,7 @@ function applyLevels(){
   const levels=tiers.filter(t=>seen.has(t));
   ch.b.hidden=ch.head.hidden=!levels.length;
   if(!levels.length)continue;
-  ch.dot.className='bubble '+levels[0];
+  ch.a.style.backgroundColor='var(--'+levels[0].toLowerCase()+')';
   const title=levels.map(t=>t+' × '+ch.items.filter(r=>r.rank===t).length).join(' · ');
   ch.a.title=ch.name+' · '+title;ch.a.setAttribute('aria-label',ch.label+' · '+title)
  }
