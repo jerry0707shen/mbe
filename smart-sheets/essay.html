@@ -197,20 +197,17 @@ h3 a{white-space:nowrap}
 #levels button[data-level=all][aria-pressed=true]{color:var(--bg)}
 .tally{display:flex;align-items:center;justify-content:space-between;gap:3px;padding-top:5px;font-size:11px;color:var(--sub)}
 .tally output{font-variant-numeric:tabular-nums}
-#toc .entry{display:grid;grid-template-columns:minmax(0,1fr) 26px;align-items:stretch}
+#toc .entry{font-weight:650}
 #toc .entry a,#toc a.rule{display:flex;align-items:flex-start;gap:6px;padding:4px 1px 4px 8px;min-width:0;line-height:1.36;overflow-wrap:anywhere}
 #toc .bubble{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;flex:none;width:19px;height:19px;color:white;border-radius:50%;font:700 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:0;align-self:flex-start}
 #toc .entry .caption{padding-top:1px}
-#toc .fold{border:0;color:var(--sub);background:transparent;cursor:pointer;display:grid;place-items:center;min-height:27px;padding:0}
-.fold:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
-.fold[aria-expanded=true]:after{transform:rotate(45deg)}
 #toc .entry:has(.cur){background:var(--cur)}
 #toc a.rule{font-size:.96em;padding:4px 5px 4px 16px;align-items:center}
 #toc a.rule .bubble{width:21px;height:21px;font-size:10px}
 #toc a.rule.cur{background:var(--cur2);font-weight:650}
 #toc .points{padding-bottom:3px}
 #toc a.rule .caption{padding-top:2px}
-#toc a.rule:hover,#toc .entry .fold:hover,#toc .entry a:hover{background:var(--cur2)}
+#toc a.rule:hover,#toc .entry a:hover{background:var(--cur2)}
 #toc :focus-visible{outline:2px solid #ce5600;outline-offset:-2px}
 #toc #matches small .bubble{margin-right:5px;width:23px;height:23px;font-size:10px}
 #wrap h1:first-of-type{margin-top:0}
@@ -218,13 +215,12 @@ h3 a{white-space:nowrap}
 @media(min-width:701px) and (max-width:900px){
  #levels{gap:2px}#levels button{font-size:10.5px;gap:2px}
  #levels button:not([data-level=all])[aria-pressed=false]:before{width:5px;height:5px}
- .tally{font-size:10px}#toc .entry{grid-template-columns:minmax(0,1fr) 22px}
+ .tally{font-size:10px}
  #toc .entry a{gap:4px;padding-left:5px}#toc a.rule{padding-left:10px}
 }
 @media(max-width:700px){
  #levels{gap:6px}#levels button{height:38px;font-size:14px;gap:5px}
  .tally{font-size:12px}
- #toc .entry{grid-template-columns:minmax(0,1fr) 42px}
  #toc .entry a,#toc a.rule{gap:9px;min-height:42px;padding:9px 4px 9px 12px}
  #toc .bubble{width:23px;height:23px;font-size:13px}
  #toc a.rule{padding-left:26px}#toc a.rule .bubble{width:25px;height:25px;font-size:11px}
@@ -243,6 +239,11 @@ h3 a{white-space:nowrap}
 #toc .sj>.s.cur{background:#193e61;color:#fff;border-color:#193e61;font-weight:800}
 @media(prefers-color-scheme:dark){
  #toc .sj>.s.cur{background:#265e8d;border-color:#417ba8}
+}
+
+@media(min-height:491px){
+ #toc .sj>.s.cur{position:sticky;top:var(--filter-height,0px);z-index:1}
+ #toc{scroll-padding-top:calc(var(--filter-height,0px) + 46px)}
 }
 </style></head>
 <body>
@@ -1026,24 +1027,17 @@ let blocks=original;
 function bubble(code,rank){
  const b=document.createElement('span');b.className='bubble '+rank;b.textContent=code;return b
 }
-function showSection(ch,open){
- ch.list.hidden=!open;
- ch.toggle.setAttribute('aria-expanded',String(open));
- ch.toggle.setAttribute('aria-label',(open?'收起':'展开')+ch.label+'的知识点')
-}
 function mount(){
  let ch;
  for(const b of original){
   if(b.matches('h2')){
    const a=anchors.get(b.id),label=a.textContent,code=label[0];
-   const head=document.createElement('div'),toggle=document.createElement('button'),list=document.createElement('div');
+   const head=document.createElement('div'),list=document.createElement('div');
    const dot=bubble(code,''),text=document.createElement('span');text.className='caption';text.textContent=label.slice(3);
-   a.replaceChildren(dot,text);a.before(head);head.className='entry';head.append(a,toggle);
+   a.replaceChildren(dot,text);a.before(head);head.className='entry';head.append(a);
    head.after(list);list.className='points';list.id='points-'+b.id;
-   toggle.type='button';toggle.className='fold';toggle.setAttribute('aria-controls',list.id);
-   const section={a,b,head,toggle,list,label,dot,items:[],name:a.title};
+   const section={a,b,head,list,label,dot,items:[],name:a.title};
    sections.set(b.id,section);ch=section;
-   showSection(ch,false);toggle.onclick=()=>showSection(section,list.hidden)
   }else if(b.matches('article')){
    const t=b.querySelector('h3'),rank=t.querySelector('.stats b').textContent;
    const code=t.firstElementChild.textContent,english=t.children[1].firstElementChild.textContent;
@@ -1067,7 +1061,6 @@ function applyLevels(){
   }
   const levels=tiers.filter(t=>seen.has(t));
   ch.b.hidden=ch.head.hidden=!levels.length;
-  showSection(ch,selected.size>0&&!!levels.length);
   if(!levels.length)continue;
   ch.dot.className='bubble '+levels[0];
   const title=levels.map(t=>t+' × '+ch.items.filter(r=>r.rank===t).length).join(' · ');
@@ -1113,12 +1106,12 @@ function follow(force){
  if(!link||(active===b&&!force))return;
  active=b;
  const sub=anchors.get(id.split('-')[0]),ch=sections.get(id),row=rulesById.get(b.id);
- const point=row&&!ch.list.hidden?row.a:link;
+ const point=row?row.a:link;
  $$('.sj .cur').forEach(a=>{a.classList.remove('cur');a.removeAttribute('aria-current')});
  link.classList.add('cur');sub.classList.add('cur');point.classList.add('cur');point.setAttribute('aria-current','location');
  $('#where').textContent=sub.textContent.slice(3)+(sub===link?'':' · '+(b.matches('article')?b.querySelector('a').textContent+' '+ch.label.slice(3):ch.label));
  if(toc.classList.contains('searching'))return;
- const rect=point.getBoundingClientRect(),h=innerHeight<=490?0:bar.getBoundingClientRect().bottom;
+ const rect=point.getBoundingClientRect(),h=innerHeight<=490?0:bar.getBoundingClientRect().bottom+(point===sub?0:sub.offsetHeight);
  if(rect.top<h+1||rect.bottom>innerHeight-6)toc.scrollTop+=rect.top-h-Math.max(0,(innerHeight-h)*.28)
 }
 function snapshot(){
@@ -1227,6 +1220,12 @@ addEventListener('hashchange',()=>{
  query.value='';search();go(b)
 });
 mount();
+function pinSubject(){
+ toc.style.setProperty('--filter-height',bar.offsetHeight+'px')
+}
+pinSubject();
+if(window.ResizeObserver)new ResizeObserver(pinSubject).observe(bar);
+else addEventListener('resize',pinSubject);
 for(const t of state.levels||[])if(tiers.includes(t))selected.add(t);
 applyLevels();
 query.value='';size(Number(state.scale)||1);
