@@ -184,6 +184,62 @@ footer{font-size:.8em;border-top:1px solid var(--line);padding:1em 0;color:var(-
 h1 span,h2 span,h3 span[lang]{margin-right:.38em}
 h3 a{white-space:nowrap}
 @media(max-width:700px){h1 span,h2 span,h3 span[lang]{margin-right:0}}
+#toc{--high:#ac2125;--med:#994803;--low:#52616b;overflow-anchor:none}
+#toc [hidden],#wrap [hidden]{display:none!important}
+#levels{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:7px 0 0}
+#levels [data-level=HIGH]{--fill:var(--high)}
+#levels [data-level=MED]{--fill:var(--med)}
+#levels [data-level=LOW]{--fill:var(--low)}
+#levels [data-level=all]{--fill:var(--ink)}
+#levels button{padding:0;min-width:0;font-size:12px;height:29px;display:flex;align-items:center;justify-content:center;gap:3px}
+#levels button:not([data-level=all])[aria-pressed=false]:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--fill)}
+#levels button[aria-pressed=true]{background:var(--fill);color:white;border-color:var(--fill)}
+#levels button[data-level=all][aria-pressed=true]{color:var(--bg)}
+.tally{display:flex;align-items:center;justify-content:space-between;gap:3px;padding-top:5px;font-size:11px;color:var(--sub)}
+.tally output{font-variant-numeric:tabular-nums}
+#toc .entry{display:grid;grid-template-columns:minmax(0,1fr) 26px;align-items:stretch}
+#toc .entry a,#toc a.rule{display:flex;align-items:flex-start;gap:6px;padding:4px 1px 4px 8px;min-width:0;line-height:1.36;overflow-wrap:anywhere}
+#toc .bubble{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;flex:none;width:19px;height:19px;color:white;border-radius:50%;font:700 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:0;align-self:flex-start}
+#toc .entry .caption{padding-top:1px}
+#toc .fold{border:0;color:var(--sub);background:transparent;cursor:pointer;display:grid;place-items:center;min-height:27px;padding:0}
+.fold:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
+.fold[aria-expanded=true]:after{transform:rotate(45deg)}
+#toc .entry:has(.cur){background:var(--cur)}
+#toc a.rule{font-size:.96em;padding:4px 5px 4px 16px;align-items:center}
+#toc a.rule .bubble{width:21px;height:21px;font-size:10px}
+#toc a.rule.cur{background:var(--cur2);font-weight:650}
+#toc .points{padding-bottom:3px}
+#toc a.rule .caption{padding-top:2px}
+#toc a.rule:hover,#toc .entry .fold:hover,#toc .entry a:hover{background:var(--cur2)}
+#toc :focus-visible{outline:2px solid #ce5600;outline-offset:-2px}
+#toc #matches small .bubble{margin-right:5px;width:23px;height:23px;font-size:10px}
+#wrap h1:first-of-type{margin-top:0}
+#wrap h1:not([hidden]){scroll-margin-top:6px}
+@media(min-width:701px) and (max-width:900px){
+ #levels{gap:2px}#levels button{font-size:10.5px;gap:2px}
+ #levels button:not([data-level=all])[aria-pressed=false]:before{width:5px;height:5px}
+ .tally{font-size:10px}#toc .entry{grid-template-columns:minmax(0,1fr) 22px}
+ #toc .entry a{gap:4px;padding-left:5px}#toc a.rule{padding-left:10px}
+}
+@media(max-width:700px){
+ #levels{gap:6px}#levels button{height:38px;font-size:14px;gap:5px}
+ .tally{font-size:12px}
+ #toc .entry{grid-template-columns:minmax(0,1fr) 42px}
+ #toc .entry a,#toc a.rule{gap:9px;min-height:42px;padding:9px 4px 9px 12px}
+ #toc .bubble{width:23px;height:23px;font-size:13px}
+ #toc a.rule{padding-left:26px}#toc a.rule .bubble{width:25px;height:25px;font-size:11px}
+ #wrap h1:not([hidden]){scroll-margin-top:calc(52px + env(safe-area-inset-top,0px))}
+}
+@media(max-height:490px){#bar{position:relative}}
+#toc .bubble{white-space:nowrap}
+#toc .entry{padding-right:12px}
+#toc a.rule .bubble,#toc #matches small .bubble{width:26px;height:26px;font-size:10px}
+#toc a.rule{padding-right:13px;align-items:flex-start}
+#toc a.rule .caption{padding-top:5px}
+@media(max-width:700px){
+ #toc a.rule .bubble,#toc #matches small .bubble{width:29px;height:29px;font-size:11px}
+ #toc .entry{padding-right:5px}
+}
 </style></head>
 <body>
 <input class="st" type="checkbox" id="tg" aria-hidden="true" tabindex="-1">
@@ -207,7 +263,12 @@ h3 a{white-space:nowrap}
   </g>
 </svg><span class="wordmark" lang="en">California <b>Essay</b> Outline</span><label for="tg" id="close">收起</label></div><a class="swap" href="./index.html" lang="en" onclick="event.stopPropagation()">MBE Smart Sheets</a><div class="seg"><button id="zo" type="button" aria-label="缩小">A−</button><button id="zi" type="button" aria-label="放大">A+</button><button type="button" id="refresh" title="刷新当前页面"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M17 8a7.2 7.2 0 1 0-.5 5M17 3v5h-5"/></svg>刷新</button></div>
 <label class="lookup"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.8"/><path d="m13 13 4.5 4.5"/></svg><input id="query" type="search" placeholder="搜索目录和正文" aria-label="搜索中英文目录和正文" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"></label>
-</div><div id="hits"><div id="summary" role="status"></div><div id="matches"></div></div><div class="sj"><a class="s" href="#s01" title="Agency">01 代理法</a><a class="c" href="#s01-A" title="Formation">A. 成立</a><a class="c" href="#s01-B" title="Contractual Liability of Principal and Agent">B. 本人与代理人的合同责任</a><a class="c" href="#s01-C" title="Vicarious Tort Liability">C. 替代侵权责任</a></div><div class="sj"><a class="s" href="#s02" title="Partnerships">02 合伙法</a><a class="c" href="#s02-A" title="Formation">A. 成立</a><a class="c" href="#s02-B" title="Power and Liability of Partners">B. 合伙人的权限与责任</a><a class="c" href="#s02-C" title="Rights of Partners Among Themselves">C. 合伙人之间的权利</a><a class="c" href="#s02-D" title="Duties Owed by Partners">D. 合伙人的义务</a><a class="c" href="#s02-E" title="Dissolution &amp; Winding-Up">E. 解散与清算</a></div><div class="sj"><a class="s" href="#s03" title="Corporations">03 公司法</a><a class="c" href="#s03-A" title="Formation of a Corporation">A. 公司的成立</a><a class="c" href="#s03-B" title="Formation of a Limited Liability Company (LLC)">B. 有限责任公司（LLC）的成立</a><a class="c" href="#s03-C" title="Pre-Formation Contract Liability">C. 公司成立前的合同责任</a><a class="c" href="#s03-D" title="Corporate Powers">D. 公司的权力</a><a class="c" href="#s03-E" title="Shareholder Liability &amp; Piercing the Veil">E. 股东责任与揭开公司面纱</a><a class="c" href="#s03-F" title="Corporate Finance">F. 公司融资</a><a class="c" href="#s03-G" title="Shareholders">G. 股东</a><a class="c" href="#s03-H" title="Directors and Officers">H. 董事和高级职员</a><a class="c" href="#s03-I" title="Fiduciary Duties">I. 信义义务</a><a class="c" href="#s03-J" title="Shareholder Litigation">J. 股东诉讼</a><a class="c" href="#s03-K" title="Fundamental Changes">K. 重大变更</a><a class="c" href="#s03-L" title="Federal Securities Laws">L. 联邦证券法</a><a class="c" href="#s03-M" title="Dissolution">M. 解散</a></div><div class="sj"><a class="s" href="#s04" title="Civil Procedure">04 民事诉讼程序</a><a class="c" href="#s04-A" title="Subject Matter Jurisdiction: California State Courts">A. 事物管辖权：加州州法院</a><a class="c" href="#s04-B" title="Subject Matter Jurisdiction: Federal Courts">B. 事物管辖权：联邦法院</a><a class="c" href="#s04-C" title="Removal and Remand">C. 移送与发回</a><a class="c" href="#s04-D" title="Venue">D. 审判地</a><a class="c" href="#s04-E" title="Personal Jurisdiction">E. 对人管辖权</a><a class="c" href="#s04-F" title="Service of Process and Notice">F. 送达与通知</a><a class="c" href="#s04-G" title="Law Applied by Federal Courts">G. 联邦法院适用的法律</a><a class="c" href="#s04-H" title="Pleadings">H. 诉答文书</a><a class="c" href="#s04-I" title="Joinder of Parties &amp; Claims">I. 当事人与请求的合并</a><a class="c" href="#s04-J" title="Discovery">J. 证据发现</a><a class="c" href="#s04-K" title="Motions">K. 动议</a><a class="c" href="#s04-L" title="Trial">L. 审判</a><a class="c" href="#s04-M" title="Appeals">M. 上诉</a><a class="c" href="#s04-N" title="Claim Preclusion &amp; Issue Preclusion">N. 请求排除与争点排除</a><a class="c" href="#s04-O" title="Choice of Law">O. 法律选择</a></div><div class="sj"><a class="s" href="#s05" title="Community Property">05 夫妻共同财产</a><a class="c" href="#s05-A" title="Basic Presumptions">A. 基本推定</a><a class="c" href="#s05-B" title="End of the Economic Community">B. 经济共同体的终止</a><a class="c" href="#s05-C" title="Marriage &amp; Alternatives">C. 婚姻及其替代形式</a><a class="c" href="#s05-D" title="Right &amp; Duties of Spouses">D. 配偶的权利和义务</a><a class="c" href="#s05-E" title="General Characterizations of Property">E. 财产性质的一般认定</a><a class="c" href="#s05-F" title="Specific Characterizations of Property">F. 财产性质的具体认定</a><a class="c" href="#s05-G" title="Reimbursements">G. 补偿</a><a class="c" href="#s05-H" title="Agreements that Change Characterization of Property">H. 改变财产性质的协议</a><a class="c" href="#s05-I" title="Rights of Creditors">I. 债权人的权利</a><a class="c" href="#s05-J" title="Distribution of Community Assets &amp; Debts Upon Divorce">J. 离婚时共同资产和债务的分配</a></div><div class="sj"><a class="s" href="#s06" title="Constitutional Law">06 宪法</a><a class="c" href="#s06-A" title="Constitutional Limits on Federal Court Jurisdiction">A. 宪法对联邦法院管辖权的限制</a><a class="c" href="#s06-B" title="Justiciability">B. 可诉性</a><a class="c" href="#s06-C" title="Powers of Congress">C. 国会的权力</a><a class="c" href="#s06-D" title="Powers of the President">D. 总统的权力</a><a class="c" href="#s06-E" title="Federal Interbranch Relationships">E. 联邦各部门之间的关系</a><a class="c" href="#s06-F" title="Intergovernmental Immunities">F. 政府之间的豁免</a><a class="c" href="#s06-G" title="Federalism Based Limits on State Authority">G. 联邦制对州权力的限制</a><a class="c" href="#s06-H" title="Governmental Action">H. 政府行为</a><a class="c" href="#s06-I" title="Incorporation Doctrine">I. 并入原则</a><a class="c" href="#s06-J" title="Prohibition Against Involuntary Servitude (13th Amendment)">J. 禁止强迫劳役（第十三修正案）</a><a class="c" href="#s06-K" title="Due Process (5th &amp; 14th Amendments)">K. 正当程序（第五和第十四修正案）</a><a class="c" href="#s06-L" title="Equal Protection (5th &amp; 14th Amendments)">L. 平等保护（第五和第十四修正案）</a><a class="c" href="#s06-M" title="Takings (5th Amendment)">M. 征收（第五修正案）</a><a class="c" href="#s06-N" title="Privileges and Immunities Clauses">N. 特权与豁免条款</a><a class="c" href="#s06-O" title="Overview of 1st Amendment Protections">O. 第一修正案保护的概述</a><a class="c" href="#s06-P" title="Freedom of Religion (1st Amendment)">P. 宗教自由（第一修正案）</a><a class="c" href="#s06-Q" title="Freedom of Speech (1st Amendment)">Q. 言论自由（第一修正案）</a><a class="c" href="#s06-R" title="Freedom of Association (1st Amendment)">R. 结社自由（第一修正案）</a></div><div class="sj"><a class="s" href="#s07" title="Contracts">07 合同法</a><a class="c" href="#s07-A" title="Applicable Law">A. 适用的法律</a><a class="c" href="#s07-B" title="Formation of Contracts">B. 合同的成立</a><a class="c" href="#s07-C" title="Defenses to Enforceability">C. 对可执行性的抗辩</a><a class="c" href="#s07-D" title="Modification of Contracts">D. 合同的变更</a><a class="c" href="#s07-E" title="Contract Content &amp; Meaning">E. 合同的内容与含义</a><a class="c" href="#s07-F" title="Performance, Breach, &amp; Discharge">F. 履行、违约与义务解除</a><a class="c" href="#s07-G" title="Warranties in Sales of Goods Contracts">G. 货物买卖合同中的担保</a><a class="c" href="#s07-H" title="Third-Party Issues">H. 第三人问题</a></div><div class="sj"><a class="s" href="#s08" title="Criminal Law">08 刑法</a><a class="c" href="#s08-A" title="Homicide">A. 杀人罪</a><a class="c" href="#s08-B" title="Other Crimes Against the Person">B. 其他侵害人身的犯罪</a><a class="c" href="#s08-C" title="Theft Crimes">C. 盗窃类犯罪</a><a class="c" href="#s08-D" title="Inchoate Offenses">D. 未完成罪</a><a class="c" href="#s08-E" title="Parties to a Crime">E. 犯罪参与人</a><a class="c" href="#s08-F" title="Defenses">F. 抗辩事由</a></div><div class="sj"><a class="s" href="#s09" title="Criminal Procedure">09 刑事诉讼程序</a><a class="c" href="#s09-A" title="Arrest, Search, and Seizure (4th Amendment)">A. 逮捕、搜查与扣押（第四修正案）</a><a class="c" href="#s09-B" title="Privilege Against Self-Incrimination (5th Amendment)">B. 不自证其罪特权（第五修正案）</a><a class="c" href="#s09-C" title="Sixth Amendment Rights">C. 第六修正案的权利</a><a class="c" href="#s09-D" title="Due Process Clause, Line-ups, &amp; Police-Arranged Identification Procedures">D. 正当程序条款、列队辨认与警方安排的辨认程序</a><a class="c" href="#s09-E" title="Exclusionary Rule &amp; Fruit of the Poisonous Tree Doctrine">E. 排除规则与毒树之果原则</a><a class="c" href="#s09-F" title="Guilty Pleas">F. 认罪答辩</a></div><div class="sj"><a class="s" href="#s10" title="Evidence">10 证据法</a><a class="c" href="#s10-A" title="Probative Value">A. 证明价值</a><a class="c" href="#s10-B" title="California Proposition 8">B. 加州第8号提案</a><a class="c" href="#s10-C" title="Policy Exclusions">C. 政策性排除</a><a class="c" href="#s10-D" title="Physical and Documentary Evidence">D. 实物证据与书证</a><a class="c" href="#s10-E" title="Character Evidence, Specific Bad Acts, &amp; Habit/Routine Practice">E. 品格证据、具体的不良行为与习惯或惯常做法</a><a class="c" href="#s10-F" title="Impeachment">F. 弹劾</a><a class="c" href="#s10-G" title="Presentation of Evidence">G. 证据的提出</a><a class="c" href="#s10-H" title="Judicial Notice">H. 司法认知</a><a class="c" href="#s10-I" title="Trial Objections">I. 审判中的异议</a><a class="c" href="#s10-J" title="Juror Conduct">J. 陪审员的行为</a><a class="c" href="#s10-K" title="Hearsay">K. 传闻</a><a class="c" href="#s10-L" title="Confrontation Clause (6th Amendment)">L. 对质条款（第六修正案）</a><a class="c" href="#s10-M" title="Privileges">M. 特权</a></div><div class="sj"><a class="s" href="#s11" title="Professional Responsibility">11 律师职业责任</a><a class="c" href="#s11-A" title="Formation &amp; Scope of Lawyer-Client Relationship">A. 律师与当事人关系的成立和范围</a><a class="c" href="#s11-B" title="Duty of Competence, Communication, &amp; Diligence">B. 称职、沟通与勤勉的义务</a><a class="c" href="#s11-C" title="Duty of Confidentiality">C. 保密义务</a><a class="c" href="#s11-D" title="Duty to Safeguard Property">D. 保管财产的义务</a><a class="c" href="#s11-E" title="Duty of Loyalty &amp; Conflict of Interest">E. 忠实义务与利益冲突</a><a class="c" href="#s11-F" title="Declining or Terminating Representation">F. 拒绝代理或终止代理</a><a class="c" href="#s11-G" title="Duties to the Court">G. 对法院的义务</a><a class="c" href="#s11-H" title="Duty of Fairness to Adversaries">H. 对对方的公平义务</a><a class="c" href="#s11-I" title="Compensation for Legal Services">I. 法律服务的报酬</a><a class="c" href="#s11-J" title="Information About Legal Services">J. 关于法律服务的信息</a><a class="c" href="#s11-K" title="Integrity of the Profession">K. 职业的廉正</a></div><div class="sj"><a class="s" href="#s12" title="Real Property">12 不动产法</a><a class="c" href="#s12-A" title="Present Estates &amp; Future Estates">A. 现有地产权与未来地产权</a><a class="c" href="#s12-B" title="Co-Tenancy">B. 共有</a><a class="c" href="#s12-C" title="Landlord &amp; Tenant Issues">C. 房东与承租人问题</a><a class="c" href="#s12-D" title="Covenants &amp; Equitable Servitudes">D. 约定与衡平地役</a><a class="c" href="#s12-E" title="Easements &amp; Licenses">E. 地役权与许可</a><a class="c" href="#s12-F" title="Fixtures">F. 附着物</a><a class="c" href="#s12-G" title="Adverse Possession">G. 时效占有</a><a class="c" href="#s12-H" title="Land Conveyances">H. 土地转让</a><a class="c" href="#s12-I" title="Title to Real Property">I. 不动产的产权</a><a class="c" href="#s12-J" title="Recording Statutes &amp; Bona Fide Purchasers">J. 登记法与善意买受人</a><a class="c" href="#s12-K" title="Mortgages/Security Interests">K. 按揭与担保权益</a><a class="c" href="#s12-L" title="Lateral Support">L. 侧向支撑</a><a class="c" href="#s12-M" title="Nuisance">M. 妨害</a><a class="c" href="#s12-N" title="Zoning Ordinances">N. 分区条例</a><a class="c" href="#s12-O" title="Fair Housing / Discrimination">O. 公平住房与歧视</a></div><div class="sj"><a class="s" href="#s13" title="Remedies">13 救济法</a><a class="c" href="#s13-A" title="Contracts – Legal Remedies">A. 合同：普通法上的救济</a><a class="c" href="#s13-B" title="Contracts – Equitable Remedies">B. 合同：衡平法上的救济</a><a class="c" href="#s13-C" title="Torts – Legal Remedies">C. 侵权：普通法上的救济</a><a class="c" href="#s13-D" title="Equitable Remedies">D. 衡平法上的救济</a><a class="c" href="#s13-E" title="Defenses">E. 抗辩</a></div><div class="sj"><a class="s" href="#s14" title="Torts">14 侵权法</a><a class="c" href="#s14-A" title="Intentional Torts">A. 故意侵权</a><a class="c" href="#s14-B" title="Intentional Tort Defenses">B. 故意侵权的抗辩</a><a class="c" href="#s14-C" title="Negligence">C. 过失</a><a class="c" href="#s14-D" title="Defenses to Negligence Claims">D. 过失请求的抗辩</a><a class="c" href="#s14-E" title="Negligent Infliction of Emotional Distress">E. 过失造成精神痛苦</a><a class="c" href="#s14-F" title="Respondeat Superior">F. 雇主责任</a><a class="c" href="#s14-G" title="Liability of Multiple Defendants">G. 多名被告的责任</a><a class="c" href="#s14-H" title="Survival Acts &amp; Wrongful Death Claims">H. 诉权存续法与不法致死之诉</a><a class="c" href="#s14-I" title="Economic &amp; Dignitary Torts">I. 经济侵权与人格尊严侵权</a><a class="c" href="#s14-J" title="Common Law Strict Liability">J. 普通法上的严格责任</a><a class="c" href="#s14-K" title="Products Liability">K. 产品责任</a></div><div class="sj"><a class="s" href="#s15" title="Trusts">15 信托法</a><a class="c" href="#s15-A" title="Trust Creation">A. 信托的设立</a><a class="c" href="#s15-B" title="Types of Trusts">B. 信托的种类</a><a class="c" href="#s15-C" title="Cy Pres Doctrine">C. 近似原则</a><a class="c" href="#s15-D" title="Restraints on Alienation &amp; Rights of Creditors">D. 转让限制与债权人的权利</a><a class="c" href="#s15-E" title="Modification of a Trust">E. 信托的变更</a><a class="c" href="#s15-F" title="Termination of a Trust">F. 信托的终止</a><a class="c" href="#s15-G" title="Powers &amp; Duties of Trustees">G. 受托人的权力和义务</a><a class="c" href="#s15-H" title="Challenging the Validity of a Trust">H. 对信托效力的质疑</a></div><div class="sj"><a class="s" href="#s16" title="Wills">16 遗嘱法</a><a class="c" href="#s16-A" title="Will Execution Requirements">A. 遗嘱的订立要件</a><a class="c" href="#s16-B" title="Terms and Components of a Will">B. 遗嘱的条款和组成部分</a><a class="c" href="#s16-C" title="Revocation of a Will">C. 遗嘱的撤销</a><a class="c" href="#s16-D" title="Challenging the Validity of a Will">D. 对遗嘱效力的质疑</a><a class="c" href="#s16-E" title="Rules Regarding How Assets Pass">E. 财产怎样移转的规则</a><a class="c" href="#s16-F" title="Intestate Estates &amp; Succession">F. 无遗嘱的遗产与继承</a><a class="c" href="#s16-G" title="Omitted Spouse &amp; Children">G. 被遗漏的配偶和子女</a></div></nav><main id="doc"><div id="wrap"><h1 id="s01"><span lang="en">01 Agency</span> 代理法</h1>
+<div id="levels" role="group" aria-label="按考频筛选，可多选">
+<button type="button" data-level="all" aria-pressed="true">全部</button>
+<button type="button" data-level="HIGH" aria-pressed="false" title="HIGH · 高频">High</button>
+<button type="button" data-level="MED" aria-pressed="false" title="MED · 中频">Mid</button>
+<button type="button" data-level="LOW" aria-pressed="false" title="LOW · 低频">Low</button>
+</div><div class="tally"><output id="count" aria-live="polite"></output><span id="hint">分色表示多档</span></div></div><div id="hits"><div id="summary" role="status"></div><div id="matches"></div></div><div class="sj"><a class="s" href="#s01" title="Agency">01 代理法</a><a class="c" href="#s01-A" title="Formation">A. 成立</a><a class="c" href="#s01-B" title="Contractual Liability of Principal and Agent">B. 本人与代理人的合同责任</a><a class="c" href="#s01-C" title="Vicarious Tort Liability">C. 替代侵权责任</a></div><div class="sj"><a class="s" href="#s02" title="Partnerships">02 合伙法</a><a class="c" href="#s02-A" title="Formation">A. 成立</a><a class="c" href="#s02-B" title="Power and Liability of Partners">B. 合伙人的权限与责任</a><a class="c" href="#s02-C" title="Rights of Partners Among Themselves">C. 合伙人之间的权利</a><a class="c" href="#s02-D" title="Duties Owed by Partners">D. 合伙人的义务</a><a class="c" href="#s02-E" title="Dissolution &amp; Winding-Up">E. 解散与清算</a></div><div class="sj"><a class="s" href="#s03" title="Corporations">03 公司法</a><a class="c" href="#s03-A" title="Formation of a Corporation">A. 公司的成立</a><a class="c" href="#s03-B" title="Formation of a Limited Liability Company (LLC)">B. 有限责任公司（LLC）的成立</a><a class="c" href="#s03-C" title="Pre-Formation Contract Liability">C. 公司成立前的合同责任</a><a class="c" href="#s03-D" title="Corporate Powers">D. 公司的权力</a><a class="c" href="#s03-E" title="Shareholder Liability &amp; Piercing the Veil">E. 股东责任与揭开公司面纱</a><a class="c" href="#s03-F" title="Corporate Finance">F. 公司融资</a><a class="c" href="#s03-G" title="Shareholders">G. 股东</a><a class="c" href="#s03-H" title="Directors and Officers">H. 董事和高级职员</a><a class="c" href="#s03-I" title="Fiduciary Duties">I. 信义义务</a><a class="c" href="#s03-J" title="Shareholder Litigation">J. 股东诉讼</a><a class="c" href="#s03-K" title="Fundamental Changes">K. 重大变更</a><a class="c" href="#s03-L" title="Federal Securities Laws">L. 联邦证券法</a><a class="c" href="#s03-M" title="Dissolution">M. 解散</a></div><div class="sj"><a class="s" href="#s04" title="Civil Procedure">04 民事诉讼程序</a><a class="c" href="#s04-A" title="Subject Matter Jurisdiction: California State Courts">A. 事物管辖权：加州州法院</a><a class="c" href="#s04-B" title="Subject Matter Jurisdiction: Federal Courts">B. 事物管辖权：联邦法院</a><a class="c" href="#s04-C" title="Removal and Remand">C. 移送与发回</a><a class="c" href="#s04-D" title="Venue">D. 审判地</a><a class="c" href="#s04-E" title="Personal Jurisdiction">E. 对人管辖权</a><a class="c" href="#s04-F" title="Service of Process and Notice">F. 送达与通知</a><a class="c" href="#s04-G" title="Law Applied by Federal Courts">G. 联邦法院适用的法律</a><a class="c" href="#s04-H" title="Pleadings">H. 诉答文书</a><a class="c" href="#s04-I" title="Joinder of Parties &amp; Claims">I. 当事人与请求的合并</a><a class="c" href="#s04-J" title="Discovery">J. 证据发现</a><a class="c" href="#s04-K" title="Motions">K. 动议</a><a class="c" href="#s04-L" title="Trial">L. 审判</a><a class="c" href="#s04-M" title="Appeals">M. 上诉</a><a class="c" href="#s04-N" title="Claim Preclusion &amp; Issue Preclusion">N. 请求排除与争点排除</a><a class="c" href="#s04-O" title="Choice of Law">O. 法律选择</a></div><div class="sj"><a class="s" href="#s05" title="Community Property">05 夫妻共同财产</a><a class="c" href="#s05-A" title="Basic Presumptions">A. 基本推定</a><a class="c" href="#s05-B" title="End of the Economic Community">B. 经济共同体的终止</a><a class="c" href="#s05-C" title="Marriage &amp; Alternatives">C. 婚姻及其替代形式</a><a class="c" href="#s05-D" title="Right &amp; Duties of Spouses">D. 配偶的权利和义务</a><a class="c" href="#s05-E" title="General Characterizations of Property">E. 财产性质的一般认定</a><a class="c" href="#s05-F" title="Specific Characterizations of Property">F. 财产性质的具体认定</a><a class="c" href="#s05-G" title="Reimbursements">G. 补偿</a><a class="c" href="#s05-H" title="Agreements that Change Characterization of Property">H. 改变财产性质的协议</a><a class="c" href="#s05-I" title="Rights of Creditors">I. 债权人的权利</a><a class="c" href="#s05-J" title="Distribution of Community Assets &amp; Debts Upon Divorce">J. 离婚时共同资产和债务的分配</a></div><div class="sj"><a class="s" href="#s06" title="Constitutional Law">06 宪法</a><a class="c" href="#s06-A" title="Constitutional Limits on Federal Court Jurisdiction">A. 宪法对联邦法院管辖权的限制</a><a class="c" href="#s06-B" title="Justiciability">B. 可诉性</a><a class="c" href="#s06-C" title="Powers of Congress">C. 国会的权力</a><a class="c" href="#s06-D" title="Powers of the President">D. 总统的权力</a><a class="c" href="#s06-E" title="Federal Interbranch Relationships">E. 联邦各部门之间的关系</a><a class="c" href="#s06-F" title="Intergovernmental Immunities">F. 政府之间的豁免</a><a class="c" href="#s06-G" title="Federalism Based Limits on State Authority">G. 联邦制对州权力的限制</a><a class="c" href="#s06-H" title="Governmental Action">H. 政府行为</a><a class="c" href="#s06-I" title="Incorporation Doctrine">I. 并入原则</a><a class="c" href="#s06-J" title="Prohibition Against Involuntary Servitude (13th Amendment)">J. 禁止强迫劳役（第十三修正案）</a><a class="c" href="#s06-K" title="Due Process (5th &amp; 14th Amendments)">K. 正当程序（第五和第十四修正案）</a><a class="c" href="#s06-L" title="Equal Protection (5th &amp; 14th Amendments)">L. 平等保护（第五和第十四修正案）</a><a class="c" href="#s06-M" title="Takings (5th Amendment)">M. 征收（第五修正案）</a><a class="c" href="#s06-N" title="Privileges and Immunities Clauses">N. 特权与豁免条款</a><a class="c" href="#s06-O" title="Overview of 1st Amendment Protections">O. 第一修正案保护的概述</a><a class="c" href="#s06-P" title="Freedom of Religion (1st Amendment)">P. 宗教自由（第一修正案）</a><a class="c" href="#s06-Q" title="Freedom of Speech (1st Amendment)">Q. 言论自由（第一修正案）</a><a class="c" href="#s06-R" title="Freedom of Association (1st Amendment)">R. 结社自由（第一修正案）</a></div><div class="sj"><a class="s" href="#s07" title="Contracts">07 合同法</a><a class="c" href="#s07-A" title="Applicable Law">A. 适用的法律</a><a class="c" href="#s07-B" title="Formation of Contracts">B. 合同的成立</a><a class="c" href="#s07-C" title="Defenses to Enforceability">C. 对可执行性的抗辩</a><a class="c" href="#s07-D" title="Modification of Contracts">D. 合同的变更</a><a class="c" href="#s07-E" title="Contract Content &amp; Meaning">E. 合同的内容与含义</a><a class="c" href="#s07-F" title="Performance, Breach, &amp; Discharge">F. 履行、违约与义务解除</a><a class="c" href="#s07-G" title="Warranties in Sales of Goods Contracts">G. 货物买卖合同中的担保</a><a class="c" href="#s07-H" title="Third-Party Issues">H. 第三人问题</a></div><div class="sj"><a class="s" href="#s08" title="Criminal Law">08 刑法</a><a class="c" href="#s08-A" title="Homicide">A. 杀人罪</a><a class="c" href="#s08-B" title="Other Crimes Against the Person">B. 其他侵害人身的犯罪</a><a class="c" href="#s08-C" title="Theft Crimes">C. 盗窃类犯罪</a><a class="c" href="#s08-D" title="Inchoate Offenses">D. 未完成罪</a><a class="c" href="#s08-E" title="Parties to a Crime">E. 犯罪参与人</a><a class="c" href="#s08-F" title="Defenses">F. 抗辩事由</a></div><div class="sj"><a class="s" href="#s09" title="Criminal Procedure">09 刑事诉讼程序</a><a class="c" href="#s09-A" title="Arrest, Search, and Seizure (4th Amendment)">A. 逮捕、搜查与扣押（第四修正案）</a><a class="c" href="#s09-B" title="Privilege Against Self-Incrimination (5th Amendment)">B. 不自证其罪特权（第五修正案）</a><a class="c" href="#s09-C" title="Sixth Amendment Rights">C. 第六修正案的权利</a><a class="c" href="#s09-D" title="Due Process Clause, Line-ups, &amp; Police-Arranged Identification Procedures">D. 正当程序条款、列队辨认与警方安排的辨认程序</a><a class="c" href="#s09-E" title="Exclusionary Rule &amp; Fruit of the Poisonous Tree Doctrine">E. 排除规则与毒树之果原则</a><a class="c" href="#s09-F" title="Guilty Pleas">F. 认罪答辩</a></div><div class="sj"><a class="s" href="#s10" title="Evidence">10 证据法</a><a class="c" href="#s10-A" title="Probative Value">A. 证明价值</a><a class="c" href="#s10-B" title="California Proposition 8">B. 加州第8号提案</a><a class="c" href="#s10-C" title="Policy Exclusions">C. 政策性排除</a><a class="c" href="#s10-D" title="Physical and Documentary Evidence">D. 实物证据与书证</a><a class="c" href="#s10-E" title="Character Evidence, Specific Bad Acts, &amp; Habit/Routine Practice">E. 品格证据、具体的不良行为与习惯或惯常做法</a><a class="c" href="#s10-F" title="Impeachment">F. 弹劾</a><a class="c" href="#s10-G" title="Presentation of Evidence">G. 证据的提出</a><a class="c" href="#s10-H" title="Judicial Notice">H. 司法认知</a><a class="c" href="#s10-I" title="Trial Objections">I. 审判中的异议</a><a class="c" href="#s10-J" title="Juror Conduct">J. 陪审员的行为</a><a class="c" href="#s10-K" title="Hearsay">K. 传闻</a><a class="c" href="#s10-L" title="Confrontation Clause (6th Amendment)">L. 对质条款（第六修正案）</a><a class="c" href="#s10-M" title="Privileges">M. 特权</a></div><div class="sj"><a class="s" href="#s11" title="Professional Responsibility">11 律师职业责任</a><a class="c" href="#s11-A" title="Formation &amp; Scope of Lawyer-Client Relationship">A. 律师与当事人关系的成立和范围</a><a class="c" href="#s11-B" title="Duty of Competence, Communication, &amp; Diligence">B. 称职、沟通与勤勉的义务</a><a class="c" href="#s11-C" title="Duty of Confidentiality">C. 保密义务</a><a class="c" href="#s11-D" title="Duty to Safeguard Property">D. 保管财产的义务</a><a class="c" href="#s11-E" title="Duty of Loyalty &amp; Conflict of Interest">E. 忠实义务与利益冲突</a><a class="c" href="#s11-F" title="Declining or Terminating Representation">F. 拒绝代理或终止代理</a><a class="c" href="#s11-G" title="Duties to the Court">G. 对法院的义务</a><a class="c" href="#s11-H" title="Duty of Fairness to Adversaries">H. 对对方的公平义务</a><a class="c" href="#s11-I" title="Compensation for Legal Services">I. 法律服务的报酬</a><a class="c" href="#s11-J" title="Information About Legal Services">J. 关于法律服务的信息</a><a class="c" href="#s11-K" title="Integrity of the Profession">K. 职业的廉正</a></div><div class="sj"><a class="s" href="#s12" title="Real Property">12 不动产法</a><a class="c" href="#s12-A" title="Present Estates &amp; Future Estates">A. 现有地产权与未来地产权</a><a class="c" href="#s12-B" title="Co-Tenancy">B. 共有</a><a class="c" href="#s12-C" title="Landlord &amp; Tenant Issues">C. 房东与承租人问题</a><a class="c" href="#s12-D" title="Covenants &amp; Equitable Servitudes">D. 约定与衡平地役</a><a class="c" href="#s12-E" title="Easements &amp; Licenses">E. 地役权与许可</a><a class="c" href="#s12-F" title="Fixtures">F. 附着物</a><a class="c" href="#s12-G" title="Adverse Possession">G. 时效占有</a><a class="c" href="#s12-H" title="Land Conveyances">H. 土地转让</a><a class="c" href="#s12-I" title="Title to Real Property">I. 不动产的产权</a><a class="c" href="#s12-J" title="Recording Statutes &amp; Bona Fide Purchasers">J. 登记法与善意买受人</a><a class="c" href="#s12-K" title="Mortgages/Security Interests">K. 按揭与担保权益</a><a class="c" href="#s12-L" title="Lateral Support">L. 侧向支撑</a><a class="c" href="#s12-M" title="Nuisance">M. 妨害</a><a class="c" href="#s12-N" title="Zoning Ordinances">N. 分区条例</a><a class="c" href="#s12-O" title="Fair Housing / Discrimination">O. 公平住房与歧视</a></div><div class="sj"><a class="s" href="#s13" title="Remedies">13 救济法</a><a class="c" href="#s13-A" title="Contracts – Legal Remedies">A. 合同：普通法上的救济</a><a class="c" href="#s13-B" title="Contracts – Equitable Remedies">B. 合同：衡平法上的救济</a><a class="c" href="#s13-C" title="Torts – Legal Remedies">C. 侵权：普通法上的救济</a><a class="c" href="#s13-D" title="Equitable Remedies">D. 衡平法上的救济</a><a class="c" href="#s13-E" title="Defenses">E. 抗辩</a></div><div class="sj"><a class="s" href="#s14" title="Torts">14 侵权法</a><a class="c" href="#s14-A" title="Intentional Torts">A. 故意侵权</a><a class="c" href="#s14-B" title="Intentional Tort Defenses">B. 故意侵权的抗辩</a><a class="c" href="#s14-C" title="Negligence">C. 过失</a><a class="c" href="#s14-D" title="Defenses to Negligence Claims">D. 过失请求的抗辩</a><a class="c" href="#s14-E" title="Negligent Infliction of Emotional Distress">E. 过失造成精神痛苦</a><a class="c" href="#s14-F" title="Respondeat Superior">F. 雇主责任</a><a class="c" href="#s14-G" title="Liability of Multiple Defendants">G. 多名被告的责任</a><a class="c" href="#s14-H" title="Survival Acts &amp; Wrongful Death Claims">H. 诉权存续法与不法致死之诉</a><a class="c" href="#s14-I" title="Economic &amp; Dignitary Torts">I. 经济侵权与人格尊严侵权</a><a class="c" href="#s14-J" title="Common Law Strict Liability">J. 普通法上的严格责任</a><a class="c" href="#s14-K" title="Products Liability">K. 产品责任</a></div><div class="sj"><a class="s" href="#s15" title="Trusts">15 信托法</a><a class="c" href="#s15-A" title="Trust Creation">A. 信托的设立</a><a class="c" href="#s15-B" title="Types of Trusts">B. 信托的种类</a><a class="c" href="#s15-C" title="Cy Pres Doctrine">C. 近似原则</a><a class="c" href="#s15-D" title="Restraints on Alienation &amp; Rights of Creditors">D. 转让限制与债权人的权利</a><a class="c" href="#s15-E" title="Modification of a Trust">E. 信托的变更</a><a class="c" href="#s15-F" title="Termination of a Trust">F. 信托的终止</a><a class="c" href="#s15-G" title="Powers &amp; Duties of Trustees">G. 受托人的权力和义务</a><a class="c" href="#s15-H" title="Challenging the Validity of a Trust">H. 对信托效力的质疑</a></div><div class="sj"><a class="s" href="#s16" title="Wills">16 遗嘱法</a><a class="c" href="#s16-A" title="Will Execution Requirements">A. 遗嘱的订立要件</a><a class="c" href="#s16-B" title="Terms and Components of a Will">B. 遗嘱的条款和组成部分</a><a class="c" href="#s16-C" title="Revocation of a Will">C. 遗嘱的撤销</a><a class="c" href="#s16-D" title="Challenging the Validity of a Will">D. 对遗嘱效力的质疑</a><a class="c" href="#s16-E" title="Rules Regarding How Assets Pass">E. 财产怎样移转的规则</a><a class="c" href="#s16-F" title="Intestate Estates &amp; Succession">F. 无遗嘱的遗产与继承</a><a class="c" href="#s16-G" title="Omitted Spouse &amp; Children">G. 被遗漏的配偶和子女</a></div></nav><main id="doc"><div id="wrap"><h1 id="s01"><span lang="en">01 Agency</span> 代理法</h1>
 <h2 id="s01-A"><span lang="en">A. Formation</span> 成立</h2>
 <article id="s01-A1"><h3><a href="#s01-A1">A.1</a><span><span lang="en">Creation of Agency Relationship</span> 代理关系的成立</span><span class="stats" title="2 of 49 exams · p. 1"><b class="MED">MED</b> 2 / 49 次考试</span></h3><ul class="ep-tree"><li class="node"><p lang="en" class="ep-en">An agent is a <strong class="ink-key">person or entity that acts on behalf of another – the principal</strong>.</p><p lang="zh-CN" class="ep-zh">代理人是<strong class="ink-key">代表他人行事的人或实体，这个“他人”就是本人</strong>。</p></li><li class="node"><p lang="en" class="ep-en">Agency is a fiduciary relationship, and exists if there is:</p><p lang="zh-CN" class="ep-zh">代理是一种信义关系，须<strong class="ink-logic">同时具备</strong>下列各项才成立：</p><ul><li class="node"><p lang="en" class="ep-en"><span class="ep-num">(1)</span> <strong class="ink-key">assent/consent</strong> (a formal or informal agreement between the principal and the agent);</p><p lang="zh-CN" class="ep-zh"><span class="ep-num">(1)</span> <strong class="ink-key">同意</strong>（本人与代理人之间正式或非正式的合意）</p></li><li class="node"><p lang="en" class="ep-en"><span class="ep-num">(2)</span> <strong class="ink-key">benefit</strong> (the agent’s conduct on behalf of the principal primarily benefits the principal);</p><p lang="zh-CN" class="ep-zh"><span class="ep-num">(2)</span> <strong class="ink-key">利益</strong>（代理人代表本人所做的事，主要是为了本人的利益）</p></li><li class="node"><p lang="en" class="ep-en"><span class="ep-num">(3)</span> <strong class="ink-logic">AND</strong> <strong class="ink-key">control</strong> (the principal has the right to control the agent by being able to supervise the agent’s performance – the degree of control does not need to be significant).</p><p lang="zh-CN" class="ep-zh"><span class="ep-num">(3)</span> <strong class="ink-key">控制</strong>（本人有权控制代理人，能够监督代理人的工作；控制的程度不必很高）。</p></li></ul></li></ul></article>
 <h2 id="s01-B"><span lang="en">B. Contractual Liability of Principal and Agent</span> 本人与代理人的合同责任</h2>
@@ -950,10 +1011,94 @@ h3 a{white-space:nowrap}
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const wrap=$('#wrap'),toc=$('#toc'),bar=$('#bar'),menu=$('#tg'),query=$('#query'),hits=$('#matches'),top=$('#top');
-const blocks=$$('#wrap [id]'), anchors=new Map($$('.sj a').map(a=>[a.hash.slice(1),a]));
+const anchors=new Map($$('.sj a').map(a=>[a.hash.slice(1),a]));
 const store='california-essay-f26';
 let state={},scale=1,active,frame,delay,found;
 try{state=JSON.parse(localStorage.getItem(store))||{}}catch{}
+const tiers=['HIGH','MED','LOW'];
+const selected=new Set(), sections=new Map(),rulesById=new Map();
+const original=$$('#wrap [id]');
+let blocks=original;
+function bubble(code,rank){
+ const b=document.createElement('span');b.className='bubble '+rank;b.textContent=code;return b
+}
+function showSection(ch,open){
+ ch.list.hidden=!open;
+ ch.toggle.setAttribute('aria-expanded',String(open));
+ ch.toggle.setAttribute('aria-label',(open?'收起':'展开')+ch.label+'的知识点')
+}
+function mount(){
+ let ch;
+ for(const b of original){
+  if(b.matches('h2')){
+   const a=anchors.get(b.id),label=a.textContent,code=label[0];
+   const head=document.createElement('div'),toggle=document.createElement('button'),list=document.createElement('div');
+   const dot=bubble(code,''),text=document.createElement('span');text.className='caption';text.textContent=label.slice(3);
+   a.replaceChildren(dot,text);a.before(head);head.className='entry';head.append(a,toggle);
+   head.after(list);list.className='points';list.id='points-'+b.id;
+   toggle.type='button';toggle.className='fold';toggle.setAttribute('aria-controls',list.id);
+   const section={a,b,head,toggle,list,label,dot,items:[],name:a.title};
+   sections.set(b.id,section);ch=section;
+   showSection(ch,false);toggle.onclick=()=>showSection(section,list.hidden)
+  }else if(b.matches('article')){
+   const t=b.querySelector('h3'),rank=t.querySelector('.stats b').textContent;
+   const code=t.firstElementChild.textContent,english=t.children[1].firstElementChild.textContent;
+   const chinese=t.children[1].lastChild.textContent.trim(),freq=t.querySelector('.stats').title;
+   const a=document.createElement('a'),text=document.createElement('span');
+   a.className='rule';a.href='#'+b.id;text.className='caption';text.textContent=chinese;
+   a.title=english+' · '+rank+' · '+freq;a.setAttribute('aria-label',code+' '+chinese+' · '+rank+' · '+freq);
+   a.append(bubble(code,rank),text);ch.list.append(a);
+   const item={a,b,rank,code,ch};ch.items.push(item);rulesById.set(b.id,item)
+  }
+ }
+}
+function applyLevels(){
+ const counts={HIGH:0,MED:0,LOW:0};let n=0;
+ for(const ch of sections.values()){
+  const seen=new Set();
+  for(const {b,a,rank} of ch.items){
+   counts[rank]++;
+   b.hidden=a.hidden=selected.size>0&&!selected.has(rank);
+   if(!b.hidden){n++;seen.add(rank)}
+  }
+  const levels=tiers.filter(t=>seen.has(t));
+  ch.b.hidden=ch.head.hidden=!levels.length;
+  showSection(ch,selected.size>0&&!!levels.length);
+  if(!levels.length)continue;
+  const colors=levels.map(x=>'var(--'+x.toLowerCase()+')');
+  ch.dot.style.background=colors.length===1?colors[0]:'conic-gradient('+colors.map((x,i)=>x+' '+(100*i/colors.length)+'% '+(100*(i+1)/colors.length)+'%').join(',')+')';
+  const title=levels.map(t=>t+' × '+ch.items.filter(r=>r.rank===t).length).join(' · ');
+  ch.a.title=ch.name+' · '+title;ch.a.setAttribute('aria-label',ch.label+' · '+title)
+ }
+ for(const a of $$('.sj .s')){
+  const sub=document.getElementById(a.hash.slice(1)),call=sub.nextElementSibling;
+  sub.hidden=a.parentElement.hidden=!a.parentElement.querySelector('.entry:not([hidden])');
+  if(call.matches('.ep-call'))call.hidden=sub.hidden
+ }
+ blocks=original.filter(e=>!e.hidden);
+ for(const btn of $$('#levels button')){
+  const tier=btn.dataset.level;
+  btn.setAttribute('aria-pressed',tier==='all'?String(!selected.size):String(selected.has(tier)));
+  if(tier!=='all')btn.title=tier+' · '+counts[tier]+' 条'
+ }
+ $('#count').textContent=n+' / '+rulesById.size+' 条';
+ $('#hint').textContent=selected.size===1?'可多选':'分色表示多档';
+ active=null
+}
+function changeLevels(level){
+ const prev=first(),oldIndex=original.indexOf(prev),pos=snapshot();
+ if(level==='all')selected.clear();
+ else if(selected.has(level))selected.delete(level);
+ else selected.add(level);
+ if(selected.size===tiers.length)selected.clear();
+ applyLevels();
+ const current=!prev.hidden?prev:blocks.find(b=>original.indexOf(b)>oldIndex)||blocks[blocks.length-1];
+ if(location.hash)try{history.replaceState(null,'','#'+current.id)}catch{}
+ go(current,prev===current?pos.offset:0);
+ search()
+}
+$('#levels').onclick=ev=>{const btn=ev.target.closest('button');if(btn)changeLevels(btn.dataset.level)};
+
 function measure(){return top.offsetHeight+6}
 function first(){
  let l=0,r=blocks.length,limit=measure()+5;
@@ -964,17 +1109,18 @@ function follow(force){
  const b=first(),id=b.id.replace(/([A-Z])\d+$/,'$1'),link=anchors.get(id);
  if(!link||(active===b&&!force))return;
  active=b;
- const sub=link.parentNode.firstElementChild;
+ const sub=anchors.get(id.split('-')[0]),ch=sections.get(id),row=rulesById.get(b.id);
+ const point=row&&!ch.list.hidden?row.a:link;
  $$('.sj .cur').forEach(a=>{a.classList.remove('cur');a.removeAttribute('aria-current')});
- link.classList.add('cur');sub.classList.add('cur');link.setAttribute('aria-current','location');
- $('#where').textContent=sub.textContent.slice(3)+(sub===link?'':' · '+(b.matches('article')?b.querySelector('a').textContent+' '+link.textContent.slice(3):link.textContent));
+ link.classList.add('cur');sub.classList.add('cur');point.classList.add('cur');point.setAttribute('aria-current','location');
+ $('#where').textContent=sub.textContent.slice(3)+(sub===link?'':' · '+(b.matches('article')?b.querySelector('a').textContent+' '+ch.label.slice(3):ch.label));
  if(toc.classList.contains('searching'))return;
- const rect=link.getBoundingClientRect(),h=bar.getBoundingClientRect().bottom;
+ const rect=point.getBoundingClientRect(),h=innerHeight<=490?0:bar.getBoundingClientRect().bottom;
  if(rect.top<h+1||rect.bottom>innerHeight-6)toc.scrollTop+=rect.top-h-Math.max(0,(innerHeight-h)*.28)
 }
 function snapshot(){
  let b=first(),r=b.getBoundingClientRect();
- return {id:b.id,offset:Math.max(0,(measure()-r.top)/r.height),scale}
+ return {id:b.id,levels:[...selected],offset:Math.max(0,(measure()-r.top)/r.height),scale}
 }
 function save(){try{localStorage.setItem(store,JSON.stringify(snapshot()))}catch{}}
 function go(b,ratio=0){
@@ -1034,6 +1180,7 @@ function search(){
  if(!q){follow(true);return}
  const list=[];
  for(const r of records){
+  if(r.b.hidden)continue;
   const start=r.text.toLowerCase().indexOf(q);
   if(start>=0)list.push({...r,start})
  }
@@ -1044,7 +1191,9 @@ function search(){
   while(cursor<end){
    const {e,b,label,text,start}=list[cursor++];
    const a=document.createElement('a'),small=document.createElement('small'),m=document.createElement('mark');
-   small.textContent=label;m.textContent=text.slice(start,start+q.length);
+   small.textContent=label;
+   const point=rulesById.get(b.id);if(point)small.prepend(bubble(point.code,point.rank));
+   m.textContent=text.slice(start,start+q.length);
    a.href='#'+b.id;
    a.append(small,(start>28?'…':'')+text.slice(Math.max(0,start-28),start),m,text.slice(start+q.length,start+q.length+60));
    a.onclick=ev=>{ev.preventDefault();hits.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','location');mark(e,start,q.length);jump(b,e)};
@@ -1069,9 +1218,18 @@ document.addEventListener('click',ev=>{
 });
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&ev.target!==query)menu.checked=false});
 function fragment(){return document.getElementById(location.hash.slice(1))}
-addEventListener('hashchange',()=>go(fragment()));
+addEventListener('hashchange',()=>{
+ const b=fragment();if(!b||!original.includes(b))return;
+ if(b.hidden){selected.clear();applyLevels()}
+ query.value='';search();go(b)
+});
+mount();
+for(const t of state.levels||[])if(tiers.includes(t))selected.add(t);
+applyLevels();
 query.value='';size(Number(state.scale)||1);
-const target=fragment();
-go(target||document.getElementById(state.id)||blocks[0],target?0:state.offset||0);
+const target=original.includes(fragment())?fragment():null;
+if(target?.hidden){selected.clear();applyLevels()}
+const saved=blocks.find(b=>b.id===state.id);
+go(target||saved||blocks[0],target||!saved?0:state.offset||0);
 })();
 </script></body></html>
