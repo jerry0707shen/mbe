@@ -298,6 +298,82 @@ h3 a{white-space:nowrap}
  .review .recall{padding-inline:2px}
 }
 @media print{.review{display:none}}
+/* Contracts · bilingual review */
+.ct-scope{--ct-accent:#174e84;--ct-pad:#eef5fc;--ct-mark:#136858;--ct-tint:#eef8f4;--ct-warn:#a1301e;--ct-rule:#d9e3ed;--ct-muted:#4d6277;display:flow-root}
+@media(prefers-color-scheme:dark){
+ .ct-scope{--ct-accent:#a7d3fc;--ct-pad:#1c3043;--ct-mark:#81d8bb;--ct-tint:#19342e;--ct-warn:#ffaa8d;--ct-rule:#394957;--ct-muted:#b4c4d5}
+}
+.ct-scope #s07{margin-bottom:0;border-radius:7px 7px 0 0;background:#183b5d}
+.ct-dock{background:var(--bg);position:sticky;top:var(--ct-top,0px);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:6px 0;gap:5px;border-bottom:1px solid var(--ct-rule);font-size:14px}
+.ct-tabs{display:inline-flex;gap:2px;background:var(--chrome2);padding:3px;border-radius:9px}
+.ct-scope .ct-btn{font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;background:transparent;color:var(--ct-accent);padding:8px 13px;min-height:33px;border:0;border-radius:6px;cursor:pointer;touch-action:manipulation}
+.ct-tabs .ct-btn{color:var(--sub)}
+.ct-tabs .ct-btn[aria-pressed=true]{background:#1b507e;color:#fff;box-shadow:0 1px 3px #0a284125}
+.ct-btn:focus-visible{outline:2px solid var(--ct-accent);outline-offset:2px}
+.ct-dock small{font-size:12px;color:var(--ct-muted);font-weight:600;padding-inline:3px;font-variant-numeric:tabular-nums}
+.ct-scope .ct-dock .ct-retest{background:var(--ct-pad);padding-inline:10px}
+.ct-scope h2{margin-top:.65em}
+.ct-scope h3{align-items:center;line-height:1.32;padding:.62em 0 .38em}
+.ct-scope h3 a{color:var(--ct-accent)}
+.ct-scope article{padding-bottom:.6em}
+.ct-scope .ct-row{display:grid;grid-template-columns:clamp(84px,12%,125px) minmax(0,1fr) minmax(0,.94fr);border-bottom:1px solid var(--ct-rule);align-items:stretch}
+.ct-scope .ct-row:first-child{border-top:1px solid var(--ct-rule)}
+.ct-scope .ct-row p{padding:.38em .65em;line-height:1.4;overflow-wrap:anywhere}
+.ct-scope .ct-row .ct-label{font-size:.81em;color:var(--ct-accent);background:var(--ct-pad);font-weight:700;align-self:stretch;line-height:1.25;display:flex;align-items:center;gap:.48em;padding:.4em .5em}
+.ct-label:before{content:attr(data-no);font-weight:500;opacity:.72;font-size:.88em;font-variant-numeric:tabular-nums}
+.ct-row p[lang=zh-CN]{border-left:1px solid var(--ct-rule);font-size:.95em;line-height:1.5}
+.ct-row strong{font-weight:700;color:var(--ct-accent)}
+.ct-row .ct-op{font-size:.88em;letter-spacing:.035em;color:var(--ct-warn);font-weight:800}
+.ct-scope .ct-spot{display:flex;align-items:baseline;gap:.45em;padding:.48em .62em;font-size:.91em;line-height:1.5;margin-top:.4em;color:var(--ink);background:var(--ct-tint);border-left:3px solid var(--ct-mark);border-radius:0 5px 5px 0}
+.ct-spot b,.ct-spot .ct-go{color:var(--ct-mark);font-weight:700;flex:none}
+.ct-scope .ct-why:before{content:' → ';font-weight:800;color:var(--ct-mark)}
+.ct-footer{display:flex;justify-content:flex-end;gap:4px}
+.ct-scope .ct-more{padding:5px 3px 3px 7px;min-height:30px;color:var(--ct-muted);font-size:12px}
+.ct-more:after{display:inline-block;content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 5px 3px 9px}
+.ct-more[aria-expanded=true]:after{transform:rotate(225deg);margin-bottom:0}
+.ct-scope .ct-prompt{display:flex;justify-content:space-between;align-items:center;gap:.8em;background:var(--ct-pad);border-radius:6px;padding:.48em .62em;margin-bottom:.32em}
+.ct-prompt p{font-size:.97em;line-height:1.5}
+.ct-prompt .ct-tag{color:var(--ct-accent);font-weight:700;font-size:.84em;padding-right:.72em}
+.ct-prompt .ct-btn{background:#1b507e;color:#fff;flex-shrink:0}
+.ct-scope .ct-original{padding-top:.2em}
+.ct-scope .ct-sample{display:block;color:var(--ct-muted);font-size:.9em;margin-top:.22em}
+@media(hover:hover){.ct-scope .ct-btn:hover{filter:brightness(1.13);text-decoration:underline;text-underline-offset:3px}}
+@media(max-width:950px){
+ .ct-scope .ct-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:.3em 0 .22em}
+ .ct-scope .ct-row .ct-label{grid-column:1/-1;justify-self:start;align-self:center;font-size:.82em;border-radius:4px;padding:.25em .45em;margin:0 0 .12em}
+ .ct-scope .ct-row p[lang=en]{padding:.2em .6em .2em .1em}
+ .ct-scope .ct-row p[lang=zh-CN]{padding:.2em .1em .2em .6em}
+}
+@media(pointer:coarse){.ct-scope .ct-btn{min-height:38px}.ct-scope .ct-more{min-height:35px}}
+@media(max-width:540px){
+ .ct-dock .ct-btn{padding:7px 9px;font-size:12.5px}
+ .ct-tabs{gap:1px;padding:2px}
+ .ct-dock small{font-size:11px}
+ .ct-scope .ct-prompt{align-items:flex-start;flex-direction:column;gap:.32em}
+ .ct-prompt .ct-btn{align-self:flex-end}
+ .ct-spot{flex-wrap:wrap;row-gap:0!important}
+ .ct-spot b{font-size:.93em}
+ .ct-scope .ct-dock .ct-retest{padding-inline:6px}
+}
+@media(max-width:365px){.ct-dock small{display:none}.ct-dock .ct-btn{padding-inline:5px}}
+@media print{
+ .ct-dock,.ct-scope .ct-prompt,.ct-scope .ct-footer{display:none}
+ .ct-scope .ct-row,.ct-scope .ct-spot{break-inside:avoid}
+ #wrap .ct-scope .ct-answers[hidden]{display:block!important}
+ #wrap .ct-scope[data-mode=full] .ct-answers[hidden]{display:none!important}
+}
+#wrap .ct-scope :is(h2,article){scroll-margin-top:calc(var(--ct-top,0px) + var(--ct-dh,57px) + 7px)}
+.ct-scope .ct-label:before{flex:none;white-space:nowrap}
+.ct-scope .ct-label{hyphens:auto}
+.ct-memo{display:flex;align-items:baseline;gap:.7em;padding:.38em .65em .38em .57em;background:#fff6e5;color:#6b410c;border-radius:5px 5px 0 0;border-left:3px solid #d88c1c;font-size:.94em;font-weight:650}
+.ct-memo b{font-size:.86em;flex:none}
+.ct-memo .ct-op{color:#a22921;font-size:.94em}
+@media(prefers-color-scheme:dark){
+ .ct-memo{background:#362c20;color:#ffda9e}.ct-memo .ct-op{color:#ffb095}
+}
+@media(min-width:951px){
+ .ct-scope .ct-row{grid-template-columns:clamp(127px,13%,151px) minmax(0,1fr) minmax(0,.94fr)}
+}
 </style></head>
 <body>
 <input class="st" type="checkbox" id="tg" aria-hidden="true" tabindex="-1">
@@ -1202,7 +1278,7 @@ function applyLevels(){
   sub.hidden=a.parentElement.hidden=!a.parentElement.querySelector('.entry:not([hidden])');
   if(call.matches('.ep-call'))call.hidden=sub.hidden
  }
- blocks=original.filter(e=>!e.hidden);
+ blocks=original.filter(e=>!e.hidden);ctUpdate();
  for(const btn of $$('#levels button')){
   const tier=btn.dataset.level;
   btn.setAttribute('aria-pressed',tier==='all'?String(!selected.size):String(selected.has(tier)));
@@ -1226,7 +1302,7 @@ function changeLevels(level){
 }
 $('#levels').onclick=ev=>{const btn=ev.target.closest('button');if(btn)changeLevels(btn.dataset.level)};
 
-function measure(){return top.offsetHeight+6}
+function measure(target){return top.offsetHeight+6+ctHeight(target)}
 function first(){
  let l=0,r=blocks.length,limit=measure()+5;
  while(l+1<r){const m=(l+r)>>1;if(blocks[m].getBoundingClientRect().top<=limit)l=m;else r=m}
@@ -1254,7 +1330,7 @@ function save(){try{localStorage.setItem(store,JSON.stringify(snapshot()))}catch
 function go(b,ratio=0){
  if(!b)return;
  const r=b.getBoundingClientRect();
- scrollBy(0,r.top-measure()+ratio*r.height);
+ scrollBy(0,r.top-measure(b)+ratio*r.height);
  follow(true);save()
 }
 function jump(b,hit){
@@ -1294,6 +1370,124 @@ function mark(e,start,len){
   pos=next
  }
 }
+// Contracts — retain the original h3, source nodes and per-rule progress keys.
+const ctData={"A1":{"q":"如何判断适用哪套法律？标的物在哪个时间点分类？混合合同如何定性？","r":[["UCC","The UCC governs **sales of goods**. Goods must be movable when **identified to the contract**.","UCC调整**货物买卖**。判断标的物能否移动，要看它被**确定为该合同项下货物时**。"],["Common law","**Services, construction and real estate** generally fall under common law.","**服务、工程和不动产交易**通常适用普通法。"],["Mixed contracts","Most courts ask which purpose **predominates**. Some apply separate rules to divisible parts.","多数法院看**交易的主要目的**。部分法院对可分割的货物与服务分别适用法律。"]],"t":["一份合同包含购买机器和上门安装，设备价占九成。","价格分配是线索。若安装只是附带服务，通常整体适用UCC。"],"m":"Sale of movable goods → UCC • Mixed deal → predominant purpose"},"B1":{"q":"主张合同可以执行时，按哪三个步骤检查？哪些问题需要分开讨论？","r":[["Mutual assent","Look for **offer and acceptance** or other objective evidence of agreement.","先找**要约与承诺**，或其他客观上显示双方已达成合意的行为。"],["Consideration","Identify the **bargained-for exchange**. If it is missing, test for a recognized substitute.","双方约定**用什么交换什么**？缺少对价时，检查是否有受法律承认的替代依据。"],["Defenses","Check for defenses affecting **formation, validity or enforceability**.","再审查是否有抗辩影响**合同成立、效力或强制执行**。"]],"t":["双方谈妥口头购地，卖方随后反悔。","先分析合意与对价，再单独检查Statute of Frauds及其例外。"],"m":"Mutual assent + consideration (or substitute) → check defenses"},"B2":{"q":"要约有哪些要件？哪些行为能构成承诺？两类要约下，开工的法律效果有何区别？","r":[["Offer","**Present intent to be bound** AND reasonably definite terms AND communication to the offeree.","要约人须**表达一经承诺即受约束的意图**，条款合理确定，且要约已传达给受要约人。"],["UCC open terms","Open terms need not defeat a sale if the parties **intend to contract** and a remedy can be reasonably determined.","货物买卖中，只要双方有**订约意图**且有合理依据确定救济，条款留白未必妨碍成约。"],["Acceptance","Assent by an invited **promise or act**. Silence rarely suffices.","依要约允许的方式，以**允诺或行为**表示同意。沉默通常不构成承诺。"],["Either method","If either method is invited, **beginning performance** generally accepts and commits the offeree to finish.","两种方式均获允许时，**开始履行**通常就构成承诺，受要约人须完成履行。"],["Performance only","Starting actual performance protects the offer. Only **completion** accepts it.","只接受履行结果时，实际开始履行使要约暂时不可撤销，**履行完毕**才构成承诺。"]],"t":["悬赏仅承诺向把走失犬送回的人付款。","仅买狗粮可能仍属准备。实际开始送回和最终送达，法律效果不同。"],"m":"Offer = present intent + definite terms + communication → invited acceptance"},"B3":{"q":"普通要约在承诺前如何终止？间接撤销需要哪两个事实？哪些情形限制撤销？","r":[["Termination","Revocation, rejection, counteroffer, lapse of the stated or reasonable time, death or incapacity of either party, OR supervening illegality.","撤销、拒绝、反要约、约定或合理期限届满、任一方死亡或丧失行为能力，**或**嗣后违法，均可使普通要约终止。"],["Direct revocation","A clear withdrawal must **reach the offeree before acceptance**.","明确的撤销通知须在**承诺生效前到达受要约人**。"],["Indirect revocation","Definite inconsistent action AND **reliable knowledge** of it by the offeree.","要约人已采取与订约明显不相容的行动，且受要约人**通过可靠途径获悉**。"],["Irrevocability","Check for a paid option, firm offer, protected reliance, OR actual performance begun under a unilateral offer.","核查**有偿期权、商人确定要约、受保护的信赖或单方要约下已经开始的实际履行**。"]],"t":["屋主另售房产，原买家在承诺前只听到未经证实的传闻。","另售本身不够。还要判断消息是否可靠、何时传到买家。"],"m":"Termination before acceptance? Check timing AND irrevocability"},"B4":{"q":"谁能发出确定要约？需要什么形式？对方提供表格时多一步什么手续？保护期多长？","r":[["Requirements","A **merchant** offers to buy or sell goods AND promises in a **signed writing** to keep the offer open.","**商人**提出购买或出售货物的要约，并以**签署的书面文件**保证保留要约。"],["Offeree’s form","The offeror must **separately sign the assurance** if the offeree supplies the form.","表格由受要约人提供时，要约人须就**保留要约的保证另行签名**。"],["Duration","Without consideration, protection lasts for the stated or reasonable period, up to **three months**.","无须对价。不可撤销期按约定计算，未约定则为合理期间，最长**三个月**。"]],"t":["商人书面保证报价保留六个月，对方没有支付对价。","仅凭Firm Offer规则，第四个月起通常可以撤销，但要约不会因此自动失效。"],"m":"Merchant + signed writing + assurance → up to 3 months without consideration"},"B5":{"q":"广告通常发挥什么作用？哪些措辞会让顾客有权直接承诺？","r":[["Default","An advertisement usually **invites offers**. The seller retains the choice whether to accept an order.","广告通常只是**要约邀请**，商家仍可决定是否接受订单。"],["Public offer","A **clear, definite commitment** leaving nothing material to negotiate can be accepted by the specified act.","广告作出**明确、确定的承诺**，重要条款无须再谈时，顾客可完成指定行为来承诺。"]],"t":["广告写明周六上午九点，首位到店者可用一美元买走指定大衣。","标的、价格、人数及承诺方式都已确定，商家很可能已向公众发出要约。"],"m":"Invitation to deal UNLESS clear, definite and complete"},"B6":{"q":"承诺与撤销分别何时生效？哪些情形改变一般规则？拒绝与承诺先后寄出时看哪一天？","r":[["Dispatch","A properly mailed acceptance ordinarily takes effect **on dispatch** if mail is an invited or reasonable method.","要约允许邮寄或邮寄方式合理时，妥善寄出的承诺通常**寄出即生效**。"],["Receipt","Revocations and rejections take effect **on receipt**. So does exercising an option, unless agreed otherwise. Honor express receipt requirements.","撤销与拒绝**到达时生效**。除另有约定外，行使期权也须到达。要约明定须收到承诺的，从其约定。"],["Rejection first","If rejection goes out first, **the first to arrive** controls.","先寄拒绝、后寄承诺，以**先到达者**为准。"],["Acceptance first","An earlier dispatch of acceptance controls, subject to **detrimental reliance** on a rejection arriving first.","先寄承诺通常已成约。若对方先收到拒绝并**信赖受损**，承诺人可能不得再主张合同。"]],"t":["卖家周一寄出撤销信，买家周二妥善寄出承诺，周三才收到撤销信。","依通常的投邮规则，周二已成约。把撤销到达日与承诺生效日放在一起比较。"],"m":"Acceptance → dispatch • Revocation, rejection and option exercise → receipt"},"B7":{"q":"回函改了条款。两套法律如何判断是否成约？商人间新增条款有哪些例外？冲突条款如何处理？","r":[["Mirror image","At common law, acceptance must **mirror the offer**. Conditional assent is a counteroffer. A mere request can accompany acceptance.","普通法下承诺内容须**与要约一致**。附条件同意构成反要约，无条件接受并附建议则可成约。"],["UCC formation","A definite, timely acceptance binds **unless expressly conditional** on assent to changed terms. Mutual performance may still form a contract.","明确、及时的承诺可成约，**除非明确以对方接受变更为条件**。即使如此，双方实际履行仍可能成约。"],["Additional terms","Between merchants, additional terms enter **UNLESS** ① the offer expressly limits acceptance, ② the change is material, **OR** ③ the offeror has objected or timely objects. Otherwise, assent is required.","商人之间，新增条款原则上纳入。**三项例外，任一即可**。①原要约明示仅接受原条款。②构成实质变更。③要约人已反对或及时提出异议。若有一方并非商人，须另获同意。"],["Materiality","Would incorporation cause **unreasonable surprise or hardship**?","未经明确同意就加入该条款，会不会造成**不合理的意外或负担**？"],["Conflicting terms","Courts differ. The **knockout rule** removes both conflicting terms and uses gap-fillers.","冲突条款的处理有分歧。按**相互抵销规则**，双方冲突的条款均排除，再由法律补缺。"]],"t":["卖方确认订单，另加一项全面免责条款。","先问接受是否附条件，再问免责是否重大。合同可以成立，免责条款却未必纳入。"],"m":"Formation first → additional terms → material alteration • Separate conflicting terms"},"B8":{"q":"双方没有说话或签字，哪些事实仍可证明合意？如何区分事实默示合同与不当得利？","r":[["Conduct","Each party **intentionally acts** and knows or has reason to know the other may infer assent.","双方均**有意作出行为**，并且知道或应当知道对方可能据此推断自己同意订约。"],["Basis of recovery","An implied-in-fact contract rests on **actual agreement**. Restitution may instead prevent unjust enrichment without agreement.","事实默示合同仍以**真实合意**为基础。即使没有合意，也可能基于防止不当得利而请求返还。"]],"t":["屋主看出工人误铺自家车道，明知对方期待收费，有机会制止却任其完工。","结合知情、制止机会和接受服务的行为，法院可推断屋主同意付费。"],"m":"Conduct showing assent → actual contract • No assent → consider restitution"},"B9":{"q":"没有约定固定数量，如何确定买卖义务？数量变化和独家经销各受哪些限制？","r":[["Quantity","**Output** covers all the seller produces. **Requirements** cover all the buyer needs.","**产量合同**要求卖方把约定货物的全部产量卖给买方。**需求合同**要求买方从卖方采购该货物的全部所需数量。"],["Limits","Quantity must reflect **good faith** and must not be unreasonably disproportionate to an estimate or, absent one, comparable prior quantities.","数量应基于**善意**，不得与估算量严重失衡。没有估算时，参照可比的历史数量。"],["Exclusive dealing","Unless otherwise agreed, both parties owe **best efforts** to supply and promote the goods respectively.","除另有约定，独家交易中的卖方须**尽最大努力供货**，买方须**尽最大努力推销**。"]],"t":["买家平时每月用100吨原料，市价上涨后为转售获利突然要求1,000吨。","先查是否属于真实需求，再将订单与估算量或历史用量比较。"],"m":"Actual output or needs + good faith + proportionality • Exclusive dealing → best efforts"},"B10":{"q":"一项承诺何时存在对价？价格悬殊、过去的服务和任意取消权分别有什么影响？","r":[["Exchange","In a **bargained-for exchange**, the promisor seeks a return promise, act or forbearance, and the promisee gives it in exchange.","**对价须出于交换**。允诺人以取得对方的允诺、行为或不行为为条件，受诺人也为换取该允诺而给付。"],["Legal value","A legal benefit or detriment suffices. Courts generally disregard **economic equivalence** in a genuine bargain.","有法律上的利益或负担即可。只要交易真实，通常无须**经济价值相等**。"],["Missing value","**Past acts, moral duties and illusory promises** generally provide no consideration.","**过去的行为、单纯的道德义务和虚幻允诺**通常不构成对价。"]],"t":["员工已完成项目，雇主随后才答应为过去的服务另付奖金。","若无需员工再做任何事，既往工作通常不能作为这项新允诺的对价。"],"m":"Bargained-for exchange + legal value • No adequacy test"},"B11":{"q":"缺少对价时，如何围绕允诺、预见、实际行为和救济证明请求？能否一律要求足额赔偿？","r":[["Promise","A sufficiently clear promise must make reliance **reasonably foreseeable to the promisor**.","允诺须足够明确，且**允诺人应能合理预见**对方会据此行动或不行动。"],["Reliance","The promise must actually induce **reasonable, detrimental reliance** through action or forbearance.","该允诺确实促使受诺人采取行动或放弃行动，形成**合理且造成损害的信赖**。"],["Remedy","Enforcement must be **necessary to avoid injustice**. Relief may be limited to what justice requires.","只有执行允诺**才能避免不公**。法院可按公平需要限制救济范围。"]],"t":["公司明确许诺退休金，员工据此提前退休，之后已难再就业。","即使既往工作不能提供新对价，仍可围绕提前退休造成的损失主张允诺禁反言。"],"m":"Promise + foreseeable reliance + actual detriment + injustice without enforcement"},"C1":{"q":"订约时看谁的能力？未成年人何时能反悔？精神障碍和醉酒的判断有什么区别？","r":[["Effect","Usually **voidable by the incapacitated party**. Capacity is tested at formation.","以**订约时**为准。通常只有欠缺行为能力的一方可以撤销。"],["Minor","Under 18, disaffirm before or within a reasonable time after majority. Later **ratification** bars avoidance. Pay reasonable value for necessaries.","未满18岁者可在成年前或成年后合理期间内撤销。成年后**追认**则不能再撤销。已获必需品仍须按合理价值补偿。"],["Mental illness","Cannot reasonably **understand** the transaction OR cannot act reasonably and the other party has reason to know.","因精神障碍无法合理**理解交易及后果**，或无法理性行事且对方有理由知情。"],["Intoxication","Comparable impairment **AND** the other party has reason to know. Disaffirm promptly upon sobriety.","醉酒达到同等程度，**还须对方有理由知情**。酒醒后应及时撤销。"]],"t":["17岁买车，成年后继续主动分期付款。","继续付款可表明追认。订约时未成年未必还能成为撤销理由。"],"m":"Capacity at formation → avoidance → ratification or restitution"},"C2":{"q":"从哪两个角度判断显失公平？何时判断？法院有哪三种处理方式？","r":[["Test","Assess both **process AND substance at formation**, usually on a sliding scale.","以**订约时**为准，通常须兼具程序和实体问题，二者严重程度可相互权衡。"],["Procedural","**Oppression OR surprise** deprives a party of meaningful choice.","订约时有**压迫或意外**，一方缺乏真正选择或未能合理发现条款。"],["Substantive","The terms are **unreasonably one-sided** or unduly harsh.","条款内容**严重偏袒一方**或过分苛刻。"],["Remedies","The court may **refuse enforcement**, sever the term OR limit its application.","法院可**拒绝执行整份合同**、剔除该条款或限制其适用。"]],"t":["贷款合同把高额罚费藏在密集小字中。","小字埋藏涉及程序，罚费畸高涉及实体。两个问题要分别论证。"],"m":"Procedural + substantive unfairness at formation → refuse, sever OR limit"},"C3":{"q":"共同错误与单方错误有哪些共同前提？单方错误还要证明什么？谁承担错误风险？","r":[["Shared test","At formation, a mistake about a **basic assumption** materially affects the exchange. The adversely affected party **does not bear the risk**.","订约时对**基本假设**有误，实质影响交易，且受不利影响的一方**不承担该风险**。"],["Mutual","If **both parties** share the mistake, the adversely affected party may rescind.","**双方同陷错误**并符合上述条件，受损方可撤销合同。"],["Unilateral","Also require **unconscionable enforcement** OR the other party caused the mistake or had reason to know of it.","仅一方有误，还须**强制执行显失公平**，或对方造成该错误、知道或有理由知道该错误。"],["Risk","Check **agreement**, conscious reliance on limited knowledge, or reasonable allocation by the court. Mere misjudgment of value rarely suffices.","看**约定分配**、明知了解有限仍甘冒风险，或法院合理分配。单纯估值失准通常不够。"]],"t":["其余报价均约125万，只有一家因漏算人工报了60万。","先查是否存在足以察觉的计算错误。明显价差可证明对方有理由知情。"],"m":"Basic assumption + material effect + no assumed risk → mutual OR unilateral?"},"C4":{"q":"哪六类合同通常需要书面证明？由谁签字？普通法和货物买卖对书面内容有何不同？","r":[["Effect","Usually **unenforceable** without a sufficient writing or exception. Linked writings may suffice.","无例外时，欠缺合格书面通常导致**不能强制执行**，合同并不当然无效。关联文件可合并审查。"],["Marriage & year","Promises in consideration of **marriage**. Performance **impossible within one year** of contracting.","以**结婚为对价**的附带允诺，或依约自订约日起**一年内绝无可能履行完毕**的合同。"],["Land & executor","Transfers of **land interests**. An executor’s personal promise to pay estate debts.","转让**不动产权益**，或遗产管理人承诺用个人财产偿还遗产债务。"],["Goods & surety","**Goods priced at $500 or more**. Surety promises unless the main purpose is the surety’s own economic benefit.","价款**至少500美元的货物买卖**，或为他人债务提供保证的允诺。保证人主要为自己谋取经济利益时例外。"],["Writing","**Party charged** signs. Identify subject, agreement and essential terms. Under the UCC, indicate a sale and state **quantity**.","由**被请求履行方**签署。普通法要求能识别标的、合意和主要条款。UCC下须表明买卖成立，通常以所载**数量**为执行上限。"]],"t":["12月签约，约定次年2月起连续提供整整12个月的服务。","从订约日算到约定最早完工日，已超过一年。"],"m":"MY LEGS • Marriage · Year · Land · Executor · Goods · Surety"},"C5":{"q":"没有对方签字时，普通法下哪些事实可能支持执行？货物买卖的四条路径各有什么限制？","r":[["Performance","One party’s **full performance** defeats the one-year defense. Some courts protect justified detrimental reliance.","一方**全部履行**可排除一年期限抗辩。部分法院也保护合理、可预见且造成损失的信赖。"],["Land","For **specific performance**, usually show two of payment, possession and substantial improvements.","请求土地合同的**实际履行**，通常看付款、占有、重大改良三项中是否满足两项。"],["Confirmation","Between merchants, timely confirmation sufficient against the sender satisfies the writing requirement against a recipient with reason to know its contents unless it **objects in writing within 10 days** of receipt.","商人之间，收件人及时收到对发件人有效的确认书，有理由知道其内容，且收件后**10天内未书面反对**，即满足书面要求。"],["Custom goods","**Unsuitable for ordinary resale** AND substantial production or procurement commitments before repudiation notice.","专为买方定制，**不适合正常转售**，且在收到拒绝履行通知前已实质开工或作出采购承诺。"],["Quantity limits","Enforce only **quantities admitted in court**, received and accepted, or covered by accepted payment.","仅对**被请求履行方在诉讼中承认的数量**、买方已收货并受领的数量，或卖方已接受付款对应的数量执行。"]],"t":["口头订购100箱酒，买方只收下20箱，其余80箱仍有争议。","仅凭部分受领，通常只能执行20箱。商人确认书另作分析。"],"m":"Land → part performance • Goods → confirmation, custom goods, admission OR performance"},"D1":{"q":"修改合同需要哪些条件？普通法下有哪些例外？货物买卖变更后何时需要书面？","r":[["Common law","Require **mutual assent and fresh consideration**. Past performance or an existing duty to the same party ordinarily adds nothing.","一般需要**双方合意和新对价**。过去的履行或对同一方已有的义务通常不够。"],["New exchange","**Genuinely changed performance** or a duty owed only to a third party may supply consideration.","**实质新增或变更的履行**，或原本仅对第三人负有的义务，可以构成对价。"],["Exception","A **fair adjustment** for unanticipated circumstances may bind if neither side has fully performed.","双方均未全部履行时，因未预料的情况而作出的**公平调整**可以有效。"],["UCC","Agreed **good-faith** changes need no new consideration. Check the **modified contract** against the Statute of Frauds and any valid signed-writing clause. An ineffective change may waive strict compliance.","双方**善意**变更无须新对价。按**修改后的合同**判断书面要求，并检查有效的书面变更条款。变更未生效仍可能构成弃权。"]],"t":["买卖双方口头同意将一批货的价格由450美元改成600美元。","新价跨过门槛。即使双方善意同意，仍要查书面证明及例外。"],"m":"Common law → new consideration • UCC → good faith • Both → check writing"},"E1":{"q":"先判断书面文件的效力和证据用途。哪些证据会被排除？货物买卖还可参考什么？","r":[["Timing","A final writing bars **contradictory prior agreements and contemporaneous oral terms**. Later changes fall outside the rule.","最终书面排除与其**冲突的先前约定及同时口头约定**。后续变更另行审查。"],["Integration","**Partial** integration permits consistent additions. **Complete** integration bars them. A merger clause supports completeness.","**部分整合**可补充不冲突的条款。**完全整合**排除这类补充。完整协议条款支持完全整合的认定。"],["Other purposes","Evidence may **explain ambiguity**, show a defense or drafting error, or establish a consistent condition to effectiveness.","仍可**解释歧义**、证明效力抗辩或笔误，或证明与书面相容的生效条件。"],["UCC context","**Course of performance, course of dealing and trade usage** may explain or supplement without prior ambiguity.","**履行惯例、既往交易及行业惯例**可用于解释或补充，无须先证明存在歧义。"]],"t":["完整协议写了“旧车折价”，谈判记录提到旧车的保险赔款。","先问是解释折价范围，还是另加一项付款义务。完整整合通常只挡住后者。"],"m":"When was the term agreed? → integration → contradiction or addition → exceptions"},"E2":{"q":"风险约定、承运方式、卖方身份与违约如何改变风险转移时点？保险不足在哪两种情形下重要？","r":[["Carrier","**Agreement controls**. Default shipment contract or FOB origin → risk passes on **due delivery to carrier**.","**约定优先**。交由承运人运输时通常推定为装运合同。FOB起运地时，风险在卖方**妥善交给承运人**时转移。"],["Destination","FOB destination → **due tender at destination**.","FOB目的地时，须在**目的地妥为交付**，使买方可以提货。"],["Direct delivery","Merchant seller → **receipt**. Nonmerchant → **tender**.","卖方直接交货时，商人卖方以买方**实际收货**为准，非商人卖方以**妥为提出交付**为准。"],["Seller breach","**Rejectable nonconformity** keeps risk with seller until cure or acceptance. Rightful revocation lets the buyer shift risk back retroactively to the extent of its insurance shortfall.","瑕疵**足以拒收**时，补救或受领前由卖方承担风险。买方正当撤销受领，可就自身保险不足部分将风险追溯至卖方。"],["Buyer breach","**Before transfer**, seller may shift its uninsured risk on identified, conforming goods to the breaching buyer for a commercially reasonable time.","买方在**风险转移前违约**，对于已特定的合格货物，卖方可在商业合理期间内将自身保险不足部分的风险转给买方。"]],"t":["卖方从Hatville发货，约定FOB Hatville。合格的蜡烛交给承运人后，运输途中因雷击熔化。","Hatville是起运地，买方承担运输风险。若改为FOB买方所在地，途中风险通常由卖方承担。"],"m":"FOB origin → carrier • FOB destination → tender there • Check breach"},"F1":{"q":"付款义务在什么时点产生？先决条件需要满足到什么程度？哪两类行为可能使一方不能再援引该条件？","r":[["Trigger","A duty subject to a **condition precedent** becomes due only if the condition occurs or is excused.","以**先决条件**为前提的义务，须等条件成就或获免除才到期。"],["Strict compliance","**Express conditions** generally require exact compliance. Failure alone is no breach unless someone promised the event would occur.","**明示条件**原则上须严格满足。条件未成就本身不构成违约，除非有人承诺促成该结果。"],["Excuse","A party may lose the condition’s protection by **wrongfully preventing** its occurrence, including failing to cooperate in good faith, or by **waiving** it.","受保护方若**不当阻止**条件成就，包括未按诚信要求配合，或主动**放弃条件**，就可能失去该保护。"]],"t":["买方以获批贷款为购房条件，却故意不交申请。","先查买方是否有义务善意申请。若有，买方通常不能借贷款未获批退出交易。"],"m":"Condition occurs OR is excused → duty due • Express → strict compliance"},"F2":{"q":"履行仍然可能时，目的受挫到什么程度才可免责？订约时双方知道什么，谁承担了风险？","r":[["Purpose","Both parties understood the affected party’s **principal purpose** at formation.","双方订约时均明白受影响一方的**主要交易目的**。"],["Event","A later event occurs **without that party’s fault**. Its nonoccurrence was a basic assumption, and that party did not assume the risk.","嗣后事件**并非该方过错所致**。事件不发生是订约的基本假设，且该方未承担此风险。"],["Effect","Performance remains possible but loses **nearly all value** for that purpose. Remaining duties may be discharged. Lower profits alone are insufficient.","履行仍有可能，但对该目的已**几乎毫无价值**，剩余义务可获免除。利润减少通常不够。"]],"t":["双方都知道租阳台仅为观看指定游行，游行意外取消。","阳台仍能使用，但双方明知的唯一用途已落空，应分析Frustration of Purpose。"],"m":"Principal purpose substantially defeated • Performance still possible"},"F3":{"q":"哪些嗣后事件会使约定履行客观上无法完成？买卖标的物意外灭失时，先查哪两个时点？","r":[["Objective test","A faultless party may be discharged if a supervening risk it did not assume makes the promised performance **impossible for anyone**.","当事人没有过错，也未承担该风险，嗣后事件导致**任何人都无法按约履行**时，履行义务可获免除。"],["Typical events","The death or incapacity of an **indispensable person**, destruction of an essential thing, or a new legal prohibition may suffice.","**不可替代的履行人**死亡或丧失履行能力、必要标的物毁灭，或新法禁止履行，都可能构成履行不能。"],["UCC casualty","Total accidental loss of **goods identified at formation**, without either party’s fault and **before risk passes** to the buyer, avoids the contract.","双方均无过错，**订约时已特定的货物**在**风险转移给买方前**全部意外灭失，合同解除。"]],"t":["合同指定的古董车在交付前烧毁，市场上还有同型号车辆。","先查风险何时转移。若双方指定的就是这辆车，同型号车辆未必能替代。"],"m":"Essential person, subject matter or legality lost → objective impossibility"},"F4":{"q":"履行成本增加何时足以免责？货物卖方只能履行一部分时，还须采取哪些措施？","r":[["Basic assumption","A later event upsets a **basic assumption** without the affected party’s fault. That party must not have assumed the risk.","嗣后事件动摇**订约的基本假设**，受影响一方没有过错，也未承担该风险。"],["Severity","Performance becomes **extremely and unreasonably difficult or costly**. Ordinary price increases rarely qualify.","履行变得**极端且不合理地困难或昂贵**。正常的价格上涨通常不够。"],["UCC seller","A seller claiming excuse must **notify buyers promptly** and, if capacity is only partly affected, allocate available supply fairly and reasonably.","主张免责的卖方须**及时通知买方**。若仅部分产能受影响，还须公平合理地分配剩余供应量。"]],"t":["固定总价工程开工后，普通钢材价格上涨，承包商仍可按期采购。","先查固定总价如何分配涨价风险。仅因项目变得无利可图，通常不能免责。"],"m":"Basic assumption fails + extreme burden + no fault or assumed risk"},"F5":{"q":"哪些言行足以表明弃权？恢复将来的严格履行要求时，通知和信赖分别起什么作用？","r":[["Waiver","A party may **intentionally relinquish a known right** by words or conduct, excusing compliance to that extent.","一方可以通过言语或行为**有意放弃已知权利**，对方在弃权范围内无须遵守原要求。"],["Retraction","For future performance, **reasonable notice** may restore strict compliance unless a material change of position in reliance makes retraction unjust.","对未来履行，可经**合理通知**恢复严格要求。若对方已因信赖而实质改变处境，撤回显失公平，则不得撤回。"]],"t":["合同约定每年交50台，买方连续三年接受30台，卖方据此重金调整产线。","先查持续受领是否表明弃权，再查卖方的信赖投入是否阻止买方恢复原要求。"],"m":"Intentional surrender of a known right → check notice and material reliance"},"F6":{"q":"达成替代清偿协议和实际履行各有什么效果？债务人违反新协议时，债权人有哪些选择？","r":[["Accord","A binding agreement to accept **substitute performance** generally suspends the original duty. A good-faith dispute can supply consideration for a reduced payment.","双方有效约定以**替代给付**清偿，原义务通常暂缓履行。善意争议可为减额和解提供对价。"],["Satisfaction","**Completing the substitute performance** discharges the original duty.","**完成替代给付**后，原债务消灭。"],["Breach","If the debtor materially breaches the accord, the creditor may enforce **either the original duty or the accord**, without double recovery.","债务人重大违反替代协议，债权人可**选择执行原债务或替代协议**，但不得重复受偿。"]],"t":["客户善意质疑设计费，建筑师同意少收并已收足和解款。","款项已按约付清，构成Satisfaction。即使图纸后来证明无误，通常也不能再追差额。"],"m":"Accord → suspension • Satisfaction → discharge • Material breach → choice"},"F7":{"q":"普通法下，违约是否重大要衡量哪五项因素？何时只能求偿，何时能中止或终止履行？","r":[["Five factors","Weigh **benefit lost**, adequacy of damages, forfeiture by the breaching party, likelihood of cure, and good faith.","综合衡量**预期利益损失程度**、赔偿是否充分、违约方会丧失多少既得利益、补救可能性及诚信。"],["Minor breach","**Substantial performance** leaves the other party bound to perform, with a claim for damages.","已经**实质履行**而仅有轻微违约，对方仍须履行，但可请求赔偿。"],["Material breach","An uncured material breach permits **suspension** of dependent duties. If it becomes a total breach, the injured party may terminate and seek damages.","未补救的重大违约允许对方**中止**相应的对待给付。若发展为全部违约，可终止合同并索赔。"]],"t":["整套喷灌系统能正常运转，仅一个喷头装偏且修复成本很低。","若无严格的明示付款条件，通常应付合同价款并扣除合理修复损失，不能拒付全款。"],"m":"Lost benefit · compensation · forfeiture · likelihood of cure · good faith"},"F8":{"q":"约定日期和约定时间至关重要有何区别？期限届满后的行为可能如何改变结论？","r":[["Ordinary deadline","At common law, a stated deadline alone rarely makes a **brief delay material**. The contract’s purpose and resulting harm matter.","普通法下，仅列明期限通常不足以使**短暂迟延构成重大违约**。须看交易目的和迟延后果。"],["Essential timing","An express **time is of the essence** clause or compelling circumstances generally make late performance a material breach.","明示约定**时间至关重要**，或交易情形表明准时履行不可或缺，迟延通常构成重大违约。"],["Waiver","**Accepting late performance** without objection may waive strict timing.","**接受迟延履行**且不反对，可能构成对严格期限的放弃。"]],"t":["婚礼结束后摄影师才到场，合同没有写明时间至关重要。","婚礼无法重来。即使缺少明示条款，交易目的本身也可能使迟延构成重大违约。"],"m":"Deadline alone ≠ material breach • Essential timing → check waiver"},"F9":{"q":"一次交货不符时买方有哪三种选择？卖方何时可补救？分批交付时如何区分拒收一批和解除全约？","r":[["Single delivery","**Any nonconformity** permits acceptance, rejection, or a split by commercial unit. Reject within a reasonable time and promptly notify the seller.","一次交货有**任何不符**，可全收、全拒或按商业单位部分受领。须在合理时间内拒收并及时通知卖方。"],["Cure","A seller giving timely notice may cure **before the deadline**. Reasonable grounds to expect acceptance may allow additional reasonable time.","卖方及时通知后可在**履行期内**补正。若原有合理理由相信买方会接受，可获额外合理时间。"],["Installments","Generally, reject a batch for **substantial impairment of that batch** that cannot be cured. Defective required documents may also justify rejection.","通常须**该批价值实质受损**且无法补正，才可拒收该批。必备单据有瑕疵也可能支持拒收。"],["Whole contract","Cancellation requires **substantial impairment of the whole**. Otherwise, adequate assurance of cure requires acceptance of the installment.","解除全约须**整体价值实质受损**。否则，卖方充分保证补正时，买方须受领该批。"]],"t":["这周面粉只交一半，周二必须用完，卖方最快周三才能补足。","补救赶不上用途，可支持拒收本批。要解除全年合同，还须证明全年交易价值实质受损。"],"m":"Single delivery → perfect tender • Installments → substantial impairment + cure"},"F10":{"q":"买方在哪三种情形下构成受领？撤销受领的共同门槛、两条路径和通知期限分别是什么？","r":[["Acceptance","After an opportunity to inspect, **agree to keep or fail to reject**. Acting inconsistently with the seller’s ownership may also suffice.","有合理检验机会后，**表示收下或未有效拒收**，即构成受领。处分货物等与卖方所有权冲突的行为也可能构成受领。"],["Payment","**Pay for accepted goods** and give timely breach notice to preserve remedies.","**受领后须付款**。要保留违约救济，应及时通知卖方。"],["Revocation","**Substantial impairment to this buyer** AND either reasonably expected cure that never came in time OR reasonable nondiscovery due to a latent defect or seller assurances.","**价值对该买方实质减损**，且符合其一。买方合理期待补救却未获及时补救，或因瑕疵隐蔽或卖方保证，受领时未发现瑕疵且情有可原。"],["Notice","**Notify the seller** within a reasonable time after actual or constructive discovery, before any substantial change unrelated to the defect. Rejection remedies revive.","发现或应当发现后须在合理时间内**通知卖方**，且应早于非瑕疵本身导致的重大变化。有效撤销后恢复拒收救济。"]],"t":["买方验车时知道发动机有严重故障，卖方保证次日修好，却一直未修。","已知瑕疵不一定排除撤销。应查买方是否合理期待补救、价值是否实质受损及通知是否及时。"],"m":"Acceptance → substantial impairment + a ground for revocation + timely notice"},"F11":{"q":"如何区分履约不安与明确毁约？保证要以什么形式提出，多久内答复？何时不得撤回毁约？","r":[["Repudiation","An **unequivocal refusal or inability** to perform before performance is due can constitute repudiation.","履行期前**明确表示不愿或无法履行**，可构成预期毁约。"],["UCC assurance","Reasonable insecurity allows a **written demand** and commercially reasonable suspension of uncompensated performance. Failure to give adequate assurance within a reasonable time after receipt, at most **30 days**, constitutes repudiation.","有合理不安事由，可**书面索要保证**，并在商业合理范围内暂停未获对价的履行。收到正当要求后，合理期限内未充分保证即构成毁约，最长**30天**。"],["UCC remedies","For substantial impairment, **suspend performance** and sue now or await performance for a commercially reasonable time.","若合同价值实质受损，可**中止履行**，并立即索赔或在商业合理期间内等候履行。"],["UCC retraction","Retract before the next performance is due unless the other party **cancels, materially changes position, or treats repudiation as final**.","到期前通常可撤回，除非对方已**解除、实质改变处境或表明视毁约为最终决定**。"]],"t":["卖方因断贷拒交小麦，双方另有一份尚未到期的大豆合同。","就大豆合同可书面要求充分保证。小麦合同的毁约本身并不当然解除大豆合同。"],"m":"UCC insecurity → written demand → reasonable time (30 days max) → repudiation if unmet"},"F12":{"q":"诚信义务适用于哪些阶段？当事人行使合同裁量权时，主观与客观上分别审查什么？","r":[["Scope","Every contract implies **good faith and fair dealing** in performance and enforcement. The duty does not generally govern preliminary negotiations.","合同**履行与权利行使**均受默示诚信和公平交易义务约束。该义务通常不适用于缔约前谈判。"],["UCC standard","Look for **honesty in fact** and compliance with **reasonable commercial standards** of fair dealing, including applicable trade standards for merchants.","既要求**主观诚实**，又要求遵守**合理商业公平标准**。对商人还应结合适用的行业标准。"],["Discretion","A party cannot abuse discretion to **deprive the other of the bargain**. Good faith does not rewrite express terms.","不得滥用裁量权**剥夺对方的合同利益**。诚信义务也不能改写明示条款。"]],"t":["零售商为逃避按销售额计租，故意把本店订单全部转至关联门店。","即使合同允许调整经营方式，也须审查商家是否恶意利用裁量权架空约定的租金机制。"],"m":"Performance + enforcement → honesty + fair dealing"},"G1":{"q":"什么样的卖方陈述能成为担保？合同里另有免责条款时怎么处理？","r":[["Creation","A **fact, promise, description, sample OR model** about the goods becomes part of the **basis of the bargain**.","关于货物的**事实陈述、允诺、描述、样品或模型**，须构成**交易基础**的一部分。"],["Scope","Goods must **conform** to that representation. No special words or intent are required. Mere **puffery** is insufficient.","货物须**符合所作陈述**。无须使用“担保”一词或有担保意图。单纯**夸赞**不够。"],["Disclaimer","Reconcile the terms if reasonable. An **inconsistent disclaimer** fails to the extent of the conflict.","能合理协调时一并解释。免责条款与明示担保**无法协调**时，冲突部分无效。"]],"t":["卖方称电池“全城最好”，又书面承诺“满电续航12小时”。","前者是夸赞。后者可检验，若成为交易基础，即可构成明示担保。"],"m":"Fact, promise, description, sample OR model + basis of the bargain"},"G2":{"q":"谁会默示担保适销性？货物须符合什么标准？口头和书面排除有什么区别？","r":[["Seller","The seller **deals in goods of this kind**. No special reliance is required.","卖方须是**经营此类货物的商人**。买方无须特别信赖卖方的推荐。"],["Standard","Goods must be fit for **ordinary use**, pass without trade objection and be adequately packaged and labeled.","货物应适于**通常用途**，达到同行可接受的标准，并有适当包装和标签。"],["Disclaimer","An express disclaimer must mention **merchantability** and, if written, be **conspicuous**. Clear “as is” language generally also works.","直接排除须点明**适销性**，若采用书面形式还须**醒目**。清楚表明“按现状出售”通常也有效。"]],"t":["店售雨伞遇到普通小雨就漏水，顾客未曾说明买伞的原因。","挡雨是通常用途。即使顾客没有请求推荐，也应分析适销性。"],"m":"Merchant in these goods + ordinary use • Check disclaimer"},"G3":{"q":"订约时卖方应了解哪两件事？买方还要证明什么？如何排除这项担保？","r":[["Knowledge","At contracting, the seller has reason to know the buyer’s **particular purpose AND expected reliance** on the seller’s judgment.","订约时，卖方有理由知道买方的**特定用途**，并知道买方**会依靠其判断**选货。"],["Reliance","The buyer **actually relies** on that judgment. The goods must fit that purpose. The seller need not be a merchant.","买方须**实际信赖**卖方的选货判断。货物须适合该用途，卖方无须是商人。"],["Exclusion","An express exclusion requires a **conspicuous writing**. Clear “as is” language, established practice or inspection may also limit coverage.","直接排除须有**醒目的书面条款**。“按现状”出售、惯常做法或验货也可能限制担保范围。"],["Inspection","Examination or refusal to examine excludes only defects a reasonable examination **should have revealed**.","已验货或拒绝验货的，仅排除合理检验**本应发现**的瑕疵。"]],"t":["顾客请店主挑一双适合攀冰的靴子，按推荐购买后发现只能普通徒步。","即使适合普通徒步，仍须另查卖方是否知道攀冰需求及买方对推荐的信赖。"],"m":"Seller has reason to know of special use AND reliance + buyer actually relies"},"H1":{"q":"谁能直接起诉允诺人？哪三种行为会使受益权确定？确定后还可能败诉吗？","r":[["Standing","An **intended beneficiary** may enforce the promise. An incidental beneficiary cannot.","**意定受益人**可请求允诺人履行。仅碰巧获益的附带受益人无此权利。"],["Vesting","Before notice of a change, the beneficiary **assents on request, sues OR materially changes position in justified reliance**.","在收到变更通知前，受益人**应订约方要求表示同意、起诉或因合理信赖而实质改变处境**，任一即可。"],["Effect","Absent a reserved power, the parties cannot then impair the vested right without consent. **Contract defenses survive**.","除非保留变更权，受益权确定后，未经受益人同意通常不得损害该权利。**原合同抗辩仍可主张**。"],["Creditor","A creditor beneficiary may also enforce the **underlying debt** against the promisee, without double recovery.","债权人受益人还可向受诺人追讨**原债务**，但不能重复受偿。"]],"t":["油商答应把广告交给车队老板的妻子。她推掉其他业务后，老板却大量向别家购油。","先查她是否因信赖而取得确定权利，再查丈夫严重违反独家采购约定能否免除油商的义务。"],"m":"Intended beneficiary → assent on request, suit OR reliance → check defenses"},"H2":{"q":"哪些履行义务不能交给别人？委托后谁还要负责？","r":[["Default","Duties generally may be **delegated**. Transferring the whole contract usually transfers rights and delegates remaining duties.","义务原则上可**委托履行**。整体转让合同通常同时涉及权利转让和剩余义务的委托。"],["Limits","No delegation if barred by **contract OR public policy**, or if the obligee has a **substantial interest in personal performance**.","**合同或公共政策禁止**，或权利人对**本人履行有重大利益**时，不得委托。例如履行取决于特定技艺或判断。"],["Liability","The delegator **remains liable** absent a release. A delegate who assumes the duty may also be liable.","原债务人未获免责就**仍须负责**。受托人若承诺承担义务，也可能承担责任。"]],"t":["客户点名委托名画家画肖像，画家想让助手完成。","先查客户是否依赖画家本人技艺。即使客户准许代画，也要另查是否同意原画家免责。"],"m":"Delegate performance UNLESS restricted • Original obligor remains liable"},"H3":{"q":"权利如何转让？何时可撤回？禁止转让和转让无效有何区别？同一债权转让两次怎么办？","r":[["Transfer","The assignor manifests **present intent** to transfer a right. No consideration is required.","让与人须表示**现在即转让**权利的意思。转让无须对价。"],["Limits","Check law, public policy and **material changes** to duty, risk or expected return. A mere prohibition may allow damages while a valid **voiding clause** defeats transfer.","检查法律、公共政策及义务、风险或对待给付有无**实质变化**。仅约定“不得转让”可能只产生赔偿责任。若有效约定**转让无效**，则阻止权利移转。"],["Revocation","For value, generally **irrevocable**. A gift is usually revocable until a signed writing or token is delivered, performance occurs or justified reliance warrants protection.","有偿让与通常**不可撤销**。无偿让与一般可撤销，但交付签署文书或权利凭证、已向受让人履行或存在应保护的信赖时例外。"],["Defenses","The assignee takes subject to **defenses under the original contract**. Before notice, payment to the assignor generally discharges the obligor.","受让人须承受**原合同抗辩**。债务人得知转让前向让与人清偿，通常可以免责。"],["Priority","Generally, **first for value** or **last revocable gift** wins. A later good-faith purchaser without notice may prevail by obtaining payment, judgment, novation or a title token first.","一般由**先获有偿让与者**或**最后获可撤销赠与者**优先。不知情的善意有偿后手若先取得付款、判决、合同更替或权利凭证，可能优先。"]],"t":["承包商把工程款转给银行，通知业主后却弃工。","银行取得的权利不优于承包商。即使弃工发生在通知之后，业主仍可依据原合同抗辩。"],"m":"Present transfer → limits → revocability → notice, defenses and priority"},"H4":{"q":"新债务人接手后，旧债务人是否当然免责？还要找哪项合意？","r":[["Agreement","**All parties agree** to replace an existing obligor with a new one and **release the original obligor**.","**各方一致同意**由新债务人替代原债务人，并且**免除原债务人的义务**。"],["Effect","A valid substituted obligation **discharges the old duty**. Consent to delegated performance alone is insufficient.","有效的新义务**取代旧义务**。仅同意让第三人代为履行，原债务人仍须负责。"]],"t":["房主同意由新承包商完工，但明确保留向原承包商追偿的权利。","房主没有同意原承包商免责。这是委托履行（Delegation），未发生合同更替。"],"m":"All parties agree + substitute obligor + release original obligor"}};
+const ctHead=$('#s07'),ctEnd=$('#s08'),ctItems=new Map(),ctKey='ca-essay:contracts:view-v1';
+function ctNode(tag,cls,value){
+ const e=document.createElement(tag);e.className=cls;
+ if(value!==undefined)e.textContent=value;return e
+}
+function ctButton(cls,label){
+ const e=ctNode('button','ct-btn '+cls,label);e.type='button';return e
+}
+const ctScope=ctNode('section','ct-scope'),ctDock=ctNode('div','ct-dock'),ctTabs=ctNode('div','ct-tabs');
+ctHead.before(ctScope);
+while(ctScope.nextElementSibling&&ctScope.nextElementSibling!==ctEnd)ctScope.append(ctScope.nextElementSibling);
+ctHead.after(ctDock);
+ctTabs.setAttribute('role','group');ctTabs.setAttribute('aria-label','合同法复习方式');
+const ctStatus=ctNode('small','ct-status'),ctReset=ctButton('ct-retest','重新自测');
+ctStatus.setAttribute('role','status');
+ctDock.append(ctTabs,ctStatus,ctReset);
+let ctMode='core';
+try{const v=localStorage.getItem(ctKey);if(['core','quiz','full'].includes(v))ctMode=v}catch{}
+function ctSpace(){
+ const height=top.offsetHeight;
+ ctScope.style.setProperty('--ct-top',height+'px');ctScope.style.setProperty('--ct-dh',ctDock.offsetHeight+'px')
+}
+ctSpace();addEventListener('resize',ctSpace);
+if(window.ResizeObserver){const obs=new ResizeObserver(ctSpace);obs.observe(top);obs.observe(ctDock)}
+function ctHeight(target){
+ if(ctScope.hidden||target===ctHead)return 0;
+ if(target)return ctScope.contains(target)?ctDock.offsetHeight:0;
+ const box=ctScope.getBoundingClientRect(),y=top.offsetHeight+6;
+ return ctHead.getBoundingClientRect().bottom<=y+5&&box.bottom>y+ctDock.offsetHeight?ctDock.offsetHeight:0
+}
+function ctText(value,lang){
+ const p=ctNode('p','ct-text');p.lang=lang;
+ value.split('**').forEach((str,i)=>{
+  if(!str)return;
+  const root=i%2?ctNode('strong',''):p;
+  for(const part of str.split(/(\b(?:AND|OR|UNLESS|EXCEPT|NOT|ONLY IF)\b)/g)){
+   if(/^(?:AND|OR|UNLESS|EXCEPT|NOT|ONLY IF)$/.test(part))root.append(ctNode('span','ct-op',part));
+   else root.append(part)
+  }
+  if(root!==p)p.append(root)
+ });return p
+}
+function ctRender(item){
+ const {prompt,answers,original,footer,reveal,more,shown,expanded}=item;
+ const quiz=ctMode==='quiz',full=ctMode==='full';
+ prompt.hidden=!quiz;
+ answers.hidden=full||(quiz&&!shown);
+ original.hidden=!(full||(!answers.hidden&&expanded));
+ footer.hidden=answers.hidden;
+ reveal.setAttribute('aria-expanded',String(!answers.hidden));
+ reveal.textContent=shown?'隐藏答案':'显示答案';
+ more.setAttribute('aria-expanded',String(!original.hidden));
+ more.textContent=original.hidden?'展开双语原文':'收起双语原文'
+}
+function ctUpdate(){
+ ctScope.hidden=ctHead.hidden;
+ const visible=Array.from(ctItems.values()).filter(x=>!x.b.hidden);
+ const tally=visible.filter(v=>v.shown).length;
+ ctStatus.textContent=ctMode==='quiz'?'已查看 '+tally+'/'+visible.length:'合同法 · '+visible.length+' 条';
+ ctReset.hidden=ctMode!=='quiz'
+}
+function ctApply(mode,reset){
+ ctMode=mode;ctScope.dataset.mode=mode;
+ for(const el of ctTabs.children)el.setAttribute('aria-pressed',String(mode===el.dataset.mode));
+ for(const v of ctItems.values()){
+  if(reset){v.shown=false;v.expanded=false}
+  ctRender(v)
+ }
+ ctUpdate()
+}
+function ctSwitch(mode){
+ const prev=first();
+ clear();ctApply(mode,true);
+ try{localStorage.setItem(ctKey,mode)}catch{}
+ if(ctScope.contains(prev))go(prev);else go(ctHead)
+}
+for(const [mode,name] of [['core','要件速记'],['quiz','闭卷自测'],['full','双语原文']]){
+ const btn=ctButton('',name);btn.dataset.mode=mode;
+ btn.onclick=()=>ctSwitch(mode);ctTabs.append(btn)
+}
+ctReset.onclick=()=>ctSwitch('quiz');
+for(const b of ctScope.querySelectorAll('article')){
+ const key=b.id.slice(4),data=ctData[key];if(!data)continue;
+ const originalPart=ctNode('div','ct-original'),answers=ctNode('div','ct-answers'),prompt=ctNode('div','ct-prompt'),footer=ctNode('div','ct-footer');
+ const info=ctNode('p','ct-ask'),reveal=ctButton('ct-reveal','显示答案'),more=ctButton('ct-more','展开双语原文');
+ const h=b.querySelector('h3');
+ while(h.nextSibling)originalPart.append(h.nextSibling);
+ info.append(ctNode('span','ct-tag','回忆 '+data.r.length+' 组要点'),data.q,ctNode('span','ct-sample',data.t[0]));
+ prompt.append(info,reveal);
+ const memo=ctNode('div','ct-memo');memo.append(ctNode('b','','必背'),ctText(data.m,'en'));answers.append(memo);
+ for(const [i,[label,en,cn]] of data.r.entries()){
+  const row=ctNode('div','ct-row'),title=ctNode('p','ct-label',label);title.lang='en';title.dataset.no=String(i+1).padStart(2,'0');
+  row.append(title,ctText(en,'en'),ctText(cn,'zh-CN'));answers.append(row)
+ }
+ const spot=ctNode('div','ct-spot'),fact=ctNode('p','ct-fact',data.t[0]);
+ fact.append(ctNode('span','ct-why',data.t[1]));
+ spot.append(ctNode('b','','题眼'),fact);answers.append(spot);
+ footer.append(more);
+ b.append(prompt,answers,footer,originalPart);
+ const item={b,shown:false,expanded:false,prompt,answers,original:originalPart,footer,reveal,more};
+ ctItems.set(b.id,item);
+ reveal.onclick=()=>{item.shown=!item.shown;item.expanded=false;ctRender(item);ctUpdate()};
+ more.onclick=()=>{item.expanded=!item.expanded;ctRender(item)}
+}
+ctApply(ctMode,false);
+function ctLocate(b,e){
+ const item=ctItems.get(b.id);if(!item)return;
+ if(item.original.contains(e)){
+  item.expanded=true;item.shown=true
+ }else if(item.answers.contains(e)){
+  if(ctMode==='full'){ctApply('core',true);try{localStorage.setItem(ctKey,'core')}catch{}}
+  item.shown=true
+ }else if(item.prompt.contains(e)&&ctMode!=='quiz')return;
+ ctRender(item);ctUpdate()
+}
+
 const records=[];let subject='',chapter='',title='';
 for(const b of blocks){
  if(b.matches('h1')){subject=b.textContent;chapter=title=''}
@@ -1301,7 +1495,7 @@ for(const b of blocks){
  else title=b.querySelector('h3 a').textContent;
  const els=b.matches('article')?[...b.querySelectorAll('h3,p')]:[b];
  if(b.nextElementSibling?.matches('.ep-call'))els.push(...b.nextElementSibling.querySelectorAll('p'));
- for(const e of els)records.push({e,b,label:[subject,chapter,title].filter(Boolean).join(' · '),text:e.textContent})
+ for(const e of els)if(!e.classList.contains('ct-ask'))records.push({e,b,label:[subject,chapter,title].filter(Boolean).join(' · '),text:e.textContent})
 }
 function search(){
  const q=query.value.trim().toLowerCase();
@@ -1325,7 +1519,7 @@ function search(){
    m.textContent=text.slice(start,start+q.length);
    a.href='#'+b.id;
    a.append(small,(start>28?'…':'')+text.slice(Math.max(0,start-28),start),m,text.slice(start+q.length,start+q.length+60));
-   a.onclick=ev=>{ev.preventDefault();hits.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','location');mark(e,start,q.length);jump(b,e)};
+   a.onclick=ev=>{ev.preventDefault();hits.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','location');ctLocate(b,e);mark(e,start,q.length);jump(b,e)};
    hits.append(a)
   }
   if(cursor<list.length){
