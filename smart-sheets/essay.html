@@ -1773,7 +1773,8 @@ const LEAD=0.10;
 let loaded='', want=null, serial=0, backup=null, localURL='', localSid='', retryAt=null;
 let lastSeek=0, misses=0, seekTimer=0, stallTimer=0;
 const filed=()=>!!cur && !!loaded && tix.get(cur.id)?.sid===loaded;
-const source=sid=>(AU.base||'')+subs[sid].f;
+// Older clients may cache a 404 from the rollout before the recordings were published.
+const source=sid=>(AU.base||'')+subs[sid].f+(location.protocol==='file:'?'':'?v=0d7fdbc1');
 function targetTime(id,i){
   const r=tix.get(id);
   return Math.max(0,(i<0?r.t:r.at[i])-LEAD);
