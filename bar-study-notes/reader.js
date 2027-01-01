@@ -137,7 +137,6 @@
     const size = Math.min(22, Math.max(13, currentSize + step));
     root.style.setProperty("--base-font", size + "px");
     put(fontKey, String(size));
-    requestAnimationFrame(realignExamples);
   };
   document.getElementById("fontDown").addEventListener("click", () => changeFont(-1));
   document.getElementById("fontUp").addEventListener("click", () => changeFont(1));
@@ -155,7 +154,6 @@
     select.addEventListener("change", () => {
       root.dataset[id] = select.value;
       put(storageKey, select.value);
-      requestAnimationFrame(realignExamples);
       requestAnimationFrame(updateScrollState);
     });
   }
@@ -165,9 +163,7 @@
   const widthKey = "barstudy_toc_width";
   const minWidth = 150;
   const maxWidth = () => {
-    const railWidth = root.classList.contains("examples-on")
-      ? document.getElementById("exampleRail").getBoundingClientRect().width : 0;
-    return Math.max(minWidth, Math.floor(Math.min(400, innerWidth * .34, readingLayout.clientWidth - railWidth - 350)));
+    return Math.max(minWidth, Math.floor(Math.min(400, innerWidth * .34, readingLayout.clientWidth - 350)));
   };
   const clampWidth = px => Math.max(minWidth, Math.min(maxWidth(), Math.round(px)));
   let preferred = Number(get(widthKey)) || 0;
@@ -321,7 +317,7 @@
   let drawerSwipe = null;
   document.addEventListener("touchstart", (event) => {
     drawerSwipe = null;
-    if (findDialog.open || exampleDrawer.open || wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
+    if (findDialog.open || examplePopup.open || wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
     if (!(event.target instanceof Element) || event.target.closest("input, select")) return;
     const touch = event.touches[0];
     const inDrawer = sidebar.contains(event.target);
@@ -862,34 +858,27 @@
     return requestInFlight.get(key);
   };
 
-  // One copy of each example. Moving the original nodes also preserves deep links,
-  // the search ranges and the numbers used in older reading positions.
-  const exampleRail = document.getElementById("exampleRail");
+  // Only the selected block is visible. Keep the original nodes mounted so
+  // bookmarked IDs and the text ranges used by search remain valid.
+  const examplePopup = document.getElementById("examplePopup");
   const exampleList = document.getElementById("exampleList");
-  const exampleDrawer = document.getElementById("exampleDrawer");
-  const examplesBtn = document.getElementById("examplesBtn");
-  const exampleStatus = document.getElementById("exampleStatus");
-  const exampleGroups = new Map();
+  const exampleTitle = document.getElementById("exampleTitle");
+  const closeExample = document.getElementById("closeExample");
   const cueTargets = new WeakMap();
-  let exampleFocus, exampleSection;
-  function exampleLayout() {
-    const pinned = wideLayout.matches && !examplesBtn.hidden && !root.classList.contains("examples-off");
-    if (wideLayout.matches && exampleDrawer.open) exampleDrawer.close();
-    if (!exampleDrawer.open && exampleRail.parentNode !== readingLayout) readingLayout.append(exampleRail);
-    root.classList.toggle("examples-on", pinned);
-    exampleRail.hidden = !pinned && !exampleDrawer.open;
-    examplesBtn.setAttribute("aria-expanded", String(!exampleRail.hidden));
-    if (wideLayout.matches) examplesBtn.removeAttribute("aria-haspopup");
-    else examplesBtn.setAttribute("aria-haspopup", "dialog");
-    sizeSidebar(preferred);
+  let visibleUnit = null, popupAnchor = null;
+
+  function hideExampleUnit() {
+    if (visibleUnit) {
+      visibleUnit.hidden = true;
+      visibleUnit.parentElement.hidden = true;
+    }
+    popupAnchor?.removeAttribute("aria-expanded");
+    popupAnchor = visibleUnit = null;
   }
   function clearExamples() {
-    if (exampleDrawer.open) exampleDrawer.close();
+    if (examplePopup.open) examplePopup.close();
+    hideExampleUnit();
     exampleList.replaceChildren();
-    exampleGroups.clear();
-    exampleSection = exampleFocus = null;
-    examplesBtn.hidden = true;
-    exampleLayout();
   }
   // A few examples are plain paragraphs, list items or dedicated table columns.
   // Keep definitions, mixed rule cells and inline qualifiers in their context.
@@ -946,7 +935,7 @@
     const groups = new Map();
     const fragment = document.createDocumentFragment();
     const candidates = ".rule-examples, .ol-ex, .case-lesson, .ex-prose";
-    let meta = items[0], total = 0;
+    let meta = items[0];
     for (const block of Array.from(content.children)) {
       if (headings.has(block.id)) meta = headings.get(block.id);
       const nodes = block.matches(candidates) ? [block] : block.querySelectorAll(candidates);
@@ -959,24 +948,25 @@
           const el = document.createElement("section");
           el.className = "ex-group";
           el.dataset.for = meta.id;
-          const back = document.createElement("a");
-          back.className = "ex-heading";
-          back.href = "#" + meta.id;
-          back.title = "回到本节正文";
+          el.hidden = true;
+          const heading = document.createElement("h3");
+          heading.className = "ex-heading";
           const code = document.createElement("b");
           code.textContent = meta.code || "导读";
-          back.append(code, document.createTextNode(meta.title));
-          el.append(back);
+          heading.append(code, document.createTextNode(meta.title));
+          el.append(heading);
           fragment.append(el);
           group = { el, count: 0 };
           groups.set(meta.id, group);
         }
         const unit = document.createElement("div");
         unit.className = "ex-unit";
+        unit.hidden = true;
         const cue = document.createElement("button");
         cue.type = "button";
         cue.className = "example-cue";
-        cue.setAttribute("aria-controls", "exampleRail");
+        cue.setAttribute("aria-controls", "examplePopup");
+        cue.setAttribute("aria-haspopup", "dialog");
         for (const attr of ["origin", "oldSection", "oldIndex"]) {
           if (source.dataset[attr] != null) cue.dataset[attr] = source.dataset[attr];
         }
@@ -984,7 +974,6 @@
         const start = group.count + 1;
         for (const entry of examples) {
           entry.dataset.exampleNo = String(++group.count);
-          total++;
         }
         const range = start === group.count ? start : start + "–" + group.count;
         cue.textContent = "例 " + range;
@@ -1003,99 +992,92 @@
       prev.cells[prev.cells.length - 1].append(cue);
       tr.remove();
     }
-    if (!total) return;
-    // An introductory heading may have no examples. Show the next available
-    // section with its own code and title, and label it separately.
-    let next = Array.from(groups.values()).at(-1);
-    for (let i = items.length - 1; i >= 0; --i) {
-      const id = items[i].id;
-      next = groups.get(id) || next;
-      exampleGroups.set(id, next);
-    }
     exampleList.replaceChildren(fragment);
-    examplesBtn.hidden = false;
-    exampleLayout();
   }
-  function scrollExamples(el, margin = 0) {
-    if (!el || exampleRail.hidden || !exampleList.clientHeight) return;
-    const top = el.getBoundingClientRect().top - exampleList.getBoundingClientRect().top;
-    exampleList.scrollTop += top - margin;
-  }
-  function followExamples(force = false) {
-    const group = exampleGroups.get(activeId);
-    if (!group) return;
-    const actual = group.el.dataset.for === activeId;
-    exampleStatus.textContent = actual ? "本节 " + group.count + " 例" : "邻近小节";
-    if (exampleSection === group.el && !force && !actual && !exampleFocus) return;
-    exampleSection?.classList.remove("ex-current");
-    exampleSection = group.el;
-    exampleSection.classList.add("ex-current");
-    exampleFocus?.classList.remove("ex-focus");
-    exampleFocus = null;
-    scrollExamples(exampleSection);
-  }
-  function showExamples(target) {
-    if (examplesBtn.hidden) return;
-    if (wideLayout.matches && exampleRail.hidden) {
-      const anchor = resizeAnchor();
-      root.classList.remove("examples-off");
-      exampleLayout();
-      resizeReading(preferred, anchor);
-    } else if (!wideLayout.matches && !exampleDrawer.open) {
-      exampleDrawer.append(exampleRail);
-      exampleRail.hidden = false;
-      exampleDrawer.showModal();
-      exampleLayout();
+
+  function positionExample() {
+    if (!examplePopup.open) return;
+    const view = window.visualViewport;
+    const x = view?.offsetLeft || 0, y = view?.offsetTop || 0;
+    const w = view?.width || document.documentElement.clientWidth;
+    const h = view?.height || innerHeight;
+    const pad = Math.min(14, Math.floor(w / 32));
+    const top = y + pad, bottom = y + h - pad;
+    // Keep the directory unobscured when the reading column has enough room.
+    const main = article.getBoundingClientRect();
+    let start = Math.max(x + pad, main.left), end = Math.min(x + w - pad, main.right);
+    if (end - start < Math.min(340, w - pad * 2)) {
+      start = x + pad;
+      end = x + w - pad;
     }
-    if (!target) return followExamples(true);
-    const unit = target.closest(".ex-unit");
+    const style = examplePopup.style;
+    style.maxWidth = Math.max(1, end - start) + "px";
+    style.maxHeight = Math.max(1, Math.min(h - pad * 2, Math.max(300, h * .66))) + "px";
+    const size = examplePopup.getBoundingClientRect();
+    const anchor = popupAnchor?.getBoundingClientRect();
+    let left = (start + end - size.width) / 2, above = y + (h - size.height) / 2;
+    if (anchor?.width && anchor.bottom > y && anchor.top < y + h) {
+      const center = (anchor.left + anchor.right) / 2;
+      left = Math.max(start, Math.min(center - size.width / 2, end - size.width));
+      const roomBelow = bottom - anchor.bottom - 9;
+      const roomAbove = anchor.top - top - 9;
+      if (roomBelow >= size.height) above = anchor.bottom + 9;
+      else if (roomAbove >= size.height) above = anchor.top - 9 - size.height;
+      else if (Math.max(roomBelow, roomAbove) >= 245) {
+        const below = roomBelow >= roomAbove;
+        style.maxHeight = Math.floor(Math.max(roomBelow, roomAbove)) + "px";
+        above = below ? anchor.bottom + 9 : top;
+      }
+    }
+    style.left = Math.round(left) + "px";
+    style.top = Math.round(above) + "px";
+  }
+
+  function showExamples(target, anchor = null) {
+    const unit = target?.closest(".ex-unit");
     if (!unit) return;
-    if (exampleSection !== unit.parentElement) {
-      exampleSection?.classList.remove("ex-current");
-      exampleSection = unit.parentElement;
-      exampleSection.classList.add("ex-current");
-      exampleStatus.textContent = "所选示例";
+    hideExampleUnit();
+    const group = unit.parentElement;
+    visibleUnit = unit;
+    popupAnchor = anchor;
+    popupAnchor?.setAttribute("aria-expanded", "true");
+    group.hidden = unit.hidden = false;
+    exampleTitle.replaceChildren(...Array.from(group.firstElementChild.childNodes, n => n.cloneNode(true)));
+    const panel = unit.querySelector("details.ca-fold");
+    if (panel) panel.open = true;
+    if (!examplePopup.open) examplePopup.showModal();
+    positionExample();
+    exampleList.scrollTop = 0;
+    // An original link or a search hit can identify one item in a long list.
+    if (target !== unit) {
+      const offset = target.getBoundingClientRect().top - exampleList.getBoundingClientRect().top;
+      exampleList.scrollTop = Math.max(0, offset - 12);
     }
-    const details = target.closest("details") || unit.querySelector("details.ca-fold");
-    if (details) details.open = true;
-    exampleFocus?.classList.remove("ex-focus");
-    exampleFocus = target.closest("[data-example-no]") || unit;
-    exampleFocus.classList.add("ex-focus");
-    const title = unit.parentElement.querySelector(".ex-heading");
-    scrollExamples(target, title.offsetHeight + 6);
   }
-  function closeExamples() {
-    if (exampleDrawer.open) return exampleDrawer.close();
-    const anchor = resizeAnchor();
-    root.classList.add("examples-off");
-    exampleLayout();
-    resizeReading(preferred, anchor);
-  }
-  examplesBtn.addEventListener("click", () => exampleRail.hidden ? showExamples() : closeExamples());
-  document.getElementById("hideExamples").addEventListener("click", closeExamples);
-  document.getElementById("alignExamples").addEventListener("click", () => followExamples(true));
-  exampleDrawer.addEventListener("close", exampleLayout);
-  exampleDrawer.addEventListener("click", e => { if (e.target === exampleDrawer) exampleDrawer.close(); });
-  wideLayout.addEventListener("change", exampleLayout);
-  // A new column width rewraps every preceding example. Follow the rule or
-  // selected example, never the old pixel offset, after rotating the tablet.
-  let lastExampleWidth = 0;
-  new ResizeObserver(([entry]) => {
-    const width = entry.contentRect.width;
-    if (!width || lastExampleWidth === width) return;
-    lastExampleWidth = width;
-    realignExamples();
-  }).observe(exampleList);
-  function realignExamples() {
-    if (!exampleList.clientHeight || exampleRail.hidden) return;
-    if (exampleFocus?.isConnected) {
-      const title = exampleFocus.closest(".ex-group").querySelector(".ex-heading");
-      scrollExamples(exampleFocus, title.offsetHeight + 6);
-    } else followExamples(true);
-  }
+
+  closeExample.addEventListener("click", () => examplePopup.close());
+  examplePopup.addEventListener("click", event => {
+    if (event.target !== examplePopup) return;
+    const r = examplePopup.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) {
+      examplePopup.close();
+    }
+  });
+  examplePopup.addEventListener("close", () => {
+    if (examplePopup.open) return;
+    const anchor = popupAnchor;
+    hideExampleUnit();
+    if (anchor?.isConnected && !findDialog.open && !tocDrawer.open) anchor.focus({preventScroll:true});
+  });
+  exampleList.addEventListener("toggle", positionExample, true);
+  window.addEventListener("resize", positionExample);
+  window.visualViewport?.addEventListener("resize", positionExample);
+  window.visualViewport?.addEventListener("scroll", positionExample);
   article.addEventListener("click", event => {
     const cue = event.target.closest(".example-cue");
-    if (cue) { event.preventDefault(); showExamples(cueTargets.get(cue)); }
+    if (!cue) return;
+    event.preventDefault();
+    showExamples(cueTargets.get(cue), cue);
   });
 
   function closePractice() {
@@ -1109,7 +1091,6 @@
     previousLink?.removeAttribute("aria-current");
     const m = cur.meta;
     activeId = m.id;
-    followExamples();
     const link = navMap.get(activeId);
     revealParents(link);
     link?.classList.add("nav-active");
@@ -1378,12 +1359,10 @@
       clearMatch=()=>{};
     };
     // The iOS keyboard can still be dismissing when the result is tapped.
-    let revealed = false;
     const reveal=()=>{
       if (navigation!==expected || !focus.isConnected) return;
-      if (exampleRail.contains(focus)) {
-        if (!revealed || !exampleRail.hidden) showExamples(focus);
-        revealed = true;
+      if (exampleList.contains(focus)) {
+        if (!examplePopup.open) showExamples(focus);
         return;
       }
       const rect = hits[0]?.getBoundingClientRect() || focus.getBoundingClientRect();
@@ -1398,7 +1377,7 @@
     };
     reveal();
     const y=scrollY;
-    setTimeout(()=>{if (Math.abs(scrollY-y)<3 && !findDialog.open) reveal();},320);
+    setTimeout(()=>{if (Math.abs(scrollY-y)<3 && !findDialog.open && !exampleList.contains(focus)) reveal();},320);
   }
   function renderResults(rows,q) {
     let next=0;
@@ -1465,7 +1444,7 @@
   };
   function openSearch() {
     if (!currentCourse||findDialog.open||tocDrawer.open||lightbox.classList.contains("open")) return;
-    if (exampleDrawer.open) exampleDrawer.close();
+    if (examplePopup.open) examplePopup.close();
     findScope.value="here";
     if(previousSearchKey!==currentCourse.key) findInput.value="";
     previousSearchKey=currentCourse.key;
@@ -1615,6 +1594,7 @@
 
   const navigate = async (mode = "link") => {
     clearMatch();
+    if (examplePopup.open) examplePopup.close();
     const version = ++navigation;
     const id = location.hash.slice(1);
     const savedKey = get(lastCourseKey);
@@ -1673,7 +1653,6 @@
     updateScrollState();
     centerDirectory();
     if (example && !restored) showExamples(destination);
-    else followExamples(true);
     settled = true;
     lastAnchor = resizeAnchor();
     savePlace();
@@ -1709,7 +1688,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
-    if (findDialog.open || exampleDrawer.open || lightbox.classList.contains("open") || tocDrawer.open) return;
+    if (findDialog.open || examplePopup.open || lightbox.classList.contains("open") || tocDrawer.open) return;
     if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
     e.preventDefault();
     stepSection(e.key === "ArrowRight" ? 1 : -1);
@@ -1735,13 +1714,19 @@
   document.addEventListener("click", event => {
     if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest?.("a[href^='#']");
-    if (!link || (!sidebar.contains(link) && !article.contains(link) && !exampleRail.contains(link))) return;
-    if (!subjectForAnchor(link.hash.slice(1)) && !document.getElementById(link.hash.slice(1))) return;
+    if (!link || (!sidebar.contains(link) && !article.contains(link) && !exampleList.contains(link))) return;
+    const linked = document.getElementById(link.hash.slice(1));
+    if (linked && exampleList.contains(linked)) {
+      event.preventDefault();
+      showExamples(linked, article.contains(link) ? link : null);
+      return;
+    }
+    if (!subjectForAnchor(link.hash.slice(1)) && !linked) return;
     event.preventDefault();
     savePlace();
     settled = false;
     if (tocDrawer.open) tocDrawer.close();
-    if (exampleDrawer.open) exampleDrawer.close();
+    if (examplePopup.open) examplePopup.close();
     if (location.hash !== link.hash) history.pushState({reader:true}, "", link.hash);
     navigate(link.hasAttribute("data-subject") ? "subject" : "link");
   });

@@ -3268,7 +3268,7 @@
 :root[data-theme=dark] #articleBody .drills { --accent-weak:#121212; --surface:#000; --line:#333; --accent-line:#383838 }
 :root[data-theme=dark] .lightbox {background:#000e}
 :root[data-theme=dark] #tocNav .book-nav-subject { --subject-color:#aaa !important }
-#examplesBtn[hidden], #exampleRail[hidden], #lessonToc[hidden], #closeSidebarBtn {display:none}
+#lessonToc[hidden], #closeSidebarBtn {display:none}
 #crumbBar {gap:9px;font-size:12px}
 #crumbBar .toc-button {font-size:12px;border-radius:5px}
 #crumbBar .toc-button[aria-expanded=true] {color:var(--primary);background:var(--primary-soft)}
@@ -3276,15 +3276,12 @@
 @media (any-pointer:coarse) { :root {--crumb-h:38px} }
 @media screen and (min-width:701px) {
   #readingLayout {
-    --rail-width:0px; --left-width:var(--toc-width,clamp(154px,20.8vw,220px));
-    grid-template-columns:var(--left-width) minmax(0,1fr) var(--rail-width);
+    --left-width:var(--toc-width,clamp(154px,20.8vw,220px));
+    grid-template-columns:var(--left-width) minmax(0,1fr);
   }
-  .examples-on #readingLayout {--rail-width:clamp(178px,25vw,365px)}
   .toc-off #readingLayout {--left-width:0px}
   .toc-off #readingLayout > :is(#sidebar,#tocResize) {display:none}
   #readingLayout>.main {grid-area:1 / 2;min-width:0}
-  #readingLayout>#exampleRail {grid-area:1 / 3;position:sticky;align-self:start;top:var(--reading-header-h);
-    height:calc(100dvh - var(--reading-header-h));padding-right:env(safe-area-inset-right,0px)}
   #readingLayout #sidebar {min-width:0}
   #tocResize {width:18px;margin-right:-12px}
   #tocResize::before,#tocResize::after {left:5px}
@@ -3302,7 +3299,6 @@
   #crumbBar .toc-button {padding-inline:7px}
   #crumbBar .crumb-left {gap:5px}
   #crumbBar :is(.crumb-label,.crumb-ch,.crumb-sep) {display:none}
-  #readingLayout > #exampleRail {display:none}
   .main {min-width:0}
 }
 
@@ -3354,68 +3350,73 @@
 :root[data-theme=dark] #tocNav #lessonToc .nav-sub a.nav-active {background:#2b2114;color:#ffce80}
 #tocNav #lessonToc .nav-active .nav-code {color:inherit}
 
-/* The right-hand examples share heading IDs with the main reading flow. */
-#exampleRail {
-  display:flex;flex-direction:column;min-width:0;overflow:hidden;border-left:1px solid var(--border);
-  background:var(--surface);color:var(--text);font-size:clamp(12px,.914rem,19px);line-height:1.52
+/* The example dialog never participates in the reading grid. */
+#examplePopup {
+  position:fixed;inset:auto;margin:0;padding:0;width:min(36rem,94vw);max-width:94vw;max-height:66dvh;
+  border:1px solid var(--border-strong);border-radius:13px;overflow:hidden;
+  background:var(--surface);color:var(--text);font:inherit;font-size:max(13px,.96rem);line-height:1.6;
+  box-shadow:0 14px 50px #0003,0 2px 8px #0001;overflow-wrap:anywhere
 }
-.example-bar {display:flex;align-items:center;flex:none;padding:3px 5px 3px 11px;gap:6px;background:var(--surface);
-  border-bottom:1px solid var(--border);font-size:13px;color:var(--text-strong)}
-#exampleStatus {font-size:11px;color:var(--muted);margin-right:auto;white-space:nowrap}
-.example-bar button {border:0;padding:0 4px;min-height:31px;font-size:12px;font-weight:600;cursor:pointer;
-  background:none;color:var(--primary);white-space:nowrap}
-.example-bar #hideExamples {color:var(--muted);font-size:19px;width:28px}
-#exampleList {overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;overflow-anchor:none;
-  scrollbar-width:thin;scrollbar-color:var(--border-strong) transparent;overflow-wrap:anywhere;scroll-padding-top:60px}
-#exampleList::after {content:"";display:block;height:calc(100% - 145px)}
-.ex-group {position:relative}
-.ex-heading {
-  position:sticky;top:0;z-index:1;display:flex;align-items:baseline;gap:6px;padding:.56em .78em;
-  font-size:1em;line-height:1.42;font-weight:700;text-decoration:none;background:var(--surface-2);
-  color:var(--text-strong);border-block:1px solid var(--border)
-}
-.ex-heading b {flex:none;font:700 .9em/1.25 Arial,sans-serif;color:var(--muted)}
-.ex-current .ex-heading {background:var(--study-paper);border-color:var(--study-rule)}
-.ex-current .ex-heading b,.ex-heading:hover {color:var(--study-blue)}
-#exampleRail .ex-unit {padding:0 .8em}
-#exampleRail :is(.rule-examples,.ex-list,.case-lesson,.ol-ex) {display:block;background:none;margin:0;padding:0;box-shadow:none;border:0;
+#examplePopup[open] {display:flex;flex-direction:column}
+#examplePopup::backdrop {background:rgba(17,25,35,.19)}
+:root[data-theme=dark] #examplePopup {border-color:#565656;box-shadow:0 14px 55px #000c}
+:root[data-theme=dark] #examplePopup::backdrop {background:#0007}
+html:has(#examplePopup[open]) {overflow:hidden}
+@media screen and (pointer:fine) {html {scrollbar-gutter:stable}}
+.example-bar {display:flex;align-items:center;flex:none;gap:8px;padding:4px 6px 4px 15px;
+  border-bottom:1px solid var(--border);background:var(--surface-2)}
+#exampleTitle, .ex-heading {display:flex;align-items:baseline;gap:.6em;font-size:1em;line-height:1.4;
+  color:var(--text-strong);margin:0;min-width:0;flex:1;font-weight:680}
+#exampleTitle b,.ex-heading b {flex:none;max-width:34%;color:var(--study-blue);font:700 .94em/1.3 Arial,sans-serif}
+#closeExample {flex:none;width:36px;height:36px;border:0;border-radius:8px;background:none;cursor:pointer;
+  display:grid;place-items:center;color:var(--muted);touch-action:manipulation}
+#closeExample:hover,#closeExample:focus-visible {color:var(--text-strong);background:var(--surface)}
+#exampleList {overflow:auto;min-height:0;overscroll-behavior:contain;overflow-anchor:none;scrollbar-width:thin;
+  scrollbar-color:var(--border-strong) transparent;outline-offset:-3px}
+#examplePopup .ex-group[hidden],#examplePopup .ex-unit[hidden],#exampleList .ex-heading {display:none}
+#examplePopup .ex-unit {padding:.18em 1.1em .33em}
+#examplePopup .ex-unit [data-example-no]:last-child {border-bottom:0}
+#examplePopup :is(.rule-examples,.ex-list,.case-lesson,.ol-ex) {display:block;background:none;margin:0;padding:0;box-shadow:none;border:0;
   font-size:inherit;color:inherit;line-height:inherit;text-align:left;max-inline-size:100%;overflow:visible}
-#exampleRail [data-example-no] {position:relative;padding:.66em 0;margin:0;font-size:1em;line-height:inherit;
+#examplePopup [data-example-no] {position:relative;padding:.66em 0;margin:0;font-size:1em;line-height:inherit;
   border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;background:none;color:inherit;overflow-wrap:anywhere;list-style:none}
-#exampleRail [data-example-no]::after {content:none}
-#exampleRail [data-example-no]::before {
+#examplePopup [data-example-no]::after {content:none}
+#examplePopup [data-example-no]::before {
   content:"例 " attr(data-example-no);position:static;float:left;display:inline-block;width:auto;height:auto;padding:.15em .43em;
   margin:.03em .42em .1em 0;line-height:1.42;border:0;border-radius:4px;font-size:.86em;font-weight:650;box-shadow:none;
   background:var(--primary-soft);color:var(--study-blue);transform:none
 }
-#exampleRail .ol-ex-tag {display:none}
-#exampleRail .reading-part,#exampleRail .case-lesson p {font-size:1em;margin:0 0 .22em;padding:0;text-align:left;line-height:inherit}
-#exampleRail .reading-part:last-child {margin-bottom:0}
-#exampleRail .example-heading {display:inline;line-height:inherit;font-size:inherit}
-#exampleRail .case-lesson figcaption {font-weight:700;font-size:1.04em;color:var(--text-strong);line-height:1.45;margin-bottom:.38em}
-#exampleRail .case-lesson a {color:var(--primary);margin-right:.3em}
-#exampleRail .case-pair {display:block}
-#exampleRail .case-pair p {padding-top:.35em;border:0;border-top:1px dashed var(--border);margin-top:.35em}
-#exampleRail .case-path {display:flex;flex-wrap:wrap;gap:.2em;font-size:.91em;line-height:1.5;padding:0;margin:.43em 0;background:transparent}
-#exampleRail .case-path span {padding:.15em .36em;white-space:normal}
-#exampleRail .case-path span+span::before {content:"› ";position:static;margin:0}
-#exampleRail .ca-fold {max-width:100%;margin:.4em 0;font-size:1em}
-#exampleRail .ca-fold > summary {font-size:.98em;min-height:32px;padding:.25em .4em;flex-wrap:wrap}
-#exampleRail .ca-fold .rule-examples {padding:.3em .5em}
-#exampleRail .ex-focus, #exampleRail [data-example-no].ex-focus {background:var(--study-warm);box-shadow:0 0 0 4px var(--study-warm);border-radius:3px}
-#exampleRail :is(.date-ink,.key-ink) {color:var(--key-ink);font-weight:700;background:transparent}
-#articleBody .example-cue {display:inline-flex;vertical-align:middle;align-items:center;gap:4px;padding:2px 7px;margin:2px 3px 2px 0;
-  min-height:24px;line-height:1.2;font:600 .84rem/1.25 var(--reading-font);white-space:nowrap;border-radius:5px;
-  color:var(--study-blue);background:var(--study-paper);border:1px solid var(--study-rule);cursor:pointer;touch-action:manipulation}
-#articleBody .example-cue::after {content:"›";font:600 14px/1 Arial,sans-serif}
-#articleBody .example-cue:is(:hover,:focus-visible) {border-color:var(--primary);color:var(--primary)}
+#examplePopup .ol-ex-tag {display:none}
+#examplePopup .reading-part,#examplePopup .case-lesson p {font-size:1em;margin:0 0 .22em;padding:0;text-align:left;line-height:inherit}
+#examplePopup .reading-part:last-child {margin-bottom:0}
+#examplePopup .example-heading {display:inline;line-height:inherit;font-size:inherit}
+#examplePopup .case-lesson figcaption {font-weight:700;font-size:1.04em;color:var(--text-strong);line-height:1.45;margin-bottom:.38em}
+#examplePopup .case-lesson a {color:var(--primary);margin-right:.3em}
+#examplePopup .case-pair {display:block}
+#examplePopup .case-pair p {padding-top:.35em;border:0;border-top:1px dashed var(--border);margin-top:.35em}
+#examplePopup .case-path {display:flex;flex-wrap:wrap;gap:.2em;font-size:.91em;line-height:1.5;padding:0;margin:.43em 0;background:transparent}
+#examplePopup .case-path span {padding:.15em .36em;white-space:normal}
+#examplePopup .case-path span+span::before {content:"› ";position:static;margin:0}
+#examplePopup .ca-fold {max-width:100%;margin:.4em 0;font-size:1em}
+#examplePopup .ca-fold > summary {font-size:.98em;min-height:32px;padding:.25em .4em;flex-wrap:wrap}
+#examplePopup .ca-fold .rule-examples {padding:.3em .5em}
+#examplePopup :is(.date-ink,.key-ink) {color:var(--key-ink);font-weight:700;background:transparent}
+#articleBody .example-cue {
+  display:inline-flex;vertical-align:baseline;align-items:baseline;gap:3px;white-space:nowrap;cursor:pointer;
+  font:650 .9rem/1.45 var(--reading-font);border:0;border-radius:4px;min-height:24px;margin:1px 2px 1px 0;
+  padding:3px 5px;color:var(--study-blue);background:var(--study-paper);text-decoration:underline;
+  text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--study-rule);touch-action:manipulation
+}
+#articleBody .example-cue:hover,#articleBody .example-cue:focus-visible,#articleBody .example-cue[aria-expanded=true] {
+  text-decoration-color:currentColor;box-shadow:inset 0 0 0 1px var(--study-blue)
+}
 #articleBody .rule-example-row>td {padding:1px 6px}
-#exampleDrawer {margin:0 0 0 auto;padding:0;border:0;width:min(90vw,390px);max-width:none;height:100dvh;max-height:none;
-  color:var(--text);background:var(--surface);box-shadow:-4px 0 20px #0002}
-#exampleDrawer::backdrop {background:#0005}
-#exampleDrawer #exampleRail {height:100%;font-size:max(.95rem,13px);padding-block:env(safe-area-inset-top) env(safe-area-inset-bottom)}
+@media (pointer:coarse) {
+  #articleBody .example-cue {min-height:28px;padding:4px 7px}
+  #closeExample {width:39px;height:39px}
+}
 
-/* The usable width now depends on the two sidebars as well as the viewport. */
+/* The usable width now depends on the pinned directory as well as the viewport. */
 body {line-height:1.55}
 .main {padding-block:10px calc(60px + env(safe-area-inset-bottom))}
 .main-inner {container-type:inline-size;container-name:notes;overflow-wrap:anywhere}
@@ -3452,22 +3453,22 @@ body {line-height:1.55}
   #articleBody .tldr-box {gap:.4em}
 }
 @media print {
-  #examplesBtn,#exampleDrawer,.example-bar,.example-cue {display:none!important}
-  #readingLayout:has(.ex-group) #exampleRail, #exampleList {display:block!important;position:static;height:auto;overflow:visible;border:none}
-  #exampleRail {break-before:page}
-  #exampleList .ex-heading {position:static}
-  #exampleList::after {display:none}
+  .example-bar {display:none}
+  #examplePopup:has(.ex-group),#exampleList,#examplePopup .ex-group[hidden],#examplePopup .ex-unit[hidden],#exampleList .ex-heading {
+    display:block!important;position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:0;box-shadow:none
+  }
+  #examplePopup {break-before:page}
   .main-inner {container-type:normal}
 }
-#exampleRail .ex-prose {display:block;margin-inline:0}
-#exampleRail .ex-prose > small {font-weight:600;color:var(--muted);display:block;line-height:1.6}
-#exampleRail .ex-prose > strong:first-child,#exampleRail .ex-prose > small + strong {display:block;font-weight:650;color:var(--text-strong);margin-bottom:.12em}
-#exampleRail [data-example-no] {filter:none}
-#exampleRail [data-example-no]::before {clip-path:none;z-index:auto}
-#exampleRail .case-path span:first-child::before {content:none}
-#exampleRail .badge-ok,#exampleRail .badge-no {background:none;font-weight:750;font-size:1em;margin:0;padding:0}
-#exampleRail .badge-ok {color:var(--tip-accent)}
-#exampleRail .badge-no {color:var(--study-red)}
+#examplePopup .ex-prose {display:block;margin-inline:0}
+#examplePopup .ex-prose > small {font-weight:600;color:var(--muted);display:block;line-height:1.6}
+#examplePopup .ex-prose > strong:first-child,#examplePopup .ex-prose > small + strong {display:block;font-weight:650;color:var(--text-strong);margin-bottom:.12em}
+#examplePopup [data-example-no] {filter:none}
+#examplePopup [data-example-no]::before {clip-path:none;z-index:auto}
+#examplePopup .case-path span:first-child::before {content:none}
+#examplePopup .badge-ok,#examplePopup .badge-no {background:none;font-weight:750;font-size:1em;margin:0;padding:0}
+#examplePopup .badge-ok {color:var(--tip-accent)}
+#examplePopup .badge-no {color:var(--study-red)}
 #articleBody :is(td,.comparison-part) .example-cue {margin-left:.3em}
 #articleBody .sub-grid:has(>li.ex-holder) {display:flex;flex-wrap:wrap;padding:0;gap:.12em}
 #articleBody li.ex-holder {display:inline-block;list-style:none;padding:0;border:none}
@@ -3480,13 +3481,11 @@ body {line-height:1.55}
 #tocNav #lessonToc .nav-l1-text {overflow-wrap:anywhere}
 #sidebar #refreshBtn {min-width:29px}
 #sidebar .reading-options select {text-overflow:ellipsis}
-html:has(#exampleDrawer[open]) {overflow:hidden}
-#exampleList .ex-heading b {max-width:38%;overflow-wrap:anywhere}
-#exampleRail [data-example-no] strong {overflow-wrap:anywhere}
-#exampleRail .ex-unit :is(ul,ol):not(.ex-list) {padding-inline-start:1.3em;margin-block:.26em}
-#exampleRail .ex-unit :is(.badge-ok,.badge-no) {border:0;border-radius:0}
-#exampleRail mark.date-ink {color:#bc1529;padding:0}
-:root[data-theme=dark] #exampleRail mark.date-ink {color:#ff9299}
+#examplePopup [data-example-no] strong {overflow-wrap:anywhere}
+#examplePopup .ex-unit :is(ul,ol):not(.ex-list) {padding-inline-start:1.3em;margin-block:.26em}
+#examplePopup .ex-unit :is(.badge-ok,.badge-no) {border:0;border-radius:0}
+#examplePopup mark.date-ink {color:#bc1529;padding:0}
+:root[data-theme=dark] #examplePopup mark.date-ink {color:#ff9299}
 :root[data-theme=dark] #articleBody {--tint-blue:#161616;--line-blue:#353535;--tint-teal:#141414}
 :root[data-theme=dark] #articleBody .ch-top {background:#171717}
 :root[data-theme=dark] #articleBody .ch-heading {color:var(--text-strong)}
@@ -3510,7 +3509,6 @@ html:has(#exampleDrawer[open]) {overflow:hidden}
   #crumbBar #openFind {flex-basis:30px}
   #crumbBar .crumb-subject {display:none}
   #crumbBar .crumb-sec {font-size:12px}
-  #exampleDrawer .example-bar button {min-height:36px;min-width:34px}
 }
 @media screen and (max-width:365px) {
   body:not(:has(#essay-overview)) #readingProgress, #crumbBar .toc-glyph {display:none}
@@ -3533,7 +3531,6 @@ html:has(#exampleDrawer[open]) {overflow:hidden}
         <span class="crumb-sep" aria-hidden="true"></span>
         <span class="crumb-sec" id="crumbSec">科目概览</span>
       </div>
-      <button class="toc-button" type="button" id="examplesBtn" aria-controls="exampleRail" aria-expanded="false" hidden>举例</button>
       <button id="openFind" type="button" aria-label="搜索笔记" title="搜索笔记（Ctrl / ⌘ K）" aria-haspopup="dialog" aria-controls="findNotes">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><g id="lens" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.6 15.6 5.2 5.2"/></g></svg>
       </button>
@@ -3626,16 +3623,16 @@ html:has(#exampleDrawer[open]) {overflow:hidden}
         <article id="articleBody"></article>
       </div>
     </main>
-    <aside id="exampleRail" aria-label="知识点举例" hidden>
-      <div class="example-bar">
-        <strong>举例</strong><span id="exampleStatus"></span>
-        <button type="button" id="alignExamples" aria-label="定位到正文对应的举例" title="跟随正文定位">定位</button>
-        <button type="button" id="hideExamples" aria-label="收起举例栏">×</button>
-      </div>
-      <div id="exampleList" tabindex="0" role="region" aria-label="按小节排列的举例"></div>
-    </aside>
   </div>
-  <dialog id="exampleDrawer" aria-label="举例"></dialog>
+  <dialog id="examplePopup" aria-labelledby="exampleTitle">
+    <div class="example-bar">
+      <h2 id="exampleTitle"></h2>
+      <button type="button" id="closeExample" aria-label="关闭举例" autofocus>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4L16 16M16 4L4 16"/></svg>
+      </button>
+    </div>
+    <div id="exampleList" tabindex="0" role="region" aria-label="例子与解析"></div>
+  </dialog>
 
   <!-- Diagram Tap-to-Zoom Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
@@ -3659,7 +3656,7 @@ html:has(#exampleDrawer[open]) {overflow:hidden}
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-20270101-1" });
+    const params = new URLSearchParams({ v: "study-20270101-2" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
