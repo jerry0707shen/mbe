@@ -3787,8 +3787,35 @@ body:has(#resume:not([hidden])) #pencilDock{margin-bottom:56px}
 #pencilDock.readInk .penSync{margin:5px 0 0;justify-content:space-between}
 #penBox .penSync #penImport{font-size:12px}
 #pencilDock:not(.readInk) #penOpen.local:after{background:var(--md-t)}
+#inkSignIn{padding:0;border:1px solid var(--line);background:var(--chrome);color:var(--ink);border-radius:14px;width:min(96vw,530px);max-width:96vw;height:85vh;height:min(85dvh,740px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px);overflow:hidden}
+#inkSignIn[open]{display:flex;flex-direction:column}
+#inkSignIn::backdrop{background:#0007}
+#inkSignIn div{display:flex;align-items:center;justify-content:space-between;padding:0 12px;font:14px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+#inkSignIn button,#inkSignIn a{font:inherit;background:none;border:0;color:var(--ink);padding:12px 0;text-decoration:none}
+#inkSignIn button{font-weight:600}
+#inkSignIn iframe{display:block;border:0;border-top:1px solid var(--line);width:100%;flex:1;min-height:0}
+body:has(#inkSignIn[open]){overflow:hidden}
+#pencilDock.readInk #penBox{max-height:calc(100dvh - 90px - env(safe-area-inset-bottom,0px) - env(safe-area-inset-top,0px));overflow:auto;overscroll-behavior:contain}
+@media (pointer:coarse),(max-width:700px){
+  #pencilDock.readInk{right:max(9px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));font-size:13px}
+  #pencilDock.readInk #penOpen{height:40px;min-height:40px;border-radius:20px;padding-inline:12px}
+  #pencilDock.readInk #penBox{width:268px}
+  #pencilDock.readInk #penBox :is(button,a){min-height:40px;font-size:14px}
+  #pencilDock.readInk #penBox #penDismiss{font-size:22px;min-width:40px}
+  #penSubjects{font-size:16px;min-height:40px}
+  #pencilDock.readInk #penBox .penSync{gap:4px}
+  #pencilDock.readInk #penBox .penSync #penState{font-size:13px}
+  body.audio #pencilDock.readInk{bottom:calc(116px + env(safe-area-inset-bottom,0px))}
+  body.audio #pencilDock.readInk #penBox{max-height:calc(100dvh - 195px - env(safe-area-inset-bottom,0px) - env(safe-area-inset-top,0px))}
+}
+@media(max-width:700px){
+  body.navon #pencilDock,#tg:checked~#pencilDock{visibility:hidden}
+}
 </style>
 <svg xmlns="http://www.w3.org/2000/svg" id="essayInk" aria-hidden="true" height="0"></svg>
+<dialog id="inkSignIn" aria-label="登录刷题器同步批注">
+  <div><button id="inkReturn" type="button">‹ 返回资料</button><a href="../#more" target="_blank" rel="noopener">在浏览器中打开 ↗</a></div>
+</dialog>
 <div id="pencilDock" hidden>
   <button type="button" id="penOpen" class="shell" aria-label="打开Apple Pencil批注" title="Apple Pencil批注" aria-controls="penBox" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-6 2zM14 6l4 4M4 16l4 4M13 21h9"/></svg><span id="penBadge" hidden></span></button>
   <div class="shell" id="penBox" hidden>
@@ -3838,24 +3865,46 @@ const uid = () => {
     return (c==='x'?n:(n&3)|8).toString(16);
   });
 };
-// The computer is a reader. The only drawing listeners are installed on iPad.
-const desktop=!ipad&&!/iPhone|iPod|Android/i.test(navigator.userAgent);
+// Allow every reader to view synced ink. Only iPad installs drawing listeners.
+const viewOnly=!ipad;
 const badge=byId('penBadge'),subjectList=byId('penSubjects'),help=byId('penHelp');
-const catalog=desktop?JSON.parse(byId('d-index').textContent):[];
+const catalog=viewOnly?JSON.parse(byId('d-index').textContent):[];
 let places=[],selected=null,goFirst=null;
+// Keep mobile and installed readers inside their own storage context.
+// Use the existing first-party login page. Never copy a password or pass a token in a link.
+const accountBox=byId('inkSignIn');
+let openedFor;
+login.addEventListener('click',e=>{
+  if(!accountBox.showModal||location.protocol==='file:'||e.ctrlKey||e.metaKey||
+    !(navigator.standalone||matchMedia('(display-mode: standalone), (pointer: coarse), (max-width: 700px)').matches))return;
+  e.preventDefault();
+  if(accountBox.open)return;
+  finish();
+  openedFor=cachedUser();
+  const frame=document.createElement('iframe');
+  frame.title='刷题器账号登录';frame.src=login.href;
+  accountBox.append(frame);
+  accountBox.showModal();
+});
+byId('inkReturn').onclick=()=>accountBox.close();
+accountBox.addEventListener('close',()=>{
+  accountBox.querySelector('iframe')?.remove();
+  refreshInk();
+});
 function status(){
   const a=scope, local=a?.user===guest, dirty=a && a.pending.size>0;
-  const msg=dbIssue?'本机保存异常':!a?'正在准备':local?(desktop?'未登录':'仅存本机'):
+  const msg=dbIssue?'本机保存异常':!a?'正在准备':local?(viewOnly?'未登录':'仅存本机'):
     !navigator.onLine?(dirty?'本机已存，待同步':'离线 · 本机缓存'):
     authIssue?'请重新登录':a.failed?(dirty?'本机已存，待同步':'同步失败，点此重试'):
     !client||a.busy||dirty||a.writes||!a.checked?'同步中…':'已同步';
   if(state.textContent!==msg)state.textContent=msg;
   login.hidden=!a||(!local&&!authIssue&&!a.failed);
-  login.textContent=local?(desktop?'登录刷题器↗':'登录刷题器同步↗'):'检查登录↗';
+  login.textContent=local?(viewOnly?'登录刷题器↗':'登录刷题器同步↗'):'检查登录↗';
   transfer.hidden=!ipad||!a||local||!a.importable;
+  if(!transfer.hidden)transfer.textContent='导入本机批注（尚未同步）';
   openBtn.classList.toggle('waiting',Boolean(dbIssue||dirty||a?.failed||authIssue||local||(ipad&&a?.importable)));
   openBtn.classList.toggle('local',local);
-  openBtn.title=(desktop?'手写批注':'Apple Pencil批注')+' · '+msg;
+  openBtn.title=(viewOnly?'手写批注':'Apple Pencil批注')+' · '+msg;
   const identity=byId('penAccount');
   identity.hidden=!a||local;
   if(a&&!local&&!box.hidden){
@@ -3863,7 +3912,7 @@ function status(){
     const email=user?.id===a.user&&typeof user.email==='string'?user.email:'';
     identity.textContent=email?email.replace(/^(.{1,3})[^@]*@/,'$1…@'):'账号尾号 '+a.user.slice(-6);
   }
-  if(desktop)updateViewer();
+  if(viewOnly)updateViewer();
 }
 // Only fetch the subject names/counts while opening the panel. Ink itself
 // is retrieved by the existing signed-in, per-subject sync.
@@ -3889,7 +3938,7 @@ async function refreshInk(){
     if(scope.busy)scope.refresh=subject;
   }
   await reconnect();
-  if(desktop&&!box.hidden)loadSubjects(scope);
+  if(viewOnly&&!box.hidden)loadSubjects(scope);
 }
 function updateViewer(){
   const a=scope,local=a?.user===guest;
@@ -3925,7 +3974,7 @@ function updateViewer(){
   byId('penSteps').hidden=!places.length;
   byId('penCount').textContent=pos<0?'共'+places.length+'处':(pos+1)+' / '+places.length;
   byId('penRefresh').hidden=!a||local;
-  help.textContent=local?'请在此浏览器登录与iPad相同的刷题器账号，即可查看云端批注。':
+  help.textContent=local?'请登录与iPad相同的刷题器账号，查看已同步的批注。':
     n?'本科共'+n+'笔'+(n>drawn.size?'，有'+(n-drawn.size)+'笔未展开。':'，均已显示。'):
     !a||!a.checked?(a?.failed||authIssue||!navigator.onLine?'暂时无法读取云端批注。':'正在读取批注…'):
     available.length>1?'本科暂无批注，请选择有批注的科目。':'本科暂无批注。请核对两端账号，并确认iPad显示“已同步”。';
@@ -4003,7 +4052,7 @@ byId('penClose').onclick=()=>showTools(false);
 byId('penFlip').onclick=swapTools;
 for(const b of tools)b.onclick=()=>{finish();choose(b.dataset.tool)};
 recallTools();
-if(desktop){
+if(viewOnly){
   dock.classList.add('readInk');
   byId('penViewer').hidden=false;
   openBtn.setAttribute('aria-label','查看手写批注和同步状态');
@@ -4060,6 +4109,7 @@ function change(id,ink){
   put(a,r);write(a,[r]);status();schedule(450);
 }
 async function account(user){
+  if(accountBox.open&&user!==guest&&user!==openedFor)accountBox.close();
   if(scope?.user===user){if(scope.failed)scope.checked=false;schedule(0);status();return}
   const serial=++generation;
   finish();scope=null;lastDraw=null;selected=null;goFirst=null;clearTimeout(timer);redraw();status();
@@ -4072,7 +4122,7 @@ async function account(user){
     importable:unowned.some(r=>r.ink),busy:false,failed:false};
   for(const r of rows) put(a,r);
   scope=a;redraw();status();schedule(0);
-  if(desktop&&!box.hidden)loadSubjects(a);
+  if(viewOnly&&!box.hidden)loadSubjects(a);
 }
 transfer.onclick=async()=>{
   const a=scope;
@@ -4134,7 +4184,7 @@ async function sync(){
     if(scope===a&&subject===sub){
       a.checked=true;
       if(latest)a.since.set(sub,latest);
-      if(desktop&&goFirst===sub)queuePaint();
+      if(viewOnly&&goFirst===sub)queuePaint();
     }
   }catch(err){a.failed=true;if(err?.code==="42501"||err?.code==="PGRST301")authIssue=true}
   finally{
@@ -4319,7 +4369,7 @@ function redraw(){
   if(gesture){gesture.reflow=true;return}
   const sid=doc.querySelector('h1')?.id||'';
   if(sid!==subject){subject=sid;selected=null;lastDraw=null;if(goFirst!==sid)goFirst=null;if(scope)scope.checked=false;status();schedule(50)}
-  dock.hidden=(!ipad&&!desktop)||!subject||!scope||doc.classList.contains('quizzing');
+  dock.hidden=!subject||!scope||doc.classList.contains('quizzing');
   drawn.clear();
   const batch=document.createDocumentFragment();
   if(subject&&scope&&!doc.classList.contains('quizzing')){
@@ -4340,7 +4390,7 @@ function redraw(){
   }
   paper.setAttribute('height',Math.ceil(doc.getBoundingClientRect().bottom+scrollY));
   paper.replaceChildren(batch);
-  if(desktop){
+  if(viewOnly){
     updateViewer();
     if(subject&&goFirst===subject&&scope?.checked){
       goFirst=null;
@@ -4499,7 +4549,7 @@ function boot(){
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden){finish();sync()}else{queuePaint();reconnect()}
   });
-  setInterval(()=>{if(!document.hidden&&(scope?.user!==guest||cachedUser()))reconnect()},desktop?15000:45000);
+  setInterval(()=>{if(!document.hidden&&(scope?.user!==guest||cachedUser()))reconnect()},viewOnly?15000:45000);
   redraw();
   account(cachedUser()||guest).then(reconnect);
 }
