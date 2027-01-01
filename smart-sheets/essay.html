@@ -3736,4 +3736,566 @@ new MutationObserver(dress).observe(wrap, { childList: true });
 if (prefs.at && kind(prefs.at.id)) cur = { id: prefs.at.id, i: Math.min(Math.max(prefs.at.i, -1), count(prefs.at.id) - 1) };      // where the last visit stopped: shown, not played
 dress();
 })();
-</script></body></html>
+</script>
+<style>
+#essayInk{position:absolute;left:0;top:0;width:100%;overflow:hidden;pointer-events:none;z-index:5;mix-blend-mode:multiply;--pencil:#165cce;--marker:#ffe139}
+#essayInk .blue{stroke:var(--pencil)}
+#essayInk .gold{stroke:var(--marker);opacity:.46}
+#essayInk path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#essayInk .band{stroke-linecap:butt}
+#essayInk .rub{fill:var(--bg);fill-opacity:.8;stroke:var(--sub);stroke-width:1.2}
+@media(prefers-color-scheme:dark){#essayInk{mix-blend-mode:screen;--pencil:#76bdff;--marker:#ffc928}#essayInk .gold{opacity:.32}}
+#pencilDock{position:fixed;z-index:13;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:500 12px/1.28 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink);-webkit-user-select:none;user-select:none}
+body.audio #pencilDock{bottom:calc(116px + env(safe-area-inset-bottom,0px))}
+body:has(#resume:not([hidden])) #pencilDock{margin-bottom:56px}
+#pencilDock .shell{background:var(--chrome);border:1px solid var(--line);box-shadow:0 2px 10px #0002;border-radius:17px}
+#pencilDock button{border:none;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border-radius:13px;gap:4px}
+#pencilDock button:focus-visible,#pencilDock a:focus-visible{outline:2px solid var(--link)}
+#pencilDock svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.7}
+#pencilDock #penOpen{border-radius:50%;width:46px;height:46px;color:var(--brand);background:var(--btn)}
+#pencilDock #penOpen.waiting:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand);position:absolute;right:1px;top:2px;border:2px solid var(--bg)}
+#pencilDock #penBox{padding:4px;width:236px;max-width:calc(100vw - 28px)}
+#penBox .rowInk{display:flex;gap:3px;align-items:center}
+#penBox button[data-tool]{flex:1;flex-direction:column;min-height:53px}
+#penBox button[data-tool][aria-pressed=true]{background:var(--btn);box-shadow:0 1px 4px #0002;color:var(--link);font-weight:650}
+#penBox button[data-tool=mark] svg{color:var(--md-t)}
+#penBox button[data-tool=pen] svg{color:var(--link)}
+#penBox #penClose{color:var(--sub)}
+#penBox .penSync{margin:4px 4px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:5px;justify-content:center;flex-wrap:wrap;min-height:32px;color:var(--sub)}
+#penBox .penSync a,#penBox .penSync button{min-height:32px;display:inline-flex;align-items:center;color:var(--link);text-decoration:none}
+#penBox .penSync #penState{color:var(--sub);font-size:12px}
+@media print{#pencilDock,#essayInk{display:none!important}}
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" id="essayInk" aria-hidden="true" height="0"></svg>
+<div id="pencilDock" hidden>
+  <button type="button" id="penOpen" class="shell" aria-label="打开Apple Pencil批注" title="Apple Pencil批注" aria-controls="penBox" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-6 2zM14 6l4 4M4 16l4 4M13 21h9"/></svg></button>
+  <div class="shell" id="penBox" hidden>
+    <div class="rowInk" role="group" aria-label="Apple Pencil批注工具">
+      <button type="button" data-tool="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="#edbe0b" stroke-width="4" d="M3 21h17"/><path d="m16 2 6 6-10 10-2-1-2 2-5-4 3-3v-1zM6 11l6 6"/></svg>划重点</button>
+      <button type="button" data-tool="pen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21q5-5 7-2t6 1 7 0M5 15l1-5 9-9 4 4-9 9zM13 3l4 4"/></svg>手写</button>
+      <button type="button" data-tool="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 10-10 8 8-10 10H9l-6-6zM8 7l8 8M9 20h13"/></svg>橡皮擦</button>
+      <button type="button" id="penClose" aria-label="收起并停止批注"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="penSync">
+      <button type="button" id="penState" aria-live="polite" title="重新检查同步状态">正在准备</button>
+      <a id="penLogin" href="../#more" target="_blank" rel="noopener" hidden>登录刷题器同步↗</a>
+      <button type="button" id="penImport" hidden>导入本机批注</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Essay annotations. The public outline carries no private ink or credentials. */
+(() => {
+'use strict';
+const byId = id => document.getElementById(id);
+const doc = byId('wrap'), paper = byId('essayInk'), dock = byId('pencilDock');
+const openBtn = byId('penOpen'), box = byId('penBox'), state = byId('penState');
+const login = byId('penLogin'), transfer = byId('penImport');
+const ipad = /iPad/.test(navigator.userAgent) ||
+  (/MacIntel|Macintosh/.test(navigator.platform+' '+navigator.userAgent) && navigator.maxTouchPoints>1);
+const guest = 'local', table = 'essay_pencil_strokes', tools = [...box.querySelectorAll('[data-tool]')];
+let scope, subject='', tool='mark', gesture=null, client, db, starting, timer, generation=0;
+let authIssue=false, dbIssue=false, reflow=0, lastDraw;
+const key = (u,id) => u+'|'+id;
+const uid = () => {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{
+    const n=crypto.getRandomValues(new Uint8Array(1))[0]&15;
+    return (c==='x'?n:(n&3)|8).toString(16);
+  });
+};
+function status(){
+  const a=scope, local=a?.user===guest, dirty=a && a.pending.size>0;
+  const msg=dbIssue?'本机保存异常':!a?'正在准备':local?(authIssue?'仅存本机，点此重连':'仅存本机'):
+    authIssue||a.failed||!navigator.onLine?(dirty?'本机已存，待同步':'待同步，点此重试'):
+    !client||a.busy||dirty||a.writes||!a.checked?'同步中…':'已同步';
+  if(state.textContent!==msg) state.textContent=msg;
+  login.hidden=!local;
+  transfer.hidden=!a || local || !a.importable;
+  openBtn.classList.toggle('waiting',Boolean(dbIssue||dirty||a?.failed||authIssue));
+  openBtn.title='Apple Pencil批注 · '+msg;
+}
+function choose(name) {
+  tool=name;
+  for (const b of tools) b.setAttribute('aria-pressed',String(b.dataset.tool===name));
+}
+function showTools(on){
+  finish();
+  openBtn.hidden=on;
+  box.hidden=!on;
+  openBtn.setAttribute('aria-expanded',String(on));
+  if(on) { status(); reconnect(); }
+}
+openBtn.onclick=()=>showTools(true);
+byId('penClose').onclick=()=>showTools(false);
+for(const b of tools) b.onclick=()=>{finish();choose(b.dataset.tool)};
+choose(tool);
+state.onclick=()=>reconnect();
+// Each local operation is durable independently. Acknowledgments only clear the
+// corresponding version, so a slow insert cannot undo an intervening erasure.
+function database(){
+  return new Promise(resolve=>{
+    if(!window.indexedDB) return resolve(null);
+    const r=indexedDB.open('mbe-essay-pencil-v1',1);
+    r.onupgradeneeded=()=>r.result.createObjectStore('strokes',{keyPath:'key'}).createIndex('owner','owner');
+    r.onsuccess=()=>resolve(r.result);
+    r.onerror=r.onblocked=()=>resolve(null);
+  }).catch(()=>null);
+}
+function records(owner){
+  return new Promise((ok,no)=>{
+    if(!db) return ok([]);
+    const r=db.transaction('strokes').objectStore('strokes').index('owner').getAll(owner);
+    r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error);
+  });
+}
+function write(a, rows, remove=[]){
+  if(!db || !rows.length) return Promise.resolve(false);
+  a.writes++;
+  return new Promise((ok,no)=>{
+    const t=db.transaction('strokes','readwrite'), s=t.objectStore('strokes');
+    t.oncomplete=()=>ok(true);t.onabort=()=>no(t.error);
+    for(const r of rows) s.put(r);
+    for(const k of remove) s.delete(k);
+  }).catch(()=>{dbIssue=true;return false}).finally(()=>{a.writes--;status()});
+}
+function put(a,r){
+  a.all.set(r.id,r);
+  if(r.dirty) a.pending.set(r.id,r);
+  else a.pending.delete(r.id);
+}
+function change(id,ink){
+  const a=scope;
+  if(!a||!subject)return;
+  const r={key:key(a.user,id),owner:a.user,subject,id,ink,dirty:true};
+  put(a,r);write(a,[r]);status();schedule(450);
+}
+async function account(user){
+  if(scope?.user===user){if(scope.failed)scope.checked=false;schedule(0);status();return}
+  const serial=++generation;
+  finish();scope=null;lastDraw=null;clearTimeout(timer);redraw();status();
+  let rows=[],unowned=[];
+  try {
+    [rows,unowned]=await Promise.all([records(user),user===guest?[]:records(guest)]);
+  }catch{dbIssue=true}
+  if(serial!==generation)return;
+  const a={user,all:new Map(),pending:new Map(),since:new Map(),writes:0,
+    importable:unowned.some(r=>r.ink),busy:false,failed:false};
+  for(const r of rows) put(a,r);
+  scope=a;redraw();status();schedule(0);
+}
+transfer.onclick=async()=>{
+  const a=scope;
+  if(!a||a.user===guest||!db||!a.importable)return;
+  const rows=(await records(guest)).filter(r=>r.ink);
+  if(!rows.length||scope!==a||!confirm('将这台设备上未登录时的'+rows.length+'笔批注移入当前刷题器账号并同步到云端？'))return;
+  const added=rows.map(r=>({...r,owner:a.user,key:key(a.user,r.id),dirty:true}));
+  if(!(await write(a,added,rows.map(r=>r.key)))||scope!==a)return;
+  for(const r of added)put(a,r);
+  a.importable=false;redraw();status();schedule(0);
+};
+function schedule(ms){
+  clearTimeout(timer);
+  if(scope && scope.user!==guest && client) timer=setTimeout(sync,ms);
+}
+async function request(q){
+  const ctrl=new AbortController(), timeout=setTimeout(()=>ctrl.abort(),18000);
+  try{const {data,error}=await q.abortSignal(ctrl.signal);if(error)throw error;return data}
+  finally{clearTimeout(timeout)}
+}
+async function sync(){
+  const a=scope, sub=subject;
+  if(!client||!a||a.user===guest)return;
+  if(a.busy){a.again=true;return}
+  if(!navigator.onLine){status();return}
+  a.busy=true;a.failed=false;status();
+  try {
+    while(scope===a&&a.pending.size){
+      const erase=!a.pending.values().next().value.ink;
+      const batch=[...a.pending.values()].filter(r=>!r.ink===erase).slice(0,40);
+      const payload=batch.map(r=>({user_id:a.user,id:r.id,subject:r.subject,ink:r.ink}));
+      await request(client.from(table).upsert(payload,{onConflict:'user_id,subject,id',ignoreDuplicates:!erase}));
+      if(scope!==a)return;
+      const saved=[];
+      for(const r of batch)if(a.pending.get(r.id)===r){
+        const next={...r,dirty:false};put(a,next);saved.push(next);
+      }
+      await write(a,saved);
+    }
+    if(!sub||scope!==a)return;
+    let from=0, latest=a.since.get(sub), rows;
+    do {
+      let q=client.from(table).select('id,ink,modified_at').eq('user_id',a.user)
+        .eq('subject',sub).order('modified_at').order('id').range(from,from+199);
+      if(a.since.has(sub))q=q.gte('modified_at',a.since.get(sub));
+      rows=await request(q);
+      if(scope!==a)return;
+      const changes=[];
+      for(const row of rows){
+        latest=row.modified_at;
+        const old=a.all.get(row.id);
+        if(old && (!old.ink || row.ink))continue;
+        const r={key:key(a.user,row.id),owner:a.user,subject:sub,id:row.id,ink:row.ink,dirty:false};
+        put(a,r);changes.push(r);
+      }
+      if(changes.length){await write(a,changes);if(scope===a&&subject===sub)queuePaint()}
+      from+=rows.length;
+    }while(rows.length===200 && scope===a && subject===sub);
+    if(scope===a&&subject===sub){a.checked=true;if(latest)a.since.set(sub,latest)}
+  }catch{a.failed=true}
+  finally{
+    a.busy=false;
+    if(scope===a){
+      status();
+      if(a.again||subject!==sub||(!a.failed&&a.pending.size))schedule(a.failed?4000:200);
+      else if(a.failed&&a.pending.size)schedule(10000);
+      a.again=false;
+    }
+  }
+}
+// Reuse the quiz's browser session, never pass tokens via URL or public files.
+function loadScript(url){
+  return new Promise((ok,no)=>{
+    const el=document.createElement('script');el.src=url;el.async=true;
+    el.onload=ok;el.onerror=no;document.head.appendChild(el);
+  });
+}
+function cachedUser(){
+  try{
+    const stored=JSON.parse(localStorage.getItem('mbe-auth-arhayypgeuydnhynptxl.supabase.co')||'null');
+    const id=stored?.user?.id;
+    return typeof id==='string'&&/^[\da-f-]{36}$/i.test(id)?id:null;
+  }catch{return null}
+}
+async function reconnect(){
+  if(starting)return starting;
+  starting=(async()=>{
+    const known=cachedUser();
+    if(!client&&!known){authIssue=false;await account(guest);return}
+    if(!navigator.onLine){authIssue=Boolean(known);await account(known||guest);return}
+    try{
+      if(!client){
+        await Promise.all([window.MBE_CLOUD_CONFIG||loadScript('../cloud-config.js'),
+          window.supabase||loadScript('../vendor/supabase.js')]);
+        const c=window.MBE_CLOUD_CONFIG;
+        client=window.supabase.createClient(c.url,c.publishableKey,{auth:{
+          persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'mbe-auth-'+new URL(c.url).hostname
+        }});
+        client.auth.onAuthStateChange((event,s)=>{
+          if(event==='INITIAL_SESSION')return;
+          setTimeout(()=>{authIssue=false;account(s?.user?.id||guest)},0);
+        });
+      }
+      const {data,error}=await client.auth.getSession();
+      if(error)throw error;
+      authIssue=false;
+      await account(data.session?.user?.id||guest);
+    }catch{authIssue=true;await account(cachedUser()||guest)}
+  })().finally(()=>{starting=null;status()});
+  return starting;
+}
+// Stable block keys already used in the outline distinguish language, rule,
+// original text, fact prompts, table cells and wrong-answer notes.
+const anchors='[data-k],h1>span:not(.pg),h2>span,h3 .t>span,.wq .wl,.wq .wraw,.wq .wnote,.wcom';
+function anchorKey(e){
+  const owner=e.closest('article,h1,h2,[data-ch]');
+  const parent=owner?.id||owner?.dataset.ch||subject;
+  const q=e.closest('.wq');
+  const part=e.dataset.k || (q ? q.dataset.q+'-'+[...e.classList].join('.') :
+    e.matches('.wcom')?'wcom':e.matches('.zh')?'title-z':'title-e');
+  return parent+'|'+part;
+}
+function nearest(x,y){
+  const target=document.elementFromPoint(x,y);
+  const direct=target?.closest(anchors);
+  if(direct&&doc.contains(direct))return direct;
+  let best=null,score=Infinity;
+  const area=target?.closest('article,h2,h1,.call,[data-ch]');
+  const blocks=area?[area]:[...doc.querySelectorAll('article,h1,h2,.call,[data-ch]')].filter(el=>{
+    const r=el.getBoundingClientRect();return r.bottom>y-110&&r.top<y+110;
+  });
+  for(const b of blocks) for(const el of b.querySelectorAll(anchors)){
+    for(const rect of el.getClientRects()){
+      if(!rect.width||!rect.height)continue;
+      const d=Math.hypot(Math.max(rect.left-x,0,x-rect.right),Math.max(rect.top-y,0,y-rect.bottom)*1.8);
+      if(d<score){score=d;best=el}
+    }
+  }
+  return best;
+}
+// Character offsets survive text-node splits made by search highlighting.
+function metric(el){
+  if(!el || !el.getClientRects().length)return null;
+  const nodes=[], tree=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+  let n,length=0;
+  while(n=tree.nextNode()) if(n.length){nodes.push({n,start:length,end:length+n.length});length+=n.length}
+  if(!length)return null;
+  function range(start,end){
+    const a=nodes.find(x=>x.end>start),b=nodes.find(x=>x.end>=end);
+    if(!a||!b)return null;
+    const r=document.createRange();
+    r.setStart(a.n,start-a.start);r.setEnd(b.n,end-b.start);return r;
+  }
+  function point(i){
+    const rect=range(i,i+1)?.getBoundingClientRect();
+    if(!rect?.height)return null;
+    return [rect.left+scrollX+rect.width/2,rect.top+scrollY+rect.height/2];
+  }
+  const em=parseFloat(getComputedStyle(el).fontSize)||16;
+  function locate(x,y){
+    let low=0,high=length-1, dist=Infinity, idx=0;
+    function inspect(i){
+      const p=point(i);
+      if(p){
+        const d=Math.max(0,Math.abs(p[1]-y)-em*.53)*8+Math.abs(p[0]-x);
+        if(d<dist){dist=d;idx=i}
+      }
+      return p;
+    }
+    while(low<=high){
+      const i=(low+high)>>1,p=inspect(i);
+      if(!p||p[1]<y-em*.57||(p[1]<=y+em*.57&&p[0]<x))low=i+1;
+      else high=i-1;
+    }
+    for(let i=Math.max(0,low-3);i<Math.min(length,low+4);i++)inspect(i);
+    return idx;
+  }
+  return {el,em,length,range,point,locate};
+}
+const svgNS='http://www.w3.org/2000/svg';
+const svg=tag=>document.createElementNS(svgNS,tag);
+const drawn=new Map();
+function path(kind,width,band=false){
+  const p=svg('path');
+  p.setAttribute('class',(kind==='pen'?'blue':'gold')+(band?' band':''));
+  p.setAttribute('stroke-width',width);
+  return p;
+}
+function line(points){
+  return 'M'+points.map(p=>p[0]+' '+p[1]).join('L')+(points.length===1?'l0.01 0':'');
+}
+function paint(r,m,into){
+  const v=r.ink;
+  if(!m||!v||!['pen','mark'].includes(v.t)||!Number.isInteger(v.i)||v.i<0||v.i>=m.length)return;
+  let parts=[],band=false;
+  if(v.t==='mark'&&Number.isInteger(v.end)&&v.end>v.i&&v.end<=m.length){
+    const rects=m.range(v.i,v.end).getClientRects();
+    for(const box of rects){
+      if(!(box.width&&box.height))continue;
+      const y=box.top+box.height*.5+scrollY;
+      const x0=box.left+scrollX,x1=box.right+scrollX;
+      const q=parts[parts.length-1];
+      if(q && Math.abs(y-q[0][1])<m.em*.45 && x0<=q[1][0]+1.5)q[1][0]=Math.max(q[1][0],x1);
+      else parts.push([[x0,y],[x1,y]]);
+    }
+    band=true;
+  }else{
+    const p=m.point(v.i);
+    if(!p||!Array.isArray(v.p)||!v.p.length||v.p.length>6000)return;
+    const pts=[];
+    for(const z of v.p){
+      if(!Array.isArray(z)||z.length!==2||!z.every(q=>Number.isFinite(q)&&Math.abs(q)<100000))return;
+      pts.push([p[0]+m.em*z[0]/100,p[1]+m.em*z[1]/100]);
+    }
+    parts=[pts];
+  }
+  if(!parts.length)return;
+  const width=m.em*(v.t==='pen'?.126:band?1.06:.84);
+  const el=path(v.t,width,band);
+  el.setAttribute('d',parts.map(line).join(''));
+  const table=m.el.closest('.tb');
+  let clip;
+  if(table){
+    const b=table.getBoundingClientRect();
+    clip=[b.left+scrollX,b.right+scrollX];
+    el.style.clipPath='inset(0 '+Math.max(0,document.documentElement.clientWidth-clip[1])+'px 0 '+Math.max(0,clip[0])+'px) view-box';
+  }
+  into.append(el);drawn.set(r.id,{parts,el,width,clip});
+}
+function redraw(){
+  if(gesture){gesture.reflow=true;return}
+  const sid=doc.querySelector('h1')?.id||'';
+  if(sid!==subject){subject=sid;lastDraw=null;if(scope)scope.checked=false;status();schedule(50)}
+  dock.hidden=!ipad||!subject||!scope||doc.classList.contains('quizzing');
+  drawn.clear();
+  const batch=document.createDocumentFragment();
+  if(subject&&scope&&!doc.classList.contains('quizzing')){
+    const needed=new Map();
+    for(const r of scope.all.values())if(r.subject===subject&&r.ink){
+      if(!needed.has(r.ink.a))needed.set(r.ink.a,[]);
+      needed.get(r.ink.a).push(r);
+    }
+    if(needed.size)for(const el of doc.querySelectorAll(anchors)){
+      const k=anchorKey(el),rows=needed.get(k);
+      if(!rows)continue;
+      const m=metric(el);
+      if(!m)continue;
+      for(const r of rows)paint(r,m,batch);
+      needed.delete(k);
+      if(!needed.size)break;
+    }
+  }
+  paper.setAttribute('height',Math.ceil(doc.getBoundingClientRect().bottom+scrollY));
+  paper.replaceChildren(batch);
+}
+function queuePaint(){
+  if(!reflow)reflow=requestAnimationFrame(()=>{reflow=0;redraw()});
+}
+function distance(p,a,b){
+  const x=b[0]-a[0],y=b[1]-a[1];
+  const ratio=Math.min(1,Math.max(0,((p[0]-a[0])*x+(p[1]-a[1])*y)/(x*x+y*y||1)));
+  return Math.hypot(p[0]-a[0]-ratio*x,p[1]-a[1]-ratio*y);
+}
+function erase(p){
+  for(const [id,s] of drawn){
+    if(s.clip&&(p[0]<s.clip[0]||p[0]>s.clip[1]))continue;
+    if(s.parts.some(pts=>pts.some((a,i)=>distance(p,a,pts[i+1]||a)<=9+s.width/2))){
+      s.el.remove();drawn.delete(id);change(id,null);
+    }
+  }
+}
+function move(x,y){
+  const g=gesture;
+  if(!g||!Number.isFinite(x)||!Number.isFinite(y))return;
+  const p=[x+scrollX,y+scrollY], prev=g.points.at(-1);
+  const d=prev?Math.hypot(p[0]-prev[0],p[1]-prev[1]):0;
+  if(prev&&d<.55)return;
+  if(g.t==='erase'){
+    g.temp.setAttribute('cx',p[0]);g.temp.setAttribute('cy',p[1]);
+    for(let k=5;k<d;k+=5)erase([prev[0]+(p[0]-prev[0])*k/d,prev[1]+(p[1]-prev[1])*k/d]);
+    erase(p);
+  }
+  g.points.push(p);
+  if(g.t!=='erase'&&!g.raf)g.raf=requestAnimationFrame(()=>{
+    g.raf=0;g.temp.setAttribute('d',line(g.points));
+  });
+}
+function start(target,x,y,source,id){
+  if(!ipad||box.hidden||!scope||dock.hidden||!doc.contains(target)||
+    target.closest('button,a,input,textarea,select,[contenteditable],.review,[role=button]'))return false;
+  if(gesture)return false;
+  const el=tool==='erase'?null:nearest(x,y);
+  let m=metric(el);
+  if(!m&&tool!=='erase')return false;
+  let i=m?.locate(x+scrollX,y+scrollY);
+  // Keep adjacent strokes of a handwritten word on the same character anchor.
+  if(tool==='pen'&&lastDraw&&performance.now()-lastDraw.at<4000&&lastDraw.el.isConnected&&
+    Math.hypot(x+scrollX-lastDraw.x,y+scrollY-lastDraw.y)<m.em*2.3&&
+    lastDraw.el.closest('article')===el.closest('article')){
+    const prev=metric(lastDraw.el);
+    if(prev&&prev.point(lastDraw.i)){m=prev;i=lastDraw.i}
+  }
+  const temp=tool==='erase'?svg('circle'):path(tool,m.em*(tool==='pen'?.126:.84));
+  if(tool==='erase'){temp.setAttribute('r',10);temp.setAttribute('class','rub');lastDraw=null}
+  const selection=window.getSelection();
+  if(selection && !selection.isCollapsed && doc.contains(selection.anchorNode))selection.removeAllRanges();
+  paper.append(temp);
+  gesture={source,id,m,i,t:tool,temp,points:[],owner:scope,sub:subject};
+  move(x,y);return true;
+}
+function finish(){
+  const g=gesture;if(!g)return;
+  gesture=null;
+  if(g.raf)cancelAnimationFrame(g.raf);
+  g.temp.remove();
+  const {t,m,points:pts}=g;
+  if(t!=='erase'&&pts.length&&scope===g.owner&&subject===g.sub){
+    const f=pts[0],l=pts.at(-1),i=g.i,origin=m.point(i);
+    if(origin){
+      const data={t,a:anchorKey(m.el),i};
+      if(t==='mark'&&Math.abs(l[0]-f[0])>m.em*.8&&pts.every(p=>Math.abs(p[1]-f[1])<m.em*.78)){
+        const j=m.locate(l[0],f[1]),end=m.point(j);
+        if(end&&Math.abs(f[1]-origin[1])<m.em*.72&&Math.abs(end[1]-origin[1])<m.em*.55&&
+          Math.abs(l[0]-end[0])<m.em*1.4&&Math.abs(f[0]-origin[0])<m.em*1.4){
+          data.i=Math.min(i,j);data.end=Math.max(i,j)+1;
+        }
+      }
+      if(!data.end){
+        const step=Math.ceil(pts.length/5500);
+        data.p=pts.filter((_,k)=>k%step===0||k===pts.length-1)
+          .map(p=>p.map((v,k)=>Math.round((v-origin[k])*100/m.em)));
+      }
+      const id=uid();change(id,data);paint({id,ink:data},m,paper);
+      lastDraw=t==='pen'?{el:m.el,i,x:l[0],y:l[1],at:performance.now()}:null;
+    }
+  }
+  if(g.reflow)queuePaint();
+}
+// Buttons and normal scrolling remain touch targets. Never infer a stylus
+// from radius, pressure or number of fingers. WebKit can send both event sets.
+if(ipad){
+  const capture={capture:true,passive:false};
+  const block=e=>{if(e.cancelable)e.preventDefault();e.stopPropagation()};
+  const isPointer=e=>gesture?.source==='pointer'&&gesture.id===e.pointerId&&e.pointerType==='pen';
+  const isPenTouch=t=>t.touchType==='stylus';
+  window.addEventListener('pointerdown',e=>{
+    if(e.pointerType!=='pen'||e.button!==0)return;
+    if(start(e.target,e.clientX,e.clientY,'pointer',e.pointerId)){
+      block(e);try{doc.setPointerCapture(e.pointerId)}catch{}
+    }
+  },capture);
+  window.addEventListener('pointermove',e=>{
+    if(!isPointer(e))return;
+    block(e);
+    for(const s of e.getCoalescedEvents?.()||[])move(s.clientX,s.clientY);
+    move(e.clientX,e.clientY);
+  },capture);
+  for(const event of ['pointerup','pointercancel'])window.addEventListener(event,e=>{
+    if(!isPointer(e))return;
+    block(e);
+    if(event==='pointerup')move(e.clientX,e.clientY);
+    finish();
+  },capture);
+  window.addEventListener('touchstart',e=>{
+    for(const t of e.changedTouches){
+      if(!isPenTouch(t))continue;
+      if(gesture?.source==='pointer'){
+        gesture.source='touch';gesture.id=t.identifier;block(e);return;
+      }
+      if(start(t.target||e.target,t.clientX,t.clientY,'touch',t.identifier)){block(e);return}
+    }
+    if(gesture)block(e);
+  },capture);
+  for(const event of ['touchmove','touchend','touchcancel'])window.addEventListener(event,e=>{
+    if(!gesture)return;
+    if(gesture.source==='touch')for(const t of e.changedTouches){
+      if(t.identifier!==gesture.id||!isPenTouch(t))continue;
+      if(event!=='touchcancel')move(t.clientX,t.clientY);
+      if(event!=='touchmove')finish();
+      block(e);return;
+    }
+    if(event==='touchmove'&&gesture)block(e);
+  },capture);
+  window.addEventListener('lostpointercapture',e=>{if(isPointer(e))finish()},capture);
+  for(const type of ['selectstart','contextmenu'])doc.addEventListener(type,e=>{if(gesture)block(e)},capture);
+  addEventListener('blur',finish);
+}
+function boot(){
+  const observer=new MutationObserver(changes=>{
+    if(changes.some(c=>c.target===doc||c.type==='childList'||c.attributeName==='hidden'||
+      (c.target instanceof Element&&c.target.matches('article,.tb,.orig,.cue,.body,.wq,.aux,.core,.ln'))))queuePaint();
+  });
+  observer.observe(doc,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class','open']});
+  if(window.ResizeObserver)new ResizeObserver(queuePaint).observe(doc);
+  doc.addEventListener('scroll',queuePaint,true);
+  addEventListener('resize',queuePaint);
+  document.fonts?.ready.then(queuePaint);
+  addEventListener('storage',e=>{if(!e.key||e.key.startsWith('mbe-auth-'))reconnect()});
+  addEventListener('online',reconnect);
+  addEventListener('offline',status);
+  addEventListener('focus',reconnect);
+  addEventListener('pageshow',()=>{queuePaint();reconnect()});
+  addEventListener('pagehide',()=>{finish();sync()});
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden){finish();sync()}else{queuePaint();reconnect()}
+  });
+  setInterval(()=>{if(!document.hidden&&(scope?.user!==guest||cachedUser()))reconnect()},45000);
+  redraw();
+  account(cachedUser()||guest).then(reconnect);
+}
+database().then(d=>{db=d;dbIssue=!d;boot()});
+})();
+
+</script>
+</body></html>
