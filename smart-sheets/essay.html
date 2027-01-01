@@ -4327,7 +4327,298 @@ function path(kind,width,band=false){
 function line(points){
   return 'M'+points.map(p=>p[0]+' '+p[1]).join('L')+(points.length===1?'l0.01 0':'');
 }
-function paint(r,m,into){
+// Page coordinates throughout. Keep the original path and its original character
+// offset intact. The mapping below is only a projection for the current layout.
+const clamp=(x,l,h)=>Math.min(h,Math.max(l,x));
+function extent(pts){
+  let l=Infinity,t=l,r=-l,b=-l;
+  for(const [x,y] of pts){l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);b=Math.max(b,y)}
+  return {l,r,t,b,w:r-l,h:b-t,cx:(l+r)/2,cy:(t+b)/2};
+}
+function glyphs(m){
+  if(m.chars)return m.chars;
+  const a=[], e=m.em, text=m.el.textContent;
+  let x=0;
+  // Only measure blocks containing ink. Range indices are UTF-16 offsets, as in v1.
+  for(let i=0;i<m.length;i++){
+    const b=m.range(i,i+1)?.getBoundingClientRect();
+    if(!b)return [];
+    const w=b.width/e||(/\s/.test(text[i])?.25:0);
+    a.push({i, x:x+w/2, w, l:b.left+scrollX, r:b.right+scrollX, y:b.top+b.height/2+scrollY,space:/\s/.test(text[i])});
+    x+=w;
+  }
+  m.chars=a;
+  return a;
+}
+function lines(m,start,end){
+  const a=glyphs(m), out=[];
+  for(let i=start;i<end;i++){
+    const c=a[i];
+    if(!c||c.space||c.r<=c.l)continue;
+    const q=out.at(-1);
+    if(!q||Math.abs(q.y-c.y)>.5*m.em)out.push({l:c.l,r:c.r,y:c.y});
+    else{q.l=Math.min(q.l,c.l);q.r=Math.max(q.r,c.r)}
+  }
+  return out;
+}
+// Record a second anchor for strokes marking a span of text. Short pen strokes,
+// letters and marginal notes retain a shared origin and their unwarped geometry.
+function captureSpan(v,m,origin){
+  v.fit=1;
+  const pts=v.p, b=extent(pts), e=m.em;
+  if(b.h>400&&b.h>3*b.w){
+    // Save the far end of a vertical line or margin brace as a second
+    // independent character, even when the list wraps to a different height.
+    const q=Math.abs(b.t)>Math.abs(b.b)?b.t:b.b;
+    const x=origin[0]+b.cx*e/100,y=origin[1]+q*e/100;
+    const endEl=nearest(x-scrollX,y-scrollY),end=metric(endEl);
+    if(end&&endEl.closest('article')===m.el.closest('article')){
+      const i=end.locate(x,y),at=end.point(i);
+      if(at&&Math.abs(at[1]-y)<2*e)v.tail=[anchorKey(endEl),i,q,Math.round((y-at[1])*100/end.em)];
+    }
+    return;
+  }
+  if(b.w<140||b.w<b.h*1.2||b.h>370||m.length>3000)return;
+  const left=origin[0]+b.l*e/100, right=origin[0]+b.r*e/100;
+  const flat=b.h<90&&b.w>2.5*b.h;
+  const baseline=origin[1]+(b.cy-(flat&&v.t==='pen'?43:0))*e/100;
+  const hit=glyphs(m).filter(c=>!c.space&&c.r>left&&c.l<right&&Math.abs(c.y-baseline)<.74*e);
+  if(!hit.length)return;
+  const start=hit[0].i,end=hit.at(-1).i+1, rows=lines(m,start,end);
+  if(rows.length!==1)return;
+  const {l,r,y}=rows[0];
+  if(r-l<Math.max(e*.75,(right-left)*.55))return;
+  const unit=x=>Math.round(x*100/e);
+  v.span=[start,end,unit(l-origin[0]),unit(r-origin[0]),unit(y-origin[1])];
+}
+// V1 has no end character. Recover spans in text order instead of adding a
+// screen-space offset to a character that may now be at the end of a line.
+function oldSpan(m,v,b,marks){
+  if(b.w<170||b.w<b.h*1.1||b.h>360||m.length>1600)return;
+  const a=glyphs(m), base=a[v.i];
+  if(!base)return;
+  const text=m.el.textContent, flat=(b.h<99&&b.w>2.35*b.h)||(b.h<145&&b.w>3.6*b.h);
+  const chinese=/[\u3400-\u9fff]/.test(text);
+  let center=base.x+b.cx/100, y=b.cy/100, width=b.w/100;
+  const end=a.at(-1).x+a.at(-1).w/2;
+  // A margin stroke can have landed below an already highlighted phrase.
+  const near=marks.find(u=>u.end<=a.length&&u.end>u.i&&Math.abs(a[u.end-1].x-base.x)<12&&
+    Math.abs(a[u.end-1].x-a[u.i].x+1-width)<2.25);
+  if(flat&&near&&center>end+.25)
+    return {start:near.i,end:near.end,y:.78,flat};
+  // On older tablets the nearest glyph sometimes fell one baseline below
+  // the actual emphasis. Estimate that prior line from the bilingual column.
+  let prior=false;
+  if(y< -1.13 || (flat&&y<-.34)){
+    const d=Number.parseFloat(getComputedStyle(m.el).getPropertyValue('--d'))||0;
+    const lead=m.el.closest('.mk,.nm')?1.75:0;
+    const row=chinese?Math.round(19.6-lead-d*.95):27.7-lead-d*1.3;
+    if(center>row-1){center-=row;y+=1.47;prior=true}
+  }
+  // Prefer the edges of a nearby emphasized phrase over arbitrary
+  // partial characters when both agree with the recorded stroke width.
+  let best=prior?4.6:1.8, emphasis;
+  for(const node of m.el.querySelectorAll('b,strong')){
+    const range=document.createRange();range.selectNodeContents(m.el);range.setEndBefore(node);
+    const start=range.toString().length,stop=start+node.textContent.length;
+    if(!a[start]||!a[stop-1])continue;
+    const l=a[start].x-a[start].w/2, r=a[stop-1].x+a[stop-1].w/2;
+    const delta=Math.abs(r-l-width);
+    if(chinese&&prior&&!flat&&l>center-width*.5&&r<center+width*.5&&r-l>width*.45)
+      return {start,end:stop,flat,y:0};
+    if(delta>Math.max(1.3,width*.31))continue;
+    const score=delta+(prior?.67:1)*Math.abs((l+r)/2-center);
+    if(score<best){best=score;emphasis={start,end:stop,flat,y:flat?.72:0}}
+  }
+  if(emphasis)return emphasis;
+  if(center<-.4||center>end+.6)return;
+  let x0=center-width/2,x1=center+width/2;
+  if(x1>end){x0-=x1-end;x1=end}
+  if(x0<0){x1-=x0;x0=0}
+  const hit=a.filter(c=>!c.space&&c.x>=x0-.07&&c.x<=x1+.07);
+  if(!hit.length)return;
+  let start=hit[0].i,stop=hit.at(-1).i+1;
+  // Keep the boundaries of a word or an emphasized phrase when a split
+  // moves the last few letters to another line.
+  if(!chinese){
+    const letter=i=>/[A-Za-z0-9]/.test(text[i]||'');
+    let L=start,R=stop;
+    while(L>0&&letter(L-1)&&letter(L))L--;
+    while(R<text.length&&letter(R-1)&&letter(R))R++;
+    let first=start,last=stop;
+    while(first<stop&&letter(first))first++;
+    while(last>start&&letter(last-1))last--;
+    if(first<stop&&first-start<=(first-L)/2)start=first;
+    else if(a[start].x-a[L].x<=1.3)start=L;
+    if(last>start&&stop-last<=(R-last)/2)stop=last;
+    else if(a[R-1].x-a[stop-1].x<=1.3)stop=R;
+    while(start<stop&&a[start].space)start++;
+    while(stop>start&&a[stop-1].space)stop--;
+    if(stop<=start)return;
+  }
+  return {start,end:stop,flat,y:flat?(y<0?-.68:.7):0};
+}
+function validSpan(v,m){
+  const s=v.span;
+  return Array.isArray(s)&&s.length===5&&s.every(n=>Number.isInteger(n)&&Math.abs(n)<100000)&&
+    s[0]>=0&&s[1]<=m.length&&s[0]<s[1]&&s[3]>s[2]&&m.length<=3000;
+}
+// Cut a continuous underline at the wrap, interpolating its last point on
+// each line. Never draw a diagonal connector between unrelated lines.
+function slices(pts,lo,hi){
+  const out=[];let part;
+  for(let i=1;i<pts.length;i++){
+    const a=pts[i-1],b=pts[i],dx=b[0]-a[0];
+    if(Math.max(a[0],b[0])<lo||Math.min(a[0],b[0])>hi){part=null;continue}
+    const edge=x=>[x,a[1]+(b[1]-a[1])*(x-a[0])/dx];
+    if(!part){part=[a[0]<lo?edge(lo):a[0]>hi?edge(hi):a];out.push(part)}
+    part.push(b[0]<lo?edge(lo):b[0]>hi?edge(hi):b);
+    if(b[0]<lo||b[0]>hi)part=null;
+  }
+  return out;
+}
+function bounds(m){
+  const el=m.el, e=m.em;
+  const page=doc.getBoundingClientRect(), sheet=paper.getBoundingClientRect();
+  const col=el.closest('.ln>.e,.ln>.z,.node>p,.call>.e,.call>.z,th,td');
+  const box=col?.getBoundingClientRect();
+  const bleed=el.closest('td,th')?0:e*.6;
+  const l=Math.max(page.left,sheet.left,box?box.left-bleed:page.left)+scrollX;
+  const r=Math.min(page.right,sheet.right,box?box.right+bleed:page.right)+scrollX;
+  return {l,r,bottom:page.bottom+scrollY};
+}
+// Use one translation/scale for the whole handwritten word, including dots.
+// Hit tests and the eraser consume these same transformed points.
+function contain(parts,limits,pad){
+  const b=extent(parts.flat()),{l,r,bottom}=limits;
+  if(!Number.isFinite(b.l)||r<=l+pad*2)return parts;
+  const s=Math.min(1,(r-l-2*pad)/Math.max(b.w,.01),(bottom-2*pad)/Math.max(b.h,.01));
+  const x=clamp(b.l,l+pad,r-pad-b.w*s),y=clamp(b.t,pad,bottom-pad-b.h*s);
+  if(s===1&&x===b.l&&y===b.t)return parts;
+  return parts.map(pts=>pts.map(([u,v])=>[x+(u-b.l)*s,y+(v-b.t)*s]));
+}
+function project(m,rows,targets){
+  const e=m.em, lim=bounds(m), groups=[], marks=[], result=new Map();
+  const valid=r=>r.ink&&Number.isInteger(r.ink.i)&&r.ink.i>=0&&r.ink.i<m.length;
+  for(const r of rows){
+    if(!valid(r))continue;
+    const v=r.ink, pts=v.p;
+    if(v.t==='mark'&&Number.isInteger(v.end)&&v.end>v.i&&v.end<=m.length){marks.push(v);continue}
+    if(!Array.isArray(pts)||!pts.length||pts.length>6000||
+      !pts.every(z=>Array.isArray(z)&&z.length===2&&z.every(x=>Number.isFinite(x)&&Math.abs(x)<100000)))continue;
+    const b=extent(pts);
+    // V1 strokes that touch and share the same character are often two halves
+    // of an enclosure or several strokes of a marginal note.
+    let group;
+    if(v.t==='pen'&&!validSpan(v,m)){
+      group=groups.find(g=>g.v.t==='pen'&&g.v.i===v.i&&!validSpan(g.v,m)&&
+        (v.group?g.v.group===v.group:!v.fit&&!g.v.fit&&
+          ((b.h<100)===(g.b.h<100)||Math.min(b.r,g.b.r)-Math.max(b.l,g.b.l)>.75*Math.max(b.w,g.b.w))&&b.l<=g.b.r+65&&b.r>=g.b.l-65&&b.t<=g.b.b+65&&b.b>=g.b.t-65));
+    }
+    if(!group){group={v,b,rows:[]};groups.push(group)}
+    else group.b=extent([[b.l,b.t],[b.r,b.b],[group.b.l,group.b.t],[group.b.r,group.b.b]]);
+    group.rows.push(r);
+  }
+  for(const {v,b,rows:items} of groups){
+    const origin=m.point(v.i);if(!origin)continue;
+    const raw=items.map(r=>r.ink.p);
+    let rendered=raw.map(pts=>[pts.map(([x,y])=>[origin[0]+x*e/100,origin[1]+y*e/100])]);
+    if(v.tail&&targets&&Array.isArray(v.tail)&&v.tail.length===4){
+      const [key,i,dy,y]=v.tail;
+      const end=metric(targets.get(key));
+      if(end&&Number.isInteger(i)&&i>=0&&i<end.length&&Number.isFinite(dy)&&Math.abs(dy)>200&&
+        Number.isFinite(y)&&Math.abs(y)<220){
+        const p=end.point(i), scale=p?(p[1]+y*end.em/100-origin[1])/(dy*e/100):1;
+        if(scale>.15&&scale<8)rendered=raw.map(pts=>[pts.map(([x,y])=>[origin[0]+x*e/100,origin[1]+y*e*scale/100])]);
+      }
+    }
+    const title=/\|title-/.test(v.a);
+    const head=title&&m.el.closest('h3 .t');
+    if(head&&b.w>650&&b.h>140&&!v.fit){
+      // A heading frame follows the title, excluding play and progress buttons.
+      const range=document.createRange();range.selectNodeContents(head);
+      const rect=range.getBoundingClientRect();
+      if(rect.width&&rect.height){
+        const x=rect.left+scrollX-e*.38, y=rect.top+scrollY-e*.45;
+        rendered=raw.map(pts=>[pts.map(([u,v])=>[x+(u-b.l)*(rect.width+e*.76)/b.w,
+          y+(v-b.t)*(rect.height+e*1.1)/b.h])]);
+      }
+    }
+    const has=validSpan(v,m);
+    const span=has?{start:v.span[0],end:v.span[1],flat:b.h<90&&b.w>2.5*b.h}:
+      !v.fit&&!title?oldSpan(m,v,b,marks):null;
+    let fragments=span?lines(m,span.start,span.end):[];
+    if(fragments.length>1&&!span.flat){
+      const longest=Math.max(...fragments.map(f=>f.r-f.l));
+      if(!has)fragments=fragments.filter(f=>f.r-f.l>longest*.28);
+    }
+    // The long vertical brace beside a nested list follows its last sibling.
+    if(!v.fit&&b.h>600&&b.h>b.w*4&&v.i===0&&b.r<0){
+      const item=m.el.closest('.ln.mk'),depth=el=>parseFloat(getComputedStyle(el).getPropertyValue('--d'))||0;
+      if(item){
+        let end=item;
+        for(let el=item.nextElementSibling;el?.matches('.ln')&&depth(el)>=depth(item);el=el.nextElementSibling){
+          if(depth(el)===depth(item)&&el.matches('.mk'))end=el;
+        }
+        if(end!==item){
+          const target=end.querySelector(m.el.closest('.z')?'.z .x':'.e .x')||end;
+          const bottom=target.getBoundingClientRect().bottom+scrollY;
+          const scale=(bottom-origin[1]-b.t*e/100)/(b.h*e/100);
+          if(scale>.4&&scale<5)rendered=raw.map(pts=>[pts.map(([x,y])=>[origin[0]+x*e/100,origin[1]+(b.t+(y-b.t)*scale)*e/100])]);
+        }
+      }
+    }
+    if(fragments.length&&b.w>0){
+      const total=fragments.reduce((n,f)=>n+f.r-f.l,0);
+      const split=fragments.length>1;
+      // A new span has the original line's measured edges in em units.
+      // On the original layout this is exactly the identity transform.
+      const x0=has?v.span[2]:b.l,x1=has?v.span[3]:b.r;
+      const dy=has?v.span[4]:b.cy-span.y*100;
+      const multipart=split&&span.flat;
+      rendered=raw.map(pts=>{
+        let cursor=0;
+        const paths=[];
+        for(const f of fragments){
+          const w=f.r-f.l;
+          const start=multipart?b.l+b.w*cursor/total:x0;
+          cursor+=w;
+          const end=multipart?b.l+b.w*cursor/total:x1;
+          const source=multipart?slices(pts,start,end):[pts];
+          const margin=!has&&!span.flat?.12*e:0;
+          for(const src of source)paths.push(src.map(([x,y])=>[
+            f.l-margin+(x-start)*(w+2*margin)/(end-start),
+            f.y+(y-dy)*e/100]));
+        }
+        return paths;
+      });
+    }
+    const pad=(v.t==='pen'?.063:.42)*e+1.25;
+    if(!fragments.length&&!title&&v.i===m.length-1&&b.l>25&&b.h<250&&b.w>0){
+      // A short note beside the end of the last line must not be pushed
+      // over the word when the available margin shrinks.
+      const line=m.range(v.i,v.i+1).getBoundingClientRect();
+      const left=line.right+scrollX+e*.15,space=lim.r-pad-left;
+      if(origin[0]+b.r*e/100>lim.r-pad){
+        let scale=clamp(space/(b.w*e/100),.76,1),x=left;
+        const first=m.el.getClientRects()[0];
+        if(space<b.w*e/100*.76&&first&&first.left+scrollX-lim.l>b.w*e/100*.76+pad){
+          scale=.8;x=lim.l+pad;
+        }
+        rendered=raw.map(pts=>[pts.map(([u,v])=>[x+(u-b.l)*scale*e/100,origin[1]+v*scale*e/100])]);
+      }
+    }
+    const fixed=contain(rendered.flat(),lim,pad);
+    let n=0;
+    for(let j=0;j<items.length;j++){
+      const parts=fixed.slice(n,n+rendered[j].length);n+=parts.length;
+      if(parts.length)result.set(items[j].id,parts);
+    }
+  }
+  return result;
+}
+
+function paint(r,m,into,projection){
   const v=r.ink;
   if(!m||!v||!['pen','mark'].includes(v.t)||!Number.isInteger(v.i)||v.i<0||v.i>=m.length)return;
   let parts=[],band=false;
@@ -4343,14 +4634,8 @@ function paint(r,m,into){
     }
     band=true;
   }else{
-    const p=m.point(v.i);
-    if(!p||!Array.isArray(v.p)||!v.p.length||v.p.length>6000)return;
-    const pts=[];
-    for(const z of v.p){
-      if(!Array.isArray(z)||z.length!==2||!z.every(q=>Number.isFinite(q)&&Math.abs(q)<100000))return;
-      pts.push([p[0]+m.em*z[0]/100,p[1]+m.em*z[1]/100]);
-    }
-    parts=[pts];
+    const projected=projection||project(m,[r]);
+    parts=projected.get(r.id)||[];
   }
   if(!parts.length)return;
   const width=m.em*(v.t==='pen'?.126:band?1.06:.84);
@@ -4378,12 +4663,20 @@ function redraw(){
       if(!needed.has(r.ink.a))needed.set(r.ink.a,[]);
       needed.get(r.ink.a).push(r);
     }
-    if(needed.size)for(const el of doc.querySelectorAll(anchors)){
+    const targets=new Map();
+    if(needed.size){
+      for(const el of doc.querySelectorAll(anchors)){
+        const k=anchorKey(el);
+        if(!targets.has(k)||!targets.get(k).getClientRects().length)targets.set(k,el);
+      }
+    }
+    for(const el of targets.values()){
       const k=anchorKey(el),rows=needed.get(k);
       if(!rows)continue;
       const m=metric(el);
       if(!m)continue;
-      for(const r of rows)paint(r,m,batch);
+      const projected=project(m,rows,targets);
+      for(const r of rows)paint(r,m,batch,projected);
       needed.delete(k);
       if(!needed.size)break;
     }
@@ -4437,20 +4730,20 @@ function start(target,x,y,source,id){
   const el=tool==='erase'?null:nearest(x,y);
   let m=metric(el);
   if(!m&&tool!=='erase')return false;
-  let i=m?.locate(x+scrollX,y+scrollY);
+  let i=m?.locate(x+scrollX,y+scrollY), group;
   // Keep adjacent strokes of a handwritten word on the same character anchor.
   if(tool==='pen'&&lastDraw&&performance.now()-lastDraw.at<4000&&lastDraw.el.isConnected&&
     Math.hypot(x+scrollX-lastDraw.x,y+scrollY-lastDraw.y)<m.em*2.3&&
     lastDraw.el.closest('article')===el.closest('article')){
     const prev=metric(lastDraw.el);
-    if(prev&&prev.point(lastDraw.i)){m=prev;i=lastDraw.i}
+    if(prev&&prev.point(lastDraw.i)){m=prev;i=lastDraw.i;group=lastDraw.group}
   }
   const temp=tool==='erase'?svg('circle'):path(tool,m.em*(tool==='pen'?.126:.84));
   if(tool==='erase'){temp.setAttribute('r',10);temp.setAttribute('class','rub');lastDraw=null}
   const selection=window.getSelection();
   if(selection && !selection.isCollapsed && doc.contains(selection.anchorNode))selection.removeAllRanges();
   paper.append(temp);
-  gesture={source,id,m,i,t:tool,temp,points:[],owner:scope,sub:subject};
+  gesture={source,id,m,i,group,t:tool,temp,points:[],owner:scope,sub:subject};
   move(x,y);return true;
 }
 function finish(){
@@ -4475,8 +4768,14 @@ function finish(){
         data.p=pts.filter((_,k)=>k%step===0||k===pts.length-1)
           .map(p=>p.map((v,k)=>Math.round((v-origin[k])*100/m.em)));
       }
-      const id=uid();change(id,data);paint({id,ink:data},m,paper);
-      lastDraw=t==='pen'?{el:m.el,i,x:l[0],y:l[1],at:performance.now()}:null;
+      const id=uid();
+      if(data.p){
+        captureSpan(data,m,origin);
+        if(!data.span&&t==='pen')data.group=g.group||id;
+      }
+      change(id,data);paint({id,ink:data},m,paper);
+      if(data.group&&data.group!==id)queuePaint();
+      lastDraw=data.group?{el:m.el,i,group:data.group,x:l[0],y:l[1],at:performance.now()}:null;
     }
   }
   if(g.reflow)queuePaint();
@@ -4536,7 +4835,13 @@ function boot(){
       (c.target instanceof Element&&c.target.matches('article,.tb,.orig,.cue,.body,.wq,.aux,.core,.ln'))))queuePaint();
   });
   observer.observe(doc,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class','open']});
-  if(window.ResizeObserver)new ResizeObserver(queuePaint).observe(doc);
+  if(window.ResizeObserver){
+    const sizes=new ResizeObserver(queuePaint);
+    sizes.observe(doc);
+    sizes.observe(byId('doc'));
+  }
+  window.visualViewport?.addEventListener('resize',queuePaint);
+  document.fonts?.addEventListener('loadingdone',queuePaint);
   doc.addEventListener('scroll',queuePaint,true);
   addEventListener('resize',queuePaint);
   document.fonts?.ready.then(queuePaint);
