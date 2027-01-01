@@ -3520,25 +3520,38 @@ body {line-height:1.55}
    shared by Smart Sheets and Essay Outline. Keep the user's reading settings. */
 :root.sheet-view {
   --sheet-font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",Helvetica,Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;
-  --base-font:13px; --crumb-h:32px; --anchor-offset:calc(var(--reading-header-h) + 4px); --main-gutter:clamp(8px,1vw,16px);
-  --sheet-index:206px; --sheet-leading:1.36;
-  --sheet-nav:#f7f7f5; --sheet-subject:#eeedea; --sheet-open:#fff3cf; --sheet-active:#ffe9a7;
-  --sheet-band:#202020; --sheet-contrast:#fff; --sheet-ink:#24517a;
+--base-font:13.5px; --crumb-h:34px; --anchor-offset:calc(var(--reading-header-h) + 4px); --main-gutter:clamp(10px,1.35vw,20px);
+  --sheet-index:206px; --sheet-leading:1.29; --para:.5rem;
+  --sheet-nav:#f7f9fa; --sheet-subject:#edf1f4; --sheet-open:#dfeef2; --sheet-active:#d5e5ee;
+  --sheet-cover:#183347; --sheet-band:#2b5167; --sheet-contrast:#fff; --sheet-ink:#14617c;
+  --section-bg:#e1edf4; --section-ink:#193f59; --section-line:#b7d0de;
+  --sub-bg:#e3f0ed; --sub-ink:#1c564f; --sub-line:#c2dcd5;
+  --outline-label-bg:#eef2f4; --label-ink:#324e61; --head-secondary:#486677;
+  --flag-bg:#f6efdf; --flag-ink:#80531e; --sheet-example:#096d78; --hairline:#d6dfe3;
 }
 :root.sheet-view:is([data-reading-font=heiti],[data-reading-font=system],:not([data-reading-font])) {--reading-font:var(--sheet-font)}
-:root.sheet-view:not([data-theme=dark],[data-theme=sepia],[data-theme=warm]) {
-  --bg:#fff;--surface:#fff;--surface-2:#f4f4f2;--text:#202020;--text-strong:#111;
-  --muted:#55595c;--border:#dededb;--border-strong:#bfbfbb;--primary:var(--sheet-ink)
+:root.sheet-view[data-theme=light] {
+  --bg:#fff;--surface:#fff;--surface-2:#eff3f6;--text:#252c32;--text-strong:#131f29;
+  --muted:#596673;--border:#dbe2e6;--border-strong:#c1ced6;--primary:var(--sheet-ink)
 }
 :root.sheet-view[data-theme=dark] {
-  --sheet-nav:#000;--sheet-subject:#161616;--sheet-open:#332d1e;--sheet-active:#4c3e1e;
-  --sheet-band:#242424;--sheet-ink:#abcded
+  --sheet-nav:#000;--sheet-subject:#141719;--sheet-open:#183236;--sheet-active:#233945;
+  --sheet-cover:#304d5e;--sheet-band:#243e50;--sheet-ink:#a4cfec;
+  --section-bg:#182c39;--section-ink:#d2eaf8;--section-line:#365262;
+  --sub-bg:#142d2b;--sub-ink:#bde8df;--sub-line:#30514a;
+  --outline-label-bg:#1c2328;--label-ink:#d5e1e9;--head-secondary:#afc4d1;
+  --flag-bg:#332915;--flag-ink:#f2d497;--sheet-example:#86d8d8;--hairline:#323c42
 }
-:root.sheet-view:is([data-theme=sepia],[data-theme=warm]) {
-  --sheet-nav:var(--surface);--sheet-subject:var(--surface-2);--sheet-band:#403c32
+:root.sheet-view[data-theme=sepia] {
+  --sheet-nav:var(--surface);--sheet-subject:var(--surface-2);--sheet-cover:#3a382d;--sheet-band:#514e3d;
+  --sheet-open:#f3e6c4;--sheet-active:#ede0be;--sheet-ink:#58593c;
+  --section-bg:#e8e1c9;--section-ink:#463d27;--section-line:#cabea3;
+  --sub-bg:#e4e5cf;--sub-ink:#38472d;--sub-line:#cdd1b5;
+  --outline-label-bg:#ede7d5;--label-ink:#564831;--head-secondary:#695f47;
+  --flag-bg:#efe0bf;--flag-ink:#76451d;--sheet-example:#366053;--hairline:#d7ccb2
 }
 @media screen and (min-width:701px) and (max-width:1000px) {
-  :root.sheet-view {--sheet-index:178px;--base-font:12px;--sheet-leading:1.34}
+  :root.sheet-view {--sheet-index:178px;--base-font:12.5px;--sheet-leading:1.28}
 }
 @media screen and (min-width:701px) and (max-width:760px) {
   :root.sheet-view {--sheet-index:168px}
@@ -3547,9 +3560,9 @@ body {line-height:1.55}
   :root.sheet-view:not(.toc-off) #readingLayout {--left-width:var(--toc-width,var(--sheet-index))}
 }
 @media screen and (max-width:700px) {
-  :root.sheet-view {--main-gutter:8px;--crumb-h:36px;--sheet-leading:1.39}
+  :root.sheet-view {--main-gutter:10px;--crumb-h:36px;--sheet-leading:1.32}
 }
-:root.sheet-view[data-reading-width=auto] .main-inner {max-width:1150px}
+:root.sheet-view[data-reading-width=auto] .main-inner {max-width:1080px}
 :root.sheet-view .main-inner {padding-top:0}
 :root.sheet-view .hero {display:none}
 :root.sheet-view .sticky-head {box-shadow:none;background:var(--surface);border-bottom:1px solid var(--border)}
@@ -3571,11 +3584,11 @@ body {line-height:1.55}
 :root.sheet-view #sidebar .reading-options select {height:27px}
 :root.sheet-view #tocNav {background:var(--sheet-nav);font-family:inherit}
 :root.sheet-view #tocNav > [data-subject] {
-  padding:5px 8px;min-height:30px;font:700 12.5px/1.3 var(--sheet-font);
+  padding:6px 8px;min-height:31px;font:700 12.5px/1.3 var(--sheet-font);
   background:var(--sheet-subject);color:var(--text-strong);gap:5px
 }
 :root.sheet-view #tocNav > [data-subject] span {font:inherit;color:inherit}
-:root.sheet-view #tocNav > [data-subject][aria-current] {background:var(--sheet-open)}
+:root.sheet-view #tocNav > [data-subject][aria-current] {background:var(--sheet-band);color:var(--sheet-contrast)}
 :root.sheet-view #tocNav #lessonToc {padding:0}
 :root.sheet-view #tocNav #lessonToc :is(.nav-group,.nav-sub,.book-nav-subject) {
   background:none;border:0;box-shadow:none;border-radius:0;margin:0;padding:0
@@ -3585,7 +3598,7 @@ body {line-height:1.55}
   background:none;border:0;border-radius:0;box-shadow:none;color:var(--text);
   min-height:25px;line-height:1.31;font:500 12px/1.31 var(--sheet-font);padding:4px 7px;gap:4px
 }
-:root.sheet-view #tocNav #lessonToc .nav-l1 {padding-right:2px}
+:root.sheet-view #tocNav #lessonToc .nav-l1 {padding-right:2px;align-items:baseline}
 :root.sheet-view #tocNav #lessonToc :is(.nav-l1-text,.nav-weight) {font:inherit;color:inherit}
 :root.sheet-view #tocNav #lessonToc .nav-weight {font-size:10px}
 :root.sheet-view #tocNav #lessonToc .ep-toggle {padding:0;color:var(--muted)}
@@ -3600,7 +3613,7 @@ body {line-height:1.55}
 :root.sheet-view #tocNav #lessonToc .nav-freq {font-size:9px;color:var(--muted)}
 :root.sheet-view #tocNav #lessonToc .nav-group:has(>.ep-toggle[aria-expanded=true])>:is(.nav-l1,.ep-toggle),
 :root.sheet-view #tocNav #lessonToc a.nav-active {background:var(--sheet-active);color:var(--text-strong);font-weight:700;box-shadow:none}
-:root.sheet-view #tocNav #lessonToc .nav-sub a.nav-active {background:var(--sheet-open);color:var(--text-strong)}
+:root.sheet-view #tocNav #lessonToc .nav-sub a.nav-active {background:var(--sheet-open);color:var(--section-ink)}
 @media (hover:hover) {
   :root.sheet-view #tocNav #lessonToc :is(a,button):hover {background:var(--sheet-subject);color:var(--text-strong)}
 }
@@ -3627,47 +3640,65 @@ body {line-height:1.55}
   padding:0;border:0;border-radius:0;letter-spacing:normal
 }
 :root.sheet-view #articleBody section.book-heading {
-  display:flex;gap:.6em;align-items:baseline;margin:5px 0 3px;
-  color:var(--text-strong);font-size:1.12rem;font-weight:750;border-bottom:1.5px solid currentColor;padding:0 0 3px
+  display:flex;gap:.72em;align-items:baseline;margin:6px 0 5px;background:var(--sheet-cover);
+  color:var(--sheet-contrast);font-size:1.26rem;font-weight:750;padding:.42em .63em
 }
 :root.sheet-view #articleBody section.book-heading::before {content:attr(data-number);position:static;display:inline;background:none;width:auto;height:auto;font:inherit}
-:root.sheet-view #articleBody .book-heading .heading-en {text-transform:uppercase}
-:root.sheet-view #articleBody :is(.chapter-opener,.ol-ch) {margin:7px 0 2px;display:block}
-:root.sheet-view #articleBody :is(.ch-top,.ol-ch-bar) {background:var(--sheet-band);color:var(--sheet-contrast);padding:3px 6px}
+:root.sheet-view #articleBody .book-heading .heading-en {text-transform:uppercase;color:inherit;opacity:.83;font-weight:500;font-size:.8em;letter-spacing:.045em}
+:root.sheet-view #articleBody :is(.chapter-opener,.ol-ch) {margin:1em 0 var(--para);display:block}
+:root.sheet-view #articleBody :is(.ch-top,.ol-ch-bar) {background:var(--sheet-band);color:var(--sheet-contrast);padding:.38em .62em}
 :root.sheet-view #articleBody .ch-top {display:block}
 :root.sheet-view #articleBody :is(.ol-ch-bar,.ch-meta) {display:flex;gap:1px 10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
 :root.sheet-view #articleBody .ch-letter {display:none}
 :root.sheet-view #articleBody :is(.ch-heading,.ol-ch-title) {
   margin:0;padding:0;order:-1;flex:1 1 auto;display:block;color:inherit;letter-spacing:normal;
-  font:700 1.055rem/1.32 var(--reading-font)
+  font:700 1.16rem/1.28 var(--reading-font)
 }
 :root.sheet-view #articleBody :is(.ch-kicker,.ol-ch-meta) {font:500 .9rem/1.25 var(--sheet-font);color:inherit;letter-spacing:normal;opacity:.9;white-space:normal}
 :root.sheet-view #articleBody :is(.heading-en,.ol-hen) {
   display:inline;margin:0 0 0 .38em;padding:0;border:0;letter-spacing:normal;
   font:500 .94em/1.25 var(--sheet-font);color:var(--muted);white-space:normal
 }
-:root.sheet-view #articleBody .ch-heading .heading-en {color:inherit;opacity:.93}
-:root.sheet-view #articleBody .ch-strip {display:flex;align-items:baseline;flex-wrap:wrap;gap:1px 1em;padding:3px 0 2px}
+:root.sheet-view #articleBody .ch-heading .heading-en {color:inherit;opacity:.91;font-size:.87em}
+:root.sheet-view #articleBody .ch-strip {display:flex;align-items:baseline;flex-wrap:wrap;gap:2px .95em;padding:.44em .26em .35em;border-bottom:1px solid var(--hairline)}
 :root.sheet-view #articleBody .ch-chip {display:inline;flex:none;max-width:100%;font-size:.93rem;color:var(--sheet-ink);white-space:normal}
 :root.sheet-view #articleBody .ch-chip b {font-size:.96em;color:inherit}
-:root.sheet-view #articleBody :is(.ol-ch-thread,.ol-link,.ol-star) {display:block;margin:2px 0}
+:root.sheet-view #articleBody :is(.ol-ch-thread,.ol-link,.ol-star) {display:block;margin:var(--para) 0}
 :root.sheet-view #articleBody .study-h {
-  display:flex;align-items:baseline;gap:.54em;flex-wrap:nowrap;text-align:left;
-  font:700 1.075rem/1.33 var(--reading-font);color:var(--text-strong);margin:7px 0 2px;padding:4px 0 0;border-top:1px solid var(--border)
+  display:flex;align-items:baseline;gap:.58em;flex-wrap:nowrap;text-align:left;
+  font:700 1.12rem/1.29 var(--reading-font);color:var(--section-ink);background:var(--section-bg);
+  margin:1.05rem 0 .47rem;padding:.34em .58em;border-top:1px solid var(--section-line)
 }
-:root.sheet-view #articleBody h3.study-h {margin:5px 0 1px;padding:0;border:0;font-size:1.01rem}
+:root.sheet-view #articleBody h3.study-h {
+  margin:.9rem 0 .42rem;padding:.3em .56em;font-size:1.055rem;
+  color:var(--sub-ink);background:var(--sub-bg);border-color:var(--sub-line)
+}
+:root.sheet-view #articleBody .study-h :is(.heading-en,.ol-hen) {font-size:.86em;color:var(--head-secondary);font-weight:500}
+:root.sheet-view #articleBody h3.study-h :is(.heading-en,.ol-hen) {color:inherit;opacity:.86}
 :root.sheet-view #articleBody .study-h :is(.ol-code,.sec-pill,.sub-pill,.ol-freq,.sec-text,.sub-text,.ol-htext) {
   min-width:0;width:auto;height:auto;min-height:0;margin:0;padding:0;border:0;box-shadow:none;
   border-radius:0;background:none;color:inherit;font:inherit;letter-spacing:normal;display:inline
 }
-:root.sheet-view #articleBody .study-h :is(.ol-code,.sec-pill,.sub-pill) {flex:none;color:var(--muted);white-space:nowrap}
-:root.sheet-view #articleBody .study-h .ol-freq {order:3;color:var(--muted);font:600 .8rem/1.3 var(--sheet-font);margin-left:auto;flex:none}
-:root.sheet-view #articleBody :is(.tldr-box,.ol-def,.brief-rule,.reading-part,.tip-box) {display:block;margin:2px 0}
+:root.sheet-view #articleBody .study-h :is(.ol-code,.sec-pill,.sub-pill) {flex:none;color:inherit;white-space:nowrap;font-variant-numeric:tabular-nums}
+:root.sheet-view #articleBody .study-h .ol-freq {order:3;color:inherit;opacity:.82;font:700 .8rem/1.3 var(--sheet-font);margin-left:auto;flex:none}
+:root.sheet-view #articleBody :is(.tldr-box,.ol-def,.brief-rule,.reading-part,.tip-box) {display:block;margin:var(--para) 0}
 :root.sheet-view #articleBody .tldr-tag {display:none}
 :root.sheet-view #articleBody :is(.tldr-text,.cell-copy) {color:inherit;line-height:inherit;font-size:inherit}
-:root.sheet-view #articleBody :is(.block-label,.ol-sub) {display:block;font-size:1em;font-weight:700;margin:4px 0 1px;color:var(--text-strong)}
+/* A short subheading and one rule, leaving the rest of the line clear. */
+:root.sheet-view #articleBody :is(.block-label,.ol-sub) {
+  display:flex;align-items:center;width:100%;gap:0;font:700 1.01rem/1.3 var(--reading-font);
+  color:var(--label-ink);margin:.76rem 0 .37rem;break-after:avoid
+}
+:root.sheet-view #articleBody :is(.block-label,.ol-sub)>.label-text {
+  min-width:0;padding:.17em .49em;background:var(--outline-label-bg);color:inherit;overflow-wrap:anywhere
+}
+:root.sheet-view #articleBody :is(div.block-label,div.ol-sub):has(>.label-text)::after {
+  content:"";display:block;flex:1;height:1px;position:static;transform:none;
+  background:var(--hairline);margin:0;padding:0;border:0
+}
+:root.sheet-view #articleBody :is(.block-label,.ol-sub) .key-emphasis {color:inherit}
 /* Lists flow in reading order. The marker sits in a hanging indent. */
-:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines,.mini-list) {display:block;margin:2px 0;list-style:none;counter-reset:part}
+:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines,.mini-list) {display:block;margin:var(--para) 0;list-style:none;counter-reset:part}
 :root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines)>li,
 :root.sheet-view #articleBody .mini-list>.mini-point {
   display:block;position:relative;list-style:none;text-align:left;
@@ -3679,11 +3710,13 @@ body {line-height:1.55}
   padding:0;margin:0;box-shadow:none;transform:none;background:none;border:0;border-radius:0;
   color:var(--text);text-align:right;font:500 1em/var(--sheet-leading) var(--sheet-font);letter-spacing:0
 }
-:root.sheet-view #articleBody .study-set>li::before {content:attr(data-seq) ")"}
+:root.sheet-view #articleBody .study-set>li::before {content:attr(data-seq) ")";font-weight:600;color:var(--label-ink)}
 :root.sheet-view #articleBody .sub-set>li {padding-left:1.95em}
 :root.sheet-view #articleBody ol.sub-set>li::before {content:"(" counter(part,lower-alpha) ")";width:1.55em}
 :root.sheet-view #articleBody ul.sub-set>li::before {content:"–";width:1.2em}
 :root.sheet-view #articleBody :is(.sub-set,.reading-lines,.mini-list) {margin:1px 0}
+:root.sheet-view #articleBody .study-set>li+li {margin-top:.33em}
+:root.sheet-view #articleBody :is(.sub-set,.reading-lines,.mini-list)>:is(li,.mini-point) {margin:.055em 0}
 :root.sheet-view #articleBody .study-set .point-title {display:inline;margin:0;font-weight:700}
 :root.sheet-view #articleBody .study-set .point-title::after {content:" ";white-space:normal}
 :root.sheet-view #articleBody .token-list {display:inline;line-height:inherit}
@@ -3705,15 +3738,15 @@ body {line-height:1.55}
 :root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>ul>li::before {content:none}
 :root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>ul>li+li::before {content:"、";position:static}
 :root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>h4 {margin-right:.5em}
-:root.sheet-view #articleBody .parallel h4 {background:none;border:0;padding:0;margin:1px 0;color:var(--text-strong);font-size:1em;line-height:inherit}
+:root.sheet-view #articleBody .parallel h4 {border-radius:0;background:var(--outline-label-bg);border:0;padding:.1em .38em;margin:2px 0;color:var(--label-ink);font-size:1em;line-height:inherit}
 /* Retain genuine comparisons. Narrow cells can wrap without pushing the page. */
-:root.sheet-view #articleBody :is(.table-wrap,.comparison-scroll,.fact-split) {margin:4px 0;max-width:100%}
+:root.sheet-view #articleBody :is(.table-wrap,.comparison-scroll,.fact-split) {margin:.48rem 0;max-width:100%}
 :root.sheet-view #articleBody :is(.table-wrap table,.rule-comparison) {
-  margin:0;width:100%;font-size:.97em;line-height:1.32;border:1px solid var(--border-strong);
+  margin:0;width:100%;font-size:.96em;line-height:1.275;border:1px solid var(--border-strong);
   border-radius:0;box-shadow:none;background:none;border-collapse:collapse
 }
 :root.sheet-view #articleBody :is(.table-wrap th,.table-wrap td,.comparison-part,.comparison-head>*) {
-  font:inherit;line-height:1.32;color:var(--text);padding:3px 5px;vertical-align:top;
+  font:inherit;line-height:1.275;color:var(--text);padding:.29em .48em;vertical-align:top;
   background:none;box-shadow:none;letter-spacing:normal;border-radius:0;border:1px solid var(--border)
 }
 :root.sheet-view #articleBody :is(.comparison-row,.comparison-head,.table-wrap tr,.table-wrap tbody,.table-wrap thead) {
@@ -3725,25 +3758,32 @@ body {line-height:1.55}
 :root.sheet-view #articleBody :is(.comparison-part,.comparison-head)>:first-child {border-left:0}
 :root.sheet-view #articleBody .comparison-row>.comparison-part:first-child {border-left:0;font-weight:600}
 :root.sheet-view #articleBody :is(.table-wrap,.comparison-row) :is(p,.cell-copy) {margin:0;font-size:inherit;line-height:inherit}
-:root.sheet-view #articleBody .callout {display:block;margin:3px 0}
+:root.sheet-view #articleBody .callout {display:block;margin:.55rem 0;line-height:var(--sheet-leading)}
 :root.sheet-view #articleBody :is(.callout-badge,.callout-body) {display:inline;padding:0;margin:0;font:inherit}
-:root.sheet-view #articleBody .callout-badge {font-weight:700;margin-right:.1em;color:var(--text-strong)}
-:root.sheet-view #articleBody :is(.ca-fold,.drills) {margin:3px 0}
+:root.sheet-view #articleBody .callout-badge {font-weight:700;margin-right:.42em;font-size:.95em;color:var(--flag-ink);background:var(--flag-bg);padding:.06em .34em}
+:root.sheet-view #articleBody :is(.ca-fold,.drills) {margin:.48rem 0}
 :root.sheet-view #articleBody :is(.ca-fold,.drills)>summary {
-  margin:0;padding:2px 0;min-height:22px;gap:5px;background:none;color:var(--sheet-ink);
+  margin:0;padding:.21em .45em;min-height:22px;gap:.45em;background:var(--outline-label-bg);color:var(--sheet-ink);
   font:600 .94rem/1.35 var(--reading-font);border:0;border-radius:0;box-shadow:none
 }
-:root.sheet-view #articleBody button.example-cue {
-  color:var(--sheet-ink);display:inline;font:600 .93em/1.35 var(--sheet-font);
-  padding:0 2px;margin:0 .15em;min-width:0;height:auto;min-height:0;vertical-align:baseline;top:auto;
-  border:0;border-radius:0;background:none;box-shadow:none;text-decoration:underline;text-underline-offset:2px
+:root.sheet-view #articleBody .cue-run {
+  display:inline;white-space:nowrap;word-break:normal;overflow-wrap:normal;
+  background:none;border:none;font:inherit;letter-spacing:0
 }
-:root.sheet-view #articleBody button.example-cue:hover {color:var(--text-strong)}
+:root.sheet-view #articleBody button.example-cue {
+  color:var(--sheet-example);display:inline-block;white-space:nowrap;font:600 .91em/1.17 var(--sheet-font);
+  padding:0 .1em;margin:0 .06em 0 .25em;min-width:0;height:auto;min-height:0;vertical-align:baseline;top:auto;
+  border:0;border-radius:0;background:none;box-shadow:none;text-decoration:underline;
+  text-decoration-thickness:1px;text-underline-offset:.16em;text-decoration-color:currentColor
+}
+:root.sheet-view #articleBody button.example-cue:is(:hover,:focus-visible,[aria-expanded=true]) {
+  color:var(--sub-ink);background:var(--sub-bg)
+}
 /* Guides use the same short, left-aligned rows as the outline. */
-:root.sheet-view #articleBody :is(.guide,.map-group,.diagram-card,.rule-map) {margin:5px 0}
+:root.sheet-view #articleBody :is(.guide,.map-group,.diagram-card,.rule-map) {margin:.53rem 0}
 :root.sheet-view #articleBody :is(.guide figcaption,.rule-map figcaption,.diagram-head) {
-  display:flex;align-items:baseline;gap:6px;padding:0;margin:2px 0 3px;background:none;
-  color:var(--text-strong);font:700 1.01rem/1.32 var(--reading-font);border:0
+  display:flex;align-items:baseline;gap:.52em;padding:.19em .46em;margin:.6rem 0 .32rem;background:var(--outline-label-bg);
+  color:var(--label-ink);font:700 1.01rem/1.29 var(--reading-font);border:0
 }
 :root.sheet-view #articleBody :is(.diagram-badge,.diagram-title,.diagram-tag,.g-no,.g-num,.route-k,.guide-label,.map-label) {
   background:none;color:inherit;font:inherit;letter-spacing:normal;border:0;box-shadow:none;display:inline;
@@ -3761,7 +3801,7 @@ body {line-height:1.55}
   :root.sheet-view #articleBody .route-items a {grid-template-columns:3.6em 1fr}
   :root.sheet-view #articleBody .route-items a>span:last-child {grid-column:2}
   :root.sheet-view #articleBody .study-h {gap:.36em}
-  :root.sheet-view #articleBody :is(.ch-heading,.ol-ch-title) {font-size:1.01rem}
+  :root.sheet-view #articleBody :is(.ch-heading,.ol-ch-title) {font-size:1.12rem}
   :root.sheet-view #articleBody :is(.study-set,.reading-lines)>li {padding-left:1.65em}
   :root.sheet-view #tocNav #lessonToc .nav-sub a {min-height:29px;font-size:12.5px}
 }
@@ -3786,7 +3826,7 @@ body {line-height:1.55}
 :root.sheet-view #articleBody :is(.ol-ch-meta,.ch-kicker) {
   border:none;border-radius:0;background:none;box-shadow:none;padding:0;margin:0
 }
-:root.sheet-view #articleBody .intro-heading {font:700 1.05rem/1.32 var(--reading-font);margin:5px 0 2px;color:var(--text-strong);padding:0;border:0;background:none}
+:root.sheet-view #articleBody .intro-heading {font:700 1.06rem/1.3 var(--reading-font);margin:.55rem 0 .35rem;color:var(--section-ink);padding:.3em .55em;border:0;background:var(--section-bg)}
 :root.sheet-view #articleBody .ol-legend {
   display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 1em;padding:0;margin:3px 0;
   color:var(--muted);font-size:.94em;line-height:inherit;background:none;border:0;box-shadow:none
@@ -3820,12 +3860,12 @@ body {line-height:1.55}
   background:none;box-shadow:none;border:0;width:1.4em;height:auto;text-align:right
 }
 :root.sheet-view #articleBody .callout .callout-body>p:first-child {display:inline}
-:root.sheet-view #articleBody .callout .callout-badge::after {content:" "}
+:root.sheet-view #articleBody .callout .callout-body>p+p {margin-top:.32em}
 :root.sheet-view #articleBody .callout .callout-body .example-cue {margin-left:.35em}
-:root.sheet-view #articleBody .diagram-card:has(>.outline-chart) {margin:2px 0}
+:root.sheet-view #articleBody .diagram-card:has(>.outline-chart) {margin:.44rem 0}
 :root.sheet-view #articleBody .outline-chart>summary.diagram-head {
   cursor:pointer;display:flex;flex-wrap:nowrap;align-items:baseline;min-height:22px;gap:.45em;
-  text-align:left;margin:0;padding:2px 0;border:0;font:600 .94rem/1.35 var(--reading-font);
+  text-align:left;margin:0;padding:.22em .42em;border:0;background:var(--outline-label-bg);font:600 .94rem/1.28 var(--reading-font);
   color:var(--sheet-ink);list-style:none
 }
 :root.sheet-view #articleBody .outline-chart>summary::-webkit-details-marker {display:none}
@@ -3866,6 +3906,57 @@ body {line-height:1.55}
 :root.sheet-view #articleBody .ca-pair table :is(td,th) {color:var(--text);line-height:inherit;background:none;padding:3px 5px;border:1px solid var(--border)}
 :root.sheet-view #articleBody .ca-pair table th {background:var(--surface-2);color:var(--text-strong)}
 :root.sheet-view #articleBody .ca-pair table td strong {color:inherit}
+
+/* Keep a little air between ideas, never between wrapped lines of one idea. */
+:root.sheet-view #articleBody :is(.tldr-box,.ol-def,.brief-rule,.reading-part,.tip-box,.ol-ch-thread,.ol-link,.ol-star) {
+  margin-block:var(--para);line-height:var(--sheet-leading)
+}
+:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines) li>p.reading-part {margin:0}
+:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines) li>p.reading-part+p.reading-part {margin-top:.32em}
+:root.sheet-view #articleBody :is(.guide,.rule-map) :is(.map-cell,.g-step)+:is(.map-cell,.g-step) {margin-top:.25em}
+:root.sheet-view #articleBody :is(.study-h,.ol-sub,.block-label)+:is(.study-set,.tldr-box,.ol-def,.reading-part,.brief-rule,.comparison-scroll,.table-wrap) {margin-top:.34rem}
+:root.sheet-view #articleBody .drills+ :is(.study-h,.chapter-opener,.ol-ch) {margin-top:.86rem}
+:root.sheet-view #articleBody :is(.study-set>li,.reading-part,.comparison-part,td) .cue-run {font-weight:500}
+:root.sheet-view #articleBody .ca-fold>summary b {color:inherit}
+:root.sheet-view #articleBody .lowfreq-body>summary {padding:.24em .5em;background:var(--outline-label-bg)}
+:root.sheet-view #articleBody .lowfreq-body>summary .lowfreq-sum-tag {color:var(--section-ink)}
+:root.sheet-view #articleBody .lowfreq-body>summary::after {color:var(--sheet-ink)}
+:root.sheet-view #articleBody :is(.ol-sub,.block-label,.ch-top,.ol-ch-bar,.study-h,.label-text,.intro-heading,.book-heading) {
+  -webkit-print-color-adjust:exact;print-color-adjust:exact
+}
+
+:root.sheet-view #articleBody .fact-split>strong:first-child {
+  display:block;width:fit-content;max-width:100%;padding:.14em .4em;color:var(--label-ink);
+  background:var(--outline-label-bg);margin-bottom:.32rem
+}
+:root.sheet-view #articleBody .parallel section+section {margin-top:.18rem}
+
+:root.sheet-view #articleBody .study-set>li+li:has(>.sub-set,>.reading-lines,>.mini-list),
+:root.sheet-view #articleBody .study-set>li:has(>.sub-set,>.reading-lines,>.mini-list)+li {
+  border-top:1px solid var(--hairline);margin-top:.44em;padding-top:.42em
+}
+:root.sheet-view #articleBody .study-set>li+li:has(>.sub-set,>.reading-lines,>.mini-list)::before,
+:root.sheet-view #articleBody .study-set>li:has(>.sub-set,>.reading-lines,>.mini-list)+li::before {top:.42em}
+
+/* Let two and three fields share a phone screen. The wide tables retain
+   their own horizontal scrolling and never widen the reading column. */
+@container notes (max-width: 500px) {
+  :root.sheet-view #articleBody .table-wrap table:not(:has(tr>:nth-child(4))) {
+    min-inline-size:0;width:100%;font-size:.93rem
+  }
+  :root.sheet-view #articleBody .table-wrap table:not(:has(tr>:nth-child(4))) :is(th,td) {
+    padding:.29em .36em;overflow-wrap:anywhere;word-break:normal
+  }
+  /* A trailing English word and its link should influence the cell's minimum width. */
+  :root.sheet-view #articleBody .table-wrap table:not(:has(tr>:nth-child(4))) td:has(>.cue-run) {
+    overflow-wrap:normal;hyphens:auto
+  }
+  :root.sheet-view #articleBody .study-h :is(.heading-en,.ol-hen) {
+    display:inline-block;max-width:100%;margin-left:0;vertical-align:baseline;line-height:1.21
+  }
+  :root.sheet-view #articleBody .study-h :is(.heading-en,.ol-hen)::before {content:"";margin-inline-start:.24em}
+}
+:root.sheet-view #articleBody .study-set:not(:has(.point-title,.sub-set,.reading-lines,.mini-list))>li+li {margin-top:.18em}
 </style>
 </head>
 <body>
@@ -4008,7 +4099,7 @@ body {line-height:1.55}
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-20270101-3" });
+    const params = new URLSearchParams({ v: "study-20270101-4" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);

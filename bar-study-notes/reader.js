@@ -472,7 +472,7 @@
   const bookmarkKey = (key) => `barstudy_bookmark_${key}`;
 
   const positionKey = key => 'barstudy_place_1_' + key;
-  let blocks = [];
+  let blocks = [], sourceBlocks = [];
   let folds = [];
   let settled = false;
   const showDirectoryLink = (link, follow = false) => {
@@ -668,7 +668,7 @@
       bar.querySelector('[data-mode="refs"]').setAttribute("aria-pressed",String(!!shown));
     }
     const ordinal = place.n || 0;
-    const row = blocks.filter(b => b.id === place.id);
+    const row = sourceBlocks.filter(b => b.id === place.id);
     const old = currentCourse.key !== "essay" && (place.layout === 10 || place.layout === 9);
     let exact;
     if (old) {
@@ -676,7 +676,7 @@
       const previous = row.filter(b => !b.el.matches(".case-lesson, .example-cue[data-old-section], .drills, [data-rule-detail]") &&
         (place.layout !== 9 || !b.el.matches(".brief-rule")));
       if (place.layout === 10) {
-        for (const b of blocks) {
+        for (const b of sourceBlocks) {
           if (b.el.dataset.oldSection === place.id) previous.splice(Number(b.el.dataset.oldIndex),0,b);
         }
       }
@@ -1051,6 +1051,104 @@
     exampleList.replaceChildren(fragment);
   }
 
+  // Each example keeps its button, search target and original place in the
+  // source index. Only its position in the visible outline changes.
+  function inlineExamples(article) {
+    const last = (el, selector) => {
+      const parts = el.querySelectorAll(selector);
+      return parts[parts.length - 1];
+    };
+    const before = node => {
+      let n = node.previousSibling;
+      while (n && (n.nodeType === 8 || (n.nodeType === 3 && !n.data.trim()) ||
+             n.nodeType === 1 && n.matches("details,.ex-holder,br"))) n = n.previousSibling;
+      return n;
+    };
+    function endOf(node) {
+      if (node.matches("ul,ol")) {
+        const item = last(node, ":scope > li:not(.ex-holder)");
+        return item ? endOf(item) : before(node);
+      }
+      if (node.matches(".table-wrap,.comparison-scroll")) {
+        // A table-wide example belongs with the table's own short heading.
+        const label = node.previousElementSibling;
+        if (label?.matches(".block-label,.ol-sub") && !node.querySelector(".example-cue")) return endOf(label);
+        const cell = last(node, "tbody tr:not(.rule-example-row) td,.comparison-row .comparison-part");
+        if (cell) return endOf(cell);
+      }
+      if (node.matches(".rule-map,.map-group,.fact-split")) {
+        const line = last(node, "dd,.parallel li,.map-note,.rule-map p");
+        if (line) return endOf(line);
+      }
+      let n = node.lastChild;
+      while (n && (n.nodeType === 8 || (n.nodeType === 3 && !n.data.trim()) ||
+             n.nodeType === 1 && n.matches("br,details,.ex-holder"))) n = n.previousSibling;
+      return n ? tail(n) : null;
+    }
+    function tail(n) {
+      if (!n || n.nodeType !== 1 || n.matches(".cue-run")) return n;
+      return n.matches("ul,ol,li,div,section,p,.tldr-text,.table-wrap,.comparison-scroll,.rule-map,.fact-split,.mini-list,.mini-point,.inline-steps")
+        ? endOf(n) : n;
+    }
+    function attach(cue, anchor) {
+      if (!anchor) return;
+      if (anchor.nodeType === 1 && anchor.matches(".cue-run")) {
+        anchor.append(cue);
+        return;
+      }
+      if (anchor.nodeType === 3) anchor.data = anchor.data.trimEnd();
+      const run = document.createElement("span");
+      run.className = "cue-run";
+      // Keep the link with the end of the rule, including after CJK punctuation.
+      run.append("\u2060",cue);
+      anchor.after(run);
+    }
+    for (const cue of article.querySelectorAll("button.example-cue")) {
+      const parent = cue.parentElement;
+      let anchor;
+      if (parent.matches(".ex-holder")) {
+        const list = parent.parentElement;
+        const item = before(parent);
+        anchor = tail(item || before(list));
+        attach(cue,anchor);
+        if (anchor) {
+          parent.remove();
+          if (!list.childElementCount) list.remove();
+        }
+        continue;
+      }
+      if (parent.matches(".rule-example-row td")) {
+        const row = parent.parentElement, table = row.closest("table");
+        const preceding = table?.rows[row.rowIndex-1];
+        if (preceding?.cells.length && preceding.parentElement.tagName !== "THEAD") {
+          anchor = endOf(preceding.cells[preceding.cells.length-1]);
+          if (anchor) {
+            attach(cue,anchor);
+            row.remove();
+            continue;
+          }
+        }
+      }
+      const previous = before(cue);
+      if (!previous && parent.matches(".callout-body")) {
+        attach(cue,parent.previousElementSibling);
+        if (!parent.childElementCount && !parent.textContent.trim()) parent.remove();
+      } else {
+        anchor = tail(previous);
+        if (anchor) attach(cue,anchor);
+      }
+    }
+  }
+
+  function outlineLabels(article) {
+    for (const label of article.querySelectorAll(".block-label,.ol-sub")) {
+      const text = document.createElement("span");
+      text.className = "label-text";
+      text.append(...label.childNodes);
+      label.append(text);
+    }
+  }
+
   function positionExample() {
     if (!examplePopup.open) return;
     const view = window.visualViewport;
@@ -1216,7 +1314,7 @@
   const clearCourse = (subject) => {
     clearTimeout(saveTimer);
     settled = false;
-    blocks = [];
+    blocks = sourceBlocks = [];
     folds = [];
     currentCourse = null;
     targets = [];
@@ -1640,13 +1738,20 @@
     article.removeAttribute("aria-busy");
     folds = Array.from(article.querySelectorAll("details.lowfreq-body, .ep details"));
     let id = "", n = 0;
-    blocks = Array.from(article.children, el => {
+    sourceBlocks = Array.from(article.children, el => {
       if (!el.dataset.section && navMap.has(el.id)) { id = el.id; n = 0; }
       // Keep existing bookmark ordinals when a summary and its details split.
       if (el.matches(".drills")) return {id, n: -1, el};
       if (el.hasAttribute("data-rule-detail")) return {id, n: n - .5, el};
       return {id, n: n++, el};
     });
+    // The saved ordinal still counts old standalone links. The scroll tracker
+    // needs only the remaining top-level blocks, in ascending vertical order.
+    if (course.key !== "essay") {
+      inlineExamples(article);
+      outlineLabels(article);
+    }
+    blocks = sourceBlocks.filter(b => b.el.parentElement === article);
   };
 
   const navigate = async (mode = "link") => {
