@@ -13,7 +13,7 @@
   const sidebar = document.getElementById("sidebar");
   const tocDrawer = document.getElementById("tocDrawer");
   const readingLayout = document.getElementById("readingLayout");
-  const wideLayout = window.matchMedia("screen and (min-width: 1200px)");
+  const wideLayout = window.matchMedia("screen and (min-width: 701px)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const readingHeader = document.querySelector(".sticky-head");
   const closeSidebarBtn = document.getElementById("closeSidebarBtn");
@@ -111,7 +111,7 @@
   const THEMES = [
     { id: "light", label: "浅色", color: "#f6f8fb" },
     { id: "sepia", label: "护眼", color: "#f4efe4" },
-    { id: "dark",  label: "夜间", color: "#0b1220" },
+    { id: "dark",  label: "夜间", color: "#000000" },
   ];
   let themeIdx = Math.max(0, THEMES.findIndex((t) => t.id === get("barstudy_v2_theme")));
   const applyTheme = () => {
@@ -137,6 +137,7 @@
     const size = Math.min(22, Math.max(13, currentSize + step));
     root.style.setProperty("--base-font", size + "px");
     put(fontKey, String(size));
+    requestAnimationFrame(realignExamples);
   };
   document.getElementById("fontDown").addEventListener("click", () => changeFont(-1));
   document.getElementById("fontUp").addEventListener("click", () => changeFont(1));
@@ -154,15 +155,20 @@
     select.addEventListener("change", () => {
       root.dataset[id] = select.value;
       put(storageKey, select.value);
+      requestAnimationFrame(realignExamples);
       requestAnimationFrame(updateScrollState);
     });
   }
 
-  // Resize only the pinned desktop sidebar. A hidden drawer has its own width.
+  // Resize only the pinned sidebar. A hidden drawer has its own width.
   const divider = document.getElementById("tocResize");
   const widthKey = "barstudy_toc_width";
-  const minWidth = 260;
-  const maxWidth = () => Math.min(480, readingLayout.clientWidth - 820);
+  const minWidth = 150;
+  const maxWidth = () => {
+    const railWidth = root.classList.contains("examples-on")
+      ? document.getElementById("exampleRail").getBoundingClientRect().width : 0;
+    return Math.max(minWidth, Math.floor(Math.min(400, innerWidth * .34, readingLayout.clientWidth - railWidth - 350)));
+  };
   const clampWidth = px => Math.max(minWidth, Math.min(maxWidth(), Math.round(px)));
   let preferred = Number(get(widthKey)) || 0;
   let dragging = null, frame = 0;
@@ -245,8 +251,8 @@
   let layoutWidth = innerWidth, lastAnchor = null;
   window.addEventListener("resize", () => {
     if (dragging) finishResize({pointerId:dragging.id});
-    const reflow = preferred && layoutWidth !== innerWidth &&
-      (wideLayout.matches || layoutWidth >= 1200);
+    const reflow = layoutWidth !== innerWidth &&
+      (wideLayout.matches || layoutWidth >= 701);
     layoutWidth = innerWidth;
     resizeReading(preferred, reflow ? lastAnchor : null);
   });
@@ -256,7 +262,7 @@
     if (wideLayout.matches) {
       if (tocDrawer.open) tocDrawer.close();
       crumbTocBtn.removeAttribute("aria-haspopup");
-      crumbTocBtn.removeAttribute("aria-expanded");
+      crumbTocBtn.setAttribute("aria-expanded", String(!root.classList.contains("toc-off")));
     } else {
       crumbTocBtn.setAttribute("aria-haspopup", "dialog");
       crumbTocBtn.setAttribute("aria-expanded", String(tocDrawer.open));
@@ -288,11 +294,11 @@
   };
   crumbTocBtn.addEventListener("click", () => {
     if (wideLayout.matches) {
-      updateScrollState();
-      const link = navMap.get(activeId) || sidebar.querySelector("[data-subject][aria-current]");
-      revealParents(link);
-      link?.focus({ preventScroll: true });
-      showDirectoryLink(link);
+      const anchor = resizeAnchor();
+      const closed = root.classList.toggle("toc-off");
+      resizeReading(preferred, anchor);
+      updateTocButton();
+      if (!closed) centerDirectory();
       return;
     }
     openTocDrawer();
@@ -315,7 +321,7 @@
   let drawerSwipe = null;
   document.addEventListener("touchstart", (event) => {
     drawerSwipe = null;
-    if (findDialog.open || wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
+    if (findDialog.open || exampleDrawer.open || wideLayout.matches || event.touches.length !== 1 || lightbox.classList.contains("open")) return;
     if (!(event.target instanceof Element) || event.target.closest("input, select")) return;
     const touch = event.touches[0];
     const inDrawer = sidebar.contains(event.target);
@@ -373,6 +379,44 @@
   const crumbSubject = document.getElementById("crumbSubject");
   const subjectLinks = sidebar.querySelectorAll("[data-subject]");
 
+  // Reuse the chapter disclosure behavior for all seven MBE subjects.
+  const lessonToc = document.createElement("div");
+  lessonToc.id = "lessonToc";
+  sidebar.querySelector(".ctrl-group").append(closeSidebarBtn);
+  sidebar.querySelector(".subject-jumps").remove();
+  subjectLinks.forEach((link, i) => {
+    const n = document.createElement("span");
+    n.textContent = String(i + 1).padStart(2,"0");
+    link.replaceChildren(n, subjects.get(link.dataset.subject).name);
+    tocNav.append(link);
+  });
+  function chapterControls() {
+    for (const list of lessonToc.querySelectorAll(".nav-group > ul.nav-sub")) {
+      const group = list.parentElement;
+      const link = group.querySelector(".nav-l1");
+      list.id = "toc-" + link.dataset.id;
+      list.classList.add("ep-sub");
+      list.hidden = true;
+      group.classList.add("ep-group");
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "ep-toggle";
+      toggle.setAttribute("aria-controls", list.id);
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "展开或收起" + link.textContent.trim());
+      toggle.append(document.createElement("span"));
+      list.before(toggle);
+    }
+  }
+  tocNav.addEventListener("click", e => {
+    const course = e.target.closest("[data-subject][aria-current]");
+    if (!course || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    lessonToc.hidden = !lessonToc.hidden;
+    course.setAttribute("aria-expanded", String(!lessonToc.hidden));
+    if (!lessonToc.hidden) centerDirectory();
+  });
+
   const readerMessage = document.getElementById("readerMessage");
   const readerRetry = document.getElementById("readerRetry");
   const readerStandalone = document.getElementById("readerStandalone");
@@ -408,10 +452,10 @@
   let folds = [];
   let settled = false;
   const showDirectoryLink = (link, follow = false) => {
-    if (!link || !tocNav.clientHeight) return;
+    if (!link || !tocNav.clientHeight || lessonToc.hidden) return;
     const rect = link.getBoundingClientRect();
     const offset = rect.top - tocNav.getBoundingClientRect().top;
-    if (follow && offset >= 8 && offset + rect.height <= tocNav.clientHeight - 8) return;
+    if (follow && offset >= 38 && offset + rect.height <= tocNav.clientHeight - 8) return;
     tocNav.scrollTop += offset - (tocNav.clientHeight - rect.height) / 2;
   };
   // Derive the third level from the same titles and anchors used by the lesson.
@@ -480,11 +524,10 @@
   // Follow the active subject and section, including a section heading itself.
   // A manual selection stays put until the next reading target or explicit jump.
   const revealParents = link => {
-    if (currentCourse?.key !== "essay") return;
     const subject = link?.closest(".ep-group")?.querySelector(".ep-toggle");
     const section = link?.matches(".nav-l2[aria-controls]") ? link :
       link?.closest(".ep-children")?.previousElementSibling;
-    for (const control of tocNav.querySelectorAll('[aria-controls][aria-expanded="true"]')) {
+    for (const control of lessonToc.querySelectorAll('[aria-controls][aria-expanded="true"]')) {
       if (control !== subject && control !== section) expand(control, false);
     }
     expand(subject, true);
@@ -509,7 +552,7 @@
       const room = tocNav.clientHeight - 12;
       const bottom = list.getBoundingClientRect().bottom - tocNav.getBoundingClientRect().top;
       // Show the heading and as many choices as fit, without scrolling the article.
-      tocNav.scrollTop += Math.min(pos - 8, Math.max(0, bottom - room));
+      tocNav.scrollTop += Math.min(pos - 36, Math.max(0, bottom - room));
     } else {
       expand(control, false);
       for (const child of list.querySelectorAll('[aria-expanded="true"]')) expand(child, false);
@@ -567,18 +610,10 @@
       layout: 11, outline: key === "essay" ? 4 : undefined, id: block.id, n: block.n, offset: block.el.matches(".ca-fold[open]") ? 0 : yWithin / Math.max(1,baseHeight),
       top: y === 0, end: y > 0 && document.documentElement.scrollHeight - innerHeight - y <= 1,
       open: folds.flatMap((el, i) => el.open ? [i] : []),
-      visuals: Array.from(article.querySelectorAll("details.drill-entry[open]"), el => el.id),
       hash: location.hash
     };
-    // Individual entries can reflow quite differently across devices.
-    // Keep the exact question (or the group header) at the reading line.
-    if (block.el.matches(".drills")) {
-      const candidates = block.el.open ? [...block.el.children] : [block.el.firstElementChild];
-      const node = locate(candidates.map(el => ({el})), line + 1).el;
-      const frame = node.getBoundingClientRect();
-      p.drill = node.id || block.el.id;
-      p.offset = (line - frame.top) / Math.max(1, frame.height);
-    }
+    // Resume at the closed practice heading, including after a refresh.
+    if (block.el.matches(".drills")) p.offset = 0;
     put(positionKey(key), JSON.stringify(p));
     put(bookmarkKey(key), activeId || p.id);
     put(lastCourseKey, key);
@@ -608,19 +643,13 @@
       const shown = article.querySelector('.ep-item[data-unit="' + bar.dataset.unit + '"] .ep-meta[open]');
       bar.querySelector('[data-mode="refs"]').setAttribute("aria-pressed",String(!!shown));
     }
-    if (Array.isArray(place.visuals)) {
-      const open = new Set(place.visuals);
-      // Old saves list only groups the reader opened under the previous
-      // collapsed default. Restore nested diagrams without closing the lists.
-      for (const el of article.querySelectorAll("details.drill-entry")) el.open = open.has(el.id);
-    }
     const ordinal = place.n || 0;
     const row = blocks.filter(b => b.id === place.id);
     const old = currentCourse.key !== "essay" && (place.layout === 10 || place.layout === 9);
     let exact;
     if (old) {
       // Reconstruct the prior logical section without moving live DOM nodes.
-      const previous = row.filter(b => !b.el.matches(".case-lesson, .drills, [data-rule-detail]") &&
+      const previous = row.filter(b => !b.el.matches(".case-lesson, .example-cue[data-old-section], .drills, [data-rule-detail]") &&
         (place.layout !== 9 || !b.el.matches(".brief-rule")));
       if (place.layout === 10) {
         for (const b of blocks) {
@@ -635,17 +664,9 @@
     const block = exact || blocks.find(b => b.id === place.id);
     if (!block) return false;
     let anchor = block.el;
-    if (anchor.matches(".drills")) {
-      const item = place.drill && document.getElementById(place.drill);
-      if (item && item.parentElement === anchor && item.matches(".drill-entry")) {
-        anchor.open = true;
-        anchor = item;
-      } else if (place.drill || !place.visuals?.includes(anchor.id)) {
-        anchor = anchor.firstElementChild;
-      }
-    }
+    if (anchor.matches(".drills")) anchor = anchor.firstElementChild;
     const box = anchor.getBoundingClientRect();
-    const dy = exact && Number.isFinite(place.offset) ? place.offset * box.height : 0;
+    const dy = exact && anchor === block.el && Number.isFinite(place.offset) ? place.offset * box.height : 0;
     const top = place.top ? 0 : place.end ? document.documentElement.scrollHeight :
       scrollY + box.top + dy - lineY();
     window.scrollTo({top, behavior: 'instant'});
@@ -764,8 +785,8 @@
       const suffix = charts ? "图解" : compares ? "对照" : "";
       head.textContent = prefix + (points && suffix ? "与" : "") + suffix + " · " + entries.length + " 题";
       cluster.append(head);
-      cluster.open = points;
-      // Expose the headings and takeaways. Each visual opens independently.
+      cluster.open = false;
+      // A reader can expand a group and its diagrams independently.
       for (const [id, chart, comparison, takeaway, heading] of entries) {
         const hasVisual = !!(chart || comparison);
         const record = document.createElement(hasVisual ? "details" : "div");
@@ -841,6 +862,245 @@
     return requestInFlight.get(key);
   };
 
+  // One copy of each example. Moving the original nodes also preserves deep links,
+  // the search ranges and the numbers used in older reading positions.
+  const exampleRail = document.getElementById("exampleRail");
+  const exampleList = document.getElementById("exampleList");
+  const exampleDrawer = document.getElementById("exampleDrawer");
+  const examplesBtn = document.getElementById("examplesBtn");
+  const exampleStatus = document.getElementById("exampleStatus");
+  const exampleGroups = new Map();
+  const cueTargets = new WeakMap();
+  let exampleFocus, exampleSection;
+  function exampleLayout() {
+    const pinned = wideLayout.matches && !examplesBtn.hidden && !root.classList.contains("examples-off");
+    if (wideLayout.matches && exampleDrawer.open) exampleDrawer.close();
+    if (!exampleDrawer.open && exampleRail.parentNode !== readingLayout) readingLayout.append(exampleRail);
+    root.classList.toggle("examples-on", pinned);
+    exampleRail.hidden = !pinned && !exampleDrawer.open;
+    examplesBtn.setAttribute("aria-expanded", String(!exampleRail.hidden));
+    if (wideLayout.matches) examplesBtn.removeAttribute("aria-haspopup");
+    else examplesBtn.setAttribute("aria-haspopup", "dialog");
+    sizeSidebar(preferred);
+  }
+  function clearExamples() {
+    if (exampleDrawer.open) exampleDrawer.close();
+    exampleList.replaceChildren();
+    exampleGroups.clear();
+    exampleSection = exampleFocus = null;
+    examplesBtn.hidden = true;
+    exampleLayout();
+  }
+  // A few examples are plain paragraphs, list items or dedicated table columns.
+  // Keep definitions, mixed rule cells and inline qualifiers in their context.
+  function labelExamples(content) {
+    for (const table of content.querySelectorAll("table")) {
+      if (table.closest(".drills, .rule-examples, .case-lesson")) continue;
+      const head = table.tHead?.rows[0];
+      if (!head || table.querySelector("[rowspan],colgroup")) continue;
+      const column = Array.from(head.cells).findIndex(th =>
+        /^(典型示例|典型行为举例|典型抗辩例子|典型例子(?:与作用)?|常见例子)$/.test(th.textContent.trim()));
+      if (column < 1) continue;
+      const rows = Array.from(table.tBodies).flatMap(body => Array.from(body.rows));
+      if (rows.some(row => !row.matches(".rule-example-row") &&
+          (row.cells.length !== head.cells.length || row.cells[column].querySelector(".rule-examples")))) continue;
+      const header = head.cells[column];
+      for (const row of rows) {
+        if (row.matches(".rule-example-row")) {
+          row.cells[0].colSpan = head.cells.length - 1;
+          continue;
+        }
+        const label = document.createElement("strong");
+        label.textContent = row.cells[0].textContent.trim();
+        const note = document.createElement("span");
+        note.className = "ex-prose";
+        if (header.hasChildNodes()) {
+          const tag = document.createElement("small");
+          tag.append(...header.childNodes);
+          note.append(tag);
+        }
+        const cell = row.cells[column];
+        note.append(label, ...cell.childNodes);
+        cell.remove();
+        row.cells[0].append(note);
+      }
+      header.remove();
+    }
+    for (const el of content.querySelectorAll("p.reading-part, p.ol-def, li")) {
+      if (el.closest(".rule-examples, .case-lesson, .ol-ex, .ex-prose, .drills")) continue;
+      const text = el.textContent.trim();
+      if (!/^(例如|例：|举例：)/.test(text) &&
+          !(el.matches(".sub-set.sub-grid > li") && /^[✓✕].+→/.test(text))) continue;
+      if (el.matches("li")) {
+        const part = document.createElement("span");
+        part.className = "ex-prose";
+        part.append(...el.childNodes);
+        el.classList.add("ex-holder");
+        el.append(part);
+      } else el.classList.add("ex-prose");
+    }
+  }
+  function mountExamples(content, items) {
+    labelExamples(content);
+    const headings = new Map(items.map(m => [m.id, m]));
+    const groups = new Map();
+    const fragment = document.createDocumentFragment();
+    const candidates = ".rule-examples, .ol-ex, .case-lesson, .ex-prose";
+    let meta = items[0], total = 0;
+    for (const block of Array.from(content.children)) {
+      if (headings.has(block.id)) meta = headings.get(block.id);
+      const nodes = block.matches(candidates) ? [block] : block.querySelectorAll(candidates);
+      for (const node of nodes) {
+        const parent = node.parentElement;
+        const source = parent.matches(".ca-fold") && parent.children.length === 2 &&
+          parent.firstElementChild.matches("summary") ? parent : node;
+        let group = groups.get(meta.id);
+        if (!group) {
+          const el = document.createElement("section");
+          el.className = "ex-group";
+          el.dataset.for = meta.id;
+          const back = document.createElement("a");
+          back.className = "ex-heading";
+          back.href = "#" + meta.id;
+          back.title = "回到本节正文";
+          const code = document.createElement("b");
+          code.textContent = meta.code || "导读";
+          back.append(code, document.createTextNode(meta.title));
+          el.append(back);
+          fragment.append(el);
+          group = { el, count: 0 };
+          groups.set(meta.id, group);
+        }
+        const unit = document.createElement("div");
+        unit.className = "ex-unit";
+        const cue = document.createElement("button");
+        cue.type = "button";
+        cue.className = "example-cue";
+        cue.setAttribute("aria-controls", "exampleRail");
+        for (const attr of ["origin", "oldSection", "oldIndex"]) {
+          if (source.dataset[attr] != null) cue.dataset[attr] = source.dataset[attr];
+        }
+        const examples = node.matches(".rule-examples") ? node.querySelectorAll(".ex-list > li") : [node];
+        const start = group.count + 1;
+        for (const entry of examples) {
+          entry.dataset.exampleNo = String(++group.count);
+          total++;
+        }
+        const range = start === group.count ? start : start + "–" + group.count;
+        cue.textContent = "例 " + range;
+        cue.setAttribute("aria-label", (meta.code || meta.title) + "，查看例 " + range);
+        cueTargets.set(cue, unit);
+        source.replaceWith(cue);
+        unit.append(source);
+        group.el.append(unit);
+      }
+    }
+    // Full-width example rows would otherwise leave largely empty bands.
+    for (const tr of content.querySelectorAll("tr.rule-example-row")) {
+      const prev = tr.previousElementSibling;
+      const cue = tr.querySelector(":scope > td > button.example-cue:only-child");
+      if (!cue || !prev?.cells?.length || prev.matches(".rule-example-row")) continue;
+      prev.cells[prev.cells.length - 1].append(cue);
+      tr.remove();
+    }
+    if (!total) return;
+    // An introductory heading may have no examples. Show the next available
+    // section with its own code and title, and label it separately.
+    let next = Array.from(groups.values()).at(-1);
+    for (let i = items.length - 1; i >= 0; --i) {
+      const id = items[i].id;
+      next = groups.get(id) || next;
+      exampleGroups.set(id, next);
+    }
+    exampleList.replaceChildren(fragment);
+    examplesBtn.hidden = false;
+    exampleLayout();
+  }
+  function scrollExamples(el, margin = 0) {
+    if (!el || exampleRail.hidden || !exampleList.clientHeight) return;
+    const top = el.getBoundingClientRect().top - exampleList.getBoundingClientRect().top;
+    exampleList.scrollTop += top - margin;
+  }
+  function followExamples(force = false) {
+    const group = exampleGroups.get(activeId);
+    if (!group) return;
+    const actual = group.el.dataset.for === activeId;
+    exampleStatus.textContent = actual ? "本节 " + group.count + " 例" : "邻近小节";
+    if (exampleSection === group.el && !force && !actual && !exampleFocus) return;
+    exampleSection?.classList.remove("ex-current");
+    exampleSection = group.el;
+    exampleSection.classList.add("ex-current");
+    exampleFocus?.classList.remove("ex-focus");
+    exampleFocus = null;
+    scrollExamples(exampleSection);
+  }
+  function showExamples(target) {
+    if (examplesBtn.hidden) return;
+    if (wideLayout.matches && exampleRail.hidden) {
+      const anchor = resizeAnchor();
+      root.classList.remove("examples-off");
+      exampleLayout();
+      resizeReading(preferred, anchor);
+    } else if (!wideLayout.matches && !exampleDrawer.open) {
+      exampleDrawer.append(exampleRail);
+      exampleRail.hidden = false;
+      exampleDrawer.showModal();
+      exampleLayout();
+    }
+    if (!target) return followExamples(true);
+    const unit = target.closest(".ex-unit");
+    if (!unit) return;
+    if (exampleSection !== unit.parentElement) {
+      exampleSection?.classList.remove("ex-current");
+      exampleSection = unit.parentElement;
+      exampleSection.classList.add("ex-current");
+      exampleStatus.textContent = "所选示例";
+    }
+    const details = target.closest("details") || unit.querySelector("details.ca-fold");
+    if (details) details.open = true;
+    exampleFocus?.classList.remove("ex-focus");
+    exampleFocus = target.closest("[data-example-no]") || unit;
+    exampleFocus.classList.add("ex-focus");
+    const title = unit.parentElement.querySelector(".ex-heading");
+    scrollExamples(target, title.offsetHeight + 6);
+  }
+  function closeExamples() {
+    if (exampleDrawer.open) return exampleDrawer.close();
+    const anchor = resizeAnchor();
+    root.classList.add("examples-off");
+    exampleLayout();
+    resizeReading(preferred, anchor);
+  }
+  examplesBtn.addEventListener("click", () => exampleRail.hidden ? showExamples() : closeExamples());
+  document.getElementById("hideExamples").addEventListener("click", closeExamples);
+  document.getElementById("alignExamples").addEventListener("click", () => followExamples(true));
+  exampleDrawer.addEventListener("close", exampleLayout);
+  exampleDrawer.addEventListener("click", e => { if (e.target === exampleDrawer) exampleDrawer.close(); });
+  wideLayout.addEventListener("change", exampleLayout);
+  // A new column width rewraps every preceding example. Follow the rule or
+  // selected example, never the old pixel offset, after rotating the tablet.
+  let lastExampleWidth = 0;
+  new ResizeObserver(([entry]) => {
+    const width = entry.contentRect.width;
+    if (!width || lastExampleWidth === width) return;
+    lastExampleWidth = width;
+    realignExamples();
+  }).observe(exampleList);
+  function realignExamples() {
+    if (!exampleList.clientHeight || exampleRail.hidden) return;
+    if (exampleFocus?.isConnected) {
+      const title = exampleFocus.closest(".ex-group").querySelector(".ex-heading");
+      scrollExamples(exampleFocus, title.offsetHeight + 6);
+    } else followExamples(true);
+  }
+  article.addEventListener("click", event => {
+    const cue = event.target.closest(".example-cue");
+    if (cue) { event.preventDefault(); showExamples(cueTargets.get(cue)); }
+  });
+
+  function closePractice() {
+    for (const el of article.querySelectorAll(".drills[open], .drill-entry[open]")) el.open = false;
+  }
   const applyActiveTarget = cur => {
     if (!cur || cur.meta.id === activeId) return;
 
@@ -849,6 +1109,7 @@
     previousLink?.removeAttribute("aria-current");
     const m = cur.meta;
     activeId = m.id;
+    followExamples();
     const link = navMap.get(activeId);
     revealParents(link);
     link?.classList.add("nav-active");
@@ -888,7 +1149,7 @@
     topFab.classList.toggle("hidden", scrollTop < 420);
 
     if (!currentCourse || !targets.length) return;
-    if (preferred && layoutWidth === innerWidth && !dragging) lastAnchor = resizeAnchor();
+    if (layoutWidth === innerWidth && !dragging) lastAnchor = resizeAnchor();
     if (pinnedTarget && Math.abs(scrollTop - pinnedScrollY) <= 4) {
       applyActiveTarget(pinnedTarget);
       return;
@@ -900,8 +1161,17 @@
 
   const showCourseSelection = (key) => {
     subjectLinks.forEach((link) => {
-      if (link.dataset.subject === key) link.setAttribute("aria-current", "true");
-      else link.removeAttribute("aria-current");
+      if (link.dataset.subject === key) {
+        link.setAttribute("aria-current", "true");
+        link.setAttribute("aria-controls", "lessonToc");
+        link.setAttribute("aria-expanded", "true");
+        lessonToc.hidden = false;
+        link.after(lessonToc);
+      } else {
+        link.removeAttribute("aria-current");
+        link.removeAttribute("aria-controls");
+        link.removeAttribute("aria-expanded");
+      }
     });
   };
 
@@ -922,7 +1192,8 @@
     article.style.removeProperty("--band-offset");
     article.replaceChildren();
     article.setAttribute("aria-busy", "true");
-    tocNav.replaceChildren();
+    clearExamples();
+    lessonToc.replaceChildren();
     tocNav.scrollTop = 0;
     delete crumbBar.dataset.chapter;
     crumbSubject.hidden = true;
@@ -1107,8 +1378,14 @@
       clearMatch=()=>{};
     };
     // The iOS keyboard can still be dismissing when the result is tapped.
+    let revealed = false;
     const reveal=()=>{
       if (navigation!==expected || !focus.isConnected) return;
+      if (exampleRail.contains(focus)) {
+        if (!revealed || !exampleRail.hidden) showExamples(focus);
+        revealed = true;
+        return;
+      }
       const rect = hits[0]?.getBoundingClientRect() || focus.getBoundingClientRect();
       const box=focus.closest(".table-wrap,.comparison-scroll,.diagram-viewport,.diag-table-wrap");
       if (box && box.scrollWidth>box.clientWidth) {
@@ -1188,6 +1465,7 @@
   };
   function openSearch() {
     if (!currentCourse||findDialog.open||tocDrawer.open||lightbox.classList.contains("open")) return;
+    if (exampleDrawer.open) exampleDrawer.close();
     findScope.value="here";
     if(previousSearchKey!==currentCourse.key) findInput.value="";
     previousSearchKey=currentCourse.key;
@@ -1303,6 +1581,7 @@
       holder.append(table, panel);
       tr.remove();
     }
+    if (course.key !== "essay") mountExamples(content, course.meta.items);
     renderComparisons(content);
     prepareDiagrams(content);
     article.replaceChildren(...content.childNodes);
@@ -1315,7 +1594,8 @@
         essaySizes.observe(ruleBox);
       }
     }
-    tocNav.replaceChildren(...document.importNode(course.toc, true).childNodes);
+    lessonToc.replaceChildren(...document.importNode(course.toc, true).childNodes);
+    if (course.key !== "essay") chapterControls();
     navMap = new Map(Array.from(tocNav.querySelectorAll("a[data-id]"), (a) => [a.dataset.id, a]));
     const outline = course.key === "essay" ? essayOutline(course.meta.items) : course.meta.items;
     targets = outline
@@ -1372,12 +1652,18 @@
     }
 
     pinnedTarget = null;
-    const target = document.getElementById(id);
-    if (!(resume && restorePlace(place))) {
+    closePractice();
+    const destination = document.getElementById(id);
+    const example = destination?.closest(".ex-group");
+    const target = example ? document.getElementById(example.dataset.for) : destination;
+    const restored = resume && restorePlace(place);
+    if (!restored) {
       if (target && article.contains(target) && id !== key + "-overview") {
-        for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
+        for (let d = target.closest("details"); d; d = d.parentElement?.closest("details")) {
+          if (!(d === target && d.matches(".drills"))) d.open = true;
+        }
         target.scrollIntoView({ block: "start", behavior: "instant" });
-        pinnedTarget = targets.find(t => t.meta.id === id) || null;
+        pinnedTarget = targets.find(t => t.meta.id === target.id) || null;
         pinnedWidth = innerWidth;
         pinnedScrollY = Math.max(0, scrollY);
       } else {
@@ -1386,7 +1672,10 @@
     }
     updateScrollState();
     centerDirectory();
+    if (example && !restored) showExamples(destination);
+    else followExamples(true);
     settled = true;
+    lastAnchor = resizeAnchor();
     savePlace();
     if (refreshing) {
       refreshing = false;
@@ -1404,6 +1693,7 @@
     if (idx < 0) idx = 0;
     const nextIdx = idx + delta;
     if (nextIdx < 0 || nextIdx >= sections.length) return;
+    closePractice();
     const next = sections[nextIdx];
     if (nextIdx === 0) window.scrollTo({ top: 0, behavior: "instant" });
     else next.el.scrollIntoView({ block: "start", behavior: "instant" });
@@ -1419,7 +1709,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
-    if (findDialog.open || lightbox.classList.contains("open") || tocDrawer.open) return;
+    if (findDialog.open || exampleDrawer.open || lightbox.classList.contains("open") || tocDrawer.open) return;
     if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
     e.preventDefault();
     stepSection(e.key === "ArrowRight" ? 1 : -1);
@@ -1445,12 +1735,13 @@
   document.addEventListener("click", event => {
     if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest?.("a[href^='#']");
-    if (!link || (!sidebar.contains(link) && !article.contains(link))) return;
+    if (!link || (!sidebar.contains(link) && !article.contains(link) && !exampleRail.contains(link))) return;
     if (!subjectForAnchor(link.hash.slice(1)) && !document.getElementById(link.hash.slice(1))) return;
     event.preventDefault();
     savePlace();
     settled = false;
     if (tocDrawer.open) tocDrawer.close();
+    if (exampleDrawer.open) exampleDrawer.close();
     if (location.hash !== link.hash) history.pushState({reader:true}, "", link.hash);
     navigate(link.hasAttribute("data-subject") ? "subject" : "link");
   });

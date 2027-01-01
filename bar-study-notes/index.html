@@ -92,7 +92,7 @@
   }
   [data-theme="dark"] {
     color-scheme: dark;
-    --bg: #0b1220;
+    --bg: #000;
     --surface: #131c2e;
     --surface-2: #1c283d;
     --text: #dce4f0;
@@ -1145,7 +1145,7 @@
     :root { --base-font: 15px; }
   }
 
-  @media screen and (min-width: 1200px) {
+  @media screen and (min-width: 701px) {
     :root { --crumb-h: 29px; }
     .reading-layout {
       display: grid;
@@ -3246,6 +3246,277 @@
 #articleBody .ep .source-ref{color:var(--text);font-weight:500;overflow-wrap:anywhere;cursor:text}
 </style>
 <link rel="stylesheet" href="../visuals.css?v=20261220-3">
+<style>
+/* Compact study view. The article remains the page scroll surface. */
+:root { --base-font:14px; --crumb-h:34px; --main-gutter:clamp(8px,1.08vw,19px) }
+:root[data-reading-width=auto] { --content-width:100% }
+:root[data-reading-width=auto] .main-inner { max-width:1020px }
+:root[data-theme=dark] {
+  --bg:#000; --surface:#000; --surface-2:#161616; --text:#e1e1e1; --text-strong:#fafafa;
+  --muted:#aaa; --border:#2c2c2c; --border-strong:#484848; --primary-soft:#1b1b1b;
+  --primary-border:#494949; --summary-bg:#101010; --summary-border:#363636;
+  --study-paper:#111; --study-rule:#484848; --study-lilac:#141414; --study-blue:#a8caff;
+  --example-paper:#101010; --example-border:#383838; --example-marker:#262626;
+  --tip-bg:#111; --tip-border:#31534c; --ca-bg:#151515; --ca-border:#524459;
+}
+:root[data-theme=dark] [data-chapter] { --chapter-tint:#181818; --chapter-line:#444 }
+:root[data-theme=dark] :is(.hero,.ch-top,.ol-ch-bar,.ol-ch-bar-intro,#articleBody .comparison-head,#articleBody thead th) {
+  background:#191919; color:#fafafa; box-shadow:none
+}
+:root[data-theme=dark] .sticky-head {background:#000}
+:root[data-theme=dark] #articleBody :is(.ol-def,.ol-ch-thread,.ch-strip,.tldr-box,.study-first,.tip-box,.brief-rule) {background:#101010}
+:root[data-theme=dark] #articleBody .drills { --accent-weak:#121212; --surface:#000; --line:#333; --accent-line:#383838 }
+:root[data-theme=dark] .lightbox {background:#000e}
+:root[data-theme=dark] #tocNav .book-nav-subject { --subject-color:#aaa !important }
+#examplesBtn[hidden], #exampleRail[hidden], #lessonToc[hidden], #closeSidebarBtn {display:none}
+#crumbBar {gap:9px;font-size:12px}
+#crumbBar .toc-button {font-size:12px;border-radius:5px}
+#crumbBar .toc-button[aria-expanded=true] {color:var(--primary);background:var(--primary-soft)}
+#crumbBar .crumb-left {min-width:0}
+@media (any-pointer:coarse) { :root {--crumb-h:38px} }
+@media screen and (min-width:701px) {
+  #readingLayout {
+    --rail-width:0px; --left-width:var(--toc-width,clamp(154px,20.8vw,220px));
+    grid-template-columns:var(--left-width) minmax(0,1fr) var(--rail-width);
+  }
+  .examples-on #readingLayout {--rail-width:clamp(178px,25vw,365px)}
+  .toc-off #readingLayout {--left-width:0px}
+  .toc-off #readingLayout > :is(#sidebar,#tocResize) {display:none}
+  #readingLayout>.main {grid-area:1 / 2;min-width:0}
+  #readingLayout>#exampleRail {grid-area:1 / 3;position:sticky;align-self:start;top:var(--reading-header-h);
+    height:calc(100dvh - var(--reading-header-h));padding-right:env(safe-area-inset-right,0px)}
+  #readingLayout #sidebar {min-width:0}
+  #tocResize {width:18px;margin-right:-12px}
+  #tocResize::before,#tocResize::after {left:5px}
+  #crumbBar {padding-right:calc(92px + env(safe-area-inset-right,0px))}
+  body:not(:has(#essay-overview)) .fab-stack {
+    flex-direction:row;align-items:center;right:calc(8px + env(safe-area-inset-right,0px));bottom:auto;
+    height:var(--crumb-h);top:env(safe-area-inset-top,0px);gap:2px;z-index:56
+  }
+  body:not(:has(#essay-overview)) .fab-stack>*{min-inline-size:32px;width:auto;height:30px;padding:0 4px;
+    font-size:12px;box-shadow:none;border:0;background:transparent}
+  body:not(:has(#essay-overview)) #topFab {font-size:18px}
+}
+@media screen and (max-width:700px) {
+  #crumbBar {gap:6px;font-size:11px}
+  #crumbBar .toc-button {padding-inline:7px}
+  #crumbBar .crumb-left {gap:5px}
+  #crumbBar :is(.crumb-label,.crumb-ch,.crumb-sep) {display:none}
+  #readingLayout > #exampleRail {display:none}
+  .main {min-width:0}
+}
+
+/* Compact, touch-scrollable subject / chapter / rule outline. */
+#sidebar .sidebar-tools {padding:6px}
+#sidebar .ctrl-group {flex-wrap:nowrap;gap:3px}
+#sidebar .ctrl-group .ctrl-btn {padding:0 4px;font-size:12px;min-width:26px;min-height:30px;gap:4px;flex:1 1 auto;border-radius:5px}
+#sidebar .font-controls {flex:1;display:flex;border-radius:5px}
+#sidebar .font-controls .ctrl-btn {min-height:28px}
+#sidebar #refreshBtn {font-size:0;gap:0;justify-content:center}
+#sidebar #themeBtn {justify-content:center}
+#sidebar .reading-options {margin-top:5px;gap:4px}
+#sidebar .reading-options label {font-size:0;gap:0}
+#sidebar .reading-options select {height:29px;min-height:0;padding:0 2px;font-size:11.5px;border-radius:5px}
+#tocDrawer #closeSidebarBtn {display:block;font-size:18px}
+#tocNav {padding:0 0 calc(26px + env(safe-area-inset-bottom));overflow-x:hidden;scroll-padding-top:36px}
+#tocNav > [data-subject] {
+  display:flex;align-items:center;gap:6px;min-height:34px;padding:6px 9px;text-decoration:none;
+  color:var(--text-strong);font:650 13px/1.3 var(--reading-font);background:var(--surface-2);border-bottom:1px solid var(--border)
+}
+#tocNav > [data-subject] span {font:650 11px/1.2 Arial,sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+#tocNav > [data-subject]::after {content:"";width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(-45deg);margin-left:auto;margin-right:3px;flex:none}
+#tocNav > [data-subject][aria-current] {background:#183d5b;color:white;position:sticky;top:0;z-index:3}
+#tocNav > [data-subject][aria-current] span {color:inherit}
+:root[data-theme=dark] #tocNav > [data-subject][aria-current] {background:#292929}
+#tocNav > [aria-expanded=true]::after {transform:rotate(45deg)}
+#lessonToc {padding:2px 4px}
+#lessonToc .book-nav-subject {margin:0;padding:0;border:0;background:none}
+#lessonToc .book-nav-subject a {min-height:26px;padding:4px 5px;color:var(--muted);background:none;font-size:11.5px;border:0}
+#lessonToc .book-nav-subject a::after {content:"概览";margin-left:4px;font-size:10.5px}
+#tocNav #lessonToc .nav-group {padding-block:1.5px;border:0;grid-template-columns:minmax(0,1fr) 30px}
+#tocNav #lessonToc .nav-l1 {min-width:0;gap:5px;font-size:12.4px;line-height:1.32;padding:5px;min-height:31px;border-inline-start-width:2px}
+#tocNav #lessonToc .ep-toggle {min-height:31px}
+#tocNav #lessonToc .ep-toggle::before {inset:0}
+#tocNav .nav-l1 .nav-ch-badge {width:18px;min-width:18px;height:18px;font-size:11px;line-height:18px;padding:0;border-radius:4px}
+#tocNav .nav-weight {padding:0;font-size:10px;letter-spacing:0}
+#lessonToc .nav-sub {margin:2px 0;padding:0;border:0}
+#tocNav #lessonToc :is(.nav-l2,.nav-l3) {
+  display:grid;grid-template-columns:2.6em minmax(0,1fr);min-height:28px;gap:4px;align-items:center;
+  padding:5px 4px;font-size:12px;line-height:1.38;border-radius:4px;font-weight:550;overflow-wrap:anywhere;margin:0
+}
+#tocNav #lessonToc .nav-l2:has(.nav-freq) {grid-template-columns:2.6em minmax(0,1fr) 13px}
+#tocNav #lessonToc .nav-l3:has(.nav-freq) {grid-template-columns:3.55em minmax(0,1fr) 13px;font-size:11.6px;font-weight:450}
+#tocNav #lessonToc .nav-l2[aria-controls] {grid-template-columns:2.8em minmax(0,1fr) 10px}
+#tocNav #lessonToc .nav-code {font:600 10.5px/1.35 Arial,sans-serif;min-width:0;white-space:normal;overflow-wrap:anywhere}
+#tocNav #lessonToc .nav-freq {width:13px;height:13px;font-size:9px}
+#tocNav #lessonToc .nav-sub li {margin:0;padding:0}
+#tocNav #lessonToc .nav-sub a.nav-active {background:#fff0cd;color:#7d4706;font-weight:700;box-shadow:inset 2px 0 #ce8625}
+:root[data-theme=dark] #tocNav #lessonToc .nav-sub a.nav-active {background:#2b2114;color:#ffce80}
+#tocNav #lessonToc .nav-active .nav-code {color:inherit}
+
+/* The right-hand examples share heading IDs with the main reading flow. */
+#exampleRail {
+  display:flex;flex-direction:column;min-width:0;overflow:hidden;border-left:1px solid var(--border);
+  background:var(--surface);color:var(--text);font-size:clamp(12px,.914rem,19px);line-height:1.52
+}
+.example-bar {display:flex;align-items:center;flex:none;padding:3px 5px 3px 11px;gap:6px;background:var(--surface);
+  border-bottom:1px solid var(--border);font-size:13px;color:var(--text-strong)}
+#exampleStatus {font-size:11px;color:var(--muted);margin-right:auto;white-space:nowrap}
+.example-bar button {border:0;padding:0 4px;min-height:31px;font-size:12px;font-weight:600;cursor:pointer;
+  background:none;color:var(--primary);white-space:nowrap}
+.example-bar #hideExamples {color:var(--muted);font-size:19px;width:28px}
+#exampleList {overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;overflow-anchor:none;
+  scrollbar-width:thin;scrollbar-color:var(--border-strong) transparent;overflow-wrap:anywhere;scroll-padding-top:60px}
+#exampleList::after {content:"";display:block;height:calc(100% - 145px)}
+.ex-group {position:relative}
+.ex-heading {
+  position:sticky;top:0;z-index:1;display:flex;align-items:baseline;gap:6px;padding:.56em .78em;
+  font-size:1em;line-height:1.42;font-weight:700;text-decoration:none;background:var(--surface-2);
+  color:var(--text-strong);border-block:1px solid var(--border)
+}
+.ex-heading b {flex:none;font:700 .9em/1.25 Arial,sans-serif;color:var(--muted)}
+.ex-current .ex-heading {background:var(--study-paper);border-color:var(--study-rule)}
+.ex-current .ex-heading b,.ex-heading:hover {color:var(--study-blue)}
+#exampleRail .ex-unit {padding:0 .8em}
+#exampleRail :is(.rule-examples,.ex-list,.case-lesson,.ol-ex) {display:block;background:none;margin:0;padding:0;box-shadow:none;border:0;
+  font-size:inherit;color:inherit;line-height:inherit;text-align:left;max-inline-size:100%;overflow:visible}
+#exampleRail [data-example-no] {position:relative;padding:.66em 0;margin:0;font-size:1em;line-height:inherit;
+  border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;background:none;color:inherit;overflow-wrap:anywhere;list-style:none}
+#exampleRail [data-example-no]::after {content:none}
+#exampleRail [data-example-no]::before {
+  content:"例 " attr(data-example-no);position:static;float:left;display:inline-block;width:auto;height:auto;padding:.15em .43em;
+  margin:.03em .42em .1em 0;line-height:1.42;border:0;border-radius:4px;font-size:.86em;font-weight:650;box-shadow:none;
+  background:var(--primary-soft);color:var(--study-blue);transform:none
+}
+#exampleRail .ol-ex-tag {display:none}
+#exampleRail .reading-part,#exampleRail .case-lesson p {font-size:1em;margin:0 0 .22em;padding:0;text-align:left;line-height:inherit}
+#exampleRail .reading-part:last-child {margin-bottom:0}
+#exampleRail .example-heading {display:inline;line-height:inherit;font-size:inherit}
+#exampleRail .case-lesson figcaption {font-weight:700;font-size:1.04em;color:var(--text-strong);line-height:1.45;margin-bottom:.38em}
+#exampleRail .case-lesson a {color:var(--primary);margin-right:.3em}
+#exampleRail .case-pair {display:block}
+#exampleRail .case-pair p {padding-top:.35em;border:0;border-top:1px dashed var(--border);margin-top:.35em}
+#exampleRail .case-path {display:flex;flex-wrap:wrap;gap:.2em;font-size:.91em;line-height:1.5;padding:0;margin:.43em 0;background:transparent}
+#exampleRail .case-path span {padding:.15em .36em;white-space:normal}
+#exampleRail .case-path span+span::before {content:"› ";position:static;margin:0}
+#exampleRail .ca-fold {max-width:100%;margin:.4em 0;font-size:1em}
+#exampleRail .ca-fold > summary {font-size:.98em;min-height:32px;padding:.25em .4em;flex-wrap:wrap}
+#exampleRail .ca-fold .rule-examples {padding:.3em .5em}
+#exampleRail .ex-focus, #exampleRail [data-example-no].ex-focus {background:var(--study-warm);box-shadow:0 0 0 4px var(--study-warm);border-radius:3px}
+#exampleRail :is(.date-ink,.key-ink) {color:var(--key-ink);font-weight:700;background:transparent}
+#articleBody .example-cue {display:inline-flex;vertical-align:middle;align-items:center;gap:4px;padding:2px 7px;margin:2px 3px 2px 0;
+  min-height:24px;line-height:1.2;font:600 .84rem/1.25 var(--reading-font);white-space:nowrap;border-radius:5px;
+  color:var(--study-blue);background:var(--study-paper);border:1px solid var(--study-rule);cursor:pointer;touch-action:manipulation}
+#articleBody .example-cue::after {content:"›";font:600 14px/1 Arial,sans-serif}
+#articleBody .example-cue:is(:hover,:focus-visible) {border-color:var(--primary);color:var(--primary)}
+#articleBody .rule-example-row>td {padding:1px 6px}
+#exampleDrawer {margin:0 0 0 auto;padding:0;border:0;width:min(90vw,390px);max-width:none;height:100dvh;max-height:none;
+  color:var(--text);background:var(--surface);box-shadow:-4px 0 20px #0002}
+#exampleDrawer::backdrop {background:#0005}
+#exampleDrawer #exampleRail {height:100%;font-size:max(.95rem,13px);padding-block:env(safe-area-inset-top) env(safe-area-inset-bottom)}
+
+/* The usable width now depends on the two sidebars as well as the viewport. */
+body {line-height:1.55}
+.main {padding-block:10px calc(60px + env(safe-area-inset-bottom))}
+.main-inner {container-type:inline-size;container-name:notes;overflow-wrap:anywhere}
+.main-inner .hero {padding:12px 15px;margin-bottom:14px;border-radius:7px}
+.main-inner .hero h1 {font-size:1.35rem;line-height:1.3;margin:0}
+#articleBody :is(.reading-part,.study-set>li,.sub-set>li,.tldr-text,.brief-rule,.ol-def) {line-height:1.53}
+#articleBody .reading-part {margin-block:.25em}
+#articleBody :is(.sec-h2,.sub-h3,.ol-h2,.ol-h3) {margin-top:1.05rem;padding:.5em .65em;gap:.42rem;line-height:1.36}
+#articleBody :is(.sec-h2,.sub-h3).study-h {padding:.5em .65em .29em}
+#articleBody :is(.study-h + .reading-part,.study-h + .tldr-box,.study-h + .brief-rule,.ol-h2 + .ol-def,.ol-h3 + .ol-def) {padding:.23em .7em .52em;margin-top:0}
+#articleBody :is(.ol-h2,.sec-text) {font-size:1.13rem}
+#articleBody :is(.sub-h3,.ol-h3) {font-size:1.04rem}
+#articleBody .chapter-opener,#articleBody .ol-ch {margin:1.45rem 0 .85rem}
+#articleBody :is(.ch-top,.ol-ch-bar,.ch-strip) {padding:.7em .9em;gap:.6em}
+#articleBody :is(.ch-heading,.intro-heading) {font-size:1.35rem}
+#articleBody .ch-letter {width:34px;height:34px;font-size:1.25rem}
+#articleBody .drills {margin:.55rem 0 .85rem;font-size:.93rem}
+#articleBody .drills>summary {min-height:33px;padding:.34em .68em;gap:.55em;line-height:1.45}
+#articleBody :is(.study-set,.sub-set,.table-wrap,.comparison-scroll,.diagram-card) {margin-block:.52em}
+#articleBody .study-set>li {padding-block:.34em}
+#articleBody :is(.table-wrap,.diagram-viewport,.comparison-scroll,.diag-table-wrap) {max-width:100%;overflow-x:auto}
+#articleBody table :is(th,td) {padding:.42em .55em;line-height:1.5}
+@container notes (max-width:590px) {
+  #articleBody :is(.study-set.split-grid,.study-set.triple,.sub-set.sub-grid,.set-pair,.parallel,.rule-map dl,.fact-split) {
+    grid-template-columns:minmax(0,1fr);gap:.32em
+  }
+  #articleBody :is(.sec-h2,.sub-h3,.ol-h2,.ol-h3,.ol-def,.study-first) {margin-inline:0}
+  #articleBody :is(.heading-en,.ol-en) {overflow-wrap:anywhere;min-width:0}
+  #articleBody :is(.point-title,.block-label) {line-height:1.42}
+  #articleBody :is(.tip-box,.callout,.diagram-card,.ol-ch-thread) {padding:.55em .68em}
+  #articleBody .study-set {padding-inline-start:1.55em}
+  #articleBody .study-set.split-grid {padding-inline-start:0}
+  #articleBody :is(.study-set,.sub-set)>li {min-width:0}
+  #articleBody .tldr-box {gap:.4em}
+}
+@media print {
+  #examplesBtn,#exampleDrawer,.example-bar,.example-cue {display:none!important}
+  #readingLayout:has(.ex-group) #exampleRail, #exampleList {display:block!important;position:static;height:auto;overflow:visible;border:none}
+  #exampleRail {break-before:page}
+  #exampleList .ex-heading {position:static}
+  #exampleList::after {display:none}
+  .main-inner {container-type:normal}
+}
+#exampleRail .ex-prose {display:block;margin-inline:0}
+#exampleRail .ex-prose > small {font-weight:600;color:var(--muted);display:block;line-height:1.6}
+#exampleRail .ex-prose > strong:first-child,#exampleRail .ex-prose > small + strong {display:block;font-weight:650;color:var(--text-strong);margin-bottom:.12em}
+#exampleRail [data-example-no] {filter:none}
+#exampleRail [data-example-no]::before {clip-path:none;z-index:auto}
+#exampleRail .case-path span:first-child::before {content:none}
+#exampleRail .badge-ok,#exampleRail .badge-no {background:none;font-weight:750;font-size:1em;margin:0;padding:0}
+#exampleRail .badge-ok {color:var(--tip-accent)}
+#exampleRail .badge-no {color:var(--study-red)}
+#articleBody :is(td,.comparison-part) .example-cue {margin-left:.3em}
+#articleBody .sub-grid:has(>li.ex-holder) {display:flex;flex-wrap:wrap;padding:0;gap:.12em}
+#articleBody li.ex-holder {display:inline-block;list-style:none;padding:0;border:none}
+#articleBody li.ex-holder::before {content:none}
+:root[data-theme=dark] #articleBody :is(.sec-text,.sec-text .heading-en,.sub-text,.sub-text .heading-en,.ol-sub-title,.ch-heading,.ch-meta,.subtopic-title) {color:var(--chapter-accent,var(--text-strong))}
+:root[data-theme=dark] #articleBody .sec-h2 .sec-code {color:white}
+#tocNav .nav-weight {background:none;border:0;line-height:1.3}
+#tocNav #lessonToc .nav-l1 {gap:4px}
+#tocNav #lessonToc .book-nav-subject .nav-l1 {font-size:11.5px;min-height:26px;padding-block:3px}
+#tocNav #lessonToc .nav-l1-text {overflow-wrap:anywhere}
+#sidebar #refreshBtn {min-width:29px}
+#sidebar .reading-options select {text-overflow:ellipsis}
+html:has(#exampleDrawer[open]) {overflow:hidden}
+#exampleList .ex-heading b {max-width:38%;overflow-wrap:anywhere}
+#exampleRail [data-example-no] strong {overflow-wrap:anywhere}
+#exampleRail .ex-unit :is(ul,ol):not(.ex-list) {padding-inline-start:1.3em;margin-block:.26em}
+#exampleRail .ex-unit :is(.badge-ok,.badge-no) {border:0;border-radius:0}
+#exampleRail mark.date-ink {color:#bc1529;padding:0}
+:root[data-theme=dark] #exampleRail mark.date-ink {color:#ff9299}
+:root[data-theme=dark] #articleBody {--tint-blue:#161616;--line-blue:#353535;--tint-teal:#141414}
+:root[data-theme=dark] #articleBody .ch-top {background:#171717}
+:root[data-theme=dark] #articleBody .ch-heading {color:var(--text-strong)}
+:root[data-theme=dark] #articleBody .ch-kicker {color:#ddd}
+@container notes (max-width:590px) {
+  #articleBody .branch-block > .study-set {grid-template-columns:minmax(0,1fr)}
+  #articleBody :is(.map-split,.map-ways) .map-cell+.map-cell {border:0;border-top:1px solid var(--border);padding-left:0}
+  #articleBody :is(.study-set,.sub-set,.ol-num,.ol-dash) strong {white-space:normal;overflow-wrap:anywhere}
+  #articleBody .rule-map {margin-block:.68em}
+  #articleBody .table-wrap table:has(thead th:nth-child(4)) {min-inline-size:34rem}
+  #articleBody .table-wrap table:has(thead th:nth-child(5)) {min-inline-size:40rem}
+}
+@media screen and (max-width:700px) {
+  body:not(:has(#essay-overview)) .fab-stack {position:fixed;top:env(safe-area-inset-top,0px);
+    right:max(4px,env(safe-area-inset-right,0px));bottom:auto;flex-direction:row;align-items:center;
+    height:var(--crumb-h);gap:0;z-index:56}
+  body:not(:has(#essay-overview)) .fab-stack>* {min-inline-size:28px;width:auto;height:30px;
+    box-shadow:none;padding:0 2px;font-size:11px;background:none;border:0}
+  body:not(:has(#essay-overview)) #topFab {font-size:18px}
+  body:not(:has(#essay-overview)) #crumbBar {padding-right:calc(74px + env(safe-area-inset-right,0px));gap:4px}
+  #crumbBar #openFind {flex-basis:30px}
+  #crumbBar .crumb-subject {display:none}
+  #crumbBar .crumb-sec {font-size:12px}
+  #exampleDrawer .example-bar button {min-height:36px;min-width:34px}
+}
+@media screen and (max-width:365px) {
+  body:not(:has(#essay-overview)) #readingProgress, #crumbBar .toc-glyph {display:none}
+  body:not(:has(#essay-overview)) #crumbBar {padding-right:calc(36px + env(safe-area-inset-right,0px))}
+}
+</style>
 </head>
 <body>
   <header class="sticky-head">
@@ -3262,6 +3533,7 @@
         <span class="crumb-sep" aria-hidden="true"></span>
         <span class="crumb-sec" id="crumbSec">科目概览</span>
       </div>
+      <button class="toc-button" type="button" id="examplesBtn" aria-controls="exampleRail" aria-expanded="false" hidden>举例</button>
       <button id="openFind" type="button" aria-label="搜索笔记" title="搜索笔记（Ctrl / ⌘ K）" aria-haspopup="dialog" aria-controls="findNotes">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><g id="lens" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.6 15.6 5.2 5.2"/></g></svg>
       </button>
@@ -3315,17 +3587,18 @@
       <p id="refreshError" class="refresh-error" role="alert"></p>
       <div class="reading-options">
         <label>字体
-          <select id="readingFont">
-            <option value="heiti">黑体 / Arial</option>
-            <option value="song">宋体 / Georgia</option>
-            <option value="kai">楷体 / Palatino</option>
+          <select id="readingFont" title="正文字体">
+            <option value="heiti">黑体</option>
+            <option value="song">宋体</option>
+            <option value="kai">楷体</option>
             <option value="system">系统默认</option>
           </select>
         </label>
         <label>正文宽度
-          <select id="readingWidth">
+          <select id="readingWidth" title="正文宽度">
+            <option value="auto" selected>自适应</option>
             <option value="compact">紧凑 70%</option>
-            <option value="standard" selected>默认 80%</option>
+            <option value="standard">标准 80%</option>
             <option value="wide">宽版 90%</option>
             <option value="full">铺满 100%</option>
           </select>
@@ -3335,7 +3608,7 @@
       <nav id="tocNav" aria-label="章节目录"></nav>
   </aside>
     <div id="tocResize" role="separator" tabindex="0" aria-orientation="vertical"
-         aria-controls="sidebar" aria-label="调整目录宽度" aria-valuemin="260"
+         aria-controls="sidebar" aria-label="调整目录宽度" aria-valuemin="150"
          title="左右拖动调整目录宽度，双击恢复默认"></div>
 
     <main class="main">
@@ -3353,7 +3626,16 @@
         <article id="articleBody"></article>
       </div>
     </main>
+    <aside id="exampleRail" aria-label="知识点举例" hidden>
+      <div class="example-bar">
+        <strong>举例</strong><span id="exampleStatus"></span>
+        <button type="button" id="alignExamples" aria-label="定位到正文对应的举例" title="跟随正文定位">定位</button>
+        <button type="button" id="hideExamples" aria-label="收起举例栏">×</button>
+      </div>
+      <div id="exampleList" tabindex="0" role="region" aria-label="按小节排列的举例"></div>
+    </aside>
   </div>
+  <dialog id="exampleDrawer" aria-label="举例"></dialog>
 
   <!-- Diagram Tap-to-Zoom Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
@@ -3377,7 +3659,7 @@
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-20261220-4" });
+    const params = new URLSearchParams({ v: "study-20270101-1" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);
