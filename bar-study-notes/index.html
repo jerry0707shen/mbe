@@ -3515,13 +3515,365 @@ body {line-height:1.55}
   body:not(:has(#essay-overview)) #crumbBar {padding-right:calc(36px + env(safe-area-inset-right,0px))}
 }
 </style>
+<style id="mbe-outline">
+/* Seven-subject reader: the compact type, navigation and heading hierarchy
+   shared by Smart Sheets and Essay Outline. Keep the user's reading settings. */
+:root.sheet-view {
+  --sheet-font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",Helvetica,Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+  --base-font:13px; --crumb-h:32px; --anchor-offset:calc(var(--reading-header-h) + 4px); --main-gutter:clamp(8px,1vw,16px);
+  --sheet-index:206px; --sheet-leading:1.36;
+  --sheet-nav:#f7f7f5; --sheet-subject:#eeedea; --sheet-open:#fff3cf; --sheet-active:#ffe9a7;
+  --sheet-band:#202020; --sheet-contrast:#fff; --sheet-ink:#24517a;
+}
+:root.sheet-view:is([data-reading-font=heiti],[data-reading-font=system],:not([data-reading-font])) {--reading-font:var(--sheet-font)}
+:root.sheet-view:not([data-theme=dark],[data-theme=sepia],[data-theme=warm]) {
+  --bg:#fff;--surface:#fff;--surface-2:#f4f4f2;--text:#202020;--text-strong:#111;
+  --muted:#55595c;--border:#dededb;--border-strong:#bfbfbb;--primary:var(--sheet-ink)
+}
+:root.sheet-view[data-theme=dark] {
+  --sheet-nav:#000;--sheet-subject:#161616;--sheet-open:#332d1e;--sheet-active:#4c3e1e;
+  --sheet-band:#242424;--sheet-ink:#abcded
+}
+:root.sheet-view:is([data-theme=sepia],[data-theme=warm]) {
+  --sheet-nav:var(--surface);--sheet-subject:var(--surface-2);--sheet-band:#403c32
+}
+@media screen and (min-width:701px) and (max-width:1000px) {
+  :root.sheet-view {--sheet-index:178px;--base-font:12px;--sheet-leading:1.34}
+}
+@media screen and (min-width:701px) and (max-width:760px) {
+  :root.sheet-view {--sheet-index:168px}
+}
+@media screen and (min-width:701px) {
+  :root.sheet-view:not(.toc-off) #readingLayout {--left-width:var(--toc-width,var(--sheet-index))}
+}
+@media screen and (max-width:700px) {
+  :root.sheet-view {--main-gutter:8px;--crumb-h:36px;--sheet-leading:1.39}
+}
+:root.sheet-view[data-reading-width=auto] .main-inner {max-width:1150px}
+:root.sheet-view .main-inner {padding-top:0}
+:root.sheet-view .hero {display:none}
+:root.sheet-view .sticky-head {box-shadow:none;background:var(--surface);border-bottom:1px solid var(--border)}
+:root.sheet-view #crumbBar {font-family:var(--sheet-font);color:var(--text);gap:8px}
+:root.sheet-view #crumbBar :is(.crumb-badge,.crumb-subject,.crumb-sec,.crumb-ch,.toc-button) {
+  background:none;box-shadow:none;border:0;border-radius:0;color:var(--text-strong);font-size:1em;line-height:1.3
+}
+:root.sheet-view #crumbBar .crumb-badge {padding:0;min-width:0;width:auto;height:auto;font-weight:700}
+:root.sheet-view #crumbBar .crumb-sec {font-weight:600}
+:root.sheet-view #crumbBar .crumb-label {display:none}
+:root.sheet-view .progress-bar {background:var(--border-strong);height:1px}
+:root.sheet-view #crumbBar .toc-button {font-weight:650;padding:0 5px}
+:root.sheet-view .fab-stack>* {color:var(--muted)}
+/* Continuous, full-width rows in the contents pane. */
+:root.sheet-view #sidebar {background:var(--sheet-nav);font-family:var(--sheet-font);box-shadow:none}
+:root.sheet-view #sidebar .sidebar-tools {background:var(--sheet-nav);padding:5px;box-shadow:none}
+:root.sheet-view #sidebar :is(.ctrl-btn,.font-controls,.reading-options select) {border-radius:3px;box-shadow:none}
+:root.sheet-view #sidebar .reading-options {margin-top:4px}
+:root.sheet-view #sidebar .reading-options select {height:27px}
+:root.sheet-view #tocNav {background:var(--sheet-nav);font-family:inherit}
+:root.sheet-view #tocNav > [data-subject] {
+  padding:5px 8px;min-height:30px;font:700 12.5px/1.3 var(--sheet-font);
+  background:var(--sheet-subject);color:var(--text-strong);gap:5px
+}
+:root.sheet-view #tocNav > [data-subject] span {font:inherit;color:inherit}
+:root.sheet-view #tocNav > [data-subject][aria-current] {background:var(--sheet-open)}
+:root.sheet-view #tocNav #lessonToc {padding:0}
+:root.sheet-view #tocNav #lessonToc :is(.nav-group,.nav-sub,.book-nav-subject) {
+  background:none;border:0;box-shadow:none;border-radius:0;margin:0;padding:0
+}
+:root.sheet-view #tocNav #lessonToc .nav-group {grid-template-columns:minmax(0,1fr) 25px;border-bottom:1px solid var(--border)}
+:root.sheet-view #tocNav #lessonToc :is(.nav-l1,.nav-l2,.nav-l3,.ep-toggle) {
+  background:none;border:0;border-radius:0;box-shadow:none;color:var(--text);
+  min-height:25px;line-height:1.31;font:500 12px/1.31 var(--sheet-font);padding:4px 7px;gap:4px
+}
+:root.sheet-view #tocNav #lessonToc .nav-l1 {padding-right:2px}
+:root.sheet-view #tocNav #lessonToc :is(.nav-l1-text,.nav-weight) {font:inherit;color:inherit}
+:root.sheet-view #tocNav #lessonToc .nav-weight {font-size:10px}
+:root.sheet-view #tocNav #lessonToc .ep-toggle {padding:0;color:var(--muted)}
+:root.sheet-view #tocNav #lessonToc :is(.nav-ch-badge,.nav-freq,.nav-code) {
+  height:auto;width:auto;min-width:0;box-shadow:none;background:none;color:inherit;
+  border:0;border-radius:0;padding:0;font:600 11px/1.3 var(--sheet-font);letter-spacing:normal
+}
+:root.sheet-view #tocNav #lessonToc .nav-ch-badge::after {content:"."}
+:root.sheet-view #tocNav #lessonToc .nav-sub a {font-size:11.5px;min-height:23px;padding:3px 6px 3px 10px;gap:3px;font-weight:400}
+:root.sheet-view #tocNav #lessonToc .nav-sub a.nav-l3 {padding-left:14px}
+:root.sheet-view #tocNav #lessonToc .nav-code {font-size:10.5px;color:var(--muted)}
+:root.sheet-view #tocNav #lessonToc .nav-freq {font-size:9px;color:var(--muted)}
+:root.sheet-view #tocNav #lessonToc .nav-group:has(>.ep-toggle[aria-expanded=true])>:is(.nav-l1,.ep-toggle),
+:root.sheet-view #tocNav #lessonToc a.nav-active {background:var(--sheet-active);color:var(--text-strong);font-weight:700;box-shadow:none}
+:root.sheet-view #tocNav #lessonToc .nav-sub a.nav-active {background:var(--sheet-open);color:var(--text-strong)}
+@media (hover:hover) {
+  :root.sheet-view #tocNav #lessonToc :is(a,button):hover {background:var(--sheet-subject);color:var(--text-strong)}
+}
+/* One paper surface, one type scale. Shared by the two source templates. */
+:root.sheet-view #articleBody {
+  color:var(--text);font:400 1rem/var(--sheet-leading) var(--reading-font);letter-spacing:normal;overflow-wrap:anywhere;text-spacing-trim:space-all;
+  --ink-blue:var(--text-strong);--ink-teal:var(--text-strong);--ink-rust:var(--text-strong);
+  --study-blue:var(--sheet-ink);--study-purple:var(--muted)
+}
+:root.sheet-view #articleBody :is(.book-heading,.book-heading :where(h2),.chapter-opener,.ch-top,.ch-meta,.ch-strip,.ch-chip,
+.ol-ch,.ol-ch-bar,.ol-ch-thread,.study-h,.ol-def,.ol-sub,.ol-link,.ol-star,.block-label,.brief-rule,.tldr-box,.tip-box,
+.study-set,.study-set>:where(li),.sub-set,.sub-set>:where(li),.reading-lines,.reading-lines>:where(li),.mini-list,.mini-point,.point-title,
+.reading-part,.callout,.callout-body,.callout-badge,.ca-fold,.drills,.guide,.guide :where(figcaption),.route-items,.route-items>:where(a),
+.g-rows,.g-step,.map-group,.rule-map,.map-cell,.rule-map :where(dl),.diagram-card,.table-wrap,.comparison-scroll,.rule-comparison,.parallel,.parallel>:where(section),.fact-split) {
+  background:none;border:0;border-radius:0;box-shadow:none;min-height:0;
+  padding:0;margin:0;color:inherit;font:inherit;line-height:var(--sheet-leading);letter-spacing:normal;text-shadow:none
+}
+:root.sheet-view #articleBody :is(.book-heading,.chapter-opener,.ch-top,.study-h,.tldr-box,.ol-def,.ol-sub,.block-label,
+.point-title,.ch-chip,.g-step,.route-items a,.map-cell,.study-set>li,.sub-set>li,.callout,.brief-rule,.ol-link,.ol-star)::after,
+:root.sheet-view #articleBody :is(.book-heading,.chapter-opener,.ch-top,.study-h,.tldr-box,.ol-def,.ol-sub,.block-label,
+.point-title,.ch-chip,.g-step,.route-items a,.map-cell,.callout,.brief-rule,.ol-link,.ol-star)::before {content:none}
+:root.sheet-view #articleBody :is(strong,b,.key-emphasis,.key-emphasis-on-dark,.ol-logic) {
+  color:var(--text-strong);font-size:inherit;line-height:inherit;font-weight:700;box-shadow:none;background:none;
+  padding:0;border:0;border-radius:0;letter-spacing:normal
+}
+:root.sheet-view #articleBody section.book-heading {
+  display:flex;gap:.6em;align-items:baseline;margin:5px 0 3px;
+  color:var(--text-strong);font-size:1.12rem;font-weight:750;border-bottom:1.5px solid currentColor;padding:0 0 3px
+}
+:root.sheet-view #articleBody section.book-heading::before {content:attr(data-number);position:static;display:inline;background:none;width:auto;height:auto;font:inherit}
+:root.sheet-view #articleBody .book-heading .heading-en {text-transform:uppercase}
+:root.sheet-view #articleBody :is(.chapter-opener,.ol-ch) {margin:7px 0 2px;display:block}
+:root.sheet-view #articleBody :is(.ch-top,.ol-ch-bar) {background:var(--sheet-band);color:var(--sheet-contrast);padding:3px 6px}
+:root.sheet-view #articleBody .ch-top {display:block}
+:root.sheet-view #articleBody :is(.ol-ch-bar,.ch-meta) {display:flex;gap:1px 10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+:root.sheet-view #articleBody .ch-letter {display:none}
+:root.sheet-view #articleBody :is(.ch-heading,.ol-ch-title) {
+  margin:0;padding:0;order:-1;flex:1 1 auto;display:block;color:inherit;letter-spacing:normal;
+  font:700 1.055rem/1.32 var(--reading-font)
+}
+:root.sheet-view #articleBody :is(.ch-kicker,.ol-ch-meta) {font:500 .9rem/1.25 var(--sheet-font);color:inherit;letter-spacing:normal;opacity:.9;white-space:normal}
+:root.sheet-view #articleBody :is(.heading-en,.ol-hen) {
+  display:inline;margin:0 0 0 .38em;padding:0;border:0;letter-spacing:normal;
+  font:500 .94em/1.25 var(--sheet-font);color:var(--muted);white-space:normal
+}
+:root.sheet-view #articleBody .ch-heading .heading-en {color:inherit;opacity:.93}
+:root.sheet-view #articleBody .ch-strip {display:flex;align-items:baseline;flex-wrap:wrap;gap:1px 1em;padding:3px 0 2px}
+:root.sheet-view #articleBody .ch-chip {display:inline;flex:none;max-width:100%;font-size:.93rem;color:var(--sheet-ink);white-space:normal}
+:root.sheet-view #articleBody .ch-chip b {font-size:.96em;color:inherit}
+:root.sheet-view #articleBody :is(.ol-ch-thread,.ol-link,.ol-star) {display:block;margin:2px 0}
+:root.sheet-view #articleBody .study-h {
+  display:flex;align-items:baseline;gap:.54em;flex-wrap:nowrap;text-align:left;
+  font:700 1.075rem/1.33 var(--reading-font);color:var(--text-strong);margin:7px 0 2px;padding:4px 0 0;border-top:1px solid var(--border)
+}
+:root.sheet-view #articleBody h3.study-h {margin:5px 0 1px;padding:0;border:0;font-size:1.01rem}
+:root.sheet-view #articleBody .study-h :is(.ol-code,.sec-pill,.sub-pill,.ol-freq,.sec-text,.sub-text,.ol-htext) {
+  min-width:0;width:auto;height:auto;min-height:0;margin:0;padding:0;border:0;box-shadow:none;
+  border-radius:0;background:none;color:inherit;font:inherit;letter-spacing:normal;display:inline
+}
+:root.sheet-view #articleBody .study-h :is(.ol-code,.sec-pill,.sub-pill) {flex:none;color:var(--muted);white-space:nowrap}
+:root.sheet-view #articleBody .study-h .ol-freq {order:3;color:var(--muted);font:600 .8rem/1.3 var(--sheet-font);margin-left:auto;flex:none}
+:root.sheet-view #articleBody :is(.tldr-box,.ol-def,.brief-rule,.reading-part,.tip-box) {display:block;margin:2px 0}
+:root.sheet-view #articleBody .tldr-tag {display:none}
+:root.sheet-view #articleBody :is(.tldr-text,.cell-copy) {color:inherit;line-height:inherit;font-size:inherit}
+:root.sheet-view #articleBody :is(.block-label,.ol-sub) {display:block;font-size:1em;font-weight:700;margin:4px 0 1px;color:var(--text-strong)}
+/* Lists flow in reading order. The marker sits in a hanging indent. */
+:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines,.mini-list) {display:block;margin:2px 0;list-style:none;counter-reset:part}
+:root.sheet-view #articleBody :is(.study-set,.sub-set,.reading-lines)>li,
+:root.sheet-view #articleBody .mini-list>.mini-point {
+  display:block;position:relative;list-style:none;text-align:left;
+  margin:1px 0;padding:0 0 0 1.8em;counter-increment:part
+}
+:root.sheet-view #articleBody :is(.study-set,.sub-set)>li::before,
+:root.sheet-view #articleBody :is(.reading-index,.ol-cnum) {
+  display:block;position:absolute;inset:0 auto auto 0;width:1.4em;height:auto;min-width:0;min-height:0;
+  padding:0;margin:0;box-shadow:none;transform:none;background:none;border:0;border-radius:0;
+  color:var(--text);text-align:right;font:500 1em/var(--sheet-leading) var(--sheet-font);letter-spacing:0
+}
+:root.sheet-view #articleBody .study-set>li::before {content:attr(data-seq) ")"}
+:root.sheet-view #articleBody .sub-set>li {padding-left:1.95em}
+:root.sheet-view #articleBody ol.sub-set>li::before {content:"(" counter(part,lower-alpha) ")";width:1.55em}
+:root.sheet-view #articleBody ul.sub-set>li::before {content:"–";width:1.2em}
+:root.sheet-view #articleBody :is(.sub-set,.reading-lines,.mini-list) {margin:1px 0}
+:root.sheet-view #articleBody .study-set .point-title {display:inline;margin:0;font-weight:700}
+:root.sheet-view #articleBody .study-set .point-title::after {content:" ";white-space:normal}
+:root.sheet-view #articleBody .token-list {display:inline;line-height:inherit}
+:root.sheet-view #articleBody .token-list>span {display:inline;padding:0;background:none;border:0;box-shadow:none;font:inherit;color:inherit}
+:root.sheet-view #articleBody .token-list>span+span::before {content:"、"}
+:root.sheet-view #articleBody :is(.ol-dash,.parallel ul,.table-wrap ul) {margin:1px 0;padding-left:1.3em}
+:root.sheet-view #articleBody :is(.ol-dash,.parallel ul,.table-wrap ul)>li {margin:1px 0;padding:0;font:inherit;line-height:inherit}
+:root.sheet-view #articleBody .parallel {gap:0 9px;margin:2px 0}
+:root.sheet-view #articleBody .parallel>section>ul {padding-left:0}
+:root.sheet-view #articleBody .parallel>section>ul>li {border:0;padding:0 0 0 1.8em}
+:root.sheet-view #articleBody .parallel>section>ul>li::before {
+  content:counter(item) ")";width:1.4em;position:absolute;left:0;top:0;font:inherit;color:inherit;text-align:right
+}
+:root.sheet-view #articleBody .ol-dash>li::before {left:-1.1em;top:0;font:inherit;color:inherit}
+:root.sheet-view #articleBody .merits>section+section::after {padding:0;margin:1px 0;background:none;color:inherit;border-radius:0}
+:root.sheet-view #articleBody .ol-logic {font-style:normal;text-decoration:underline;text-underline-offset:2px}
+:root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section :is(h4,ul,ul>li) {display:inline}
+:root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>ul>li {padding:0}
+:root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>ul>li::before {content:none}
+:root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>ul>li+li::before {content:"、";position:static}
+:root.sheet-view #articleBody .parallel:not([data-compare],.merits,.uneven)>section>h4 {margin-right:.5em}
+:root.sheet-view #articleBody .parallel h4 {background:none;border:0;padding:0;margin:1px 0;color:var(--text-strong);font-size:1em;line-height:inherit}
+/* Retain genuine comparisons. Narrow cells can wrap without pushing the page. */
+:root.sheet-view #articleBody :is(.table-wrap,.comparison-scroll,.fact-split) {margin:4px 0;max-width:100%}
+:root.sheet-view #articleBody :is(.table-wrap table,.rule-comparison) {
+  margin:0;width:100%;font-size:.97em;line-height:1.32;border:1px solid var(--border-strong);
+  border-radius:0;box-shadow:none;background:none;border-collapse:collapse
+}
+:root.sheet-view #articleBody :is(.table-wrap th,.table-wrap td,.comparison-part,.comparison-head>*) {
+  font:inherit;line-height:1.32;color:var(--text);padding:3px 5px;vertical-align:top;
+  background:none;box-shadow:none;letter-spacing:normal;border-radius:0;border:1px solid var(--border)
+}
+:root.sheet-view #articleBody :is(.comparison-row,.comparison-head,.table-wrap tr,.table-wrap tbody,.table-wrap thead) {
+  color:inherit;background:none;font:inherit;gap:0;border:0;border-radius:0;box-shadow:none
+}
+:root.sheet-view #articleBody :is(.comparison-row,.comparison-head) {padding:0}
+:root.sheet-view #articleBody :is(.comparison-part,.comparison-head>*) {border:0;border-left:1px solid var(--border);border-top:1px solid var(--border)}
+:root.sheet-view #articleBody :is(.comparison-head>*,.table-wrap th) {text-align:left;font-weight:700;color:var(--text-strong);background:var(--surface-2)}
+:root.sheet-view #articleBody :is(.comparison-part,.comparison-head)>:first-child {border-left:0}
+:root.sheet-view #articleBody .comparison-row>.comparison-part:first-child {border-left:0;font-weight:600}
+:root.sheet-view #articleBody :is(.table-wrap,.comparison-row) :is(p,.cell-copy) {margin:0;font-size:inherit;line-height:inherit}
+:root.sheet-view #articleBody .callout {display:block;margin:3px 0}
+:root.sheet-view #articleBody :is(.callout-badge,.callout-body) {display:inline;padding:0;margin:0;font:inherit}
+:root.sheet-view #articleBody .callout-badge {font-weight:700;margin-right:.1em;color:var(--text-strong)}
+:root.sheet-view #articleBody :is(.ca-fold,.drills) {margin:3px 0}
+:root.sheet-view #articleBody :is(.ca-fold,.drills)>summary {
+  margin:0;padding:2px 0;min-height:22px;gap:5px;background:none;color:var(--sheet-ink);
+  font:600 .94rem/1.35 var(--reading-font);border:0;border-radius:0;box-shadow:none
+}
+:root.sheet-view #articleBody button.example-cue {
+  color:var(--sheet-ink);display:inline;font:600 .93em/1.35 var(--sheet-font);
+  padding:0 2px;margin:0 .15em;min-width:0;height:auto;min-height:0;vertical-align:baseline;top:auto;
+  border:0;border-radius:0;background:none;box-shadow:none;text-decoration:underline;text-underline-offset:2px
+}
+:root.sheet-view #articleBody button.example-cue:hover {color:var(--text-strong)}
+/* Guides use the same short, left-aligned rows as the outline. */
+:root.sheet-view #articleBody :is(.guide,.map-group,.diagram-card,.rule-map) {margin:5px 0}
+:root.sheet-view #articleBody :is(.guide figcaption,.rule-map figcaption,.diagram-head) {
+  display:flex;align-items:baseline;gap:6px;padding:0;margin:2px 0 3px;background:none;
+  color:var(--text-strong);font:700 1.01rem/1.32 var(--reading-font);border:0
+}
+:root.sheet-view #articleBody :is(.diagram-badge,.diagram-title,.diagram-tag,.g-no,.g-num,.route-k,.guide-label,.map-label) {
+  background:none;color:inherit;font:inherit;letter-spacing:normal;border:0;box-shadow:none;display:inline;
+  width:auto;height:auto;min-height:0;min-width:0;padding:0;margin:0
+}
+:root.sheet-view #articleBody :is(.g-rows,.route-items,.rule-map dl,.map-group,.g-step,.map-cell) {display:block}
+:root.sheet-view #articleBody .route-items a {display:grid;gap:0 .45em;grid-template-columns:3.6em 9em 1fr;align-items:baseline;padding:1px 0}
+:root.sheet-view #articleBody .route-items a :is(span,b) {font:inherit;letter-spacing:normal;color:inherit}
+:root.sheet-view #articleBody .route-items a :is(.route-k,b) {color:var(--sheet-ink);font-weight:650}
+:root.sheet-view #articleBody :is(.g-step,.map-cell) {margin:2px 0}
+:root.sheet-view #articleBody :is(.g-step>div,.g-step>div>b,.map-cell dt,.map-cell dd) {font:inherit;color:inherit;display:inline;background:none;letter-spacing:normal;padding:0;margin:0}
+:root.sheet-view #articleBody :is(.g-num,.g-step>div>b,.map-cell dt) {font-weight:700;margin-right:.5em}
+:root.sheet-view #articleBody .diagram-viewport {border-radius:0;box-shadow:none}
+@media screen and (max-width:700px) {
+  :root.sheet-view #articleBody .route-items a {grid-template-columns:3.6em 1fr}
+  :root.sheet-view #articleBody .route-items a>span:last-child {grid-column:2}
+  :root.sheet-view #articleBody .study-h {gap:.36em}
+  :root.sheet-view #articleBody :is(.ch-heading,.ol-ch-title) {font-size:1.01rem}
+  :root.sheet-view #articleBody :is(.study-set,.reading-lines)>li {padding-left:1.65em}
+  :root.sheet-view #tocNav #lessonToc .nav-sub a {min-height:29px;font-size:12.5px}
+}
+/* Line up the running head with the sidebar, keeping iPad window controls clear. */
+@media screen and (min-width:701px) {
+  :root.sheet-view:not(.toc-off) #crumbBar {padding-left:0;gap:var(--main-gutter)}
+  :root.sheet-view:not(.toc-off) #crumbTocBtn {
+    flex:0 0 var(--toc-width,var(--sheet-index));height:100%;justify-content:space-between;
+    padding-inline: max(8px,env(safe-area-inset-left),var(--window-corner,0px)) 9px;
+    border-right:1px solid var(--border);background:var(--sheet-nav);gap:4px
+  }
+  :root.sheet-view:not(.toc-off) #crumbTocBtn .toc-name {display:inline;font-size:12.5px}
+  :root.sheet-view:not(.toc-off) #crumbTocBtn .toc-caption {display:none}
+  :root.sheet-view:not(.toc-off) #crumbTocBtn .toc-glyph {order:1;flex:none}
+}
+@media screen and (min-width:701px) and (max-width:1000px) and (any-pointer:coarse) {
+  :root.sheet-view:not(.toc-off) #crumbTocBtn .toc-name {display:none}
+  :root.sheet-view:not(.toc-off) #crumbTocBtn .toc-caption {display:inline}
+}
+:root.sheet-view.ipad-window:not(.toc-off) #crumbTocBtn .toc-name {display:none}
+:root.sheet-view.ipad-window:not(.toc-off) #crumbTocBtn .toc-caption {display:inline}
+:root.sheet-view #articleBody :is(.ol-ch-meta,.ch-kicker) {
+  border:none;border-radius:0;background:none;box-shadow:none;padding:0;margin:0
+}
+:root.sheet-view #articleBody .intro-heading {font:700 1.05rem/1.32 var(--reading-font);margin:5px 0 2px;color:var(--text-strong);padding:0;border:0;background:none}
+:root.sheet-view #articleBody .ol-legend {
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 1em;padding:0;margin:3px 0;
+  color:var(--muted);font-size:.94em;line-height:inherit;background:none;border:0;box-shadow:none
+}
+:root.sheet-view #articleBody .ol-legend>span {gap:3px;line-height:inherit}
+:root.sheet-view #articleBody :is(.ol-legend>span>span,.guide figcaption span,.rule-map figcaption span,.lowfreq-sum-tag) {
+  min-height:0;width:auto;min-width:0;height:auto;border-radius:0;color:var(--text);
+  padding:0;box-shadow:none;background:none;border:0;font:700 .96em/1.3 var(--reading-font);letter-spacing:normal
+}
+:root.sheet-view #articleBody :is(.lowfreq-body,.lowfreq-body>summary,.lowfreq-inner,.ol-num,.ol-num>li) {
+  color:inherit;background:none;font-size:inherit;line-height:inherit;margin:2px 0;padding:0;border:0;border-radius:0;box-shadow:none
+}
+:root.sheet-view #articleBody .ol-num>li {padding-left:1.75em}
+:root.sheet-view #articleBody .ol-num>li::before {position:absolute;left:0;top:0;width:1.4em;text-align:right;font:inherit}
+:root.sheet-view #articleBody .lowfreq-body>summary {min-height:23px;align-items:baseline;gap:.45em}
+:root.sheet-view #articleBody .lowfreq-sum-tag {color:var(--sheet-ink);white-space:nowrap}
+:root.sheet-view #articleBody .lowfreq-sum-note {font:inherit;line-height:inherit;color:inherit}
+:root.sheet-view #articleBody .study-h .lowfreq-tag {display:none}
+:root.sheet-view #articleBody .ca-fold>summary::after {border-color:currentColor}
+:root.sheet-view #articleBody :is(.rule-map>p,.map-note,.guide>p,.guide .g-step span:not(.g-num),.guide .route-items) {
+  font:inherit;margin:2px 0;line-height:inherit;color:inherit;background:none;padding:0;border:0
+}
+:root.sheet-view #articleBody .guide .g-step>div>span {display:inline}
+:root.sheet-view #articleBody .guide .route-items a {line-height:inherit;min-height:0;margin:0;padding-block:1px}
+:root.sheet-view #articleBody .inline-steps {display:block;margin:1px 0}
+:root.sheet-view #articleBody .inline-steps>span {padding:0;background:none;border:0}
+:root.sheet-view #articleBody .inline-steps>span+span::before {content:" → ";position:static;color:inherit}
+:root.sheet-view #articleBody :is(.map-flow,.map-time,.map-path,.map-tier,.map-scale) .map-cell {padding-left:1.8em}
+:root.sheet-view #articleBody :is(.map-flow,.map-time,.map-path,.map-tier,.map-scale) .map-cell::before {
+  content:counter(step) ")";font:inherit;color:inherit;position:absolute;left:0;top:0;display:block;
+  background:none;box-shadow:none;border:0;width:1.4em;height:auto;text-align:right
+}
+:root.sheet-view #articleBody .callout .callout-body>p:first-child {display:inline}
+:root.sheet-view #articleBody .callout .callout-badge::after {content:" "}
+:root.sheet-view #articleBody .callout .callout-body .example-cue {margin-left:.35em}
+:root.sheet-view #articleBody .diagram-card:has(>.outline-chart) {margin:2px 0}
+:root.sheet-view #articleBody .outline-chart>summary.diagram-head {
+  cursor:pointer;display:flex;flex-wrap:nowrap;align-items:baseline;min-height:22px;gap:.45em;
+  text-align:left;margin:0;padding:2px 0;border:0;font:600 .94rem/1.35 var(--reading-font);
+  color:var(--sheet-ink);list-style:none
+}
+:root.sheet-view #articleBody .outline-chart>summary::-webkit-details-marker {display:none}
+:root.sheet-view #articleBody .outline-chart>summary::before {
+  content:"";flex:none;width:.4em;height:.4em;border:solid currentColor;border-width:1.5px 1.5px 0 0;
+  transform:rotate(45deg);align-self:center;margin-left:1px
+}
+:root.sheet-view #articleBody .outline-chart[open]>summary::before {transform:rotate(135deg)}
+:root.sheet-view #articleBody .outline-chart :is(.diagram-badge,.diagram-tag) {flex:none}
+:root.sheet-view #articleBody .outline-chart .diagram-title {flex:auto;font:inherit;color:inherit}
+:root.sheet-view #articleBody .outline-chart .diagram-sub {display:block;margin:2px 0;color:var(--muted);font-size:.93rem}
+/* Supplemental lists and guides stay in the same text flow. */
+:root.sheet-view #articleBody :is(.ol-intro,.branch-block,.guide .g-answer,.fork-q,.branch-note) {
+  padding:0;margin:3px 0;max-width:100%;width:auto;letter-spacing:normal;line-height:inherit;text-align:left;background:none;
+  color:inherit;border:0;box-shadow:none;font-size:inherit;border-radius:0
+}
+:root.sheet-view #articleBody :is(.fork-q,.branch-note) {font-weight:700}
+:root.sheet-view #articleBody :is(.map-cell dt,.g-rows,.fork-q,.branch-block .study-set,.branch-note)::after,
+:root.sheet-view #articleBody :is(.g-rows,.fork-q,.branch-block .study-set,.branch-note)::before {content:none}
+:root.sheet-view #articleBody :is(.ol-star,.ol-link,.guide,.intro-heading,.rule-map) :is(.ol-link-tag,.ol-ca-tag,.ol-ex-tag,.route-k) {
+  font-weight:700;font-size:inherit;line-height:inherit;border:0;background:none;border-radius:0;padding:0;margin-right:.4em;color:inherit
+}
+:root.sheet-view #articleBody :is(.badge-ok,.badge-no) {
+  display:inline;line-height:inherit;font-size:1em;font-weight:700;width:auto;height:auto;border:0;border-radius:0;
+  padding:0;margin-right:.28em;box-shadow:none;background:none;color:inherit
+}
+:root.sheet-view #articleBody :is(.g-step,.g-step>div,.g-num,.g-step>div>span,.rule-map figcaption,.ol-legend) {border-radius:0}
+:root.sheet-view #articleBody :is(.guide .g-step,.map-cell) {text-align:left}
+:root.sheet-view #articleBody .guide .g-step {position:relative;padding-left:1.8em}
+:root.sheet-view #articleBody .guide .g-step .g-num {position:absolute;inset:0 auto auto 0;text-align:right;width:1.4em;font-weight:500;line-height:inherit}
+:root.sheet-view #articleBody .guide .g-step>div {margin:0;padding:0;background:none;color:inherit}
+:root.sheet-view #articleBody .guide .g-step>div>span {line-height:inherit;font-size:inherit}
+:root.sheet-view #articleBody>.ol-intro .ol-num>li>strong {color:inherit;border:0}
+:root.sheet-view #articleBody>:is(ul,ol):not([class]) {padding-left:1.8em;margin:2px 0}
+:root.sheet-view #articleBody>:is(ul,ol):not([class])>li {padding:0;margin:1px 0;line-height:inherit}
+:root.sheet-view #articleBody .ca-fold .ca-pair {border-radius:0;padding:0;margin:1px 0;border:0}
+:root.sheet-view #articleBody .ca-pair table {background:none;border-collapse:collapse;line-height:1.34;font-size:.96rem}
+:root.sheet-view #articleBody .ca-pair table :is(td,th) {color:var(--text);line-height:inherit;background:none;padding:3px 5px;border:1px solid var(--border)}
+:root.sheet-view #articleBody .ca-pair table th {background:var(--surface-2);color:var(--text-strong)}
+:root.sheet-view #articleBody .ca-pair table td strong {color:inherit}
+</style>
 </head>
 <body>
   <header class="sticky-head">
     <div class="crumb-bar" id="crumbBar" aria-label="当前位置">
-      <button class="toc-button" type="button" id="crumbTocBtn"
+      <button class="toc-button" type="button" id="crumbTocBtn" aria-label="章节目录"
           aria-haspopup="dialog" aria-controls="sidebar" aria-expanded="false">
-        <span class="toc-glyph" aria-hidden="true"></span>目录
+        <span class="toc-name" hidden>MBE 七科笔记</span><span class="toc-glyph" aria-hidden="true"></span><span class="toc-caption">目录</span>
       </button>
       <div class="crumb-left">
         <span class="crumb-label" aria-hidden="true">当前位置</span>
@@ -3656,7 +4008,7 @@ body {line-height:1.55}
   // The page, reader and subject files share one cache key on a manual refresh.
   (() => {
     const script = document.createElement("script");
-    const params = new URLSearchParams({ v: "study-20270101-2" });
+    const params = new URLSearchParams({ v: "study-20270101-3" });
     let stamp = new URLSearchParams(location.search).get("_refresh");
     try { stamp ||= localStorage.getItem("barstudy_refresh"); } catch {}
     if (/^\d{13}$/.test(stamp)) params.set("_refresh", stamp);

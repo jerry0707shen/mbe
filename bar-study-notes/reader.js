@@ -60,6 +60,21 @@
     card.appendChild(hint);
 
     const title = card.querySelector(".diagram-title")?.textContent || "流程图";
+    // In an outline the title is a sufficient preview. Native disclosures
+    // also allow search and deep links to reveal the original chart in place.
+    const caption = card.querySelector(".diagram-head");
+    if (root.classList.contains("sheet-view") && caption && !card.closest(".drills")) {
+      const disclosure = document.createElement("details");
+      const summary = document.createElement("summary");
+      disclosure.className = "outline-chart";
+      summary.className = "diagram-head";
+      const subtitle = caption.querySelector(".diagram-sub");
+      summary.append(...caption.childNodes);
+      disclosure.append(summary);
+      if (subtitle) disclosure.append(subtitle);
+      disclosure.append(vp, hint);
+      card.replaceChildren(disclosure);
+    }
     vp.tabIndex = 0;
     vp.setAttribute("role", "button");
     vp.setAttribute("aria-label", "放大查看" + title);
@@ -67,6 +82,19 @@
     vp.addEventListener("keydown", e => {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(title, svg); }
     });
+  });
+
+  // Include full charts in print, without changing the reading layout afterwards.
+  const printCharts = new Set();
+  window.addEventListener("beforeprint", () => {
+    for (const chart of article.querySelectorAll(".outline-chart:not([open])")) {
+      printCharts.add(chart);
+      chart.open = true;
+    }
+  });
+  window.addEventListener("afterprint", () => {
+    for (const chart of printCharts) chart.open = false;
+    printCharts.clear();
   });
 
   // Lightbox
@@ -131,10 +159,10 @@
   const fontKey = "barstudy_v3_font";
   const oldFont = Number(get("barstudy_v2_font"));
   const savedFont = Number(get(fontKey)) || ([15.5, 16].includes(oldFont) ? 0 : oldFont);
-  if (savedFont >= 13 && savedFont <= 22) root.style.setProperty("--base-font", savedFont + "px");
+  if (savedFont >= 10 && savedFont <= 22) root.style.setProperty("--base-font", savedFont + "px");
   const changeFont = (step) => {
     const currentSize = parseFloat(getComputedStyle(root).fontSize);
-    const size = Math.min(22, Math.max(13, currentSize + step));
+    const size = Math.min(22, Math.max(10, currentSize + step));
     root.style.setProperty("--base-font", size + "px");
     put(fontKey, String(size));
   };
@@ -171,8 +199,8 @@
 
   function sizeSidebar(px) {
     if (!wideLayout.matches) return;
-    if (px) readingLayout.style.setProperty("--toc-width", clampWidth(px) + "px");
-    else readingLayout.style.removeProperty("--toc-width");
+    if (px) root.style.setProperty("--toc-width", clampWidth(px) + "px");
+    else root.style.removeProperty("--toc-width");
     divider.setAttribute("aria-valuemax", maxWidth());
     divider.setAttribute("aria-valuenow", Math.round(sidebar.getBoundingClientRect().width));
   }
@@ -579,7 +607,7 @@
     }
     return list[Math.max(0, lo - 1)];
   };
-  const lineY = () => readingHeader.getBoundingClientRect().bottom + 12;
+  const lineY = () => readingHeader.getBoundingClientRect().bottom + (root.classList.contains("sheet-view") ? 4 : 12);
   // Mobile browsers can drop touch media queries during pagehide, shortening
   // the sticky header. Reuse its last visible baseline for the final save.
   let lastReadingLine;
@@ -595,7 +623,7 @@
     // Store coordinates in the default (California comparisons closed) layout.
     // A reader inside a disclosure returns to its summary, even inside a long list.
     let yWithin = line - rect.top, baseHeight = rect.height;
-    for (const panel of block.el.querySelectorAll("details.ca-fold[open]")) {
+    for (const panel of block.el.querySelectorAll("details.ca-fold[open],details.outline-chart[open]")) {
       const frame = panel.getBoundingClientRect(), bar = panel.firstElementChild.getBoundingClientRect();
       const extra = Math.max(0, frame.height - bar.height - 2);
       baseHeight -= extra;
@@ -829,6 +857,33 @@
   }
 
   const requestInFlight = new Map();
+  // Keep every anchor and the original block order. Both source formats
+  // use plain outline numbering in the reading view.
+  function formatOutline(content, key) {
+    const heading = content.querySelector(".book-heading");
+    for (const item of content.querySelectorAll(".ol-h2[data-lowfreq],.ol-h3[data-lowfreq]")) {
+      item.classList.add("study-h");
+    }
+    const caHint = content.querySelector(".ol-legend .ol-ca-tag")?.nextSibling;
+    if (caHint?.nodeType === Node.TEXT_NODE) caHint.data = caHint.data.replace("紫色标题", "加州特例");
+    const course = Array.from(subjectLinks).find(link => link.dataset.subject === key);
+    if (heading && course) heading.dataset.number = course.firstElementChild.textContent;
+    for (const title of content.querySelectorAll(".ch-heading")) {
+      if (title.firstChild?.nodeType === Node.TEXT_NODE) {
+        title.firstChild.data = title.firstChild.data.replace(/^([A-Z])(?=[\u3400-\u9fff])/, "$1. ");
+      }
+    }
+    for (const caption of content.querySelectorAll(".ch-kicker")) {
+      caption.textContent = caption.textContent.replace(/^CHAPTER [A-Z] · /, "");
+    }
+    for (const index of content.querySelectorAll(".reading-index,.ol-cnum,.g-num")) {
+      if (!index.childElementCount && !index.closest(".drills,.rule-examples,.ol-ex,.ex-list,.case-lesson")) {
+        index.textContent = index.textContent.replace(/[①-⑳]/g, c => (c.codePointAt(0)-0x245f) + ")")
+          .replace(/（(\d+)）/g, "$1)").replace(/^0([1-9])$/, "$1)");
+      }
+    }
+  }
+
   const loadCourse = (key) => {
     if (currentCourse?.key === key) return Promise.resolve(currentCourse);
     if (!requestInFlight.has(key)) {
@@ -849,6 +904,7 @@
           }
           const groups = await practice;
           if (groups) addPractice(content, key, meta, groups);
+          if (key !== "essay") formatOutline(content, key);
           dateInk(content);
           return { key, toc, content, meta };
         })
@@ -1141,6 +1197,7 @@
   };
 
   const showCourseSelection = (key) => {
+    root.classList.toggle("sheet-view", key !== "essay");
     subjectLinks.forEach((link) => {
       if (link.dataset.subject === key) {
         link.setAttribute("aria-current", "true");
