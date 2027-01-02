@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { ROOT, CONTENT, loadSkeleton, checkFile, subjectFiles, fmt } from './lib/book.mjs';
-import { renderChapter, sectionId, chapterId } from './lib/render.mjs';
+import { renderChapter, renderGlossary, sectionId, chapterId } from './lib/render.mjs';
 
 const args = process.argv.slice(2);
 const strict = args.includes('--strict');
@@ -112,6 +112,21 @@ for (const { subject, chapters } of built.values()) {
     search.push(...c.rendered.search);
     for (const [k, v] of Object.entries(c.stats)) totals[k] = (totals[k] || 0) + v;
   }
+  // The subject ends with its English–Chinese glossary (content/glossary/<subject>.tsv).
+  const glossaryPath = join(CONTENT, 'glossary', `${subject.key}.tsv`);
+  let terms = 0;
+  if (existsSync(glossaryPath)) {
+    const rows = readFileSync(glossaryPath, 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#'))
+      .map((l) => l.split('\t').map((x) => x.trim())).filter((c) => c.length >= 2 && c[0] && c[1]).map(([en, zh]) => ({ en, zh }));
+    rows.sort((a, b) => a.en.localeCompare(b.en, 'en', { sensitivity: 'base' }));
+    if (rows.length) {
+      const g = renderGlossary(subject, rows, search);
+      html += g.html;
+      toc.push(g.toc);
+      search.push(...g.search);
+      terms = rows.length;
+    }
+  }
   // Old anchors and the practice app's per-question links keep working.
   const alias = {};
   const legacyToNew = new Map();
@@ -144,6 +159,7 @@ for (const { subject, chapters } of built.values()) {
     key: subject.key, name: subject.name, en: subject.en, short: subject.short, v: hash,
     chapters: chapters.filter((c) => c.info.key !== '0').length, done: done.filter((c) => c.info.key !== '0').length,
     sections: totals.sections || 0, figures: totals.diagrams || 0, tables: totals.tables || 0, examples: totals.examples || 0, chars: totals.chars || 0,
+    english: (totals.enRules || 0) + (totals.enLines || 0), terms,
   });
 }
 writeFileSync(join(ROOT, 'book.json'), JSON.stringify(manifest, null, 1) + '\n');
@@ -158,9 +174,9 @@ if (existsSync(indexPath)) {
 }
 
 if (problems.length) console.log(problems.join('\n'));
-console.log('\n科目        章(完成/总)   节    图    表    例     字数');
+console.log('\n科目        章(完成/总)   节    图    表    例     字数  英文句  术语');
 for (const s of manifest.subjects) {
-  console.log(`${s.key.padEnd(10)}  ${String(s.done).padStart(3)}/${String(s.chapters).padEnd(3)}     ${String(s.sections).padStart(4)}  ${String(s.figures).padStart(4)}  ${String(s.tables).padStart(4)}  ${String(s.examples).padStart(4)}  ${String(s.chars).padStart(7)}`);
+  console.log(`${s.key.padEnd(10)}  ${String(s.done).padStart(3)}/${String(s.chapters).padEnd(3)}     ${String(s.sections).padStart(4)}  ${String(s.figures).padStart(4)}  ${String(s.tables).padStart(4)}  ${String(s.examples).padStart(4)}  ${String(s.chars).padStart(7)}  ${String(s.english).padStart(6)}  ${String(s.terms).padStart(4)}`);
 }
 if (failed) { console.error('\n构建有错误，见上。'); process.exit(1); }
 console.log('\n构建完成。');

@@ -17,7 +17,7 @@ export function chapterInfo(skeleton, subject, key) {
   return s?.chapters.find((c) => c.key === key) || null;
 }
 
-export function checkFile(path, skeleton, expectCodes = null) {
+export function checkFile(path, skeleton, expectCodes = null, opts = {}) {
   const src = readFileSync(path, 'utf8');
   const parsed = parseFile(src, path);
   const info = chapterInfo(skeleton, parsed.meta.subject, parsed.meta.chapter);
@@ -26,7 +26,7 @@ export function checkFile(path, skeleton, expectCodes = null) {
   } else if (parsed.meta.chapter && !info) {
     parsed.errors.push({ file: path, line: 1, msg: `skeleton.json 里没有 chapter “${parsed.meta.chapter}”` });
   }
-  const result = lintFile(parsed, { display: info?.code });
+  const result = lintFile(parsed, { display: info?.code, english: !!opts.english });
   const codes = parsed.blocks.filter((b) => b.t === 'h' && (b.level === 2 || b.level === 3)).map((b) => b.code);
   const seen = new Set();
   for (const c of codes) {

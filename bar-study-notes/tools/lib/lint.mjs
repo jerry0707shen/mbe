@@ -28,12 +28,18 @@ export function lintFile(parsed, opts = {}) {
   const errors = [...parsed.errors], warnings = [...parsed.warnings];
   const err = (line, msg) => errors.push({ file, line, msg });
   const warn = (line, msg) => warnings.push({ file, line, msg });
-  const stats = { chars: 0, bold: 0, sections: 0, subs: 0, diagrams: 0, tables: 0, examples: 0, traps: 0, ca: 0, notes: 0, kinds: {} };
+  const stats = { chars: 0, bold: 0, sections: 0, subs: 0, topics: 0, diagrams: 0, tables: 0, examples: 0, traps: 0, ca: 0, notes: 0, kinds: {},
+    enRules: 0, enLines: 0, latin: 0, cjk: 0 };
+  // `--english` turns on the checks for the amount of English (see content/ENGLISH.md).
+  const strict = !!opts.english;
+  const must = (line, msg) => { if (strict) err(line, msg); };
 
   // --- text-level checks ---
   function text(src, line, where) {
     const body = src.replace(/`[^`\n]+`/g, '').replace(/\[\[[^\]\n]+\]\]/g, '');
     const p = plain(src);
+    stats.latin += (p.match(/[A-Za-z]/g) || []).length;
+    stats.cjk += (p.match(CJK_G) || []).length;
     if (where !== 'en') {
       stats.chars += p.length;
       for (const m of src.matchAll(/\*\*([^*\n]+?)\*\*/g)) stats.bold += m[1].length;
@@ -47,7 +53,7 @@ export function lintFile(parsed, opts = {}) {
     }
     for (const w of BANNED) { const hit = hitWord(body, w); if (hit) err(line, `改掉应试营销式的说法“${hit}”：“${clip(p)}”`); }
     for (const w of SOFT) if (body.includes(w)) warn(line, `套话“${w}”通常可以直接删掉：“${clip(p)}”`);
-    if (/\bvs\.?(?![a-z])/i.test(body) && where !== 'cell') warn(line, `用“与……的区别”之类的中文表述代替 vs.：“${clip(p)}”`);
+    if (/\bvs\.?(?![a-z])/i.test(body) && where !== 'cell' && where !== 'en') warn(line, `用“与……的区别”之类的中文表述代替 vs.：“${clip(p)}”`);
     if (/（注意|注意[：:]|【注意】/.test(body)) warn(line, `不要用“注意：”起头，把提醒写成普通的句子或放进易错点：“${clip(p)}”`);
     if (where === 'p' && p.length > 420) warn(line, `这一段有 ${p.length} 字，考虑拆成两段或改成列表`);
     if (where === 'li' && p.length > 280) warn(line, `这一条有 ${p.length} 字，列表项应当简短，展开的内容写成段落`);
@@ -70,15 +76,16 @@ export function lintFile(parsed, opts = {}) {
     if (title) text(title, line, 'title');
     const kinds = b.blocks.map((x) => x.t);
     if (kinds.some((k) => k === 'h' || k === 'box' || k === 'diagram')) err(line, `:::${kind} 里只能放段落、列表和表格`);
-    if (kind !== 'rule' && kinds.includes('quote')) err(line, '“> 英文规则表述”只能放在 :::rule 里');
+    const quotes = b.blocks.filter((x) => x.t === 'quote');
+    if (kind === 'intro' && quotes.length) err(line, ':::intro 里不放英文规则句');
     if (kind === 'rule') {
       if (title) err(line, ':::rule 不带标题');
       if (!b.blocks.some((x) => x.t === 'p' || x.t === 'list')) err(line, ':::rule 里要有中文的规则表述');
-      for (const q of b.blocks.filter((x) => x.t === 'quote')) {
-        const letters = (q.src.match(/[A-Za-z]/g) || []).length;
-        if (letters < q.src.length * 0.6) err(q.line, '“> ” 这一行是英文的规则表述（black-letter rule），应当全部用英文');
-        if (q.src.length > 520) warn(q.line, '英文规则表述过长，保留最核心的一两句');
-      }
+      stats.enRules += quotes.length;
+    } else stats.enLines += quotes.length;
+    if (kind === 'ca' && !quotes.length) must(line, `:::ca 里要有一行 “> ” 开头的英文，写出加州规则的英文表述${title ? `（${title}）` : ''}`);
+    if (kind === 'trap' && strict && !quotes.length && !ENGLISH_PHRASE.test(b.blocks.map((x) => blockText(x)).join(' '))) {
+      warn(line, `这个易错点里没有英文：写出选择题里常见的英文说法或相关术语的英文${title ? `（${title}）` : ''}`);
     }
     if (kind === 'example') {
       stats.examples++;
@@ -99,7 +106,16 @@ export function lintFile(parsed, opts = {}) {
   function block(b, inBox = false) {
     switch (b.t) {
       case 'p': text(b.src, b.line, 'p'); break;
-      case 'quote': text(b.src, b.line, 'en'); break;
+      case 'quote': {
+        text(b.src, b.line, 'en');
+        const bare = plain(b.src);
+        const letters = (bare.match(/[A-Za-z]/g) || []).length;
+        if (letters < bare.length * 0.6) err(b.line, '“> ” 开头的行是英文的规则表述，应当全部用英文');
+        else if (CJK.test(bare) || /[，。；：、（）“”‘’《》]/.test(bare.replace(/[“”‘’]/g, ''))) must(b.line, `英文规则句里不夹中文和中文标点：“${clip(bare)}”`);
+        if (bare.length > 520) warn(b.line, '英文规则表述过长，保留最核心的一两句');
+        if (bare.length < 24) must(b.line, `英文规则句要是一个完整的句子：“${bare}”`);
+        break;
+      }
       case 'list': list(b, 1); break;
       case 'table':
         if (!inBox) stats.tables++;
@@ -109,17 +125,25 @@ export function lintFile(parsed, opts = {}) {
         if (b.head.length < 2) err(b.line, '表格至少 2 列');
         b.head.forEach((c) => text(c, b.line, 'cell'));
         b.rows.forEach((r) => r.forEach((c) => text(c, b.line, 'cell')));
+        if (strict && !inBox && !/[A-Za-z]{4,}/.test([...b.head, ...b.rows.flat()].join(' ').replace(/`[^`]*`/g, ' '))) {
+          warn(b.line, `这张表里没有英文：给表头或行名里的法律概念补上英文术语（“${clip(b.caption || '')}”）`);
+        }
         break;
       case 'diagram': {
         stats.diagrams++;
         stats.kinds[b.spec?.type] = (stats.kinds[b.spec?.type] || 0) + 1;
         validateDiagram(b.spec, (msg) => err(b.line, msg));
+        const words = [];
         const scan = (v) => {
-          if (typeof v === 'string') { for (const w of BANNED) { const hit = hitWord(v, w); if (hit) err(b.line, `图表里改掉“${hit}”`); } if (EMOJI.test(v) || CIRCLED.test(v)) err(b.line, `图表里不用表情、带圈数字等装饰符号：“${v}”`); }
+          if (typeof v === 'string') { words.push(v); for (const w of BANNED) { const hit = hitWord(v, w); if (hit) err(b.line, `图表里改掉“${hit}”`); } if (EMOJI.test(v) || CIRCLED.test(v)) err(b.line, `图表里不用表情、带圈数字等装饰符号：“${v}”`); }
           else if (Array.isArray(v)) v.forEach(scan);
-          else if (v && typeof v === 'object') Object.values(v).forEach(scan);
+          else if (v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { if (!DIAGRAM_KEYS.has(k)) scan(x); });
         };
         scan(b.spec);
+        const label = words.join(' ').replace(/`[^`]*`/g, ' ');
+        stats.latin += (label.match(/[A-Za-z]/g) || []).length;
+        stats.cjk += (label.match(CJK_G) || []).length;
+        if (strict && !/[A-Za-z]{4,}/.test(label)) warn(b.line, `这张图里没有英文：给表示法律概念的节点补上英文术语（“${clip(String(b.spec?.title || ''))}”）`);
         break;
       }
       case 'box': box(b); break;
@@ -137,12 +161,17 @@ export function lintFile(parsed, opts = {}) {
 
   // A file may continue the sub-sections of a section that began in the previous part (`continues: G.3`).
   let section = meta.continues ? { code: meta.continues } : null, sub = null, sawChapterHead = false;
+  const topicList = [];
+  let topic = null;
   blocks.forEach((b, idx) => {
     if (b.t === 'h') {
       text(b.title, b.line, 'title');
       if (/[？?]$/.test(b.title)) (b.level <= 3 ? err : warn)(b.line, `标题用名词短语，不用问句：“${b.title}”`);
       if (/[一二三四五六七八九十两\d]大(?![陆学法])/.test(b.title)) warn(b.line, `标题里不用“N 大”式的口号：“${b.title}”`);
       if (width(b.title) > (b.level === 4 ? 26 : 34)) warn(b.line, `标题偏长：“${b.title}”`);
+      if (b.en && (CJK.test(b.en) || !/[A-Za-z]{2}/.test(b.en))) err(b.line, `标题竖线后面写英文名：“${b.en}”`);
+      if (b.level === 4 && b.en.length > 64) warn(b.line, `小标题的英文名偏长：“${b.en}”`);
+      if (b.level <= 3) topic = null;
       if (b.level === 1) {
         if (idx !== 0) err(b.line, '章标题（#）只能出现在文件的第一行内容');
         if (part !== 1) err(b.line, '只有 part 1 的文件写章标题（#）');
@@ -165,8 +194,17 @@ export function lintFile(parsed, opts = {}) {
         else if (!new RegExp('^' + escapeRe(section.code || '') + '\\([a-z]\\)$').test(b.code || '')) err(b.line, `小节编号应形如 “${section.code}(a)”，现在是 “${b.code}”`);
         sub = b;
         if (b.attrs.freq && !['H', 'M', 'L'].includes(b.attrs.freq)) err(b.line, 'freq 只能是 H / M / L');
+        if (strict) {
+          const next = blocks[idx + 1];
+          if (!(next?.t === 'box' && next.kind === 'rule')) err(b.line, `${b.code || ''} 小节标题后面第一项要有 :::rule 规则框（中文规则加一行英文）`);
+          else if (!next.blocks.some((x) => x.t === 'quote')) err(next.line, `${b.code || ''} 的规则框里要有一行 “> 英文规则表述”`);
+        }
       } else if (b.level === 4) {
         if (!section && !isOverview && !sawChapterHead) err(b.line, '小标题（####）必须在章或节之内');
+        stats.topics++;
+        topic = { h: b, en: 0 };
+        topicList.push(topic);
+        if (!b.en) must(b.line, `小标题要带英文名，写成 “#### ${b.title} | English Name”`);
       }
       return;
     }
@@ -174,7 +212,12 @@ export function lintFile(parsed, opts = {}) {
       const prev = blocks[idx - 1];
       if (!(prev?.t === 'h' && prev.level === 1)) err(b.line, ':::intro 只能紧跟在章标题（#）后面');
     }
-    if (b.t === 'quote') err(b.line, '“> 英文规则表述”只能放在 :::rule 里');
+    if (b.t === 'quote') {
+      stats.enLines++;
+      const prev = blocks[idx - 1];
+      if (!prev || prev.t === 'h' || prev.t === 'quote') must(b.line, '正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条');
+    }
+    if (topic && (b.t === 'quote' || (b.t === 'box' && b.kind !== 'rule' && b.kind !== 'intro' && b.blocks.some((x) => x.t === 'quote')))) topic.en++;
     if (b.t === 'box' && b.kind === 'rule') {
       const prev = blocks[idx - 1];
       if (!(prev?.t === 'h' && (prev.level === 2 || prev.level === 3))) err(b.line, ':::rule 只能紧跟在节（##）或小节（###）标题后面');
@@ -195,6 +238,17 @@ export function lintFile(parsed, opts = {}) {
     const need = Math.ceil(stats.sections * 0.75 + stats.subs * 0.34);
     if (stats.diagrams < need) err(1, `图表不足：本文件有 ${stats.sections} 节、${stats.subs} 小节，至少需要 ${need} 张图（现在 ${stats.diagrams} 张）`);
   }
+  // How much English the file carries: sentences after the rules they state, and the share of Latin letters.
+  stats.enShare = stats.latin + stats.cjk ? +(stats.latin / (stats.latin + stats.cjk)).toFixed(3) : 0;
+  if (strict && !isOverview) {
+    const need = stats.topics;
+    if (stats.enLines < need) {
+      err(1, `英文规则句不足：本文件有 ${stats.topics} 个小标题，规则框之外至少需要 ${need} 条 “> ” 开头的英文规则句（现在 ${stats.enLines} 条）`);
+    }
+    const bare = topicList.filter((x) => !x.en);
+    if (bare.length) warn(1, `这些小标题下面没有英文规则句，确认是否应当补上：${bare.slice(0, 40).map((x) => `${x.h.line} 行“${x.h.title}”`).join('、')}`);
+    if (stats.enShare < 0.3) err(1, `英文偏少（英文字母占 ${(stats.enShare * 100).toFixed(0)}%，至少 30%）：按 content/ENGLISH.md 补上术语的英文、英文规则句和图表里的英文`);
+  }
   const ratio = stats.chars ? stats.bold / stats.chars : 0;
   if (ratio > 0.16) err(1, `加粗过多（占正文 ${(ratio * 100).toFixed(0)}%）。只给第一次出现的术语和真正起限定作用的词加粗，控制在 10% 以内`);
   else if (ratio > 0.1) warn(1, `加粗偏多（占正文 ${(ratio * 100).toFixed(0)}%），建议控制在 10% 以内`);
@@ -203,3 +257,10 @@ export function lintFile(parsed, opts = {}) {
 }
 
 const escapeRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const CJK = /[\u3400-\u9fff]/;
+const CJK_G = /[\u3400-\u9fff]/g;
+// Three or more English words in a row: a quoted phrase rather than a single glossed term.
+const ENGLISH_PHRASE = /[A-Za-z][A-Za-z'’-]*(?:[ ,]+[A-Za-z][A-Za-z'’-]*){2,}/;
+// Diagram fields that are settings, not wording.
+const DIAGRAM_KEYS = new Set(['type', 'kind', 'tone', 'id', 'from', 'to', 'style', 'arrow', 'dir', 'op', 'col', 'row']);
+const blockText = (x) => (x.t === 'p' || x.t === 'quote' ? x.src : x.t === 'list' ? x.items.map((it) => it.src).join(' ') : x.t === 'table' ? x.rows.flat().join(' ') : '');

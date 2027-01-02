@@ -119,12 +119,14 @@
       if (ch.id.endsWith('-overview')) continue;
       const item = el('li', { class: 'toc-ch' + (ch.pending ? ' pending' : ''), 'data-id': ch.id });
       if (ch.sections.length) item.append(el('button', { class: 'toc-tw', type: 'button', 'aria-label': `展开或收起 ${ch.code} ${ch.title}` }));
-      item.append(el('a', { href: `#${ch.id}` }, el('span', { class: 'code', text: ch.code }), ch.title));
+      // Each entry shows the Chinese title followed by its English name.
+      const name = (x) => (x.en ? el('span', { class: 'tt' }, x.title, el('span', { class: 'en', lang: 'en', text: x.en })) : x.title);
+      item.append(el('a', { href: `#${ch.id}` }, el('span', { class: 'code', text: ch.code }), name(ch)));
       if (ch.sections.length) {
         const secs = el('ul', { class: 'toc-secs' });
         for (const s of ch.sections) {
-          secs.append(el('li', {}, el('a', { href: `#${s.id}` }, el('span', { class: 'code', text: s.code }), s.title)));
-          for (const sub of s.subs || []) secs.append(el('li', { class: 'l3' }, el('a', { href: `#${sub.id}` }, el('span', { class: 'code', text: sub.code }), sub.title)));
+          secs.append(el('li', {}, el('a', { href: `#${s.id}` }, el('span', { class: 'code', text: s.code }), name(s))));
+          for (const sub of s.subs || []) secs.append(el('li', { class: 'l3' }, el('a', { href: `#${sub.id}` }, el('span', { class: 'code', text: sub.code }), name(sub))));
         }
         item.append(secs);
       }
@@ -252,7 +254,7 @@
       el('header', { class: 'home-head' },
         el('p', { class: 'book-kicker', text: 'CALIFORNIA BAR EXAM · MBE SUBJECTS' }),
         el('h1', { text: '七科合订本笔记' }),
-        el('p', { class: 'home-sub', text: '民事诉讼法、宪法、合同法、刑法与刑事诉讼法、证据法、不动产法、侵权法。每一节先给规则，再讲要件、例题、易错点和加州的不同规定。' })));
+        el('p', { class: 'home-sub', text: '民事诉讼法、宪法、合同法、刑法与刑事诉讼法、证据法、不动产法、侵权法。每一节先给规则，再讲要件、例题、易错点和加州的不同规定；规则和术语都配英文。' })));
     if (lastInfo && place?.id) {
       home.append(el('a', { class: 'home-resume', href: `#${place.id}` }, el('span', { text: '继续阅读' }), el('b', { text: `${lastInfo.name}${place.label ? ' · ' + place.label : ''}` })));
     }
@@ -267,6 +269,7 @@
     const sample = (cls, tag, text) => el('div', { class: `box ${cls}` }, el('div', { class: 'box-head' }, el('span', { class: 'box-tag', text: tag })), el('div', { class: 'box-body' }, el('p', { text })));
     guide.append(
       sample('rule', '规则', '每一节开头是规则框：先用中文概括规则，再给出英文的规则表述，可直接用于论述题。'),
+      el('p', { class: 'enl', text: '正文里每讲完一个要件、例外或判断标准，下面跟一行这样的英文规则句。术语在每一节第一次出现时附英文，每科末尾有英汉术语表。' }),
       sample('ex', '例', '例题紧跟在它说明的规则后面，先写事实，再写分析。可在“阅读设置”里暂时隐藏例题，只看规则。'),
       sample('trap', '易错点', '选择题里常见的错误选项和容易混淆的相邻规则。'),
       sample('ca', '加州', '加州法与联邦规则或多数规则不同的地方，论述题要求按加州法作答时使用。'),
@@ -398,7 +401,7 @@
     }
     return indexes.get(key);
   };
-  const RANK = { 标题: 100, 规则: 40, 小标题: 30, 易错点: 12, 加州: 12, 表: 6, 图: 6 };
+  const RANK = { 标题: 100, 规则: 40, 小标题: 30, 英文: 20, 易错点: 12, 加州: 12, 表: 6, 图: 6, 术语: 4 };
   let searchSeq = 0;
 
   function openSearch() {

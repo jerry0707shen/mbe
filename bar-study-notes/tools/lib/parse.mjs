@@ -105,7 +105,7 @@ export function parseFile(src, file = '') {
       if (!cm) err(line, '章节标题要写成 “编号 标题 | English Title”');
       else { node.code = cm[1]; node.title = cm[2]; }
       if (!en) err(line, '章节标题缺少英文名（“ | English Title”）');
-    } else if (en) err(line, '四级小标题（####）不带英文名');
+    }
     return node;
   }
 

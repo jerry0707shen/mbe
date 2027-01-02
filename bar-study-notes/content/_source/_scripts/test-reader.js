@@ -21,7 +21,7 @@ const BASE = 'http://127.0.0.1:8765/bar-study-notes/';
   // 2. open subject via TOC
   await page.click('.toc-subject[data-key="torts"] > a');
   await page.waitForSelector('#torts-a1');
-  check('subject opens from contents', (await page.locator('.toc-ch').count()) === 10, await page.locator('#crumb').innerText());
+  check('subject opens from contents', (await page.locator('.toc-ch').count()) === 11, await page.locator('#crumb').innerText());
   // 3. click section link
   await page.click('.toc-ch[data-id="torts-ch-a"] > a');
   await page.waitForTimeout(200);

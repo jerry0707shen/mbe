@@ -68,7 +68,7 @@ export function renderChapter(ch, subject) {
       }
       return `<p>${inline(b.src, ctx)}</p>`;
     }
-    if (b.t === 'quote') { rec('规则', b.src); return `<p class="en" lang="en">${inline(b.src, ctx)}</p>`; }
+    if (b.t === 'quote') { rec(BOX_TAG[kind] || '', plain(b.src)); return `<p class="en" lang="en">${inline(b.src, ctx)}</p>`; }
     if (b.t === 'list') return list(b);
     if (b.t === 'table') return table(b, false);
     return '';
@@ -120,11 +120,13 @@ export function renderChapter(ch, subject) {
           html += `<section class="sub" id="${id}"><h3 class="sub-h"><span class="code">${esc(b.code)}</span><span class="ttl">${inline(b.title, ctx)}</span><span class="en" lang="en">${esc(b.en)}</span>${b.attrs.freq ? `<span class="freq freq-${b.attrs.freq.toLowerCase()}">${FREQ[b.attrs.freq]}</span>` : ''}</h3>`;
           openSub = true;
         } else {
-          rec('小标题', plain(b.title));
-          html += `<h4 class="topic">${inline(b.title, ctx)}</h4>`;
+          rec('小标题', plain(b.title) + (b.en ? ' ' + b.en : ''));
+          html += `<h4 class="topic"><span class="ttl">${inline(b.title, ctx)}</span>${b.en ? `<span class="en" lang="en">${esc(b.en)}</span>` : ''}</h4>`;
         }
         break;
       case 'p': rec('', plain(b.src)); html += `<p>${inline(b.src, ctx)}</p>`; break;
+      // An English statement of the rule just explained; it stays visible in the key-points view.
+      case 'quote': rec('英文', plain(b.src)); html += `<p class="en enl" lang="en">${inline(b.src, ctx)}</p>`; break;
       case 'list': html += list(b); break;
       case 'table': html += table(b, true); break;
       case 'box': html += box(b); break;
@@ -138,10 +140,61 @@ export function renderChapter(ch, subject) {
   const lead = firstSec < 0 ? html : html.slice(0, firstSec);
   const rest = firstSec < 0 ? '' : html.slice(firstSec);
   const chToc = toc.sections.length
-    ? `<nav class="ch-toc" aria-label="本章各节"><ol>${toc.sections.map((s) => `<li><a href="#${s.id}"><span class="code">${esc(s.code)}</span>${esc(s.title)}</a></li>`).join('')}</ol></nav>` : '';
+    ? `<nav class="ch-toc" aria-label="本章各节"><ol>${toc.sections.map((s) => `<li><a href="#${s.id}"><span class="code">${esc(s.code)}</span><span class="tt">${esc(s.title)}<span class="en" lang="en">${esc(s.en)}</span></span></a></li>`).join('')}</ol></nav>` : '';
   const head = ch.key === '0'
     ? `<header class="book-head"><p class="book-kicker">CA Bar · MBE</p><h1>${esc(subject.name)}<span class="en" lang="en">${esc(subject.en)}</span></h1></header>`
     : `<header class="ch-head"><span class="ch-code">${esc(ch.code)}</span><h1>${esc(ch.title)}<span class="en" lang="en">${esc(ch.en)}</span></h1></header>`;
   const out = `<section class="chapter${ch.key === '0' ? ' overview' : ''}" id="${cid}" data-code="${esc(ch.code)}">${head}${intro}${chToc}${lead}${rest}</section>`;
   return { html: out, toc, search, refs, stats };
+}
+
+// The English–Chinese glossary at the end of a subject. `records` are the subject's
+// search records in book order; each term links to the first place that explains it.
+export function renderGlossary(subject, rows, records) {
+  const id = `${subject.key}-glossary`;
+  let big = '';
+  const marks = [];
+  for (const r of records) { marks.push(big.length); big += r.t.toLowerCase() + '\n'; }
+  const at = (pos) => {
+    let lo = 0, hi = marks.length - 1, hit = 0;
+    while (lo <= hi) { const mid = (lo + hi) >> 1; if (marks[mid] <= pos) { hit = mid; lo = mid + 1; } else hi = mid - 1; }
+    return records[hit];
+  };
+  const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const find = (re) => { const m = re.exec(big); return m ? at(m.index) : null; };
+  const locate = (en, zh) => {
+    const e = reEsc(en.toLowerCase()), z = reEsc(zh.toLowerCase());
+    // Prefer the place where the term is introduced, “中文（english）”, then any use of the English term as a whole word.
+    return find(new RegExp(`${z}\\**（${e}(?![a-z])`)) || find(new RegExp(`（${e}[），；,;]`)) || find(new RegExp(`(?<![a-z])${e}(?![a-z])`));
+  };
+  const groups = new Map();
+  for (const row of rows) {
+    const letter = /^[A-Za-z]/.test(row.en) ? row.en[0].toUpperCase() : '#';
+    if (!groups.has(letter)) groups.set(letter, []);
+    groups.get(letter).push(row);
+  }
+  const letters = [...groups.keys()].sort((a, b) => (a === '#') - (b === '#') || a.localeCompare(b));
+  const search = [];
+  let html = `<section class="chapter glossary" id="${id}" data-code="附"><header class="ch-head"><span class="ch-code">附</span><h1>英汉术语表<span class="en" lang="en">English–Chinese Glossary</span></h1></header>` +
+    `<div class="ch-intro"><p>按英文字母顺序列出${esc(subject.name)}的术语和本书采用的中文译名，共 ${rows.length} 条。译名后面的编号是讲解这个术语的章节。</p></div>` +
+    `<nav class="gl-az" aria-label="按字母跳转">${letters.map((l) => `<a href="#${id}-${l === '#' ? 'num' : l.toLowerCase()}">${l}</a>`).join('')}</nav>`;
+  let linked = 0;
+  for (const l of letters) {
+    const gid = `${id}-${l === '#' ? 'num' : l.toLowerCase()}`;
+    html += `<section class="gl-group" id="${gid}"><h2 class="gl-letter">${l}</h2><dl class="gl">`;
+    for (const row of groups.get(l)) {
+      const hit = records.length ? locate(row.en, row.zh) : null;
+      let ref = '';
+      if (hit) {
+        linked++;
+        const code = hit.p === '科目导读' ? '导读' : hit.p.split(' ')[0];
+        ref = `<a class="gl-ref" href="#${hit.i}">${esc(code)}</a>`;
+      }
+      html += `<div><dt lang="en">${esc(row.en)}</dt><dd>${esc(row.zh)}${ref}</dd></div>`;
+      search.push({ i: gid, p: '英汉术语表', k: '术语', t: `${row.en} ${row.zh}` });
+    }
+    html += '</dl></section>';
+  }
+  html += '</section>';
+  return { html, search, linked, toc: { id, code: '附', title: '英汉术语表', en: 'Glossary', sections: [] } };
 }
