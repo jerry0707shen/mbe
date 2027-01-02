@@ -24,10 +24,10 @@ require('fs').mkdirSync(SHOTS, { recursive: true });
   // 2. open subject via TOC
   await page.click('.toc-subject[data-key="torts"] > a');
   await page.waitForSelector('#torts-overview');
-  check('subject opens from contents', (await page.locator('.toc-ch').count()) === 11, await page.locator('#crumb').innerText());
+  check('subject opens from contents', (await page.locator('.toc-ch').count()) === 12, await page.locator('#crumb').innerText());
   const shown = () => page.evaluate(() => [...document.querySelectorAll('#book > .chapter')].filter((c) => !c.hidden).map((c) => c.id).join(','));
   check('subject opens on its first page only', (await shown()) === 'torts-overview', await shown());
-  check('first page lists the chapters', (await page.locator('.sub-toc li').count()) === 11, 'rows=' + await page.locator('.sub-toc li').count());
+  check('first page lists the chapters', (await page.locator('.sub-toc li').count()) === 12, 'rows=' + await page.locator('.sub-toc li').count());
   await page.screenshot({ path: SHOTS + '/t-subject-desk.png' });
   await page.click('.sub-toc a[href="#torts-ch-b"]');
   await page.waitForTimeout(200);
