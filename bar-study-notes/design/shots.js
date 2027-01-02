@@ -38,6 +38,8 @@ const STOPS = [
   ['table', '#torts-f3 .tbl', 0.25],
   ['fig', '#torts-f4 .fig', 0.25],
   ['sub', '#torts-f4 .sub', 0.1],
+  ['leads', '#torts-f3 ul:has(> li > .lead)', 0.3],
+  ['topics', '#torts-f2 h4.topic', 0.08],
 ];
 
 (async () => {

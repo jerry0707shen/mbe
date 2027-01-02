@@ -50,7 +50,8 @@ function glosses(path) {
     for (const m of line.matchAll(/[（(]([A-Za-z][A-Za-z '’\-\/]{1,58}[A-Za-z])[）)]/g)) {
       const en = m[1];
       if (/ v\. |^(FRE|FRCP|UCC|CCP|CEC|Rule|Cal|Fed|Restatement|U\.S\.|See|see|cf|e\.g|i\.e)\b/.test(en)) continue;
-      let before = line.slice(0, m.index).replace(/(\*\*|==|`|\*)+$/, '');
+      // Marks that may stand between the Chinese and the bracket: bold, a marked number, a citation, a run-in head.
+      let before = line.slice(0, m.index).replace(/(\*\*|==|__|`|\*)+$/, '');
       let run = '';
       for (let i = before.length - 1; i >= 0 && run.length < 14; i--) {
         const ch = before[i];

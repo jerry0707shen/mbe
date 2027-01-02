@@ -6,6 +6,7 @@
 //   node tools/build.mjs torts        build one subject
 //   node tools/build.mjs --strict     fail when a chapter or section of the outline is missing
 //   node tools/build.mjs --english    also require the amount of English described in content/ENGLISH.md
+//   node tools/build.mjs --en2        check the later rule instead: English sentences in the rule boxes only
 //   node tools/build.mjs --terms      also list the glossary terms whose English never appears in the text
 //
 // The pages are static; GitHub Pages serves the generated files as they are.
@@ -14,11 +15,12 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { ROOT, CONTENT, loadSkeleton, checkFile, subjectFiles, fmt } from './lib/book.mjs';
-import { renderChapter, renderGlossary, sectionId, chapterId } from './lib/render.mjs';
+import { renderChapter, renderGlossary, sectionId, chapterId, EN_OUTSIDE_RULES } from './lib/render.mjs';
 
 const args = process.argv.slice(2);
 const strict = args.includes('--strict');
 const english = args.includes('--english');
+const en2 = args.includes('--en2');
 const only = args.filter((a) => !a.startsWith('--'));
 const skeleton = loadSkeleton();
 const drills = existsSync(join(CONTENT, 'drills.json')) ? JSON.parse(readFileSync(join(CONTENT, 'drills.json'), 'utf8')) : {};
@@ -32,7 +34,7 @@ const built = new Map();        // subject key → { chapters: [{info, rendered}
 for (const subject of skeleton.subjects) {
   const groups = new Map();
   for (const file of subjectFiles(subject.key)) {
-    const r = checkFile(file, skeleton, null, { english });
+    const r = checkFile(file, skeleton, null, { english, en2 });
     if (r.errors.length) { failed = true; problems.push(`错误：\n${fmt(r.errors)}`); }
     if (r.parsed.meta.subject !== subject.key) { failed = true; problems.push(`${file}: subject 与所在目录不一致`); continue; }
     const key = r.parsed.meta.chapter;
@@ -169,7 +171,8 @@ for (const { subject, chapters } of built.values()) {
     key: subject.key, name: subject.name, en: subject.en, short: subject.short, v: hash,
     chapters: chapters.filter((c) => c.info.key !== '0' && c.info.kind !== 'appendix').length, done: done.filter((c) => c.info.key !== '0' && c.info.kind !== 'appendix').length,
     sections: totals.sections || 0, figures: totals.diagrams || 0, tables: totals.tables || 0, examples: totals.examples || 0, chars: totals.chars || 0,
-    english: (totals.enRules || 0) + (totals.enLines || 0), terms, termsLinked,
+    // English sentences that are in the pages: those outside the rule boxes count only when they are rendered.
+    english: (totals.enRules || 0) + (EN_OUTSIDE_RULES ? totals.enLines || 0 : 0), terms, termsLinked,
     // The appendix of time limits and numbers, when the subject has one; the cover links to it.
     ...(done.some((c) => c.info.kind === 'appendix') ? { appendix: chapterId(subject.key, done.find((c) => c.info.kind === 'appendix').info.key) } : {}),
   });

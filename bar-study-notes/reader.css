@@ -202,6 +202,8 @@ mark.num { background: none; color: var(--num); font-weight: 700; font-variant-n
 .cite.long { white-space: normal; overflow-wrap: anywhere; }
 a.xref { text-decoration: none; border-bottom: 1px solid var(--accent-line); }
 a.xref:hover { border-bottom-color: var(--accent); }
+/* The run-in head that opens a list item or a paragraph. */
+.lead { font-weight: 600; text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 .book ol, .book ul { margin: .5em 0 .7em; padding-left: 1.7em; }
 .book li { margin: .28em 0; }
 .book li > ol, .book li > ul { margin: .25em 0 .3em; }
@@ -240,6 +242,8 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .topic { position: relative; font-size: 1.04rem; margin: 1.7rem 0 .5rem !important; padding-left: calc(4px + .55em); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6em; }
 .topic::before { content: ""; position: absolute; left: 0; top: .17em; width: 4px; height: 1.05em; border-radius: 2px; background: var(--accent); }
 .topic .en { font-size: .9em; font-weight: 400; color: var(--muted); }
+/* The number of a topic within its section. The heading's gap is .6em; the number stands .4em before the title. */
+.topic .tno { margin-right: -.235em; font-size: .85em; color: var(--muted); font-variant-numeric: tabular-nums; }
 /* The English statement of the rule just explained, ready to be used in an essay answer. */
 .enl { margin: .45em 0 .95em !important; padding-left: .85em; border-left: 2px solid var(--accent-line); color: var(--strong); font-size: .98em; line-height: 1.6; }
 .hit { animation: hit 2.6s ease-out; border-radius: 4px; }

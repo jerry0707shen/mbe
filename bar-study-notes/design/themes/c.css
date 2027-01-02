@@ -70,10 +70,10 @@ body { line-height: var(--lh); }
 .box.trap, .box.ca, .box.note { padding: .4rem .75rem .45rem calc(var(--inset) - 3px); border-radius: 0 6px 6px 0; background: var(--fill); }
 .box.trap { --c: var(--trap); }
 .box.ca { --c: var(--ca); }
-/* 注和例题的字小一号，右边多留一点，一行仍不超过 52 个字 */
-.box.note { --c: var(--muted); font-size: .935rem; padding-right: max(.75rem, calc(100% - 52em - var(--inset))); }
+/* 注和例题的字小一号（.935rem），右边多留一点：一行的字数和正文一样（默认 52 个），不因为字小而变多 */
+.box.note { --c: var(--muted); font-size: .935rem; padding-right: max(.75rem, calc(100% - var(--content-w) * .935 - var(--inset))); }
 /* 例题：缩进一格，一条细竖线；“例 N”和“分析”两个标签等宽，后面的字对齐 */
-.box.ex { --c: var(--muted); max-width: calc(52em + var(--inset)); margin-left: var(--inset); padding: 0 0 0 calc(var(--inset) - 2px); border-left: 2px solid var(--ex-line); font-size: .935rem; }
+.box.ex { --c: var(--muted); max-width: calc(var(--content-w) * .935 + var(--inset)); margin-left: var(--inset); padding: 0 0 0 calc(var(--inset) - 2px); border-left: 2px solid var(--ex-line); font-size: .935rem; }
 .box.ex .box-tag, .ana-tag { display: inline-block; min-width: 2.75em; margin-right: .25em; }
 .ana-tag { padding: 0; border-radius: 0; background: none; color: var(--muted); font: 800 .8rem/1 var(--sans); letter-spacing: .05em; vertical-align: baseline; }
 
@@ -98,11 +98,13 @@ body { line-height: var(--lh); }
 .book .topic + :is(p, ul, ol) { margin-top: .3rem; }
 .book .topic + :is(.fig, .tbl, .box) { margin-top: .35rem; }
 :root[data-examples="figs"] :is(.fig, .tbl) { margin: .8rem 0 1.1rem; }
+:root[data-examples="figs"] .appendix > .topic + :is(.fig, .tbl) { margin-top: .35rem; }   /* 附录的小标题在“只看图表”时也显示，表仍紧跟着它 */
 .ch-nav { gap: .6rem; margin-top: 1.6rem; }
 .ch-nav a { padding: .4rem .8rem; border-radius: 6px; }
 .home-grid a, .home-resume { border-radius: 6px; }
 .home-guide .enl { margin: .3rem 0 .55rem !important; }
 .home-guide .box.ex { padding-block: 0; }
+.home-guide .box.ex .box-tag { min-width: 0; margin-right: .55em; }   /* 封面体例里的“例”没有编号，不用留等宽 */
 
 /* ---------- 小屏幕 ---------- */
 @media (max-width: 560px) {

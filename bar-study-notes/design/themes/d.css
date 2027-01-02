@@ -167,6 +167,8 @@ body { line-height: var(--lh); }
 .ch-nav a { padding: .5rem .8rem; border-radius: 6px; }
 /* Cover, list of chapters, glossary: the same lines as the text (a rule above a heading, hairline frames). */
 .home-guide h2 { padding: .45rem 0 0; margin-bottom: .6rem; border-bottom: 0; border-top: 2px solid var(--strong); }
+.home-guide .enl { margin: .6rem 0 0 !important; }   /* the sample of an English sentence: as in one column, whatever the width */
+.home-guide .box.ex { padding-block: 0; }
 .home-grid a, .home-resume { border-radius: 6px; }
 .home-resume { border-width: 1px; }
 .home-grid .n, .gl-az a { border-radius: 4px; }
@@ -186,16 +188,18 @@ body { line-height: var(--lh); }
   :is(.chapter, .sec, .sub, .zh-fig) > * { grid-column: 1 / -1; min-width: 0; }
   :is(.chapter, .sec, .sub, .zh-fig) > :is(p, ul, ol, .zh-run, .ch-intro, .box) { grid-column: 1; }
   :is(.chapter, .sec, .sub) > .box:has(p.en) { grid-column: 1 / -1; }
-  :is(.chapter, .sec, .sub, .zh-fig) > .enl { grid-column: 2; }
+  :is(.chapter, .sec, .sub, .zh-fig) > .enl { grid-column: 2; margin: 0 !important; padding-left: 0; border-left: 0; }
   /* English that is longer than its Chinese runs on beside the next block, unless that block has English of its own. */
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)) { grid-row: span 2; }
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)):not(:has(+ * + * + .enl)) { grid-row: span 3; }
-  .enl { margin: 0 !important; padding-left: 0; border-left: 0; }
-  :not(p, ul, ol, .zh-run) + .enl { margin-top: .45rem !important; }   /* no Chinese beside it */
+  /* Not beside a block that the reading mode hides: an example in "隐藏例题", any text in "只看要点". */
+  :root[data-examples="off"] :is(.chapter, .sec, .sub) > .enl:has(+ * + .box.ex) { grid-row: span 2; }
+  :root[data-examples="off"] :is(.chapter, .sec, .sub) > .enl:has(+ .box.ex), :root[data-examples="core"] :is(.chapter, .sec, .sub) > .enl { grid-row: auto; }
+  :is(.chapter, .sec, .sub) > :not(p, ul, ol, .zh-run) + .enl { margin-top: .45rem !important; }   /* no Chinese beside it */
   /* Passage, figure, English (div.zh-fig): the English goes up beside the passage, the figure stays below. */
-  .zh-fig > .enl { grid-row: 1; margin-top: 0 !important; }
-  :root[data-examples="core"] .enl { margin-top: .45rem !important; }   /* "只看要点": the Chinese beside it is hidden */
-  .enl::before, .box-body > p.en::before, .en-run > p.en::before { content: none; }
+  .zh-fig > .enl { grid-row: 1; }
+  :root[data-examples="core"] :is(.chapter, .sec, .sub, .zh-fig) > .enl { margin-top: .45rem !important; }   /* "只看要点": the Chinese beside it is hidden */
+  :is(.chapter, .sec, .sub, .zh-fig) > .enl::before, .box-body > p.en::before, .en-run > p.en::before { content: none; }
 
   /* Headings: Chinese over the left column, its English at the head of the right column. */
   .ch-head h1 > .en, .topic > .en { grid-column: 2; margin: 0; }

@@ -37,7 +37,7 @@ const CONFIRM = {
 
 const head = (u) => {
   const file = `content/${S}/${u.name}.md`
-  const check = `node tools/check.mjs ${file}` + (u.codes.length ? ` --codes "${u.codes.join(',')}"` : '') + ' --english'
+  const check = `node tools/check.mjs ${file}` + (u.codes.length ? ` --codes "${u.codes.join(',')}"` : '') + ' --en2'
   const figs = `node tools/figshots.mjs ${S} ${u.name} --out ${FIGS}/${S}/${u.name}`
   return { file, check, figs }
 }
@@ -50,7 +50,9 @@ const results = await pipeline(
     const r = await agent(`你是一本中文的加州律师考试教材「${NAME}」的统稿编辑。文件 ${h.file} 已经定稿：中文经过多轮审校，英文已经补全并审过。全书统稿时发现它还需要下面这些小的修改，请逐条处理。
 
 工作目录：${ROOT}
-先读 content/AUTHORING.md 和 content/ENGLISH.md（编写规范），再通读 ${h.file}。术语表是 content/glossary/${S}.tsv。
+先读 content/AUTHORING.md 和 content/ENGLISH2.md（编写规范），再通读 ${h.file}。术语表是 content/glossary/${S}.tsv。
+
+这本书按读者的要求改过两件事，修改和提意见时都要守住。第一，英文句只写在规则框里（每个规则框一句，以 > 开头）；正文、例题、易错点、加州框、注里都没有单独成段的英文，术语的英文写在中文后面的括号里；不要在规则框以外添加以 > 开头的行，也不要把“正文里没有英文句”当作缺点。第二，全书刚做过一轮精简，删掉了重复和次要的内容；不要把内容加回来，不要扩写：更正用替换，确实缺了规则才补，一两句写完。另外，列表项或段落开头的小标题写成 __车主__。任何人经车主许可……（双下划线只包住小标题，句号或冒号在外面），同一个列表要么每项都有，要么都没有；改到这类句子时保持这种写法。
 
 修改清单分四类：
 - other：别的章节的编辑在修改自己那一章时指出，本文件有一处应当相应修改（两章的说法矛盾、交叉引用指错了地方、同一规则的数字不一致等）。
@@ -60,7 +62,7 @@ const results = await pipeline(
 
 处理规则：
 - 每一条先核实。涉及法律对错的，判断哪一种说法正确，必要时核对原始资料，不要照单全收。${NET} 涉及术语的，看上下文是不是同一个法律概念：是，就改成统一的译名；是作普通词语使用，或者有意换一种说法解释这个术语，就不改。
-- 成立的就改，并且改全：同一处涉及的规则框中英文、正文、英文规则句、例题、易错点、图表、表格一起改，前后一致。术语第一次出现处仍写成“**译名**（English）”。
+- 成立的就改，并且改全：同一处涉及的规则框中英文、正文、例题、易错点、图表、表格一起改，前后一致。术语第一次出现处仍写成“**译名**（English）”。
 - 改动要小。只改与清单有关的句子，不重写段落，不调整结构，不删减任何法律内容，不改动与清单无关的地方。
 - 不成立的不改，在报告里写明理由。拿不准的法律问题写进 open_questions，不要猜。
 - 改完运行：${h.check}

@@ -1,0 +1,194 @@
+/* 方案 B「栏标式」定稿 · 候选一「数字领头」
+   版心左边一条窄栏，栏里只有两类东西，都右对齐：四级结构编号和提示框的标签。标题和正文沿同一条竖线左对齐、两端对齐。
+   层级表（每种手段只表示一个意思）：
+   章        左栏章号 2.6rem/800 主色，标题 1.8rem；下面一条 2px 墨线（全书唯一的粗线）
+   节        左栏节号 1.6rem/800 主色，标题 1.4667rem；上面一条 1px 墨线
+   小节      左栏小节号 1.2rem/800 主色，标题 1.2rem；不画线，靠上方的空
+   知识点    左栏序号 1.2667rem/800 主色，标题 1.0667rem/700；不画线
+   行首小标题  墨色实线下划线加倾斜（下划线只表示这一种）
+   规则句 字重 600 加 2px 主色竖线；术语 加粗；要记的数字 主色加粗；案名 斜体；条文号 衬线体；交叉引用 灰色点线
+   提示框标签  左栏 .75rem 灰字，规则、易错点、加州各带一色；图题在正文栏里，.8667rem，图号灰色 */
+
+/* ---------- 变量（三种配色） ---------- */
+:root {
+  --font-size: 15px;                       /* 1rem = 15px：.9334rem 是 14px，.8667rem 是 13px，.8rem 是 12px，.75rem 是 11.25px */
+  --lab: 4.4rem;                           /* 左栏的宽度：放得下 1.2rem 的“O.14(a)” */
+  --gap: .9rem;                            /* 左栏与正文栏之间的空，提示框的竖线画在它的正中 */
+  --gut: calc(var(--lab) + var(--gap));    /* 正文栏左缘到版心左缘的距离 */
+  --content-w: calc(52rem + var(--gut));   /* 正文栏 52rem：15px 的字，一行 52 个 */
+  --lh: 1.5333;                            /* 正文行高：15px 的字，23px 的行 */
+
+  --accent: #b23a2a; --accent-soft: #fbf0ed; --accent-line: #e6c3bc;
+  --num: #b23a2a;
+  --trap: #8f6200; --ca: #6a4ca3;
+  --fig-accent: #1c4f93; --fig-accent-soft: #eef3fa;   /* 图里的提问节点等保持原来的蓝色 */
+}
+[data-theme="sepia"] {
+  --accent: #a4361f; --accent-soft: #f1e2cf; --accent-line: #dcbfa6;
+  --num: #a4361f;
+  --trap: #84580a; --ca: #6a4592;
+  --fig-accent: #7a4a1c; --fig-accent-soft: #efe5cf;
+}
+[data-theme="dark"] {
+  --accent: #f0836f; --accent-soft: #2a1511; --accent-line: #5e2c22;
+  --num: #f0836f;
+  --trap: #e3a646; --ca: #c3a0ee;
+  --fig-accent: #8ab6f0; --fig-accent-soft: #11202f;
+}
+/* 读者在“阅读设置”里选的版心宽度：正文栏 44rem、64rem，或者占满 */
+:root[data-width="narrow"] { --content-w: calc(44rem + var(--gut)); }
+:root[data-width="wide"] { --content-w: calc(64rem + var(--gut)); }
+
+/* ---------- 页面框架 ---------- */
+body { line-height: var(--lh); }
+.chapter { padding: 1.1rem 0 0 var(--gut); }
+
+/* ---------- 标题：四级编号都在左栏，右对齐，字号和字重逐级减小 ---------- */
+.book h1, .book h2, .book h3, .book h4 { line-height: 1.3; }
+.ch-code, .sec-h .code, .sub-h .code, .topic .tno { flex: none; display: flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); font-family: var(--sans); font-weight: 800; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--accent); }
+
+/* 章：章号最大，下面一条横贯左栏和正文的粗线 */
+.ch-head { align-items: baseline; gap: 0; margin-left: calc(-1 * var(--gut)); padding-bottom: .4rem; border-bottom: 2px solid var(--strong); }
+.ch-code { min-width: 0; height: auto; margin-left: 0; padding: 0; border-radius: 0; background: none; font-size: 2.6rem; }
+.ch-head h1 { font-size: 1.8rem; padding-top: 0; }
+.ch-head h1 .en { display: inline; margin: 0 0 0 .75em; font-size: .52em; }
+.ch-intro { margin: .6rem 0 .3rem; font-size: 1rem; }
+.ch-toc { margin: .45rem 0 .9rem; padding: 0; border: 0; border-radius: 0; background: none; font-size: .8667rem; line-height: 1.5; }
+.book .ch-toc ol { margin: 0; padding: 0; column-gap: 2rem; }
+.book .ch-toc li { margin: 0; }
+.ch-toc a { padding: .08em 0; }
+.ch-toc .en { font-size: .92em; }
+
+/* 节：一条横贯左栏和正文的细线，节号比标题大一号 */
+.sec { position: relative; margin-top: 1.4rem; padding-top: .6rem; }
+.sec::before { content: ""; position: absolute; top: 0; right: 0; left: calc(-1 * var(--gut)); border-top: 1px solid var(--strong); }
+.sec-h { gap: 0; font-size: 1.4667rem; padding-bottom: 0; margin-bottom: .4rem; border-bottom: 0; }
+.sec-h .code { font-size: 1.6rem; }
+.sec-h .en, .sub-h .en { margin-left: .75em; }
+.sec-h .en { font-size: .6em; }
+.freq { align-self: baseline; padding: 0 0 0 1em; border: 0; border-radius: 0; font-size: .7334rem; letter-spacing: .08em; }
+
+/* 小节：不画线，小节号与标题同大 */
+.sub { margin-top: 1.3rem; }
+.sub-h { gap: 0; font-size: 1.2rem; margin-bottom: .3rem; }
+.sub-h .code { font-size: 1.2rem; }
+.sub-h .en { font-size: .72em; }
+
+/* 知识点：左栏里一个加粗的序号，比标题大；没有序号的（附录）退回一个小方块 */
+.topic { font-size: 1.0667rem; margin: .85rem 0 0 !important; padding-left: 0; gap: 0; }
+:root[data-examples="core"] .topic { font-size: 1.0667rem; }
+.book .topic + p { margin-top: .3rem; }
+.topic::before { content: none; }
+.topic .tno { font-size: 1.2667rem; }
+.topic:not(:has(.tno))::before { content: ""; left: calc(-1 * var(--gap) - .5em); top: .4em; width: .5em; height: .5em; border-radius: 0; background: var(--accent); }
+.topic .en { margin-left: .65em; font-size: .82em; }
+
+/* ---------- 正文 ---------- */
+.book p { margin: .35rem 0; }
+.book ol, .book ul { margin: .35rem 0 .4rem; padding-left: 1.55em; }
+.book li { margin: .06em 0; }
+.book li > ol, .book li > ul { margin: .1em 0 .15em; }
+/* 正文、列表和提示框两端对齐；标题、图、表不参与 */
+.book :is(.chapter, .sec, .sub, .ch-intro, .box-body) > :is(p, ul, ol), .box { text-align: justify; }
+.fig, .tbl { text-align: start; }
+.cite { color: inherit; }
+/* 交叉引用：灰色点线，和行首小标题的实线分开 */
+a.xref { color: inherit; border-bottom: 1px dotted var(--faint); }
+a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
+/* 行首小标题：下划线加倾斜；里面套着术语时仍然加粗 */
+.lead { font-style: italic; color: var(--strong); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+/* 还没有删掉的正文英文段：衬线体，略小，不带标签 */
+.book p.en { font-size: .9334rem; line-height: 1.4286; color: var(--text); }
+.book :is(p, ul, ol):has(+ .enl) { margin-bottom: 0; }
+.enl { margin: .3rem 0 .55rem !important; padding-left: 0; border-left: 0; }
+
+/* ---------- 附属内容：规则、例题、易错点、加州、注 ---------- */
+/* 同一套结构：标签在左栏，标题接排在正文第一行的行首，栏与正文之间一条竖线标出这一块的起止。 */
+.box, .box.ex { position: relative; margin: .4rem 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.box::before { content: ""; position: absolute; top: .3em; bottom: .3em; left: calc(var(--gap) / -2); border-left: 1px solid var(--line-strong); }
+.box-head { display: inline; margin: 0; }
+/* 标签比任何一级编号都轻：11.25px，灰色，常规字重 */
+.box-tag { display: inline-flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); font: 400 .75rem/1 var(--sans); letter-spacing: 0; white-space: nowrap; color: var(--muted); }
+.box-title { margin-right: .8em; font-size: inherit; }
+.box-body { display: inline; }
+.box-body > p:first-child { display: inline; }
+.box-body > p { margin: .3rem 0 0; }
+.box-body > :is(ul, ol, figure):first-child { margin-top: .3rem; }
+/* 规则：中文加粗，竖线换成主色的粗线；英文原句接在下面，衬线体，小一号，不加粗 */
+.box.rule { margin: .4rem 0 .6rem; }
+.box.rule::before { border-left: 2px solid var(--accent); margin-left: -.5px; }
+.box.rule .box-tag { color: var(--accent); font-weight: 700; }
+.box .en { font-size: .9334rem; line-height: 1.4286; margin-top: .25rem; }
+.box.rule .en { color: var(--text); }
+/* 易错点、加州：只有标签带语义色 */
+.box.trap .box-tag { color: var(--trap); font-weight: 700; }
+.box.ca .box-tag { color: var(--ca); font-weight: 700; }
+/* 例题、注：字小一号，与正文同宽 */
+.box.ex, .box.note { font-size: .9334rem; line-height: 1.5; }
+.ana-tag { display: inline; margin-right: .6em; padding: 0; border-radius: 0; background: none; color: var(--strong); font-size: 1em; line-height: inherit; vertical-align: baseline; }
+
+/* ---------- 表 ---------- */
+/* 图和表共用：上下的间距；图题在框的上方，从正文栏的左缘起头，图号、表号在行内 */
+.fig, .tbl { margin: .6rem 0 .7rem; }
+.fig figcaption, .tbl figcaption { font-size: .8667rem; font-weight: 400; line-height: 1.4; margin-bottom: .3rem; }
+.fig-no { margin-right: .8em; font-weight: 700; color: var(--muted); }
+/* 表：只用横线，表头下面一条粗线，不铺底色，第一列与正文左缘对齐 */
+.tbl-scroll { border: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); border-radius: 0; }
+.tbl table { font-size: .9rem; line-height: 1.4074; font-variant-numeric: tabular-nums; }
+.tbl th, .tbl td { padding: .26em .8em .3em; }
+.tbl th + th, .tbl th + td, .tbl td + td { border-left: 0; }
+.tbl tr > :first-child { padding-left: 0; }
+.tbl thead th { background: none; border-bottom: 1.5px solid var(--muted); }
+.tbl tbody th { background: none; }
+
+/* ---------- 图 ---------- */
+/* 图的内部不动，只收紧图框的内边距；图里的主色仍用原来的蓝色，不跟着页面的主色变 */
+.dg { --accent: var(--fig-accent); --accent-soft: var(--fig-accent-soft); padding: .6rem .7rem; border-color: var(--line-strong); border-radius: 6px; }
+.fig-note { font-size: .8667rem; margin: .3rem 0 0 !important; }
+
+/* ---------- 其他 ---------- */
+.ch-nav { margin-top: 2rem; }
+.ch-nav a { border-radius: 6px; padding: .5rem .8rem; }
+/* 封面：文字也从正文栏的那条竖线起头，“体例”里的样例照正文里的样子排 */
+.home { padding-left: var(--gut); }
+.home-resume, .home-grid a { border-radius: 6px; }
+.home-grid .n { width: auto; height: auto; min-width: 1.2rem; place-items: start; border-radius: 0; background: none; color: var(--accent); font-size: 1.6rem; line-height: 1.1; }
+.book :is(.home-grid, .sub-toc) li { margin: 0; }
+.home-guide .box.ex { padding-block: 0; }
+.home-guide .enl { margin: .6rem 0 !important; }
+/* 科目首页的各章列表、术语表的字母：章号和字母也在左栏 */
+.sub-toc { margin-left: calc(-1 * var(--gut)) !important; }
+.sub-toc a { grid-template-columns: var(--lab) minmax(0, 1fr) auto; column-gap: var(--gap); padding-inline: 0; }
+.sub-toc .code { text-align: right; }
+.gl-group { position: relative; margin-top: 1rem; padding-top: .3rem; border-top: 1px solid var(--line-strong); }
+.book .gl-letter { position: absolute; top: .45rem; left: calc(-1 * var(--gut)); width: var(--lab); margin: 0 !important; padding: 0; border: 0; text-align: right; font-size: 1.2rem; color: var(--accent); }
+
+/* ---------- 手机：左栏收起，编号和标签嵌到行首 ---------- */
+@media screen and (max-width: 560px) {
+  :root { --lab: 0rem; --gap: 0rem; }
+  .main { padding-left: 16px; padding-right: 12px; }
+  /* 章和节的横线在电脑上横贯左栏和正文，在手机上横贯整个屏幕 */
+  .ch-head { margin-right: -12px; margin-left: -16px; padding-right: 12px; padding-left: 16px; }
+  .sec::before { right: -12px; left: -16px; }
+  .ch-code, .sec-h .code, .sub-h .code, .topic .tno { width: auto; margin: 0 .45em 0 0; }
+  .ch-code { font-size: 2.1rem; }
+  .ch-head h1 { font-size: 1.6rem; }
+  .ch-head h1 .en { display: block; margin: .1em 0 0; }
+  .sec-h { font-size: 1.3334rem; }
+  .sec-h .code { font-size: 1.4667rem; }
+  .sub-h { font-size: 1.1667rem; }
+  .sub-h .code { font-size: 1.1667rem; }
+  .topic, :root[data-examples="core"] .topic { font-size: 1.0334rem; }
+  .topic .tno { font-size: 1.2rem; }
+  .sec-h .en, .sub-h .en, .topic .en { margin-left: 0; }
+  .topic:not(:has(.tno))::before { left: -11px; width: 5px; height: 5px; top: .5em; }
+  .box-tag, .fig-no { display: inline; width: auto; margin: 0 .55em 0 0; }
+  .box::before { left: -9px; }
+  .tbl table { font-size: .85rem; }
+  .tbl th, .tbl td { padding: .26em .45em .3em; }
+  .dg { padding: .6rem .5rem; }
+  .sub-toc a { grid-template-columns: 2.4rem minmax(0, 1fr) auto; column-gap: .6rem; }
+  .sub-toc .code { text-align: left; }
+  .gl-group { padding-top: 0; border-top: 0; }
+  .book .gl-letter { position: static; width: auto; padding-bottom: .2rem; border-bottom: 1px solid var(--line-strong); text-align: left; }
+}

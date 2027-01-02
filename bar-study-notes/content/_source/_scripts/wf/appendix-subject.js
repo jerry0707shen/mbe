@@ -17,7 +17,7 @@ const FILE = `content/${S}/T-1.md`
 const TMP = `/tmp/claude-0/s/947319725202/scratchpad/appendix/${S}`
 const FIGS = `/tmp/claude-0/s/947319725202/scratchpad/figs/${S}/T-1`
 const fileList = cfg.files.map((f) => `content/${S}/${f.name}.md（${f.codes.length ? f.codes[0] + (f.codes.length > 1 ? ' 至 ' + f.codes[f.codes.length - 1] : '') : '章首'}，${f.title}）`).join('\n')
-const CHECKS = `node tools/check.mjs ${FILE} --english
+const CHECKS = `node tools/check.mjs ${FILE} --en2
 node tools/numbers.mjs ${S} --check
 node tools/figshots.mjs ${S} T-1 --out ${FIGS}`
 
@@ -25,7 +25,7 @@ const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s�
 
 const common = `工作目录：${ROOT}（下面的路径都相对于它）
 这是一本写给中文读者的加州律师考试（California Bar Exam）教材，读者把它当唯一的教材。每科最后有一章附录“期限与数字对照表”，把散在各章的期限和需要记住的数字收到一处，考前集中记忆、做题时查对。现在做的是「${NAME}」一科的附录 ${FILE}。
-附录的写法：content/APPENDIX.md。文风、文件格式、图的写法和长度限制：content/AUTHORING.md。英文的要求：content/ENGLISH.md。
+附录的写法：content/APPENDIX.md。文风、文件格式、图的写法和长度限制：content/AUTHORING.md。英文的要求：content/ENGLISH2.md。
 本科目各章的源文件：
 ${fileList}
 章节编号总表：content/outline/${S}.txt`
@@ -179,7 +179,7 @@ const readerPrompt = `${common}
 做法：
 1. 读 content/APPENDIX.md 和 content/AUTHORING.md（文风、格式、图表的要求），再读 ${FILE} 全文。
 2. 运行 node tools/figshots.mjs ${S} T-1 --out ${FIGS} ，读 ${FIGS}/index.json ，再用 Read 工具逐张看截图：每张表、每张图都有电脑（desk）和手机（phone）两张，一张都不要漏。
-3. 运行 node tools/check.mjs ${FILE} --english ，看有没有错误和提示。
+3. 运行 node tools/check.mjs ${FILE} --en2 ，看有没有错误和提示。
 
 检查：
 - 分组和顺序：小标题是否按事情发生的先后（或者清楚的主题）排列，名称是否一眼看得懂；一张表是否太长（超过 14 行）或者太碎；同一个期限是否在两张表里重复出现而说法不同。

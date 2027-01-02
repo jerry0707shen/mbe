@@ -40,8 +40,8 @@ for (const f of files) {
       // The sentence around the mark: up to the nearest full stops, at most 150 characters.
       const s = line.lastIndexOf('。', m.index) + 1;
       let e = line.indexOf('。', m.index); if (e < 0) e = line.length;
-      let text = line.slice(s, e + 1).replace(/\*\*|==/g, '').trim();
-      if (text.length > 150) { const at = m.index - s; text = '…' + line.slice(Math.max(s, m.index - 60), Math.min(line.length, m.index + 90)).replace(/\*\*|==/g, '') + '…'; void at; }
+      let text = line.slice(s, e + 1).replace(/\*\*|==|__/g, '').trim();
+      if (text.length > 150) { const at = m.index - s; text = '…' + line.slice(Math.max(s, m.index - 60), Math.min(line.length, m.index + 90)).replace(/\*\*|==|__/g, '') + '…'; void at; }
       items.push({ file: f.replace(/\.md$/, ''), line: k + 1, code, title, where: inDiagram ? 'diagram' : box || 'text', mark: m[1].trim(), kind: kindOf(m[1]), ca: box === 'ca' || /加州|Cal\.|CCP|CEC/.test(line), text });
     }
   });

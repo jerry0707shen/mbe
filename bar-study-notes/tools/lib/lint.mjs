@@ -1,7 +1,7 @@
 // Structure and style checks for a parsed chapter file.
 // Errors block the build; warnings are printed for the author to weigh.
 
-import { plain, BOX_KINDS } from './parse.mjs';
+import { plain, splitLead, LEAD_PAIR, BOX_KINDS } from './parse.mjs';
 import { validateDiagram, width } from './diagram.mjs';
 
 // Words that make the notes read like exam-cram marketing copy.
@@ -31,11 +31,33 @@ export function lintFile(parsed, opts = {}) {
   const stats = { chars: 0, bold: 0, sections: 0, subs: 0, topics: 0, diagrams: 0, tables: 0, examples: 0, traps: 0, ca: 0, notes: 0, kinds: {},
     enRules: 0, enLines: 0, latin: 0, cjk: 0 };
   // `--english` turns on the checks for the amount of English (see content/ENGLISH.md).
-  const strict = !!opts.english;
+  // `--en2` is the later rule and wins when both are given: an English sentence belongs in a rule box and
+  // nowhere else. Headings, rule boxes, tables, figures and the appendix keep the requirements of `--english`
+  // (`named`); the amount of English in the text is no longer checked.
+  const en2 = !!opts.en2;
+  const strict = !!opts.english && !en2;
+  const named = strict || en2;
   const must = (line, msg) => { if (strict) err(line, msg); };
+  const need = (line, msg) => { if (named) err(line, msg); };
+
+  // --- run-in heads: `__…__` may only open a paragraph or a list item ---
+  // The messages quote the source as written, so that the marks can be seen.
+  function lead(src, line, where) {
+    let rest = src;
+    if (src.startsWith('__') && (where === 'p' || where === 'li')) {
+      const pair = LEAD_PAIR.exec(src);
+      if (!pair) { err(line, `开头的小标题少了配对的“__”（写法如“__车主__。”）：“${clip(src)}”`); return; }
+      rest = src.slice(pair[0].length);
+      if (!splitLead(src)) err(line, `开头的小标题后面要紧跟句号“。”或冒号“：”，中间可以有一个括号注释（如“__车主__。”“__善意买受人__（bona fide purchaser）：”）：“${clip(src)}”`);
+      const fault = leadFault(pair[1]);
+      if (fault) err(line, `${fault}：“${clip(pair[1])}”`);
+    }
+    if (hasLeadMark(rest)) err(line, `${LEAD_ONLY}：“${clip(src)}”`);
+  }
 
   // --- text-level checks ---
   function text(src, line, where) {
+    lead(src, line, where);
     const body = src.replace(/`[^`\n]+`/g, '').replace(/\[\[[^\]\n]+\]\]/g, '');
     const p = plain(src);
     stats.latin += (p.match(/[A-Za-z]/g) || []).length;
@@ -64,6 +86,8 @@ export function lintFile(parsed, opts = {}) {
   function list(node, depth) {
     if (depth > 3) err(node.line, '列表最多嵌套三层');
     if (node.items.length > 12) warn(node.line, `这个列表有 ${node.items.length} 条，考虑分组或改成表格`);
+    const heads = node.items.filter((it) => it.src.startsWith('__')).length;
+    if (heads && heads < node.items.length) warn(node.line, '同一个列表里，有的项有开头的小标题、有的没有：要么每项都写，要么都不写');
     for (const it of node.items) {
       text(it.src, it.line, 'li');
       it.children.forEach((c) => list(c, depth + 1));
@@ -100,20 +124,22 @@ export function lintFile(parsed, opts = {}) {
     if (kind === 'trap') stats.traps++;
     if (kind === 'ca') stats.ca++;
     if (kind === 'note') stats.notes++;
-    for (const x of b.blocks) block(x, true);
+    for (const x of b.blocks) block(x, true, kind);
   }
 
-  function block(b, inBox = false) {
+  function block(b, inBox = false, boxKind = '') {
     switch (b.t) {
       case 'p': text(b.src, b.line, 'p'); break;
       case 'quote': {
         text(b.src, b.line, 'en');
+        // Under `--en2` only the sentence in a rule box stays, so only its wording is checked.
+        if (en2 && boxKind !== 'rule') { err(b.line, '英文句只写在规则框里：删除这一行；术语的英文写在中文后面的括号里'); break; }
         const bare = plain(b.src);
         const letters = (bare.match(/[A-Za-z]/g) || []).length;
         if (letters < bare.length * 0.6) err(b.line, '“> ” 开头的行是英文的规则表述，应当全部用英文');
-        else if (CJK.test(bare) || /[，。；：、（）“”‘’《》]/.test(bare.replace(/[“”‘’]/g, ''))) must(b.line, `英文规则句里不夹中文和中文标点：“${clip(bare)}”`);
+        else if (CJK.test(bare) || /[，。；：、（）“”‘’《》]/.test(bare.replace(/[“”‘’]/g, ''))) need(b.line, `英文规则句里不夹中文和中文标点：“${clip(bare)}”`);
         if (bare.length > 520) warn(b.line, '英文规则表述过长，保留最核心的一两句');
-        if (bare.length < 24) must(b.line, `英文规则句要是一个完整的句子：“${bare}”`);
+        if (bare.length < 24) need(b.line, `英文规则句要是一个完整的句子：“${bare}”`);
         break;
       }
       case 'list': list(b, 1); break;
@@ -125,7 +151,7 @@ export function lintFile(parsed, opts = {}) {
         if (b.head.length < 2) err(b.line, '表格至少 2 列');
         b.head.forEach((c) => text(c, b.line, 'cell'));
         b.rows.forEach((r) => r.forEach((c) => text(c, b.line, 'cell')));
-        if (strict && !inBox && !/[A-Za-z]{4,}/.test([...b.head, ...b.rows.flat()].join(' ').replace(/`[^`]*`/g, ' '))) {
+        if (named && !inBox && !/[A-Za-z]{4,}/.test([...b.head, ...b.rows.flat()].join(' ').replace(/`[^`]*`/g, ' '))) {
           warn(b.line, `这张表里没有英文：给表头或行名里的法律概念补上英文术语（“${clip(b.caption || '')}”）`);
         }
         break;
@@ -135,7 +161,7 @@ export function lintFile(parsed, opts = {}) {
         validateDiagram(b.spec, (msg) => err(b.line, msg));
         const words = [];
         const scan = (v) => {
-          if (typeof v === 'string') { words.push(v); for (const w of BANNED) { const hit = hitWord(v, w); if (hit) err(b.line, `图表里改掉“${hit}”`); } if (EMOJI.test(v) || CIRCLED.test(v)) err(b.line, `图表里不用表情、带圈数字等装饰符号：“${v}”`); }
+          if (typeof v === 'string') { words.push(v); for (const w of BANNED) { const hit = hitWord(v, w); if (hit) err(b.line, `图表里改掉“${hit}”`); } if (EMOJI.test(v) || CIRCLED.test(v)) err(b.line, `图表里不用表情、带圈数字等装饰符号：“${v}”`); if (hasLeadMark(v)) err(b.line, `${LEAD_ONLY}：“${v}”`); }
           else if (Array.isArray(v)) v.forEach(scan);
           else if (v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { if (!DIAGRAM_KEYS.has(k)) scan(x); });
         };
@@ -143,7 +169,7 @@ export function lintFile(parsed, opts = {}) {
         const label = words.join(' ').replace(/`[^`]*`/g, ' ');
         stats.latin += (label.match(/[A-Za-z]/g) || []).length;
         stats.cjk += (label.match(CJK_G) || []).length;
-        if (strict && !/[A-Za-z]{4,}/.test(label)) warn(b.line, `这张图里没有英文：给表示法律概念的节点补上英文术语（“${clip(String(b.spec?.title || ''))}”）`);
+        if (named && !/[A-Za-z]{4,}/.test(label)) warn(b.line, `这张图里没有英文：给表示法律概念的节点补上英文术语（“${clip(String(b.spec?.title || ''))}”）`);
         break;
       }
       case 'box': box(b); break;
@@ -174,6 +200,7 @@ export function lintFile(parsed, opts = {}) {
       if (/[一二三四五六七八九十两\d]大(?![陆学法])/.test(b.title)) warn(b.line, `标题里不用“N 大”式的口号：“${b.title}”`);
       if (width(b.title) > (b.level === 4 ? 26 : 34)) warn(b.line, `标题偏长：“${b.title}”`);
       if (b.en && (CJK.test(b.en) || !/[A-Za-z]{2}/.test(b.en))) err(b.line, `标题竖线后面写英文名：“${b.en}”`);
+      if (hasLeadMark(b.en)) err(b.line, `${LEAD_ONLY}：“${b.en}”`);
       if (b.level === 4 && b.en.length > 64) warn(b.line, `小标题的英文名偏长：“${b.en}”`);
       if (b.level <= 3) topic = null;
       if (b.level === 1) {
@@ -198,7 +225,7 @@ export function lintFile(parsed, opts = {}) {
         else if (!new RegExp('^' + escapeRe(section.code || '') + '\\([a-z]\\)$').test(b.code || '')) err(b.line, `小节编号应形如 “${section.code}(a)”，现在是 “${b.code}”`);
         sub = b;
         if (b.attrs.freq && !['H', 'M', 'L'].includes(b.attrs.freq)) err(b.line, 'freq 只能是 H / M / L');
-        if (strict) {
+        if (named) {
           const next = blocks[idx + 1];
           if (!(next?.t === 'box' && next.kind === 'rule')) err(b.line, `${b.code || ''} 小节标题后面第一项要有 :::rule 规则框（中文规则加一行英文）`);
           else if (!next.blocks.some((x) => x.t === 'quote')) err(next.line, `${b.code || ''} 的规则框里要有一行 “> 英文规则表述”`);
@@ -208,7 +235,7 @@ export function lintFile(parsed, opts = {}) {
         stats.topics++;
         topic = { h: b, en: 0 };
         topicList.push(topic);
-        if (!b.en) must(b.line, `小标题要带英文名，写成 “#### ${b.title} | English Name”`);
+        if (!b.en) need(b.line, `小标题要带英文名，写成 “#### ${b.title} | English Name”`);
       }
       return;
     }
@@ -246,7 +273,7 @@ export function lintFile(parsed, opts = {}) {
   stats.enShare = stats.latin + stats.cjk ? +(stats.latin / (stats.latin + stats.cjk)).toFixed(3) : 0;
   if (isAppendix) {
     if (!blocks.some((b) => b.t === 'table')) err(1, '附录至少要有一张对照表');
-    if (strict && stats.enShare < 0.22) err(1, `附录里英文偏少（英文字母占 ${(stats.enShare * 100).toFixed(0)}%，至少 22%）：每个事项写出英文名称和条文号`);
+    if (named && stats.enShare < 0.22) err(1, `附录里英文偏少（英文字母占 ${(stats.enShare * 100).toFixed(0)}%，至少 22%）：每个事项写出英文名称和条文号`);
   }
   if (strict && !free) {
     const need = stats.topics;
@@ -267,6 +294,24 @@ export function lintFile(parsed, opts = {}) {
 const escapeRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const CJK = /[\u3400-\u9fff]/;
 const CJK_G = /[\u3400-\u9fff]/g;
+// Run-in heads. The mark counts wherever it stands, except inside a citation or a cross reference.
+const LEAD_ONLY = '“__”只用来标出列表项或段落开头的小标题，不能出现在别的位置';
+const hasLeadMark = (s) => s.replace(/`[^`\n]+`/g, '').replace(/\[\[[^\]\n]+\]\]/g, '').includes('__');
+// What is wrong inside a run-in head, or ''. It holds plain words, bold around the whole of it, citations and
+// ==numbers==; 20 characters at most, 40 when there is no Chinese in it.
+function leadFault(head) {
+  const bare = head.replace(/`[^`\n]+`/g, '');
+  const words = plain(head).trim();
+  if (!words) return '开头的小标题是空的';
+  if (/\[\[/.test(bare)) return '开头的小标题里不能有交叉引用';
+  if (/[。；;]/.test(bare)) return '开头的小标题里不能有句号和分号';
+  const inner = bare.trim().replace(/^\*\*([^*]+)\*\*$/, '$1').replace(/==[^=\n]+?==/g, '');
+  if (/\*|==|<br\s*\/?>/i.test(inner)) return '开头的小标题里只能有普通文字、整个加粗（**…**）、反引号引注和 ==数字==';
+  const max = CJK.test(words) ? 20 : 40;
+  const n = [...words].length;
+  if (n > max) return `开头的小标题太长（${n} 个字符；最多 20 个，纯英文最多 40 个）`;
+  return '';
+}
 // Three or more English words in a row: a quoted phrase rather than a single glossed term.
 const ENGLISH_PHRASE = /[A-Za-z][A-Za-z'’-]*(?:[ ,]+[A-Za-z][A-Za-z'’-]*){2,}/;
 // Diagram fields that are settings, not wording.

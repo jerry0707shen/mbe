@@ -12,6 +12,10 @@ export const chapterId = (subject, key) => `${subject}-ch-${String(key).toLowerC
 const BOX_TAG = { rule: '规则', example: '例', trap: '易错点', ca: '加州', note: '注' };
 const FREQ = { H: '高频', M: '中频', L: '低频' };
 
+// English sentences (`> ` lines) are shown in the rule boxes only. Those still in the sources elsewhere, in
+// the text and in the other boxes, are neither rendered nor indexed for search; `true` brings them back.
+export const EN_OUTSIDE_RULES = false;
+
 export function renderChapter(ch, subject) {
   // ch: { key, code, figPrefix, title, en, blocks }
   const sid = subject.key;
@@ -19,6 +23,7 @@ export function renderChapter(ch, subject) {
   const refs = [];
   const ctx = { refs };
   const cell = { refs, br: true };
+  const prose = { refs, lead: true };              // paragraphs and list items may open with a run-in head
   const search = [];
   const toc = { id: cid, code: ch.code, title: ch.title, en: ch.en, sections: [] };
   const stats = { figures: 0, tables: 0, examples: 0 };
@@ -30,7 +35,7 @@ export function renderChapter(ch, subject) {
     const tag = node.ordered ? 'ol' : 'ul';
     return `<${tag}>` + node.items.map((it) => {
       rec('', plain(it.src));
-      return `<li>${inline(it.src, ctx)}${it.children.map(list).join('')}</li>`;
+      return `<li>${inline(it.src, prose)}${it.children.map(list).join('')}</li>`;
     }).join('') + `</${tag}>`;
   };
 
@@ -66,9 +71,13 @@ export function renderChapter(ch, subject) {
       if (kind === 'example' && /^分析[：:]/.test(b.src)) {
         return `<p class="ana"><b class="ana-tag">分析</b>${inline(b.src.replace(/^分析[：:]\s*/, ''), ctx)}</p>`;
       }
-      return `<p>${inline(b.src, ctx)}</p>`;
+      return `<p>${inline(b.src, prose)}</p>`;
     }
-    if (b.t === 'quote') { rec(BOX_TAG[kind] || '', plain(b.src)); return `<p class="en" lang="en">${inline(b.src, ctx)}</p>`; }
+    if (b.t === 'quote') {
+      if (kind !== 'rule' && !EN_OUTSIDE_RULES) return '';
+      rec(BOX_TAG[kind] || '', plain(b.src));
+      return `<p class="en" lang="en">${inline(b.src, ctx)}</p>`;
+    }
     if (b.t === 'list') return list(b);
     if (b.t === 'table') return table(b, false);
     return '';
@@ -97,6 +106,7 @@ export function renderChapter(ch, subject) {
   const closeSub = () => { if (openSub) { html += '</section>'; openSub = false; } };
   const closeSec = () => { closeSub(); if (openSec) { html += '</section>'; openSec = false; } };
   let curSec = null;
+  let topicNo = 0;                                  // #### headings are numbered under the nearest ## or ###
 
   for (const b of ch.blocks) {
     switch (b.t) {
@@ -105,6 +115,7 @@ export function renderChapter(ch, subject) {
         if (b.level === 2) {
           closeSec();
           ex = 0;
+          topicNo = 0;
           const id = sectionId(sid, b.code);
           curSec = { id, code: b.code, title: b.title, en: b.en, freq: b.attrs.freq || '', subs: [] };
           toc.sections.push(curSec);
@@ -114,6 +125,7 @@ export function renderChapter(ch, subject) {
           openSec = true;
         } else if (b.level === 3) {
           closeSub();
+          topicNo = 0;
           const id = sectionId(sid, b.code);
           curSec?.subs.push({ id, code: b.code, title: b.title, en: b.en, freq: b.attrs.freq || '' });
           here = { id, path: `${b.code} ${b.title}` };
@@ -123,14 +135,16 @@ export function renderChapter(ch, subject) {
         } else {
           rec('小标题', plain(b.title) + (b.en ? ' ' + b.en : ''));
           // In the appendix the sub-headings are the groups of the tables; they get anchors and are listed at the top.
-          let tid = '';
+          // Everywhere else they are the topics of a section and carry their number within it.
+          let tid = '', tno = '';
           if (ch.kind === 'appendix') { groups.push({ id: `${cid}-g${groups.length + 1}`, title: plain(b.title), en: b.en }); tid = ` id="${groups[groups.length - 1].id}"`; }
-          html += `<h4 class="topic"${tid}><span class="ttl">${inline(b.title, ctx)}</span>${b.en ? `<span class="en" lang="en">${esc(b.en)}</span>` : ''}</h4>`;
+          else tno = `<span class="tno">${++topicNo}</span>`;
+          html += `<h4 class="topic"${tid}>${tno}<span class="ttl">${inline(b.title, ctx)}</span>${b.en ? `<span class="en" lang="en">${esc(b.en)}</span>` : ''}</h4>`;
         }
         break;
-      case 'p': rec('', plain(b.src)); html += `<p>${inline(b.src, ctx)}</p>`; break;
-      // An English statement of the rule just explained; it stays visible in the key-points view.
-      case 'quote': rec('英文', plain(b.src)); html += `<p class="en enl" lang="en">${inline(b.src, ctx)}</p>`; break;
+      case 'p': rec('', plain(b.src)); html += `<p>${inline(b.src, prose)}</p>`; break;
+      // An English statement of the rule just explained (see EN_OUTSIDE_RULES); it stays visible in the key-points view.
+      case 'quote': if (EN_OUTSIDE_RULES) { rec('英文', plain(b.src)); html += `<p class="en enl" lang="en">${inline(b.src, ctx)}</p>`; } break;
       case 'list': html += list(b); break;
       case 'table': html += table(b, true); break;
       case 'box': html += box(b); break;

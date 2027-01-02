@@ -26,7 +26,7 @@ export function checkFile(path, skeleton, expectCodes = null, opts = {}) {
   } else if (parsed.meta.chapter && !info) {
     parsed.errors.push({ file: path, line: 1, msg: `skeleton.json 里没有 chapter “${parsed.meta.chapter}”` });
   }
-  const result = lintFile(parsed, { display: info?.code, english: !!opts.english, appendix: info?.kind === 'appendix' });
+  const result = lintFile(parsed, { display: info?.code, english: !!opts.english, en2: !!opts.en2, appendix: info?.kind === 'appendix' });
   const codes = parsed.blocks.filter((b) => b.t === 'h' && (b.level === 2 || b.level === 3)).map((b) => b.code);
   const seen = new Set();
   for (const c of codes) {

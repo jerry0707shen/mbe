@@ -7,8 +7,27 @@ export const BOX_KINDS = ['rule', 'example', 'trap', 'ca', 'note', 'intro'];
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-// Inline markup → HTML. `ctx.br` allows <br> (table cells only).
+// A run-in head: `__…__` at the very start of a paragraph or list item, followed by “。” or “：”, with one
+// bracketed gloss allowed in between: “__车主__。”, “__**善意买受人**__（bona fide purchaser）：”.
+// LEAD_PAIR matches the pair of marks alone (a citation may hold underscores); lint.mjs uses it to tell
+// a missing mark from a wrong follower.
+export const LEAD_PAIR = /^__((?:`[^`\n]+`|[^`_]|_(?!_))+)__/;
+const LEAD_TAIL = /^(?:（[^（）]*）)?[。：]/;
+const LEAD_BREAK = '开头的小标题（__…__）要写在同一行里，中间不能换行';
+export function splitLead(src) {
+  const m = LEAD_PAIR.exec(src);
+  if (!m || !LEAD_TAIL.test(src.slice(m[0].length))) return null;
+  return { head: m[1], rest: src.slice(m[0].length) };
+}
+
+// Inline markup → HTML. `ctx.br` allows <br> (table cells only); `ctx.lead` allows a run-in head
+// (paragraphs and list items only), which becomes <span class="lead">.
 export function inline(src, ctx = {}) {
+  const lead = ctx.lead ? splitLead(src) : null;
+  if (lead) {
+    const sub = { ...ctx, lead: false };
+    return `<span class="lead">${inline(lead.head, sub)}</span>${inline(lead.rest, sub)}`;
+  }
   let text = src;
   const slots = [];
   const stash = (html) => { slots.push(html); return `\u0001${slots.length - 1}\u0002`; };
@@ -36,7 +55,10 @@ export function inline(src, ctx = {}) {
 }
 
 // Plain text of an inline source, for length checks and the search index.
+// Of a run-in head only the words are kept.
 export function plain(src) {
+  const lead = splitLead(src);
+  if (lead) src = lead.head + lead.rest;
   return src.replace(/`([^`\n]+)`/g, '$1').replace(/\[\[([^\]\n]+)\]\]/g, '$1')
     .replace(/\*\*|==|<br\s*\/?>/gi, '').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1$2');
 }
@@ -152,7 +174,10 @@ export function parseFile(src, file = '') {
       if (/^\s{2,}\S/.test(line) && node.items.length && !RE.boxOpen.test(line.trim()) && !RE.fence.test(line.trim())) {
         const last = node.items[node.items.length - 1];
         if (last.children.length) err(j + 1, '子列表后面不能再接这一条的续行');
+        // A run-in head that closes only on the continuation line was broken across two lines.
+        const open = last.src.startsWith('__') && !LEAD_PAIR.test(last.src);
         last.src = joinLines([last.src, line]);
+        if (open && LEAD_PAIR.test(last.src)) err(last.line, LEAD_BREAK);
         j++;
         continue;
       }
@@ -249,7 +274,10 @@ export function parseFile(src, file = '') {
         body.push(lines[i]);
         i++;
       }
-      blocks.push({ t: 'p', src: joinLines(body), line: at });
+      const src = joinLines(body);
+      // The lines are joined, so a run-in head broken across two of them has to be caught here.
+      if (line.startsWith('__') && !LEAD_PAIR.test(line) && LEAD_PAIR.test(src)) err(at, LEAD_BREAK);
+      blocks.push({ t: 'p', src, line: at });
     }
     return blocks;
   }

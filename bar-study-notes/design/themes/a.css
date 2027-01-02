@@ -148,11 +148,10 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
 .fig-note { margin: .25rem 0 0 !important; font-size: .87rem; }
 :root[data-examples="figs"] :is(.fig, .tbl) { margin: .8rem 0 1rem; }
 
-/* ---------- 8. 其他：章末链接、封面、术语表只把线条和圆角改成同一套；最后是手机上的调整 ---------- */
+/* ---------- 8. 其他：章末链接、封面、术语表不改版面，只把框换成同一套横线；最后是手机上的调整 ---------- */
 .ch-nav { margin-top: 1.8rem; padding-top: .5rem; border-top: 2px solid var(--rule); }
 .ch-nav a { padding: 0; border: 0; border-radius: 0; }
 .home-grid li, .sub-toc li { margin: 0; }
-.home-quick a, .gl-az a { border-radius: 2px; }
 /* 封面：科目不装在框里，每科上方一条墨线，编号是藏青的数字；“继续阅读”同规则一样是左侧一条线 */
 .home-resume { margin-top: 1.1rem; padding: 0 0 0 calc(.8rem - 2px); border: 0; border-left: 2px solid var(--accent); border-radius: 0; background: none; }
 .home-grid { gap: .3rem 1.6rem; }
@@ -160,8 +159,17 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
 .home-grid a:hover { background: none; }
 .home-grid a:hover b { color: var(--accent); }
 .home-grid .n { display: block; width: auto; min-width: 1.1em; height: auto; border-radius: 0; background: none; color: var(--accent); font-size: 1.4rem; line-height: 1.2; }
+/* 封面上通往各科附录的链接不装在框里，和页尾的链接一样是带下划线的藏青字 */
+.home-quick { gap: .3rem 1.1rem; }
+.home-quick a { padding: 0; border: 0; border-bottom: 1px solid var(--accent-line); border-radius: 0; color: var(--accent); }
+.home-quick a:hover { background: none; border-bottom-color: var(--accent); }
 .home-guide h2 { font-size: 1.4rem; padding: .4rem 0 0; margin-bottom: .5rem; border-bottom: 0; border-top: 2px solid var(--rule); }
 .home-guide .box.ex { padding-block: 0; }
+.home-guide .enl { margin: .4rem 0 .5rem !important; }      /* 体例里的英文规则句和正文里一样顶格，不另外缩进 */
+/* 术语表的字母索引同“本章各节”一样：不要框，上下各一条细线，字母等距排开 */
+.gl-az { display: grid; grid-template-columns: repeat(auto-fill, minmax(1.85rem, 1fr)); gap: 0; margin: .5rem 0 .4rem; padding: .1rem 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.gl-az a { min-width: 0; padding: .35rem 0; border: 0; border-radius: 0; text-align: left; }
+.gl-az a:hover { background: none; text-decoration: underline; }
 .gl-letter { padding: .3rem 0 0; border-bottom: 0; border-top: 1px solid var(--rule); color: var(--strong); }
 
 /* 手机：章名稍小；节、小节的英文排到第二行；图框和表格的留白收窄 */
