@@ -5,6 +5,9 @@ export const meta = {
     { title: 'Fill', detail: 'one editor per file adds confirmed gaps' },
     { title: 'Recheck', detail: 'independent law check of every changed file' },
     { title: 'Overview', detail: 'write, review and finalize the subject overview' },
+    { title: 'Inventory', detail: 'list every rule, exception and number that must survive the condensation' },
+    { title: 'Condense', detail: 'cut repetition and secondary examples down to the target length' },
+    { title: 'Check', detail: 'independent check against the inventory; restore anything lost' },
     { title: 'Enrich', detail: 'one editor per unit adds English rule sentences, glosses and labels' },
     { title: 'Review', detail: 'independent checks: accuracy of the English; nothing lost and coverage; every figure as rendered' },
     { title: 'Fix', detail: 'one editor per unit applies the findings' },
@@ -13,17 +16,24 @@ export const meta = {
 }
 
 const ROOT = '/home/user/mbe/bar-study-notes'
-const cfg = {"subject": "torts", "subjectName": "侵权法", "caRequired": false, "files": [{"name": "A-1", "codes": ["A.1", "A.2", "A.3", "A.4", "A.4(a)"], "title": "故意侵权", "next": ""}, {"name": "A-2", "codes": ["A.5", "A.6", "A.7", "A.8", "A.9", "A.10"], "title": "故意侵权", "next": "A.11"}, {"name": "B-1", "codes": ["B.1", "B.1(a)", "B.2", "B.2(a)", "B.2(b)", "B.2(c)", "B.3", "B.4"], "title": "故意侵权的抗辩", "next": "B.5"}, {"name": "C-1", "codes": ["C.1", "C.2", "C.3", "C.4", "C.5", "C.6"], "title": "过失", "next": ""}, {"name": "C-2", "codes": ["C.7", "C.8", "C.8(a)", "C.9", "C.10", "C.11", "C.11(a)"], "title": "过失", "next": ""}, {"name": "C-3", "codes": ["C.12", "C.13", "C.14", "C.15", "C.16"], "title": "过失", "next": ""}, {"name": "C-4", "codes": ["C.17", "C.18", "C.18(a)", "C.19", "C.20", "C.21", "C.22", "C.23", "C.24"], "title": "过失", "next": "C.25"}, {"name": "D-1", "codes": ["D.1", "D.1(a)", "D.1(b)", "D.1(c)", "D.2", "D.3"], "title": "过失侵权的抗辩", "next": "D.4"}, {"name": "E-1", "codes": ["E.1", "E.1(a)", "E.1(b)", "E.1(c)"], "title": "过失造成精神痛苦", "next": "E.2"}, {"name": "F-1", "codes": ["F.1", "F.1(a)", "F.1(b)", "F.1(c)", "F.2", "F.3", "F.4", "F.4(a)", "F.5"], "title": "对他人行为的责任", "next": "F.6"}, {"name": "G-1", "codes": ["G.1", "G.2", "G.3", "G.4", "G.5", "G.6"], "title": "多名被告的责任", "next": "G.7"}, {"name": "H-1", "codes": ["H.1", "H.1(a)", "H.1(b)", "H.1(c)", "H.1(d)"], "title": "经济侵权与其他侵权", "next": ""}, {"name": "H-2", "codes": ["H.2", "H.3", "H.3(a)", "H.3(b)", "H.3(c)", "H.3(d)", "H.4", "H.4(a)", "H.5", "H.5(a)", "H.5(b)", "H.5(c)"], "title": "经济侵权与其他侵权", "next": ""}, {"name": "H-3", "codes": ["H.6", "H.6(a)", "H.6(b)"], "title": "经济侵权与其他侵权", "next": "H.7"}, {"name": "I-1", "codes": ["I.1", "I.1(a)", "I.1(b)", "I.2", "I.3"], "title": "普通法上的严格责任", "next": "I.4"}, {"name": "J-1", "codes": ["J.1", "J.1(a)", "J.1(b)", "J.1(c)", "J.1(d)", "J.1(e)"], "title": "产品责任", "next": ""}, {"name": "J-2", "codes": ["J.2", "J.3", "J.3(a)", "J.4", "J.4(a)", "J.4(b)", "J.4(c)", "J.5"], "title": "产品责任", "next": "J.6"}]}
+const cfg = {"subject": "torts", "subjectName": "侵权法", "caRequired": false, "files": [{"name": "A-1", "codes": ["A.1", "A.2", "A.3", "A.4", "A.4(a)"], "title": "故意侵权", "next": ""}, {"name": "A-2", "codes": ["A.5", "A.6", "A.7", "A.8", "A.9", "A.10"], "title": "故意侵权", "next": "A.11"}, {"name": "B-1", "codes": ["B.1", "B.1(a)", "B.2", "B.2(a)", "B.2(b)", "B.2(c)", "B.3", "B.4"], "title": "故意侵权的抗辩", "next": "B.5"}, {"name": "C-1", "codes": ["C.1", "C.2", "C.3", "C.4", "C.5", "C.6"], "title": "过失", "next": ""}, {"name": "C-2", "codes": ["C.7", "C.8", "C.8(a)", "C.9", "C.10", "C.11", "C.11(a)"], "title": "过失", "next": ""}, {"name": "C-3", "codes": ["C.12", "C.13", "C.14", "C.15", "C.16"], "title": "过失", "next": ""}, {"name": "C-4", "codes": ["C.17", "C.18", "C.18(a)", "C.19", "C.20", "C.21", "C.22", "C.23", "C.24"], "title": "过失", "next": "C.25"}, {"name": "D-1", "codes": ["D.1", "D.1(a)", "D.1(b)", "D.1(c)", "D.2", "D.3"], "title": "过失侵权的抗辩", "next": "D.4"}, {"name": "E-1", "codes": ["E.1", "E.1(a)", "E.1(b)", "E.1(c)"], "title": "过失造成精神痛苦", "next": "E.2"}, {"name": "F-1", "codes": ["F.1", "F.1(a)", "F.1(b)", "F.1(c)", "F.2", "F.3", "F.4", "F.4(a)", "F.5"], "title": "对他人行为的责任", "next": "F.6"}, {"name": "G-1", "codes": ["G.1", "G.2", "G.3", "G.4", "G.5", "G.6"], "title": "多名被告的责任", "next": "G.7"}, {"name": "H-1", "codes": ["H.1", "H.1(a)", "H.1(b)", "H.1(c)", "H.1(d)"], "title": "经济侵权与其他侵权", "next": ""}, {"name": "H-2", "codes": ["H.2", "H.3", "H.3(a)", "H.3(b)", "H.3(c)", "H.3(d)", "H.4", "H.4(a)", "H.5", "H.5(a)", "H.5(b)", "H.5(c)"], "title": "经济侵权与其他侵权", "next": ""}, {"name": "H-3", "codes": ["H.6", "H.6(a)", "H.6(b)"], "title": "经济侵权与其他侵权", "next": "H.7"}, {"name": "I-1", "codes": ["I.1", "I.1(a)", "I.1(b)", "I.2", "I.3"], "title": "普通法上的严格责任", "next": "I.4"}, {"name": "J-1", "codes": ["J.1", "J.1(a)", "J.1(b)", "J.1(c)", "J.1(d)", "J.1(e)"], "title": "产品责任", "next": ""}, {"name": "J-2", "codes": ["J.2", "J.3", "J.3(a)", "J.4", "J.4(a)", "J.4(b)", "J.4(c)", "J.5"], "title": "产品责任", "next": "J.6"}], "en2": true}
 const units = [{"subject": "torts", "subjectName": "侵权法", "name": "0-1", "chapter": "0", "code": "导", "title": "科目导读", "en": "Overview", "part": 1, "parts": 1, "codes": [], "next": "", "overview": true}]
 const GAPS = {}
 const ADDING = [{"file": "C-2", "code": "C.8", "topic": "技工等行业从业者的注意标准（官方提纲 II.A.2.b Professionals and tradespersons 的后一半）"}, {"file": "C-1", "code": "C.3", "topic": "加州：经营者、房东防范第三人犯罪的义务范围（官方提纲 II.A.5.c Duty to prevent harm from third persons）"}, {"file": "A-2", "code": "A.11", "topic": "侵权的返还性救济与衡平救济（restitution、replevin、ejectment、constructive trust、equitable lien），以及禁令的论述题框架"}, {"file": "C-4", "code": "C.22", "topic": "加州对非经济损害和平行来源规则的成文法限制（官方提纲 II.D.2 Special and general damages）"}, {"file": "C-4", "code": "C.22", "topic": "损害赔偿的确定性要求（certainty）没有写"}] // every gap of the subject being filled in this round: [{ file, code, topic }]
 const detail = false
+const EN2 = !!cfg.en2 // English sentences only in rule boxes (content/ENGLISH2.md)
+const CONDENSE = !!cfg.condense // run the condensation stages
+const CONDENSE_ONLY = !!cfg.condenseOnly // … and stop after them (units that already have their English)
+const CDIR = '/tmp/claude-0/s/947319725202/scratchpad/condense'
+const HANZI = 'python3 /tmp/claude-0/s/947319725202/scratchpad/wf/hanzi.py'
+const ENDOC = EN2 ? 'content/ENGLISH2.md' : 'content/ENGLISH.md'
+const ENREAD = EN2 ? 'content/ENGLISH2.md 和它所修订的 content/ENGLISH.md' : 'content/ENGLISH.md'
 const S = cfg.subject
 const NAME = cfg.subjectName
 const files = cfg.files
 const fileList = files.map((f) => `content/${S}/${f.name}.md（${f.codes.length ? f.codes[0] + (f.codes.length > 1 ? ' 至 ' + f.codes[f.codes.length - 1] : '') : '章首'}）`).join('\n')
 const ovFile = `content/${S}/0-1.md`
-const ovCheck = `node tools/check.mjs ${ovFile}`
+const ovCheck = `node tools/check.mjs ${ovFile}` + (EN2 ? ' --en2' : '')
 const common = `工作目录：${ROOT}
 这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「${NAME}」一科，读者把它当唯一的教材。全科各章的源文件：
 ${fileList}
@@ -60,27 +70,64 @@ const OVR_SCHEMA = {
   required: ['issues'],
 }
 
-const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。加州法条（CCP、CEC、Civ. Code 等）打不开原文：可以用 WebSearch 检索，它只返回检索结果的摘要，用来核对条文的现行内容和近年的修正（今天是 2027 年 1 月，注意 2025、2026 年通过、2026 年或 2027 年 1 月 1 日生效的修正）。检索摘要只作线索：有两个以上可靠来源（法院、州律师协会、法律出版机构）互相印证的才据以修改正文；只有一个来源、来源之间说法不一或者看不出生效日期的，正文按可靠的通说写，并把疑点写进报告的未决问题。`
+const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。加州法条（CCP、CEC、Civ. Code 等）打不开原文：可以用 WebSearch 检索，它只返回检索结果的摘要，用来核对条文的现行内容和近年的修正（今天是 2027 年 1 月，注意 2025、2026 年通过、2026 年或 2027 年 1 月 1 日生效的修正）。检索摘要只作线索：有两个以上可靠来源（法院、州律师协会、法律出版机构）互相印证的才据以修改正文；只有一个来源、来源之间说法不一或者看不出生效日期的，正文按可靠的通说写，并把疑点写进报告的未决问题。下载的网页、自己写的脚本和截图一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、figs 等）里写，也不要改动里面的文件：别的编辑正在用。`
 
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
 const head = (u) => {
   const file = u.file || `content/${u.subject}/${u.name}.md`
   const backup = u.backup || `content/_source/${u.subject}/${u.name}.pre-en.md`
   const overview = !u.codes.length && u.chapter === '0'
-  const check = `node tools/check.mjs ${file}` + (u.codes.length ? ` --codes "${u.codes.join(',')}"` : '') + ' --english'
+  const check = `node tools/check.mjs ${file}` + (u.codes.length ? ` --codes "${u.codes.join(',')}"` : '') + (EN2 ? ' --en2' : ' --english')
   const diff = `node content/_source/_scripts/zhdiff.mjs ${backup} ${file}`
   const figs = `node tools/figshots.mjs ${u.subject} ${u.name} --out ${FIGS}/${u.subject}/${u.name}`
   const what = overview ? `《${u.subjectName}》的科目导读` : `《${u.subjectName}》第 ${u.code} 章「${u.title}」（${u.en}）的第 ${u.part} 部分（共 ${u.parts} 部分），包含编号 ${u.codes.join('、') || '（本章不分节）'}`
   return { file, backup, overview, check, diff, what, figs }
 }
 
-const INTRO = `这是一本中文的加州律师考试（California Bar Exam）七科笔记，读者是以中文为母语的考生。笔记用中文讲解，但考试用英文出题、用英文作答，所以每一条规则都要在讲解它的地方同时给出英文：读者要认得选择题里的英文术语和说法，论述题里要能直接写出英文的规则表述。
+const INTRO = EN2 ? `这是一本中文的加州律师考试（California Bar Exam）七科笔记，读者是以中文为母语的考生。笔记用中文讲解，但考试用英文出题、用英文作答，所以讲规则的地方要带英文：每个规则框里有一句可以直接写进答卷的英文规则，术语和判断标准在中文后面的括号里注出英文，标题、图和表里有英文名称。读者明确要求：除了规则框里的那一句，不要单独成段的英文句。
+
+工作目录：${ROOT}（下面的路径都相对于它）
+英文写在哪里、怎么写，由 content/ENGLISH2.md 规定。它修订了 content/ENGLISH.md：两者不一致时以 ENGLISH2.md 为准；ENGLISH.md 里讲标题、规则框、术语、图、表格和英文质量的部分仍然有效。样章是 content/exemplar-en2.md。文件格式见 content/AUTHORING.md，其中与 ENGLISH2.md 不一致的地方以 ENGLISH2.md 为准。` : `这是一本中文的加州律师考试（California Bar Exam）七科笔记，读者是以中文为母语的考生。笔记用中文讲解，但考试用英文出题、用英文作答，所以每一条规则都要在讲解它的地方同时给出英文：读者要认得选择题里的英文术语和说法，论述题里要能直接写出英文的规则表述。
 
 工作目录：${ROOT}（下面的路径都相对于它）
 英文写在哪里、写多少、怎么写，由 content/ENGLISH.md 规定；样章是 content/exemplar-en.md（对照 content/exemplar.md 可以看出加了什么）。文件格式见 content/AUTHORING.md，其中与 ENGLISH.md 不一致的地方以 ENGLISH.md 为准。`
 
 const enrichPrompt = (u) => {
   const h = head(u)
+  if (EN2) return `${INTRO}
+
+你的任务：给 ${h.file} 补上英文。这个文件是${h.what}。中文内容已经过多轮审校，并且刚刚压缩过篇幅，是定稿；你只加英文，不改写中文。
+
+先做这几件事：
+1. 通读 content/ENGLISH2.md、content/ENGLISH.md 和 content/exemplar-en2.md，再看 content/AUTHORING.md 里关于文件格式和图表长度限制的部分。
+2. 备份：如果 ${h.backup} 还不存在，运行 mkdir -p 建好目录后 cp ${h.file} ${h.backup}；已经存在就不要覆盖。
+3. 通读 ${h.file} 全文和术语表 content/glossary/${u.subject}.tsv。
+
+然后从文件开头到结尾，把下面几个位置的英文补全：
+(1) 每个 #### 小标题加英文名（“#### 中文 | English Name”）。
+(2) 每个 ## 和 ### 标题后面的 :::rule：已有的，逐条核对英文是否准确、要件是否齐全，不够好的重写；### 后面还没有规则框的，补一个（用一两句中文概括这个小节的规则，再用一行 “> ” 写英文规则）。规则框里的这一句是读者在这一节能看到的唯一一句完整的英文规则，要写到可以背下来直接写进答卷：要件齐全，主要的例外点到。${h.overview ? '科目导读不分节，没有规则框，这一项跳过。' : ''}
+(3) 术语：每个 ## 节里第一次出现的术语、判断标准、证明标准、法条用语，都写成“中文（English）”。要件、例外和判断标准的名称尤其不能漏：读者要靠括号里的英文认出题目里的说法。${h.overview ? '科目导读按每个 #### 小标题为单位处理。' : ''}
+(4) 图：表示法律概念的节点补英文术语，注意长度限制。
+(5) 表格：表头、行名和单元格里的法律概念补英文。
+(6) 提示框：每个 :::trap 把错误选项常见的英文说法写在相应中文后面的括号里；:::example 的关键事实和术语按 ENGLISH.md 的要求标英文。
+(7) 规则框以外不写 “> ” 开头的英文行：正文、易错点、加州框、注里都不写。文件里已有的删掉（它带着中文里没有的英文术语时，先把术语写进中文的括号里）。
+
+要求：
+- 只加不减。中文里的每一条规则、例外、数字、判例、例题、易错点、加州规定、图和表都原样保留，不要删改、合并、缩写或改写中文句子，也不要调整内容的顺序。允许的改动只有：在中文里插入“（English）”；为了给图表腾出地方而精简图表里的说明文字；改正你确认的错误（中英文一起改，并在报告里逐条列出）。
+- 不要扩写。这个文件刚压缩过篇幅：不添加新的讲解、例题或易错点，不把压缩时删掉的内容写回来。
+- 英文必须准确，并且是英美法里通行的说法，达到可以直接写进论述题答卷的水平（见 ENGLISH.md 第二部分）。每句英文都要和它对应的中文说同一件事，条件和例外一个不多、一个不少。不要按中文语序硬译。
+- 拿不准的规则表述、法条用语和数字，先核对再写。${NET} 加引号的条文必须与原文一字不差；没有核对过的，用自己的话转述，不加引号。
+- 文件很长，按 ## 节（科目导读按 #### 小标题）一节一节地做，做完一节再做下一节，直到文件末尾。最后几节要和前几节一样仔细。
+- 只修改 ${h.file} 这一个文件（以及建立备份）。不要运行 tools/build.mjs。
+
+全部做完后：
+1. 运行：${h.check}
+   把“错误”全部改正；“提示”逐条看，应当补英文的都补上。
+2. 运行：${h.diff}
+   它会列出改之前的中文里现在找不到原样文字的地方。逐条确认：除了图表说明的精简和你改正的错误，其他都按备份恢复原文。
+3. 把文件里所有的英文从头到尾再读一遍，对照上下文的中文，改掉不准确、不自然或者与中文不一致的地方。
+
+最后按要求的结构回复：规则框里的英文规则句一共多少句（填在 enLines）、其中你重写或新补了几句；你改正的中文错误（逐条写明原文、改后和理由）；精简过说明文字的图表；仍然没有把握、需要复核的英文表述。`
   return `${INTRO}
 
 你的任务：给 ${h.file} 补上英文。这个文件是${h.what}。中文内容已经过多轮审校，是定稿；你只加英文，不改写中文。
@@ -122,9 +169,9 @@ const lawPrompt = (u) => {
 
 你是英美法教授，也做过 bar exam 的阅卷人。${h.file}（${h.what}）刚由一位编辑补上了英文。你的任务是审查这个文件里的全部英文，找出错误。只报告，不要修改任何文件。
 
-先读 content/ENGLISH.md，再通读 ${h.file}。
+先读 ${ENREAD}，再通读 ${h.file}。
 
-假定其中有错误，逐句审查文件里的每一处英文：规则框里的 “> ” 行，正文里的 “> ” 行，易错点、加州框和注里的 “> ” 行，#### 小标题的英文名，括号里的英文术语和短语，图和表里的英文。对每一句问：
+假定其中有错误，逐句审查文件里的每一处英文：规则框里的 “> ” 行，${EN2 ? '' : '正文里的 “> ” 行，易错点、加州框和注里的 “> ” 行，'}#### 小标题的英文名，括号里的英文术语和短语，图和表里的英文。对每一句问：
 1. 法律上对不对。要件是否齐全；说的是多数规则还是少数规则，是否点明；是不是现行法（联邦规则近年的修订）；数字、期限、票数、金额、主体、举证责任的分配是否正确；规则的范围有没有说得过宽或过窄。
 2. 与它对应的中文是不是说同一件事。英文多出了条件、漏掉了条件或例外、把“可以”写成了“必须”，都算错。
 3. 术语是不是通行的 term of art，与 content/glossary/${u.subject}.tsv 是否一致；同一概念在文件里的英文前后是否一致。
@@ -135,7 +182,7 @@ const lawPrompt = (u) => {
 
 另外报告这两类问题：
 - 审查中发现的中文法律错误（kind 写 zh-error）。
-- 明显应当有英文规则句而没有的地方：一个要件、例外或判断标准用中文讲完了，后面没有 “> ” 行（kind 写 missing）。
+${EN2 ? '- 明显应当注英文而没有注的地方：要件、例外、判断标准、证明标准的名称在所在的 ## 节里第一次出现时，后面没有括号里的英文（kind 写 missing）。\n- 规则框以外的 “> ” 行（kind 写 missing，fix 写“删除这一行”；它带着中文里没有的英文术语时，fix 里写明把术语移到中文的哪个括号里）。\n- 规则框里的英文规则不完整：读者只能看到这一句英文规则，它漏了要件或者主要的例外（kind 写 mismatch）。' : '- 明显应当有英文规则句而没有的地方：一个要件、例外或判断标准用中文讲完了，后面没有 “> ” 行（kind 写 missing）。'}
 
 每条意见写明：行号；kind（wrong-law 法律错误 / mismatch 与中文不一致 / term 术语 / quote 引文 / language 英文表达 / missing 缺英文 / zh-error 中文错误）；原文（照录有问题的那句英文或中文）；问题是什么，依据是什么；改成什么（给出可以直接替换的完整句子）；严重程度（high：法律错误或与中文矛盾；medium：不完整、不精确、术语不当；low：表达可以更好）。
 没有问题的句子不要报告，不要为了凑数而提意见；但真有问题的一条都不要放过，文件后半部分要和前半部分审得一样细。`
@@ -145,23 +192,20 @@ const integrityPrompt = (u) => {
   const h = head(u)
   return `${INTRO}
 
-你是这本书的责任编辑。${h.file}（${h.what}）刚由一位编辑补上了英文，改之前的版本保存在 ${h.backup}。你的任务有两项：确认原有的中文内容没有被删改；确认英文按 ENGLISH.md 规定的位置和分量补全了。只报告，不要修改任何文件。
+你是这本书的责任编辑。${h.file}（${h.what}）刚由一位编辑补上了英文，改之前的版本保存在 ${h.backup}。你的任务有两项：确认原有的中文内容没有被删改；确认英文按 ${ENDOC} 规定的位置${EN2 ? '' : '和分量'}补全了。只报告，不要修改任何文件。
 
 步骤：
-1. 读 content/ENGLISH.md 和 content/exemplar-en.md。
+1. 读 ${ENREAD}，以及 ${EN2 ? 'content/exemplar-en2.md' : 'content/exemplar-en.md'}。
 2. 运行：${h.diff}
    对它列出的每一处，打开两个版本对照，作出判断：为了放英文而精简了图表说明、或者改正了错误，属于可以接受（但要看改得对不对）；规则、例外、数字、例题的事实或分析、易错点、加州规定被删掉、缩写或改变了意思，属于内容丢失（kind 写 lost 或 altered，fix 里给出应当恢复的原文）。数量变化（图、表、例题、提示框的个数）也要逐项解释。
 3. 运行：${h.check}
    错误逐条报告（kind 写 check）；提示逐条判断，有道理的也报告。
-4. 通读改之后的文件，按 ENGLISH.md 第一部分的七个位置逐项检查有没有遗漏（kind 写 missing-english），具体到行号和应当补什么：
+4. 通读改之后的文件，按 ${EN2 ? 'ENGLISH2.md “保留的”各项' : 'ENGLISH.md 第一部分的七个位置'}逐项检查有没有遗漏（kind 写 missing-english），具体到行号和应当补什么：
    - #### 小标题的英文名是否是通行的叫法；
    - 每个 ## 和 ### 是否有带英文的规则框；
-   - 每个要件、定义、判断标准、例外、限制、举证责任、效果或救济的中文讲解后面，是否有一行英文规则句；
-   - 每个 ## 节里术语、判断标准、证明标准、法条用语第一次出现时是否有英文；
+${EN2 ? '' : '   - 每个要件、定义、判断标准、例外、限制、举证责任、效果或救济的中文讲解后面，是否有一行英文规则句；\n'}   - 每个 ## 节里术语、判断标准、证明标准、法条用语第一次出现时是否有英文；
    - 图里表示法律概念的节点、表格的表头和行名是否有英文；
-   - 每个易错点是否有英文说法和 “> ” 行，每个加州框是否有 “> ” 行，例题的关键事实是否标了英文。
-5. 版式（kind 写 placement 或 figure）：英文行是否紧跟它对应的中文、放在例题之前；有没有连着两条英文行、直接放在标题下面的英文行、与规则框完全重复的英文行、没有内容的空话；图加了英文之后节点是否仍然是短语而不是句子；表格是否因为加英文而过宽；全文加粗是否超过一成。
-6. 分量：与样章相比是否明显偏少，文件后半部分是否比前半部分稀。偏少的节逐一点名。
+${EN2 ? '   - 每个易错点是否在括号里写出了错误选项常见的英文说法，例题的关键事实是否标了英文；\n   - 规则框以外是否还有 “> ” 开头的英文行（应当删除）。\n5. 版式（kind 写 placement 或 figure）：图加了英文之后节点是否仍然是短语而不是句子；表格是否因为加英文而过宽；括号里的英文是否过长、打断了中文句子；全文加粗是否超过一成。\n6. 篇幅：这个文件刚压缩过。补英文的编辑有没有借机添加讲解、例题或易错点（kind 写 altered，fix 写“删去新增的内容”）。' : '   - 每个易错点是否有英文说法和 “> ” 行，每个加州框是否有 “> ” 行，例题的关键事实是否标了英文。\n5. 版式（kind 写 placement 或 figure）：英文行是否紧跟它对应的中文、放在例题之前；有没有连着两条英文行、直接放在标题下面的英文行、与规则框完全重复的英文行、没有内容的空话；图加了英文之后节点是否仍然是短语而不是句子；表格是否因为加英文而过宽；全文加粗是否超过一成。\n6. 分量：与样章相比是否明显偏少，文件后半部分是否比前半部分稀。偏少的节逐一点名。'}
 
 每条意见写明：行号；kind；原文（照录相关的文字）；问题；怎么改（给出可以直接采用的文字）；严重程度（high：内容丢失、检查报错；medium：应有的英文没有；low：版式和措辞）。没有问题就返回空的列表，不要凑数。`
 }
@@ -199,11 +243,11 @@ const fixPrompt = (u, findings, enrich) => {
 
 ${h.file}（${h.what}）补完英文以后，由三位审稿人分别作了独立审查：一位审英文的法律准确性（from 为 law），一位核对原有内容有没有丢失、英文有没有补全（from 为 integrity），一位图表编辑看了每张图表在电脑和手机上的截图（from 为 figure）。改之前的版本保存在 ${h.backup}。你的任务是逐条处理他们的意见，直接修改 ${h.file}。
 
-先读 content/ENGLISH.md，再通读 ${h.file}，然后处理下面的每一条意见：
+先读 ${ENREAD}，再通读 ${h.file}，然后处理下面的每一条意见：
 - 先核实意见本身对不对。涉及法律对错的，自己判断并在必要时核对原始资料，不要照单全收。${NET}
 - 意见成立的，按它的建议改；你有更准确、更自然的改法就用你的。意见不成立的不改，在报告里写明理由。
 - lost / altered：对照备份把原文恢复回来（保留已经加上的英文）。
-- missing / missing-english：按 ENGLISH.md 补上英文，质量要求与别处相同。
+- missing / missing-english：按 ${ENDOC} 补上英文，质量要求与别处相同。${EN2 ? '规则框以外不写 “> ” 行。' : ''}
 - zh-error：确认之后中英文一起改。
 - 同一个问题在文件里别处也存在的，一并改掉。
 - figure：按意见修改图的 JSON 或表格（格式和长度限制见 content/AUTHORING.md 第四节）。图里的法律内容不能因此减少：放不下的改写得更短，或者移到图注和正文。改完一批以后运行：${h.figs}
@@ -231,8 +275,8 @@ const verifyPrompt = (u, findings, fix, reviewMissing) => {
 
 你负责 ${h.file}（${h.what}）补英文之后的最后一道检查。这个文件已经由一位编辑补上英文，经三位审稿人审查（英文的法律准确性、内容完整性、图表的实际显示效果），并由另一位编辑按审稿意见修改。改之前的版本保存在 ${h.backup}。发现问题直接改正。${reviewMissing ? `\n注意：${reviewMissing}，所以这一道检查要格外仔细，把缺掉的那一部分审查也补上。` : ''}
 
-1. 先读 content/ENGLISH.md，再通读 ${h.file}。
-2. 独立地把文件里的每一句英文再审一遍，不要因为前面有人审过就放松：规则框里的英文、正文和提示框里的 “> ” 行、#### 英文名、括号里的术语、图表里的英文。对照中文逐句看：法律上是否准确（要件、例外、数字、主体、多数规则与少数规则）；是否与中文说同一件事；术语是否通行、前后一致；引文是否与原文一致；英文是否自然。假定还有错误没有被发现。拿不准的核对原始资料。${NET}
+1. 先读 ${ENREAD}，再通读 ${h.file}。
+2. 独立地把文件里的每一句英文再审一遍，不要因为前面有人审过就放松：规则框里的英文、${EN2 ? '' : '正文和提示框里的 “> ” 行、'}#### 英文名、括号里的术语、图表里的英文。${EN2 ? '规则框以外不应当再有 “> ” 行，见到就删。' : ''}对照中文逐句看：法律上是否准确（要件、例外、数字、主体、多数规则与少数规则）；是否与中文说同一件事；术语是否通行、前后一致；引文是否与原文一致；英文是否自然。假定还有错误没有被发现。拿不准的核对原始资料。${NET}
 3. 确认下面这些审稿意见确实已经在文件里落实；修改者不采纳的，判断他的理由是否成立，不成立就由你来改。
 4. 运行：${h.check}　必须没有错误。
 5. 运行：${h.diff}　列出的每一处都必须是图表说明的精简或者对错误的改正；其他的按备份恢复原文。
@@ -312,6 +356,193 @@ const VERIFY_SCHEMA = {
 }
 
 const id = (u) => `${u.subject}/${u.name}`
+
+// ---- Condensation (whole book from about 3.17 to about 2.0 million characters) ----
+const chead = (u) => {
+  const file = `content/${u.subject}/${u.name}.md`
+  const dir = `${CDIR}/${u.subject}`
+  const inv = `${dir}/${u.name}.inv.md`
+  const backup = `${dir}/${u.name}.before.md`
+  const check = `node tools/check.mjs ${file}` + (u.codes.length ? ` --codes "${u.codes.join(',')}"` : '') + (CONDENSE_ONLY ? ' --en2' : '')
+  const count = `${HANZI} ${file} --target ${u.target}`
+  const what = `《${u.subjectName}》第 ${u.code} 章「${u.title}」的第 ${u.part} 部分（共 ${u.parts} 部分），包含编号 ${u.codes.join('、') || '（本章不分节）'}`
+  return { file, dir, inv, backup, check, count, what }
+}
+
+const CINTRO = `这是一本写给中文读者的加州律师考试（California Bar Exam）教材，共七科，读者把它当唯一的教材，用来备考。全书各章已经写完并经过多轮审校，法律内容是可靠的，但篇幅太大：七科正文约 317 万字。读者要求压到约 200 万字，同时一条规则都不能丢。读者的原话：“规则、例外、数字、图全部保留；删掉同一条规则在正文、图、例题、易错点里反复讲的部分；低频考点的次要例题和背景材料压缩。”他还要求版面紧凑、层级分明，每个知识点一眼能找到。
+
+工作目录：${ROOT}（下面的路径都相对于它）。编写规范：content/AUTHORING.md。`
+
+const invPrompt = (u) => {
+  const h = chead(u)
+  return `${CINTRO}
+
+你是这本书的责任编辑。${h.file}（${h.what}）即将压缩：现有约 ${u.cur} 字，目标约 ${u.target} 字（${u.lo} 到 ${u.hi} 之间）。字数的口径是正文的汉字数，不含图的 JSON 和英文行，用这个命令数：${h.count}
+压缩之前需要一份“必须保留的内容清单”：下一位编辑按它删改，再下一位审稿人按它逐项核对。你的任务是写这份清单。只写清单，不要修改 ${h.file}。
+
+先读：content/AUTHORING.md；${h.file} 全文；这一单元的旧笔记 content/_source/${u.subject}/${u.name}.old.txt 和刷题要点 content/_source/${u.subject}/${u.name}.drills.txt（读者原来的材料，看得出他看重什么、题目考什么；文件不存在就跳过）；官方范围提纲 content/scope/${u.subject}.txt 里与本单元有关的部分。
+
+清单写到 ${h.inv}（先 mkdir -p ${h.dir}），用 Markdown，按文件里 ##、### 的顺序，每一节写下面几部分（章首在最前面单列）：
+
+1. 考试权重：高、中、低，加一句理由。依据是 MBE 各部分的比重、加州论述题里出现的多少、这一节在刷题要点和旧笔记里的分量${u.subject === 'civpro' ? '，以及标题上的 freq 标记（H 高、M 中、L 低）' : ''}。
+2. 必须保留的条目。逐条编号（如 ${u.codes[0] || u.code}-01、-02……），一条一行，格式：编号｜类型｜内容｜主讲位置（哪个 #### 小标题下）。
+   - 类型：规则、要件、例外、标准、数字或期限、举证责任、效果或救济、判例、加州规定、定义、易错点。
+   - 内容用一句话写，要具体到可以拿来核对：数字、条文号、案名，以及“多数州”“除非”“仅在……时”这样的限定，都写出来。不要写成“讲了某某规则”这样的标题。
+   - 文件里讲到的每一条规则、要件、例外、判断标准、数字、期限、法条编号、最高法院判例及其结论、加州与联邦规则或多数规则的差别，都要列入，一条不漏。只出现在图或表里、正文没有的内容也要列入（注明在哪张图表里）。
+   - 同一条规则在几处重复出现的只列一次，在“主讲位置”后面加注“重复于：……”。
+   - 易错点只列真正的陷阱（考生常选的错误选项和它错在哪里）。只是把规则再说一遍的易错点不列，归到第 5 部分。
+3. 例题。每个例题一行：标题｜说明哪一条（条目编号）｜评级｜理由。
+   - A：应当保留。这条规则不举例就难懂；或者它是刷题要点、旧笔记里的典型题型；或者它演示了容易出错的适用。
+   - B：可并可删。与另一个例题说明同一点，或者可以压成正文里的一句话。
+   - C：可以删。只是规则的直接套用，删去不影响理解。
+   同一条规则有几个例题的，最多一个评 A（确实演示不同适用情形的除外）。
+4. 图和表。每张一行：标题｜类型｜表达什么。两张表达同一内容的，注明“与……重复”，并说明哪一张更好。
+5. 可以删或压缩的内容，逐项指出位置（小标题加开头几个字）：重复讲解的段落；只复述规则的易错点；沿革、学说争论和背景介绍；罗列的次要判例和案情细节；过长的中国法对照；与本科目其他文件重复的内容（用 Grep 在 content/${u.subject}/ 里核实哪个文件是主讲；别处主讲的，本文件只需要留一句结论加交叉引用 [[编号]]，写明引用哪个编号）。
+6. 小标题的整理建议：哪些 #### 不是独立的知识点（“概述”“小结”“其他问题”，或者下面只有一两句话），应当并入哪一个。
+
+清单的最后是“字数分配”：一张表，列出每一节现有的字数（来自上面的命令）和建议压缩后的字数。各节建议字数之和应当在 ${u.lo} 到 ${u.hi} 之间。权重高的节多留，权重低的节压得多；但每一节的建议字数必须容得下它的全部必须保留条目（每条按 40 到 80 字估算，再加上保留的例题，每个约 150 到 250 字）。如果这样算下来全文最少也要超过 ${u.hi} 字，如实写出你估计的最低字数和原因，不要为了凑目标而少列条目。
+
+清单要写全。文件很长，后半部分要和前半部分一样细。写完后自己核一遍：在文件的前、中、后各挑几个段落，确认其中的规则都在清单里。
+
+按要求的结构回复：条目数；例题 A、B、C 各几个；图、表各几张；每一节的权重、现有字数和建议字数；你估计的全文最低字数；需要提醒下一位编辑的事。`
+}
+
+const condPrompt = (u, inv) => {
+  const h = chead(u)
+  return `${CINTRO}
+
+你是这本书的定稿编辑。任务：把 ${h.file}（${h.what}）从现在的约 ${u.cur} 字压到约 ${u.target} 字（${u.lo} 到 ${u.hi} 之间都可以），一条规则都不丢。字数的口径是正文的汉字数，不含图的 JSON 和英文行，用这个命令数：${h.count}
+
+先做：
+1. 读 content/AUTHORING.md 全文（文风和格式都以它为准）。
+2. 读“必须保留的内容清单” ${h.inv}。它由另一位编辑刚刚写成，列出了每一节必须保留的条目、每个例题的评级（A 保留、B 可并可删、C 可删）、可以删的内容和各节的字数分配建议。${inv ? `清单的概况：${JSON.stringify(inv)}` : '清单这一步没有返回概况：如果这个文件不存在或者明显不完整，你先自己按同样的办法列出每一节必须保留的规则，再动手。'}
+3. 备份：mkdir -p ${h.dir}；如果 ${h.backup} 还不存在，cp ${h.file} ${h.backup}；已经存在就不要覆盖。
+4. 通读 ${h.file}。
+
+怎么压。按下面的顺序做，前面的做完还超出上限，再做后面的：
+1. 删重复。一条规则只在一处讲清楚，就是清单里的“主讲位置”。规则框下面的正文不再把规则框复述一遍，直接展开要件。图前面只用一句话引出这张图回答什么问题；图后面不再用文字把图重讲一遍。例题的分析不重讲规则，只写这条规则用在这组事实上的结论和关键理由。只复述规则的易错点删去，其中如果有别处没有的信息，并进正文。
+2. 例题。评 C 的删去；评 B 的并入相邻的例题或者删去；评 A 的保留并压缩：事实不超过三句，分析先给结论、再用一两句说理由。你对评级有不同判断时按你的判断办，在报告里写明。
+3. 背景。沿革、学说争论、判例的案情细节、罗列的下级法院判例，删去或压成一句。最高法院的里程碑判例保留案名和结论。与中国法的对照只在差别容易导致做错题时保留，一两句。
+4. 权重低的节：规则框、要件或例外的列表、已有的图表、一个例题，其余从简。
+5. 文字。删去预告、过渡和总结的句子（“下面分别说明”“如前所述”“综上”），删去同义反复；并列的内容能用列表或表格说清的，不写成大段文字。
+
+不能动的：
+- 清单里必须保留的每一条都要还在。表述可以更短，法律含义不能变：条件、例外、数字、条文号、案名和限定词（“多数州”“通常”“除非”“仅在……时”）一个都不能丢。拿不准删掉一句话会不会丢掉一条规则，就留着。
+- 所有 ## 和 ### 标题、编号和先后顺序不变。每个规则框都保留：中文规则，加一行 “> ” 开头的英文规则。
+- 图和表全部保留，这是读者明确要求的。只有两张图表表达完全相同的内容时，才删去较差的一张，并在报告里写明。图里的文字可以改短，不要重画，不要换类型。每张图前面仍然要有一句引出它的话。
+- 不添加新的法律内容。不为了省字把几条规则糅成一句含糊的话。保留下来的规则不改变实质。
+- 术语的英文：每个 ## 节里术语第一次出现时写成“中文（English）”。原来带英文的那一处被删了，就把英文移到现在第一次出现的地方。加粗只用于术语第一次出现。
+- 交叉引用：[[编号]] 指向的内容如果在本文件里被你删了，改掉这个引用。清单建议改为引用其他文件的，引用那个编号。
+- 规则框以外不写 “> ” 开头的英文行；见到就删（它带着中文里没有的英文术语时，先把术语写进中文的括号里）。
+
+顺手做两件与版式有关的事。新的版式里，每个 #### 小标题在页面左侧自动编号 1、2、3……，列表项开头的小标题会加下划线突出：
+(a) 整理 #### 小标题，让每一个都是一个独立的知识点。“概述”“小结”“其他问题”这类并入相邻的知识点；下面只有一两句话的并入相邻的；标题用名词短语点明这个知识点是什么，不写成句子，不自己加序号。格式是“#### 中文 | English Name”${CONDENSE_ONLY ? '，合并或改名后的标题也要有英文名' : '；原来没有英文名的不用补，下一步会统一补'}。
+(b) 列表项或段落以一个名称开头、后面再展开的（例如“车主。任何人经车主许可开车时有过失的……”），把这个名称用一对双下划线标出来：“__车主__。任何人……”。句号或冒号写在下划线外面；名称后面有英文注释的写成“__车主__（owner）。”；名称同时是第一次出现的术语的写成“__**善意买受人**__（bona fide purchaser）。”。名称不超过 20 个字，里面不能有句号。同一个列表里要么每一项都这样写，要么都不写；开头是一个完整的句子而不是名称的，不要标。
+
+做完以后：
+1. 运行：${h.check}　把错误全部改正。
+2. 运行：${h.count}　看各节和全文的字数。超过 ${u.hi} 就继续按上面的顺序压；低于 ${u.lo} 说明删多了，对照清单和备份，把删掉的例题或说明挑重要的补回来。清单估计的最低字数高于上限时，以不丢条目为准，压到那个最低字数附近即可，并在报告里说明。
+3. 对照清单从头到尾核一遍：每一条必须保留的条目在现在的文件里都找得到。
+4. 把压缩后的文件通读一遍。读起来应当是一本编辑过的教科书：句子通顺，前后衔接，没有删改留下的断头句，没有指代不明的“上述”“该规则”。
+
+只修改 ${h.file} 这一个文件（以及建立备份）。不要运行 tools/build.mjs，不要提交。
+
+按要求的结构回复：压缩前后的字数；删去的例题（标题）；删去或合并的图表和理由；合并或改名的小标题；你没有把握的删改（位置、原文、现在的写法），供核对的人重点看。`
+}
+
+const cchkPrompt = (u, inv, cond) => {
+  const h = chead(u)
+  return `${CINTRO}
+
+你是一位严格的美国法审稿人，负责核对压缩有没有伤到内容。${h.file}（${h.what}）刚由一位编辑从约 ${u.cur} 字压缩到目标 ${u.target} 字左右。压缩前的版本保存在 ${h.backup}；另一位编辑在压缩之前写的“必须保留的内容清单”在 ${h.inv}。假定压缩过程中丢了规则、改变了一些句子的法律含义，你的任务是把它们找出来并直接改正。${cond ? '' : `
+注意：压缩这一步没有返回报告，文件可能只压了一部分，也可能还没有备份（没有备份就先 mkdir -p ${h.dir} 再用 git show HEAD:bar-study-notes/${h.file} > ${h.backup} 取得压缩前的版本；如果 git diff 显示这个文件没有改动，说明压缩根本没有做）。没有压完的部分，由你按清单和“读者的原话”压完：删重复讲解、删评 C 的例题、压缩背景，规则一条不丢，图表全部保留；然后再做下面的核对。`}
+
+先读 content/AUTHORING.md、清单、压缩后的文件全文，再用 diff ${h.backup} ${h.file} 逐节对照两个版本。${inv ? '' : '清单这一步可能没有完成：如果清单文件不存在或者明显不完整，就以备份为准，逐段对照。'}
+
+核对：
+1. 清单逐条核对。清单里每一条必须保留的条目，在压缩后的文件里原来那一节之内找到它，确认内容完整准确：数字、期限、条文号、案名、条件、例外和限定词都在。缺的、只剩半句的、含义变了的，都改正。
+2. 清单之外。清单可能有遗漏。逐节对照备份和现稿的小标题、列表项、表格的行、图的节点：备份里有、现稿里没有的规则性内容（规则、要件、例外、数字、判例结论、加州差别），不管清单有没有列，都要补回。被删的如果只是重复的讲解、例题、背景，不用恢复。
+3. 改写过的句子。对每一处不是单纯删除、而是改写或合并过的句子，对照原文确认法律含义没有变：有没有把“可以”压成“必须”，把“多数州”压没了，把两个条件压成一个，把例外并进了规则。
+4. 保留的例题：事实是否仍然足以支持结论，分析是否仍然正确，是否还对得上它所说明的规则。
+5. 结构：## 和 ### 的标题、编号、顺序与备份相同；每个规则框都在，有中文和一行英文；图和表的数量与备份相符（编辑报告删去的除外；判断删得对不对，删错的恢复）；每张图前面有引出它的一句话；[[…]] 交叉引用有效；每个 ## 节里术语第一次出现时有英文；规则框以外没有 “> ” 行。
+6. 双下划线的小标题（“__名称__。”）用得对不对：只用在列表项或段落开头的名称上；同一个列表里要么都有、要么都没有；没有标在完整的句子上。
+7. 核对中觉得可疑的规则表述，查原始资料确认。${NET}
+
+发现的问题直接在 ${h.file} 里改正：缺的条目从备份里取回，压到必要的长度，放回原来的位置；含义变了的改回准确的说法。不要借机扩写，也不要改动没有问题的地方。
+
+改完以后：
+1. 运行：${h.check}　必须没有错误。
+2. 运行：${h.count}　记下最终字数。补回内容后略微超出上限（${u.hi}）没有关系，不要为了字数再删规则；超出一成以上、而文件里还有明显的重复讲解时，可以再删重复。低于下限（${u.lo}）而清单里评 A 的例题被删了的，补回最重要的几个。
+
+只修改 ${h.file} 这一个文件。不要运行 tools/build.mjs，不要提交。
+
+${cond ? `编辑的报告（他没有把握的地方要重点核对）：\n${JSON.stringify(cond, null, 1)}\n\n` : ''}按要求的结构回复：清单条目总数；补回的条目（编号或位置，加内容）；含义被改变而由你改正的句子（位置、压缩后的写法、改正后的写法）；恢复的图表或例题；最终字数；图表在压缩前后的数量；检查是否通过；仍然无法确定的问题；结论（ok：可以进入下一步；needs-work：还有没解决的问题，写明是什么）。`
+}
+
+const INV_SCHEMA = {
+  type: 'object',
+  properties: {
+    items: { type: 'number' },
+    examples: { type: 'object', properties: { a: { type: 'number' }, b: { type: 'number' }, c: { type: 'number' } } },
+    figures: { type: 'number' },
+    tables: { type: 'number' },
+    sections: { type: 'array', items: { type: 'object', properties: { code: { type: 'string' }, weight: { type: 'string' }, now: { type: 'number' }, target: { type: 'number' } }, required: ['code', 'weight'] } },
+    minimum: { type: 'number' },
+    notes: { type: 'array', items: { type: 'string' } },
+  },
+  required: ['items', 'sections'],
+}
+const COND_SCHEMA = {
+  type: 'object',
+  properties: {
+    before: { type: 'number' },
+    after: { type: 'number' },
+    checkPassed: { type: 'boolean' },
+    removedExamples: { type: 'array', items: { type: 'string' } },
+    removedFigures: { type: 'array', items: { type: 'string' } },
+    topicChanges: { type: 'array', items: { type: 'string' } },
+    unsure: { type: 'array', items: { type: 'object', properties: { where: { type: 'string' }, before: { type: 'string' }, after: { type: 'string' } }, required: ['where'] } },
+    notes: { type: 'array', items: { type: 'string' } },
+  },
+  required: ['before', 'after', 'checkPassed'],
+}
+const CCHK_SCHEMA = {
+  type: 'object',
+  properties: {
+    items: { type: 'number' },
+    restored: { type: 'array', items: { type: 'string' } },
+    altered: { type: 'array', items: { type: 'object', properties: { where: { type: 'string' }, was: { type: 'string' }, now: { type: 'string' } }, required: ['where'] } },
+    restoredFigures: { type: 'array', items: { type: 'string' } },
+    after: { type: 'number' },
+    figuresBefore: { type: 'number' },
+    figuresAfter: { type: 'number' },
+    checkPassed: { type: 'boolean' },
+    open: { type: 'array', items: { type: 'string' } },
+    verdict: { type: 'string', enum: ['ok', 'needs-work'] },
+  },
+  required: ['restored', 'altered', 'after', 'checkPassed', 'verdict'],
+}
+
+const condenseStage = async (prev, u) => {
+  if (cfg.fillOnly || !CONDENSE || u.overview) return prev
+  const inv = await agent(invPrompt(u), { label: `inventory:${id(u)}`, phase: 'Inventory', schema: INV_SCHEMA })
+  if (!inv) log(`${id(u)}：清单没有返回结果，压缩时由编辑自己列`)
+  const cond = await agent(condPrompt(u, inv), { label: `condense:${id(u)}`, phase: 'Condense', schema: COND_SCHEMA })
+  if (!cond) log(`${id(u)}：压缩没有返回结果，由核对的人接手`)
+  const cchk = await agent(cchkPrompt(u, inv, cond), { label: `ccheck:${id(u)}`, phase: 'Check', schema: CCHK_SCHEMA })
+  if (!cchk) log(`${id(u)}：压缩后的核对没有返回结果`)
+  if (!cond && !cchk) throw new Error(`condense failed: ${id(u)}`)
+  return {
+    ...prev,
+    condense: {
+      target: u.target, before: cond?.before ?? u.cur, after: cchk?.after ?? cond?.after ?? null, items: cchk?.items ?? inv?.items ?? null,
+      restored: cchk?.restored || [], altered: cchk?.altered || [], removedExamples: (cond?.removedExamples || []).length, removedFigures: cond?.removedFigures || [], restoredFigures: cchk?.restoredFigures || [],
+      figs: cchk ? [cchk.figuresBefore ?? null, cchk.figuresAfter ?? null] : null, checkPassed: cchk?.checkPassed ?? cond?.checkPassed ?? false,
+      verdict: cchk?.verdict || 'unchecked', open: cchk?.open || [], minimum: inv?.minimum ?? null, steps: { inventory: !!inv, condense: !!cond, check: !!cchk },
+    },
+  }
+}
+
 log(`${units.length} 个单元：${units.map(id).join(' ')}`)
 
 const results = await pipeline(
@@ -330,12 +561,20 @@ ${common}
 标题：# 导 科目导读 | Overview，后面是 :::intro，正文只用 #### 小标题，不分节，不写 ## 和 ###。
 
 内容：
-- 本科目在考试中的位置：MBE 的题量和各部分的比重，加州论述题怎么考这一科，是否要求加州法（见官方范围提纲）。
+- 本科目在考试中的位置：MBE 的题量和各部分的比重，加州论述题怎么考这一科，是否要求加州法（见官方范围提纲）。考试的形式以加州律师协会网站现行的说明为准（这个网站在本环境里可以打开：curl -sL https://www.calbar.ca.gov/admissions/examinations/california-bar-examination ；页面里有考试范围 Scope of the California Bar Examination 的链接，同一个网站下的页面都可以用 curl -sL 打开）。今天是 2027 年 1 月；不要凭记忆写考试形式。（下文说“其他网站都打不开”，www.calbar.ca.gov 是例外。）
 - 全科的章节结构：一张概括全科结构的图，再用几段话说明各章讲什么、彼此是什么关系、按什么顺序读。提到各章时用 [[A]] 这样的交叉引用。
 - 通用的分析顺序：遇到这一科的题目，先判断什么、再判断什么（画成流程图）。
 - 贯穿全科的基本概念、审查标准或区分（适合比较的画成图或表）。
 - 旧导读里的其他内容（例如学习方法、与中国法的总体对照）保留并改写。
-${ADDING.length ? `另外几位编辑此刻正在往各章补写下面这些内容，写导读时当作各章已经有了（涉及全科结构的要提到）：\n${ADDING.map((g) => `- ${g.file}${g.code ? '（' + g.code + '）' : ''}：${g.topic}`).join('\n')}\n` : ''}图要多，至少四张。写完后在 ${ROOT} 下运行：${ovCheck}
+- 各章的分量：用一张表列出各章（或官方提纲的各部分）在 MBE 里的比重、加州论述题里考得多不多、复习时花多少力气。比重只写官方范围提纲（content/scope/${S}.txt）或 NCBE 公布的数字（NCBE 的科目提纲写明了各部分各占几分之几）；查不到的写“提纲未给出比例”，不要估计。
+- 本科有“期限与数字对照表”附录的（content/${S}/T-1.md 存在），在导读里用一句话指给读者。
+${ADDING.length ? `各章最近补写了下面这些内容（写导读时涉及全科结构的要提到）：\n${ADDING.map((g) => `- ${g.file}${g.code ? '（' + g.code + '）' : ''}：${g.topic}`).join('\n')}\n` : ''}
+篇幅和写法：
+- 导读是路线图，不是各章的摘要。正文 2500 到 4000 个汉字（不含图里的字；用 python3 /tmp/claude-0/s/947319725202/scratchpad/wf/hanzi.py ${ovFile} 数）。各章的规则不在这里重讲：提到一条规则时只写一句结论，再给交叉引用。全书刚做过压缩，读者要的是紧凑。
+- 每个 #### 小标题写成“#### 中文 | English Name”，是一个独立的知识点（网页上会在左侧自动编号 1、2、3……，不要自己加序号）。
+- 术语第一次出现时写成“中文（English）”，译名以 content/glossary/${S}.tsv 为准。不写 “> ” 开头的英文行（导读没有规则框）。
+- 列表项或段落以一个名称开头、后面再展开的，把名称用一对双下划线标出来，句号或冒号写在外面：“__出题方式__。MBE 的……”。同一个列表里要么每一项都这样写，要么都不写。
+图要多，至少四张。写完后在 ${ROOT} 下运行：${ovCheck}
 把错误全部改正，再通读一遍。只写这一个文件，不要运行 tools/build.mjs。${NET}`, { label: `overview ${S}`, phase: 'Overview', schema: OV_SCHEMA })
       if (!w) throw new Error(`overview failed: ${S}`)
       return { overview: { write: w } }
@@ -353,11 +592,12 @@ ${JSON.stringify(byFile.get(f.name))}
 
 处理规则：
 - 每一条先核实：这项内容是否确实缺失或有误（先在本文件里找，再用 Grep 在 content/${S}/ 全科里找；如果别的章节已经讲清楚，本文件只需加一句交叉引用 [[编号]]，不要重复展开）；审稿人给出的规则是否正确。${NET}
-- 确实缺失的：按规范的写法补进最合适的位置（正文、列表、表格、易错点、加州框或例题；规则结构适合画图的加一张图）。补写的内容要完整准确：规则、要件、主要例外，必要时配一个例题。
-${f.next ? `- 缺的是一个完整的主题、现有各节都放不进去时，可以在本文件末尾新增一节，编号用 ${f.next}（再有就顺延），标题写成 “## ${f.next} 中文标题 | English Title”，按规范第三节的写法写完整：规则框（中英文）、图、要件讲解、例题、易错点。检查脚本会提示“新增了原大纲没有的编号”，这是正常的。` : '- 不要新增带编号的节（## 或 ###），内容并入现有的节。'}
+- 确实缺失的：按规范的写法补进最合适的位置（正文、列表、表格、易错点、加州框或例题；规则结构适合画图的加一张图）。补写的内容要完整准确：规则、要件、主要例外。全书正在压缩篇幅，补写必须精炼：一条规则只在一处讲清楚，不在正文、图、例题、易错点里各说一遍；例题只在不举例就难以理解时配一个，事实和分析各不超过三句；不写沿革、学说争论和背景介绍；易错点只写确有陷阱的。
+${f.next ? `- 缺的是一个完整的主题、现有各节都放不进去时，可以在本文件末尾新增一节，编号用 ${f.next}（再有就顺延），标题写成 “## ${f.next} 中文标题 | English Title”，按规范第三节的写法写：规则框（中英文）、要件讲解，规则结构适合画图的画一张图，例题最多两个，易错点只写确有陷阱的；篇幅以讲清规则为限。检查脚本会提示“新增了原大纲没有的编号”，这是正常的。` : '- 不要新增带编号的节（## 或 ###），内容并入现有的节。'}
 - 有误或矛盾的：改成正确的说法，同一处涉及的规则框中英文、例题、图表一起改。矛盾涉及别的文件时，只改本文件，并在报告的 other_files 一栏写明别的文件应当怎么改（文件名、位置、原文、改后的说法）。
 - 意见不成立的不改，写明理由。
 - 不要删减已有的正确内容，不要改动与这些意见无关的段落。
+- 英文：新写的规则框里写一句英文规则（“> ” 开头）；规则框以外不写单独成行的英文句，术语在括号里注英文即可。
 - 改完后在 ${ROOT} 下运行：${check}
   直到没有错误。
 - 只修改这一个文件，不要运行 tools/build.mjs。`, { label: `fill ${S}/${f.name}`, phase: 'Fill', schema: FILL_SCHEMA })
@@ -373,7 +613,7 @@ ${f.next ? `- 缺的是一个完整的主题、现有各节都放不进去时，
 ${common}
 旧导读：content/_source/${S}/0-1.old.txt；规范：content/AUTHORING.md；样例：content/exemplar.md
 
-检查：法律内容是否准确（MBE 题量和比重、审查标准、基本概念）；对各章的概括是否与各章实际内容一致；旧导读的内容有没有丢；文风是否符合规范第一节；图是否清楚、有没有该画而没画的。每个问题引用原文并给出改法。不要修改任何文件。${NET}`, { label: `overview-review ${S}`, phase: 'Overview', schema: OVR_SCHEMA })
+检查：法律内容是否准确（考试形式对照加州律师协会网站现行的说明核对：curl -sL https://www.calbar.ca.gov/admissions/examinations/california-bar-examination ，这个网站在本环境里可以打开，下文说“其他网站都打不开”，它是例外；MBE 题量和比重、审查标准、基本概念；比重的数字要能在官方范围提纲 content/scope/${S}.txt 或 NCBE 的科目提纲里找到，找不到出处的数字要指出来）；对各章的概括是否与各章实际内容一致，交叉引用指向的章节是否确实讲这个内容；旧导读的内容有没有丢；文风是否符合规范第一节；图是否清楚、有没有该画而没画的；篇幅是否在 2500 到 4000 个汉字之间，有没有把各章的规则重讲一遍（应当只写一句结论加交叉引用）；每个 #### 是否是独立的知识点并带英文名；有没有 “> ” 开头的英文行（不应当有）；行首的小标题是否按“__名称__。”标出、同一个列表是否一致。每个问题引用原文并给出改法。不要修改任何文件。${NET}`, { label: `overview-review ${S}`, phase: 'Overview', schema: OVR_SCHEMA })
       let fx = null
       if (rv?.issues?.length) {
         fx = await agent(`你是一本中文的加州律师考试教材的定稿编辑。请按下面的审稿意见修改「${NAME}」的科目导读 ${ovFile}（工作目录 ${ROOT}）。先读 content/AUTHORING.md 和这个文件。
@@ -403,13 +643,17 @@ ${JSON.stringify(r.applied)}
     if (!rc) log(`${S}/${f.name}：补写内容的复核没有返回结果`)
     return { fill: r, recheck: rc }
   },
+  // 2b. Condense (inventory → condense → independent check), when asked for.
+  condenseStage,
   // 3. Add English.
   async (prev, u) => {
+    if (cfg.fillOnly || CONDENSE_ONLY) return prev
     const enrich = await agent(enrichPrompt(u), { label: `enrich:${id(u)}`, phase: 'Enrich', schema: ENRICH_SCHEMA })
     if (!enrich) throw new Error(`enrich failed: ${id(u)}`)
     return { ...prev, enrich }
   },
   async (prev, u) => {
+    if (cfg.fillOnly || CONDENSE_ONLY) return prev
     const [law, integrity, figure] = await parallel([
       () => agent(lawPrompt(u), { label: `law:${id(u)}`, phase: 'Review', schema: FINDINGS_SCHEMA }),
       () => agent(integrityPrompt(u), { label: `integrity:${id(u)}`, phase: 'Review', schema: FINDINGS_SCHEMA }),
@@ -425,6 +669,7 @@ ${JSON.stringify(r.applied)}
     return { ...prev, findings, reviewMissing: missing.length ? `前面的${missing.join('、')}没有完成` : '', lawSummary: law?.summary || '', integritySummary: integrity?.summary || '', figureSummary: figure?.summary || '' }
   },
   async (prev, u) => {
+    if (cfg.fillOnly || CONDENSE_ONLY) return prev
     let fix = null
     if (prev.findings.length) {
       fix = await agent(fixPrompt(u, prev.findings, prev.enrich), { label: `fix:${id(u)}`, phase: 'Fix', schema: FIX_SCHEMA })
@@ -433,6 +678,8 @@ ${JSON.stringify(r.applied)}
     return { ...prev, fix }
   },
   async (prev, u) => {
+    if (cfg.fillOnly) return { unit: id(u), fillOnly: true, fill: prev.fill ? { applied: prev.fill.applied.length, rejected: prev.fill.rejected, open: prev.fill.open_questions || [], otherFiles: prev.fill.other_files || [] } : null, recheck: prev.recheck ?? null }
+    if (CONDENSE_ONLY) return { unit: id(u), condenseOnly: true, condense: prev.condense ?? null }
     const verify = await agent(verifyPrompt(u, prev.findings, prev.fix, prev.reviewMissing + (prev.findings.length && !prev.fix ? '；按审稿意见修改的一步没有完成，下面的意见都还没有处理' : '')), { label: `verify:${id(u)}`, phase: 'Verify', schema: VERIFY_SCHEMA })
     const count = (sev) => prev.findings.filter((f) => f.severity === sev).length
     const out = {
@@ -440,6 +687,7 @@ ${JSON.stringify(r.applied)}
       fill: prev.fill ? { applied: prev.fill.applied.length, rejected: prev.fill.rejected, open: prev.fill.open_questions || [], otherFiles: prev.fill.other_files || [] } : null,
       recheck: prev.recheck ?? null,
       overview: prev.overview ?? null,
+      condense: prev.condense ?? null,
       enLines: prev.enrich.enLines,
       corrections: prev.enrich.corrections,
       findings: { high: count('high'), medium: count('medium'), low: count('low'), figure: prev.findings.filter((f) => f.from === 'figure').length },
@@ -465,6 +713,7 @@ return {
   units: units.length,
   completed: done.length,
   failed,
-  needsWork: done.filter((r) => !r.verify || r.verify.verdict !== 'ok' || !r.verify.checkPassed).map((r) => r.unit),
+  needsWork: done.filter((r) => (r.condense && (r.condense.verdict !== 'ok' || !r.condense.checkPassed)) || (!r.fillOnly && !r.condenseOnly && (!r.verify || r.verify.verdict !== 'ok' || !r.verify.checkPassed))).map((r) => r.unit),
+  condensed: done.filter((r) => r.condense).map((r) => ({ unit: r.unit, before: r.condense.before, after: r.condense.after, target: r.condense.target, verdict: r.condense.verdict, restored: r.condense.restored.length, altered: r.condense.altered.length })),
   results: done,
 }

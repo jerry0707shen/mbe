@@ -141,3 +141,10 @@ conlaw/O-1
 criminal/G-2
 criminal/L-1
 criminal/O-1
+civpro/0-1
+conlaw/0-1
+contracts/0-1
+criminal/0-1
+evidence/0-1
+property/0-1
+torts/0-1

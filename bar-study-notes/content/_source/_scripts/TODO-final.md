@@ -52,3 +52,20 @@ collect.py 现在也收 unify（apply/confirm）阶段的 open_questions；recor
 版式：design/BRIEF.md 是方案 B 定稿的任务书；流程 design-b-final（wf/design-b-final.js）产出 design/themes/bf.css；之后 wf/design-apply.js 在沙盒里并入 reader.css（要先把它的说明改成定稿的要求，样章基准改成新样章的数字），验证后复制进仓库；更新预览 artifact（slug 3593bbe8-…，原地更新）；删除 themes/a、c、d 和 sample-v1.html、sample-v2.js。
 最终文档：AUTHORING.final.md 要按新规范重写一遍（ENGLISH2 并入；`__小标题__`；知识点编号；“一条规则只在一处讲全”的篇幅要求；附录），用一个带审稿的流程做。
 要告诉读者的决定：旧模板的单元先补完英文再删（已在跑的不打断）；行首小标题用显式标记，由精简环节逐章标；知识点序号由构建工具生成；每章精简目标按公式；图表的编号回到图题行；长版本留在 git 历史里（提交 3c3a294、ba1ee1e 及其后的存档）。
+
+## 2027-01-02 10:35 UTC 追加：图表渲染层面的共性问题（多位图表审稿人独立指出，放在版式落地之后单独做一轮）
+在版式沙盒里、版式并入 reader.css 之后做，改 reader.css 第 5 节和 tools/lib/diagram.mjs，用 figcheck 全书量测 + 截图验证“没有一张图变差”：
+1. 拆词：图里的文字和图题用了 text-wrap: balance，窄框里把中文词拆成两行、英文前留孤字（例：图 G-54 手机上“推 / 论 inferred from intent”；“判断要约所邀请的承/诺方式”）。审稿人试过的办法：diagram.mjs 的 t() 里用 Intl.Segmenter('zh', {granularity:'word'}) 分词，2–4 字的词内部用 U+2060 连起来；词典里没有的法律术语（要约、返还、有偿）用各科术语表的中文补。试验补丁：scratchpad/trial/word-joiner.diff、scratchpad/trial/out8/。要验证：页内查找、复制、搜索索引不受影响。.dg .cite 允许引注折行（“FRE / 804(a)”）也一并处理。
+2. 手机上带出口的流程图：出口框排在主线上，下一步的箭头看起来像从出口框引出（图 序2-2、序2-7、B-1 的流程图）。试验样式：scratchpad/trial/flow-narrow.css、scratchpad/trial/out5/，以及 scratchpad/p2-1-exp/。
+3. relation 图：连线加了 tone 之后箭头不跟着变色；timeline 带色标签里 ==数字== 的红色与 bad 的红色太接近。
+4. columns 各栏栏头不等高，标题折行数不同就错位（图 G-61、G-64）。
+5. 四列表在手机上：一列没有长词、其余列有英文长词时，那一列被挤到每行三四个字（表 G-22、表 序2-3）。
+6. AUTHORING.md 说 relation 三列以内手机上不用横向滚动：实测 390px 上三列一定滚动，两列才不滚。定稿规范时改。
+7. figshots 对 ladder 图把一层的正文和注连在一起量，报“文字过长”的误报（图 B-10）。
+
+## 2027-01-02 10:40 UTC 追加
+- 七科的科目导读（0-1.md）已在 10:38 启动（complete-<科>-ov，--en2）：完成后不走精简（模板里 overview 不压缩），after.py 对 complete-*-ov 会按旧流程处理成 condense-only：**不要对导读运行 after.py 的精简**，只需确认 check --en2 通过、stripen 无残留。
+- 工具沙盒的实现代理发现仓库的 tools 与原始副本不同，正在查原因；已在 toolsdev/COORDINATOR-NOTE.md 和 SPEC.md 顶部说明是协调方有意复制的。若仓库 tools 被还原：git checkout HEAD -- bar-study-notes/tools bar-study-notes/reader.css。
+- 版式落地流程已按新要求改好：wf/design-apply.js（试跑 wf/_run10.mjs）；沙盒准备步骤：mksite → design/apply/marklead.py --write（仅沙盒）→ build → 端口 8772 → build-sample → shots current / bf（参考截图和高度）→ figcheck 基线。
+- 图表渲染共性问题流程：wf/fig-polish.js（试跑 wf/_run14.mjs），在版式落地后的同一沙盒里跑。
+- 考试形式的权威来源：www.calbar.ca.gov 可访问（2027 年 2 月考试：MBE 200 题 + 书面部分用 ExamSoft）。

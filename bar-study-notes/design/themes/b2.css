@@ -57,7 +57,7 @@ body { line-height: var(--lh); }
 
 /* 章：朱红实心大块立在章标题下面的粗线上，粗线横贯左栏和正文 */
 .ch-head { position: relative; display: block; margin-left: calc(-1 * var(--gut)); padding: 0 0 .4rem var(--gut); border-bottom: 2px solid var(--strong); }
-.ch-code { right: calc(100% - var(--lab)); bottom: 0; display: block; min-width: 2.5rem; height: 2.5rem; padding: 0 .3rem; border-radius: 3px 3px 0 0; background: var(--accent); color: var(--on-mark); font-size: 1.6rem; font-weight: 800; line-height: 2.5rem; }
+.ch-code { right: calc(100% - var(--lab)); bottom: 0; display: block; min-width: 2.7rem; height: 2.7rem; padding: 0 .3rem; border-radius: 3px 3px 0 0; background: var(--accent); color: var(--on-mark); font-size: 1.7rem; font-weight: 800; line-height: 2.7rem; }
 .ch-head h1 { font-size: 1.8rem; padding-top: 0; }
 .ch-head h1 .en { display: inline; margin: 0 0 0 .75em; font-size: .52em; }
 .ch-intro { margin: .6rem 0 .3rem; font-size: 1rem; }
@@ -67,18 +67,18 @@ body { line-height: var(--lh); }
 .ch-toc a { padding: .08em 0; }
 .ch-toc .en { font-size: .92em; }
 
-/* 节：一条横贯左栏和正文的细线，朱红实心块里反白的节号 */
-.sec { position: relative; margin-top: 1.4rem; padding-top: .6rem; }
+/* 节：一条横贯左栏和正文的细线，朱红的签从线上挂下来，里面反白的节号与标题的字上下居中 */
+.sec { position: relative; margin-top: 1.4rem; padding-top: .5rem; }
 .sec::before { content: ""; position: absolute; top: 0; right: 0; left: calc(-1 * var(--gut)); border-top: 1px solid var(--strong); }
 .sec-h { position: relative; gap: 0 .75em; font-size: 1.4667rem; padding-bottom: 0; margin-bottom: .4rem; border-bottom: 0; }
-.sec-h .code { top: .1533rem; height: 1.6rem; padding: 0 .42em; border-radius: 3px; background: var(--accent); color: var(--on-mark); font-size: 1rem; font-weight: 800; line-height: 1.6rem; }
+.sec-h .code { top: -.5rem; padding: .9533rem .45em .3rem; border-radius: 0 0 3px 3px; background: var(--accent); color: var(--on-mark); font-size: 1rem; font-weight: 800; line-height: 1; }
 .sec-h .en { font-size: .6em; }
 .freq { align-self: baseline; padding: 0 0 0 1em; border: 0; border-radius: 0; font-size: .7334rem; letter-spacing: .08em; }
 
-/* 小节：只在正文栏上方画一条浅线，朱红线框里朱红的小节号 */
+/* 小节：只在正文栏上方画一条浅线，左栏里一个朱红实心小块，反白的小节号 */
 .sub { margin-top: 1.2rem; padding-top: .55rem; border-top: 1px solid var(--faint); }
 .sub-h { position: relative; gap: 0 .75em; font-size: 1.2rem; margin-bottom: .3rem; }
-.sub-h .code { top: .1133rem; height: 1.3334rem; padding: 0 .36em; border: 1.5px solid var(--accent); border-radius: 3px; color: var(--accent); font-size: .8667rem; font-weight: 800; line-height: calc(1.3334rem - 3px); }
+.sub-h .code { top: .1133rem; height: 1.3334rem; padding: 0 .4em; border-radius: 3px; background: var(--accent); color: var(--on-mark); font-size: .8667rem; font-weight: 800; line-height: 1.3334rem; }
 .sub-h .en { font-size: .72em; }
 
 /* 知识点：墨色实心小方块里反白的序号；没有序号的（附录）退回一个不带数字的小方块 */
@@ -187,7 +187,7 @@ a.xref:hover { color: var(--accent); }
   .sec-h { gap: 0 .5em; font-size: 1.3334rem; }
   .sub-h { gap: 0 .5em; font-size: 1.1667rem; }
   .topic, :root[data-examples="core"] .topic { font-size: 1.0334rem; }
-  .sec-h .code { margin: .0667rem 0 0; }
+  .sec-h .code { margin: -.5rem 0 0; padding-top: .8667rem; }
   .sub-h .code { margin: .0917rem 0 0; }
   .topic .tno { margin: .0717rem 0 0; }
   .sec-h .ttl { max-width: calc(100% - 3.6rem); }

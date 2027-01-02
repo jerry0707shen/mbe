@@ -33,7 +33,7 @@ const NAME = cfg.subjectName
 const files = cfg.files
 const fileList = files.map((f) => `content/${S}/${f.name}.md（${f.codes.length ? f.codes[0] + (f.codes.length > 1 ? ' 至 ' + f.codes[f.codes.length - 1] : '') : '章首'}）`).join('\n')
 const ovFile = `content/${S}/0-1.md`
-const ovCheck = `node tools/check.mjs ${ovFile}`
+const ovCheck = `node tools/check.mjs ${ovFile}` + (EN2 ? ' --en2' : '')
 const common = `工作目录：${ROOT}
 这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「${NAME}」一科，读者把它当唯一的教材。全科各章的源文件：
 ${fileList}
@@ -561,12 +561,20 @@ ${common}
 标题：# 导 科目导读 | Overview，后面是 :::intro，正文只用 #### 小标题，不分节，不写 ## 和 ###。
 
 内容：
-- 本科目在考试中的位置：MBE 的题量和各部分的比重，加州论述题怎么考这一科，是否要求加州法（见官方范围提纲）。
+- 本科目在考试中的位置：MBE 的题量和各部分的比重，加州论述题怎么考这一科，是否要求加州法（见官方范围提纲）。考试的形式以加州律师协会网站现行的说明为准（这个网站在本环境里可以打开：curl -sL https://www.calbar.ca.gov/admissions/examinations/california-bar-examination ；页面里有考试范围 Scope of the California Bar Examination 的链接，同一个网站下的页面都可以用 curl -sL 打开）。今天是 2027 年 1 月；不要凭记忆写考试形式。（下文说“其他网站都打不开”，www.calbar.ca.gov 是例外。）
 - 全科的章节结构：一张概括全科结构的图，再用几段话说明各章讲什么、彼此是什么关系、按什么顺序读。提到各章时用 [[A]] 这样的交叉引用。
 - 通用的分析顺序：遇到这一科的题目，先判断什么、再判断什么（画成流程图）。
 - 贯穿全科的基本概念、审查标准或区分（适合比较的画成图或表）。
 - 旧导读里的其他内容（例如学习方法、与中国法的总体对照）保留并改写。
-${ADDING.length ? `另外几位编辑此刻正在往各章补写下面这些内容，写导读时当作各章已经有了（涉及全科结构的要提到）：\n${ADDING.map((g) => `- ${g.file}${g.code ? '（' + g.code + '）' : ''}：${g.topic}`).join('\n')}\n` : ''}图要多，至少四张。写完后在 ${ROOT} 下运行：${ovCheck}
+- 各章的分量：用一张表列出各章（或官方提纲的各部分）在 MBE 里的比重、加州论述题里考得多不多、复习时花多少力气。比重只写官方范围提纲（content/scope/${S}.txt）或 NCBE 公布的数字（NCBE 的科目提纲写明了各部分各占几分之几）；查不到的写“提纲未给出比例”，不要估计。
+- 本科有“期限与数字对照表”附录的（content/${S}/T-1.md 存在），在导读里用一句话指给读者。
+${ADDING.length ? `各章最近补写了下面这些内容（写导读时涉及全科结构的要提到）：\n${ADDING.map((g) => `- ${g.file}${g.code ? '（' + g.code + '）' : ''}：${g.topic}`).join('\n')}\n` : ''}
+篇幅和写法：
+- 导读是路线图，不是各章的摘要。正文 2500 到 4000 个汉字（不含图里的字；用 python3 /tmp/claude-0/s/947319725202/scratchpad/wf/hanzi.py ${ovFile} 数）。各章的规则不在这里重讲：提到一条规则时只写一句结论，再给交叉引用。全书刚做过压缩，读者要的是紧凑。
+- 每个 #### 小标题写成“#### 中文 | English Name”，是一个独立的知识点（网页上会在左侧自动编号 1、2、3……，不要自己加序号）。
+- 术语第一次出现时写成“中文（English）”，译名以 content/glossary/${S}.tsv 为准。不写 “> ” 开头的英文行（导读没有规则框）。
+- 列表项或段落以一个名称开头、后面再展开的，把名称用一对双下划线标出来，句号或冒号写在外面：“__出题方式__。MBE 的……”。同一个列表里要么每一项都这样写，要么都不写。
+图要多，至少四张。写完后在 ${ROOT} 下运行：${ovCheck}
 把错误全部改正，再通读一遍。只写这一个文件，不要运行 tools/build.mjs。${NET}`, { label: `overview ${S}`, phase: 'Overview', schema: OV_SCHEMA })
       if (!w) throw new Error(`overview failed: ${S}`)
       return { overview: { write: w } }
@@ -605,7 +613,7 @@ ${f.next ? `- 缺的是一个完整的主题、现有各节都放不进去时，
 ${common}
 旧导读：content/_source/${S}/0-1.old.txt；规范：content/AUTHORING.md；样例：content/exemplar.md
 
-检查：法律内容是否准确（MBE 题量和比重、审查标准、基本概念）；对各章的概括是否与各章实际内容一致；旧导读的内容有没有丢；文风是否符合规范第一节；图是否清楚、有没有该画而没画的。每个问题引用原文并给出改法。不要修改任何文件。${NET}`, { label: `overview-review ${S}`, phase: 'Overview', schema: OVR_SCHEMA })
+检查：法律内容是否准确（考试形式对照加州律师协会网站现行的说明核对：curl -sL https://www.calbar.ca.gov/admissions/examinations/california-bar-examination ，这个网站在本环境里可以打开，下文说“其他网站都打不开”，它是例外；MBE 题量和比重、审查标准、基本概念；比重的数字要能在官方范围提纲 content/scope/${S}.txt 或 NCBE 的科目提纲里找到，找不到出处的数字要指出来）；对各章的概括是否与各章实际内容一致，交叉引用指向的章节是否确实讲这个内容；旧导读的内容有没有丢；文风是否符合规范第一节；图是否清楚、有没有该画而没画的；篇幅是否在 2500 到 4000 个汉字之间，有没有把各章的规则重讲一遍（应当只写一句结论加交叉引用）；每个 #### 是否是独立的知识点并带英文名；有没有 “> ” 开头的英文行（不应当有）；行首的小标题是否按“__名称__。”标出、同一个列表是否一致。每个问题引用原文并给出改法。不要修改任何文件。${NET}`, { label: `overview-review ${S}`, phase: 'Overview', schema: OVR_SCHEMA })
       let fx = null
       if (rv?.issues?.length) {
         fx = await agent(`你是一本中文的加州律师考试教材的定稿编辑。请按下面的审稿意见修改「${NAME}」的科目导读 ${ovFile}（工作目录 ${ROOT}）。先读 content/AUTHORING.md 和这个文件。

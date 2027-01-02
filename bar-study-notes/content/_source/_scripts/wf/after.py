@@ -50,6 +50,11 @@ for tid in ids:
             code, o = sh(f'node tools/check.mjs content/{s}/{u}.md --en2', cwd=ROOT)
             last = [l for l in o.split('\n') if l.strip()][-1] if o.strip() else ''
             print('  check', u, 'exit', code, '|', last[:170])
+    if '0-1' in done:
+        # The subject overview is short by design and was written to the final format: nothing to condense.
+        print('  overview: written to the final format, no condensation; next for it is the unify stage')
+        done = [u for u in done if u != '0-1']
+        if not done: continue
     flag = '--condense' if kind == 'fill' else '--condense-only'
     prefix = 'finish' if kind == 'fill' else 'condense'
     code, o = sh(f'python3 {WF}mkcomplete.py complete {s} - --like units:{",".join(done)} --tag {tag} {flag}', cwd=S)
