@@ -155,7 +155,73 @@ export function validateDiagram(spec, fail) {
         if (e.arrow && !['end', 'both', 'none'].includes(e.arrow)) fail(`edges[${k}].arrow 只能是 end / both / none`);
         toneOk(e.tone, `edges[${k}]`);
       });
+      relationGeometry(spec, fail);
       break;
+    }
+  }
+}
+
+// A relation drawing is only readable when its straight connectors stay clear
+// of the other boxes and of one another, so the layout is checked on the grid.
+function relationGeometry(spec, fail) {
+  if (!Array.isArray(spec.nodes) || !Array.isArray(spec.edges)) return;
+  const BW = NODE_W, BH = 50, SX = NODE_W + GAP_X, SY = BH + GAP_Y;
+  const pos = new Map();
+  for (const n of spec.nodes) {
+    if (!Number.isInteger(n.col) || !Number.isInteger(n.row) || !n.id) return;
+    pos.set(n.id, { x: (n.col - 1) * SX, y: (n.row - 1) * SY, n });
+  }
+  const name = (id) => `“${plain(String(pos.get(id)?.n.text ?? id))}”`;
+  const segs = [];
+  const pairs = new Map();
+  spec.edges.forEach((e, k) => {
+    const a = pos.get(e.from), b = pos.get(e.to);
+    if (!a || !b || a === b) return;
+    const key = [e.from, e.to].sort().join('|');
+    pairs.set(key, (pairs.get(key) || 0) + 1);
+    segs.push({ k, e, a, b, key });
+  });
+  for (const [key, n] of pairs) {
+    if (n > 2) { const [p, q] = key.split('|'); fail(`${name(p)} 与 ${name(q)} 之间有 ${n} 条连线，最多两条；把内容合并到标签里`); }
+  }
+  // Connector through a third box.
+  const hitsBox = (s, c) => {
+    const hw = BW / 2 + 6, hh = BH / 2 + 6;
+    let t0 = 0, t1 = 1;
+    const dx = s.b.x - s.a.x, dy = s.b.y - s.a.y;
+    for (const [p, q] of [[-dx, s.a.x - (c.x - hw)], [dx, (c.x + hw) - s.a.x], [-dy, s.a.y - (c.y - hh)], [dy, (c.y + hh) - s.a.y]]) {
+      if (p === 0) { if (q < 0) return false; continue; }
+      const r = q / p;
+      if (p < 0) { if (r > t1) return false; if (r > t0) t0 = r; } else { if (r < t0) return false; if (r < t1) t1 = r; }
+    }
+    return t0 <= t1;
+  };
+  for (const s of segs) {
+    for (const [id, c] of pos) {
+      if (id === s.e.from || id === s.e.to) continue;
+      if (hitsBox(s, c)) fail(`edges[${s.k}]（${name(s.e.from)} 到 ${name(s.e.to)}）的连线会穿过节点 ${name(id)}，请调整节点的 col / row`);
+    }
+  }
+  // Connectors crossing each other away from a shared end.
+  const cross = (p, q) => {
+    const d = (a, b, c) => (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
+    const d1 = d(p.a, p.b, q.a), d2 = d(p.a, p.b, q.b), d3 = d(q.a, q.b, p.a), d4 = d(q.a, q.b, p.b);
+    return d1 * d2 < 0 && d3 * d4 < 0;
+  };
+  const seen = new Set();
+  for (let i = 0; i < segs.length; i++) {
+    for (let j = i + 1; j < segs.length; j++) {
+      const p = segs[i], q = segs[j];
+      if (p.key === q.key) continue;
+      if (cross(p, q)) fail(`edges[${p.k}] 与 edges[${q.k}] 的连线交叉，请调整节点位置，让连线不相交`);
+      // Labels sit at the midpoints; two labels at almost the same spot overlap.
+      if (p.e.label && q.e.label) {
+        const mx = (s) => (s.a.x + s.b.x) / 2, my = (s) => (s.a.y + s.b.y) / 2;
+        if (Math.abs(mx(p) - mx(q)) < 84 && Math.abs(my(p) - my(q)) < 20 && !seen.has(`${i},${j}`)) {
+          seen.add(`${i},${j}`);
+          fail(`edges[${p.k}] 与 edges[${q.k}] 的标签会重叠，请调整节点位置或去掉其中一个标签`);
+        }
+      }
     }
   }
 }

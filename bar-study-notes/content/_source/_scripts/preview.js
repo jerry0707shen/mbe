@@ -1,0 +1,22 @@
+const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch();
+  const BASE = 'http://127.0.0.1:8765/bar-study-notes/';
+  let ctx = await browser.newContext({ viewport: { width: 1280, height: 1500 }, deviceScaleFactor: 2 });
+  let page = await ctx.newPage();
+  await page.goto(BASE + '#torts-a1', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: 'preview/新版-电脑-A.1殴击.png' });
+  await page.goto(BASE + '#torts-a2', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: 'preview/新版-电脑-A.2威吓.png' });
+  await ctx.close();
+  ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 });
+  page = await ctx.newPage();
+  await page.goto(BASE + '#torts-a2', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(300);
+  await page.evaluate(() => scrollBy(0, 330));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: 'preview/新版-手机-A.2威吓.png' });
+  await browser.close();
+})();
