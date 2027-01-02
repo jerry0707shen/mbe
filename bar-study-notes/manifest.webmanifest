@@ -1,13 +1,13 @@
 {
-  "name": "CA Bar 七科合订本通俗精讲笔记",
+  "name": "CA Bar 七科合订本笔记",
   "short_name": "七科合订本笔记",
   "lang": "zh-CN",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f8fb",
-  "theme_color": "#f6f8fb",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "../study-notes-icons/icon-192.png?v=berkeley-20261210",
