@@ -79,8 +79,8 @@ body { line-height: var(--lh); }
 .sec-h .en { font-size: .6em; }
 /* 考频：节和小节标题第一行行尾靠右的小字，标题的右边给它让出位置。它前面垫一个和标题同字号、同行高的空字，落在标题第一行的基线上 */
 :is(.sec-h, .sub-h):has(.freq) { padding-right: 2.5rem; }
-.freq { position: absolute; top: 0; right: 0; margin: 0; padding: 0; border: 0; border-radius: 0; font-size: .7334rem; letter-spacing: 0; white-space: nowrap; }
-.freq::before { content: "\200B"; font-size: var(--hs); line-height: 1.3; }
+:is(.sec-h, .sub-h) > .freq { position: absolute; top: 0; right: 0; margin: 0; padding: 0; border: 0; border-radius: 0; font-size: .7334rem; letter-spacing: 0; white-space: nowrap; }
+:is(.sec-h, .sub-h) > .freq::before { content: "\200B"; font-size: var(--hs); line-height: 1.3; }
 
 /* 小节：只在正文栏上方画一条灰线，左栏里一个朱红实心小块，反白的小节号 */
 .sub { margin-top: 1.2rem; padding-top: .55rem; border-top: 1px solid var(--faint); }
@@ -89,7 +89,7 @@ body { line-height: var(--lh); }
 .sub-h .en { font-size: .72em; }
 
 /* 知识点：墨色实心小方块里反白的序号，两位数时向左加宽；没有序号的（附录）是一个不带数字的小方块 */
-.topic { font-size: 1.0667rem; margin: .8rem 0 0 !important; padding-left: 0; }
+.topic { position: relative; font-size: 1.0667rem; margin: .8rem 0 0 !important; padding-left: 0; }
 :root[data-examples="core"] .topic { font-size: 1.0667rem; }
 .book .topic + p { margin-top: .3rem; }
 .topic::before { content: none; }
@@ -112,13 +112,13 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .lead { font-weight: 600; color: var(--strong); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: .24em; }
 .lead strong { font-weight: inherit; }
 /* 行尾：全书左对齐，字距处处一样。正文里的行内英文断不了词、条文号折不了行，现在两端对齐会把一部分行的字距拉开一两成。
-   构建工具给行内英文套上 lang="en"、把条文号里“§”后面的空格换成不换行空格以后，去掉下面这一段两头的注释符号：
-   正文栏一行排得下 48 个字以上（电脑上默认和加宽的版心）时两端对齐，再窄仍然左对齐；图表里不两端对齐。
+   构建工具给行内英文套上 lang="en"、把条文号里“§”后面的空格换成不换行空格以后，把下面注释里的这一段放出来：
+   正文栏一行排得下 48 个字以上（电脑上默认和加宽的版心）时两端对齐，英文可以断词，条文号可以折行；再窄仍然左对齐；图表里不对齐、不断词。 */
+/*
 .book { container: book / inline-size; }
 @container book (min-width: 53rem) {
-  .book :is(.chapter, .sec, .sub, .ch-intro) > :is(p, ul, ol), .box { text-align: justify; }
-  .fig, .tbl { text-align: start; }
-  .box .en, .book :is(p, li) [lang="en"] { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3; }
+  .book :is(.chapter, .sec, .sub, .ch-intro) > :is(p, ul, ol), .box { text-align: justify; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3; -webkit-hyphenate-limit-before: 3; -webkit-hyphenate-limit-after: 3; }
+  .fig, .tbl { text-align: start; -webkit-hyphens: manual; hyphens: manual; }
   .cite { white-space: normal; }
 }
 */
@@ -218,8 +218,8 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .topic > .ttl:first-child::before { right: auto; left: -13px; top: .3717rem; }
   /* 考频排在英文那一行的右端，排不下才另起一行 */
   :is(.sec-h, .sub-h):has(.freq) { padding-right: 0; }
-  .freq { position: static; align-self: baseline; margin-left: auto; }
-  .freq::before { content: none; }
+  :is(.sec-h, .sub-h) > .freq { position: static; align-self: baseline; margin-left: auto; }
+  :is(.sec-h, .sub-h) > .freq::before { content: none; }
   /* 标签嵌在行首，比电脑上大一号；竖线退到页边 */
   .box-tag { display: inline; width: auto; margin: 0 .55em 0 0; font-size: .8rem; }
   .box::before { left: -9px; }
