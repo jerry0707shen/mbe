@@ -1,67 +1,397 @@
 {
  "byFile": {
   "property": {
+   "A-1": [
+    {
+     "line": 347,
+     "en": "Forfeiture Restraint",
+     "found": "丧失型限制",
+     "glossary": "失权型限制",
+     "text": "- **丧失型限制**（forfeiture restraint）：规定受让人一旦转让，地产就归第三人或者回到授予人（grantor）。"
+    },
+    {
+     "line": 10,
+     "en": "merger",
+     "found": "最后是合并",
+     "glossary": null,
+     "variants": [
+      "最后是合并",
+      "合并",
+      "混同"
+     ],
+     "text": "普通法把一块土地的所有权按时间切成先后相接的几段：现在有权占有土地的人持有**现有地产**（present estate），要等前一段结束才能占有的人持有**将来权益**（future interest）。本章先讲现有地产，包括绝对的非限嗣继承地产（fee simple absolute）及其转让限制（restrain"
+    },
+    {
+     "line": 1020,
+     "en": "waiver",
+     "found": "可能被认定为放弃权利",
+     "glossary": null,
+     "variants": [
+      "定为放弃权利",
+      "可能因弃权",
+      "弃权",
+      "即构成弃权"
+     ],
+     "text": "- 授予人一直不行使的，受让人的地产一直存续。授予人明知事件已经发生而长期不行使，可能被认定为放弃权利（waiver），或者受成文法规定的期限限制（见 [[A.8]]）。"
+    }
+   ],
+   "B-1": [
+    {
+     "line": 1067,
+     "en": "Contribution",
+     "found": "费用补偿",
+     "glossary": "分担",
+     "text": "房地产税和按揭还款如果无人支付，土地会被税款拍卖或者止赎，全体共有人都会失去土地。这类费用由各共有人按份额分担；垫付超过自己份额的共有人可以随时起诉，请求其他共有人分担，这一请求权称为**费用补偿**（contribution）。这里的按揭是指负担整块土地的按揭，例如全体共有人共同设定的，或者取得土地时已经存在的；一名"
+    },
+    {
+     "line": 491,
+     "en": "severance",
+     "found": "切断",
+     "glossary": null,
+     "variants": [
+      "切断",
+      "分离",
+      "从土地上分离"
+     ],
+     "text": "**切断**（severance）是指某一联合共有人的权益脱离联合共有，成为按份共有的份额。四个统一中的任何一项被破坏，都导致切断；最常见的是权益转给了别人，受让人取得权益的时间和依据的文书与其他联合共有人不同。切断之后，这一份额不再受生存者取得权支配，可以遗赠和继承。联合共有人的权益相等，被切断的份额就是按人数平分的"
+    },
+    {
+     "line": 1091,
+     "en": "improvement",
+     "found": "改良",
+     "glossary": null,
+     "variants": [
+      "改良",
+      "上建造改良物"
+     ],
+     "text": "**改良**（improvement）是指加建、翻新等增加土地价值而并非维持土地所必需的支出。共有人无权把改良强加给其他人：没有约定时，改良的费用不能请求分担，共有期间不能，分割时也不能。"
+    }
+   ],
+   "C-1": [
+    {
+     "line": 65,
+     "en": "Abandonment",
+     "found": "弃租",
+     "glossary": "抛弃",
+     "text": "普通法主要把租约看作地产权益的移转，由此得出一批对承租人不利的规则：双方的义务相互独立，出租人不修缮，承租人仍须付租；出租人不担保房屋的状况；承租人**弃租**（abandonment）后，出租人不必另行出租。现代法更多地按合同处理租约，居住适宜默示担保（见 [[C.6]]）和出租人的减损义务（见 [[C.10]]）都"
+    },
+    {
+     "line": 702,
+     "en": "Abandonment",
+     "found": "构成弃租",
+     "glossary": "抛弃",
+     "text": "承租人无正当理由搬走并停付租金的，构成弃租（abandonment）。弃租视为交还租约的要约，后果取决于出租人是否接受。出租人接受的，租约终止，承租人不再对此后的租金负责（见 [[C.15]]）。出租人拒绝的，租约继续，承租人仍负付租义务，但多数州要求出租人采取合理措施另行出租，以减轻损失，这就是出租人的**减损义务*"
+    },
+    {
+     "line": 652,
+     "en": "waiver",
+     "found": "弃权",
+     "glossary": null,
+     "variants": [
+      "定为放弃权利",
+      "可能因弃权",
+      "弃权",
+      "即构成弃权"
+     ],
+     "text": "出租人知道承租人的违约已经足以终止租约，仍然收取违约之后到期的租金的，视为放弃就这一次违约终止租约的权利，这称为**弃权**（waiver）。收租表明出租人承认租约继续有效，与主张租约已因违约而终止不能并存。弃权的成立和范围受三点限制："
+    }
+   ],
    "C-2": [
     {
-     "line": 378,
+     "line": 375,
      "en": "Abandonment",
      "found": "弃租",
      "glossary": "抛弃",
      "text": "要件不全而搬离的，构成没有正当理由的**弃租**（abandonment），租金照付；接下来按交还租约（见 [[C.15]]）和减损义务（见 [[C.10]]）分析。搬离的承租人因此要承担一种风险：法院事后可能认定干扰不够严重，或者等待的时间不够长。"
     },
     {
-     "line": 922,
-     "en": "Release",
-     "found": "只有出租人明示免除",
-     "glossary": "书面放弃",
-     "text": "转让之后，原承租人与出租人之间不再有财产相对性，但合同相对性仍在，他对整个租期的租金继续负责，包括受让人及其后手的欠租。只有出租人明示免除（release），或者三方成立**合同更替**（novation），由受让人取代原承租人，这一责任才消灭（见 [[contracts:E.12]]）。出租人同意转让、收下受让人的租"
+     "line": 1819,
+     "en": "Penalty",
+     "found": "罚金",
+     "glossary": "惩罚性违约金",
+     "text": "- 不能一律没收。租约约定“一有违约，押金全部没收，不问实际损失多少”的，按**罚金**（penalty）处理，不能强制执行（见 [[contracts:H.10]]）；出租人只能扣除实际损失。"
     },
     {
-     "line": 1578,
-     "en": "Surrender",
-     "found": "接受交还",
-     "glossary": "交还租约",
-     "text": "- 接受交还（surrender）。租约终止，承租人不再负担此后的租金。"
-    },
-    {
-     "line": 1048,
+     "line": 1053,
      "en": "waiver",
      "found": "即构成弃权",
      "glossary": null,
      "variants": [
-      "可能因放弃",
+      "定为放弃权利",
+      "可能因弃权",
       "弃权",
       "即构成弃权"
      ],
      "text": "出租人知道转让之后仍然接受受让人支付的租金，即构成弃权（waiver）：他不能再以转让未经同意为由终止租约或驱逐受让人。弃权放弃的是依禁止转让条款提出异议的权利，免除放弃的是对原承租人的合同请求权，下图对照两者。"
-    }
-   ],
-   "J-2": [
-    {
-     "line": 529,
-     "en": "Release",
-     "found": "贷款人明示免除",
-     "glossary": "书面放弃",
-     "text": "原按揭人要完全脱离债务，通常须经贷款人同意：贷款人明示免除（release）原按揭人，或者贷款人、原按揭人和受让人三方成立**合同更替**（novation），由受让人取代原按揭人成为唯一的债务人（见 [[contracts:E.12]]）。"
     },
     {
-     "line": 493,
-     "en": "Exoneration",
-     "found": "免责请求权",
-     "glossary": "负担免除",
-     "text": "- 债务到期而承担人不清偿的，原按揭人不必自己先付，可以请求法院命令承担人向贷款人清偿。这是保证人的**免责请求权**（exoneration）。遗嘱法上的 exoneration（负担免除，见 [[I.8]]）是另一项制度。"
+     "line": 1478,
+     "en": "bona fide offer",
+     "found": "所有人收到第三人的善意出价",
+     "glossary": null,
+     "variants": [
+      "人的善意出价",
+      "到真实的要约"
+     ],
+     "text": "- 触发。所有人收到第三人的善意出价（bona fide offer）并且愿意接受时，优先购买权被触发。所有人只是挂牌、询价或者自己开价的，还没有触发。"
     }
    ],
-   "G-1": [
+   "H-2": [
     {
-     "line": 353,
+     "line": 652,
+     "en": "Penalty",
+     "found": "罚金",
+     "glossary": "惩罚性违约金",
+     "text": "- 定金远远超出可以预见的损失时，构成**罚金**（penalty），条款无效。卖方只能保留相当于实际损失的部分，其余退还买方。"
+    },
+    {
+     "line": 495,
+     "en": "Constructive Notice",
+     "found": "这里的知道包括推定的知道",
+     "glossary": "推定通知",
+     "text": "第三人知道在先的合同，或者没有支付对价的，受该合同约束，第一买方可以请求他移转土地。这里的知道包括推定的知道（constructive notice）。买方可以用三种办法防止卖方另卖：把买卖合同或其备忘录登记（recording the contract or a memorandum of it）；占有土地，使后来的"
+    },
+    {
+     "line": 813,
+     "en": "Time Is of the Essence",
+     "found": "时间是不是合同要素",
+     "glossary": "时间是合同要素",
+     "text": "2. 谁违约，违约是否重大（material breach）：时间是不是合同要素（time is of the essence），所附的条件是否成就，谁提出了履行（tender，见 [[H.6]]）。"
+    },
+    {
+     "line": 282,
+     "en": "Forfeiture",
+     "found": "因没有遵守合同条款而丧失权利",
+     "glossary": "没收；失权",
+     "text": "一方因没有遵守合同条款而丧失权利（forfeiture）的，作出充分补偿（upon making full compensation）后可以请求法院免除这一后果，但重大过失、故意或者欺诈性地违反义务（grossly negligent, willful, or fraudulent breach of duty）的除外"
+    },
+    {
+     "line": 337,
+     "en": "After-Acquired Title",
+     "found": "事后取得的产权",
+     "glossary": "嗣后取得的产权",
+     "text": "卖方事后才取得产权时，买方的依据随取得的时间而不同，如下图。交割之前取得，买方依买卖合同请求特定履行。交割之后取得，买方依契据禁反言（estoppel by deed，见 [[I.3]]）：卖方当初交付担保契据（warranty deed）的，事后取得的产权（after-acquired title）自动归于买方；交付"
+    },
+    {
+     "line": 495,
+     "en": "Inquiry Notice",
+     "found": "使后来的买受人负有查询的义务",
+     "glossary": "查询通知",
+     "text": "第三人知道在先的合同，或者没有支付对价的，受该合同约束，第一买方可以请求他移转土地。这里的知道包括推定的知道（constructive notice）。买方可以用三种办法防止卖方另卖：把买卖合同或其备忘录登记（recording the contract or a memorandum of it）；占有土地，使后来的"
+    },
+    {
+     "line": 900,
+     "en": "actual knowledge",
+     "found": "后者以卖方明知",
+     "glossary": null,
+     "variants": [
+      "有人实际知道",
+      "者以卖方明知",
+      "实际知道"
+     ],
+     "text": "责任不取决于建造人的主观状态，建造人不知道缺陷存在、已经尽了注意，都不是抗辩。这一点与卖方的披露义务（duty to disclose）不同，后者以卖方明知（actual knowledge）为前提。"
+    },
+    {
+     "line": 433,
+     "en": "abatement",
+     "found": "减价",
+     "glossary": null,
+     "variants": [
+      "减价",
+      "可以同时减价",
+      "遗赠削减"
+     ],
+     "text": "卖方不能移转合同约定的全部土地或产权的，例如面积不足（a shortage in acreage）、部分土地不属于卖方、土地上有负担（an encumbrance），买方不必在全部接受与退出交易之间二选一。买方可以请求法院判令卖方移转他能够移转的部分，同时按缺少部分的价值**减价**（abatement）。"
+    },
+    {
+     "line": 548,
+     "en": "abatement",
+     "found": "可以同时减价",
+     "glossary": null,
+     "variants": [
+      "减价",
+      "可以同时减价",
+      "遗赠削减"
+     ],
+     "text": "| 特定履行<br>specific performance | 判令卖方交付契据；产权不全的，可以同时减价（abatement） | 多数州判令买方支付全部价款；土地并不独特、金钱足以补偿的，少数法院拒绝 |"
+    },
+    {
+     "line": 51,
+     "en": "grace period",
+     "found": "合理期间是法律给的宽限",
+     "glossary": null,
+     "variants": [
+      "天的宽限期",
+      "宽限型",
+      "法律给的宽限"
+     ],
+     "text": "- 合理期间的长短视交易的情况而定，一般以周计。十天、两周的迟延通常都在合理期间之内；迟延拖得过久的，对方可以解除合同。合理期间是法律给的宽限（grace period），迟延方不能据此单方改期。"
+    },
+    {
+     "line": 928,
+     "en": "diminution in value",
+     "found": "改按房屋因瑕疵减少的价值",
+     "glossary": null,
+     "variants": [
+      "而贬值的部分",
+      "疵减少的价值"
+     ],
+     "text": "赔偿通常按把房屋修复到符合担保的状态所需的费用（cost of repair）计算，与当初的购房价格高低无关。修复费用与修复带来的价值明显不成比例的，改按房屋因瑕疵减少的价值（diminution in value）计算（见 [[contracts:H.14]]）。"
+    },
+    {
+     "line": 1238,
+     "en": "diminution in value",
+     "found": "费用或者房屋因瑕疵减少的价值",
+     "glossary": null,
+     "variants": [
+      "而贬值的部分",
+      "疵减少的价值"
+     ],
+     "text": "第一类是损害赔偿，通常按修复费用或者房屋因瑕疵减少的价值（diminution in value）计算。卖方故意说谎或者隐瞒的，买方还可以提起侵权法上的欺诈之诉（见 [[torts:H.5(c)]]）。"
+    },
+    {
+     "line": 99,
+     "en": "repudiation",
+     "found": "对方已经明确拒绝履行",
+     "glossary": null,
+     "variants": [
+      "否认",
+      "明确拒绝履行"
+     ],
+     "text": "- 对方已经明确拒绝履行（repudiation），或者显然无法履行的，提出履行没有意义（a futile tender），可以免除（见 [[contracts:E.10]]）。卖方的产权瑕疵（title defect）已经不可能补正（cannot be cured）、卖方已经把土地卖给别人，都属于这种情形。"
+    },
+    {
+     "line": 845,
+     "en": "separately signed or initialed",
+     "found": "方另行签字或者签姓名缩写确认",
+     "glossary": null,
+     "variants": [
+      "或签姓名缩写",
+      "姓名缩写确认"
+     ],
+     "text": "- 形式：条款须由双方另行签字或者签姓名缩写确认（separately signed or initialed）；印在格式合同里的，还须用符合法定字号的粗体字（`§ 1677`）。"
+    },
+    {
+     "line": 384,
+     "en": "seller financing",
+     "found": "合同约定卖方向买方提供贷款",
+     "glossary": null,
+     "variants": [
+      "卖方提供融资",
+      "买方提供贷款"
+     ],
+     "text": "- 转让会实质减损卖方获得对待给付的机会（materially impair the chance of obtaining return performance）。合同约定卖方向买方提供贷款（seller financing）、价款分期支付的，卖方依赖的是原买方的信用，转让可能落入这一例外。"
+    },
+    {
+     "line": 15,
+     "en": "closing date",
+     "found": "一方在交割日",
+     "glossary": null,
+     "variants": [
+      "交割日期",
+      "一方在交割日"
+     ],
+     "text": "一方在交割日（closing date）没有履行时，后果按下图的步骤判断。"
+    },
+    {
+     "line": 43,
+     "en": "material breach",
+     "found": "重大违约",
+     "glossary": null,
+     "variants": [
+      "重大违约",
+      "违约是否重大"
+     ],
+     "text": "合同写明了交割日，并不使这一天成为严格的期限。**时间是合同要素**（time is of the essence），指按期履行是合同的根本条件，逾期即构成**重大违约**（material breach）。衡平法（equity）认为土地买卖中的迟延（delay）通常可以用金钱补偿，因此不作这样的推定。合同法的一般规则"
+    },
+    {
+     "line": 813,
+     "en": "material breach",
+     "found": "违约是否重大",
+     "glossary": null,
+     "variants": [
+      "重大违约",
+      "违约是否重大"
+     ],
+     "text": "2. 谁违约，违约是否重大（material breach）：时间是不是合同要素（time is of the essence），所附的条件是否成就，谁提出了履行（tender，见 [[H.6]]）。"
+    },
+    {
+     "line": 93,
+     "en": "tender",
+     "found": "提出履行",
+     "glossary": null,
+     "variants": [
+      "提出履行",
+      "足额提出清偿"
+     ],
+     "text": "买卖双方的义务是同时履行的（concurrent conditions）：卖方交付契据（deed）与买方支付价款互为条件（见 [[contracts:E.7]]）。一方要主张对方违约，自己必须先**提出履行**（tender），也就是表明已经准备好、并且有能力当场履行（ready and able to perform"
+    },
+    {
+     "line": 651,
+     "en": "exclusive remedy",
+     "found": "没有把没收定金约定为唯一救济",
+     "glossary": null,
+     "variants": [
+      "定为唯一救济",
+      "排他性"
+     ],
+     "text": "- 卖方保留了定金，就不得再请求差价等实际损失：约定违约金代替损害赔偿（in lieu of damages）。条款没有把没收定金约定为唯一救济（exclusive remedy）的，卖方仍然可以改为请求特定履行。"
+    },
+    {
+     "line": 1082,
+     "en": "exclusive remedy",
+     "found": "排他性",
+     "glossary": null,
+     "variants": [
+      "定为唯一救济",
+      "排他性"
+     ],
+     "text": "- 排他性（exclusive remedy）：就建筑缺陷造成的经济损失和财产损害，业主不能再提起普通法上的过失或严格责任之诉，只能依这部法律请求（*McMillin Albany LLC v. Superior Court*）；执行合同明示条款的请求，以及基于欺诈、人身伤害提出的请求不受影响（`§ 943`）。"
+    }
+   ],
+   "E-1": [
+    {
+     "line": 10,
+     "en": "Adverse Possession",
+     "found": "人因长期占有而取得土地所有权",
+     "glossary": "时效取得",
+     "text": "本章讲使用他人土地的三种依据：**地役权**（easement）、**许可**（license）和**收益权**（profit）。地役权的篇幅最大，依次说明它的种类和设立方式（creation）、使用范围（scope）、消极地役权（negative easement）和终止事由（termination）；之后是许可和收"
+    },
+    {
+     "line": 538,
+     "en": "Fee Simple",
+     "found": "能被解释为转让该地带的所有权",
+     "glossary": "非限嗣继承地产",
+     "text": "地役权通常写在契据或单独的授予文件里，也可以用遗嘱（will）设立。文件的用语应当表明授予的是使用权：写“通行权”通常解释为地役权，写“转让一块狭长的土地”（a strip of land）则可能被解释为转让该地带的所有权（fee simple）。"
+    },
+    {
+     "line": 668,
      "en": "Privity",
-     "found": "承继关系",
+     "found": "前后使用人之间有承继关系",
      "glossary": "相对性",
-     "text": "**期间合并**（tacking）是指后一个占有人把前一个占有人的占有期间与自己的相加，凑足法定期间。占有不必自始至终由同一人进行（*Doswell v. De La Lanza*），但先后占有的人之间必须有**承继关系**（privity），即占有是由前手自愿移转给后手的。"
+     "text": "期间的计算与时效取得相同。前后使用人之间有承继关系（privity）的，期间可以合并计算（tacking，见 [[G.1(a)]]）；所有人在使用开始时无行为能力（under a disability）的，时效可能中止（tolling，见 [[G.2]]）。所有人在期间内竖起围栏、锁门拦路或者起诉并胜诉，有效地阻断了使"
     },
     {
-     "line": 825,
+     "line": 1321,
+     "en": "Zoning Ordinance",
+     "found": "分区法",
+     "glossary": "分区条例",
+     "text": "在通道旁种植、自己也走这条路，通常是允许的；为管理土地设一道便于开启的门（an easily opened gate），只要不造成不合理的妨碍，一般也允许。设置使通行完全中断的装置，构成不合理的妨碍，地役权人可以请求拆除并赔偿损失；分区法（zoning ordinance）允许设置这种装置，或者地役权人另有通路，都不是"
+    },
+    {
+     "line": 470,
+     "en": "merger",
+     "found": "混同",
+     "glossary": null,
+     "variants": [
+      "最后是合并",
+      "合并",
+      "混同"
+     ],
+     "text": "- **混同**（merger）：需役地与供役地的全部权益归于一人；日后再分开，地役权不自动恢复。"
+    },
+    {
+     "line": 805,
      "en": "severance",
      "found": "分离",
      "glossary": null,
@@ -70,32 +400,470 @@
       "分离",
       "从土地上分离"
      ],
-     "text": "地表和地下的矿产可以分属不同的人。所有人把矿产权转让给他人，或者转让地表而保留矿产的，矿产权即与地表**分离**（severance）。占有人占有地表能否一并取得矿产，取决于分离发生在他进入之前还是之后。"
+     "text": "所有人不能在自己的土地上享有地役权。土地还属于同一人时，所有人用其中一部分为另一部分提供便利，例如后院的住宅经前院的车道进出，这种使用称为**准地役权**（quasi-easement）。后来所有人把土地分开转让，称为**分离**（severance）。"
     },
     {
-     "line": 331,
+     "line": 653,
+     "en": "actual knowledge",
+     "found": "不要求所有人实际知道",
+     "glossary": null,
+     "variants": [
+      "有人实际知道",
+      "者以卖方明知",
+      "实际知道"
+     ],
+     "text": "- **公开而显著**（open and notorious）：使用的方式足以让合理照看土地的所有人稍加注意就能发现。不要求所有人实际知道（actual knowledge）。埋在地下、地面毫无痕迹的管线通常不满足。"
+    },
+    {
+     "line": 674,
      "en": "acquiescence",
-     "found": "默认",
+     "found": "所有人知道有人使用而没有反对",
      "glossary": null,
      "variants": [
       "默许",
-      "默认"
+      "用而没有反对"
      ],
-     "text": "- **默认**（acquiescence）：相邻双方长期把一条看得见的界线（如篱笆）当作地界，法院据此认定双方已经承认这条界线。所需的年数各州不一。"
+     "text": "经所有人准许（permission）的使用不具敌意，持续多久都不能取得时效地役权，使用人只有许可。准许被撤回以后使用人继续使用的，敌意才开始，期间从撤回时起算。所有人知道有人使用而没有反对（acquiescence），不等于准许。多数法院推定公开、持续的使用具有敌意，由所有人证明自己给过准许；也有一些州作相反的推定，由"
+    },
+    {
+     "line": 10,
+     "en": "termination",
+     "found": "和终止事由",
+     "glossary": null,
+     "variants": [
+      "终止",
+      "和终止事由"
+     ],
+     "text": "本章讲使用他人土地的三种依据：**地役权**（easement）、**许可**（license）和**收益权**（profit）。地役权的篇幅最大，依次说明它的种类和设立方式（creation）、使用范围（scope）、消极地役权（negative easement）和终止事由（termination）；之后是许可和收"
+    },
+    {
+     "line": 269,
+     "en": "a purchaser for value without notice",
+     "found": "甲把空地按市价卖给不知情的丙",
+     "glossary": null,
+     "variants": [
+      "给不知情的丙",
+      "人或按揭权人"
+     ],
+     "text": "甲以书面文件授予相邻的工厂主乙在甲的空地下埋设排水管的权利。文件没有登记（was never recorded），地面上也没有任何痕迹。甲把空地按市价卖给不知情的丙（a purchaser for value without notice），丙要求乙拆除管道。"
+    },
+    {
+     "line": 487,
+     "en": "encroachment",
+     "found": "长期使用或越界建筑",
+     "glossary": null,
+     "variants": [
+      "用或越界建筑",
+      "越界"
+     ],
+     "text": "加州法院还承认**衡平地役权**（equitable easement）。长期使用或越界建筑（encroachment）的一方不具备明示、默示和时效地役权的要件时，法院可以依**相对困难原则**（relative hardship doctrine）不责令他停止使用或拆除，改判他取得一项地役权，并向土地所有人支付补偿（"
+    },
+    {
+     "line": 491,
+     "en": "greatly disproportionate",
+     "found": "所有人造成的困难相比严重失衡",
+     "glossary": null,
+     "variants": [
+      "相比严重失衡",
+      "损失极不相称"
+     ],
+     "text": "- 责令停止使用给使用人造成的困难，与继续使用给所有人造成的困难相比严重失衡（greatly disproportionate）。"
+    },
+    {
+     "line": 757,
+     "en": "with the owner's permission",
+     "found": "写明使用人事先征得所有人同意",
+     "glossary": null,
+     "variants": [
+      "得所有人同意",
+      "出自乙的准许"
+     ],
+     "text": "事实写明使用人事先征得所有人同意（with the owner's permission），之后的使用年数超过了法定期间，仍然不成立时效地役权。这时应当转而检查禁反言：有准许，又有合理信赖和重大投入的，成立不可撤销的许可（见 [[E.5]]）。"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 507,
+     "en": "Fee Simple",
+     "found": "期间对享有完整产权",
+     "glossary": "非限嗣继承地产",
+     "text": "- 内容取决于期间对谁进行。期间对享有完整产权（fee simple）的所有人届满的，占有人取得完整产权；期间只对终身地产人（life tenant）进行的，占有人取得的只是终身地产人的权益（见 [[G.2]]）。"
+    },
+    {
+     "line": 432,
+     "en": "Privity",
+     "found": "承继关系",
+     "glossary": "相对性",
+     "text": "**期间合并**（tacking）是指后一个占有人把前一个占有人的占有期间与自己的相加，凑足法定期间。占有不必自始至终由同一人进行（*Doswell v. De La Lanza*），但先后占有的人之间必须有**承继关系**（privity），即占有是由前手自愿移转给后手的。"
+    },
+    {
+     "line": 516,
+     "en": "Privity of Estate",
+     "found": "的负担不以相对性",
+     "glossary": "财产相对性",
+     "text": "限制继续存在时，受益人的救济是禁令。衡平地役（equitable servitude）的负担不以相对性（privity of estate）为条件，占有人虽然不是原所有人的继受人，也受它约束；他又不是支付对价的买受人（purchaser for value），不能以不知情（lack of notice）抗辩（见 [[D"
+    },
+    {
+     "line": 967,
+     "en": "Actual Notice",
+     "found": "有的州要求其他共有人实际知情",
+     "glossary": "实际通知",
+     "text": "共有人之一以契据把整块土地转让给第三人的，契据只移转该共有人自己的份额，受让人对其余份额只有权利外观（color of title）。受让人依这份契据进入并排他占有、主张全部产权的，多数法院认为这本身就是对其他共有人的剥夺占有，期间自受让人进入占有之日起算（*Clymer's Lessee v. Dawkins*）。有"
+    },
+    {
+     "line": 967,
+     "en": "Constructive Notice",
+     "found": "登记和受让人的占有而应当知情",
+     "glossary": "推定通知",
+     "text": "共有人之一以契据把整块土地转让给第三人的，契据只移转该共有人自己的份额，受让人对其余份额只有权利外观（color of title）。受让人依这份契据进入并排他占有、主张全部产权的，多数法院认为这本身就是对其他共有人的剥夺占有，期间自受让人进入占有之日起算（*Clymer's Lessee v. Dawkins*）。有"
+    },
+    {
+     "line": 981,
+     "en": "severance",
+     "found": "分离",
+     "glossary": null,
+     "variants": [
+      "切断",
+      "分离",
+      "从土地上分离"
+     ],
+     "text": "地表（surface）和地下的矿产（minerals）可以分属不同的人。所有人把矿产权转让给他人，或者转让地表而保留矿产的，矿产权即与地表**分离**（severance）。占有人占有地表能否一并取得矿产，取决于分离发生在他进入之前还是之后。"
+    },
+    {
+     "line": 189,
+     "en": "actual knowledge",
+     "found": "除非所有人实际知道",
+     "glossary": null,
+     "variants": [
+      "有人实际知道",
+      "者以卖方明知",
+      "实际知道"
+     ],
+     "text": "隐蔽的占有不满足这一要件，除非所有人实际知道（actual knowledge）有人占有。所有人无从得知自己的土地被人占有，谈不上怠于起诉；已经实际知情的，占有的外观是否足以被发现不再重要。"
+    },
+    {
+     "line": 404,
+     "en": "acquiescence",
+     "found": "默许",
+     "glossary": null,
+     "variants": [
+      "默许",
+      "用而没有反对"
+     ],
+     "text": "- **默许**（acquiescence）：相邻双方长期把一条看得见的界线（如篱笆）当作地界，法院据此认定双方已经承认这条界线。所需的年数各州不一。"
+    },
+    {
+     "line": 805,
+     "en": "grace period",
+     "found": "宽限型",
+     "glossary": null,
+     "variants": [
+      "天的宽限期",
+      "宽限型",
+      "法律给的宽限"
+     ],
+     "text": "- 宽限型（grace period）：普通期间照常计算，但权利人可以在障碍消除后的若干年内起诉，即使普通期间已经届满。"
+    },
+    {
+     "line": 417,
+     "en": "greatly disproportionate",
+     "found": "的困难与所有人的损失极不相称",
+     "glossary": null,
+     "variants": [
+      "相比严重失衡",
+      "损失极不相称"
+     ],
+     "text": "**相对困难原则**（relative hardship doctrine）适用于三项条件同时具备的越界：越界出于善意（innocent encroachment）；所有人不会因越界受到无法弥补的损害（irreparable injury）；拆除给越界方造成的困难与所有人的损失极不相称（greatly dispropo"
+    },
+    {
+     "line": 326,
+     "en": "with the owner's permission",
+     "found": "甲的占有出自乙的准许",
+     "glossary": null,
+     "variants": [
+      "得所有人同意",
+      "出自乙的准许"
+     ],
+     "text": "分析：甲没有取得产权。甲的占有出自乙的准许（with the owner's permission），不具敌意，期间从未起算。只有甲明确否认乙的权利并让乙知道之后，期间才开始计算。"
+    },
+    {
+     "line": 194,
+     "en": "survey",
+     "found": "直到后来经过测量",
+     "glossary": null,
+     "variants": [
+      "勘测",
+      "后来经过测量"
+     ],
+     "text": "甲的土地上有一个溶洞的入口。甲把溶洞开发成景点，收费接待游客四十多年。溶洞的一段伸到了邻居乙的土地下方，地面上没有任何痕迹（no sign on the surface），直到后来经过测量（survey）才查明。甲主张已经时效取得乙地下的这一段溶洞。"
+    },
+    {
+     "line": 329,
+     "en": "repudiation",
+     "found": "否认",
+     "glossary": null,
+     "variants": [
+      "否认",
+      "明确拒绝履行"
+     ],
+     "text": "起初不具敌意的占有要转为敌意，占有人必须明确**否认**（repudiation）对方的权利，并且让对方知道，或者以对方不可能不知道的方式表现出来。凡是以承认他人的权利为前提取得占有的人，都适用这一规则（*Willison v. Watkins*、*Zeller's Lessee v. Eckert*）。下表列出起初不"
+    }
+   ],
+   "H-1": [
+    {
+     "line": 10,
+     "en": "Statute of Frauds",
+     "found": "合同的书面要求",
+     "glossary": "反欺诈法",
+     "text": "土地买卖分两步完成：双方先签订买卖合同，经过一段**待履行期间**（executory period），再在**交割**（closing）时以契据（deed）移转产权（title）。本章按交易的先后展开：合同的书面要求（statute of frauds）及其例外，卖方的适销产权担保（covenant of marke"
+    },
+    {
+     "line": 10,
+     "en": "Risk of Loss",
+     "found": "待履行期间土地毁损的风险",
+     "glossary": "风险负担",
+     "text": "土地买卖分两步完成：双方先签订买卖合同，经过一段**待履行期间**（executory period），再在**交割**（closing）时以契据（deed）移转产权（title）。本章按交易的先后展开：合同的书面要求（statute of frauds）及其例外，卖方的适销产权担保（covenant of marke"
+    },
+    {
+     "line": 10,
+     "en": "Builder's Implied Warranty",
+     "found": "后是房屋质量方面的建造人担保",
+     "glossary": "建造人默示担保",
+     "text": "土地买卖分两步完成：双方先签订买卖合同，经过一段**待履行期间**（executory period），再在**交割**（closing）时以契据（deed）移转产权（title）。本章按交易的先后展开：合同的书面要求（statute of frauds）及其例外，卖方的适销产权担保（covenant of marke"
+    },
+    {
+     "line": 65,
+     "en": "Time Is of the Essence",
+     "found": "看时间是不是合同要素",
+     "glossary": "时间是合同要素",
+     "text": "4. 一方没有按期履行的，看时间是不是合同要素（time is of the essence），合同所附的融资等条件是否成就（[[H.6]]）。"
+    },
+    {
+     "line": 208,
+     "en": "Modification",
+     "found": "变更",
+     "glossary": "修改",
+     "text": "合同的**变更**（modification）使双方按新的条款买卖土地，变更后的合同仍在反欺诈法的范围之内，所以须有被请求方签字的书面。口头变更（oral modification）不能强制执行；对方没有因信赖它而实质改变处境（material change of position）的，原来的书面合同继续有效（`Res"
+    },
+    {
+     "line": 343,
+     "en": "Principal",
+     "found": "并由本人",
+     "glossary": "被代理人",
+     "text": "加州的反欺诈法规定，土地买卖合同由被请求方的代理人签署的，代理人的授权本身必须采用书面形式，并由本人（principal）签字（`Cal. Civ. Code §§ 1624(a)(3)、2309`）。经纪人（broker）只凭口头委托（oral authorization）代卖方签下的买卖合同，不能对卖方强制执行。"
+    },
+    {
+     "line": 870,
+     "en": "abatement",
+     "found": "减价",
+     "glossary": null,
+     "variants": [
+      "减价",
+      "可以同时减价",
+      "遗赠削减"
+     ],
+     "text": "拒绝交割的买方不因此违约，也不必接受卖方提出的变通办法，例如先收下担保契据、日后再补正：一旦接受契据，合同上的担保就并入契据（见 [[H.1]]）。选择成交的买方可以照原价交割，也可以请求特定履行并按瑕疵的价值**减价**（abatement）；减价以瑕疵可以估价为前提，例如面积略有不足、负有一笔数额确定的留置权（见 "
+    },
+    {
+     "line": 782,
+     "en": "encroachment",
+     "found": "越界",
+     "glossary": null,
+     "variants": [
+      "用或越界建筑",
+      "越界"
+     ],
+     "text": "建筑物**越界**（encroachment）也是瑕疵，无论是邻人的建筑越入本地块，还是本地块的建筑越入邻地。下列三种情形具备其一的，越界不影响适销性："
+    },
+    {
+     "line": 33,
+     "en": "title search",
+     "found": "查阅产权记录",
+     "glossary": null,
+     "variants": [
+      "查阅产权记录",
+      "查阅产权"
+     ],
+     "text": "签约到交割之间是待履行期间。买方在这段时间验房（inspection）、申请贷款、查阅产权记录（title search），卖方修理约定的项目、清除产权上的瑕疵（title defects）。合同往往为买方附有融资、验房等条件（contingencies），条件不成就时买方可以退出并取回定金（见 [[H.6]]）。"
+    },
+    {
+     "line": 77,
+     "en": "separately signed or initialed",
+     "found": "须经双方另行签字或签姓名缩写",
+     "glossary": null,
+     "variants": [
+      "或签姓名缩写",
+      "姓名缩写确认"
+     ],
+     "text": "- 定金：以定金作约定违约金（liquidated damages）的条款，须经双方另行签字或签姓名缩写（separately signed or initialed）确认；买方拟自住的一至四户住宅，卖方保留的数额不超过价款 ==3%== 的，推定有效（presumed valid）（见 [[H.8]]）。"
+    },
+    {
+     "line": 149,
+     "en": "seller financing",
+     "found": "或者由卖方提供融资",
+     "glossary": null,
+     "variants": [
+      "卖方提供融资",
+      "买方提供贷款"
+     ],
+     "text": "价款可以写总价，也可以写单价或其他计算方法，例如“每英亩 8,000 美元”。双方对付款方式另有约定的，例如分期支付（installment payments）或者由卖方提供融资（seller financing），这一约定也应当见于书面。"
+    },
+    {
+     "line": 155,
+     "en": "closing date",
+     "found": "交割日期",
+     "glossary": null,
+     "variants": [
+      "交割日期",
+      "一方在交割日"
+     ],
+     "text": "- 交割日期（closing date）。没有约定的，推定在合理期间（reasonable time）内履行（见 [[H.6]]）。"
+    }
+   ],
+   "J-1": [
+    {
+     "line": 89,
+     "en": "Modification",
+     "found": "变更",
+     "glossary": "修改",
+     "text": "4. 排出土地上各项权益的顺位。先按产生和登记的时间排列，再检查购置款按揭（purchase-money mortgage）、未来垫款（future advances）、变更（modification）、劣后约定（subordination）和代位（subrogation）这几组特别规则（见 [[J.3]] 至 [[J"
+    },
+    {
+     "line": 281,
+     "en": "Modification",
+     "found": "同意与主债务人变更债务的内容",
+     "glossary": "修改",
+     "text": "- 变更债务。债权人未经第三人同意与主债务人变更债务的内容（modification），例如延期或加息的，依传统规则第三人的土地全部解除负担；较新的规则只在第三人因此受损的限度内解除。"
+    },
+    {
+     "line": 1162,
+     "en": "Modification",
+     "found": "变更",
+     "glossary": "修改",
+     "text": "先顺位按揭的双方事后修改贷款条件，称为**变更**（modification）。变更不需要后顺位权利人同意，在双方之间有效。对后顺位权利人而言，变更后的按揭原则上保持原来的顺位；只有变更对后顺位权益造成**实质损害**（materially prejudicial）时，才在造成损害的限度内丧失优先（《重述》`§ 7.3"
+    },
+    {
+     "line": 531,
+     "en": "Purchaser",
+     "found": "同意买方",
+     "glossary": "买受人",
+     "text": "- **卖方购置款按揭**（vendor purchase-money mortgage）：卖方（vendor）同意买方（purchaser）延期支付部分价款，买方以所购土地向卖方设定按揭。"
+    },
+    {
+     "line": 185,
+     "en": "foreclose",
+     "found": "贷款人必须止赎",
+     "glossary": null,
+     "variants": [
+      "款人必须止赎",
+      "请求法院终止"
+     ],
+     "text": "书面要件看的是有没有一份签字的文件，不看文件的名称。借款人用一份表面上无条件的**绝对契据**（absolute deed）把土地转给贷款人，口头约定还清借款后转回的，契据本身已经满足书面要件；借款人可以提出口头约定等外部证据（parol evidence），证明这份契据实为担保。法院认定之后把它作为**衡平按揭**（"
     }
    ],
    "I-1": [
     {
-     "line": 767,
+     "line": 916,
      "en": "Grant",
      "found": "书面转让",
      "glossary": "授予",
      "text": "- `Cal. Civ. Code § 1054`：书面转让（grant）只在授予人交付时生效。"
     }
    ],
+   "J-2": [
+    {
+     "line": 464,
+     "en": "Exoneration",
+     "found": "免责请求权",
+     "glossary": "负担免除",
+     "text": "- 债务到期而承担人不清偿的，原按揭人不必自己先付，可以请求法院命令承担人向贷款人清偿。这是保证人的**免责请求权**（exoneration）。遗嘱法上的 exoneration（负担免除，见 [[I.8]]）是另一项制度。"
+    }
+   ],
+   "J-3": [
+    {
+     "line": 783,
+     "en": "Prepayment Penalty",
+     "found": "提前还款罚金",
+     "glossary": "提前还款违约金",
+     "text": "- **提前还款罚金**（prepayment penalty），也称提前还款费用：提前还款须另付一笔款项，数额按所还本金的一定比例（例如 3% 或 5%）、若干个月的利息，或者一个补足贷款人利息损失的公式计算。"
+    },
+    {
+     "line": 320,
+     "en": "merger",
+     "found": "混同",
+     "glossary": null,
+     "variants": [
+      "最后是合并",
+      "合并",
+      "混同"
+     ],
+     "text": "按揭权人接受契据之后，同一个人既是土地的所有人，又是这块土地上的按揭权人。**混同**（merger）是指较小的权益与较大的权益归于一人时，较小的权益并入较大的权益而消灭。第一按揭是否因此消灭，决定后顺位按揭能否升位。各州的处理不一："
+    },
+    {
+     "line": 324,
+     "en": "actual knowledge",
+     "found": "实际知道",
+     "glossary": null,
+     "variants": [
+      "有人实际知道",
+      "者以卖方明知",
+      "实际知道"
+     ],
+     "text": "- 部分法院的限制：按揭权人接受契据时**实际知道**（actual knowledge）后顺位权益，又注销了债务和按揭而没有保留的，推定他有意混同，不得再凭原按揭止赎。"
+    },
+    {
+     "line": 759,
+     "en": "tender",
+     "found": "人在到期日或之后足额提出清偿",
+     "glossary": null,
+     "variants": [
+      "提出履行",
+      "足额提出清偿"
+     ],
+     "text": "借款人在到期日或之后足额提出清偿（tender），按揭权人无理拒收的，许多采留置权理论的州认为按揭留置权即告消灭，债务本身仍然存在，但此后不再计息；也有州要求借款人保持随时可以支付的状态，才发生这一效果。到期之前的清偿适用下面的规则。"
+    },
+    {
+     "line": 30,
+     "en": "foreclose",
+     "found": "须请求法院终止",
+     "glossary": null,
+     "variants": [
+      "款人必须止赎",
+      "请求法院终止"
+     ],
+     "text": "普通法早期的按揭是一项附条件的产权移转：债务人在约定的还款日没有清偿的，债权人的产权即成为绝对的，哪怕土地的价值远高于债务。衡平法院不接受这一结果，允许债务人在还款日之后清偿本息、取回土地。这项权利就是**衡平赎回权**（equity of redemption）。债权人要确定地取得担保物，须请求法院终止（forecl"
+    }
+   ],
+   "L-1": [
+    {
+     "line": 45,
+     "en": "Issue",
+     "found": "冲突法规则确定每一类争点",
+     "glossary": "直系后裔",
+     "text": "决定这一问题的规则称为**冲突法规则**（choice-of-law rules），它是各州自己的法律；按这一规则选出的那一州的法律称为**准据法**（applicable law）。受理案件的州称为**法院地**（forum）。纠纷与某个州之间的联系（contacts），例如土地的位置、当事人的**住所**（domi"
+    },
+    {
+     "line": 84,
+     "en": "Issue",
+     "found": "不影响土地上权益的争点",
+     "glossary": "直系后裔",
+     "text": "只涉及合同义务（contractual duties）或个人债务（personal obligations）、不影响土地上权益的争点（issues），例如经纪人（broker）的佣金（commission）、本票（promissory note）的效力、贷款人（lender）能否不经止赎直接起诉借款人（borrower"
+    },
+    {
+     "line": 103,
+     "en": "title search",
+     "found": "查阅产权",
+     "glossary": null,
+     "variants": [
+      "查阅产权记录",
+      "查阅产权"
+     ],
+     "text": "- 土地的产权记录（land records）和登记制度（recording system）都在所在州。查阅产权（title search）的人只需要了解一个州的法律，产权才有确定性（certainty of title）。"
+    }
+   ],
    "N-1": [
     {
-     "line": 1000,
+     "line": 1020,
      "en": "Reformation",
      "found": "又称改写",
      "glossary": "更正",
@@ -109,6 +877,7 @@
      "found": "合并",
      "glossary": null,
      "variants": [
+      "最后是合并",
       "合并",
       "混同"
      ],
@@ -117,63 +886,51 @@
     {
      "line": 418,
      "en": "waiver",
-     "found": "可能因放弃",
+     "found": "可能因弃权",
      "glossary": null,
      "variants": [
-      "可能因放弃",
+      "定为放弃权利",
+      "可能因弃权",
       "弃权",
       "即构成弃权"
      ],
-     "text": "- 一些州要求权利人在条件成就后的合理期间内行使；明知条件成就而长期不主张的，可能因放弃（waiver）、禁反言或懈怠（laches）而丧失权利。"
+     "text": "- 一些州要求权利人在条件成就后的合理期间内行使；明知条件成就而长期不主张的，可能因弃权（waiver）、禁反言或懈怠（laches）而丧失权利。"
     }
    ],
    "D-1": [
     {
-     "line": 848,
+     "line": 910,
      "en": "merger",
      "found": "混同",
      "glossary": null,
      "variants": [
+      "最后是合并",
       "合并",
       "混同"
      ],
      "text": "- **混同**（merger）：全部受益地与负担地归同一人所有时，限制消灭。此后土地再度分属不同的人，限制不会自动恢复，须重新设立。小区的互惠限制中只有部分地块归于一人的，其他地块所有人的执行权不受影响。"
     },
     {
-     "line": 863,
+     "line": 925,
      "en": "acquiescence",
      "found": "默许",
      "glossary": null,
      "variants": [
       "默许",
-      "默认"
+      "用而没有反对"
      ],
      "text": "- **默许**（acquiescence）：原告对他人此前的同类违反听之任之。原先被容忍的违反比较轻微，或者离原告的土地较远的，不构成默许。"
-    }
-   ],
-   "E-1": [
-    {
-     "line": 408,
-     "en": "merger",
-     "found": "混同",
-     "glossary": null,
-     "variants": [
-      "合并",
-      "混同"
-     ],
-     "text": "- **混同**（merger）：需役地与供役地的全部权益归于一人；日后再分开，地役权不自动恢复。"
     },
     {
-     "line": 691,
-     "en": "severance",
-     "found": "分离",
+     "line": 10,
+     "en": "termination",
+     "found": "终止",
      "glossary": null,
      "variants": [
-      "切断",
-      "分离",
-      "从土地上分离"
+      "终止",
+      "和终止事由"
      ],
-     "text": "所有人不能在自己的土地上享有地役权。土地还属于同一人时，所有人用其中一部分为另一部分提供便利，例如后院的住宅经前院的车道进出，这种使用称为**准地役权**（quasi-easement）。后来所有人把土地分开转让，称为**分离**（severance）。"
+     "text": "土地所有人就自己土地的使用作出的允诺（promise），在订约双方之间只是一份合同；本章讨论土地易手之后，这一允诺在什么条件下约束负担地的后手、惠及受益地的后手。原告请求金钱赔偿（money damages）时按**不动产契约**（real covenant）分析，请求禁令（injunction）时按**衡平地役**（"
     }
    ],
    "E-2": [
@@ -183,59 +940,11 @@
      "found": "混同",
      "glossary": null,
      "variants": [
+      "最后是合并",
       "合并",
       "混同"
      ],
      "text": "**混同**（merger）是指需役地与供役地的完整所有权归于同一人。任何人不能对自己的土地享有地役权，地役权因此消灭。混同不要求该人实际占有两块地，也不问他以什么方式取得：买受、继承，或者依时效取得供役地的所有权，都可以造成混同。"
-    }
-   ],
-   "J-3": [
-    {
-     "line": 333,
-     "en": "merger",
-     "found": "混同",
-     "glossary": null,
-     "variants": [
-      "合并",
-      "混同"
-     ],
-     "text": "按揭权人接受契据之后，同一个人既是土地的所有人，又是这块土地上的按揭权人。**混同**（merger）是指较小的权益与较大的权益归于一人时，较小的权益并入较大的权益而消灭。第一按揭是否因此消灭，决定后顺位按揭能否升位。各州的处理不一："
-    },
-    {
-     "line": 758,
-     "en": "tender",
-     "found": "人在到期日或之后足额提出清偿",
-     "glossary": null,
-     "variants": [
-      "提出履行",
-      "足额提出清偿"
-     ],
-     "text": "借款人在到期日或之后足额提出清偿（tender），按揭权人无理拒收的，许多采留置权理论的州认为按揭留置权即告消灭，债务本身仍然存在，但此后不再计息；也有州要求借款人保持随时可以支付的状态，才发生这一效果。到期之前的清偿适用下面的规则。"
-    }
-   ],
-   "B-1": [
-    {
-     "line": 485,
-     "en": "severance",
-     "found": "切断",
-     "glossary": null,
-     "variants": [
-      "切断",
-      "分离",
-      "从土地上分离"
-     ],
-     "text": "**切断**（severance）是指某一联合共有人的权益脱离联合共有，成为按份共有的份额。四个统一中的任何一项被破坏，都导致切断；最常见的是权益转给了别人，受让人取得权益的时间和依据的文书与其他联合共有人不同。切断之后，这一份额不再受生存者取得权支配，可以遗赠和继承。联合共有人的权益相等，被切断的份额就是按人数平分的"
-    },
-    {
-     "line": 1095,
-     "en": "improvement",
-     "found": "改良",
-     "glossary": null,
-     "variants": [
-      "改良",
-      "上建造改良物"
-     ],
-     "text": "**改良**（improvement）是指加建、翻新等增加土地价值而并非维持土地所必需的支出。共有人无权把改良强加给其他人：没有约定时，改良的费用不能请求分担，共有期间不能，分割时也不能。"
     }
    ],
    "F-1": [
@@ -249,10 +958,33 @@
       "分离",
       "从土地上分离"
      ],
-     "text": "不是附着物的物品仍是动产，归原所有人：出售土地时不随土地移转，土地上的按揭也不及于它。所有人有意把附着物永久拆下的，它重新成为动产。约定把附着物从土地上分离（severance）后单独出卖的合同，在分离不会严重损害土地时属于货物买卖（sale of goods），见 `UCC § 2-107(2)` 和 [[contr"
+     "text": "不是附着物的物品仍是动产，归原所有人：出售土地时不随土地移转，土地上的按揭也不及于它。所有人有意把附着物永久拆下的，它重新成为动产。约定把附着物从土地上分离（severance）后单独出卖的合同，在分离不会严重损害土地时（capable of severance without material harm）属于货物买卖"
     },
     {
-     "line": 507,
+     "line": 512,
+     "en": "grace period",
+     "found": "天的宽限期",
+     "glossary": null,
+     "variants": [
+      "天的宽限期",
+      "宽限型",
+      "法律给的宽限"
+     ],
+     "text": "安装后 20 天的宽限期（grace period）只能对抗物品成为附着物之前已经产生的不动产权益（`§ 9-334(d)(2)`）。安装之后才产生的权益，例如安装后第 5 天设立并登记的按揭，不适用这一宽限期：附着物登记晚于对方权益的登记的，即使仍在 20 天之内，担保权益原则上也劣后。"
+    },
+    {
+     "line": 656,
+     "en": "diminution in value",
+     "found": "公楼因为没有空调而贬值的部分",
+     "glossary": null,
+     "variants": [
+      "而贬值的部分",
+      "疵减少的价值"
+     ],
+     "text": "事实同例题“中央空调与在先的按揭”，设备商的担保权益优先于银行的按揭。乙违约后，设备商派人拆走机组，拆除时损坏了楼内的一段风管。银行要求设备商赔偿修复风管的费用（cost of repair），并赔偿办公楼因为没有空调而贬值的部分（diminution in value）。"
+    },
+    {
+     "line": 516,
      "en": "improvement",
      "found": "担保的是为在土地上建造改良物",
      "glossary": null,
@@ -260,71 +992,56 @@
       "改良",
       "上建造改良物"
      ],
-     "text": "购置款优先规则对**建筑贷款按揭**（construction mortgage）不适用。按揭担保的是为在土地上建造改良物（improvement）而发生的债务（包括购地款），并在登记的文件中载明这一点的，是建筑贷款按揭。它在物品成为附着物之前登记，物品又在竣工之前成为附着物的，按揭优先于购置款担保权益（`§ 9-33"
-    }
-   ],
-   "C-1": [
-    {
-     "line": 608,
-     "en": "waiver",
-     "found": "弃权",
-     "glossary": null,
-     "variants": [
-      "可能因放弃",
-      "弃权",
-      "即构成弃权"
-     ],
-     "text": "出租人知道承租人的违约已经足以终止租约，仍然收取违约之后到期的租金的，视为放弃就这一次违约终止租约的权利，这称为**弃权**（waiver）。违约持续存在的，收租只放弃已经发生的部分；此后违约仍在继续的，出租人仍可终止。出租人要保留终止和驱逐的权利，应当拒收其后的租金。租约可以订明收租不构成弃权，这种不弃权条款（non"
-    }
-   ],
-   "H-1": [
-    {
-     "line": 808,
-     "en": "abatement",
-     "found": "减价",
-     "glossary": null,
-     "variants": [
-      "减价",
-      "削减"
-     ],
-     "text": "拒绝交割的买方不因此违约，也不必接受卖方提出的变通办法，例如先收下担保契据、日后再补正：一旦接受契据，合同上的担保就并入契据（见 [[H.1]]）。选择成交的买方可以照原价交割，也可以请求特定履行并按瑕疵的价值**减价**（abatement）；减价以瑕疵可以估价为前提，例如面积略有不足、负有一笔数额确定的留置权（见 "
-    }
-   ],
-   "H-2": [
-    {
-     "line": 373,
-     "en": "abatement",
-     "found": "减价",
-     "glossary": null,
-     "variants": [
-      "减价",
-      "削减"
-     ],
-     "text": "卖方不能移转合同约定的全部土地或产权的，例如面积不足、部分土地不属于卖方、土地上有负担，买方不必在全部接受与退出交易之间二选一。买方可以请求法院判令卖方移转他能够移转的部分，同时按缺少部分的价值**减价**（abatement）。"
+     "text": "购置款优先规则对**建筑贷款按揭**（construction mortgage）不适用。按揭担保的是为在土地上建造改良物（improvement）而发生的债务（包括购地款），并在登记的文件中载明这一点的，是建筑贷款按揭。它在物品成为附着物之前登记，物品又在竣工之前（before the completion of t"
     },
     {
-     "line": 85,
-     "en": "tender",
-     "found": "提出履行",
+     "line": 747,
+     "en": "a purchaser for value without notice",
+     "found": "价而不知情的买受人或按揭权人",
      "glossary": null,
      "variants": [
-      "提出履行",
-      "足额提出清偿"
+      "给不知情的丙",
+      "人或按揭权人"
      ],
-     "text": "买卖双方的义务是同时履行的：卖方交付契据与买方支付价款互为条件（见 [[contracts:E.7]]）。一方要主张对方违约，自己必须先**提出履行**（tender），也就是表明已经准备好、并且有能力当场履行。卖方要备好可以移转适销产权的契据，买方要备好价款。"
+     "text": "另一种错误是认为新出租人没有看过租约就不受拆除条款约束（the new landlord is not bound because she never saw the lease）。承租人的占有已经使他负有查询的义务；只有没有公示的约定，才不能对抗支付了对价而不知情的买受人或按揭权人（a purchaser for v"
+    },
+    {
+     "line": 468,
+     "en": "survey",
+     "found": "勘测",
+     "glossary": null,
+     "variants": [
+      "勘测",
+      "后来经过测量"
+     ],
+     "text": "甲误以为一条空地属于自己（mistakenly believing that he owned the strip），在上面建了一座车库。勘测（survey）后发现这条空地是邻居乙的。甲想把车库拆走，乙不同意。"
     }
    ],
    "I-2": [
     {
-     "line": 1520,
+     "line": 1543,
      "en": "abatement",
-     "found": "削减",
+     "found": "遗赠削减",
      "glossary": null,
      "variants": [
       "减价",
-      "削减"
+      "可以同时减价",
+      "遗赠削减"
      ],
-     "text": "遗产在清偿债务和费用之后不足以满足全部遗赠的，遗赠要按顺序**削减**（abatement）。遗嘱没有另作安排时，顺序如下图，排在上面的最受保护。"
+     "text": "遗产在清偿债务和费用之后不足以满足全部遗赠的，各项遗赠要按顺序削减，称为**遗赠削减**（abatement）。遗嘱没有另作安排时，顺序如下图，排在上面的最受保护。"
+    }
+   ],
+   "M-1": [
+    {
+     "line": 262,
+     "en": "bona fide offer",
+     "found": "收到真实的要约",
+     "glossary": null,
+     "variants": [
+      "人的善意出价",
+      "到真实的要约"
+     ],
+     "text": "`§ 3604(a)` 禁止拒绝交易。收到真实的要约（bona fide offer）后拒绝出售或出租，或者拒绝磋商，是最直接的形式。条文还禁止“以其他方式使住宅不可得”（otherwise make unavailable or deny），这是兜底规定，包括为了不租给某类人而把空置的单元撤出市场、搁置某类人的申请、"
     }
    ]
   }

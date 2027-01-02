@@ -45,6 +45,7 @@
 
 /* ---------- 页面框架 ---------- */
 body { line-height: var(--lh); }
+.book { container: book / inline-size; }   /* 供下面按版心宽度决定行尾要不要两端对齐 */
 .chapter { padding: 1.1rem 0 0 var(--gut); }
 
 /* ---------- 标题 ---------- */
@@ -69,15 +70,14 @@ body { line-height: var(--lh); }
 /* 节：一条横贯左栏和正文的细线，朱红实心块里反白的节号 */
 .sec { position: relative; margin-top: 1.4rem; padding-top: .6rem; }
 .sec::before { content: ""; position: absolute; top: 0; right: 0; left: calc(-1 * var(--gut)); border-top: 1px solid var(--strong); }
-.sec-h { position: relative; gap: 0; font-size: 1.4667rem; padding-bottom: 0; margin-bottom: .4rem; border-bottom: 0; }
+.sec-h { position: relative; gap: 0 .75em; font-size: 1.4667rem; padding-bottom: 0; margin-bottom: .4rem; border-bottom: 0; }
 .sec-h .code { top: .1533rem; height: 1.6rem; padding: 0 .42em; border-radius: 3px; background: var(--accent); color: var(--on-mark); font-size: 1rem; font-weight: 800; line-height: 1.6rem; }
-.sec-h .en, .sub-h .en { margin-left: .75em; }
 .sec-h .en { font-size: .6em; }
 .freq { align-self: baseline; padding: 0 0 0 1em; border: 0; border-radius: 0; font-size: .7334rem; letter-spacing: .08em; }
 
 /* 小节：只在正文栏上方画一条浅线，朱红线框里朱红的小节号 */
 .sub { margin-top: 1.2rem; padding-top: .55rem; border-top: 1px solid var(--faint); }
-.sub-h { position: relative; gap: 0; font-size: 1.2rem; margin-bottom: .3rem; }
+.sub-h { position: relative; gap: 0 .75em; font-size: 1.2rem; margin-bottom: .3rem; }
 .sub-h .code { top: .1133rem; height: 1.3334rem; padding: 0 .36em; border: 1.5px solid var(--accent); border-radius: 3px; color: var(--accent); font-size: .8667rem; font-weight: 800; line-height: calc(1.3334rem - 3px); }
 .sub-h .en { font-size: .72em; }
 
@@ -101,6 +101,11 @@ a.xref:hover { color: var(--accent); }
 
 /* 行首小标题：略重的字，下面一条朱红线 */
 .lead { font-weight: 600; color: var(--strong); text-decoration: underline 1.5px var(--accent); text-underline-offset: .24em; }
+/* 行尾：正文栏一行排得下 42 个字以上时两端对齐；再窄（手机、字号调大的小屏）只左对齐，免得字距被拉得忽松忽紧。图表里不两端对齐 */
+@container book (min-width: 47rem) {
+  .book :is(.chapter, .sec, .sub, .ch-intro) > :is(p, ul, ol), .box { text-align: justify; }
+  .fig, .tbl { text-align: start; }
+}
 
 /* 规则框以外的英文句（全书已不再使用；留着的地方按正文里的一段衬线体小字排，不带标签） */
 .book p.en { font-size: .9334rem; line-height: 1.4286; color: var(--text); }
@@ -122,7 +127,7 @@ a.xref:hover { color: var(--accent); }
 .box.rule { margin: .4rem 0 .6rem; }
 .box.rule::before { border-left: 2px solid var(--accent); margin-left: -.5px; }
 .box.rule .box-tag { color: var(--accent); }
-.box .en { font-size: .9334rem; line-height: 1.4286; margin-top: .25rem; }
+.box .en { font-size: .9334rem; line-height: 1.4286; margin-top: .25rem; -webkit-hyphens: auto; hyphens: auto; }
 .box.rule .en { color: var(--text); }
 /* 易错点、加州：只有标签带语义色 */
 .box.trap .box-tag { color: var(--trap); }
@@ -135,7 +140,7 @@ a.xref:hover { color: var(--accent); }
 /* 图和表共用：上下的间距；图题、表题在框的上方，从正文那条竖线起头，图号、表号在行内 */
 .fig, .tbl { margin: .6rem 0 .7rem; }
 .fig figcaption, .tbl figcaption { font-size: .8667rem; font-weight: 400; line-height: 1.4; margin-bottom: .3rem; }
-.fig-no { margin-right: .8em; font-weight: 700; color: var(--muted); }
+.fig-no { margin-right: .8em; font-weight: 700; font-variant-numeric: normal; color: var(--muted); }
 /* 表：只用横线，表头下面一条粗线，不铺底色，第一列与正文左缘对齐 */
 .tbl-scroll { border: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); border-radius: 0; }
 .tbl table { font-size: .9rem; line-height: 1.4074; font-variant-numeric: tabular-nums; }
@@ -172,25 +177,23 @@ a.xref:hover { color: var(--accent); }
   :root { --lab: 0rem; --gap: 0rem; }
   .main { padding-left: 16px; padding-right: 12px; }
   /* 章和节的横线在电脑上横贯左栏和正文，在手机上横贯整个屏幕 */
-  .ch-head { display: flex; align-items: flex-end; margin-right: -12px; margin-left: -16px; padding-right: 12px; padding-left: 16px; }
+  .ch-head { display: flex; align-items: flex-start; gap: 0; margin-right: -12px; margin-left: -16px; padding-right: 12px; padding-left: 16px; }
   .sec::before { right: -12px; left: -16px; }
   /* 四级标记回到行首，仍是各自的块；标题的文字排在块的右边，折行时不掉到块的下面 */
   .ch-code, .sec-h .code, .sub-h .code, .topic .tno { position: static; flex: none; align-self: flex-start; }
-  .ch-code { align-self: flex-end; min-width: 2.2rem; height: 2.2rem; margin: 0 .6rem -.4rem 0; font-size: 1.4rem; line-height: 2.2rem; }
+  .ch-code { min-width: 2.1rem; height: 2.1rem; margin: 0 .55rem 0 0; border-radius: 3px; font-size: 1.4rem; line-height: 2.1rem; }
   .ch-head h1 { font-size: 1.6rem; }
   .ch-head h1 .en { display: block; margin: .1em 0 0; }
-  .sec-h { font-size: 1.3334rem; }
-  .sub-h { font-size: 1.1667rem; }
+  .sec-h { gap: 0 .5em; font-size: 1.3334rem; }
+  .sub-h { gap: 0 .5em; font-size: 1.1667rem; }
   .topic, :root[data-examples="core"] .topic { font-size: 1.0334rem; }
-  .sec-h .code { margin: .0667rem .5em 0 0; }
-  .sub-h .code { margin: .0917rem .5em 0 0; }
-  .topic .tno { margin: .0717rem .5em 0 0; }
+  .sec-h .code { margin: .0667rem 0 0; }
+  .sub-h .code { margin: .0917rem 0 0; }
+  .topic .tno { margin: .0717rem 0 0; }
   .sec-h .ttl { max-width: calc(100% - 3.6rem); }
   .sub-h .ttl { max-width: calc(100% - 4.6rem); }
   .topic .ttl { max-width: calc(100% - 2.4rem); }
-  .sec-h .en, .sub-h .en { margin-left: 0; }
-  .topic { gap: 0; }
-  .topic .en { margin-left: .5em; }
+  .topic { gap: 0 .5em; }
   .topic > .ttl:first-child::before { position: static; display: inline-block; margin: 0 .5em .12em 0; vertical-align: middle; }
   .box-tag { display: inline; width: auto; margin: 0 .55em 0 0; }
   .box::before { left: -9px; }

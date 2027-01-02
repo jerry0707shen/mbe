@@ -1,6 +1,1848 @@
 {
  "byFile": {
   "evidence": {
+   "A-1": [
+    {
+     "line": 10,
+     "en": "Policy-Based Exclusions",
+     "found": "针对特定证据的政策性排除规则",
+     "glossary": "政策性排除",
+     "text": "证据要在庭审中采纳（admitted），先要与案件有关；与案件有关的证据，法官在特定情况下仍然可以排除（exclude）。本章先讲**相关性**（relevance）的定义，再讲法官在**证明价值**（probative value）与不公平偏见（unfair prejudice）等危险之间所作的权衡（balancin"
+    },
+    {
+     "line": 111,
+     "en": "Policy-Based Exclusions",
+     "found": "和政策性排除规则",
+     "glossary": "政策性排除",
+     "text": "第一道审查的门槛很低，大多数证据都能通过，见 [[A.1(a)]]。第二道审查由各章的专门规则承担：传闻（hearsay）、品格证据（character evidence）、特权（privilege）、最佳证据规则（best evidence rule）和政策性排除规则（policy-based exclusions）"
+    },
+    {
+     "line": 133,
+     "en": "Subsequent Remedial Measures",
+     "found": "例如鼓励事后补救",
+     "glossary": "事后补救措施",
+     "text": "[[B]] 的五条规则都出于查明事实以外的政策考虑，例如鼓励事后补救（subsequent remedial measures）、和解（compromise）和认罪协商（plea discussions）。其中四条（`FRE 407`、`408`、`409`、`411`）以证明目的划界：禁止用某类证据证明过错、责任或请"
+    },
+    {
+     "line": 234,
+     "en": "Credibility",
+     "found": "证人是否可信",
+     "glossary": "可信性",
+     "text": "证据所要证明的事实必须**对裁判有意义**（of consequence in determining the action）。传统上把这一要件称为**实质性**（materiality）。哪些事实有意义，由实体法（substantive law）和双方的诉答（pleadings）决定：原告的请求、被告的抗辩、犯罪的构"
+    },
+    {
+     "line": 383,
+     "en": "Out-of-Court Statement",
+     "found": "这句话是路人在庭外所作的陈述",
+     "glossary": "庭外陈述",
+     "text": "分析：不能仅凭相关就采纳。这句话是路人在庭外所作的陈述（out-of-court statement），用来证明被告确实超速（offered for its truth），属于传闻（见 [[G.1(a)]]）。除非符合某项传闻例外，否则不可采。"
+    },
+    {
+     "line": 436,
+     "en": "Kelly-Frye Standard",
+     "found": "弗莱标准",
+     "glossary": "Kelly-Frye 标准",
+     "text": "条文还写明，新闻界依当时已有的制定法和宪法享有的权利不受影响；加州对记者的保护见 [[H.7]]。判例认定，该条款也没有废除新科学技术证据（new scientific techniques）所适用的**凯利-弗莱标准**（Kelly-Frye standard），见 [[F.7]]。"
+    },
+    {
+     "line": 1085,
+     "en": "Kelly-Frye Standard",
+     "found": "弗莱标准",
+     "glossary": "Kelly-Frye 标准",
+     "text": "- 动画与模拟：加州最高法院在 *People v. Duenas* 中采用同样的区分。动画只要公允、准确地反映它所说明的证言即可使用；模拟属于科学证据（scientific evidence），须先满足加州的凯利-弗莱标准（Kelly-Frye standard），见 [[F.7]]。"
+    },
+    {
+     "line": 495,
+     "en": "Confidential Communication",
+     "found": "未经各方同意而录下的保密谈话",
+     "glossary": "秘密交流",
+     "text": "- 证据法典以外的州法排除规则：违反州宪法进行搜查、扣押（search and seizure）所得的证据，只在联邦宪法要求排除时才排除（*In re Lance W.*，见 [[criminal:K.1]]）；`Cal. Penal Code § 632(d)` 规定未经各方同意而录下的保密谈话（confidenti"
+    },
+    {
+     "line": 793,
+     "en": "Hostile Witness",
+     "found": "或者证人怀有敌意",
+     "glossary": "敌意证人",
+     "text": "分析：两点都不成立。交叉询问中原则上可以使用诱导性问题；直接询问（direct examination）中只有为展开证言所必需（如没有争议的预备事项，或者证人年幼、记忆有困难），或者证人怀有敌意（hostile witness）、是对方当事人、与对方利益一致时才可以使用（`FRE 611(c)`，见 [[F.2]]）。"
+    },
+    {
+     "line": 56,
+     "en": "admissible",
+     "found": "证言可采",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "分析：证言可采（admissible）。它使被告的车到过现场这一事实更可能成立，具有相关性；证人是亲眼所见。距离和光线只降低证言的可信程度，不影响可采性。被告可以在交叉询问（cross-examination）中指出这些情况，信到什么程度由陪审团决定（a question of weight for the jury）"
+    },
+    {
+     "line": 68,
+     "en": "admissible",
+     "found": "才可采",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "证据必须相关（relevant）才可采（admissible）。相关的证据原则上可采，除非宪法、联邦法律或证据规则另有排除；即使没有专门的排除规则，法官在不公平偏见等危险明显超过证明价值（probative value）时，仍然可以排除。"
+    },
+    {
+     "line": 212,
+     "en": "Advisory Committee's Note",
+     "found": "联邦证据规则咨询委员会的注释",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "**任何倾向**（any tendency）是一个很低的标准。证据不必单独证明待证事实，也不必使它成立的可能性超过一半（more likely than not），只要与其他证据结合起来，能让某个推论略强或略弱即可。联邦证据规则咨询委员会的注释（Advisory Committee's Note）借用了一句话：一块砖不"
+    },
+    {
+     "line": 893,
+     "en": "Advisory Committee's Note",
+     "found": "该条的咨询委员会注释",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "前三种都是**实体证据**（substantive evidence），必须满足证据规则的各项要求，通常可以带进陪审团评议室（jury room）。示意材料适用 2024 年 12 月 1 日生效的 `FRE 107`。该条的咨询委员会注释（Advisory Committee's Note）指出，“示范性证据”一词过"
+    },
+    {
+     "line": 317,
+     "en": "sufficient to support a finding",
+     "found": "种情况下必须提出足以支持认定",
+     "glossary": null,
+     "variants": [
+      "足以支持认定",
+      "支持认定即可"
+     ],
+     "text": "`FRE 104(b)` 规定，这种情况下必须提出足以支持认定（sufficient to support a finding）该前提事实（preliminary fact）存在的证据。法官不自己认定前提事实是否存在，也不评判证人是否可信，只审查证据是否足以让陪审团按优势证据（preponderance of the "
+    },
+    {
+     "line": 212,
+     "en": "sufficiency",
+     "found": "是充分性",
+     "glossary": null,
+     "variants": [
+      "是充分性",
+      "证据是否充分",
+      "充分性"
+     ],
+     "text": "**任何倾向**（any tendency）是一个很低的标准。证据不必单独证明待证事实，也不必使它成立的可能性超过一半（more likely than not），只要与其他证据结合起来，能让某个推论略强或略弱即可。联邦证据规则咨询委员会的注释（Advisory Committee's Note）借用了一句话：一块砖不"
+    },
+    {
+     "line": 501,
+     "en": "alibi",
+     "found": "告的朋友出庭为他作不在场证明",
+     "glossary": null,
+     "variants": [
+      "作不在场证明",
+      "时自己在外地",
+      "有不在场证明",
+      "州"
+     ],
+     "text": "加州法院审理一起抢劫案，被告的朋友出庭为他作不在场证明（alibi）。检方有两项举证。第一项是在交叉询问中问这名证人，去年是否用伪造的工资单骗取过贷款；证人没有因此被定罪（was never convicted）。第二项是警察的证言：案发次日，一名邻居对他说，案发时看见被告从现场跑开；邻居没有出庭。辩方对两项都提出异议"
+    },
+    {
+     "line": 126,
+     "en": "skid marks",
+     "found": "两车停下的位置和地上的刹车痕",
+     "glossary": null,
+     "variants": [
+      "地上的刹车痕",
+      "现场刹车痕迹",
+      "如刹车痕迹"
+     ],
+     "text": "交通事故案中，双方对碰撞发生在路口的哪个位置有争议。原告提出一张事故后拍摄的现场照片，显示两车停下的位置和地上的刹车痕（skid marks）。被告反对，理由是照片对自己不利（prejudicial to the defense）。原告随后又要求连续展示多张伤者倒在血泊中的近距离照片（close-up photogra"
+    },
+    {
+     "line": 212,
+     "en": "more likely than not",
+     "found": "不必使它成立的可能性超过一半",
+     "glossary": null,
+     "variants": [
+      "能性超过一半",
+      "件更可能成立",
+      "性大于不成立"
+     ],
+     "text": "**任何倾向**（any tendency）是一个很低的标准。证据不必单独证明待证事实，也不必使它成立的可能性超过一半（more likely than not），只要与其他证据结合起来，能让某个推论略强或略弱即可。联邦证据规则咨询委员会的注释（Advisory Committee's Note）借用了一句话：一块砖不"
+    },
+    {
+     "line": 234,
+     "en": "pleadings",
+     "found": "和双方的诉答",
+     "glossary": null,
+     "variants": [
+      "和双方的诉答",
+      "对方在诉状",
+      "在本案的诉状"
+     ],
+     "text": "证据所要证明的事实必须**对裁判有意义**（of consequence in determining the action）。传统上把这一要件称为**实质性**（materiality）。哪些事实有意义，由实体法（substantive law）和双方的诉答（pleadings）决定：原告的请求、被告的抗辩、犯罪的构"
+    },
+    {
+     "line": 569,
+     "en": "authenticated specimen",
+     "found": "行把涉案零件与已经鉴真的样品",
+     "glossary": null,
+     "variants": [
+      "经鉴真的样品",
+      "已鉴真的样本",
+      "拿样本"
+     ],
+     "text": "分析：后三项可采，另案判决不可采。供货渠道是零件来源的间接证据。在经营过程中加上的、标明来源的商标可以自我鉴真（self-authenticating；`FRE 902(7)`）。陪审团可以自行把涉案零件与已经鉴真的样品（authenticated specimen）相比对（`FRE 901(b)(3)`，见 [[C."
+    },
+    {
+     "line": 648,
+     "en": "stipulation",
+     "found": "被告不能靠一项承认",
+     "glossary": null,
+     "variants": [
+      "能靠一项承认",
+      "性达成了约定",
+      "双方的约定"
+     ],
+     "text": "检方原则上有权选择用什么证据证明自己的主张，被告不能靠一项承认（stipulation）换掉检方完整、连贯的举证。例外只在待证事实是被告的法律身份（legal status）时成立：这时法官应当采用被告的承认，排除显示罪名的判决记录（record of conviction）。一般规则和例外都出自 *Old Chief"
+    },
+    {
+     "line": 1058,
+     "en": "argumentative",
+     "found": "反映原始材料或者带有论辩色彩",
+     "glossary": null,
+     "variants": [
+      "带有论辩色彩",
+      "提问只是争辩"
+     ],
+     "text": "`FRE 107` 的权衡与 `FRE 403` 相近，但衡量的是材料帮助理解的作用，不是证明价值，列举的危险也少了重复举证一项。是否要求事先向对方披露示意材料，由法官决定。摘要仍须通过 `FRE 403`：不能准确反映原始材料或者带有论辩色彩（argumentative）的摘要，可以排除。摘要与最佳证据规则（best"
+    },
+    {
+     "line": 436,
+     "en": "new scientific techniques",
+     "found": "条款也没有废除新科学技术证据",
+     "glossary": null,
+     "variants": [
+      "科学技术证据",
+      "新的科学方法"
+     ],
+     "text": "条文还写明，新闻界依当时已有的制定法和宪法享有的权利不受影响；加州对记者的保护见 [[H.7]]。判例认定，该条款也没有废除新科学技术证据（new scientific techniques）所适用的**凯利-弗莱标准**（Kelly-Frye standard），见 [[F.7]]。"
+    },
+    {
+     "line": 530,
+     "en": "may",
+     "found": "可以",
+     "glossary": null,
+     "variants": [
+      "可以",
+      "项由法院裁量"
+     ],
+     "text": "- **可以**（may）。排除与否属于法官的裁量，不是义务。上诉法院只审查法官有没有**滥用裁量权**（abuse of discretion），很少推翻。"
+    },
+    {
+     "line": 549,
+     "en": "undue delay",
+     "found": "不当拖延",
+     "glossary": null,
+     "variants": [
+      "不当拖延",
+      "拖延时间"
+     ],
+     "text": "| 不当拖延（undue delay）、浪费时间（wasting time） | 耗费的庭审时间与证据的价值不相称 | 为枝节问题 collateral matter 传唤多名证人 |"
+    },
+    {
+     "line": 679,
+     "en": "continuance",
+     "found": "延期审理",
+     "glossary": null,
+     "variants": [
+      "延期审理",
+      "可以准许延期"
+     ],
+     "text": "`FRE 403` 列举的危险只有六种，对方感到**意外**（surprise）、来不及准备不在其中。咨询委员会的注释说明，遇到这种情况，准许**延期审理**（continuance）比排除证据更合适。"
+    },
+    {
+     "line": 684,
+     "en": "unfair surprise",
+     "found": "以遭到突然袭击",
+     "glossary": null,
+     "variants": [
+      "遭到突然袭击",
+      "对方措手不及"
+     ],
+     "text": "民事案件中，原告依规定披露过的一名证人（a properly disclosed witness）出庭作证，说出了被告在事故后对他讲过的一句话。被告的律师事先不知道有这句话，以遭到突然袭击（unfair surprise）、来不及准备交叉询问为由，请求法官依 `FRE 403` 排除。"
+    },
+    {
+     "line": 771,
+     "en": "volunteered",
+     "found": "顺口说了一句",
+     "glossary": null,
+     "variants": [
+      "顺口说了一句",
+      "己主动作出的"
+     ],
+     "text": "过失侵权案（negligence action）中，原告的证人在回答“你当时看到了什么”时，顺口说了一句（volunteered）：“被告这种事被人告过三回了。”被告立即异议并请求删除，法官照准，并指示陪审团不予考虑。被告认为陪审团已经留下印象，请求提出证据，证明那三起诉讼都以原告败诉告终。"
+    }
+   ],
+   "G-2": [
+    {
+     "line": 679,
+     "en": "Subsequent Remedial Measures",
+     "found": "事后实际采取的补救措施",
+     "glossary": "事后补救措施",
+     "text": "| [[B.1]]<br>`FRE 407`<br>remedial measures | 事后实际采取的补救措施（subsequent remedial measures），不得用来证明过失或缺陷 | 承认过错的话 |"
+    },
+    {
+     "line": 164,
+     "en": "Federal Rules of Evidence",
+     "found": "按联邦规则",
+     "glossary": "联邦证据规则",
+     "text": "选择题的选项常把这两种表述并列。按联邦规则（Federal Rules of Evidence），对方当事人的陈述（包括共谋者的陈述）和证人的先前陈述应当选“不是传闻”（not hearsay）；激动陈述、**业务记录**（business records）、违背利益的陈述应当选“是传闻，但适用例外”（hearsay,"
+    },
+    {
+     "line": 195,
+     "en": "Privilege",
+     "found": "主张特权获准",
+     "glossary": "特权",
+     "text": "`FRE 804` 的例外以陈述人不能出庭为条件。不能出庭有五种情形（`FRE 804(a)`，见 [[G.3(g)]]）：主张特权获准（privilege），经法院命令仍拒绝作证（refusal to testify despite a court order），不记得（lack of memory），死亡或患病（d"
+    },
+    {
+     "line": 562,
+     "en": "Excited Utterance",
+     "found": "陈述人是否处于激动之下",
+     "glossary": "激动陈述",
+     "text": "\"items\": [\"特权是否成立 privilege\", \"专家是否具备资格 expert qualification\", \"陈述人是否处于激动之下（excited utterance）\", \"陈述人是否相信死亡迫近（dying declaration）\", \"陈述归属所依据的授权、代理或雇佣关系、共谋 author"
+    },
+    {
+     "line": 562,
+     "en": "Dying Declaration",
+     "found": "陈述人是否相信死亡迫近",
+     "glossary": "临终陈述",
+     "text": "\"items\": [\"特权是否成立 privilege\", \"专家是否具备资格 expert qualification\", \"陈述人是否处于激动之下（excited utterance）\", \"陈述人是否相信死亡迫近（dying declaration）\", \"陈述归属所依据的授权、代理或雇佣关系、共谋 author"
+    },
+    {
+     "line": 800,
+     "en": "Admissibility",
+     "found": "不是供述能否采纳",
+     "glossary": "可采性",
+     "text": "刑事诉讼中，只有被告人供述、没有其他证据的，不能认定被告人有罪（`《刑事诉讼法》第 55 条`）。美国法上与之相近的是供述须有佐证的规则（corroboration rule, or corpus delicti rule），它解决的是证据是否充分（sufficiency），不是供述能否采纳（admissibility"
+    },
+    {
+     "line": 345,
+     "en": "admissible",
+     "found": "可采",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "分析：可采（admissible）。这是被告本人的陈述，由原告提出、用来对被告不利。本人的陈述不要求亲身知识，也不受意见规则限制；被告是否说过这句话、这句话有多大分量（weight），由陪审团判断。"
+    },
+    {
+     "line": 307,
+     "en": "inadmissible",
+     "found": "不可采",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "分析：不可采（inadmissible）。对方当事人的陈述只能由对方提出、用来对陈述人不利。原告提出自己说过的话来支持自己的主张，仍然是传闻；这句话是事故第二天说的，谈不上激动陈述，也没有其他例外可以适用。原告只能自己出庭作证。反过来，如果原告对同事说的是“我那天骑得太快了”（\"I was riding too fas"
+    },
+    {
+     "line": 599,
+     "en": "Advisory Committee's Note",
+     "found": "依咨询委员会的修订说明",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "这一规则有两项限制。第一，依咨询委员会的修订说明（Advisory Committee's note），陈述必须作于权利或义务转移**之前**；转移之后，前手的话不再归于继受人。第二，陈述本来就不能用来对前手不利的，也不能用来对继受人不利，例如前手的雇员在离职之后说的话。"
+    },
+    {
+     "line": 345,
+     "en": "weight",
+     "found": "这句话有多大分量",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "分析：可采（admissible）。这是被告本人的陈述，由原告提出、用来对被告不利。本人的陈述不要求亲身知识，也不受意见规则限制；被告是否说过这句话、这句话有多大分量（weight），由陪审团判断。"
+    },
+    {
+     "line": 1187,
+     "en": "sufficient to support a finding",
+     "found": "足以支持认定即可",
+     "glossary": null,
+     "variants": [
+      "足以支持认定",
+      "支持认定即可"
+     ],
+     "text": "\"note\": \"`FRE 602`；足以支持认定即可（sufficient to support a finding），低于优势证据\","
+    },
+    {
+     "line": 442,
+     "en": "case-in-chief",
+     "found": "检方能否在举证阶段",
+     "glossary": null,
+     "variants": [
+      "方在举证阶段",
+      "己的举证阶段",
+      "举证阶段",
+      "算在主诉举证",
+      "否在举证阶段"
+     ],
+     "text": "被捕之后、受到 Miranda 警告之前的沉默，可以在被告出庭作证时用来弹劾（*Fletcher v. Weir*）；检方能否在举证阶段（case-in-chief）把它作为采纳的陈述提出，各联邦上诉法院意见不一。"
+    },
+    {
+     "line": 205,
+     "en": "corroborating circumstances",
+     "found": "使陈述人负刑事责任的须有佐证",
+     "glossary": null,
+     "variants": [
+      "须有佐证情况",
+      "任的须有佐证",
+      "要有佐证情况",
+      "佐证情况"
+     ],
+     "text": "| [[G.3(h)]]<br>statement against interest<br>`FRE 804(b)(3)` | 作出时违背陈述人的金钱或财产利益（pecuniary or proprietary interest），或者使其承担民事、刑事责任；陈述人有**亲身知识**（personal knowledg"
+    },
+    {
+     "line": 800,
+     "en": "sufficiency",
+     "found": "它解决的是证据是否充分",
+     "glossary": null,
+     "variants": [
+      "是充分性",
+      "证据是否充分",
+      "充分性"
+     ],
+     "text": "刑事诉讼中，只有被告人供述、没有其他证据的，不能认定被告人有罪（`《刑事诉讼法》第 55 条`）。美国法上与之相近的是供述须有佐证的规则（corroboration rule, or corpus delicti rule），它解决的是证据是否充分（sufficiency），不是供述能否采纳（admissibility"
+    },
+    {
+     "line": 920,
+     "en": "sufficiency",
+     "found": "证据是否充分",
+     "glossary": null,
+     "variants": [
+      "是充分性",
+      "证据是否充分",
+      "充分性"
+     ],
+     "text": "- 证据是否充分（sufficiency）。规则只解决可采性（admissibility）；仅凭一项被证人当庭推翻的先前陈述能否支持判决，按证据充分性的标准另行判断。"
+    },
+    {
+     "line": 314,
+     "en": "confession",
+     "found": "不出庭作证的共同被告的供述",
+     "glossary": null,
+     "variants": [
+      "来的认罪陈述",
+      "供述",
+      "同被告的供述",
+      "夹在认罪供述"
+     ],
+     "text": "案件有多名当事人时，陈述只能用来对作出陈述的那一方不利。共同被告（codefendant）中一人说的话，不能当然用来对其他被告不利；法院应当依请求给**限制性指示**（limiting instruction），告知陪审团这句话只能针对陈述人考虑（`FRE 105`，见 [[P1]]）。刑事案件合并审判（joint t"
+    },
+    {
+     "line": 904,
+     "en": "under penalty of perjury",
+     "found": "作伪证要受处罚",
+     "glossary": null,
+     "variants": [
+      "罪的罚则之下",
+      "陈述经过宣誓",
+      "伪证要受处罚"
+     ],
+     "text": "修订生效以前编写的练习题多按旧条文设计。旧条文自 1975 年规则生效起适用，只承认一种先前不一致陈述是实体证据（substantive evidence），即在审判、听证、其他程序（大陪审团程序属于这一类）或者证言录取（deposition）中宣誓作出、作伪证要受处罚（under penalty of perjury"
+    },
+    {
+     "line": 204,
+     "en": "believing death to be imminent",
+     "found": "陈述人相信死亡迫近",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "自知将死",
+      "马上就要死去"
+     ],
+     "text": "| [[G.3(f)]]<br>dying declaration<br>`FRE 804(b)(2)` | 只适用于民事案件和杀人罪的追诉（prosecution for homicide）；陈述人相信死亡迫近（believing death to be imminent）；内容是死亡的原因或相关情况（cause o"
+    },
+    {
+     "line": 195,
+     "en": "lack of memory",
+     "found": "不记得",
+     "glossary": null,
+     "variants": [
+      "不记得",
+      "记得有关事项"
+     ],
+     "text": "`FRE 804` 的例外以陈述人不能出庭为条件。不能出庭有五种情形（`FRE 804(a)`，见 [[G.3(g)]]）：主张特权获准（privilege），经法院命令仍拒绝作证（refusal to testify despite a court order），不记得（lack of memory），死亡或患病（d"
+    },
+    {
+     "line": 362,
+     "en": "pleadings",
+     "found": "是当事人在本案的诉状",
+     "glossary": null,
+     "variants": [
+      "和双方的诉答",
+      "对方在诉状",
+      "在本案的诉状"
+     ],
+     "text": "当事人的承认，按其在诉讼中的效力分两种。**证据上的自认**（evidentiary admission）只是一项证据，当事人可以解释或反驳，分量由陪审团衡量；`FRE 801(d)(2)` 处理的就是这一种。**司法上的自认**（judicial admission）是当事人在本案的诉状（pleadings）、双方的"
+    },
+    {
+     "line": 362,
+     "en": "stipulation",
+     "found": "双方的约定",
+     "glossary": null,
+     "variants": [
+      "能靠一项承认",
+      "性达成了约定",
+      "双方的约定"
+     ],
+     "text": "当事人的承认，按其在诉讼中的效力分两种。**证据上的自认**（evidentiary admission）只是一项证据，当事人可以解释或反驳，分量由陪审团衡量；`FRE 801(d)(2)` 处理的就是这一种。**司法上的自认**（judicial admission）是当事人在本案的诉状（pleadings）、双方的"
+    },
+    {
+     "line": 310,
+     "en": "nonparty",
+     "found": "证人和案外人",
+     "glossary": null,
+     "variants": [
+      "事人以外的人",
+      "证人和案外人",
+      "可以是案外人"
+     ],
+     "text": "“当事人”指本案的当事人。刑事案件的当事人是政府和被告，被害人（victim）不是当事人，被害人说过的话不能作为对方当事人的陈述用来对检方（prosecution）不利。证人和案外人（nonparty）的话也不在其内，除非能够通过下文的途径归于某一当事人。"
+    },
+    {
+     "line": 676,
+     "en": "public office",
+     "found": "调查或执法权的公共机关",
+     "glossary": null,
+     "variants": [
+      "公共机构",
+      "权的公共机关",
+      "向公共机关"
+     ],
+     "text": "| [[B.2]]<br>`FRE 408`<br>settlement offers | 就有争议的请求（disputed claim）提出的**和解要约**（settlement offer），以及谈判中的言行，不得用来证明责任或金额 | 尚无争议时的表态；刑事案件中，与行使监管、调查或执法权的公共机关（publi"
+    },
+    {
+     "line": 111,
+     "en": "notice",
+     "found": "的话用来证明甲事先得到了警告",
+     "glossary": null,
+     "variants": [
+      "否遵守了通知",
+      "先得到了警告",
+      "人收到过通知"
+     ],
+     "text": "分析：修车工的话既有非传闻用途，又是甲采纳的陈述；甲的回答是对方当事人的陈述；路人的惊叫是适用例外的传闻；甲对朋友说的话是不可采的传闻。修车工的话用来证明甲事先得到了警告（notice）时，推理不取决于刹车片是否真的磨损，属于非传闻用途。用来证明刹车片确实磨损时，它也不是传闻：甲回答“我知道”，是以言词表示相信这句话属"
+    },
+    {
+     "line": 857,
+     "en": "subject to recall",
+     "found": "可以召回",
+     "glossary": null,
+     "variants": [
+      "留在法院待命",
+      "可以召回",
+      "随时可以召回"
+     ],
+     "text": "陈述不必由陈述人自己在证人席上复述。陈述人出庭作证之后，可以由听到这句话的人转述，例如主持辨认的警官。陈述人已经作证完毕但仍在法院、可以召回（subject to recall）的，也满足这一条件。几种情形的对比见下表。"
+    },
+    {
+     "line": 1210,
+     "en": "subject to recall",
+     "found": "随时可以召回",
+     "glossary": null,
+     "variants": [
+      "留在法院待命",
+      "可以召回",
+      "随时可以召回"
+     ],
+     "text": "银行遭抢劫三天后，警察把几十张照片摆在出纳员面前（a photo array），出纳员选出了被告的照片。庭审时，出纳员作证说她看见了劫匪，也记得选过一张照片，但现在认不出被告。她作证后留在法院，随时可以召回（subject to recall）。检方随后传唤警官，证明出纳员当时选中的是被告的照片。辩方反对：警官的证言是"
+    },
+    {
+     "line": 63,
+     "en": "offered against an opposing party",
+     "found": "用来对该当事人不利",
+     "glossary": null,
+     "variants": [
+      "该当事人不利",
+      "人不利的陈述"
+     ],
+     "text": "对方当事人的陈述（opposing party's statement）不是传闻，理由在对抗制（adversary system）本身。当事人要对自己说过的话负责，不能以“我说这话时没有**宣誓**（oath），我也没有机会**交叉询问**（cross-examination）自己”为由反对；他本人就在诉讼中，随时可以"
+    },
+    {
+     "line": 241,
+     "en": "offered against an opposing party",
+     "found": "用来对该当事人不利",
+     "glossary": null,
+     "variants": [
+      "该当事人不利",
+      "人不利的陈述"
+     ],
+     "text": "分析分两步：陈述是否由对方提出、用来对该当事人不利（offered against an opposing party）；陈述能否归于该当事人（attributable to the party）。归属的途径有五种，2024 年又增加了一条关于权利前手的规则。第五种单独放在 [[G.2(c)]]。判断的步骤如下图。"
+    },
+    {
+     "line": 195,
+     "en": "death or illness",
+     "found": "死亡或患病",
+     "glossary": null,
+     "variants": [
+      "死亡或患病",
+      "疾病不能到庭",
+      "死亡或疾病"
+     ],
+     "text": "`FRE 804` 的例外以陈述人不能出庭为条件。不能出庭有五种情形（`FRE 804(a)`，见 [[G.3(g)]]）：主张特权获准（privilege），经法院命令仍拒绝作证（refusal to testify despite a court order），不记得（lack of memory），死亡或患病（d"
+    },
+    {
+     "line": 217,
+     "en": "lack of trustworthiness",
+     "found": "对方证明缺乏可信性",
+     "glossary": null,
+     "variants": [
+      "明缺乏可信性",
+      "证明其不可信",
+      "况缺乏可信性"
+     ],
+     "text": "| [[G.3(c)]]<br>business records<br>`FRE 803(6)` | 在经常性业务活动中（regularly conducted activity）、由知情的人在事发当时或其后不久作成，制作这类记录是惯常做法（regular practice）；可以包含意见和诊断；对方证明缺乏可信性（l"
+    },
+    {
+     "line": 221,
+     "en": "reliable authority",
+     "found": "经证明是可靠的权威著作",
+     "glossary": null,
+     "variants": [
+      "靠的权威著作",
+      "为可靠的权威",
+      "可靠的权威"
+     ],
+     "text": "| [[G.3(l)]]<br>learned treatises<br>`FRE 803(18)` | 经证明是可靠的权威著作（reliable authority）；在交叉询问中向专家提出，或者专家在直接询问（direct examination）中依据；只能宣读，不作为证物 | 一般不得作为实体证据，例外只限证明"
+    },
+    {
+     "line": 692,
+     "en": "no claim had yet been made",
+     "found": "双方当时没有谈到赔偿",
+     "glossary": null,
+     "variants": [
+      "提出任何要求",
+      "没有谈到赔偿"
+     ],
+     "text": "安装公司的工人为房主安装了热水器。第二天房主打电话说热水器漏水，泡坏了地板，问该怎么办。公司老板在电话里说：“接头是工人装反的，明天免费重装。”（\"Our worker installed the fitting backwards; we will reinstall it tomorrow at no charge"
+    },
+    {
+     "line": 1273,
+     "en": "agency",
+     "found": "它的理由来自代理",
+     "glossary": null,
+     "variants": [
+      "存在代理关系",
+      "理由来自代理"
+     ],
+     "text": "**共谋者的陈述**（coconspirator statement）是对方当事人的陈述的一种（`FRE 801(d)(2)(E)`）。它的理由来自代理（agency）：共谋的各个成员为了共同的目标互为代理人，一名成员为推进共谋所说的话，可以归于每一名成员。用这类陈述对某一当事人不利，须具备四项条件，如下图。"
+    },
+    {
+     "line": 1204,
+     "en": "right to counsel",
+     "found": "律师在场权",
+     "glossary": null,
+     "variants": [
+      "被告的律师权",
+      "律师在场权"
+     ],
+     "text": "- 律师在场权（right to counsel）。起诉之后的真人列队辨认或当面辨认，被告有权要求律师在场；违反这一权利取得的辨认，检方不得在庭上提出（*Gilbert v. California*，见 [[criminal:J.1(c)]]）。照片辨认不在其内，不论在起诉之前还是之后，被告都没有律师在场权（*Unit"
+    },
+    {
+     "line": 1216,
+     "en": "leniency",
+     "found": "说出货源可以从宽处理",
+     "glossary": null,
+     "variants": [
+      "减轻处罚",
+      "可以从宽处理"
+     ],
+     "text": "吸毒者丙因持有毒品被捕。讯问时警察表示，说出货源可以从宽处理（leniency），丙便说：“货是从乙手里买的。”（\"I bought the drugs from him.\"）并在一组照片中指认了乙（picked him out of a photo array）。审判乙时，丙坐上证人席，拒绝回答任何问题，被判藐视法庭"
+    },
+    {
+     "line": 759,
+     "en": "admission of a party",
+     "found": "当事人本人的陈述",
+     "glossary": null,
+     "variants": [
+      "当事人的自认",
+      "人本人的陈述"
+     ],
+     "text": "- 当事人本人的陈述（admission of a party）：`Cal. Evid. Code § 1220`。与联邦规则相同，不要求违背利益或亲身知识。"
+    },
+    {
+     "line": 324,
+     "en": "in an individual or representative capacity",
+     "found": "事人本人以个人身份或代表身份",
+     "glossary": null,
+     "variants": [
+      "代表身份所作",
+      "份或代表身份"
+     ],
+     "text": "当事人本人以个人身份或代表身份（in an individual or representative capacity）所作的陈述，是最基本的一种（`FRE 801(d)(2)(A)`）。形式和场合都不限：口头的话、信件、电子邮件、日记、社交媒体上的帖子，**证言录取**（deposition）中的回答，在其他案件中的"
+    },
+    {
+     "line": 372,
+     "en": "adoption by silence",
+     "found": "以沉默为采纳",
+     "glossary": null,
+     "variants": [
+      "形下保持沉默",
+      "以沉默为采纳"
+     ],
+     "text": "沉默（silence）也可以构成采纳。有人当面指控，合理的人（reasonable person）如果认为指控不实就会当场否认，当事人却一言不发，这一沉默表明他认可了指控。以沉默为采纳（adoption by silence），须同时具备下图的五项条件。"
+    },
+    {
+     "line": 458,
+     "en": "authorized to make a statement on the subject",
+     "found": "当事人授权某人就某一事项发言",
+     "glossary": null,
+     "variants": [
+      "发言的人所作",
+      "某一事项发言"
+     ],
+     "text": "当事人授权某人就某一事项发言（authorized to make a statement on the subject）的，该人在授权范围内所说的话归于当事人（`FRE 801(d)(2)(C)`）。典型的是公司的新闻发言人（spokesperson）、受委托处理该事务的律师、受权谈判的代理人。授权可以是明示的（ex"
+    },
+    {
+     "line": 215,
+     "en": "child abuse or neglect",
+     "found": "时为诊疗而描述受虐待或忽视",
+     "glossary": null,
+     "variants": [
+      "被忽视的儿童",
+      "受虐待或忽视"
+     ],
+     "text": "| [[G.3(d)]]<br>medical diagnosis or treatment<br>`FRE 803(4)` | 病史、症状及其一般起因（medical history, symptoms, general cause）；为准备作证而找医生诊断时说的话也在内；指认过错方的内容（如“是谁推的”）不在内 |"
+    },
+    {
+     "line": 217,
+     "en": "regularly conducted activity",
+     "found": "在经常性业务活动中",
+     "glossary": null,
+     "variants": [
+      "常性业务活动",
+      "性业务活动中"
+     ],
+     "text": "| [[G.3(c)]]<br>business records<br>`FRE 803(6)` | 在经常性业务活动中（regularly conducted activity）、由知情的人在事发当时或其后不久作成，制作这类记录是惯常做法（regular practice）；可以包含意见和诊断；对方证明缺乏可信性（l"
+    },
+    {
+     "line": 1052,
+     "en": "charge of recent fabrication",
+     "found": "的可信性受到了近期捏造的指控",
+     "glossary": null,
+     "variants": [
+      "近期捏造证言",
+      "期捏造的指控"
+     ],
+     "text": "分析：可采。教授的可信性受到了近期捏造的指控（charge of recent fabrication）；他向系主任报告时，原告尚未提出指控，所称的捏造动机还不存在（premotive）。教授已经出庭并可以就这次报告接受交叉询问，系主任的转述依 `FRE 801(d)(1)(B)` 不是传闻，既恢复教授的可信性，也可以"
+    },
+    {
+     "line": 178,
+     "en": "admissions",
+     "found": "人的陈述以及归于当事人的陈述",
+     "glossary": null,
+     "variants": [
+      "当事人的陈述",
+      "统称自认"
+     ],
+     "text": "- 当事人本人的陈述以及归于当事人的陈述（admissions）：`§§ 1220–1227`，其中采纳的陈述是 `§ 1221`，共谋者的陈述（coconspirator statement）是 `§ 1223`；"
+    },
+    {
+     "line": 757,
+     "en": "admissions",
+     "found": "统称自认",
+     "glossary": null,
+     "variants": [
+      "当事人的陈述",
+      "统称自认"
+     ],
+     "text": "加州把这类陈述列为传闻例外，统称自认（admissions），分条规定："
+    },
+    {
+     "line": 195,
+     "en": "absence",
+     "found": "传唤不到",
+     "glossary": null,
+     "variants": [
+      "传唤不到",
+      "没有到庭"
+     ],
+     "text": "`FRE 804` 的例外以陈述人不能出庭为条件。不能出庭有五种情形（`FRE 804(a)`，见 [[G.3(g)]]）：主张特权获准（privilege），经法院命令仍拒绝作证（refusal to testify despite a court order），不记得（lack of memory），死亡或患病（d"
+    },
+    {
+     "line": 203,
+     "en": "similar interest and motive",
+     "found": "序的当事人有相似的利益和动机",
+     "glossary": null,
+     "variants": [
+      "的利益和动机",
+      "机与现在相似"
+     ],
+     "text": "| [[G.3(k)]]<br>former testimony<br>`FRE 804(b)(1)` | 在审判、听证或证言录取（deposition）中所作；受其不利的一方当时有机会、也有相似的动机（opportunity and similar motive）询问证人；民事案件中可以是该方的权利前手（predec"
+    },
+    {
+     "line": 220,
+     "en": "authenticity is established",
+     "found": "并已鉴真",
+     "glossary": null,
+     "variants": [
+      "并已鉴真",
+      "实性已经确立"
+     ],
+     "text": "| [[G.3(m)]]<br>ancient documents<br>`FRE 803(16)` | 文书作成于 ==1998 年 1 月 1 日==以前，并已鉴真（authenticity is established）；鉴真意义上的古旧文书仍以 ==20 年==为准 | 文书须已有 ==30 年==以上，其内容"
+    },
+    {
+     "line": 583,
+     "en": "successor in interest",
+     "found": "是把前五种的效力延伸到继受人",
+     "glossary": null,
+     "variants": [
+      "延伸到继受人",
+      "的权利承继人"
+     ],
+     "text": "2024 年 12 月 1 日生效的修订在 `FRE 801(d)(2)` 末尾增加了一条归属规则，处理**权利前手**（predecessor in interest）的陈述。它不是第六种陈述，而是把前五种的效力延伸到继受人（successor in interest）：当事人的请求、抗辩或潜在责任直接来自（dire"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 267,
+     "en": "Credibility",
+     "found": "证明力依赖庭外陈述人是否可信",
+     "glossary": "可信性",
+     "text": "庭外陈述的陈述人没有经过这三种检验。出庭的证人只知道有人说过这句话，不知道说得对不对。因此，只有当证据的证明力依赖庭外陈述人是否可信（credibility）时，才有传闻问题。"
+    },
+    {
+     "line": 176,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "- 证言性陈述包括：在大陪审团（grand jury）、预审（preliminary hearing）或先前审判中的证言；警察询问（police interrogation）中以查明过去的事实、供日后追诉为主要目的（primary purpose）的陈述；为追诉而制作的鉴定报告（forensic report）。检方不"
+    },
+    {
+     "line": 306,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "- 传闻规则不适用于法院对可采性前提事实的认定（preliminary questions of admissibility，`FRE 104(a)`），也不适用于大陪审团（grand jury）程序、预审（preliminary hearing）、量刑（sentencing）、保释（bail）以及签发逮捕令和搜查令（"
+    },
+    {
+     "line": 515,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "- 在另一案件的审判、预审（preliminary hearing）或大陪审团（grand jury）程序中的证言；"
+    },
+    {
+     "line": 10,
+     "en": "inadmissible",
+     "found": "传闻原则上不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "**传闻**（hearsay）是用来证明其内容属实（offered to prove the truth of the matter asserted）的**庭外陈述**（out-of-court statement）；庭外陈述是**陈述人**（declarant）不在本次审判或听证（the current trial"
+    },
+    {
+     "line": 305,
+     "en": "weight",
+     "found": "事实认定者可以按其证明力",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "- 传闻不会自动被排除。对方必须及时提出具体的异议（timely and specific objection，`FRE 103`，见 [[F.8]]）；没有异议的，传闻进入记录，事实认定者可以按其证明力（weight）加以考虑。"
+    },
+    {
+     "line": 474,
+     "en": "weight",
+     "found": "它的证明力",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "沉默和不作为（silence and inaction）按同样的标准判断。没有人投诉（absence of complaints）这一事实，用来证明产品没有缺陷、餐厅的食物没有问题时，多数法院认为没有投诉的人并无主张意图，不是传闻；它的证明力（weight）取决于有多少人处在同样的条件下而没有投诉。"
+    },
+    {
+     "line": 124,
+     "en": "under penalty of perjury",
+     "found": "日起不再要求先前陈述经过宣誓",
+     "glossary": null,
+     "variants": [
+      "罪的罚则之下",
+      "陈述经过宣誓",
+      "伪证要受处罚"
+     ],
+     "text": "| 先前不一致陈述<br>prior inconsistent statement<br>`801(d)(1)(A)` | 与证人当庭的证言不一致（inconsistent with the declarant's testimony） | 2026 年 12 月 1 日起不再要求先前陈述经过宣誓（under pena"
+    },
+    {
+     "line": 246,
+     "en": "perception",
+     "found": "感知",
+     "glossary": null,
+     "variants": [
+      "感知",
+      "也不存在观察"
+     ],
+     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓（oath）后作证；事实认定者当面观察证人的举止（demeanor）；对方当场进行交叉询问（cro"
+    },
+    {
+     "line": 458,
+     "en": "perception",
+     "found": "感知",
+     "glossary": null,
+     "variants": [
+      "感知",
+      "也不存在观察"
+     ],
+     "text": "区别对待的理由在于诚实的风险（risk of insincerity）。没有表达意图的人不会借这一行为说谎；他按自己的信念行事，往往还为此承担风险，其信念通常可靠。感知（perception）和记忆（memory）的风险仍然存在，但规则认为不足以排除。"
+    },
+    {
+     "line": 284,
+     "en": "to show notice",
+     "found": "用来证明店员事先收到警告",
+     "glossary": null,
+     "variants": [
+      "知道召回的事",
+      "事先收到警告",
+      "店员事先知情"
+     ],
+     "text": "分析：用来证明楼梯是湿的，这句话符合传闻的定义；用来证明店员事先收到警告（to show notice），不是传闻。前一种用途的推理依赖喊话的人没有看错、没有说谎，除非属于 `FRE 801(d)` 列举的陈述或者符合传闻例外，否则不可采纳。后一种用途只要求店员听到了这句话：即使楼梯其实是干的，他也已经收到提醒。这种用"
+    },
+    {
+     "line": 575,
+     "en": "to show notice",
+     "found": "原告用这句话证明店员事先知情",
+     "glossary": null,
+     "variants": [
+      "知道召回的事",
+      "事先收到警告",
+      "店员事先知情"
+     ],
+     "text": "顾客在商场的楼梯上滑倒受伤，起诉商场。另一名顾客作证：事故发生前十分钟，他听见有人在楼梯口对店员喊“楼梯上洒了水”（\"there is water on the stairs\"）。事后查明，洒在台阶上的其实是食用油（cooking oil）。原告用这句话证明店员事先知情（to show notice），商场请求法院向陪"
+    },
+    {
+     "line": 10,
+     "en": "offered to prove the truth of the matter asserted",
+     "found": "是用来证明其内容属实",
+     "glossary": null,
+     "variants": [
+      "明其内容属实",
+      "所述内容为真",
+      "明其内容为真"
+     ],
+     "text": "**传闻**（hearsay）是用来证明其内容属实（offered to prove the truth of the matter asserted）的**庭外陈述**（out-of-court statement）；庭外陈述是**陈述人**（declarant）不在本次审判或听证（the current trial"
+    },
+    {
+     "line": 463,
+     "en": "said nothing",
+     "found": "被害人没有说话",
+     "glossary": null,
+     "variants": [
+      "一句话没说",
+      "害人没有说话"
+     ],
+     "text": "警察问被害人“谁抢了你的包”，被害人没有说话（said nothing），伸手指向站在一旁的被告（pointed at the defendant）。检方传唤警察就这一指认作证，证明被告就是抢劫的人。"
+    },
+    {
+     "line": 1150,
+     "en": "context",
+     "found": "语境",
+     "glossary": null,
+     "variants": [
+      "来说明上下文",
+      "语境"
+     ],
+     "text": "检方提出被告与线人或卧底警察的通话录音时，录音里有两个人的话。被告自己的话是对方当事人的陈述（见 [[G.2(a)]]）。另一方的话提出来，只是为了让被告的回答可以理解，不是为了证明这些话属实；这种用途称为提供**语境**（context），不是传闻。"
+    },
+    {
+     "line": 499,
+     "en": "overruled",
+     "found": "异议不成立",
+     "glossary": null,
+     "variants": [
+      "法官驳回",
+      "异议不成立"
+     ],
+     "text": "分析：异议不成立（overruled）。日志由系统自动生成，没有人在其中主张任何事实，不是陈述。检方需要做的是鉴真，由了解该系统的证人作证，或者提交符合 `FRE 902(13)` 的证明书，说明系统能够准确记录连接情况。如果提出的是技术人员事后根据日志写成的分析报告，报告是人的陈述，另须符合传闻例外（hearsay "
+    },
+    {
+     "line": 127,
+     "en": "in an individual or representative capacity",
+     "found": "当事人本人或以代表身份所作",
+     "glossary": null,
+     "variants": [
+      "代表身份所作",
+      "份或代表身份"
+     ],
+     "text": "| 本人的陈述<br>party's own statement<br>`801(d)(2)(A)` | 当事人本人或以代表身份所作（in an individual or representative capacity） | 不要求作出时对自己不利（against interest），不要求亲身知识（personal"
+    },
+    {
+     "line": 127,
+     "en": "against interest",
+     "found": "不要求作出时对自己不利",
+     "glossary": null,
+     "variants": [
+      "时对自己不利",
+      "陈述违背利益"
+     ],
+     "text": "| 本人的陈述<br>party's own statement<br>`801(d)(2)(A)` | 当事人本人或以代表身份所作（in an individual or representative capacity） | 不要求作出时对自己不利（against interest），不要求亲身知识（personal"
+    },
+    {
+     "line": 128,
+     "en": "adoption by silence",
+     "found": "理的人会否认的情形下保持沉默",
+     "glossary": null,
+     "variants": [
+      "形下保持沉默",
+      "以沉默为采纳"
+     ],
+     "text": "| 采纳的陈述<br>adoptive admission<br>`801(d)(2)(B)` | 当事人以言行表示采纳或相信为真（manifested that it adopted or believed to be true） | 包括在合理的人会否认的情形下保持沉默（adoption by silence）；刑"
+    },
+    {
+     "line": 129,
+     "en": "authorized to make a statement on the subject",
+     "found": "事人授权就该事项发言的人所作",
+     "glossary": null,
+     "variants": [
+      "发言的人所作",
+      "某一事项发言"
+     ],
+     "text": "| 授权的陈述<br>authorized statement<br>`801(d)(2)(C)` | 当事人授权就该事项发言的人所作（authorized to make a statement on the subject） | 陈述本身不足以单独证明授权（does not by itself establish "
+    },
+    {
+     "line": 131,
+     "en": "during and in furtherance of the conspiracy",
+     "found": "为推进共谋而作",
+     "glossary": null,
+     "variants": [
+      "推进共谋而作",
+      "推进共谋而说"
+     ],
+     "text": "| 共谋者的陈述<br>coconspirator statement<br>`801(d)(2)(E)` | 在共谋期间、为推进共谋而作（during and in furtherance of the conspiracy） | 法院必须考虑陈述本身，但它不足以单独证明共谋存在，也不足以单独证明陈述人和该当事人都参"
+    },
+    {
+     "line": 176,
+     "en": "police interrogation",
+     "found": "警察询问",
+     "glossary": null,
+     "variants": [
+      "警察询问",
+      "是在警察讯问"
+     ],
+     "text": "- 证言性陈述包括：在大陪审团（grand jury）、预审（preliminary hearing）或先前审判中的证言；警察询问（police interrogation）中以查明过去的事实、供日后追诉为主要目的（primary purpose）的陈述；为追诉而制作的鉴定报告（forensic report）。检方不"
+    },
+    {
+     "line": 195,
+     "en": "child abuse or neglect",
+     "found": "只对受虐待或被忽视的儿童",
+     "glossary": null,
+     "variants": [
+      "被忽视的儿童",
+      "受虐待或忽视"
+     ],
+     "text": "各项传闻例外也有差异，例如：即时感觉印象限于陈述人说明自己正在实施的行为（contemporaneous statement，`§ 1241`）；没有一般的医疗诊断例外，只对受虐待或被忽视的儿童（child abuse or neglect）所作的陈述有专门规定（`§ 1253`）；临终陈述适用于一切案件，但陈述人必须"
+    },
+    {
+     "line": 213,
+     "en": "not admissible",
+     "found": "传闻不可采纳",
+     "glossary": null,
+     "variants": [
+      "传闻不可采纳",
+      "不可采"
+     ],
+     "text": "传闻（hearsay）是用来证明其内容属实的庭外陈述（out-of-court statement）；除联邦制定法、联邦证据规则或最高法院制定的其他规则另有规定外，传闻不可采纳（not admissible）。庭外陈述用于其他证明目的的，不是传闻。"
+    },
+    {
+     "line": 246,
+     "en": "demeanor",
+     "found": "事实认定者当面观察证人的举止",
+     "glossary": null,
+     "variants": [
+      "察证人的举止",
+      "作证时的神态"
+     ],
+     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓（oath）后作证；事实认定者当面观察证人的举止（demeanor）；对方当场进行交叉询问（cro"
+    },
+    {
+     "line": 505,
+     "en": "regularly conducted activity",
+     "found": "证明记录是在经常性业务活动",
+     "glossary": null,
+     "variants": [
+      "常性业务活动",
+      "性业务活动中"
+     ],
+     "text": "分析：明细是传闻，须符合业务记录例外才可采纳。数据虽然储存在计算机里，内容却是收银员对“卖出了什么、卖了多少”的主张。商店应当由记录保管人或其他适格证人（custodian or another qualified witness）作证，或者提交证明书，证明记录是在经常性业务活动（regularly conducted"
+    },
+    {
+     "line": 541,
+     "en": "charge of recent fabrication",
+     "found": "例如对方指称他近期捏造证言",
+     "glossary": null,
+     "variants": [
+      "近期捏造证言",
+      "期捏造的指控"
+     ],
+     "text": "分析：这句话符合传闻的定义。陈述人虽然就是正在作证的证人，但“黑车闯了红灯”是他事后在路边对警察说的，不是在本次审判作证时说的。原告应当直接问目击者当时看到了什么；目击者就亲眼所见作证，没有传闻问题。他对警察说的话只有符合证人的先前陈述等规则时才可采纳，例如对方指称他近期捏造证言（charge of recent fa"
+    }
+   ],
+   "F-1": [
+    {
+     "line": 194,
+     "en": "Kelly-Frye Standard",
+     "found": "弗莱标准",
+     "glossary": "Kelly-Frye 标准",
+     "text": "[[F.7]] 还有两处差异：对新的科学方法（new scientific techniques），加州适用**凯利-弗莱标准**（Kelly-Frye standard），要求该方法为相关科学界普遍接受；专家不得把针对本案具体事实的庭外陈述（case-specific out-of-court statements）"
+    },
+    {
+     "line": 379,
+     "en": "Waiver",
+     "found": "视为就该材料放弃了保护",
+     "glossary": "弃权",
+     "text": "用来唤起记忆的材料受**律师与当事人特权**（attorney–client privilege）或**律师工作成果**（attorney work product）保护的，出示的要求与保密的利益发生冲突。多数法院的处理同样以使用的时间为界：证人在作证时查阅的，视为就该材料放弃了保护（waiver），必须出示；证人在作"
+    },
+    {
+     "line": 109,
+     "en": "Daubert Standard",
+     "found": "道伯特标准",
+     "glossary": "Daubert 标准",
+     "text": "专家证言（expert testimony）由法官充当**守门人**（gatekeeper）先行审查。2023 年修订后的 `FRE 702` 明确规定，提出方（proponent）必须使法院相信各项条件“更有可能”（more likely than not）成立，即达到优势证据（preponderance of th"
+    },
+    {
+     "line": 115,
+     "en": "inadmissible",
+     "found": "可以依据本身不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "- 依据。专家不必有亲身知识，可以依据本身不可采纳（inadmissible）的资料形成意见，只要该领域的专家通常会合理地依赖（reasonably rely on）这类资料（`FRE 703`）。"
+    },
+    {
+     "line": 271,
+     "en": "inadmissible",
+     "found": "或者材料本身不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "- 不受**传闻**（hearsay）规则限制。材料里记着别人的话，或者材料本身不可采纳（inadmissible），都不妨碍用它唤起记忆。"
+    },
+    {
+     "line": 182,
+     "en": "weight",
+     "found": "证明力",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "6. 争议由谁裁断：对证据有异议的一方应当及时提出并说明理由；可采性（admissibility）的前提问题（preliminary questions）一般由法官决定，证明力（weight）由陪审团判断；有些程序不适用证据规则。见 [[F.8]]。"
+    },
+    {
+     "line": 10,
+     "en": "opinion testimony",
+     "found": "证人可以发表什么意见",
+     "glossary": null,
+     "variants": [
+      "意见证言",
+      "或意见证言",
+      "发表什么意见"
+     ],
+     "text": "本章讲证据在法庭上怎样提出：证人怎样接受询问（examination of witnesses），哪些事实不必举证，证人可以发表什么意见（opinion testimony），发生争议时由谁裁断。前四节（[[F.1]] 至 [[F.4]]）讲询问证人的程序和不必举证的事实，后四节（[[F.5]] 至 [[F.8]]）讲"
+    },
+    {
+     "line": 286,
+     "en": "skid marks",
+     "found": "记不清现场刹车痕迹",
+     "glossary": null,
+     "variants": [
+      "地上的刹车痕",
+      "现场刹车痕迹",
+      "如刹车痕迹"
+     ],
+     "text": "交通事故的民事案件中，处理事故的警官为原告作证，记不清现场刹车痕迹（skid marks）的长度。原告律师把警官当时写的事故报告递给他，报告里还记有一名路人的话和被告在现场说的“是我闯了红灯”。被告律师以报告属于传闻为由提出异议（objects on hearsay grounds）。"
+    },
+    {
+     "line": 194,
+     "en": "new scientific techniques",
+     "found": "对新的科学方法",
+     "glossary": null,
+     "variants": [
+      "科学技术证据",
+      "新的科学方法"
+     ],
+     "text": "[[F.7]] 还有两处差异：对新的科学方法（new scientific techniques），加州适用**凯利-弗莱标准**（Kelly-Frye standard），要求该方法为相关科学界普遍接受；专家不得把针对本案具体事实的庭外陈述（case-specific out-of-court statements）"
+    },
+    {
+     "line": 124,
+     "en": "may",
+     "found": "哪一项由法院裁量",
+     "glossary": null,
+     "variants": [
+      "可以",
+      "项由法院裁量"
+     ],
+     "text": "选择题常把几项请求并列，问哪一项法院必须准许（must）、哪一项由法院裁量（may）、哪一项超出了法院的权限（may not）。前四节涉及的事项如下。"
+    },
+    {
+     "line": 286,
+     "en": "objects on hearsay grounds",
+     "found": "师以报告属于传闻为由提出异议",
+     "glossary": null,
+     "variants": [
+      "为由提出异议",
+      "传闻为由反对"
+     ],
+     "text": "交通事故的民事案件中，处理事故的警官为原告作证，记不清现场刹车痕迹（skid marks）的长度。原告律师把警官当时写的事故报告递给他，报告里还记有一名路人的话和被告在现场说的“是我闯了红灯”。被告律师以报告属于传闻为由提出异议（objects on hearsay grounds）。"
+    }
+   ],
+   "F-2": [
+    {
+     "line": 1298,
+     "en": "Kelly-Frye Standard",
+     "found": "弗莱标准",
+     "glossary": "Kelly-Frye 标准",
+     "text": "| 新的科学方法 | *Daubert*：法官审查可靠性，普遍接受只是因素之一 | **凯利-弗莱标准**（Kelly-Frye standard）：新的科学技术须在相关的科学界获得普遍接受 |"
+    },
+    {
+     "line": 126,
+     "en": "Physical Evidence",
+     "found": "凶器这类实物",
+     "glossary": "实物证据",
+     "text": "实物的状况同样可以由看到它的人直接作证。最佳证据规则的对象只是文书、录音和照片（writings, recordings, and photographs），零件、衣物、凶器这类实物（physical evidence）不在其内。这类证据也不因为在和解谈判（settlement negotiations）中被提到过就受"
+    },
+    {
+     "line": 352,
+     "en": "Federal Rules of Evidence",
+     "found": "加州的规定与联邦规则",
+     "glossary": "联邦证据规则",
+     "text": "加州的规定与联邦规则（Federal Rules of Evidence）大体相同，条文的编排和个别细节有区别。"
+    },
+    {
+     "line": 926,
+     "en": "Daubert Standard",
+     "found": "道伯特标准",
+     "glossary": "Daubert 标准",
+     "text": "*Frye v. United States* 确立的**普遍接受**（general acceptance）标准，把新科学证据的可采性交给所属的科学界判断。*Daubert v. Merrell Dow Pharmaceuticals, Inc.* 认定联邦证据规则已经取代这一标准：法官是**守门人**（gateke"
+    },
+    {
+     "line": 15,
+     "en": "Inference",
+     "found": "或推断",
+     "glossary": "推论",
+     "text": "**普通证人**（lay witness）是指不以专家身份作证（not testifying as an expert）的证人。普通证人的证言要经过三层审查：证人有作证资格（competency）并已宣誓（见 [[F.6]]）；证人对所述事项有**亲身知识**（personal knowledge，`FRE 602`）"
+    },
+    {
+     "line": 424,
+     "en": "Prior Conviction",
+     "found": "曾被定罪",
+     "glossary": "先前定罪",
+     "text": "- 曾被定罪（prior conviction）。前科只能用来弹劾（impeachment）（见 [[E.2]]）。"
+    },
+    {
+     "line": 256,
+     "en": "Advisory Committee's Note",
+     "found": "年修订的咨询委员会说明",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "财产的所有人（owner）可以就自己财产的价值发表意见，不需要评估师（appraiser）的资格。房主说自己的房屋值多少钱，车主说自己的车值多少钱，依据的是他对这件财产的了解。企业的所有人或管理人员（owner or officer）也可以根据日常经营中了解的情况，说明企业的价值或者预计的利润（value or pro"
+    },
+    {
+     "line": 434,
+     "en": "Advisory Committee's Note",
+     "found": "咨询委员会说明",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "这些能力有欠缺的，原则上只影响可信性，对方可以在交叉询问（cross-examination）中揭示，也可以另行举证（见 [[E.5]]）。只有证人完全不能回忆和叙述所感知的事，或者完全不理解如实作证的义务，以致理性的陪审团不可能采信其证言时，法院才依 `FRE 602`、`FRE 603` 或 `FRE 403` 排"
+    },
+    {
+     "line": 54,
+     "en": "sufficient to support a finding",
+     "found": "只要有证据足以支持认定",
+     "glossary": null,
+     "variants": [
+      "足以支持认定",
+      "支持认定即可"
+     ],
+     "text": "- 证明标准低。只要有证据足以支持认定（sufficient to support a finding）证人亲身感知过，就够了，不要求法官确信。这是 `FRE 104(b)` 条件相关性（conditional relevance）的一种具体适用，与鉴真（authentication）的标准相同（见 [[C.1]]）："
+    },
+    {
+     "line": 963,
+     "en": "more likely than not",
+     "found": "各项条件更可能成立",
+     "glossary": null,
+     "variants": [
+      "能性超过一半",
+      "件更可能成立",
+      "性大于不成立"
+     ],
+     "text": "- 条文明确写入：提出方必须向法院证明，各项条件更可能成立（more likely than not）。这就是 `FRE 104(a)` 的优势证据标准，承担证明责任的是提出专家证言的一方。"
+    },
+    {
+     "line": 237,
+     "en": "authenticated specimen",
+     "found": "拿样本",
+     "glossary": null,
+     "variants": [
+      "经鉴真的样品",
+      "已鉴真的样本",
+      "拿样本"
+     ],
+     "text": "- 笔迹。依 `FRE 901(b)(2)`，证人对笔迹的熟悉**不得**是为了当前的诉讼而取得的（not acquired for the current litigation）。多年的同事、家人、经常经手其签名的银行职员符合条件；为了出庭才去研究样本的人不符合。拿样本（authenticated specimen）"
+    },
+    {
+     "line": 360,
+     "en": "argumentative",
+     "found": "提问只是争辩",
+     "glossary": null,
+     "variants": [
+      "带有论辩色彩",
+      "提问只是争辩"
+     ],
+     "text": "- 他人是否说真话。*People v. Melton* 认定，普通证人对他人的陈述是否真实所持的看法不可采：证人并不比陪审团更有条件判断，这种意见也不符合 `§ 800` 的要求。结论与联邦规则相同。检方在交叉询问中问被告其他证人是否在撒谎的，加州与多数联邦上诉法院不同，不一概禁止。*People v. Chatma"
+    },
+    {
+     "line": 454,
+     "en": "religious beliefs or opinions",
+     "found": "证人的宗教信仰或观点",
+     "glossary": null,
+     "variants": [
+      "教信仰或见解",
+      "教信仰或观点"
+     ],
+     "text": "`FRE 610` 规定，证人的宗教信仰或观点（religious beliefs or opinions）不得用来攻击或支持其可信性（to attack or support the witness's credibility）；信仰也不影响作证资格。但是，证人与某一教会的隶属关系可以用来证明**偏见**（bias）"
+    },
+    {
+     "line": 377,
+     "en": "felony conviction",
+     "found": "重罪前科",
+     "glossary": null,
+     "variants": [
+      "的重罪定罪",
+      "重罪前科"
+     ],
+     "text": "**作证资格**（competency）解决的是一个人能不能作为证人出庭，与证言是否可信是两个问题。普通法（common law）曾因当事人身份、利害关系（interest in the outcome）、配偶关系、重罪前科（felony conviction）、不信教、年幼和精神疾病而剥夺作证资格。`FRE 601`"
+    }
+   ],
+   "B-1": [
+    {
+     "line": 288,
+     "en": "Limiting Instruction",
+     "found": "陪审团不得据此推断店主有过失",
+     "glossary": "限制性指示",
+     "text": "分析：可以采纳，用途限于证明店主实际控制楼梯（admissible for the limited purpose of proving control）。控制权已经成为有争议的事项，自己出钱改造楼梯的人通常就是管理楼梯的人。店主提出请求的，法院必须指示陪审团不得据此推断店主有过失（limiting instructi"
+    },
+    {
+     "line": 881,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "被告可以**放弃**（waiver）本条的保护，放弃必须是明知而且自愿的（knowing and voluntary）。*United States v. Mezzanatto* 认定，放弃协议（waiver agreement）有效并可以执行，除非有迹象表明被告是在不知情或非自愿的情况下订立的。实务中检察官常以签署放"
+    },
+    {
+     "line": 229,
+     "en": "admissible",
+     "found": "通常可以采纳",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "分析：`FRE 407` 不适用。改款虽然在产品售出之后，却在原告受伤之前，不是损害发生后采取的措施。证据能否采纳按相关性（relevance）和 `FRE 403` 判断；它说明加装护罩是可行的替代设计（feasible alternative design），通常可以采纳（admissible）。护罩如果是 6 月"
+    },
+    {
+     "line": 406,
+     "en": "admissible",
+     "found": "谈判中对事实的承认可以采纳",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "普通法（common law）只保护要约本身，谈判中对事实的承认可以采纳（admissible），除非当事人事先声明“不影响权利”（without prejudice）或者用假设的口吻表述（stated hypothetically）。`FRE 408` 把保护扩大到谈判中的全部言行，当事人不必再字斟句酌。"
+    },
+    {
+     "line": 830,
+     "en": "admissible",
+     "found": "可以采纳",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "分析：可以采纳（admissible）。没有撤回的认罪答辩不受 `FRE 410` 保护，它是丙自己的陈述，作为对方当事人的陈述用来证明丙打了被害人。丙认的如果是交通违章之类的轻罪，在联邦规则下结论相同。丙作的如果是不争辩答辩，被害人就不能使用。"
+    },
+    {
+     "line": 1111,
+     "en": "admissible",
+     "found": "可以采纳",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "分析：可以采纳（admissible）。修车费不是医疗、住院或类似费用，`FRE 409` 不适用；当时没有有争议的请求，`FRE 408` 也不适用。这句话作为对方当事人的陈述采纳，陪审团可以据此推断乙认为自己有责任。表示赔偿误工损失的，结论相同。"
+    },
+    {
+     "line": 200,
+     "en": "inadmissible",
+     "found": "不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "分析：不可采纳（inadmissible）。扶手是事故之后加装的，事先安装本可降低摔倒的风险，属于事后补救措施；顾客用它证明店主此前没有尽到合理注意（reasonable care），正是 `FRE 407` 禁止的用途。"
+    },
+    {
+     "line": 466,
+     "en": "inadmissible",
+     "found": "不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "分析：不可采纳（inadmissible）。顾客已经以起诉相威胁，经理否认责任，请求有争议；经理提出的给付以顾客放弃索赔为条件，是和解要约。“入口有雪泥”是和解谈判中所作的陈述，与要约一并受 `FRE 408` 保护。"
+    },
+    {
+     "line": 1035,
+     "en": "inadmissible",
+     "found": "不可采纳",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "分析：不可采纳（inadmissible）。支付医疗、住院费用的行为不得用来证明对伤害负有责任。司机什么也没说，没有可以单独采纳的事实陈述。"
+    },
+    {
+     "line": 250,
+     "en": "Advisory Committee's Note",
+     "found": "咨询委员会的说明",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "条文举出的其他用途（other purposes）是弹劾（impeachment）、所有权（ownership）、控制（control）和预防措施（precautionary measures）的可行性；列举不是穷尽的，咨询委员会的说明（Advisory Committee's Note）还提到证明义务的存在（exis"
+    },
+    {
+     "line": 964,
+     "en": "Advisory Committee's Note",
+     "found": "的咨询委员会说明",
+     "glossary": null,
+     "variants": [
+      "委员会的注释",
+      "询委员会注释",
+      "委员会的说明",
+      "询委员会说明",
+      "会的修订说明"
+     ],
+     "text": "`§ 1153` 的排除范围比 `FRE 410` 宽。`FRE 410` 只禁止对作出答辩或参与协商的被告使用，并有完整性和伪证两项例外；`§ 1153` 的条文不限于对被告使用，也没有这两项例外，`FRE 410` 的咨询委员会说明（Advisory Committee's Note）称之为“不受限制的排除”（un"
+    },
+    {
+     "line": 885,
+     "en": "case-in-chief",
+     "found": "允许检方在举证阶段",
+     "glossary": null,
+     "variants": [
+      "方在举证阶段",
+      "己的举证阶段",
+      "举证阶段",
+      "算在主诉举证",
+      "否在举证阶段"
+     ],
+     "text": "*Mezzanatto* 处理的是限于弹劾的放弃。三位大法官在协同意见（concurring opinion）中指出，允许检方在举证阶段（case-in-chief）直接使用协商陈述的放弃是否有效，是另一个问题；此后的下级法院大多也承认范围更宽的放弃。"
+    },
+    {
+     "line": 234,
+     "en": "nonparty",
+     "found": "补救措施由本案当事人以外的人",
+     "glossary": null,
+     "variants": [
+      "事人以外的人",
+      "证人和案外人",
+      "可以是案外人"
+     ],
+     "text": "补救措施由本案当事人以外的人（nonparty）采取的，多数法院认为本条不适用，例如事故后是市政部门修好了路面，或者是后来接手房屋的新房东装上了扶手。本条的政策是不打击被告消除危险的积极性，采纳第三人的修理不影响这一政策。有的法院对政府强制要求采取的措施（如监管机关责令召回，mandated recall）也不适用本条"
+    },
+    {
+     "line": 566,
+     "en": "public office",
+     "found": "公共机构",
+     "glossary": null,
+     "variants": [
+      "公共机构",
+      "权的公共机关",
+      "向公共机关"
+     ],
+     "text": "例外只有一项，针对与**公共机构**（public office）的谈判，须同时具备下图的三个条件。"
+    },
+    {
+     "line": 811,
+     "en": "judgment of conviction",
+     "found": "定罪判决",
+     "glossary": null,
+     "variants": [
+      "定罪判决",
+      "接出示判决书",
+      "刑事定罪判决"
+     ],
+     "text": "定罪判决（judgment of conviction）是另一项证据，受传闻规则（hearsay rule）约束。`FRE 803(22)` 允许用终局的定罪判决证明对该判决必不可少的事实（any fact essential to the judgment），条件是所定之罪可以判处死刑或者==超过一年==的监禁，而且"
+    },
+    {
+     "line": 57,
+     "en": "prohibited purposes",
+     "found": "条文列出禁止的证明目的",
+     "glossary": null,
+     "variants": [
+      "止的证明目的",
+      "种禁止的用途"
+     ],
+     "text": "`FRE 407`、`408`、`409`、`411` 四条的结构相同：条文列出禁止的证明目的（prohibited purposes），为其他目的提出时法院可以采纳。`FRE 409` 没有写出后半句，但它禁止的用途只有“证明对伤害负有责任”（to prove liability for the injury）一种，"
+    },
+    {
+     "line": 193,
+     "en": "prohibited purposes",
+     "found": "四种禁止的用途",
+     "glossary": null,
+     "variants": [
+      "止的证明目的",
+      "种禁止的用途"
+     ],
+     "text": "四种禁止的用途（prohibited purposes）中，**过失**（negligence）和**可归责的行为**（culpable conduct）是条文原有的两项。"
+    },
+    {
+     "line": 71,
+     "en": "fault",
+     "found": "当事人借其他用途之名证明过错",
+     "glossary": null,
+     "variants": [
+      "之名证明过错",
+      "的是过错归属"
+     ],
+     "text": "证据可能落入 `FRE 407`、`408`、`409`、`411` 之一的，按下图的顺序判断。后两步针对“其他用途”，防止当事人借其他用途之名证明过错（fault）。`FRE 410` 的判断步骤见 [[B.3]]。"
+    },
+    {
+     "line": 431,
+     "en": "no claim had yet been made",
+     "found": "当时甲还没有提出任何要求",
+     "glossary": null,
+     "variants": [
+      "提出任何要求",
+      "没有谈到赔偿"
+     ],
+     "text": "6 月 1 日，甲乙两车相撞。乙当场对甲说：“真不好意思，是我开得太快了。”当时甲还没有提出任何要求（no claim had yet been made）。此后甲要求乙赔偿 1 万美元，乙否认自己有责任（denied liability）。6 月 10 日，乙写信给甲：“我愿意付 3000 美元了结此事，那天我确实开"
+    },
+    {
+     "line": 1033,
+     "en": "said nothing",
+     "found": "一句话没说",
+     "glossary": null,
+     "variants": [
+      "一句话没说",
+      "害人没有说话"
+     ],
+     "text": "司机开车撞倒路人，一句话没说（said nothing），把路人送进急诊室，刷卡垫付了 3000 美元的住院押金（paid a $3,000 hospital deposit）。路人起诉后，想用司机主动垫付押金一事证明司机自知理亏。"
+    },
+    {
+     "line": 1229,
+     "en": "agency",
+     "found": "明乙公司与甲之间存在代理关系",
+     "glossary": null,
+     "variants": [
+      "存在代理关系",
+      "理由来自代理"
+     ],
+     "text": "分析：可以采纳，用途限于证明乙公司与甲之间存在代理关系（agency）。公司把甲列为本公司车辆的承保驾驶人，说明公司把他当作自己的人使用。保单不能用来证明甲驾驶有过失；乙公司提出请求的，法院必须给予限制性指示（limiting instruction）。"
+    }
+   ],
+   "F-3": [
+    {
+     "line": 515,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "丧失与**放弃**（waiver）不同。丧失是没有及时主张权利，仍可按显见错误审查。放弃是明知而有意地舍弃权利，例如律师明确表示“不反对”，或者自己提出了这项证据，此后不能再主张错误，连显见错误审查也没有。自己招致的错误（invited error）同样不能作为上诉理由。"
+    },
+    {
+     "line": 688,
+     "en": "sufficient to support a finding",
+     "found": "出方是否已经提出足以支持认定",
+     "glossary": null,
+     "variants": [
+      "足以支持认定",
+      "支持认定即可"
+     ],
+     "text": "依 `FRE 104(b)`，这类事实最终由陪审团认定。法官只作初步审查：提出方是否已经提出足以支持认定（sufficient to support a finding）该事实存在的证据。法官不权衡证据的可信性（credibility），也不自己认定事实是否成立，只问一个理性的陪审团（a reasonable jury"
+    },
+    {
+     "line": 829,
+     "en": "case-in-chief",
+     "found": "检方又打算在主诉举证",
+     "glossary": null,
+     "variants": [
+      "方在举证阶段",
+      "己的举证阶段",
+      "举证阶段",
+      "算在主诉举证",
+      "否在举证阶段"
+     ],
+     "text": "被告因车内查出毒品被起诉，动议排除毒品（moved to suppress），理由是警察没有合理怀疑（reasonable suspicion）就把他的车拦下，又在没有相当理由（probable cause）的情况下搜查了后备箱。在排除证据听证中，被告作证说自己一直在限速以内行驶，没有任何违章；为了证明自己对这辆车有合"
+    },
+    {
+     "line": 241,
+     "en": "confession",
+     "found": "供述",
+     "glossary": null,
+     "variants": [
+      "来的认罪陈述",
+      "供述",
+      "同被告的供述",
+      "夹在认罪供述"
+     ],
+     "text": "指示有时不足以防止陪审团把证据用于不允许的目的。不公平偏见（unfair prejudice）的危险因此明显超过证明价值（probative value）的，法院可以依 `FRE 403` 排除（见 [[A.1(b)]]）。合并审判（joint trial）中共同被告（codefendant）的**供述**（confe"
+    },
+    {
+     "line": 645,
+     "en": "believing death to be imminent",
+     "found": "被害人说话时是否相信死亡迫近",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "自知将死",
+      "马上就要死去"
+     ],
+     "text": "分析：法官可以考虑这份宣誓书。被害人说话时是否相信死亡迫近（believing death to be imminent），是临终陈述可采的前提事实，由法官依 `FRE 104(a)` 按优势证据认定，法官不受传闻规则约束。宣誓书不能交给陪审团。临终陈述的其他条件本案也具备（见 [[G.3(f)]]）。联邦规则只在杀人"
+    },
+    {
+     "line": 1004,
+     "en": "indictment",
+     "found": "大陪审团据此签发起诉书",
+     "glossary": null,
+     "variants": [
+      "起诉书",
+      "和起诉",
+      "此签发起诉书"
+     ],
+     "text": "大陪审团调查一起诈骗案时，唯一的证人是一名联邦探员。探员转述了他从三名被害人那里听来的情况，并提交了未经鉴真的银行对账单复印件。大陪审团据此签发起诉书（indictment）。被告动议撤销起诉书，理由是大陪审团听取的全部是审判中不可采的传闻。"
+    },
+    {
+     "line": 463,
+     "en": "cumulative evidence",
+     "found": "重复的证据",
+     "glossary": null,
+     "variants": [
+      "只是重复举证",
+      "重复的证据",
+      "是重复的证据"
+     ],
+     "text": "- 其他证据是否已经证明同一事实，重复的证据（cumulative evidence）多半无害；"
+    },
+    {
+     "line": 473,
+     "en": "cumulative evidence",
+     "found": "这段传闻只是重复的证据",
+     "glossary": null,
+     "variants": [
+      "只是重复举证",
+      "重复的证据",
+      "是重复的证据"
+     ],
+     "text": "分析：判决应予维持。被告及时提出了具体的异议，错误已经保全；路人事后对警察的叙述是传闻，采纳它有错。但同一事实已经由两名目击证人和监控录像证明，这段传闻只是重复的证据（cumulative evidence），不大可能影响裁决结果，属于无害错误。"
+    },
+    {
+     "line": 815,
+     "en": "outside the presence of the jury",
+     "found": "陪审团退席后",
+     "glossary": null,
+     "variants": [
+      "审团不在场时",
+      "陪审团退席后"
+     ],
+     "text": "抢劫案中，陪审团退席后（outside the presence of the jury），法官就供述是否自愿举行听证。被告出庭作证，说警察连续讯问了十几个小时，并威胁要逮捕他的妻子。检察官在交叉询问中问：“案发当晚十点，你到底在哪里？”辩方反对。"
+    },
+    {
+     "line": 202,
+     "en": "overruled",
+     "found": "法官驳回",
+     "glossary": null,
+     "variants": [
+      "法官驳回",
+      "异议不成立"
+     ],
+     "text": "检方证人作证时，转述了一名没有出庭的邻居的话。辩方律师起身只说了一句“反对”（\"Objection\"），没有说明理由，法官驳回（overruled）。从问答的前后文也看不出律师反对的究竟是传闻、相关性还是提问方式。被告被定罪后上诉，主张这段证言是不可采的传闻。"
+    },
+    {
+     "line": 1017,
+     "en": "criminal prosecution",
+     "found": "撤销假释或缓刑不属于刑事追诉",
+     "glossary": null,
+     "variants": [
+      "属于刑事追诉",
+      "提起刑事指控"
+     ],
+     "text": "这些限制来自正当程序，不是来自证据规则。假释撤销听证虽然没有列在 `FRE 1101(d)(3)` 之中，同样不受审判中证据规则的约束，信件、宣誓书等在审判中不可采的材料都可以考虑（*Morrissey*）。撤销假释或缓刑不属于刑事追诉（criminal prosecution），第六修正案（Sixth Amendme"
+    }
+   ],
+   "G-6": [
+    {
+     "line": 287,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "对质权可以**放弃**（waiver）：被告可以同意用书面证言或者双方认可的事实代替证人出庭，此后不得再以对质权为由主张错误。被告只是没有及时提出异议的，异议即告**丧失**（forfeiture），联邦法院在上诉时只按**显见错误**（plain error）标准审查（见 [[F.8]]）。*Melendez-Dia"
+    },
+    {
+     "line": 205,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "- 对质权是审判中的权利（*Barber v. Page*）。量刑、**预审**（preliminary hearing）等审判以外的程序，多数法院不适用 *Crawford* 规则；法官裁定证据可采性的**前提问题**（preliminary question）时，也可以考虑传闻（`FRE 104(a)`、`FRE "
+    },
+    {
+     "line": 312,
+     "en": "self-defense",
+     "found": "正当防卫",
+     "glossary": null,
+     "variants": [
+      "主张正当防卫",
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "乙与女友甲长期争吵。某日甲报警，向出警的警察陈述乙曾掐住她的脖子并持刀威胁。三周后两人再次争吵，乙开枪打死甲。乙因谋杀受审，主张**正当防卫**（self-defense）；检方申请提出甲三周前对警察所作的陈述，理由是乙杀死了甲，造成她不能出庭。"
+    },
+    {
+     "line": 907,
+     "en": "corroborating circumstances",
+     "found": "佐证情况",
+     "glossary": null,
+     "variants": [
+      "须有佐证情况",
+      "任的须有佐证",
+      "要有佐证情况",
+      "佐证情况"
+     ],
+     "text": "- 传闻规则。被告提出的庭外陈述须符合传闻例外；使第三人承担刑事责任的陈述，须有**佐证情况**（corroborating circumstances）清楚地表明其可信（`FRE 804(b)(3)`，见 [[G.3(h)]]）。"
+    },
+    {
+     "line": 561,
+     "en": "analyst",
+     "found": "出具报告的分析员",
+     "glossary": null,
+     "variants": [
+      "须传唤鉴定人",
+      "报告的分析员"
+     ],
+     "text": "为刑事追诉制作的鉴定报告是证言性陈述，出具报告的分析员（analyst）是对质条款所说的证人。三个判例确立了这方面的规则："
+    }
+   ],
+   "H-1": [
+    {
+     "line": 64,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "- 特权属于**持有人**（holder），持有人不一定是诉讼的一方。只有持有人，或者有权代持有人主张的人，才能主张特权；持有人也可以**放弃**（waiver）特权。诉讼的一方不是持有人的，不能以特权为由反对证据。"
+    }
+   ],
    "C-1": [
     {
      "line": 374,
@@ -10,68 +1852,1148 @@
      "text": "- 专家比对。笔迹专家（expert witness）把有争议的笔迹与已鉴真的样本（authenticated specimen）比对（`FRE 901(b)(3)`）。专家可以专为本案受聘。"
     },
     {
-     "line": 528,
-     "en": "Custodian",
-     "found": "也没有保管人",
-     "glossary": "记录保管人",
-     "text": "原告主张一块土地登记在自己名下，提交了县登记处产权登记簿某一页的复印件。复印件上没有印章，没有官员签名，也没有保管人（custodian）出具的证明（not certified as correct）。"
+     "line": 784,
+     "en": "Present Recollection Refreshed",
+     "found": "文件只用来唤起证人的记忆",
+     "glossary": "唤起记忆",
+     "text": "- 文件只用来唤起证人的记忆（present recollection refreshed），没有作为证据提交（见 [[F.1]]）。"
     },
     {
-     "line": 883,
-     "en": "Deposition",
-     "found": "法程序包括在其他法域录取证言",
-     "glossary": "证言录取",
-     "text": "司法程序无法取得（not obtainable by judicial process）。原件无法通过任何可用的司法程序取得。典型的情形是原件在第三人手中，而该第三人不受法院**传唤令**（subpoena）的约束，例如身在境外；持有人经合理努力仍然下落不明、无从送达的，也可以归入这种情形。可用的司法程序包括在其他法域"
+     "line": 982,
+     "en": "opinion testimony",
+     "found": "意见证言",
+     "glossary": null,
+     "variants": [
+      "意见证言",
+      "或意见证言",
+      "发表什么意见"
+     ],
+     "text": "分析：图表可以作为证据采纳。为诉讼制作的图表确实不是业务记录，但 `FRE 1006` 不要求摘要本身符合传闻例外，只要求它所概括的材料可采。图表也不是**意见证言**（opinion testimony）：绘图员只是把日志上的数字照实画成图，没有发表需要专门知识的意见，不必具备专家资格。日志是渔民为经营而逐日制作的记"
+    },
+    {
+     "line": 1221,
+     "en": "opinion testimony",
+     "found": "意见证言",
+     "glossary": null,
+     "variants": [
+      "意见证言",
+      "或意见证言",
+      "发表什么意见"
+     ],
+     "text": "分析：不应准许。这一段与证人为什么没有看清信号灯无关，既不解释也不限定已经念出的那句话，只是对被告有利（merely favorable to the defendant）。完整性规则只允许提出纠正误导所必需的部分；这一段能否采纳，要按**品格证据**（character evidence）、意见证言（opinion "
+    },
+    {
+     "line": 1208,
+     "en": "confession",
+     "found": "检察官提出他后来的认罪陈述",
+     "glossary": null,
+     "variants": [
+      "来的认罪陈述",
+      "供述",
+      "同被告的供述",
+      "夹在认罪供述"
+     ],
+     "text": "与已提出的部分无关、只是对要求方有利的内容，不能借这一规则提出。一项陈述有证明价值，并且与对方提出的陈述相矛盾，也不足以要求补充。被告先否认、后承认犯罪，检察官提出他后来的认罪陈述（confession），并不因此就必须同时提出他先前的否认。"
+    },
+    {
+     "line": 132,
+     "en": "pleadings",
+     "found": "对方在诉状",
+     "glossary": null,
+     "variants": [
+      "和双方的诉答",
+      "对方在诉状",
+      "在本案的诉状"
+     ],
+     "text": "- 对方在诉状（pleadings）中，或者在对自认请求（requests for admission）的答复中，承认了文书的真实性（见 [[civpro:J.4]]）。"
+    },
+    {
+     "line": 374,
+     "en": "authenticated specimen",
+     "found": "把有争议的笔迹与已鉴真的样本",
+     "glossary": null,
+     "variants": [
+      "经鉴真的样品",
+      "已鉴真的样本",
+      "拿样本"
+     ],
+     "text": "- 专家比对。笔迹专家（expert witness）把有争议的笔迹与已鉴真的样本（authenticated specimen）比对（`FRE 901(b)(3)`）。专家可以专为本案受聘。"
+    },
+    {
+     "line": 133,
+     "en": "stipulation",
+     "found": "双方就证物的真实性达成了约定",
+     "glossary": null,
+     "variants": [
+      "能靠一项承认",
+      "性达成了约定",
+      "双方的约定"
+     ],
+     "text": "- 双方就证物的真实性达成了约定（stipulation）。"
+    },
+    {
+     "line": 955,
+     "en": "argumentative",
+     "found": "或者带有论辩色彩",
+     "glossary": null,
+     "variants": [
+      "带有论辩色彩",
+      "提问只是争辩"
+     ],
+     "text": "前三个条件来自条文本身。其中第三项要求提出方在合理的时间和地点把原件或副本供其他当事人查阅、复制（available for examination or copying），法院还可以命令把它们带到法庭。第四个条件来自 `FRE 403`：摘要没有准确反映底层材料（underlying materials），或者带有论"
+    },
+    {
+     "line": 596,
+     "en": "to show notice",
+     "found": "被告在出售前已经知道召回的事",
+     "glossary": null,
+     "variants": [
+      "知道召回的事",
+      "事先收到警告",
+      "店员事先知情"
+     ],
+     "text": "产品责任案中，原告提交一份当地日报，上面有一篇报道说某型号电暖器因起火隐患被召回。另有证据表明被告订阅这份报纸。原告的第一个目的是证明电暖器确有起火隐患，第二个目的是证明被告在出售前已经知道召回的事（to show notice）。"
+    },
+    {
+     "line": 903,
+     "en": "indictment",
+     "found": "起诉书",
+     "glossary": null,
+     "variants": [
+      "起诉书",
+      "和起诉",
+      "此签发起诉书"
+     ],
+     "text": "刑事案件同样适用这一情形。起诉书（indictment）指控被告伪造某份文书的，被告由此得知该文书将是证明对象；被告不提出原件，检察官可以用其他证据证明其内容。检察官不得当着陪审团的面要求被告交出原件，这种要求会使陪审团从被告的拒绝中作出不利推论，与**不自证其罪特权**（privilege against self-"
+    },
+    {
+     "line": 1188,
+     "en": "context",
+     "found": "有时它只需用来说明上下文",
+     "glossary": null,
+     "variants": [
+      "来说明上下文",
+      "语境"
+     ],
+     "text": "补充部分用于什么目的，视情况而定。有时它只需用来说明上下文（context），不必证明其内容为真；有时它只有内容为真才能纠正误导，这时可以用来证明其内容为真（for its truth）。咨询委员会（Advisory Committee）举的例子是：谋杀案的被告承认凶器是他的，同时说明自己早在案发几个月前就把它卖了。检"
     }
    ],
-   "G-4": [
+   "D-1": [
     {
-     "line": 56,
-     "en": "Circumstantial Evidence of State of Mind",
-     "found": "另一类话只是间接显示心理状态",
-     "glossary": "心理状态的间接证据",
-     "text": "本条处理的是直接说出心理状态的话，例如“我恨他”。这句话用来证明陈述人确实恨对方，属于**传闻**（hearsay），依本条采纳。另一类话只是间接显示心理状态（circumstantial evidence of state of mind），例如用“我是拿破仑”证明陈述人精神失常，并不是要证明内容为真（not off"
+     "line": 195,
+     "en": "Specific Instances of Conduct",
+     "found": "和具体行为",
+     "glossary": "具体行为事例",
+     "text": "- 名声（reputation）、意见（opinion）和具体行为（specific instances of conduct）三种形式，只要用来推断行为，都受禁止；用本案以外的具体行为证明品格、再由品格推断行为，由 `FRE 404(b)(1)` 专门禁止（见 [[D.5]]）。"
     },
     {
-     "line": 1010,
-     "en": "Hearsay Within Hearsay",
-     "found": "转述的案外人的话是另一层传闻",
-     "glossary": "多重传闻",
-     "text": "本条只解决公务人员自己的观察和机关的认定这一层传闻。记录里转述的案外人的话是另一层传闻（hearsay within hearsay），必须另有例外或者属于非传闻，才能用来证明其内容为真（见 [[G.1(b)]]）。路人（bystander）没有向警察报告的职责（duty to report），他的话不因为被写进公共记"
+     "line": 489,
+     "en": "Specific Instances of Conduct",
+     "found": "被告的某一具体行为",
+     "glossary": "具体行为事例",
+     "text": "- 交叉询问（cross-examine）辩方的品格证人，问他是否听说过（\"Have you heard\"）或知道（\"Do you know\"）被告的某一具体行为（specific instances of conduct）。"
     },
     {
-     "line": 529,
-     "en": "beyond a reasonable doubt",
-     "found": "也不要求排除合理怀疑",
+     "line": 890,
+     "en": "Physical Evidence",
+     "found": "第一项例外针对检方用物证",
+     "glossary": "实物证据",
+     "text": "第一项例外针对检方用物证（physical evidence）证明被告实施了性行为的情形。检方主张精液或伤痕来自被告，被告就必须有机会证明它们另有来源。"
+    },
+    {
+     "line": 235,
+     "en": "admissible",
+     "found": "可采",
      "glossary": null,
      "variants": [
-      "除合理怀疑地",
-      "排除合理怀疑"
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
      ],
-     "text": "- 不法行为、由此造成的不能出庭和阻止作证的意图，都由法官按**优势证据**认定。即使是重罪（felony）审判，也不要求排除合理怀疑（beyond a reasonable doubt）或者清楚且令人信服的证据（clear and convincing evidence）。"
+     "text": "分析：可采（admissible）。真实抗辩使网红是不是骗子成为待证事实，损害赔偿又取决于她原有的名誉，品格在这两个问题上都是争点，不涉及倾向推理。"
     },
     {
-     "line": 16,
-     "en": "memory",
-     "found": "说出来时不必依靠记忆",
+     "line": 203,
+     "en": "inadmissible",
+     "found": "不可采",
      "glossary": null,
      "variants": [
-      "记忆",
-      "不必依靠记忆",
-      "不记得"
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
      ],
-     "text": "这一例外规定在 `FRE 803(3)`。人对自己此刻的感受和打算最清楚，说出来时不必依靠记忆（memory），也不存在观察（perception）有误的问题，所以这类陈述被认为足够可靠。例外的边界由时间划定：陈述所说的是说话当时的状态，可采（admissible）；由当时的意图推论**陈述人**（declarant）"
+     "text": "分析：不可采（inadmissible）。这一证言只有经过“被告性情暴躁，所以当晚也动了手”这一步才与本案有关，正是倾向推理。被告没有先提出自己的品格，检方不得主动提出。"
     },
     {
-     "line": 199,
+     "line": 384,
+     "en": "inadmissible",
+     "found": "不可采",
+     "glossary": null,
+     "variants": [
+      "不可采纳",
+      "不可采",
+      "本身不可采纳",
+      "则上不可采纳"
+     ],
+     "text": "分析：不可采（inadmissible）。平和与欺诈指控无关，不是相关品格特点。辩方如果传证人证明被告诚实，则可以采纳。"
+    },
+    {
+     "line": 337,
+     "en": "case-in-chief",
+     "found": "检方在自己的举证阶段",
+     "glossary": null,
+     "variants": [
+      "方在举证阶段",
+      "己的举证阶段",
+      "举证阶段",
+      "算在主诉举证",
+      "否在举证阶段"
+     ],
+     "text": "检方在自己的举证阶段（case-in-chief）不得提出被告的品格；被告一旦就某一品格特点提出了被采纳的证据，就为检方打开了反驳的门，通称**开门**（opening the door）。下图按庭审的先后列出双方可以做什么。"
+    },
+    {
+     "line": 298,
+     "en": "self-defense",
+     "found": "被告主张正当防卫",
+     "glossary": null,
+     "variants": [
+      "主张正当防卫",
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "品格是不是争点（\"in issue\"），取决于实体法的要件，不取决于庭上有没有人谈到品格。普通的交通事故过失案件中，要件是司机当时是否尽到注意义务，不是司机是不是谨慎的人；民事殴击案件和刑事盗窃案件中，要件是被告有没有实施那一次行为。在这些案件里提出“他一向小心”（he is a careful driver）“他从不"
+    },
+    {
+     "line": 463,
+     "en": "self-defense",
+     "found": "主张正当防卫",
+     "glossary": null,
+     "variants": [
+      "主张正当防卫",
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "被告被控殴击罪，主张正当防卫（self-defense）。被害人作证说被告无故动手，被告出庭作证说是被害人先动手，现场没有其他目击者（no other eyewitnesses）。辩方随后传证人证明被告名声平和、诚实。"
+    },
+    {
+     "line": 1054,
+     "en": "self-defense",
+     "found": "被告主张自卫",
+     "glossary": null,
+     "variants": [
+      "主张正当防卫",
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "同一案件中，被告主张自卫（self-defense），传证人作证说原告在社区里以好斗著称（a reputation for violence），用来证明是原告先动手。被告还作证说，他在事发前就听说原告用酒瓶砸伤过人（had heard of it before the incident）。"
+    },
+    {
+     "line": 746,
+     "en": "alibi",
+     "found": "被告辩称案发时自己在外地",
+     "glossary": null,
+     "variants": [
+      "作不在场证明",
+      "时自己在外地",
+      "有不在场证明",
+      "州"
+     ],
+     "text": "被告被控谋杀。第一种情形，被告辩称案发时自己在外地（alibi）；第二种情形，被告辩称自己擦枪时意外走火（accident）。两种情形下辩方都没有提出被害人的品格，检方都想传证人证明死者性情平和。"
+    },
+    {
+     "line": 470,
+     "en": "opinion testimony",
+     "found": "或意见证言",
+     "glossary": null,
+     "variants": [
+      "意见证言",
+      "或意见证言",
+      "发表什么意见"
+     ],
+     "text": "出庭证明某人品格的证人称为**品格证人**（character witness）。被告只能通过品格证人的名声证言（reputation testimony）或意见证言（opinion testimony）证明自己的品格，不能在直接询问（direct examination）中举出具体的善行（`FRE 405(a)`）。"
+    },
+    {
+     "line": 247,
+     "en": "intent",
+     "found": "把先前的贩毒行为看作证明故意",
+     "glossary": null,
+     "variants": [
+      "看作证明故意",
+      "故意",
+      "意图"
+     ],
+     "text": "分析：可采。被告提出警察圈套抗辩后，他原本有没有贩毒的倾向成为争点；最高法院在 *Sorrells v. United States* 中指出，主张这一抗辩的被告不能反对法院审查他自己的行为和犯罪倾向（conduct and predisposition）。法院或者把这种倾向看作抗辩的要件，或者把先前的贩毒行为看作证明"
+    },
+    {
+     "line": 543,
+     "en": "intent",
+     "found": "故意",
+     "glossary": null,
+     "variants": [
+      "看作证明故意",
+      "故意",
+      "意图"
+     ],
+     "text": "- 被告的其他行为（other acts）用于动机（motive）、故意（intent）、身份（identity）等非倾向用途（non-propensity purposes）的，见 [[D.5]]。"
+    },
+    {
+     "line": 60,
+     "en": "notice",
+     "found": "是否遵守了通知",
+     "glossary": null,
+     "variants": [
+      "否遵守了通知",
+      "先得到了警告",
+      "人收到过通知"
+     ],
+     "text": "6. 是否通过 `FRE 403` 的权衡（balancing），是否遵守了通知（notice）、披露（disclosure）或动议（motion）的程序。证据只为有限目的采纳的，对方可以请求**限制性指示**（limiting instruction，见 [[P1]]）。"
+    },
+    {
+     "line": 94,
+     "en": "knowledge",
+     "found": "知情",
+     "glossary": null,
+     "variants": [
+      "知情",
+      "来证明他明知"
+     ],
+     "text": "非倾向用途的规则在 [[D.5]] 展开。条文列举的用途是动机、机会、故意、准备、计划、知情（knowledge）、身份、不存在错误（absence of mistake）或并非意外（lack of accident）；用来证明身份的，作案手法（modus operandi）须足够独特。其他行为（other acts）"
+    },
+    {
+     "line": 241,
+     "en": "knowledge",
+     "found": "两次事故还可以用来证明他明知",
+     "glossary": null,
+     "variants": [
+      "知情",
+      "来证明他明知"
+     ],
+     "text": "分析：可采。司机不适合驾驶以及车主对此知情，都是过失委托的要件，品格本身是争点。车主知道的那两次事故还可以用来证明他明知（knowledge）司机危险，这是品格以外的用途。"
+    },
+    {
+     "line": 208,
+     "en": "undue delay",
+     "found": "拖延时间",
+     "glossary": null,
+     "variants": [
+      "不当拖延",
+      "拖延时间"
+     ],
+     "text": "倾向推理并非没有证明价值（probative value）；最高法院在 *Michelson v. United States* 中说明，排除它是因为它对陪审团的影响过大。知道被告“不是好人”以后，陪审团可能不再追问本案的证据够不够，转而为他过去的为人惩罚他；也可能因为当事人“是好人”而宽纵。品格之争还会把庭审变成对一"
+    },
+    {
+     "line": 208,
+     "en": "unfair surprise",
+     "found": "并使对方措手不及",
+     "glossary": null,
+     "variants": [
+      "遭到突然袭击",
+      "对方措手不及"
+     ],
+     "text": "倾向推理并非没有证明价值（probative value）；最高法院在 *Michelson v. United States* 中说明，排除它是因为它对陪审团的影响过大。知道被告“不是好人”以后，陪审团可能不再追问本案的证据够不够，转而为他过去的为人惩罚他；也可能因为当事人“是好人”而宽纵。品格之争还会把庭审变成对一"
+    },
+    {
+     "line": 728,
+     "en": "homicide case",
+     "found": "条件之一是案件为杀人案件",
+     "glossary": null,
+     "variants": [
+      "件为杀人案件",
+      "杀人案"
+     ],
+     "text": "条件之一是案件为杀人案件（homicide case），即被害人已经死亡的案件，谋杀和非预谋杀人（manslaughter）都包括在内。条件之二是被告提出了证据，证明被害人是**先动手的一方**（first aggressor）。对第二个条件要注意两点："
+    },
+    {
+     "line": 728,
      "en": "first aggressor",
-     "found": "告提出任何证据说被害人先动手",
+     "found": "先动手的一方",
      "glossary": null,
      "variants": [
       "先动手的一方",
       "被害人先动手"
      ],
-     "text": "检方如果要证明被害人一贯性情平和（peacefulness），就进入品格证据的范围。杀人案件中，只要被告提出任何证据说被害人先动手（first aggressor），包括被告自己关于自卫的证言，检方就可以提出被害人性情平和的证据（见 [[D.2(c)]]）。其他案件中，检方只有在被告先提出被害人的品格证据之后才能反驳（"
+     "text": "条件之一是案件为杀人案件（homicide case），即被害人已经死亡的案件，谋杀和非预谋杀人（manslaughter）都包括在内。条件之二是被告提出了证据，证明被害人是**先动手的一方**（first aggressor）。对第二个条件要注意两点："
+    },
+    {
+     "line": 746,
+     "en": "accident",
+     "found": "被告辩称自己擦枪时意外走火",
+     "glossary": null,
+     "variants": [
+      "枪时意外走火",
+      "意外"
+     ],
+     "text": "被告被控谋杀。第一种情形，被告辩称案发时自己在外地（alibi）；第二种情形，被告辩称自己擦枪时意外走火（accident）。两种情形下辩方都没有提出被害人的品格，检方都想传证人证明死者性情平和。"
+    }
+   ],
+   "E-1": [
+    {
+     "line": 10,
+     "en": "Specific Instances of Conduct",
+     "found": "之后依次是未定罪的具体行为",
+     "glossary": "具体行为事例",
+     "text": "**弹劾**（impeachment）是在审判中攻击证人的**可信性**（credibility），使事实认定者（trier of fact）不相信或者少相信他的证言。本章按弹劾的方式展开：先讲先前不一致陈述（prior inconsistent statements）和先前定罪（[[E.1]]、[[E.2]]），之后"
+    },
+    {
+     "line": 650,
+     "en": "Specific Instances of Conduct",
+     "found": "是未定罪的具体行为",
+     "glossary": "具体行为事例",
+     "text": "“证人否认之后，提问方必须接受回答，不得另行举证”（the examiner is bound by the witness's denial and may not offer extrinsic evidence）是未定罪的具体行为（specific instances of conduct）的规则（`FRE 60"
+    },
+    {
+     "line": 85,
+     "en": "Rehabilitation",
+     "found": "传唤方才可以设法恢复其可信性",
+     "glossary": "恢复可信性",
+     "text": "- 证人的可信性受到攻击之后，传唤方才可以设法恢复其可信性（rehabilitation）。支持诚实品格的名声或意见证据，要等诚实品格受到攻击才可采纳；仅以先前不一致陈述或偏见弹劾，一般不算攻击诚实品格（见 [[E.4]]）。"
+    },
+    {
+     "line": 106,
+     "en": "Federal Rules of Evidence",
+     "found": "联邦规则",
+     "glossary": "联邦证据规则",
+     "text": "- 先前不一致陈述：加州一直允许把证人的先前不一致陈述作为实体证据，不要求宣誓（`Cal. Evid. Code § 1235`）；联邦规则（Federal Rules of Evidence）自 2026 年 12 月 1 日起才与之一致。提出外部证据的程序，加州不要求先后顺序（`§ 770`）。"
+    },
+    {
+     "line": 305,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "2026 年修订以前编写的练习题按旧条文设计，标准答案常常是“可以用于弹劾，但不能作为实体证据，因为陈述不是在正式程序中宣誓作出的”（admissible to impeach but not as substantive evidence, because the statement was not made und"
+    },
+    {
+     "line": 419,
+     "en": "case-in-chief",
+     "found": "举证阶段",
+     "glossary": null,
+     "variants": [
+      "方在举证阶段",
+      "己的举证阶段",
+      "举证阶段",
+      "算在主诉举证",
+      "否在举证阶段"
+     ],
+     "text": "违法取得的陈述，检方不得在自己的**举证阶段**（case-in-chief）使用。被告出庭作证并说出与之不一致的话时，能否用它弹劾被告，按取得的方式区分，见下图。"
+    },
+    {
+     "line": 369,
+     "en": "corroborating circumstances",
+     "found": "但在刑事案件中须有佐证情况",
+     "glossary": null,
+     "variants": [
+      "须有佐证情况",
+      "任的须有佐证",
+      "要有佐证情况",
+      "佐证情况"
+     ],
+     "text": "分析：朋友的证言可以采纳。这句话使女子自己面临刑事责任，但违背利益的陈述这一例外要求陈述人不能出庭，女子已经出庭作证，例外不适用。它可以作为先前不一致陈述提出：女子已有机会否认，陈述涉及谁持有毒品这一核心事实，外部证据可以采纳；按现行规则，它同时是证明毒品归女子所有的实体证据。假如女子主张**不自证其罪特权**（pri"
+    },
+    {
+     "line": 172,
+     "en": "alibi",
+     "found": "时当场大声说自己有不在场证明",
+     "glossary": null,
+     "variants": [
+      "作不在场证明",
+      "时自己在外地",
+      "有不在场证明",
+      "州"
+     ],
+     "text": "刑事案件中，辩方证人作证说，被告被捕时当场大声说自己有不在场证明（alibi）。检方（prosecution）查明，案发当晚警察专门问过这名证人，被告有没有提到不在场证明，她当时什么也没有说（she said nothing）。检方在交叉询问（cross-examination）中就此发问。"
+    },
+    {
+     "line": 227,
+     "en": "not offered for its truth",
+     "found": "并不主张这句话的内容为真",
+     "glossary": null,
+     "variants": [
+      "话的内容为真",
+      "明其内容真实",
+      "证明内容为真"
+     ],
+     "text": "用先前不一致陈述弹劾（impeach）证人，要证明的只是证人说过这句话、前后不一，并不主张这句话的内容为真（not offered for its truth），因此不是**传闻**（hearsay），不需要任何传闻例外（见 [[G.1(c)]]）。陈述是否经过宣誓（under oath）、在什么场合作出，都不影响它用"
+    },
+    {
+     "line": 253,
+     "en": "under penalty of perjury",
+     "found": "在伪证罪的罚则之下",
+     "glossary": null,
+     "variants": [
+      "罪的罚则之下",
+      "陈述经过宣誓",
+      "伪证要受处罚"
+     ],
+     "text": "现行条文自 2026 年 12 月 1 日起生效。此前的条文还要求陈述是在审判、听证、其他程序或证言录取中，在伪证罪的罚则之下（under penalty of perjury）作出的；不符合这一要求的陈述只能用于弹劾。修订删去了宣誓和正式程序的要求，下图对比修订前后的规则。"
+    },
+    {
+     "line": 746,
+     "en": "indictment",
+     "found": "和起诉",
+     "glossary": null,
+     "variants": [
+      "起诉书",
+      "和起诉",
+      "此签发起诉书"
+     ],
+     "text": "第一，必须已经定罪。逮捕（arrest）和起诉（indictment）只说明有人怀疑或指控，不能依本条使用；对方至多可以依 `FRE 608(b)` 就与诚实有关的行为本身发问（见 [[E.3]]）。"
+    },
+    {
+     "line": 84,
+     "en": "religious beliefs or opinions",
+     "found": "证人的宗教信仰或见解",
+     "glossary": null,
+     "variants": [
+      "教信仰或见解",
+      "教信仰或观点"
+     ],
+     "text": "- 证人的宗教信仰或见解（religious beliefs or opinions）不得用来攻击或支持其可信性（`FRE 610`）。"
+    },
+    {
+     "line": 612,
+     "en": "subject to recall",
+     "found": "法院让她留在法院待命",
+     "glossary": null,
+     "variants": [
+      "留在法院待命",
+      "可以召回",
+      "随时可以召回"
+     ],
+     "text": "交通事故案中，一名目击者为被告作证，说被告的车速只有每小时 30 英里左右。原告的律师在交叉询问中没有问到她以前的说法。目击者作证完毕，法院让她留在法院待命（subject to recall），没有最终免除她的出庭义务（has not been excused）。原告随后传唤保险调查员，准备证明目击者在事故三天后对他"
+    },
+    {
+     "line": 645,
+     "en": "cumulative evidence",
+     "found": "唤证人或提出文件只是重复举证",
+     "glossary": null,
+     "variants": [
+      "只是重复举证",
+      "重复的证据",
+      "是重复的证据"
+     ],
+     "text": "证人在询问中爽快地承认作过那句相反的陈述的，弹劾的目的已经达到。条文没有禁止再提外部证据，但许多法院认为此时再传唤证人或提出文件只是重复举证（cumulative evidence）、浪费时间，依 `FRE 403` 不予准许。证人否认，或者称不记得自己是否说过的，外部证据的价值最大，可以采纳。"
+    },
+    {
+     "line": 754,
+     "en": "right to counsel",
+     "found": "侵犯被告的律师权",
+     "glossary": null,
+     "variants": [
+      "被告的律师权",
+      "律师在场权"
+     ],
+     "text": "定罪是经认罪答辩（guilty plea）还是经审判作出的，效力相同。基于**不争辩答辩**（nolo contendere）作出的定罪，多数法院认为也可以用于弹劾：`FRE 410` 禁止的是把答辩本身当作对被告不利的证据，不是定罪（见 [[B.3]]）。有两种定罪不能用：已被上诉法院推翻的定罪；侵犯被告的律师权（r"
+    },
+    {
+     "line": 886,
+     "en": "pendency of an appeal",
+     "found": "上诉未决",
+     "glossary": null,
+     "variants": [
+      "上诉未决",
+      "决正在上诉的"
+     ],
+     "text": "符合条件的定罪，即使上诉尚未审结，仍然可以用于弹劾。上诉未决（pendency of an appeal）这一事实也可以提出，让陪审团一并考虑（`FRE 609(e)`）。"
+    },
+    {
+     "line": 942,
+     "en": "pending charges",
+     "found": "正处于缓刑期间或者有指控未决",
+     "glossary": null,
+     "variants": [
+      "者有指控未决",
+      "待决的指控"
+     ],
+     "text": "- 证明偏见。检方证人正处于缓刑期间或者有指控未决（pending charges）、有求于检方的，辩方可以就此发问（见 [[E.6]]）。"
+    }
+   ],
+   "E-2": [
+    {
+     "line": 1276,
+     "en": "Specific Instances of Conduct",
+     "found": "格同样可以用不诚实的具体行为",
+     "glossary": "具体行为事例",
+     "text": "陈述人的诚实品格同样可以用不诚实的具体行为（specific instances of conduct）来攻击。陈述人不在庭上，提问的对象只能是转述其陈述的在庭证人，提问方须有善意的事实根据（good-faith basis）。“陈述人没有机会解释”和“问题涉及传闻”都不是排除的理由：前者 `FRE 806` 不作要求"
+    },
+    {
+     "line": 366,
+     "en": "Pertinent Trait",
+     "found": "诚实当作与指控相关的品格特点",
+     "glossary": "相关品格特点",
+     "text": "刑事被告一旦出庭作证，就和其他证人一样。检方可以攻击他的诚实品格，不需要等被告先提出自己的品格证据；但攻击的只能是诚实这一项，不能借机证明他暴力或者有犯罪倾向（criminal propensity）。被告不出庭作证的，检方不能攻击他的诚实品格，除非被告提出了自己的庭外陈述（out-of-court statement"
+    },
+    {
+     "line": 1281,
+     "en": "Coconspirator Statement",
+     "found": "检方依共谋者陈述",
+     "glossary": "共谋者的陈述",
+     "text": "检方依共谋者陈述（coconspirator statement）的规则，通过一名在庭证人提出了未出庭共谋者的庭外陈述。辩方在交叉询问该证人时问：“你知不知道，说这句话的人曾在贷款申请表上伪造收入证明？”（falsified proof of income on a loan application）"
+    },
+    {
+     "line": 656,
+     "en": "weight",
+     "found": "能力有缺陷是证明力",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "有没有亲身知识是可采性（admissibility）问题，能力有缺陷是证明力（weight）问题，两种处理的分界见下图。"
+    },
+    {
+     "line": 777,
+     "en": "not offered for its truth",
+     "found": "不为证明其内容真实",
+     "glossary": null,
+     "variants": [
+      "话的内容为真",
+      "明其内容真实",
+      "证明内容为真"
+     ],
+     "text": "协议和承诺不属于传闻（hearsay）：提出它是为了说明证人有作证的动机，不为证明其内容真实（not offered for its truth）。`FRE 410` 也不妨碍辩方使用它：该条只禁止把认罪协商（plea discussions）中的陈述用来对付参与协商的那名被告，不禁止另一名被告用证人的认罪协议（ple"
+    },
+    {
+     "line": 1242,
+     "en": "not offered for its truth",
+     "found": "提出它不是为了证明其内容真实",
+     "glossary": null,
+     "variants": [
+      "话的内容为真",
+      "明其内容真实",
+      "证明内容为真"
+     ],
+     "text": "用来弹劾的不一致陈述本身也是庭外陈述，但提出它不是为了证明其内容真实（not offered for its truth），而是为了显示陈述人前后说法不一，所以不构成传闻。由此产生一项限制：除非它另外符合某项传闻例外，否则只能用于弹劾，不能用来证明案件事实。对方提出请求的，法院应当作出限制性指示（limiting in"
+    },
+    {
+     "line": 581,
+     "en": "perception",
+     "found": "感知",
+     "glossary": null,
+     "variants": [
+      "感知",
+      "也不存在观察"
+     ],
+     "text": "- 感知（perception）：感官的缺陷，如近视而没有戴眼镜、色盲、听力差；观察的条件，如距离远、光线暗、视线受阻、环境嘈杂、只看了一眼；当时的状态，如醉酒、吸毒、极度疲劳或惊恐。"
+    },
+    {
+     "line": 276,
+     "en": "judgment of conviction",
+     "found": "原告可以直接出示判决书",
+     "glossary": null,
+     "variants": [
+      "定罪判决",
+      "接出示判决书",
+      "刑事定罪判决"
+     ],
+     "text": "分析：两个问题都可以准许。第一个问题针对乙本人的造假行为，攻击的是乙自己的诚实品格。第二个问题针对甲的事迹，检验乙对甲的名声到底了解多少。乙如果否认提交过假宣誓书，原告不得出示宣誓书的复印件，也不得传唤税务官员。乙如果已因这份宣誓书被定罪，则适用 `FRE 609(a)(2)`，原告可以直接出示判决书（judgment"
+    },
+    {
+     "line": 897,
+     "en": "religious beliefs or opinions",
+     "found": "证人的宗教信仰或观点",
+     "glossary": null,
+     "variants": [
+      "教信仰或见解",
+      "教信仰或观点"
+     ],
+     "text": "`FRE 610` 规定，证人的宗教信仰或观点（religious beliefs or opinions）不得用来攻击或支持其可信性。信神与否、虔诚与否，都不说明证人是否说真话。宗教信仰同样不影响作证资格（competency），证人可以用郑重声明（affirmation）代替宣誓（oath，见 [[F.6]]）。"
+    },
+    {
+     "line": 810,
+     "en": "accomplice",
+     "found": "一名同案犯",
+     "glossary": null,
+     "variants": [
+      "一名同案犯",
+      "他的同伙"
+     ],
+     "text": "*United States v. Abel* 中，被告被控抢劫银行，一名同案犯（accomplice）为检方作证指认被告。辩方证人作证说，同案犯曾告诉他打算诬陷被告。检察官在交叉询问中问辩方证人是否与被告同属一个要求成员互相包庇、作伪证的秘密监狱组织（a secret prison gang），辩方证人否认。检方随后"
+    },
+    {
+     "line": 1049,
+     "en": "volunteered",
+     "found": "认还必须是证人自己主动作出的",
+     "glossary": null,
+     "variants": [
+      "顺口说了一句",
+      "己主动作出的"
+     ],
+     "text": "笼统的否认还必须是证人自己主动作出的（volunteered）：或者在直接询问中说出，或者在回答由直接询问的内容合理引出的问题（questions reasonably suggested by the direct examination）时说出。提问方在交叉询问中就枝节问题诱使证人作出这种否认，再以反驳为名提出外部"
+    },
+    {
+     "line": 761,
+     "en": "pending charges",
+     "found": "待决的指控",
+     "glossary": null,
+     "variants": [
+      "者有指控未决",
+      "待决的指控"
+     ],
+     "text": "偏见弹劾不要求证人做过不诚实的事，也不要求定罪。逮捕（arrest）、待决的指控（pending charges）、缓刑（probation）、受过的处分、帮派成员身份（gang membership），这些事实不能用来证明证人不诚实（见 [[E.3]]）；但只要能说明证人有偏向一方的动机，就可以作为偏见证据提出。偏见"
+    },
+    {
+     "line": 112,
+     "en": "outside the presence of the jury",
+     "found": "法官可以在陪审团不在场时",
+     "glossary": null,
+     "variants": [
+      "审团不在场时",
+      "陪审团退席后"
+     ],
+     "text": "提问方必须有**善意的事实根据**（good-faith basis），有理由相信该行为确实发生过。没有根据的提问本身就会在陪审团心中留下印象，法官可以在陪审团不在场时（outside the presence of the jury）要求律师说明根据。"
+    },
+    {
+     "line": 204,
+     "en": "perjury",
+     "found": "如果证人已因此被判伪证罪",
+     "glossary": null,
+     "variants": [
+      "此被判伪证罪",
+      "如伪证"
+     ],
+     "text": "分析：提问可以准许，笔录和书证不可采。在法庭上说谎与诚实品格直接相关，但没有定罪，只能依 `FRE 608(b)` 提问，证据再充分也不能另行举证。如果证人已因此被判伪证罪（perjury），并且自定罪或获释之日（以较晚者为准）起未满 ==10 年==，结论就不同：伪证罪以虚假陈述为要件，依 `FRE 609(a)(2"
+    },
+    {
+     "line": 1221,
+     "en": "perjury",
+     "found": "如伪证",
+     "glossary": null,
+     "variants": [
+      "此被判伪证罪",
+      "如伪证"
+     ],
+     "text": "- 以不诚实或虚假陈述为要件的犯罪（crimes requiring proof of a dishonest act or false statement），如伪证（perjury）、伪造（forgery）、欺诈（fraud）、侵占（embezzlement）：不论重罪轻罪都必须采纳，法院不作 `FRE 403` 的"
+    },
+    {
+     "line": 300,
+     "en": "felony conviction",
+     "found": "的重罪定罪",
+     "glossary": null,
+     "variants": [
+      "的重罪定罪",
+      "重罪前科"
+     ],
+     "text": "- 民事案件：`Cal. Evid. Code § 787` 规定，仅用来证明品格特点（trait of character）的具体行为事例，不得用于攻击或支持证人的可信性，交叉询问中也不得提问；例外只有 `§ 788` 的重罪定罪（felony conviction）。"
+    },
+    {
+     "line": 773,
+     "en": "leniency",
+     "found": "减轻处罚",
+     "glossary": null,
+     "variants": [
+      "减轻处罚",
+      "可以从宽处理"
+     ],
+     "text": "刑事案件中最常见的偏见证据，是检方给证人的好处：撤销指控（dismissal of charges）、减轻处罚（leniency）、不起诉或豁免（non-prosecution or immunity）的承诺，以及赏金（reward）。证人自己有待决的指控或者正在缓刑期间，即使没有明确的协议，也可能为讨好检方而作证。"
+    },
+    {
+     "line": 1360,
+     "en": "admission of a party",
+     "found": "加州把当事人的自认",
+     "glossary": null,
+     "variants": [
+      "当事人的自认",
+      "人本人的陈述"
+     ],
+     "text": "`§ 1203` 相当于 `FRE 806` 的第三句：传闻陈述被采纳后，对方可以传唤陈述人，像交叉询问一样（as if under cross-examination）就该陈述询问他；陈述人是当事人或者已就同一事项作证的证人等情形除外。加州把当事人的自认（admission of a party）、被授权人和共谋者的"
+    }
+   ],
+   "G-5": [
+    {
+     "line": 513,
+     "en": "Preliminary Hearing",
+     "found": "预审",
+     "glossary": "预审听证",
+     "text": "**预审**（preliminary hearing）中，被告有律师在场并可以交叉询问，预审证言属于听证中的证言。预审只决定有没有**相当理由**（probable cause）把被告交付审判，辩方往往只想摸清检方的证据，不愿过早暴露辩护策略。"
+    },
+    {
+     "line": 321,
+     "en": "lack of memory",
+     "found": "不记得",
+     "glossary": null,
+     "variants": [
+      "不记得",
+      "记得有关事项"
+     ],
+     "text": "- 不记得（lack of memory）：作证称不记得有关事项（testifies to not remembering the subject matter）。"
+    },
+    {
+     "line": 858,
+     "en": "notice",
+     "found": "例如用来证明某人收到过通知",
+     "glossary": null,
+     "variants": [
+      "否遵守了通知",
+      "先得到了警告",
+      "人收到过通知"
+     ],
+     "text": "晚于分界日的文书并非一律不可采。它可以依业务记录（business records，见 [[G.3(c)]]）、公共记录（public records，见 [[G.3(i)]]）或剩余例外（residual exception，见 [[G.3(n)]]）提出；也可能根本不是传闻，例如用来证明某人收到过通知（notice"
+    },
+    {
+     "line": 56,
+     "en": "offered to prove the truth of the matter asserted",
+     "found": "而记录是用来证明其内容为真",
+     "glossary": null,
+     "variants": [
+      "明其内容属实",
+      "所述内容为真",
+      "明其内容为真"
+     ],
+     "text": "证人记不清时，通常先尝试**唤起记忆**（refreshing recollection，也称 present recollection refreshed，见 [[F.1]]）。证人恢复了记忆的，凭现在的记忆作证，材料本身不是证据；仍然想不起来的，只能把记录的内容交给陪审团，而记录是用来证明其内容为真（offered"
+    },
+    {
+     "line": 988,
+     "en": "lack of trustworthiness",
+     "found": "信息来源或其他情况缺乏可信性",
+     "glossary": null,
+     "variants": [
+      "明缺乏可信性",
+      "证明其不可信",
+      "况缺乏可信性"
+     ],
+     "text": "- 业务记录中没有记载（absence of a business record，`FRE 803(7)`）。用来证明某一事项没有发生或不存在，条件是这类事项通常都会记入该业务记录，并且对方没有证明信息来源或其他情况缺乏可信性（lack of trustworthiness）。"
+    },
+    {
+     "line": 712,
+     "en": "reliable authority",
+     "found": "可靠的权威",
+     "glossary": null,
+     "variants": [
+      "靠的权威著作",
+      "为可靠的权威",
+      "可靠的权威"
+     ],
+     "text": "出版物必须先确立为**可靠的权威**（reliable authority）。途径有三种：在庭的专家承认或作证；其他专家作证；法院作出**司法认知**（judicial notice，见 [[F.3]]）。"
+    },
+    {
+     "line": 1257,
+     "en": "continuance",
+     "found": "法院还可以准许延期",
+     "glossary": null,
+     "variants": [
+      "延期审理",
+      "可以准许延期"
+     ],
+     "text": "提出方必须给对方**合理通知**（reasonable notice），使对方有公平的机会应对。通知要写明陈述的内容（substance）和陈述人的姓名，在审判或听证之前以书面作出，电子方式也可以。有正当理由（good cause）的，例如提出方在开庭后才得知这一陈述，法院可以免除事先通知，通知改在审判或听证中以任何形"
+    },
+    {
+     "line": 294,
+     "en": "demeanor",
+     "found": "没有亲眼看到证人作证时的神态",
+     "glossary": null,
+     "variants": [
+      "察证人的举止",
+      "作证时的神态"
+     ],
+     "text": "**先前证言**（former testimony）规定在 `FRE 804(b)(1)`，以陈述人（declarant）**不能出庭**（unavailable as a witness）为前提。其他传闻例外（hearsay exceptions）靠陈述作出时的情况来替代宣誓（oath）和交叉询问（cross-exa"
+    },
+    {
+     "line": 646,
+     "en": "similar interest and motive",
+     "found": "利益和动机与现在相似",
+     "glossary": null,
+     "variants": [
+      "的利益和动机",
+      "机与现在相似"
+     ],
+     "text": "- 该人是前案的当事人，当时有权并且有机会交叉询问，利益和动机与现在相似（similar interest and motive）。"
+    },
+    {
+     "line": 645,
+     "en": "successor in interest",
+     "found": "或者是提出者的权利承继人",
+     "glossary": null,
+     "variants": [
+      "延伸到继受人",
+      "的权利承继人"
+     ],
+     "text": "- 该人在前案中自己提出过这一证言，或者是提出者的权利承继人（successor in interest）；"
+    }
+   ],
+   "G-3": [
+    {
+     "line": 94,
+     "en": "Privilege",
+     "found": "主张特权并得到法院认可",
+     "glossary": "特权",
+     "text": "`FRE 804(b)` 的各项例外要求提出方（proponent）先证明陈述人不能出庭。**不能出庭**（unavailability）限于 `FRE 804(a)` 列举的五种情形：主张特权并得到法院认可（privilege），经法院命令仍拒绝作证（refusal to testify despite a cour"
+    },
+    {
+     "line": 408,
+     "en": "weight",
+     "found": "只影响证明力",
+     "glossary": null,
+     "variants": [
+      "缺陷是证明力",
+      "证明力",
+      "以按其证明力",
+      "它的证明力",
+      "话有多大分量",
+      "只影响证明力"
+     ],
+     "text": "- 必须确认为可靠的权威（reliable authority）。确认的方式有三种：作证的专家自己承认，其他专家作证，或者法院司法认知（judicial notice）。双方专家对它是否权威意见不一，不妨碍采纳：只要有任何一方的专家认可，包括对方专家在交叉询问中勉强承认，就可以宣读。对方专家认为它已经过时的，只影响证明"
+    },
+    {
+     "line": 211,
+     "en": "corroborating circumstances",
+     "found": "还要有佐证情况",
+     "glossary": null,
+     "variants": [
+      "须有佐证情况",
+      "任的须有佐证",
+      "要有佐证情况",
+      "佐证情况"
+     ],
+     "text": "| 违背利益的陈述<br>statement against interest（见 [[G.3(h)]]） | 任何人，不必是当事人 | ✓ 必须不能出庭 | 说出时明显违背陈述人自己的利益，不要求推进共谋，共谋结束后私下对亲友说的话同样可以；刑事案件中使陈述人承担刑事责任的，还要有佐证情况（corroborating"
+    },
+    {
+     "line": 217,
+     "en": "under penalty of perjury",
+     "found": "已经不再要求这一陈述经过宣誓",
+     "glossary": null,
+     "variants": [
+      "罪的罚则之下",
+      "陈述经过宣誓",
+      "伪证要受处罚"
+     ],
+     "text": "第四条途径以同伙出庭作证并就先前的陈述接受交叉询问为条件。他在证人席上否认或者改口的，先前的陈述与当庭证言不一致（inconsistent with the declarant's testimony），依现行 `FRE 801(d)(1)(A)` 不属于传闻，可以用来证明内容为真；2026 年 12 月 1 日生效的"
+    },
+    {
+     "line": 201,
+     "en": "believing death to be imminent",
+     "found": "自知将死",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "自知将死",
+      "马上就要死去"
+     ],
+     "text": "常见的重合有三种：事故现场脱口而出的话，可能既是即时感觉印象又是激动陈述；自知将死（believing death to be imminent）的被害人指认凶手的话，可能既是临终陈述又是激动陈述；公共机关的记录（包括公立医院的病历），可能既是业务记录又是公共记录。"
+    },
+    {
+     "line": 94,
+     "en": "lack of memory",
+     "found": "作证称不记得有关事项",
+     "glossary": null,
+     "variants": [
+      "不记得",
+      "记得有关事项"
+     ],
+     "text": "`FRE 804(b)` 的各项例外要求提出方（proponent）先证明陈述人不能出庭。**不能出庭**（unavailability）限于 `FRE 804(a)` 列举的五种情形：主张特权并得到法院认可（privilege），经法院命令仍拒绝作证（refusal to testify despite a cour"
+    },
+    {
+     "line": 333,
+     "en": "public office",
+     "found": "向公共机关",
+     "glossary": null,
+     "variants": [
+      "公共机构",
+      "权的公共机关",
+      "向公共机关"
+     ],
+     "text": "| 出生、死亡、婚姻的公共记录<br>public records of vital statistics | `FRE 803(9)` | 出生、死亡、结婚的事实 | 依法定义务（legal duty）向公共机关（public office）报告 |"
+    },
+    {
+     "line": 370,
+     "en": "judgment of conviction",
+     "found": "刑事定罪判决",
+     "glossary": null,
+     "variants": [
+      "定罪判决",
+      "接出示判决书",
+      "刑事定罪判决"
+     ],
+     "text": "除此之外，民事判决（civil judgment）不能用来证明它所认定的事实：`FRE 803(23)` 只涵盖个人或家族历史、一般历史和地界。刑事定罪判决（judgment of conviction）则可以依 `FRE 803(22)` 采纳：经审判或认罪答辩（不包括不争辩答辩）作出的终局判决，罪名可判处死刑或超过"
+    },
+    {
+     "line": 99,
+     "en": "accomplice",
+     "found": "他的同伙",
+     "glossary": null,
+     "variants": [
+      "一名同案犯",
+      "他的同伙"
+     ],
+     "text": "被告被控盗窃。他的同伙（accomplice）曾在事后对朋友说：“那批货是我和他一起偷的。”审判时，同伙就坐在旁听席上，没有人传唤他（present in the courtroom but not called as a witness），他也没有表示拒绝作证。检方传唤那位朋友转述这句话，主张它是违背利益的陈述（st"
+    },
+    {
+     "line": 19,
+     "en": "offered to prove the truth of the matter asserted",
+     "found": "用来证明所述内容为真",
+     "glossary": null,
+     "variants": [
+      "明其内容属实",
+      "所述内容为真",
+      "明其内容为真"
+     ],
+     "text": "**庭外陈述**（out-of-court statement）用来证明所述内容为真（offered to prove the truth of the matter asserted）时是**传闻**（hearsay，见 [[G.1(a)]]），依 `FRE 802` 不可采（not admissible）。**传闻"
+    },
+    {
+     "line": 94,
+     "en": "death or illness",
+     "found": "因死亡或疾病不能到庭",
+     "glossary": null,
+     "variants": [
+      "死亡或患病",
+      "疾病不能到庭",
+      "死亡或疾病"
+     ],
+     "text": "`FRE 804(b)` 的各项例外要求提出方（proponent）先证明陈述人不能出庭。**不能出庭**（unavailability）限于 `FRE 804(a)` 列举的五种情形：主张特权并得到法院认可（privilege），经法院命令仍拒绝作证（refusal to testify despite a cour"
+    },
+    {
+     "line": 332,
+     "en": "lack of trustworthiness",
+     "found": "对方没有证明其不可信",
+     "glossary": null,
+     "variants": [
+      "明缺乏可信性",
+      "证明其不可信",
+      "况缺乏可信性"
+     ],
+     "text": "| 业务记录中没有记载<br>absence of a business record | `FRE 803(7)` | 某事没有发生或不存在 | 这类事项通常会被记录；对方没有证明其不可信（lack of trustworthiness） |"
+    },
+    {
+     "line": 408,
+     "en": "reliable authority",
+     "found": "必须确认为可靠的权威",
+     "glossary": null,
+     "variants": [
+      "靠的权威著作",
+      "为可靠的权威",
+      "可靠的权威"
+     ],
+     "text": "- 必须确认为可靠的权威（reliable authority）。确认的方式有三种：作证的专家自己承认，其他专家作证，或者法院司法认知（judicial notice）。双方专家对它是否权威意见不一，不妨碍采纳：只要有任何一方的专家认可，包括对方专家在交叉询问中勉强承认，就可以宣读。对方专家认为它已经过时的，只影响证明"
+    },
+    {
+     "line": 383,
+     "en": "pendency of an appeal",
+     "found": "判决正在上诉的",
+     "glossary": null,
+     "variants": [
+      "上诉未决",
+      "决正在上诉的"
+     ],
+     "text": "- 判决正在上诉的（pendency of an appeal），可以向陪审团说明，但不影响可采性（admissibility）。"
+    },
+    {
+     "line": 210,
+     "en": "during and in furtherance of the conspiracy",
+     "found": "为推进共谋而说",
+     "glossary": null,
+     "variants": [
+      "推进共谋而作",
+      "推进共谋而说"
+     ],
+     "text": "| 共谋者的陈述<br>coconspirator statement（见 [[G.2(c)]]） | 被告的共谋者 | ✗ 不要求 | 在共谋存续期间、为推进共谋而说（during and in furtherance of the conspiracy），例如招募成员、通报进展、安抚同伙、安排交易（“明晚十点去码头"
+    },
+    {
+     "line": 19,
+     "en": "not admissible",
+     "found": "不可采",
+     "glossary": null,
+     "variants": [
+      "传闻不可采纳",
+      "不可采"
+     ],
+     "text": "**庭外陈述**（out-of-court statement）用来证明所述内容为真（offered to prove the truth of the matter asserted）时是**传闻**（hearsay，见 [[G.1(a)]]），依 `FRE 802` 不可采（not admissible）。**传闻"
+    },
+    {
+     "line": 339,
+     "en": "authenticity is established",
+     "found": "真实性已经确立",
+     "glossary": null,
+     "variants": [
+      "并已鉴真",
+      "实性已经确立"
+     ],
+     "text": "| 古旧文书中的陈述<br>statements in ancient documents | `FRE 803(16)` | 文书作者所述的事实 | 文书制作于 1998 年 1 月 1 日之前，真实性已经确立（authenticity is established） |"
+    },
+    {
+     "line": 1160,
+     "en": "general cause",
+     "found": "一般原因",
+     "glossary": null,
+     "variants": [
+      "一般原因",
+      "理相关的起因"
+     ],
+     "text": "- 症状或伤情的**一般原因**（general cause），例如被车撞、从梯子上摔下、被铁棍击中、吃了某种食物。"
+    }
+   ],
+   "G-4": [
+    {
+     "line": 16,
+     "en": "admissible",
+     "found": "可采",
+     "glossary": null,
+     "variants": [
+      "证言可采",
+      "才可采",
+      "通常可以采纳",
+      "承认可以采纳",
+      "可以采纳",
+      "可采"
+     ],
+     "text": "这一例外规定在 `FRE 803(3)`。人对自己此刻的感受和打算最清楚，说出来时不必依靠记忆（memory），也不存在观察（perception）有误的问题，所以这类陈述被认为足够可靠。例外的边界由时间划定：陈述所说的是说话当时的状态，可采（admissible）；由当时的意图推论**陈述人**（declarant）"
+    },
+    {
+     "line": 166,
+     "en": "self-defense",
+     "found": "例如被告主张自卫",
+     "glossary": null,
+     "variants": [
+      "主张正当防卫",
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
+    },
+    {
+     "line": 725,
+     "en": "corroborating circumstances",
+     "found": "佐证情况",
+     "glossary": null,
+     "variants": [
+      "须有佐证情况",
+      "任的须有佐证",
+      "要有佐证情况",
+      "佐证情况"
+     ],
+     "text": "刑事案件中，陈述因可能使陈述人承担刑事责任而提出的，必须有**佐证情况**（corroborating circumstances）清楚地表明其可信。"
+    },
+    {
+     "line": 130,
+     "en": "alibi",
+     "found": "州",
+     "glossary": null,
+     "variants": [
+      "作不在场证明",
+      "时自己在外地",
+      "有不在场证明",
+      "州"
+     ],
+     "text": "被告被控某个星期三在 A 州抢劫。案发前一周，他在日历上写下“下周三去 B 州看姐姐”，并把这个打算告诉了室友。审判中，被告提出这页日历和室友的证言，证明案发当天他不在 A 州（alibi）。检方以传闻为由反对（objects on hearsay grounds）。"
+    },
+    {
+     "line": 679,
+     "en": "confession",
+     "found": "夹在认罪供述",
+     "glossary": null,
+     "variants": [
+      "来的认罪陈述",
+      "供述",
+      "同被告的供述",
+      "夹在认罪供述"
+     ],
+     "text": "一段话里只有真正违背陈述人自己利益的部分才能依本条采纳。*Williamson v. United States* 认定，本条所说的“陈述”是指一句一句的话，不是整段叙述；夹在认罪供述（confession）里的、不违背陈述人利益的部分（non-self-inculpatory statements）不可采，把责任推给"
     },
     {
      "line": 36,
@@ -79,21 +3001,23 @@
      "found": "意图",
      "glossary": null,
      "variants": [
+      "看作证明故意",
       "故意",
       "意图"
      ],
      "text": "- **心理状态**（state of mind）：动机（motive）、意图（intent）、计划（plan）。"
     },
     {
-     "line": 283,
-     "en": "believing death to be imminent",
-     "found": "话时必须相信自己马上就要死去",
+     "line": 56,
+     "en": "not offered for its truth",
+     "found": "并不是要证明内容为真",
      "glossary": null,
      "variants": [
-      "相信死亡迫近",
-      "马上就要死去"
+      "话的内容为真",
+      "明其内容真实",
+      "证明内容为真"
      ],
-     "text": "陈述人说话时必须相信自己马上就要死去（believing death to be imminent），这称为**死亡迫近的认识**（sense of impending death）。按照 *Shepard v. United States* 的表述，陈述人必须已经不抱康复的希望（without hope of rec"
+     "text": "本条处理的是直接说出心理状态的话，例如“我恨他”。这句话用来证明陈述人确实恨对方，属于**传闻**（hearsay），依本条采纳。另一类话只是心理状态的间接证据（circumstantial evidence of state of mind），例如用“我是拿破仑”证明陈述人精神失常，并不是要证明内容为真（not of"
     },
     {
      "line": 16,
@@ -107,6 +3031,186 @@
      "text": "这一例外规定在 `FRE 803(3)`。人对自己此刻的感受和打算最清楚，说出来时不必依靠记忆（memory），也不存在观察（perception）有误的问题，所以这类陈述被认为足够可靠。例外的边界由时间划定：陈述所说的是说话当时的状态，可采（admissible）；由当时的意图推论**陈述人**（declarant）"
     },
     {
+     "line": 284,
+     "en": "believing death to be imminent",
+     "found": "话时必须相信自己马上就要死去",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "自知将死",
+      "马上就要死去"
+     ],
+     "text": "陈述人说话时必须相信自己马上就要死去（believing death to be imminent），这称为**死亡迫近的认识**（sense of impending death）。按照 *Shepard v. United States* 的表述，陈述人必须已经不抱康复的希望（without hope of rec"
+    },
+    {
+     "line": 442,
+     "en": "lack of memory",
+     "found": "不记得",
+     "glossary": null,
+     "variants": [
+      "不记得",
+      "记得有关事项"
+     ],
+     "text": "3. 不记得（lack of memory）：陈述人出庭作证，称自己不记得有关事项。他必须在证人席上这样说并接受**交叉询问**（cross-examination），法官可以不相信他。"
+    },
+    {
+     "line": 1012,
+     "en": "skid marks",
+     "found": "如刹车痕迹",
+     "glossary": null,
+     "variants": [
+      "地上的刹车痕",
+      "现场刹车痕迹",
+      "如刹车痕迹"
+     ],
+     "text": "对执法人员观察事项的排除只适用于刑事案件。民事案件中，警察在事故报告里记录的亲身观察，如刹车痕迹（skid marks）的长度、车辆停放的位置，可以依本条采纳。“不可采，因为制作报告的警察没有出庭”（inadmissible because the officer who wrote the report did no"
+    },
+    {
+     "line": 43,
+     "en": "nonparty",
+     "found": "陈述人可以是案外人",
+     "glossary": null,
+     "variants": [
+      "事人以外的人",
+      "证人和案外人",
+      "可以是案外人"
+     ],
+     "text": "3. 不要求陈述人不能出庭（unavailable as a witness）。陈述人可以是案外人（nonparty）、证人，也可以是提出这一陈述的当事人本人。"
+    },
+    {
+     "line": 718,
+     "en": "accomplice",
+     "found": "他的同伙",
+     "glossary": null,
+     "variants": [
+      "一名同案犯",
+      "他的同伙"
+     ],
+     "text": "被告被控贩毒。他的同伙（accomplice）曾对朋友说：“毒品是我搬的，但主谋全是被告。”同伙现已不能出庭，检方传唤这位朋友转述这句话。"
+    },
+    {
+     "line": 132,
+     "en": "offered against an opposing party",
+     "found": "用来对该当事人不利的陈述",
+     "glossary": null,
+     "variants": [
+      "该当事人不利",
+      "人不利的陈述"
+     ],
+     "text": "分析：可采。日历上的记载和对室友说的话表达的是被告当时的计划，可以用来推论他后来照此行事。这两项证据不能作为**对方当事人的陈述**（opposing party's statement）采纳：那一规则只适用于对方提出、用来对该当事人不利的陈述（offered against an opposing party），当事"
+    },
+    {
+     "line": 443,
+     "en": "death or illness",
+     "found": "死亡或疾病",
+     "glossary": null,
+     "variants": [
+      "死亡或患病",
+      "疾病不能到庭",
+      "死亡或疾病"
+     ],
+     "text": "4. 死亡或疾病（death or illness）：陈述人已经死亡，或者因当时存在的身体疾病、精神疾病或体弱（then-existing infirmity, physical illness, or mental illness）而不能到庭或作证。"
+    },
+    {
+     "line": 79,
+     "en": "fault",
+     "found": "这一句讲的是过错归属",
+     "glossary": null,
+     "variants": [
+      "之名证明过错",
+      "的是过错归属"
+     ],
+     "text": "分析：两句话都可采，依据不同。对朋友说的话是当时身体状况的陈述，依 `FRE 803(3)` 采纳，只能证明甲说话时脖子疼。对医生说的话讲的是过去一周的症状和受伤的起因，不是当时的状态，但它是为诊疗目的而说，依 `FRE 803(4)` 采纳，可以证明过去的症状和与诊疗合理相关的起因（general cause）。如果"
+    },
+    {
+     "line": 166,
+     "en": "homicide case",
+     "found": "杀人案",
+     "glossary": null,
+     "variants": [
+      "件为杀人案件",
+      "杀人案"
+     ],
+     "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
+    },
+    {
+     "line": 199,
+     "en": "first aggressor",
+     "found": "告提出任何证据说被害人先动手",
+     "glossary": null,
+     "variants": [
+      "先动手的一方",
+      "被害人先动手"
+     ],
+     "text": "检方如果要证明被害人一贯性情平和（peacefulness），就进入品格证据的范围。杀人案件中，只要被告提出任何证据说被害人先动手（first aggressor），包括被告自己关于自卫的证言，检方就可以提出被害人性情平和的证据（见 [[D.2(c)]]）。其他案件中，检方只有在被告先提出被害人的品格证据之后才能反驳（"
+    },
+    {
+     "line": 166,
+     "en": "accident",
+     "found": "意外",
+     "glossary": null,
+     "variants": [
+      "枪时意外走火",
+      "意外"
+     ],
+     "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
+    },
+    {
+     "line": 130,
+     "en": "objects on hearsay grounds",
+     "found": "检方以传闻为由反对",
+     "glossary": null,
+     "variants": [
+      "为由提出异议",
+      "传闻为由反对"
+     ],
+     "text": "被告被控某个星期三在 A 州抢劫。案发前一周，他在日历上写下“下周三去 B 州看姐姐”，并把这个打算告诉了室友。审判中，被告提出这页日历和室友的证言，证明案发当天他不在 A 州（alibi）。检方以传闻为由反对（objects on hearsay grounds）。"
+    },
+    {
+     "line": 928,
+     "en": "criminal prosecution",
+     "found": "排污行为对化工厂提起刑事指控",
+     "glossary": null,
+     "variants": [
+      "属于刑事追诉",
+      "提起刑事指控"
+     ],
+     "text": "检方随后就同一排污行为对化工厂提起刑事指控（criminal prosecution），也想用这份报告证明化工厂有罪。假设调查结论是“排放完全达标”，化工厂则想在刑事案件中提出这份报告。"
+    },
+    {
+     "line": 136,
+     "en": "against interest",
+     "found": "也不以陈述违背利益",
+     "glossary": null,
+     "variants": [
+      "时对自己不利",
+      "陈述违背利益"
+     ],
+     "text": "选择题中常见的错误选项是“不可采，因为这一陈述对陈述人自己有利”（inadmissible because the statement is self-serving）。联邦证据规则（Federal Rules of Evidence）并不排除自利陈述（self-serving statement），`FRE 803("
+    },
+    {
+     "line": 792,
+     "en": "police interrogation",
+     "found": "同样的话如果是在警察讯问",
+     "glossary": null,
+     "variants": [
+      "警察询问",
+      "是在警察讯问"
+     ],
+     "text": "分析：可采。它不是共谋者的陈述：抢劫已经完成，向母亲解释自己为什么要躲，不是为了推进共谋。它符合违背利益的陈述：好友下落不明，不能出庭；这句话承认自己参与抢劫，没有把责任推给别人；当天早上两人在一起的证据提供了佐证。它也不触犯对质条款：这是对母亲私下说的话，主要目的（primary purpose）不是为刑事追诉留存证"
+    },
+    {
+     "line": 444,
+     "en": "absence",
+     "found": "没有到庭",
+     "glossary": null,
+     "variants": [
+      "传唤不到",
+      "没有到庭"
+     ],
+     "text": "5. 没有到庭（absence）：陈述人没有到庭，提出方用**传唤令**（subpoena）或者其他合理手段（other reasonable means）都不能使他到庭。用于临终陈述、违背利益的陈述和家族历史的陈述时，提出方还必须证明也无法取得他的证言，例如无法对他进行**证言录取**（deposition）。"
+    },
+    {
      "line": 79,
      "en": "general cause",
      "found": "的症状和与诊疗合理相关的起因",
@@ -118,18 +3222,7 @@
      "text": "分析：两句话都可采，依据不同。对朋友说的话是当时身体状况的陈述，依 `FRE 803(3)` 采纳，只能证明甲说话时脖子疼。对医生说的话讲的是过去一周的症状和受伤的起因，不是当时的状态，但它是为诊疗目的而说，依 `FRE 803(4)` 采纳，可以证明过去的症状和与诊疗合理相关的起因（general cause）。如果"
     },
     {
-     "line": 166,
-     "en": "self-defense",
-     "found": "例如被告主张自卫",
-     "glossary": null,
-     "variants": [
-      "被告主张自卫",
-      "正当防卫"
-     ],
-     "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
-    },
-    {
-     "line": 998,
+     "line": 1007,
      "en": "analyst",
      "found": "检方必须传唤鉴定人",
      "glossary": null,
@@ -137,179 +3230,69 @@
       "须传唤鉴定人",
       "报告的分析员"
      ],
-     "text": "即使记录符合传闻例外，刑事案件中还有对质条款的限制。为追诉而制作的鉴定报告（forensic laboratory report）是证言性陈述，检方必须传唤鉴定人（analyst）出庭（*Melendez-Diaz v. Massachusetts*，见 [[G.4(b)]]）。"
-    }
-   ],
-   "F-3": [
-    {
-     "line": 758,
-     "en": "beyond a reasonable doubt",
-     "found": "检方必须排除合理怀疑地",
-     "glossary": null,
-     "variants": [
-      "除合理怀疑地",
-      "排除合理怀疑"
-     ],
-     "text": "盗窃案审判中，检方准备提出被告在警局所作的供述。辩方主张警察没有告知 *Miranda* 权利，请求法官先行审查，并让陪审团退席。法官说：“这只是个程序问题，陪审团留下听听也无妨。”辩方还主张，检方必须排除合理怀疑地（beyond a reasonable doubt）证明被告有效放弃了权利。"
-    },
-    {
-     "line": 618,
-     "en": "believing death to be imminent",
-     "found": "被害人说话时是否相信死亡迫近",
-     "glossary": null,
-     "variants": [
-      "相信死亡迫近",
-      "马上就要死去"
-     ],
-     "text": "分析：法官可以考虑这份宣誓书。被害人说话时是否相信死亡迫近（believing death to be imminent），是临终陈述可采的前提事实，由法官依 `FRE 104(a)` 按优势证据认定，法官不受传闻规则约束。宣誓书不能交给陪审团。临终陈述的其他条件本案也具备（见 [[G.3(f)]]）。联邦规则只在杀人"
-    }
-   ],
-   "G-6": [
-    {
-     "line": 312,
-     "en": "beyond a reasonable doubt",
-     "found": "排除合理怀疑",
-     "glossary": null,
-     "variants": [
-      "除合理怀疑地",
-      "排除合理怀疑"
-     ],
-     "text": "失权的事实由法官认定。联邦法院适用 `FRE 804(b)(6)` 时采用**优势证据**（preponderance of the evidence）标准，州法院大多照此办理；最高法院在 *Davis v. Washington* 中提到这一做法，但没有就宪法上的证明标准表态。即使被告受审的罪名正是杀害该证人，法官裁"
-    },
-    {
-     "line": 366,
-     "en": "redaction",
-     "found": "删改",
-     "glossary": null,
-     "variants": [
-      "从文件中删去",
-      "删改"
-     ],
-     "text": "检方可以选择的办法是不使用这份供述、申请**分开审理**（severance），或者对供述加以**删改**（redaction）并配合限制性指示。删改到什么程度才够，由三个判例划定。"
-    },
-    {
-     "line": 307,
-     "en": "self-defense",
-     "found": "正当防卫",
-     "glossary": null,
-     "variants": [
-      "被告主张自卫",
-      "正当防卫"
-     ],
-     "text": "乙与女友甲长期争吵。某日甲报警，向出警的警察陈述乙曾掐住她的脖子并持刀威胁。三周后两人再次争吵，乙开枪打死甲。乙因谋杀受审，主张**正当防卫**（self-defense）；检方申请提出甲三周前对警察所作的陈述，理由是乙杀死了甲，造成她不能出庭。"
-    },
-    {
-     "line": 555,
-     "en": "analyst",
-     "found": "出具报告的分析员",
-     "glossary": null,
-     "variants": [
-      "须传唤鉴定人",
-      "报告的分析员"
-     ],
-     "text": "为刑事追诉制作的鉴定报告是证言性陈述，出具报告的分析员（analyst）是对质条款所说的证人。三个判例确立了这方面的规则："
+     "text": "即使记录符合传闻例外，刑事案件中还有对质条款的限制。为追诉而制作的鉴定报告（forensic laboratory report）是证言性陈述，检方必须传唤鉴定人（analyst）出庭（*Melendez-Diaz v. Massachusetts*，见 [[G.4(b)]]）。鉴定人不能出庭、被告此前又有机会对其交叉"
     }
    ],
    "P1-1": [
     {
-     "line": 241,
-     "en": "beyond a reasonable doubt",
-     "found": "排除合理怀疑",
+     "line": 207,
+     "en": "sufficient to support a finding",
+     "found": "提出方只需提出足以支持认定",
      "glossary": null,
      "variants": [
-      "除合理怀疑地",
-      "排除合理怀疑"
+      "足以支持认定",
+      "支持认定即可"
      ],
-     "text": "证明标准有三种，见下图。民事案件一般适用**优势证据**（preponderance of the evidence）标准：主张的事实成立的可能性大于不成立。少数民事事项要求**清楚且令人信服的证据**（clear and convincing evidence），例如终止亲权（*Santosky v. Kramer*"
-    }
-   ],
-   "G-1": [
-    {
-     "line": 221,
-     "en": "memory",
-     "found": "记忆",
-     "glossary": null,
-     "variants": [
-      "记忆",
-      "不必依靠记忆",
-      "不记得"
-     ],
-     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行交叉询问。"
+     "text": "- 由陪审团最终认定的（`FRE 104(b)`）：证据是否相关取决于某一事实是否存在，称为**条件相关性**（conditional relevance）；证人有没有亲身知识（`FRE 602`）、文件是不是提出方所称的那份文件（`FRE 901(a)`，见 [[C.1]]）都属于这一类。提出方只需提出足以支持认定（"
     },
     {
-     "line": 221,
-     "en": "perception",
-     "found": "感知",
+     "line": 262,
+     "en": "sufficiency",
+     "found": "充分性",
      "glossary": null,
      "variants": [
-      "感知",
-      "也不存在观察"
+      "是充分性",
+      "证据是否充分",
+      "充分性"
      ],
-     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行交叉询问。"
+     "text": "**充分性**（sufficiency）针对的不是某一项证据，而是全部证据：它们够不够让一个合理的陪审团作出对负证明责任一方有利的认定。这是法律问题，由法官判断；证据不充分的，法官不把争点交给陪审团。当事人通常以动议提出这一问题："
     },
     {
-     "line": 545,
-     "en": "redaction",
-     "found": "法院把这一部分从文件中删去",
+     "line": 206,
+     "en": "more likely than not",
+     "found": "该事实成立的可能性大于不成立",
      "glossary": null,
      "variants": [
-      "从文件中删去",
-      "删改"
+      "能性超过一半",
+      "件更可能成立",
+      "性大于不成立"
      ],
-     "text": "结果有三种。每一层都有依据的，证据可以用来证明最内层陈述的内容。外层没有依据的，内层再可靠也进不了法庭，因为法庭无从确认内层那句话确实有人说过。外层有依据而内层没有的，外层的记录本身可以采纳，但内层那句话不得用来证明其内容；能够分割的，法院把这一部分从文件中删去（redaction），采纳其余部分。"
-    }
-   ],
-   "G-5": [
-    {
-     "line": 307,
-     "en": "memory",
-     "found": "不记得",
-     "glossary": null,
-     "variants": [
-      "记忆",
-      "不必依靠记忆",
-      "不记得"
-     ],
-     "text": "- 不记得（memory）：作证称不记得有关事项。"
-    }
-   ],
-   "D-1": [
-    {
-     "line": 644,
-     "en": "first aggressor",
-     "found": "先动手的一方",
-     "glossary": null,
-     "variants": [
-      "先动手的一方",
-      "被害人先动手"
-     ],
-     "text": "条件之一是案件为杀人案件，即被害人已经死亡的案件，谋杀和非预谋杀人都包括在内。条件之二是被告提出了证据，证明被害人是**先动手的一方**（first aggressor）。对第二个条件要注意两点："
+     "text": "- 由法官认定的（`FRE 104(a)`）：传闻例外的条件、特权是否存在、证人和专家的资格等。法官权衡证据后自己认定，标准是该事实成立的可能性大于不成立（more likely than not）。采纳证据所需的条件一般由提出方证明，条件成立才采纳；特权由主张特权的一方证明，特权成立的，排除证据。"
     }
    ],
    "D-2": [
     {
-     "line": 317,
+     "line": 321,
      "en": "intent",
      "found": "故意",
      "glossary": null,
      "variants": [
+      "看作证明故意",
       "故意",
       "意图"
      ],
      "text": "| 故意（intent） | 被告抱有所要求的心理状态 | 被告承认持有毒品而否认意在贩卖，他此前多次贩卖同种毒品 |"
-    }
-   ],
-   "G-3": [
+    },
     {
-     "line": 1093,
-     "en": "general cause",
-     "found": "一般原因",
+     "line": 324,
+     "en": "knowledge",
+     "found": "知情",
      "glossary": null,
      "variants": [
-      "一般原因",
-      "理相关的起因"
+      "知情",
+      "来证明他明知"
      ],
-     "text": "- 症状或伤情的**一般原因**（general cause），例如被车撞、从梯子上摔下、被铁棍击中、吃了某种食物。"
+     "text": "| 知情（knowledge） | 被告知道某一事实 | 被告辩称不知包里是毒品，而他此前贩卖过同种毒品 |"
     }
    ]
   }

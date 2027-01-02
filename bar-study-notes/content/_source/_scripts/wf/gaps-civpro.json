@@ -43,11 +43,11 @@
   {
    "file": "M-1",
    "code": "",
-   "topic": "术语与术语表不一致（检查工具发现）",
+   "topic": "全书术语译名统一（总编决定）",
    "kind": "contradiction",
-   "severity": "low",
+   "severity": "medium",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- conservator：全科有几种译法（…财产监管人 / …财产管理人），本文件第 397 行作“…财产管理人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 42 行“传票”、第 92 行“传票”、第 129 行“传票”、第 225 行“传票”、第 295 行“传票”、第 466 行“传票”、第 491 行“传票”、第 539 行“传票”、第 565 行“传票”、第 839 行“传票”、第 1178 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- civil docket：全书统一译作“民事案卷登记表”。本文件 第 1135 行“记入民事案卷、”。理由：docket 是书记官记载各案诉讼事项的登记表，不是案卷本身；civpro O-1 作“民事案卷登记表”，M-1、T-1 两处“记入民事案卷”改从之（L-3 的一处核对时已改）。"
   }
  ],
  "K-1": [
@@ -90,6 +90,24 @@
    "detail": "司法仲裁是加州审前阶段没有联邦对应制度的一项程序（`CCP § 1141.10` 以下）。官方范围的提纲没有单列，论述题很少考，但范围说明要求掌握联邦规则中没有对应制度的加州程序，K.1 加州框讲案件管理会议时又提到“是否适合替代性纠纷解决”。建议在该框末尾加三四句，不必另立一节：\n- 适用。法官人数达到 18 人的高等法院，法院认为每名原告的争议金额不会超过 50,000 美元的无限额民事案件，应当交付司法仲裁；其他法院可以用地方规则采用；当事人也可以约定交付（`CCP §§ 1141.11, 1141.12`）。请求衡平救济的案件原则上除外（`CCP § 1141.13`）。\n- 效力。裁决没有当然的拘束力：任何一方可以在仲裁员向法院提交裁决后 60 天内请求重新审理（trial de novo），由法官或陪审团就事实和法律重新审理；无人请求的，裁决登记为判决，不得上诉（`CCP §§ 1141.20, 1141.23`）。\n- 费用后果。请求重新审理的一方所得判决在赔偿数额或救济种类上不比仲裁裁决更有利的，须负担仲裁员的报酬、对方的诉讼费用和合理的专家证人费（`CCP § 1141.21`），作用与 § 998 相近。\n- 与合同仲裁的区别。当事人依仲裁协议进行的仲裁适用 `CCP § 1280` 以下，裁决有拘束力。\n英文：\n> Judicial arbitration under `CCP § 1141.10` et seq. is mandatory in larger superior courts for unlimited civil cases in which the amount in controversy will not exceed $50,000 for each plaintiff. The award is not binding: any party may request a trial de novo within 60 days after the award is filed, but a party who fails to obtain a more favorable judgment must pay the arbitrator's compensation and the other party's costs and expert witness fees (`CCP §§ 1141.20, 1141.21`).\n金额、人数和期限按我对现行条文的记忆写出，本环境查不到加州法典，写入前请核对。",
    "evidence": "grep “1141”“司法仲裁”“judicial arbitration” 在 content/civpro 全部 24 个文件中为 0；K-1.md 第 204 行起的加州框只有“是否适合替代性纠纷解决”一语。同时查过 § 877.6、§ 664.6、§ 1021.5 也是 0，这几项更偏实体法和救济，没有另行报告。",
    "lens": "essay"
+  },
+  {
+   "file": "K-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 930 行“放弃**（waiver）”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 749 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- national origin（civpro、criminal 正文）：全书统一译作“原国籍”。本文件 第 1092 行“民族血统”、第 1424 行“民族血统”。理由：同上。civpro K-1、I-2 和 criminal L-1 列举禁止歧视的事由时写“民族血统”“民族出身”，改“原国籍”。\n- civil commitment：全书统一译作“民事收治”。本文件 第 1431 行“民事收容”。理由：采纳审稿人的意见。civil commitment 是把精神病人或有性侵危险的人送入医疗机构，“收容”使人想到中国已经废止的收容制度，conlaw J-1 的“民事收治”更贴切；两种写法各约 10 处，统一为“民事收治”。“强制收治”是对措施的描述，可以保留。\n- clear and convincing evidence：全书统一译作“清楚且令人信服的证据”。本文件 第 1442 行“清楚而有说服力”。理由：conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。\n- contributory negligence：全书统一译作“与有过失”。本文件 第 1380 行“助成过失”。理由：torts 术语表和正文 130 处作“与有过失”，civpro K-1 一处“助成过失”改从之。"
+  },
+  {
+   "file": "K-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 930 行：“…放弃（Waiver）”，术语表作“弃权”。原文：没有按规定送达并提交请求的，视为**放弃**（waiver）陪审权（`Rule 38(d)`），有关争点由法官审理。放弃不以当事人有放弃的意思为条件，疏忽造成的逾期同样构成放弃。\n- 第 10 行：“…陪审员怎样选任（Jury Selection）”，术语表作“陪审员选任”。原文：本章讲案件从诉答阶段走到陪审团评议之前的两组规则。第一组是 `Rule 16` 规定的审前管理（pretrial management）：法院通过日程令（scheduling or\n- 第 37 行：“…驳回起诉（Dismissal）”，术语表作“驳回”。原文：2. 法院因当事人或律师违反审前义务而施加制裁的，把费用与其他制裁分开看。合理费用（reasonable expenses）原则上必须判给；驳回起诉（dismissal）、缺席判决\n- 第 97 行：“…文件的真实性（Genuineness of Documents）”，术语表作“文件真实性”。原文：有律师代理的当事人（represented party）**必须**授权至少一名出席会议的律师，就会议上可以合理预见（can reasonably be anticipated）的\n- 第 196 行：“…强制发现的动议（Motion to Compel）”，术语表作“强制发现动议”。原文：分析：被告的主张不能成立。强制发现的动议（motion to compel）不决定任何请求或抗辩的命运，属于非决定性事项，治安法官可以直接裁定。被告应当在受送达裁定副本后 14 天\n- extraordinary circumstances：全科有几种译法（…其他特殊情形 / …明有特殊情况 / …非常情况），本文件第 242 行作“…人证明有特殊情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- judicial arbitration：全科有几种译法（…司法仲裁 / …法仲裁的案件），本文件第 340 行作“…司法仲裁”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "C-1": [
@@ -142,6 +160,24 @@
    "detail": "C.1(a) 讲 Hanna v. Plumer 案时写「最高法院认定送达有效（见 [[E.1]]）」。E.1 本节只在讲 Erie 原则的两项目的时提到 Hanna；该案的送达事实和「联邦规则直接规定时适用联邦规则」的分析在 E.1(a)（「联邦规定直接适用的情形」、例题「留交同住的妻子」、主要判例表）。应改为「见 [[E.1(a)]]」。C.1 另一处「这是 Erie 原则的适用，见 [[E.1(a)]]」已经指向子节。",
    "evidence": "Grep「Hanna」：E-1 E.1×1（两项目的），E.1(a)×5；C-1 C.1(a) 在 06:48 UTC 仍为 [[E.1]]。",
    "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 1121 行“签了放弃书”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 10 行“传票”、第 25 行“传票”、第 48 行“传票”、第 53 行“传票”、第 58 行“传票”、第 61 行“传票”、第 74 行“传票”、第 85 行“传票”、第 87 行“传票”、第 91 行“传票”、第 93 行“传票”、第 96 行“传票” 等共 73 处。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- mortgage：全书统一译作“按揭”。本文件 第 471 行“抵押权人”、第 925 行“出售或抵押住宅”。理由：property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。\n- seller / vendor：全书统一译作“卖方”。本文件 第 888 行“出卖人”、第 889 行“出卖人”、第 892 行“出卖人”。理由：采纳审稿人的意见。全书讲美国法时用“卖方”“买方”（3000 余处），torts C-3 土地出卖人责任一节等处却写“出卖人”，统一为“卖方”；torts C-3 同一节的“买受人（buyer or vendee）”及其后的“买受人”相应改“买方”。例外：讲中国法的对照段落照《民法典》用“出卖人”“买受人”，保留（contracts D-2、E-1、F-1、H-3，property H-1、H-2、I-1、I-2、J-2、M-1，torts J-2）；property 里作 purchaser 译名的“买受人”（善意买受人等）不动。\n- nonparty：全书统一译作“案外人”。本文件 第 26 行“非当事人”、第 119 行“非当事人”、第 754 行“非当事人”、第 766 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。"
+  },
+  {
+   "file": "C-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- substituted service：全科有几种译法（…替代送达 / …代送达的完成），本文件第 399 行作“…替代送达”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- certified mail：全科有几种译法（…认证邮件 / …如允许挂号信），本文件第 467 行作“…认证邮件”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "J-2": [
@@ -233,6 +269,15 @@
    "severity": "medium",
    "detail": "与 J-1.md 同一问题：加州框“经要求才进行的初始披露”末段的日落条款说明，请与 J-1.md 的写法保持一致（两种规则各是什么、日落日期、答题时点明依据的版本；不要断言是否已延长）。",
    "lens": "manual"
+  },
+  {
+   "file": "J-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 946 行“轻率”、第 960 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 1154 行“传票”、第 1618 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 891 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。\n- nonparty：全书统一译作“案外人”。本文件 第 10 行“非当事人”、第 15 行“非当事人”、第 59 行“非当事人”、第 68 行“非当事人”、第 150 行“非当事人”、第 160 行“非当事人”、第 162 行“非当事人”、第 169 行“非当事人”、第 175 行“非当事人”、第 221 行“非当事人”、第 229 行“非当事人”、第 266 行“非当事人” 等共 29 处。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- clear and convincing evidence：全书统一译作“清楚且令人信服的证据”。本文件 第 1201 行“清楚而有说服力”。理由：conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。"
   }
  ],
  "J-1": [
@@ -288,11 +333,20 @@
   {
    "file": "J-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 471 行“传票”、第 493 行“传票”、第 543 行“传票”、第 546 行“传票”、第 558 行“传票”、第 615 行“传票”、第 616 行“传票”、第 693 行“传票”、第 723 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 84 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 1200 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- nonparty：全书统一译作“案外人”。本文件 第 10 行“非当事人”、第 69 行“非当事人”、第 77 行“非当事人”、第 82 行“非当事人”、第 112 行“非当事人”、第 486 行“非当事人”、第 745 行“非当事人”、第 750 行“非当事人”、第 768 行“非当事人”、第 784 行“非当事人”、第 802 行“非当事人”、第 806 行“非当事人” 等共 39 处。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 1298 行“保管人”、第 1427 行“保管人”、第 1429 行“保管人”、第 1433 行“保管人”、第 1437 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "J-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 762 行：“…主持人员（Officer）”，术语表作“高级职员”。原文：接受录取的人称为**被录取人**（deponent），可以是当事人，也可以是非当事人，下文统称证人。录取在**主持人员**（officer）面前进行。主持人员是依法有权主持宣誓的人"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…非当事人（Nonparty）”，术语表作“案外人”。原文：**发现程序**（discovery）是起诉之后、开庭之前，当事人互相索取信息并向**非当事人**（nonparty）调取证据的阶段。它由当事人自己推动：请求和答复在当事人之间直接\n- 第 784 行：“…主持人员（Officer）”，术语表作“高级职员”。原文：接受录取的人称为**被录取人**（deponent），可以是当事人，也可以是非当事人，下文统称证人。录取在**主持人员**（officer）面前进行。主持人员是依法有权主持宣誓的人"
   }
  ],
  "L-1": [
@@ -339,11 +393,20 @@
   {
    "file": "L-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 963 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 56 行“传票”、第 331 行“传票”、第 354 行“传票”、第 392 行“传票”、第 399 行“传票”、第 405 行“传票”、第 429 行“传票”、第 486 行“传票”、第 554 行“传票”、第 559 行“传票”、第 566 行“传票”、第 595 行“传票” 等共 16 处。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- clear and convincing evidence：全书统一译作“清楚且令人信服的证据”。本文件 第 1086 行“清楚而有说服力”。理由：conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。"
+  },
+  {
+   "file": "L-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- lack of personal jurisdiction：全科有几种译法（…对人管辖欠缺 / …欠缺对人管辖），本文件第 427 行作“…欠缺对人管辖”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- malicious prosecution：全科有几种译法（…据的恶意诉讼 / …提起恶意诉讼 / …恶意控告），本文件第 1031 行作“…恶意控告”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- material：全科有几种译法（…响时才算重要 / …重大），本文件第 1083 行作“…重大”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "L-3": [
@@ -430,11 +493,20 @@
   {
    "file": "L-3",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 927 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 296 行“传票”、第 439 行“传票”、第 445 行“传票”、第 790 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- nonparty：全书统一译作“案外人”。本文件 第 1073 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- clear and convincing evidence：全书统一译作“清楚且令人信服的证据”。本文件 第 376 行“清楚而有说服力”、第 677 行“清楚而有说服力”。理由：conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。"
+  },
+  {
+   "file": "L-3",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- civil docket：全科有几种译法（…院的民事案卷 / …事案卷登记表），本文件第 40 行作“…入法院的民事案卷”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- entry of judgment：全科有几种译法（…判决登记 / …从判决登记 / …决登记的认定 / …都从判决登记），本文件第 40 行作“…判决登记”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- extraordinary circumstances：全科有几种译法（…其他特殊情形 / …明有特殊情况 / …非常情况），本文件第 140 行作“…非常情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- prevailing party：全科有几种译法（…上胜诉的一方 / …胜诉方），本文件第 919 行作“…胜诉方”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "D-1": [
@@ -477,6 +549,24 @@
    "detail": "D.1 加州部分的图（「人身伤害、不当致死：另可在伤害发生县」）和表（「人身伤害、不当致死和动产损害：伤害发生的县」）两处，应改为「不法致死」，与 G.1、G.4、M.2、M.4 和侵权法术语表（Wrongful Death Action 不法致死之诉）一致。",
    "evidence": "06:50 UTC Grep：D-1 D.1「不当致死」×2；「不法致死」G-1×4、M-1×4；glossary/torts.tsv 第 332 行。",
    "lens": "consistency"
+  },
+  {
+   "file": "D-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 269 行“传票”、第 279 行“传票”、第 1035 行“传票”、第 1159 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- nonparty：全书统一译作“案外人”。本文件 第 593 行“非当事人”、第 612 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- personal representative：全书统一译作“遗产代理人”。本文件 第 976 行“遗产代表人”。理由：property、torts 术语表和多数正文作“遗产代理人”（executor 与 administrator 的统称）；civpro D-1、conlaw B-1 的“遗产代表人”改从之。专指 administrator 的“遗产管理人”不动。"
+  },
+  {
+   "file": "D-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…的不方便法院原则（Forum Non Conveniens）”，术语表作“不方便法院”。原文：**地区管辖**（venue）解决的问题是：在有事物管辖（subject-matter jurisdiction）、又能约束被告的联邦法院当中，案件应当由哪一个**司法区**（ju\n- 第 550 行：“…依不方便法院原则（Forum Non Conveniens）”，术语表作“不方便法院”。原文：原地区适当的，法院可以为当事人和证人的便利并为司法利益，把案件移转到本来可以起诉的其他司法区，或者全体当事人同意的司法区。原地区不当的，法院驳回起诉，或者为司法利益把案件移转到本来\n- 第 801 行：“…则申请驳回或中止（Forum Non Conveniens）”，术语表作“不方便法院”。原文：\"items\": [\"依不方便法院原则申请驳回或中止（forum non conveniens）\", \"原告到约定的法院另行起诉\"],\n- 第 420 行：“…几项请求合并起诉（Joinder of Claims）”，术语表作“请求合并”。原文：地区是否适当，要对每一项请求、每一名被告分别判断。原告把几项请求合并起诉（joinder of claims）的，不能只凭其中一项的事件地把其余请求带进来；部分法院对与主请求出自同\n- 第 1054 行：“…是不予移转的理由（Undue Delay）”，术语表作“不当拖延”。原文：\"items\": [\"不因漏提而放弃（not waived）\", \"答辩之后、发现程序（discovery）当中仍可申请\", \"拖延过久是不予移转的理由（undue delay）\"\n- 第 1066 行：“…只主张送达有瑕疵（Insufficient Service of Process）”，术语表作“送达瑕疵”。原文：外国原告在美国的联邦法院起诉一家美国公司，请求赔偿在国外发生的事故造成的损害。公司先提出答辩前动议（pre-answer motion），只主张送达有瑕疵（insufficient\n- waived：全科有几种译法（…立即丧失 / …缺陷视为放弃 / …视为放弃 / …否则视为放弃 / …已经放弃），本文件第 10 行作“…视为放弃”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- within a reasonable time：全科有几种译法（…在合理期间内 / …合理的时间内 / …理时间内提出），本文件第 1035 行作“…当在合理的时间内”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- moved to dismiss for improper venue：全科有几种译法（…区不当的异议 / …为由请求驳回），本文件第 162 行作“…出地区不当的异议”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- moved to dismiss for forum non conveniens：全科有几种译法（…原则驳回起诉 / …请求驳回），本文件第 956 行作“…法院原则驳回起诉”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "B-1": [
@@ -532,11 +622,20 @@
   {
    "file": "B-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 111 行“传票”、第 123 行“传票”、第 133 行“传票”、第 197 行“传票”、第 201 行“传票”、第 217 行“传票”、第 239 行“传票”、第 244 行“传票”、第 247 行“传票”、第 253 行“传票”、第 255 行“传票”、第 268 行“传票” 等共 36 处。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- mortgage：全书统一译作“按揭”。本文件 第 1273 行“抵押权的实现”。理由：property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。"
+  },
+  {
+   "file": "B-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1241 行：“…对人诉讼（In Personam）”，术语表作“对人”。原文：| **对人诉讼**（in personam） | 被告个人的责任，如侵权、违约的赔偿，或者禁令 | 约束被告本人；可就其全部财产执行，包括到外州执行 | 须有传统依据，或者最低联\n- 第 1242 行：“…对物诉讼（In Rem）”，术语表作“对物”。原文：| **对物诉讼**（in rem） | 确定州内某项财产的归属，对一切人有效（against the world），如海事扣船、民事没收、遗嘱认证、政府征收 | 只及于该财产 |\n- sliding scale：全科有几种译法（…网站交互分级 / …滑动标尺），本文件第 941 行作“…网站交互分级”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1271 行：“…对人诉讼（In Personam）”，术语表作“对人”。原文：| **对人诉讼**（in personam） | 被告个人的责任，如侵权、违约的赔偿，或者禁令 | 约束被告本人；可就其全部财产执行，包括到外州执行 | 须有传统依据，或者最低联\n- 第 1272 行：“…对物诉讼（In Rem）”，术语表作“对物”。原文：| **对物诉讼**（in rem） | 确定州内某项财产的归属，对一切人有效（against the world），如海事扣船、民事没收、遗嘱认证、政府征收 | 只及于该财产 |"
   }
  ],
  "I-2": [
@@ -583,11 +682,20 @@
   {
    "file": "I-2",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 181 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 573 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- national origin（civpro、criminal 正文）：全书统一译作“原国籍”。本文件 第 417 行“民族出身”。理由：同上。civpro K-1、I-2 和 criminal L-1 列举禁止歧视的事由时写“民族血统”“民族出身”，改“原国籍”。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 10 行“保管人”、第 22 行“保管人”、第 31 行“保管人”、第 35 行“保管人”、第 37 行“保管人”、第 43 行“保管人”、第 44 行“保管人”、第 49 行“保管人”、第 50 行“保管人”、第 52 行“保管人”、第 54 行“保管人”、第 70 行“保管人” 等共 50 处。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "I-2",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- impracticable：全科有几种译法（…事人不切实际 / …它实际上无法），本文件第 386 行作“…为当事人不切实际”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- death knell doctrine：全科有几种译法（…原则 / …可以立即上诉），本文件第 645 行作“…原则”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "N-1": [
@@ -610,6 +718,15 @@
    "detail": "首要权利理论是加州既判力题必写的区别，5 个加州框都没有英文。建议补：\n(1) N.1「首要权利理论」\n> California defines a cause of action by the primary right invaded rather than by the transaction: a cause of action consists of the plaintiff's primary right, the defendant's corresponding duty, and a breach of that duty. A single injury gives rise to one cause of action however many legal theories or remedies are asserted, but one accident that causes both personal injury and property damage invades two primary rights and supports two causes of action.\n(2) N.1「判决的终局性与另案待决」\n> In California, a judgment is not final for purposes of preclusion while an appeal is pending or the time to appeal has not expired (`CCP § 1049`). A second action on the same cause of action between the same parties may instead be met by a demurrer or answer pleading that another action is pending (`CCP § 430.10(c)`).\n(3) N.1「实体裁判的范围」\n> In California, a dismissal for delay in prosecution and a voluntary dismissal before trial are without prejudice, there is no two-dismissal rule, and a judgment based on the statute of limitations is not on the merits. A judgment entered after a general demurrer is sustained bars only a later action on the same facts.\n(4) N.2「加州的争点排除」\n> In California, issue preclusion requires that the issue be identical, actually litigated, and necessarily decided in a prior proceeding that ended in a final judgment on the merits, and that it be asserted against a party to that proceeding or one in privity with a party (*Lucido v. Superior Court*). Mutuality is not required (*Bernhard v. Bank of America*); unlike the federal rule, a judgment is not final while an appeal is pending, and a default judgment is preclusive as to allegations essential to the judgment.\n(5) N.2「联邦规则与加州规则的对照」\n> California differs from the federal law of preclusion in three main respects: it defines the claim by primary rights rather than by transaction, it treats a judgment as final only when the appeal is concluded or the time to appeal has expired, and it gives issue-preclusive effect to default judgments.\n\n另外，N.2 的 `####` 相互性及其废除、防御性和进攻性的非相互援用（第 796–908 行）只有中文，N.2 规则框的英文也没有写，而案外人援用前诉认定是论述题最常见的问法。建议在「进攻性的非相互援用」一段后加：\n> Mutuality is no longer required. A nonparty to the first action may invoke issue preclusion defensively against a party who lost on the issue; offensive use is within the trial court's discretion and should be denied if the plaintiff could easily have joined the earlier action or if preclusion would be unfair to the defendant (*Parklane Hosiery Co. v. Shore*).",
    "evidence": "N-1.md 的 5 个加州框（第 521、553、557、1018、1029 行）均无 `> ` 行；全文件只有第 73、582 行两条英文（N.1、N.2 的规则框），没有非相互援用的英文。中文内容（Crowley、Mycogen、Boeken、§ 1049、Lucido、Bernhard 等）已核对无误。",
    "lens": "essay"
+  },
+  {
+   "file": "N-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 1159 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。"
   }
  ],
  "G-1": [
@@ -676,11 +793,20 @@
   {
    "file": "G-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 64 行“传票”、第 264 行“传票”、第 780 行“传票”、第 796 行“传票”、第 849 行“传票”、第 863 行“传票”、第 986 行“传票”、第 995 行“传票”、第 999 行“传票”、第 1018 行“传票”、第 1031 行“传票”、第 1045 行“传票” 等共 24 处。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。"
+  },
+  {
+   "file": "G-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 300 行：“…原则（Erie Doctrine）”，术语表作“联邦法院适用的法律”。原文：一条有效的联邦规则已经回答了争议的问题，州法上相反的规定即被取代。这是 **Erie 原则**（Erie doctrine）之下两步分析的第一步，不必再问州法是实体法还是程序法（*\n- lack of personal jurisdiction：全科有几种译法（…对人管辖欠缺 / …欠缺对人管辖），本文件第 1394 行作“…对人管辖欠缺”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- on information and belief：全科有几种译法（…得信息和确信 / …基于所知所信），本文件第 476 行作“…据所得信息和确信”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "J-3": [
@@ -707,11 +833,11 @@
   {
    "file": "J-3",
    "code": "",
-   "topic": "术语与术语表不一致（检查工具发现）",
+   "topic": "全书术语译名统一（总编决定）",
    "kind": "contradiction",
-   "severity": "low",
+   "severity": "medium",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- impracticable：全科有几种译法（…事人不切实际 / …它实际上无法），本文件第 987 行作“…它实际上无法”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 833 行“主题放弃”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- nonparty：全书统一译作“案外人”。本文件 第 527 行“非当事人”、第 552 行“非当事人”、第 743 行“非当事人”、第 803 行“非当事人”、第 842 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。"
   }
  ],
  "A-1": [
@@ -744,6 +870,24 @@
    "detail": "(1) A.3 加州部分「加州的人身伤害和不当致死起诉状不得写明请求赔偿的数额（CCP § 425.10(b)）」：同一条规则在 G.1、G.4、M.2、M.4 都写「不法致死」，侵权法术语表 Wrongful Death Action 译「不法致死之诉」，应改为「不法致死」。(2) A.1 加州表「法院经通知和听审，可以依申请或依职权重新分类」：应改为「经通知和听证」，与全科其余章节一致。",
    "evidence": "Grep：「不当致死」A-1 A.3×1、A-2 A.8×1、D-1 D.1×2；「不法致死」G-1×4、M-1×4；glossary/torts.tsv 第 332 行；A-1「听审」A.1×1。",
    "lens": "consistency"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 256 行“放弃（waiver）”、第 490 行“放弃（waiver）”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 1035 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 1308 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 213 行：“…第三人提出的请求（Third-Party Claim）”，术语表作“第三方请求”。原文：事物管辖按请求逐项判断（claim-by-claim），不按案件整体判断。原告的每一项请求、被告的反诉（counterclaim）、共同当事人之间的交叉请求（crossclaim）\n- 第 256 行：“…不构成放弃（Waiver）”，术语表作“弃权”。原文：分析：上诉法院应当撤销判决并指示驳回。分散管辖要求争议金额超过 75,000 美元，恰好 75,000 美元不够，利息和诉讼费用又不计入（见 [[A.3]]）。乙在一审中没有提出异\n- 第 490 行：“…当事人可能因放弃（Waiver）”，术语表作“弃权”。原文：| 逾越管辖权限的行为（act in excess of jurisdiction） | 法院有根本管辖权，但超出成文法允许的范围行事 | 可撤销（voidable），撤销之前有效\n- 第 579 行：“…中止诉讼（Stay）”，术语表作“中止”。原文：- 联邦法院对已经受理的请求依 `9 U.S.C. § 3` 中止诉讼（stay）、等待仲裁的，对其后确认或撤销该裁决的申请仍有管辖（*Jules v. Andre Balazs \n- 第 795 行：“…驳回（Failure to State a Claim）”，术语表作“未陈述可获救济的请求”。原文：起诉状主张了联邦法上的请求，联邦法院就有管辖权，即使这项请求最后不成立。请求是否成立属于实体问题（the merits），不成立的依 `Rule 12(b)(6)` 驳回（fail\n- 第 1187 行：“…例如时效已过（Statute of Limitations）”，术语表作“诉讼时效”。原文：法律上确定检验只看请求本身依法能否超过门槛，不看被告有没有抗辩。起诉状显示被告可能有一项有效的抗辩，例如时效已过（statute of limitations）、债务已经清偿（pa\n- 第 1187 行：“…债务已经清偿（Payment）”，术语表作“付款”。原文：法律上确定检验只看请求本身依法能否超过门槛，不看被告有没有抗辩。起诉状显示被告可能有一项有效的抗辩，例如时效已过（statute of limitations）、债务已经清偿（pa\n- waived：全科有几种译法（…立即丧失 / …缺陷视为放弃 / …视为放弃 / …否则视为放弃 / …已经放弃），本文件第 294 行作“…立即丧失”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- tolled：全科有几种译法（…内停止计算 / …内中止 / …应当中止计算），本文件第 345 行作“…内停止计算”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- within a reasonable time：全科有几种译法（…在合理期间内 / …合理的时间内 / …理时间内提出），本文件第 357 行作“…必须在合理期间内”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- preempted by federal law：全科有几种译法（…航空立法排除 / …因此不能成立），本文件第 701 行作“…联邦航空立法排除”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- properly joined：全科有几种译法（…名适当加入的 / …一名适当合并），本文件第 1159 行作“…掉一名适当加入的”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-1": [
@@ -780,11 +924,20 @@
   {
    "file": "F-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 1150 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- nonparty：全书统一译作“案外人”。本文件 第 1006 行“非当事人”、第 1012 行“非当事人”、第 1035 行“非当事人”、第 1044 行“非当事人”、第 1114 行“非当事人”、第 1121 行“非当事人”、第 1217 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- inadequate legal remedy / inadequacy of legal remedies：全书统一译作“普通法救济不足”。本文件 第 38 行“普通法救济不充分”、第 801 行“普通法救济不充分”、第 829 行“普通法救济不充分”、第 846 行“普通法救济不充分”。理由：contracts 术语表和 contracts、torts 正文 11 处作“普通法救济不足”，civpro F-1 4 处“普通法救济不充分”改从之，civpro 术语表相应改。"
+  },
+  {
+   "file": "F-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- sliding scale：全科有几种译法（…网站交互分级 / …滑动标尺），本文件第 234 行作“…滑动标尺”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 228 行：“…表现出合理的勤勉（Reasonable Diligence）”，术语表作“合理勤勉”。原文：申请人无故拖延（unexplained delay）会削弱不可弥补损害的主张：迟迟不申请，说明损害并不紧迫。这是下级法院的通行做法。最高法院在 *Benisek v. Lamone\n- 第 537 行：“…签发的临时限制令（Ex Parte TRO）”，术语表作“不经通知的临时限制令”。原文：案件从州法院移送（removal）到联邦法院之后，州法院此前签发的禁令和命令继续有效，直到联邦地区法院解除或修改（dissolved or modified，`28 U.S.C. \n- 第 829 行：“…普通法救济不充分（Inadequacy of Legal Remedies）”，术语表作“普通法救济不足”。原文：第二项是**普通法救济不充分**（inadequacy of legal remedies），即金钱赔偿（money damages）等普通法上的救济（remedies at la\n- 第 928 行：“…签发它的法院（Issuing Court）”，术语表作“签发法院”。原文：“永久”只是相对于诉讼期间的临时措施而言。禁令面向将来持续生效，签发它的法院（issuing court）保留监督和调整的权力。法律或者事实情况发生重大变化，使继续执行不再公平（n\n- 第 1006 行：“…府对包括非当事人（Nonparty）”，术语表作“案外人”。原文：**全国普遍禁令**（universal injunction）禁止政府对包括非当事人（nonparties）在内的一切人执行某项法律或政策。*Trump v. CASA, Inc\n- 第 1013 行：“…申请认证集团（Class Certification）”，术语表作“集团认证”。原文：- 原告依 `Rule 23(b)(2)` 申请认证集团（class certification），为整个集团取得禁令，范围可以及于全州乃至全国（见 [[I.7(a)]]）。\n- certification：全科有几种译法（…认证 / …区法院的认证 / …件的签署证明），本文件第 349 行作“…得地区法院的认证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- movant：全科有几种译法（…申请人 / …向动议方），本文件第 79 行作“…申请人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-2": [
@@ -807,6 +960,24 @@
    "detail": "G.7「没有回应性诉状的，须在听审或庭审中提出证据之前（Rule 41(c)）」：对应 Rule 41(c) 的 at a hearing or trial，G.1 写「在听证或庭审中提出的除外」，全科其余章节写「听证」。应改为「须在听证或庭审中提出证据之前」。",
    "evidence": "Grep：G-2「听审」G.7×1；G-1「听证」4 行。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 430 行“传票”、第 541 行“传票”、第 842 行“传票”、第 955 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- mortgage：全书统一译作“按揭”。本文件 第 851 行“第一顺位抵押权”、第 851 行“第二顺位抵押权”、第 851 行“同一处房产上的抵押权”。理由：property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。\n- nonparty：全书统一译作“案外人”。本文件 第 627 行“非当事人”、第 634 行“非当事人”、第 650 行“非当事人”、第 818 行“非当事人”、第 834 行“非当事人”、第 842 行“非当事人”、第 873 行“非当事人”、第 954 行“非当事人”、第 956 行“非当事人”、第 970 行“非当事人”、第 975 行“非当事人”、第 981 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- malicious prosecution：全书统一译作“恶意控告”。本文件 第 288 行“恶意诉讼（malicious prosecution）”。理由：torts 作“恶意控告”（54 处），civpro L-1 也已采用；civpro H-1、G-2 两处“恶意诉讼”指这一侵权，改“恶意控告”。civpro E-1“恶意诉讼行为”（bad-faith litigation conduct）和 A-3“恶意追诉”（Younger 的例外）是别的概念，不改。"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- waived：全科有几种译法（…立即丧失 / …缺陷视为放弃 / …视为放弃 / …否则视为放弃 / …已经放弃），本文件第 160 行作“…已经放弃”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- tolled：全科有几种译法（…内停止计算 / …内中止 / …应当中止计算），本文件第 160 行作“…时效应当中止计算”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- malicious prosecution：全科有几种译法（…据的恶意诉讼 / …提起恶意诉讼 / …恶意控告），本文件第 288 行作“…为依据的恶意诉讼”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- material：全科有几种译法（…响时才算重要 / …重大），本文件第 218 行作“…利影响时才算重要”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- separate document：全科有几种译法（…份独立的文书 / …份单独的文件），本文件第 634 行作“…是一份独立的文书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "H-1": [
@@ -819,6 +990,24 @@
    "detail": "本文件正在补英文，H.2「加州的两套制裁规则」已有英文行，其余 4 个框还没有。建议补：\n(1) H.1「加州的签署与证明义务」\n> California's counterpart to Rule 11 is `CCP § 128.7`: by presenting a paper to the court, an attorney or unrepresented party certifies, after reasonable inquiry, that it is not presented primarily for an improper purpose and that its legal and factual contentions are warranted. `CCP § 128.5` separately authorizes an award of expenses for bad-faith actions or tactics that are frivolous or solely intended to cause unnecessary delay.\n(2) H.2「加州的轻率上诉、滥诉人和制裁报告」\n> A California appellate court may impose sanctions for an appeal that is frivolous or taken solely for delay (`CCP § 907`). A self-represented litigant found to be a vexatious litigant may be ordered to furnish security and may be barred from filing new litigation without leave of the presiding judge (`CCP §§ 391–391.8`).\n(3) H.3「加州的安全港与法院主动制裁」\n> Like Rule 11, `CCP § 128.7` requires a separate sanctions motion to be served 21 days before it is filed. Unlike Rule 11, the 21-day safe harbor also applies when the court issues an order to show cause on its own motion (`CCP § 128.7(c)(2)`).\n(4) H.3「金钱制裁令的上诉」\n> In a California unlimited civil case, an order directing a party or attorney to pay monetary sanctions exceeding $5,000 is immediately appealable (`CCP § 904.1(a)(11)–(12)`). A smaller sanction is reviewed on appeal from the final judgment or, in the appellate court's discretion, by extraordinary writ.",
    "evidence": "H-1.md 5 个加州框中第 340、578、830、844 行的 4 个无 `> ` 行，第 557 行的框已有（06:29 UTC 时的状态）。中文内容（§ 128.7(b)(1) 的 primarily、§ 128.7(c)(2)、§ 128.5、Bauguess、5,000 美元）已核对无误。",
    "lens": "essay"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 58 行“轻率”、第 82 行“轻率”、第 274 行“轻率”、第 276 行“轻率”、第 280 行“轻率”、第 281 行“轻率”、第 288 行“轻率”、第 373 行“轻率”、第 506 行“轻率”、第 646 行“轻率”、第 662 行“轻率”、第 672 行“轻率” 等共 14 处。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- malicious prosecution：全书统一译作“恶意控告”。本文件 第 618 行“恶意诉讼（malicious prosecution）”。理由：torts 作“恶意控告”（54 处），civpro L-1 也已采用；civpro H-1、G-2 两处“恶意诉讼”指这一侵权，改“恶意控告”。civpro E-1“恶意诉讼行为”（bad-faith litigation conduct）和 A-3“恶意追诉”（Younger 的例外）是别的概念，不改。"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 574 行：“…从未签过免责协议（Release）”，术语表作“免除”。原文：原告聘有律师。他向律师谎称（falsely told）自己从未签过免责协议（release），并销毁了手里的那一份。律师多方查证没有发现疑点，在起诉状中主张双方之间不存在任何免责协\n- 第 269 行：“…两次申请推迟开庭（Continuance）”，术语表作“延期审理”。原文：被告的律师两次申请推迟开庭（continuance），都被驳回。开庭前两天，他提交书面动议，请求取消原告律师的代理资格（motion to disqualify counsel），\n- 第 887 行：“…了合意撤诉的文件（Stipulation of Dismissal）”，术语表作“合意撤诉”。原文：原告的起诉状含有明显捏造的事实。双方在答辩期内达成和解，并提交了合意撤诉的文件（stipulation of dismissal）。两周后，法官翻阅案卷时发现了问题，主动签发说明理\n- 第 915 行：“…定没有事物管辖权（Subject-Matter Jurisdiction）”，术语表作“事物管辖”。原文：制裁处理的是当事人和律师有没有遵守程序规则，属于附带于本案的问题（collateral issue），不是对实体的裁判（judgment on the merits）；因此，原告自\n- certification：全科有几种译法（…认证 / …区法院的认证 / …件的签署证明），本文件第 143 行作“…类文件的签署证明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- malicious prosecution：全科有几种译法（…据的恶意诉讼 / …提起恶意诉讼 / …恶意控告），本文件第 618 行作“…另行提起恶意诉讼”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- movant：全科有几种译法（…申请人 / …向动议方），本文件第 492 行作“…向动议方”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- on information and belief：全科有几种译法（…得信息和确信 / …基于所知所信），本文件第 299 行作“…张是基于所知所信”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- vexatious litigant：全科有几种译法（…滥诉人 / …滥诉人的认定），本文件第 688 行作“…滥诉人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- prevailing party：全科有几种译法（…上胜诉的一方 / …胜诉方），本文件第 833 行作“…动议上胜诉的一方”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "I-1": [
@@ -855,11 +1044,11 @@
   {
    "file": "I-1",
    "code": "",
-   "topic": "术语与术语表不一致（检查工具发现）",
+   "topic": "全书术语译名统一（总编决定）",
    "kind": "contradiction",
-   "severity": "low",
+   "severity": "medium",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- conservator：全科有几种译法（…财产监管人 / …财产管理人），本文件第 78 行作“…财产监管人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 253 行“传票”、第 590 行“传票”、第 785 行“传票”、第 1160 行“传票”、第 1239 行“传票”、第 1278 行“传票”、第 1343 行“传票”、第 1350 行“传票”、第 1352 行“传票”、第 1393 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- mortgage：全书统一译作“按揭”。本文件 第 872 行“抵押贷款”、第 874 行“抵押文件”、第 872 行“抵押的房屋”。理由：property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。"
   }
  ],
  "L-2": [
@@ -882,6 +1071,24 @@
    "detail": "L.5(a) 加州表写「动议通知至少在听审前 81 天送达，2025 年以前是 75 天；听审至少在审理日前 30 天举行」，L.5 例题写「并安排了听审」。L.3 讲同一条 CCP § 437c 时写「动议和支持材料至少在听证日前 81 天送达…听证原则上最迟在开庭日前 30 天举行」。应改为「听证」；同一句的「审理日」也宜与 L.3 统一为「开庭日」。L.5「重新听审」对应 rehearing，可以保留。",
    "evidence": "06:52 UTC Grep：L-2「听审」L.5×2、L.5(a)×2；L-1 L.3「听证前 ==81 天==」「听证原则上最迟在开庭日前 ==30 天==举行」。L-2 此刻正被其他编辑修改，L.5 部分尚未动。",
    "lens": "consistency"
+  },
+  {
+   "file": "L-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- shocks the conscience：全书统一译作“震惊良知”。本文件 第 1119 行“令良心震惊”、第 1125 行“令良心震惊”。理由：四种写法并存：conlaw J-1 和 criminal G-2“震惊良知”（8 处），civpro、contracts“令良心震惊”（7 处），criminal L-1“震撼良知”，property J-2“良知震惊”。取用得最多、审稿人二也主张的“震惊良知”；句子相应调整（如“高到震惊良知的程度”）。civpro、contracts 术语表相应改。\n- clear and convincing evidence：全书统一译作“清楚且令人信服的证据”。本文件 第 143 行“清楚而有说服力”。理由：conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。"
+  },
+  {
+   "file": "L-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1119 行：“…令良心震惊（Shocks the Conscience）”，术语表作“震惊良知”。原文：- 依联邦法提出的请求，适用联邦的标准：赔偿额高到或低到**令良心震惊**（shocks the conscience），或者明显出于激情或偏见。\n- entry of judgment：全科有几种译法（…判决登记 / …从判决登记 / …决登记的认定 / …都从判决登记），本文件第 59 行作“…判决登记”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "O-1": [
@@ -928,11 +1135,20 @@
   {
    "file": "O-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 1332 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 338 行“传票”、第 344 行“传票”、第 1467 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- nonparty：全书统一译作“案外人”。本文件 第 1316 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 1275 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "O-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 57 行：“…巡回区的上诉法院（Court of Appeal）”，术语表作“加州上诉法院”。原文：联邦地区法院的裁判由所在巡回区的上诉法院（court of appeals）审查，专利等少数案件由联邦巡回上诉法院（Federal Circuit）审查。上诉法院的裁判还可以由最高\n- civil docket：全科有几种译法（…院的民事案卷 / …事案卷登记表），本文件第 352 行作“…入民事案卷登记表”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 57 行：“…巡回区的上诉法院（Court of Appeal）”，术语表作“加州上诉法院”。原文：联邦地区法院的裁判由所在巡回区的上诉法院（court of appeals）审查，专利等少数案件由联邦巡回上诉法院（Federal Circuit）审查。上诉法院的裁判还可以由最高\n- death knell doctrine：全科有几种译法（…原则 / …可以立即上诉），本文件第 1653 行作“…原则”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- separate document：全科有几种译法（…份独立的文书 / …份单独的文件），本文件第 409 行作“…成一份单独的文件”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- extension：全科有几种译法（…延长 / …延长上诉期），本文件第 504 行作“…延长”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- reopening：全科有几种译法（…重开 / …重开上诉期），本文件第 518 行作“…重开”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "A-3": [
@@ -965,6 +1181,24 @@
    "detail": "(1) A.9「放弃（waiver）、失权（forfeiture）、禁反言（estoppel）」：O.2 的定义是「**丧失**（forfeiture）与**放弃**（waiver）」，A.9 应改为「丧失（forfeiture）」。(2) A.9 表格和正文共 3 处「礼节性副本（courtesy copy）」：A.8 讲同一规则（Murphy Brothers 案）时写「只是非正式地收到一份起诉状副本（courtesy copy）」。两处须一致，建议 A.9 改为「非正式送来的起诉状副本（courtesy copy）」；如果保留「礼节性副本」，则 A.8 要同步改。(3) A.10 例题「警察局长可以不经通知和听审」：改为「不经通知和听证」。",
    "evidence": "Grep：「（forfeiture」A-3 A.9 为「失权」，O-2 O.2 为「**丧失**」；「courtesy copy」A-2 A.8 为「起诉状副本」，A-3 A.9 为「礼节性副本」；A-3「听审」A.10×2，其中「州法官听审后驳回申请」是动词，可以不改。",
    "lens": "consistency"
+  },
+  {
+   "file": "A-3",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 484 行“放弃（waiver）”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- forfeiture：全书统一译作“失权”；civpro、criminal、evidence 的程序性 forfeiture 和 forfeiture by wrongdoing；contracts 的条件与失权（不成比例的失权）；property 的地产权、地役权、租约失权和 forfeiture restraint用“失权”；contracts、property 里定金、押金、已付价款、担保物被没收的情形，以及 conlaw、criminal 的民事没收、刑事没收用“没收”。本文件 第 484 行“丧失（forfeiture）”。理由：forfeiture 按所失去的东西分两个译名。因自己的不作为或不当行为而失去一项权利或权益的，用“失权”：程序上没有及时主张而失权（与 waiver“弃权”相对）、forfeiture by wrongdoing（evidence 术语表已作“因不法行为而失权”）、合同条件造成的失权（contracts C-2、E-2 已用）、地产权、地役权、租约因违反条件而失权，forfeiture restraint 作“失权型限制”。钱或物被收走的，用“没收”：定金、押金、分期付款买卖的已付价款、担保物、民事没收。“丧失”是通常的动词（丧失权利、丧失对质权），不再作 forfeiture 的译名。property 术语表 Forfeiture 改“没收；失权”，Forfeiture Restraint 改“失权型限制”。"
+  },
+  {
+   "file": "A-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 484 行：“…放弃（Waiver）”，术语表作“弃权”。原文：以欠缺事物管辖为由发回没有期限。移送期限的起算和法定的变通见 [[A.8]]。这一期限不是管辖要件，逾期移送属于程序性缺陷，原告不在 30 天内申请发回，就视为放弃。原告及时提出的\n- 第 244 行：“…过该数额的承诺书（Stipulation）”，术语表作“当事人约定”。原文：分散管辖所依据的事实，即当事人的住所（domicile）和案件的价值，在移送以后发生变化的，不影响管辖。当事人移送后迁居，或者原告移送后把请求金额降到 75,000 美元以下，不论\n- 第 496 行：“…虚线（Forum Non Conveniens）”，术语表作“不方便法院”。原文：\"note\": \"虚线（forum non conveniens）表示案件并不移转（no transfer）：法院驳回或中止，原告到另一法院重新起诉。联邦法院与州法院之间只有移送（\n- 第 1023 行：“…院只有初审管辖权（Original Jurisdiction）”，术语表作“初审管辖”。原文：**州法院败诉方**（state-court loser）不能到联邦地区法院起诉，请求推翻州法院的判决。这条规则以 *Rooker v. Fidelity Trust Co.* 和\n- waived：全科有几种译法（…立即丧失 / …缺陷视为放弃 / …视为放弃 / …否则视为放弃 / …已经放弃），本文件第 146 行作“…缺陷视为放弃”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- certification：全科有几种译法（…认证 / …区法院的认证 / …件的签署证明），本文件第 450 行作“…认证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- extraordinary circumstances：全科有几种译法（…其他特殊情形 / …明有特殊情况 / …非常情况），本文件第 830 行作“…其他特殊情形”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- products liability：全科有几种译法（…药品缺陷致害 / …辖的产品责任），本文件第 318 行作“…主张药品缺陷致害”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "E-1": [
@@ -991,11 +1225,20 @@
   {
    "file": "E-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 559 行“轻率”、第 808 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 564 行“传票”、第 621 行“传票”、第 630 行“传票”、第 787 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 580 行“罚金”、第 812 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- executor：全书统一译作“遗嘱执行人”。本文件 第 564 行“遗产执行人”。理由：executor 是遗嘱指定的执行人，contracts、property 作“遗嘱执行人”（17 处）；civpro A-2、E-1 和 conlaw J-1 的“遗产执行人”改从之。“遗产管理人”只用来译 administrator（contracts E-2 原来的“遗产管理人（executor）”核对时已经改掉）。\n- shocks the conscience：全书统一译作“震惊良知”。本文件 第 692 行“令良心震惊”、第 811 行“令良心震惊”。理由：四种写法并存：conlaw J-1 和 criminal G-2“震惊良知”（8 处），civpro、contracts“令良心震惊”（7 处），criminal L-1“震撼良知”，property J-2“良知震惊”。取用得最多、审稿人二也主张的“震惊良知”；句子相应调整（如“高到震惊良知的程度”）。civpro、contracts 术语表相应改。\n- probable cause：全书统一译作“相当理由”。本文件 第 1106 行“没有合理根据的情况下逮捕”。理由：probable cause 全书作“相当理由”。civpro E-1（Bivens 案的无令状逮捕）和 conlaw P-1（Zurcher 案的搜查令要件）两处“合理根据”指的就是它，改“相当理由”。其余的“合理根据”是别的标准（《存储通信法》的 reasonable grounds、HUD 的 reasonable cause、UCC 的 reasonable grounds for insecurity）或普通用语，不改。"
+  },
+  {
+   "file": "E-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…原则（Erie Doctrine）”，术语表作“联邦法院适用的法律”。原文：联邦法院审理依州法产生的请求时，实体问题适用州法，程序问题适用联邦法，这就是 **Erie 原则**（Erie doctrine）。本章先讲这一原则的适用范围，以及联邦法院怎样确定"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 238 行：“…地区（Venue）”，术语表作“地区管辖”。原文：案件由**原受诉法院**（transferor court）移转到另一个州的**受移转法院**（transferee court），有两个问题要分开回答。一是案件能不能移转：地区（\n- 第 692 行：“…令良心震惊（Shocks the Conscience）”，术语表作“震惊良知”。原文：纽约州法规定，陪审团裁定的赔偿额“实质偏离合理赔偿”（deviates materially from what would be reasonable compensation）\n- 第 852 行：“…员签署的免责协议（Release）”，术语表作“免除”。原文：- 陪审权。FELA 案件中，雇员签署的免责协议（release）是否出于欺诈，是联邦法保障由陪审团认定的事项，州法院不能按本州做法交给法官（*Dice v. Akron, Can\n- entry of judgment：全科有几种译法（…判决登记 / …从判决登记 / …决登记的认定 / …都从判决登记），本文件第 586 行作“…判决登记”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- products liability：全科有几种译法（…药品缺陷致害 / …辖的产品责任），本文件第 335 行作“…散管辖的产品责任”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- certified mail：全科有几种译法（…认证邮件 / …如允许挂号信），本文件第 569 行作“…例如允许挂号信”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- automatic stay of execution：全科有几种译法（…自动中止执行 / …行的自动中止），本文件第 558 行作“…记后自动中止执行”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "O-2": [
@@ -1018,6 +1261,24 @@
    "detail": "(1) O.2 两处「重要事实的真实争议」（审查简易判决的段落和例题）：改为「重大事实的真实争议」，与术语表和 L.3 一致。(2) O.2 两处「宣誓陈述书」（「不能在上诉状后面附上初审中没有提交的宣誓陈述书或文件」和例题「附上一份新的宣誓陈述书」）：术语表 Affidavit 译「宣誓书」，应改为「宣誓书」，例题中「这份陈述书」相应改为「这份宣誓书」。(3) O.2「正式的“保留异议”（exception）已经废除」：K.3 讲同一条 Rule 46 时写「已经取消了正式的例外声明（exception）」；O.2 同段又用「保留」指保留异议以备上诉，再把 exception 译作「保留异议」容易混淆，应改为「正式的例外声明（exception）已经废除」。",
    "evidence": "Grep：O-2 O.2「重要事实」×2、「宣誓陈述书」×2、「“保留异议”（exception）」×1；K-1 K.3「例外声明（exception）」；术语表第 237、18 行。",
    "lens": "consistency"
+  },
+  {
+   "file": "O-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 426 行“放弃**（waiver）”、第 426 行“有意舍弃是放弃”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- forfeiture：全书统一译作“失权”；civpro、criminal、evidence 的程序性 forfeiture 和 forfeiture by wrongdoing；contracts 的条件与失权（不成比例的失权）；property 的地产权、地役权、租约失权和 forfeiture restraint用“失权”；contracts、property 里定金、押金、已付价款、担保物被没收的情形，以及 conlaw、criminal 的民事没收、刑事没收用“没收”。本文件 第 426 行“丧失**（forfeiture”、第 426 行“是丧失，丧失之后”。理由：forfeiture 按所失去的东西分两个译名。因自己的不作为或不当行为而失去一项权利或权益的，用“失权”：程序上没有及时主张而失权（与 waiver“弃权”相对）、forfeiture by wrongdoing（evidence 术语表已作“因不法行为而失权”）、合同条件造成的失权（contracts C-2、E-2 已用）、地产权、地役权、租约因违反条件而失权，forfeiture restraint 作“失权型限制”。钱或物被收走的，用“没收”：定金、押金、分期付款买卖的已付价款、担保物、民事没收。“丧失”是通常的动词（丧失权利、丧失对质权），不再作 forfeiture 的译名。property 术语表 Forfeiture 改“没收；失权”，Forfeiture Restraint 改“失权型限制”。\n- shocks the conscience：全书统一译作“震惊良知”。本文件 第 355 行“令良心震惊”、第 388 行“令良心震惊”。理由：四种写法并存：conlaw J-1 和 criminal G-2“震惊良知”（8 处），civpro、contracts“令良心震惊”（7 处），criminal L-1“震撼良知”，property J-2“良知震惊”。取用得最多、审稿人二也主张的“震惊良知”；句子相应调整（如“高到震惊良知的程度”）。civpro、contracts 术语表相应改。"
+  },
+  {
+   "file": "O-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 426 行：“…放弃（Waiver）”，术语表作“弃权”。原文：还要区分**丧失**（forfeiture）与**放弃**（waiver）。没有适时主张权利是丧失，丧失之后，错误仍有可能依显见错误得到审查；明知有权利而有意舍弃是放弃，放弃之后就\n- 第 355 行：“…令良心震惊（Shocks the Conscience）”，术语表作“震惊良知”。原文：第一种主张是：数额超出证据所能支持的范围，或者高到**令良心震惊**（shocks the conscience）。这种主张要通过新审动议提出。地区法官可以命令新审，也可以用**减"
   }
  ],
  "A-2": [
@@ -1044,11 +1305,20 @@
   {
    "file": "A-2",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/civpro.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 1813 行“放弃（waiver）”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 1695 行“传票”、第 1755 行“传票”、第 1760 行“传票”、第 1876 行“传票”、第 1892 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- executor：全书统一译作“遗嘱执行人”。本文件 第 1190 行“遗产执行人”、第 1246 行“遗产执行人”、第 1303 行“遗产执行人”、第 1307 行“遗产执行人”、第 1321 行“遗产执行人”、第 1322 行“遗产执行人”、第 1336 行“遗产执行人”。理由：executor 是遗嘱指定的执行人，contracts、property 作“遗嘱执行人”（17 处）；civpro A-2、E-1 和 conlaw J-1 的“遗产执行人”改从之。“遗产管理人”只用来译 administrator（contracts E-2 原来的“遗产管理人（executor）”核对时已经改掉）。"
+  },
+  {
+   "file": "A-2",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 376 行：“…附上一份书面约定（Stipulation）”，术语表作“当事人约定”。原文：具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处\n- 第 1054 行：“…种驳回不妨碍再诉（Dismissal Without Prejudice）”，术语表作“不妨碍再诉的驳回”。原文：拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院驳回州法请求，这种驳回不妨碍再诉（dismissal without prejudice），原告可以到州法院另行起诉。移\n- 第 1454 行：“…使是联邦反垄断法（Antitrust）”，术语表作“反垄断”。原文：- 联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（pr\n- 第 1572 行：“…请求依联邦专利法（Patent）”，术语表作“专利”。原文：特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant va\n- 第 1572 行：“…或版权法（Copyright）”，术语表作“版权”。原文：特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant va\n- 第 1597 行：“…移送有程序性缺陷（Rule of Unanimity）”，术语表作“一致同意规则”。原文：\"note\": \"两名被告都已受送达。缺少一名被告的同意，移送有程序性缺陷（rule of unanimity）。\","
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1813 行：“…没有回答放弃（Waiver）”，术语表作“弃权”。原文：30 天的期限不适用衡平中止（equitable tolling）：被告逾期移送的，法院不能以情有可原为由宽免（*Enbridge Energy, LP v. Nessel*）。法\n- 第 382 行：“…附上一份书面约定（Stipulation）”，术语表作“当事人约定”。原文：具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处\n- 第 1460 行：“…使是联邦反垄断法（Antitrust）”，术语表作“反垄断”。原文：联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（pree\n- 第 1560 行：“…请求依联邦专利法（Patent）”，术语表作“专利”。原文：特别规定可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant var\n- 第 1560 行：“…或版权法（Copyright）”，术语表作“版权”。原文：特别规定可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant var\n- tolled：全科有几种译法（…内停止计算 / …内中止 / …应当中止计算），本文件第 1131 行作“…内中止”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- preempted by federal law：全科有几种译法（…航空立法排除 / …因此不能成立），本文件第 1116 行作“…请求因此不能成立”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- properly joined：全科有几种译法（…名适当加入的 / …一名适当合并），本文件第 206 行作“…去掉一名适当合并”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ]
 }

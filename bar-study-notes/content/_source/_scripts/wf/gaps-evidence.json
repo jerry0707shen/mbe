@@ -109,6 +109,15 @@
    "detail": "加州框“加州的线人特权”（约第 1058 行）写“争点是逮捕或搜查有无合理根据的，法官确信线人可靠，也可以不要求披露（§ 1042(c)）”。同一节正文（约第 963、972、973、1047 行）以及 G-1、G-5 都用“相当理由”，刑法科术语表 Probable Cause→相当理由。应改为“有无相当理由”。",
    "evidence": "Grep“合理根据|相当理由”：H-2:1058 与同节 H-2:963/972/973/1047 不一致；G-1:785/796/823/825、G-5:432/436/443 用“相当理由”。",
    "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 255 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 746 行“保管人”、第 933 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。\n- sexual assault：全书统一译作“性侵”。本文件 第 1176 行“性侵害”。理由：正文 86 处作“性侵”，13 处作“性侵害”，取多数；criminal C-2 作为罪名处写“性侵罪”。\n- intent to deprive：全书统一译作“剥夺使用的故意”。本文件 第 908 行“使用该信息的意图（intent to deprive）”。理由：FRCP 37(e)(2) 的 intent to deprive，civpro 术语表作“剥夺使用的故意”；evidence H-2 一处描述成“……的意图”，改用同一术语。"
   }
  ],
  "H-1": [
@@ -131,6 +140,24 @@
    "detail": "H.2 加州框“公司雇员”一项只写“加州没有采用 Upjohn 的表述，法院依 D.I. Chadbourne, Inc. v. Superior Court 列举的原则判断，着眼于雇员是否按雇主的要求陈述、陈述的主要目的是不是传达给律师”。联邦一侧对 Upjohn 有完整的要件和例题，加州一侧据此写不出结论，也漏掉了最容易考到的“雇员只是目击证人”的情形。建议把这一项改写为三种情形：\n（1）雇员本人也是被告或者可能承担责任的人：他就有关事实向雇主所作、并转交给代理雇主或雇员的律师的陈述，受特权保护。\n（2）雇员与事件的联系来自其职务，属于公司在通常业务中要求作出的报告：他是代表公司说话的自然人选（the natural person to speak for the corporation），陈述视为公司的陈述；是否受保护看公司要求报告的主要目的（dominant purpose），主要目的是秘密转交律师以取得法律意见的，受保护；主要目的是日常经营管理的，不受保护。\n（3）雇员只是碰巧目击了事件、与事件没有职务上的联系：他是独立的证人（independent witness），即使雇主要求他写下陈述并转交律师，陈述也不受特权保护。\n与联邦的区别：Upjohn 看交流是否涉及雇员职责范围内的事项、是否为使公司取得法律意见而按上级的要求作出；加州按上述情形区分，纯粹的目击雇员不在保护之内。\n英文表述：California does not follow Upjohn. Under D.I. Chadbourne, Inc. v. Superior Court, an employee's communication to the corporation's lawyer is privileged if the employee is the natural person to speak for the corporation on the matter and the dominant purpose of the report is confidential transmittal to the lawyer, or if the employee may personally be charged with liability and reports to the lawyer at the employer's direction. A statement by an employee who is merely an independent witness is not privileged, even if the employer required it.",
    "evidence": "H-1 第 1358 行是全书唯一提到 Chadbourne 的地方（检索 Chadbourne 只此一处）；H.2 正文对 Upjohn 有专段和例题（H-1 第 978–1006 行）。",
    "lens": "essay"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 64 行“放弃**（waiver）”、第 1074 行“主题放弃”、第 1098 行“主题放弃”、第 1123 行“主题放弃”、第 1134 行“主题放弃”、第 1324 行“主题放弃”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 247 行“预审、”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- sexual assault：全书统一译作“性侵”。本文件 第 292 行“性侵害”。理由：正文 86 处作“性侵”，13 处作“性侵害”，取多数；criminal C-2 作为罪名处写“性侵罪”。"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 64 行：“…放弃（Waiver）”，术语表作“弃权”。原文：- 特权属于**持有人**（holder），持有人不一定是诉讼的一方。只有持有人，或者有权代持有人主张的人，才能主张特权；持有人也可以**放弃**（waiver）特权。诉讼的一方不"
   }
  ],
  "G-6": [
@@ -157,11 +184,20 @@
   {
    "file": "G-6",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- self-defense：全书统一译作“自卫”。本文件 第 312 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。\n- waiver：全书统一译作“弃权”。本文件 第 287 行“放弃**（waiver）”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- forfeiture：全书统一译作“失权”；civpro、criminal、evidence 的程序性 forfeiture 和 forfeiture by wrongdoing；contracts 的条件与失权（不成比例的失权）；property 的地产权、地役权、租约失权和 forfeiture restraint用“失权”；contracts、property 里定金、押金、已付价款、担保物被没收的情形，以及 conlaw、criminal 的民事没收、刑事没收用“没收”。本文件 第 287 行“丧失**（forfeiture”。理由：forfeiture 按所失去的东西分两个译名。因自己的不作为或不当行为而失去一项权利或权益的，用“失权”：程序上没有及时主张而失权（与 waiver“弃权”相对）、forfeiture by wrongdoing（evidence 术语表已作“因不法行为而失权”）、合同条件造成的失权（contracts C-2、E-2 已用）、地产权、地役权、租约因违反条件而失权，forfeiture restraint 作“失权型限制”。钱或物被收走的，用“没收”：定金、押金、分期付款买卖的已付价款、担保物、民事没收。“丧失”是通常的动词（丧失权利、丧失对质权），不再作 forfeiture 的译名。property 术语表 Forfeiture 改“没收；失权”，Forfeiture Restraint 改“失权型限制”。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 279 行“e 预审”、第 414 行“预审、”、第 431 行“预审、”、第 490 行“预审、”、第 266 行“预审中”、第 271 行“预审中”、第 279 行“预审中”、第 280 行“预审中”、第 282 行“预审中”、第 407 行“预审中”、第 253 行“预审或”、第 205 行“预审*” 等共 17 处。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- reasonable suspicion：全书统一译作“合理嫌疑”。本文件 第 989 行“合理怀疑即”。理由：采纳审稿人的意见。“合理怀疑”在中文刑事诉讼法里是证明标准（排除合理怀疑，reasonable doubt）的固有用语；criminal 里 Terry 拦停的 reasonable suspicion 也写“合理怀疑”，同一科一个词指两个标准，N-1、O-1 两种用法并存。suspicion 是对某人涉嫌犯罪的怀疑，译“合理嫌疑”，与“相当理由”“排除合理怀疑”三级分明。criminal G-1、G-2 里不带“排除”的“合理怀疑”（含 G-1 的小标题“#### 合理怀疑”，它单独占一行，没有列入查找串）以及 K-1、O-1、evidence F-3 里指拦停标准的几处改“合理嫌疑”；查找串是带前后文的片段，已逐一核对，只匹配 reasonable suspicion 义。不改的：“排除合理怀疑”和 N-1、F-1、F-2、I-1 等处指 reasonable doubt 的“合理怀疑”，civpro K-1“公正性可能受到合理怀疑”，torts B-1“合理怀疑对方偷窃”一类的动词用法。criminal 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 544 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。\n- sexual assault：全书统一译作“性侵”。本文件 第 73 行“性侵害”。理由：正文 86 处作“性侵”，13 处作“性侵害”，取多数；criminal C-2 作为罪名处写“性侵罪”。"
+  },
+  {
+   "file": "G-6",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- beyond a reasonable doubt：全科有几种译法（…除合理怀疑地 / …排除合理怀疑），本文件第 312 行作“…排除合理怀疑”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- redaction：全科有几种译法（…从文件中删去 / …删改），本文件第 366 行作“…删改”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- self-defense：全科有几种译法（…被告主张自卫 / …正当防卫），本文件第 307 行作“…正当防卫”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- analyst：全科有几种译法（…须传唤鉴定人 / …报告的分析员），本文件第 555 行作“…出具报告的分析员”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 287 行：“…放弃（Waiver）”，术语表作“弃权”。原文：对质权可以**放弃**（waiver）：被告可以同意用书面证言或者双方认可的事实代替证人出庭，此后不得再以对质权为由主张错误。被告只是没有及时提出异议的，异议即告**丧失**（fo\n- 第 205 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：- 对质权是审判中的权利（*Barber v. Page*）。量刑、**预审**（preliminary hearing）等审判以外的程序，多数法院不适用 *Crawford* 规\n- self-defense：全科有几种译法（…主张正当防卫 / …被告主张自卫 / …正当防卫），本文件第 312 行作“…正当防卫”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- corroborating circumstances：全科有几种译法（…须有佐证情况 / …任的须有佐证 / …要有佐证情况 / …佐证情况），本文件第 907 行作“…佐证情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- analyst：全科有几种译法（…须传唤鉴定人 / …报告的分析员），本文件第 561 行作“…出具报告的分析员”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-1": [
@@ -194,6 +230,24 @@
    "detail": "(1) F.2“交叉询问的范围”一段（约第 456 行）把术语首次定义为“**反对自证其罪特权**（privilege against self-incrimination）”，“证人退庭”一段（约第 664 行）又写“侵犯了反对自证其罪特权”。全科的标准译名是“不自证其罪特权”：术语译名表 evidence.tsv 如此，H-2 的 H.6 标题如此，A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2 正文都如此（共 30 余处）。两处都应改为“不自证其罪特权”，第 456 行的粗体定义改为“**不自证其罪特权**（privilege against self-incrimination）”。(2) 同节“询问的四个阶段”（约第 423 行）“拒绝回答的问题只涉及附带事项的，法院可以保留证言”，这里说的是 collateral matters，术语表定为“枝节问题”，E-1、E-2 共用了 40 余次，应改为“拒绝回答的问题只涉及枝节问题的”。",
    "evidence": "Grep“反对自证其罪”：现存于 E-1:294、E-2:117、F-1:456/664、F-3:745/849、G-3:85（H-2:655 只是注明“又译”）；“不自证其罪”见 A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2。content/glossary/evidence.tsv：Privilege Against Self-Incrimination→不自证其罪特权；Collateral Matter→枝节问题。刑法科章节总表 H 章标题也是“供述与不自证其罪特权”。",
    "lens": "consistency"
+  },
+  {
+   "file": "F-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- self-defense：全书统一译作“自卫”。本文件 第 1274 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 655 行“陪审团审判”、第 885 行“陪审团审判”、第 963 行“陪审团审判”、第 967 行“陪审团审判”、第 985 行“陪审团审判”、第 994 行“陪审团审判”、第 1000 行“陪审团审判”、第 1005 行“陪审团审判”、第 1015 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- nonparty：全书统一译作“案外人”。本文件 第 774 行“非当事人”、第 830 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 1120 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。\n- bailee（criminal、evidence 正文）：全书统一译作“受寄人”。本文件 第 1120 行“受托保管人”、第 1120 行“物品完好地交给保管人”、第 1120 行“保管人有过失”。理由：同上。criminal C-1（盗窃、侵占中的 bailee）和 evidence F-1（受寄人过失的推定）所列各处改“受寄人”。criminal H-1、evidence G-3 等处的“保管人”是 custodian（记录保管人），torts C-1“无偿保管人”“有偿保管人”是加州民法典的 depositary，都不改。\n- Daubert standard / Kelly-Frye standard / Miranda：全书统一译作“Daubert 标准”；Daubert standard用“Daubert 标准”；Kelly-Frye standard用“Kelly-Frye 标准”。本文件 第 109 行“道伯特”、第 194 行“凯利-弗莱”。理由：本书的体例是案名保留英文（Miranda、Erie、Blockburger），evidence 里却音译成“道伯特”“凯利-弗莱”“米兰达”，与同章的“Daubert”“Kelly-Frye”并存。统一写英文：Daubert 标准、Kelly-Frye 标准、Miranda。evidence 术语表两行相应改。"
+  },
+  {
+   "file": "F-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 194 行：“…弗莱标准（Kelly-Frye Standard）”，术语表作“Kelly-Frye 标准”。原文：[[F.7]] 还有两处差异：对新的科学方法（new scientific techniques），加州适用**凯利-弗莱标准**（Kelly-Frye standard），要求该\n- 第 379 行：“…该材料放弃了保护（Waiver）”，术语表作“弃权”。原文：用来唤起记忆的材料受**律师与当事人特权**（attorney–client privilege）或**律师工作成果**（attorney work product）保护的，出示的\n- 第 109 行：“…道伯特标准（Daubert Standard）”，术语表作“Daubert 标准”。原文：专家证言（expert testimony）由法官充当**守门人**（gatekeeper）先行审查。2023 年修订后的 `FRE 702` 明确规定，提出方（proponent\n- inadmissible：全科有几种译法（…不可采纳 / …不可采 / …本身不可采纳 / …则上不可采纳），本文件第 115 行作“…依据本身不可采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- weight：全科有几种译法（…缺陷是证明力 / …证明力 / …以按其证明力 / …它的证明力 / …话有多大分量 / …只影响证明力），本文件第 182 行作“…证明力”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- opinion testimony：全科有几种译法（…意见证言 / …或意见证言 / …发表什么意见），本文件第 10 行作“…可以发表什么意见”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- skid marks：全科有几种译法（…地上的刹车痕 / …现场刹车痕迹 / …如刹车痕迹），本文件第 286 行作“…不清现场刹车痕迹”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- new scientific techniques：全科有几种译法（…科学技术证据 / …新的科学方法），本文件第 194 行作“…对新的科学方法”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- may：全科有几种译法（…可以 / …项由法院裁量），本文件第 124 行作“…哪一项由法院裁量”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- objects on hearsay grounds：全科有几种译法（…为由提出异议 / …传闻为由反对），本文件第 286 行作“…传闻为由提出异议”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "A-1": [
@@ -216,6 +270,24 @@
    "detail": "A.1 加州框“政策性排除规则的加州规定”中“调解保密”一项（约第 154 行）写“调解中所说的话和所作的承认在民事程序中不可采、不可开示”。应与全科的“发现程序/发现”一致，改为“在民事程序中不可采，也不得成为发现的对象”（Cal. Evid. Code § 1119 的用语是 not admissible or subject to discovery）。",
    "evidence": "同上一条的 Grep 结果；H-1:231 “在民事案件的**发现程序**（discovery）中……可以发现的信息限于不受特权保护的事项”；H-2 加州工作成果表用“不得发现”。",
    "lens": "consistency"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- arson：全书统一译作“放火罪”。本文件 第 159 行“纵火”、第 166 行“纵火”。理由：criminal 术语表 Arson“放火罪”，正文 165 处“放火”，与中国刑法的罪名相同；另有 28 处“纵火”（纵火案、纵火罪、有人纵火），统一改“放火”。\n- Daubert standard / Kelly-Frye standard / Miranda：全书统一译作“Daubert 标准”；Daubert standard用“Daubert 标准”；Kelly-Frye standard用“Kelly-Frye 标准”。本文件 第 436 行“凯利-弗莱”、第 1085 行“凯利-弗莱”。理由：本书的体例是案名保留英文（Miranda、Erie、Blockburger），evidence 里却音译成“道伯特”“凯利-弗莱”“米兰达”，与同章的“Daubert”“Kelly-Frye”并存。统一写英文：Daubert 标准、Kelly-Frye 标准、Miranda。evidence 术语表两行相应改。"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…的政策性排除规则（Policy-Based Exclusions）”，术语表作“政策性排除”。原文：证据要在庭审中采纳（admitted），先要与案件有关；与案件有关的证据，法官在特定情况下仍然可以排除（exclude）。本章先讲**相关性**（relevance）的定义，再讲法\n- 第 111 行：“…和政策性排除规则（Policy-Based Exclusions）”，术语表作“政策性排除”。原文：第一道审查的门槛很低，大多数证据都能通过，见 [[A.1(a)]]。第二道审查由各章的专门规则承担：传闻（hearsay）、品格证据（character evidence）、特权（\n- 第 133 行：“…例如鼓励事后补救（Subsequent Remedial Measures）”，术语表作“事后补救措施”。原文：[[B]] 的五条规则都出于查明事实以外的政策考虑，例如鼓励事后补救（subsequent remedial measures）、和解（compromise）和认罪协商（plea \n- 第 234 行：“…证人是否可信（Credibility）”，术语表作“可信性”。原文：证据所要证明的事实必须**对裁判有意义**（of consequence in determining the action）。传统上把这一要件称为**实质性**（material\n- 第 383 行：“…在庭外所作的陈述（Out-of-Court Statement）”，术语表作“庭外陈述”。原文：分析：不能仅凭相关就采纳。这句话是路人在庭外所作的陈述（out-of-court statement），用来证明被告确实超速（offered for its truth），属于传闻\n- 第 436 行：“…弗莱标准（Kelly-Frye Standard）”，术语表作“Kelly-Frye 标准”。原文：条文还写明，新闻界依当时已有的制定法和宪法享有的权利不受影响；加州对记者的保护见 [[H.7]]。判例认定，该条款也没有废除新科学技术证据（new scientific techn\n- 第 1085 行：“…弗莱标准（Kelly-Frye Standard）”，术语表作“Kelly-Frye 标准”。原文：- 动画与模拟：加州最高法院在 *People v. Duenas* 中采用同样的区分。动画只要公允、准确地反映它所说明的证言即可使用；模拟属于科学证据（scientific ev\n- 第 495 行：“…而录下的保密谈话（Confidential Communication）”，术语表作“秘密交流”。原文：- 证据法典以外的州法排除规则：违反州宪法进行搜查、扣押（search and seizure）所得的证据，只在联邦宪法要求排除时才排除（*In re Lance W.*，见 [[\n- 第 793 行：“…或者证人怀有敌意（Hostile Witness）”，术语表作“敌意证人”。原文：分析：两点都不成立。交叉询问中原则上可以使用诱导性问题；直接询问（direct examination）中只有为展开证言所必需（如没有争议的预备事项，或者证人年幼、记忆有困难），或\n- admissible：全科有几种译法（…证言可采 / …才可采 / …通常可以采纳 / …承认可以采纳 / …可以采纳 / …可采），本文件第 56 行作“…证言可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- Advisory Committee's Note：全科有几种译法（…委员会的注释 / …询委员会注释 / …委员会的说明 / …询委员会说明 / …会的修订说明），本文件第 212 行作“…咨询委员会的注释”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficient to support a finding：全科有几种译法（…足以支持认定 / …支持认定即可），本文件第 317 行作“…提出足以支持认定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficiency：全科有几种译法（…是充分性 / …证据是否充分 / …充分性），本文件第 212 行作“…是充分性”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- alibi：全科有几种译法（…作不在场证明 / …时自己在外地 / …有不在场证明 / …州），本文件第 501 行作“…为他作不在场证明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- skid marks：全科有几种译法（…地上的刹车痕 / …现场刹车痕迹 / …如刹车痕迹），本文件第 126 行作“…置和地上的刹车痕”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- more likely than not：全科有几种译法（…能性超过一半 / …件更可能成立 / …性大于不成立），本文件第 212 行作“…的可能性超过一半”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pleadings：全科有几种译法（…和双方的诉答 / …对方在诉状 / …在本案的诉状），本文件第 234 行作“…和双方的诉答”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authenticated specimen：全科有几种译法（…经鉴真的样品 / …已鉴真的样本 / …拿样本），本文件第 569 行作“…与已经鉴真的样品”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- stipulation：全科有几种译法（…能靠一项承认 / …性达成了约定 / …双方的约定），本文件第 648 行作“…告不能靠一项承认”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- argumentative：全科有几种译法（…带有论辩色彩 / …提问只是争辩），本文件第 1058 行作“…或者带有论辩色彩”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- new scientific techniques：全科有几种译法（…科学技术证据 / …新的科学方法），本文件第 436 行作“…除新科学技术证据”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- may：全科有几种译法（…可以 / …项由法院裁量），本文件第 530 行作“…可以”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- undue delay：全科有几种译法（…不当拖延 / …拖延时间），本文件第 549 行作“…不当拖延”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- continuance：全科有几种译法（…延期审理 / …可以准许延期），本文件第 679 行作“…延期审理”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- unfair surprise：全科有几种译法（…遭到突然袭击 / …对方措手不及），本文件第 684 行作“…以遭到突然袭击”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- volunteered：全科有几种译法（…顺口说了一句 / …己主动作出的），本文件第 771 行作“…顺口说了一句”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "P1-1": [
@@ -242,11 +314,20 @@
   {
    "file": "P1-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 49 行“预审、”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 15 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- nonparty：全书统一译作“案外人”。本文件 第 108 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- civil commitment：全书统一译作“民事收治”。本文件 第 339 行“民事收容”。理由：采纳审稿人的意见。civil commitment 是把精神病人或有性侵危险的人送入医疗机构，“收容”使人想到中国已经废止的收容制度，conlaw J-1 的“民事收治”更贴切；两种写法各约 10 处，统一为“民事收治”。“强制收治”是对措施的描述，可以保留。\n- arson：全书统一译作“放火罪”。本文件 第 363 行“纵火”。理由：criminal 术语表 Arson“放火罪”，正文 165 处“放火”，与中国刑法的罪名相同；另有 28 处“纵火”（纵火案、纵火罪、有人纵火），统一改“放火”。\n- Daubert standard / Kelly-Frye standard / Miranda：全书统一译作“Daubert 标准”；Daubert standard用“Daubert 标准”；Kelly-Frye standard用“Kelly-Frye 标准”。本文件 第 140 行“凯利-弗莱”。理由：本书的体例是案名保留英文（Miranda、Erie、Blockburger），evidence 里却音译成“道伯特”“凯利-弗莱”“米兰达”，与同章的“Daubert”“Kelly-Frye”并存。统一写英文：Daubert 标准、Kelly-Frye 标准、Miranda。evidence 术语表两行相应改。"
+  },
+  {
+   "file": "P1-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- beyond a reasonable doubt：全科有几种译法（…除合理怀疑地 / …排除合理怀疑），本文件第 241 行作“…排除合理怀疑”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- sufficient to support a finding：全科有几种译法（…足以支持认定 / …支持认定即可），本文件第 207 行作“…提出足以支持认定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficiency：全科有几种译法（…是充分性 / …证据是否充分 / …充分性），本文件第 262 行作“…充分性”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- more likely than not：全科有几种译法（…能性超过一半 / …件更可能成立 / …性大于不成立），本文件第 206 行作“…可能性大于不成立”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-4": [
@@ -283,11 +364,20 @@
   {
    "file": "G-4",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- initial aggressor / first aggressor：全书统一译作“最初侵害人”。本文件 第 199 行“被害人先动手（first aggressor）”。理由：采纳两位审稿人的意见。aggressor 是先使用或威胁使用不法武力的人，不是“挑衅”的人；“挑衅”在本书专指 provocation（充分挑衅、激情杀人），criminal B-1 里这个意义上的“挑衅者”不动。“侵害人”与中文刑法“不法侵害人”相应，含义准确。criminal F-1 里单用的“挑衅者”指 aggressor 的（已列出）一并改；evidence 里 FRE 404(a)(2)(C) 的 first aggressor 是同一概念，术语处写“最初侵害人”，叙事中的“先动手”可以保留。criminal、torts 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 897 行“保管人”、第 1140 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。\n- confession：全书统一译作“供述”。本文件 第 679 行“认罪供述（confession）”。理由：criminal 和 evidence 正文作“供述”（450 余处），evidence C-1、G-4 两处带英文注的“认罪陈述”“认罪供述”改从之。\n- analyst：全书统一译作“分析员”。本文件 第 1007 行“鉴定人（analyst）”。理由：采纳审稿人的意见。Melendez-Diaz、Bullcoming 案里出具检验报告的 analyst，evidence G-6 和 criminal L-1 作“分析员”（25 处），evidence G-4 一处注成“鉴定人”，改从之。\n- perception：全书统一译作“感知”。本文件 第 16 行“观察（perception）”。理由：证言的四项要素 perception、memory、narration、sincerity，evidence G-1 作“感知”；G-4 一处注成“观察”，改从之。\n- general cause：全书统一译作“一般原因”。本文件 第 79 行“合理相关的起因（general cause）”。理由：FRE 803(4) 的 general cause，evidence G-3 作“一般原因”；G-4 一处注成“起因”，改从之。"
+  },
+  {
+   "file": "G-4",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 56 行：“…间接显示心理状态（Circumstantial Evidence of State of Mind）”，术语表作“心理状态的间接证据”。原文：本条处理的是直接说出心理状态的话，例如“我恨他”。这句话用来证明陈述人确实恨对方，属于**传闻**（hearsay），依本条采纳。另一类话只是间接显示心理状态（circumstan\n- 第 1010 行：“…的话是另一层传闻（Hearsay Within Hearsay）”，术语表作“多重传闻”。原文：本条只解决公务人员自己的观察和机关的认定这一层传闻。记录里转述的案外人的话是另一层传闻（hearsay within hearsay），必须另有例外或者属于非传闻，才能用来证明其内\n- beyond a reasonable doubt：全科有几种译法（…除合理怀疑地 / …排除合理怀疑），本文件第 529 行作“…要求排除合理怀疑”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- memory：全科有几种译法（…记忆 / …不必依靠记忆 / …不记得），本文件第 16 行作“…来时不必依靠记忆”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- first aggressor：全科有几种译法（…先动手的一方 / …被害人先动手），本文件第 199 行作“…据说被害人先动手”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- intent：全科有几种译法（…故意 / …意图），本文件第 36 行作“…意图”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …马上就要死去），本文件第 283 行作“…自己马上就要死去”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perception：全科有几种译法（…感知 / …也不存在观察），本文件第 16 行作“…也不存在观察”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- general cause：全科有几种译法（…一般原因 / …理相关的起因），本文件第 79 行作“…疗合理相关的起因”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- self-defense：全科有几种译法（…被告主张自卫 / …正当防卫），本文件第 166 行作“…例如被告主张自卫”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- analyst：全科有几种译法（…须传唤鉴定人 / …报告的分析员），本文件第 998 行作“…方必须传唤鉴定人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- admissible：全科有几种译法（…证言可采 / …才可采 / …通常可以采纳 / …承认可以采纳 / …可以采纳 / …可采），本文件第 16 行作“…可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- self-defense：全科有几种译法（…主张正当防卫 / …被告主张自卫 / …正当防卫），本文件第 166 行作“…例如被告主张自卫”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- corroborating circumstances：全科有几种译法（…须有佐证情况 / …任的须有佐证 / …要有佐证情况 / …佐证情况），本文件第 725 行作“…佐证情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- alibi：全科有几种译法（…作不在场证明 / …时自己在外地 / …有不在场证明 / …州），本文件第 130 行作“…州”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- confession：全科有几种译法（…来的认罪陈述 / …供述 / …同被告的供述 / …夹在认罪供述），本文件第 679 行作“…夹在认罪供述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- intent：全科有几种译法（…看作证明故意 / …故意 / …意图），本文件第 36 行作“…意图”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- not offered for its truth：全科有几种译法（…话的内容为真 / …明其内容真实 / …证明内容为真），本文件第 56 行作“…是要证明内容为真”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perception：全科有几种译法（…感知 / …也不存在观察），本文件第 16 行作“…也不存在观察”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …自知将死 / …马上就要死去），本文件第 284 行作“…自己马上就要死去”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of memory：全科有几种译法（…不记得 / …记得有关事项），本文件第 442 行作“…不记得”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- skid marks：全科有几种译法（…地上的刹车痕 / …现场刹车痕迹 / …如刹车痕迹），本文件第 1012 行作“…如刹车痕迹”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- nonparty：全科有几种译法（…事人以外的人 / …证人和案外人 / …可以是案外人），本文件第 43 行作“…述人可以是案外人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- accomplice：全科有几种译法（…一名同案犯 / …他的同伙），本文件第 718 行作“…他的同伙”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- offered against an opposing party：全科有几种译法（…该当事人不利 / …人不利的陈述），本文件第 132 行作“…当事人不利的陈述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- death or illness：全科有几种译法（…死亡或患病 / …疾病不能到庭 / …死亡或疾病），本文件第 443 行作“…死亡或疾病”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- fault：全科有几种译法（…之名证明过错 / …的是过错归属），本文件第 79 行作“…句讲的是过错归属”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- homicide case：全科有几种译法（…件为杀人案件 / …杀人案），本文件第 166 行作“…杀人案”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- first aggressor：全科有几种译法（…先动手的一方 / …被害人先动手），本文件第 199 行作“…据说被害人先动手”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- accident：全科有几种译法（…枪时意外走火 / …意外），本文件第 166 行作“…意外”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- objects on hearsay grounds：全科有几种译法（…为由提出异议 / …传闻为由反对），本文件第 130 行作“…方以传闻为由反对”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- criminal prosecution：全科有几种译法（…属于刑事追诉 / …提起刑事指控），本文件第 928 行作“…工厂提起刑事指控”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- against interest：全科有几种译法（…时对自己不利 / …陈述违背利益），本文件第 136 行作“…不以陈述违背利益”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- police interrogation：全科有几种译法（…警察询问 / …是在警察讯问），本文件第 792 行作“…如果是在警察讯问”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- absence：全科有几种译法（…传唤不到 / …没有到庭），本文件第 444 行作“…没有到庭”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- general cause：全科有几种译法（…一般原因 / …理相关的起因），本文件第 79 行作“…疗合理相关的起因”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- analyst：全科有几种译法（…须传唤鉴定人 / …报告的分析员），本文件第 1007 行作“…方必须传唤鉴定人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-3": [
@@ -324,11 +414,20 @@
   {
    "file": "F-3",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 515 行“放弃**（waiver）”、第 515 行“放弃是明知而有意地舍弃权利”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- forfeiture：全书统一译作“失权”；civpro、criminal、evidence 的程序性 forfeiture 和 forfeiture by wrongdoing；contracts 的条件与失权（不成比例的失权）；property 的地产权、地役权、租约失权和 forfeiture restraint用“失权”；contracts、property 里定金、押金、已付价款、担保物被没收的情形，以及 conlaw、criminal 的民事没收、刑事没收用“没收”。本文件 第 153 行“丧失**（forfeiture”、第 513 行“丧失与放弃”、第 515 行“丧失与**放弃**”、第 515 行“丧失是没有及时主张权利”、第 167 行“异议丧失 forfeited”。理由：forfeiture 按所失去的东西分两个译名。因自己的不作为或不当行为而失去一项权利或权益的，用“失权”：程序上没有及时主张而失权（与 waiver“弃权”相对）、forfeiture by wrongdoing（evidence 术语表已作“因不法行为而失权”）、合同条件造成的失权（contracts C-2、E-2 已用）、地产权、地役权、租约因违反条件而失权，forfeiture restraint 作“失权型限制”。钱或物被收走的，用“没收”：定金、押金、分期付款买卖的已付价款、担保物、民事没收。“丧失”是通常的动词（丧失权利、丧失对质权），不再作 forfeiture 的译名。property 术语表 Forfeiture 改“没收；失权”，Forfeiture Restraint 改“失权型限制”。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 963 行“预审（”、第 18 行“预审、”、第 991 行“预审<”、第 1028 行“预审，”、第 1048 行“预审：”、第 1048 行“预审中”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 432 行“陪审团审判”、第 720 行“陪审团审判”、第 943 行“陪审团审判”、第 987 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 963 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- reasonable suspicion：全书统一译作“合理嫌疑”。本文件 第 829 行“没有合理怀疑”、第 829 行“有合理怀疑（”。理由：采纳审稿人的意见。“合理怀疑”在中文刑事诉讼法里是证明标准（排除合理怀疑，reasonable doubt）的固有用语；criminal 里 Terry 拦停的 reasonable suspicion 也写“合理怀疑”，同一科一个词指两个标准，N-1、O-1 两种用法并存。suspicion 是对某人涉嫌犯罪的怀疑，译“合理嫌疑”，与“相当理由”“排除合理怀疑”三级分明。criminal G-1、G-2 里不带“排除”的“合理怀疑”（含 G-1 的小标题“#### 合理怀疑”，它单独占一行，没有列入查找串）以及 K-1、O-1、evidence F-3 里指拦停标准的几处改“合理嫌疑”；查找串是带前后文的片段，已逐一核对，只匹配 reasonable suspicion 义。不改的：“排除合理怀疑”和 N-1、F-1、F-2、I-1 等处指 reasonable doubt 的“合理怀疑”，civpro K-1“公正性可能受到合理怀疑”，torts B-1“合理怀疑对方偷窃”一类的动词用法。criminal 术语表相应改。"
+  },
+  {
+   "file": "F-3",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- beyond a reasonable doubt：全科有几种译法（…除合理怀疑地 / …排除合理怀疑），本文件第 758 行作“…须排除合理怀疑地”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …马上就要死去），本文件第 618 行作“…是否相信死亡迫近”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 515 行：“…放弃（Waiver）”，术语表作“弃权”。原文：丧失与**放弃**（waiver）不同。丧失是没有及时主张权利，仍可按显见错误审查。放弃是明知而有意地舍弃权利，例如律师明确表示“不反对”，或者自己提出了这项证据，此后不能再主张错\n- sufficient to support a finding：全科有几种译法（…足以支持认定 / …支持认定即可），本文件第 688 行作“…提出足以支持认定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- case-in-chief：全科有几种译法（…方在举证阶段 / …己的举证阶段 / …举证阶段 / …算在主诉举证 / …否在举证阶段），本文件第 829 行作“…又打算在主诉举证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- confession：全科有几种译法（…来的认罪陈述 / …供述 / …同被告的供述 / …夹在认罪供述），本文件第 241 行作“…供述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …自知将死 / …马上就要死去），本文件第 645 行作“…是否相信死亡迫近”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- indictment：全科有几种译法（…起诉书 / …和起诉 / …此签发起诉书），本文件第 1004 行作“…团据此签发起诉书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- cumulative evidence：全科有几种译法（…只是重复举证 / …重复的证据 / …是重复的证据），本文件第 463 行作“…重复的证据”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- outside the presence of the jury：全科有几种译法（…审团不在场时 / …陪审团退席后），本文件第 815 行作“…陪审团退席后”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- overruled：全科有几种译法（…法官驳回 / …异议不成立），本文件第 202 行作“…法官驳回”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- criminal prosecution：全科有几种译法（…属于刑事追诉 / …提起刑事指控），本文件第 1017 行作“…刑不属于刑事追诉”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-2": [
@@ -361,6 +460,24 @@
    "detail": "“对专家的交叉询问与弹劾”一段（约第 1120 行）写“没有被传唤出庭的**咨询专家**（consulting expert）的意见，对方原则上不能通过证据开示取得（见 [[civpro:J.12]]）”。所引的民诉科 J.12 标题是“专家的发现”，全科把 discovery 定为“发现程序”（H-1:231 粗体定义，H-1、H-2、D-1 共 20 处）。应改为“对方原则上不能通过发现程序取得”。",
    "evidence": "Grep“证据开示|开示”：A-1:154、B-1:586、D-2:588/772、F-2:1120；“发现程序”：H-1（15）、H-2（4）、D-1（1）。content/outline/civpro.txt：J.1“可发现的信息”、J.12“专家的发现”；glossary/civpro.tsv：Discovery→发现程序。",
    "lens": "consistency"
+  },
+  {
+   "file": "F-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- self-defense：全书统一译作“自卫”。本文件 第 1172 行“正当防卫”、第 1187 行“正当防卫”、第 1189 行“正当防卫”、第 1208 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 725 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- arson：全书统一译作“放火罪”。本文件 第 952 行“纵火”、第 954 行“纵火”。理由：criminal 术语表 Arson“放火罪”，正文 165 处“放火”，与中国刑法的罪名相同；另有 28 处“纵火”（纵火案、纵火罪、有人纵火），统一改“放火”。\n- Daubert standard / Kelly-Frye standard / Miranda：全书统一译作“Daubert 标准”；Daubert standard用“Daubert 标准”；Kelly-Frye standard用“Kelly-Frye 标准”。本文件 第 835 行“道伯特”、第 926 行“道伯特”、第 949 行“道伯特”、第 954 行“道伯特”、第 1263 行“道伯特”、第 1352 行“道伯特”、第 1298 行“凯利-弗莱”、第 1305 行“凯利-弗莱”、第 1315 行“凯利-弗莱”、第 1338 行“凯利-弗莱”。理由：本书的体例是案名保留英文（Miranda、Erie、Blockburger），evidence 里却音译成“道伯特”“凯利-弗莱”“米兰达”，与同章的“Daubert”“Kelly-Frye”并存。统一写英文：Daubert 标准、Kelly-Frye 标准、Miranda。evidence 术语表两行相应改。"
+  },
+  {
+   "file": "F-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1298 行：“…弗莱标准（Kelly-Frye Standard）”，术语表作“Kelly-Frye 标准”。原文：| 新的科学方法 | *Daubert*：法官审查可靠性，普遍接受只是因素之一 | **凯利-弗莱标准**（Kelly-Frye standard）：新的科学技术须在相关的科学界获\n- 第 126 行：“…凶器这类实物（Physical Evidence）”，术语表作“实物证据”。原文：实物的状况同样可以由看到它的人直接作证。最佳证据规则的对象只是文书、录音和照片（writings, recordings, and photographs），零件、衣物、凶器这类实\n- 第 352 行：“…的规定与联邦规则（Federal Rules of Evidence）”，术语表作“联邦证据规则”。原文：加州的规定与联邦规则（Federal Rules of Evidence）大体相同，条文的编排和个别细节有区别。\n- 第 926 行：“…道伯特标准（Daubert Standard）”，术语表作“Daubert 标准”。原文：*Frye v. United States* 确立的**普遍接受**（general acceptance）标准，把新科学证据的可采性交给所属的科学界判断。*Daubert v.\n- 第 15 行：“…或推断（Inference）”，术语表作“推论”。原文：**普通证人**（lay witness）是指不以专家身份作证（not testifying as an expert）的证人。普通证人的证言要经过三层审查：证人有作证资格（com\n- 第 424 行：“…曾被定罪（Prior Conviction）”，术语表作“先前定罪”。原文：- 曾被定罪（prior conviction）。前科只能用来弹劾（impeachment）（见 [[E.2]]）。\n- Advisory Committee's Note：全科有几种译法（…委员会的注释 / …询委员会注释 / …委员会的说明 / …询委员会说明 / …会的修订说明），本文件第 256 行作“…的咨询委员会说明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficient to support a finding：全科有几种译法（…足以支持认定 / …支持认定即可），本文件第 54 行作“…证据足以支持认定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- more likely than not：全科有几种译法（…能性超过一半 / …件更可能成立 / …性大于不成立），本文件第 963 行作“…项条件更可能成立”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authenticated specimen：全科有几种译法（…经鉴真的样品 / …已鉴真的样本 / …拿样本），本文件第 237 行作“…拿样本”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- argumentative：全科有几种译法（…带有论辩色彩 / …提问只是争辩），本文件第 360 行作“…提问只是争辩”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- religious beliefs or opinions：全科有几种译法（…教信仰或见解 / …教信仰或观点），本文件第 454 行作“…的宗教信仰或观点”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- felony conviction：全科有几种译法（…的重罪定罪 / …重罪前科），本文件第 377 行作“…重罪前科”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "B-1": [
@@ -373,6 +490,24 @@
    "detail": "B.2 加州框“加州的和解规则与调解保密”（约第 586 行）写“在民事诉讼、仲裁、行政裁决等非刑事程序中既不得采纳，也不得成为证据开示的对象”。应改为“也不得成为发现的对象”，与 H-1、H-2、D-1 的“发现程序”以及民诉术语表一致。",
    "evidence": "Grep“证据开示”见 B-1:586；“发现程序”见 H-1、H-2、D-1；glossary/civpro.tsv：Discovery→发现程序。",
    "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- waiver：全书统一译作“弃权”。本文件 第 881 行“放弃**（waiver）”、第 889 行“有效的放弃”。理由：waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。\n- nonparty：全书统一译作“案外人”。本文件 第 406 行“非当事人”、第 234 行“本案当事人以外的人（nonparty）”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- independent contractor：全书统一译作“独立承揽人”。本文件 第 1227 行“独立承包人”。理由：torts 术语表和正文 48 处作“独立承揽人”；conlaw F-1、O-2 和 evidence B-1 的“独立承包商”“独立承包人”改从之。"
+  },
+  {
+   "file": "B-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 288 行：“…此推断店主有过失（Limiting Instruction）”，术语表作“限制性指示”。原文：分析：可以采纳，用途限于证明店主实际控制楼梯（admissible for the limited purpose of proving control）。控制权已经成为有争议的事\n- 第 881 行：“…放弃（Waiver）”，术语表作“弃权”。原文：被告可以**放弃**（waiver）本条的保护，放弃必须是明知而且自愿的（knowing and voluntary）。*United States v. Mezzanatto* \n- admissible：全科有几种译法（…证言可采 / …才可采 / …通常可以采纳 / …承认可以采纳 / …可以采纳 / …可采），本文件第 229 行作“…通常可以采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- inadmissible：全科有几种译法（…不可采纳 / …不可采 / …本身不可采纳 / …则上不可采纳），本文件第 200 行作“…不可采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- Advisory Committee's Note：全科有几种译法（…委员会的注释 / …询委员会注释 / …委员会的说明 / …询委员会说明 / …会的修订说明），本文件第 250 行作“…咨询委员会的说明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- case-in-chief：全科有几种译法（…方在举证阶段 / …己的举证阶段 / …举证阶段 / …算在主诉举证 / …否在举证阶段），本文件第 885 行作“…许检方在举证阶段”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- nonparty：全科有几种译法（…事人以外的人 / …证人和案外人 / …可以是案外人），本文件第 234 行作“…案当事人以外的人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- public office：全科有几种译法（…公共机构 / …权的公共机关 / …向公共机关），本文件第 566 行作“…公共机构”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- judgment of conviction：全科有几种译法（…定罪判决 / …接出示判决书 / …刑事定罪判决），本文件第 811 行作“…定罪判决”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- prohibited purposes：全科有几种译法（…止的证明目的 / …种禁止的用途），本文件第 57 行作“…出禁止的证明目的”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- fault：全科有几种译法（…之名证明过错 / …的是过错归属），本文件第 71 行作“…用途之名证明过错”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- no claim had yet been made：全科有几种译法（…提出任何要求 / …没有谈到赔偿），本文件第 431 行作“…没有提出任何要求”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- said nothing：全科有几种译法（…一句话没说 / …害人没有说话），本文件第 1033 行作“…一句话没说”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- agency：全科有几种译法（…存在代理关系 / …理由来自代理），本文件第 1229 行作“…之间存在代理关系”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "D-2": [
@@ -399,11 +534,20 @@
   {
    "file": "D-2",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- self-defense：全书统一译作“自卫”。本文件 第 187 行“正当防卫”、第 190 行“正当防卫”、第 192 行“正当防卫”、第 245 行“正当防卫”、第 247 行“正当防卫”、第 274 行“正当防卫”、第 284 行“正当防卫”、第 641 行“正当防卫”、第 648 行“正当防卫”、第 657 行“正当防卫”、第 658 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。"
+  },
+  {
+   "file": "D-2",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- intent：全科有几种译法（…故意 / …意图），本文件第 317 行作“…故意”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- intent：全科有几种译法（…看作证明故意 / …故意 / …意图），本文件第 321 行作“…故意”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- knowledge：全科有几种译法（…知情 / …来证明他明知），本文件第 324 行作“…知情”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "E-1": [
@@ -416,6 +560,24 @@
    "detail": "例题“揽下全部责任的陈述”的分析（约第 294 行）写“假如女子主张反对自证其罪特权、法院认定特权适用，她就属于不能出庭”。应改为“主张不自证其罪特权”，与术语表、H.6 标题及该句所指向的 G.3(g)、G.3(h)（G-4 用“不自证其罪特权”）一致。",
    "evidence": "Grep“反对自证其罪”见 E-1:294；G-4:336 “最常见的是不自证其罪特权（见 [[H.6]]）”；glossary/evidence.tsv。",
    "lens": "consistency"
+  },
+  {
+   "file": "E-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 305 行“预审（”、第 267 行“言、预审”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 1146 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
+  },
+  {
+   "file": "E-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…未定罪的具体行为（Specific Instances of Conduct）”，术语表作“具体行为事例”。原文：**弹劾**（impeachment）是在审判中攻击证人的**可信性**（credibility），使事实认定者（trier of fact）不相信或者少相信他的证言。本章按弹劾的\n- 第 650 行：“…未定罪的具体行为（Specific Instances of Conduct）”，术语表作“具体行为事例”。原文：“证人否认之后，提问方必须接受回答，不得另行举证”（the examiner is bound by the witness's denial and may not offer \n- 第 85 行：“…设法恢复其可信性（Rehabilitation）”，术语表作“恢复可信性”。原文：- 证人的可信性受到攻击之后，传唤方才可以设法恢复其可信性（rehabilitation）。支持诚实品格的名声或意见证据，要等诚实品格受到攻击才可采纳；仅以先前不一致陈述或偏见弹劾\n- 第 106 行：“…联邦规则（Federal Rules of Evidence）”，术语表作“联邦证据规则”。原文：- 先前不一致陈述：加州一直允许把证人的先前不一致陈述作为实体证据，不要求宣誓（`Cal. Evid. Code § 1235`）；联邦规则（Federal Rules of Ev\n- 第 305 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：2026 年修订以前编写的练习题按旧条文设计，标准答案常常是“可以用于弹劾，但不能作为实体证据，因为陈述不是在正式程序中宣誓作出的”（admissible to impeach b\n- case-in-chief：全科有几种译法（…方在举证阶段 / …己的举证阶段 / …举证阶段 / …算在主诉举证 / …否在举证阶段），本文件第 419 行作“…举证阶段”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- corroborating circumstances：全科有几种译法（…须有佐证情况 / …任的须有佐证 / …要有佐证情况 / …佐证情况），本文件第 369 行作“…件中须有佐证情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- alibi：全科有几种译法（…作不在场证明 / …时自己在外地 / …有不在场证明 / …州），本文件第 172 行作“…自己有不在场证明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- not offered for its truth：全科有几种译法（…话的内容为真 / …明其内容真实 / …证明内容为真），本文件第 227 行作“…这句话的内容为真”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- under penalty of perjury：全科有几种译法（…罪的罚则之下 / …陈述经过宣誓 / …伪证要受处罚），本文件第 253 行作“…伪证罪的罚则之下”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- indictment：全科有几种译法（…起诉书 / …和起诉 / …此签发起诉书），本文件第 746 行作“…和起诉”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- religious beliefs or opinions：全科有几种译法（…教信仰或见解 / …教信仰或观点），本文件第 84 行作“…的宗教信仰或见解”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- subject to recall：全科有几种译法（…留在法院待命 / …可以召回 / …随时可以召回），本文件第 612 行作“…让她留在法院待命”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- cumulative evidence：全科有几种译法（…只是重复举证 / …重复的证据 / …是重复的证据），本文件第 645 行作“…文件只是重复举证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- right to counsel：全科有几种译法（…被告的律师权 / …律师在场权），本文件第 754 行作“…侵犯被告的律师权”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pendency of an appeal：全科有几种译法（…上诉未决 / …决正在上诉的），本文件第 886 行作“…上诉未决”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pending charges：全科有几种译法（…者有指控未决 / …待决的指控），本文件第 942 行作“…间或者有指控未决”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "E-2": [
@@ -438,6 +600,24 @@
    "detail": "E.6 表“按用途决定可采性的四条规则”中 FRE 407 一行（约第 778 行）写“过失、有责行为、产品缺陷、警示的必要”。B-1 的 B.1 规则框和正文（8 处）以及 A-1 的政策性排除概览（2 处）都把 culpable conduct 译为“可归责的行为”。应改为“过失、可归责的行为、产品或设计缺陷、警示的必要”。",
    "evidence": "Grep“可归责的行为|有责行为|有过错的行为”：A-1:122/151、B-1:121/145/164/203/262/335/354/1105 用“可归责的行为”；E-2:778“有责行为”；P1-1:319“有过错的行为”。",
    "lens": "consistency"
+  },
+  {
+   "file": "E-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 1139 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 872 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "E-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1276 行：“…不诚实的具体行为（Specific Instances of Conduct）”，术语表作“具体行为事例”。原文：陈述人的诚实品格同样可以用不诚实的具体行为（specific instances of conduct）来攻击。陈述人不在庭上，提问的对象只能是转述其陈述的在庭证人，提问方须有善意\n- 第 366 行：“…控相关的品格特点（Pertinent Trait）”，术语表作“相关品格特点”。原文：刑事被告一旦出庭作证，就和其他证人一样。检方可以攻击他的诚实品格，不需要等被告先提出自己的品格证据；但攻击的只能是诚实这一项，不能借机证明他暴力或者有犯罪倾向（criminal p\n- 第 1281 行：“…检方依共谋者陈述（Coconspirator Statement）”，术语表作“共谋者的陈述”。原文：检方依共谋者陈述（coconspirator statement）的规则，通过一名在庭证人提出了未出庭共谋者的庭外陈述。辩方在交叉询问该证人时问：“你知不知道，说这句话的人曾在贷款\n- weight：全科有几种译法（…缺陷是证明力 / …证明力 / …以按其证明力 / …它的证明力 / …话有多大分量 / …只影响证明力），本文件第 656 行作“…力有缺陷是证明力”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- not offered for its truth：全科有几种译法（…话的内容为真 / …明其内容真实 / …证明内容为真），本文件第 777 行作“…为证明其内容真实”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perception：全科有几种译法（…感知 / …也不存在观察），本文件第 581 行作“…感知”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- judgment of conviction：全科有几种译法（…定罪判决 / …接出示判决书 / …刑事定罪判决），本文件第 276 行作“…以直接出示判决书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- religious beliefs or opinions：全科有几种译法（…教信仰或见解 / …教信仰或观点），本文件第 897 行作“…的宗教信仰或观点”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- accomplice：全科有几种译法（…一名同案犯 / …他的同伙），本文件第 810 行作“…一名同案犯”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- volunteered：全科有几种译法（…顺口说了一句 / …己主动作出的），本文件第 1049 行作“…人自己主动作出的”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pending charges：全科有几种译法（…者有指控未决 / …待决的指控），本文件第 761 行作“…待决的指控”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- outside the presence of the jury：全科有几种译法（…审团不在场时 / …陪审团退席后），本文件第 112 行作“…在陪审团不在场时”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perjury：全科有几种译法（…此被判伪证罪 / …如伪证），本文件第 204 行作“…已因此被判伪证罪”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- felony conviction：全科有几种译法（…的重罪定罪 / …重罪前科），本文件第 300 行作“…的重罪定罪”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- leniency：全科有几种译法（…减轻处罚 / …可以从宽处理），本文件第 773 行作“…减轻处罚”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- admission of a party：全科有几种译法（…当事人的自认 / …人本人的陈述），本文件第 1360 行作“…州把当事人的自认”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "C-1": [
@@ -464,11 +644,20 @@
   {
    "file": "C-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- nonparty：全书统一译作“案外人”。本文件 第 614 行“非当事人”。理由：采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 512 行“保管人”、第 528 行“保管人”、第 530 行“保管人”、第 557 行“保管人”、第 564 行“保管人”、第 569 行“保管人”、第 574 行“保管人”、第 614 行“保管人”、第 783 行“保管人”、第 930 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。\n- confession：全书统一译作“供述”。本文件 第 1208 行“认罪陈述（confession）”。理由：criminal 和 evidence 正文作“供述”（450 余处），evidence C-1、G-4 两处带英文注的“认罪陈述”“认罪供述”改从之。"
+  },
+  {
+   "file": "C-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 374 行：“…笔迹专家（Expert Witness）”，术语表作“专家证人”。原文：- 专家比对。笔迹专家（expert witness）把有争议的笔迹与已鉴真的样本（authenticated specimen）比对（`FRE 901(b)(3)`）。专家可以专\n- 第 528 行：“…也没有保管人（Custodian）”，术语表作“记录保管人”。原文：原告主张一块土地登记在自己名下，提交了县登记处产权登记簿某一页的复印件。复印件上没有印章，没有官员签名，也没有保管人（custodian）出具的证明（not certified a\n- 第 883 行：“…其他法域录取证言（Deposition）”，术语表作“证言录取”。原文：司法程序无法取得（not obtainable by judicial process）。原件无法通过任何可用的司法程序取得。典型的情形是原件在第三人手中，而该第三人不受法院**传"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 374 行：“…笔迹专家（Expert Witness）”，术语表作“专家证人”。原文：- 专家比对。笔迹专家（expert witness）把有争议的笔迹与已鉴真的样本（authenticated specimen）比对（`FRE 901(b)(3)`）。专家可以专\n- 第 784 行：“…来唤起证人的记忆（Present Recollection Refreshed）”，术语表作“唤起记忆”。原文：- 文件只用来唤起证人的记忆（present recollection refreshed），没有作为证据提交（见 [[F.1]]）。\n- opinion testimony：全科有几种译法（…意见证言 / …或意见证言 / …发表什么意见），本文件第 982 行作“…意见证言”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- confession：全科有几种译法（…来的认罪陈述 / …供述 / …同被告的供述 / …夹在认罪供述），本文件第 1208 行作“…他后来的认罪陈述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pleadings：全科有几种译法（…和双方的诉答 / …对方在诉状 / …在本案的诉状），本文件第 132 行作“…对方在诉状”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authenticated specimen：全科有几种译法（…经鉴真的样品 / …已鉴真的样本 / …拿样本），本文件第 374 行作“…迹与已鉴真的样本”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- stipulation：全科有几种译法（…能靠一项承认 / …性达成了约定 / …双方的约定），本文件第 133 行作“…真实性达成了约定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- argumentative：全科有几种译法（…带有论辩色彩 / …提问只是争辩），本文件第 955 行作“…或者带有论辩色彩”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- to show notice：全科有几种译法（…知道召回的事 / …事先收到警告 / …店员事先知情），本文件第 596 行作“…已经知道召回的事”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- indictment：全科有几种译法（…起诉书 / …和起诉 / …此签发起诉书），本文件第 903 行作“…起诉书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- context：全科有几种译法（…来说明上下文 / …语境），本文件第 1188 行作“…需用来说明上下文”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-1": [
@@ -495,11 +684,20 @@
   {
    "file": "G-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- self-defense：全书统一译作“自卫”。本文件 第 943 行“正当防卫”、第 966 行“正当防卫”、第 968 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 176 行“预审（”、第 306 行“预审（”、第 515 行“预审（”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 505 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "G-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- memory：全科有几种译法（…记忆 / …不必依靠记忆 / …不记得），本文件第 221 行作“…记忆”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perception：全科有几种译法（…感知 / …也不存在观察），本文件第 221 行作“…感知”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- redaction：全科有几种译法（…从文件中删去 / …删改），本文件第 545 行作“…部分从文件中删去”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 267 行：“…外陈述人是否可信（Credibility）”，术语表作“可信性”。原文：庭外陈述的陈述人没有经过这三种检验。出庭的证人只知道有人说过这句话，不知道说得对不对。因此，只有当证据的证明力依赖庭外陈述人是否可信（credibility）时，才有传闻问题。\n- 第 176 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：- 证言性陈述包括：在大陪审团（grand jury）、预审（preliminary hearing）或先前审判中的证言；警察询问（police interrogation）中以查\n- 第 306 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：- 传闻规则不适用于法院对可采性前提事实的认定（preliminary questions of admissibility，`FRE 104(a)`），也不适用于大陪审团（gra\n- 第 515 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：- 在另一案件的审判、预审（preliminary hearing）或大陪审团（grand jury）程序中的证言；\n- inadmissible：全科有几种译法（…不可采纳 / …不可采 / …本身不可采纳 / …则上不可采纳），本文件第 10 行作“…闻原则上不可采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- weight：全科有几种译法（…缺陷是证明力 / …证明力 / …以按其证明力 / …它的证明力 / …话有多大分量 / …只影响证明力），本文件第 305 行作“…者可以按其证明力”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- under penalty of perjury：全科有几种译法（…罪的罚则之下 / …陈述经过宣誓 / …伪证要受处罚），本文件第 124 行作“…先前陈述经过宣誓”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- perception：全科有几种译法（…感知 / …也不存在观察），本文件第 246 行作“…感知”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- to show notice：全科有几种译法（…知道召回的事 / …事先收到警告 / …店员事先知情），本文件第 284 行作“…店员事先收到警告”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- offered to prove the truth of the matter asserted：全科有几种译法（…明其内容属实 / …所述内容为真 / …明其内容为真），本文件第 10 行作“…来证明其内容属实”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- said nothing：全科有几种译法（…一句话没说 / …害人没有说话），本文件第 463 行作“…被害人没有说话”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- context：全科有几种译法（…来说明上下文 / …语境），本文件第 1150 行作“…语境”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- overruled：全科有几种译法（…法官驳回 / …异议不成立），本文件第 499 行作“…异议不成立”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- in an individual or representative capacity：全科有几种译法（…代表身份所作 / …份或代表身份），本文件第 127 行作“…或以代表身份所作”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- against interest：全科有几种译法（…时对自己不利 / …陈述违背利益），本文件第 127 行作“…作出时对自己不利”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- adoption by silence：全科有几种译法（…形下保持沉默 / …以沉默为采纳），本文件第 128 行作“…的情形下保持沉默”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authorized to make a statement on the subject：全科有几种译法（…发言的人所作 / …某一事项发言），本文件第 129 行作“…事项发言的人所作”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- during and in furtherance of the conspiracy：全科有几种译法（…推进共谋而作 / …推进共谋而说），本文件第 131 行作“…为推进共谋而作”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- police interrogation：全科有几种译法（…警察询问 / …是在警察讯问），本文件第 176 行作“…警察询问”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- child abuse or neglect：全科有几种译法（…被忽视的儿童 / …受虐待或忽视），本文件第 195 行作“…待或被忽视的儿童”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- not admissible：全科有几种译法（…传闻不可采纳 / …不可采），本文件第 213 行作“…传闻不可采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- demeanor：全科有几种译法（…察证人的举止 / …作证时的神态），本文件第 246 行作“…面观察证人的举止”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- regularly conducted activity：全科有几种译法（…常性业务活动 / …性业务活动中），本文件第 505 行作“…在经常性业务活动”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- charge of recent fabrication：全科有几种译法（…近期捏造证言 / …期捏造的指控），本文件第 541 行作“…称他近期捏造证言”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-2": [
@@ -522,6 +720,24 @@
    "detail": "例题“审讯室里的供述”（约第 1074 行）写“甲和乙被分案审理”。G-6 G.4(a) 定义为“**分开审理**（severance）”，P1-1 也写“把两名被告分开审理”，刑法科术语表 Severance→分开审理。应改为“甲和乙被分开审理”。",
    "evidence": "Grep“分案审理|分开审理”：G-2:1074 对 G-6:345、P1-1:376；glossary/criminal.tsv。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 912 行“预审、”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 798 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 704 行“罚金”、第 706 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 679 行：“…际采取的补救措施（Subsequent Remedial Measures）”，术语表作“事后补救措施”。原文：| [[B.1]]<br>`FRE 407`<br>remedial measures | 事后实际采取的补救措施（subsequent remedial measures），不得\n- 第 164 行：“…按联邦规则（Federal Rules of Evidence）”，术语表作“联邦证据规则”。原文：选择题的选项常把这两种表述并列。按联邦规则（Federal Rules of Evidence），对方当事人的陈述（包括共谋者的陈述）和证人的先前陈述应当选“不是传闻”（not h\n- 第 195 行：“…主张特权获准（Privilege）”，术语表作“特权”。原文：`FRE 804` 的例外以陈述人不能出庭为条件。不能出庭有五种情形（`FRE 804(a)`，见 [[G.3(g)]]）：主张特权获准（privilege），经法院命令仍拒绝作证\n- 第 562 行：“…是否处于激动之下（Excited Utterance）”，术语表作“激动陈述”。原文：\"items\": [\"特权是否成立 privilege\", \"专家是否具备资格 expert qualification\", \"陈述人是否处于激动之下（excited uttera\n- 第 562 行：“…是否相信死亡迫近（Dying Declaration）”，术语表作“临终陈述”。原文：\"items\": [\"特权是否成立 privilege\", \"专家是否具备资格 expert qualification\", \"陈述人是否处于激动之下（excited uttera\n- 第 800 行：“…不是供述能否采纳（Admissibility）”，术语表作“可采性”。原文：刑事诉讼中，只有被告人供述、没有其他证据的，不能认定被告人有罪（`《刑事诉讼法》第 55 条`）。美国法上与之相近的是供述须有佐证的规则（corroboration rule, o\n- admissible：全科有几种译法（…证言可采 / …才可采 / …通常可以采纳 / …承认可以采纳 / …可以采纳 / …可采），本文件第 345 行作“…可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- inadmissible：全科有几种译法（…不可采纳 / …不可采 / …本身不可采纳 / …则上不可采纳），本文件第 307 行作“…不可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- Advisory Committee's Note：全科有几种译法（…委员会的注释 / …询委员会注释 / …委员会的说明 / …询委员会说明 / …会的修订说明），本文件第 599 行作“…委员会的修订说明”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- weight：全科有几种译法（…缺陷是证明力 / …证明力 / …以按其证明力 / …它的证明力 / …话有多大分量 / …只影响证明力），本文件第 345 行作“…这句话有多大分量”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficient to support a finding：全科有几种译法（…足以支持认定 / …支持认定即可），本文件第 1187 行作“…足以支持认定即可”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- case-in-chief：全科有几种译法（…方在举证阶段 / …己的举证阶段 / …举证阶段 / …算在主诉举证 / …否在举证阶段），本文件第 442 行作“…方能否在举证阶段”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- corroborating circumstances：全科有几种译法（…须有佐证情况 / …任的须有佐证 / …要有佐证情况 / …佐证情况），本文件第 205 行作“…事责任的须有佐证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- sufficiency：全科有几种译法（…是充分性 / …证据是否充分 / …充分性），本文件第 800 行作“…的是证据是否充分”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- confession：全科有几种译法（…来的认罪陈述 / …供述 / …同被告的供述 / …夹在认罪供述），本文件第 314 行作“…的共同被告的供述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- under penalty of perjury：全科有几种译法（…罪的罚则之下 / …陈述经过宣誓 / …伪证要受处罚），本文件第 904 行作“…作伪证要受处罚”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …自知将死 / …马上就要死去），本文件第 204 行作“…述人相信死亡迫近”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of memory：全科有几种译法（…不记得 / …记得有关事项），本文件第 195 行作“…不记得”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pleadings：全科有几种译法（…和双方的诉答 / …对方在诉状 / …在本案的诉状），本文件第 362 行作“…事人在本案的诉状”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- stipulation：全科有几种译法（…能靠一项承认 / …性达成了约定 / …双方的约定），本文件第 362 行作“…双方的约定”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- nonparty：全科有几种译法（…事人以外的人 / …证人和案外人 / …可以是案外人），本文件第 310 行作“…证人和案外人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- public office：全科有几种译法（…公共机构 / …权的公共机关 / …向公共机关），本文件第 676 行作“…执法权的公共机关”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- notice：全科有几种译法（…否遵守了通知 / …先得到了警告 / …人收到过通知），本文件第 111 行作“…甲事先得到了警告”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- subject to recall：全科有几种译法（…留在法院待命 / …可以召回 / …随时可以召回），本文件第 857 行作“…可以召回”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- offered against an opposing party：全科有几种译法（…该当事人不利 / …人不利的陈述），本文件第 63 行作“…来对该当事人不利”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- death or illness：全科有几种译法（…死亡或患病 / …疾病不能到庭 / …死亡或疾病），本文件第 195 行作“…死亡或患病”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of trustworthiness：全科有几种译法（…明缺乏可信性 / …证明其不可信 / …况缺乏可信性），本文件第 217 行作“…方证明缺乏可信性”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- reliable authority：全科有几种译法（…靠的权威著作 / …为可靠的权威 / …可靠的权威），本文件第 221 行作“…是可靠的权威著作”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- no claim had yet been made：全科有几种译法（…提出任何要求 / …没有谈到赔偿），本文件第 692 行作“…当时没有谈到赔偿”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- agency：全科有几种译法（…存在代理关系 / …理由来自代理），本文件第 1273 行作“…它的理由来自代理”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- right to counsel：全科有几种译法（…被告的律师权 / …律师在场权），本文件第 1204 行作“…律师在场权”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- leniency：全科有几种译法（…减轻处罚 / …可以从宽处理），本文件第 1216 行作“…货源可以从宽处理”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- admission of a party：全科有几种译法（…当事人的自认 / …人本人的陈述），本文件第 759 行作“…当事人本人的陈述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- in an individual or representative capacity：全科有几种译法（…代表身份所作 / …份或代表身份），本文件第 324 行作“…人身份或代表身份”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- adoption by silence：全科有几种译法（…形下保持沉默 / …以沉默为采纳），本文件第 372 行作“…以沉默为采纳”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authorized to make a statement on the subject：全科有几种译法（…发言的人所作 / …某一事项发言），本文件第 458 行作“…人就某一事项发言”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- child abuse or neglect：全科有几种译法（…被忽视的儿童 / …受虐待或忽视），本文件第 215 行作“…描述受虐待或忽视”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- regularly conducted activity：全科有几种译法（…常性业务活动 / …性业务活动中），本文件第 217 行作“…经常性业务活动中”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- charge of recent fabrication：全科有几种译法（…近期捏造证言 / …期捏造的指控），本文件第 1052 行作“…了近期捏造的指控”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- admissions：全科有几种译法（…当事人的陈述 / …统称自认），本文件第 178 行作“…归于当事人的陈述”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- absence：全科有几种译法（…传唤不到 / …没有到庭），本文件第 195 行作“…传唤不到”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- similar interest and motive：全科有几种译法（…的利益和动机 / …机与现在相似），本文件第 203 行作“…相似的利益和动机”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authenticity is established：全科有几种译法（…并已鉴真 / …实性已经确立），本文件第 220 行作“…并已鉴真”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- successor in interest：全科有几种译法（…延伸到继受人 / …的权利承继人），本文件第 583 行作“…效力延伸到继受人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-3": [
@@ -538,25 +754,32 @@
   {
    "file": "G-3",
    "code": "",
-   "topic": "术语与术语表不一致（检查工具发现）",
+   "topic": "全书术语译名统一（总编决定）",
    "kind": "contradiction",
-   "severity": "low",
+   "severity": "medium",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- general cause：全科有几种译法（…一般原因 / …理相关的起因），本文件第 1093 行作“…一般原因”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
-  }
- ],
- "G-5": [
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 375 行“陪审团审判”、第 377 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- mortgage：全书统一译作“按揭”。本文件 第 366 行“抵押文书”。理由：property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 818 行“保管人”、第 823 行“保管人”、第 835 行“保管人”、第 874 行“保管人”、第 908 行“保管人”、第 910 行“保管人”、第 917 行“保管人”、第 922 行“保管人”、第 924 行“保管人”、第 989 行“保管人”、第 999 行“保管人”、第 1009 行“保管人” 等共 21 处。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
   {
-   "file": "G-5",
+   "file": "G-3",
    "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- memory：全科有几种译法（…记忆 / …不必依靠记忆 / …不记得），本文件第 307 行作“…不记得”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 94 行：“…权并得到法院认可（Privilege）”，术语表作“特权”。原文：`FRE 804(b)` 的各项例外要求提出方（proponent）先证明陈述人不能出庭。**不能出庭**（unavailability）限于 `FRE 804(a)` 列举的五种\n- weight：全科有几种译法（…缺陷是证明力 / …证明力 / …以按其证明力 / …它的证明力 / …话有多大分量 / …只影响证明力），本文件第 408 行作“…只影响证明力”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- corroborating circumstances：全科有几种译法（…须有佐证情况 / …任的须有佐证 / …要有佐证情况 / …佐证情况），本文件第 211 行作“…还要有佐证情况”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- under penalty of perjury：全科有几种译法（…罪的罚则之下 / …陈述经过宣誓 / …伪证要受处罚），本文件第 217 行作“…这一陈述经过宣誓”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- believing death to be imminent：全科有几种译法（…相信死亡迫近 / …自知将死 / …马上就要死去），本文件第 201 行作“…自知将死”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of memory：全科有几种译法（…不记得 / …记得有关事项），本文件第 94 行作“…称不记得有关事项”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- public office：全科有几种译法（…公共机构 / …权的公共机关 / …向公共机关），本文件第 333 行作“…向公共机关”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- judgment of conviction：全科有几种译法（…定罪判决 / …接出示判决书 / …刑事定罪判决），本文件第 370 行作“…刑事定罪判决”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- accomplice：全科有几种译法（…一名同案犯 / …他的同伙），本文件第 99 行作“…他的同伙”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- offered to prove the truth of the matter asserted：全科有几种译法（…明其内容属实 / …所述内容为真 / …明其内容为真），本文件第 19 行作“…证明所述内容为真”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- death or illness：全科有几种译法（…死亡或患病 / …疾病不能到庭 / …死亡或疾病），本文件第 94 行作“…亡或疾病不能到庭”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of trustworthiness：全科有几种译法（…明缺乏可信性 / …证明其不可信 / …况缺乏可信性），本文件第 332 行作“…没有证明其不可信”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- reliable authority：全科有几种译法（…靠的权威著作 / …为可靠的权威 / …可靠的权威），本文件第 408 行作“…确认为可靠的权威”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- pendency of an appeal：全科有几种译法（…上诉未决 / …决正在上诉的），本文件第 383 行作“…判决正在上诉的”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- during and in furtherance of the conspiracy：全科有几种译法（…推进共谋而作 / …推进共谋而说），本文件第 210 行作“…为推进共谋而说”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- not admissible：全科有几种译法（…传闻不可采纳 / …不可采），本文件第 19 行作“…不可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- authenticity is established：全科有几种译法（…并已鉴真 / …实性已经确立），本文件第 339 行作“…真实性已经确立”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- general cause：全科有几种译法（…一般原因 / …理相关的起因），本文件第 1160 行作“…一般原因”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "D-1": [
+  {
+   "file": "D-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- initial aggressor / first aggressor：全书统一译作“最初侵害人”。本文件 第 728 行“先动手的一方**（first aggressor）”、第 112 行“被害人先动手 first aggressor 的证据”。理由：采纳两位审稿人的意见。aggressor 是先使用或威胁使用不法武力的人，不是“挑衅”的人；“挑衅”在本书专指 provocation（充分挑衅、激情杀人），criminal B-1 里这个意义上的“挑衅者”不动。“侵害人”与中文刑法“不法侵害人”相应，含义准确。criminal F-1 里单用的“挑衅者”指 aggressor 的（已列出）一并改；evidence 里 FRE 404(a)(2)(C) 的 first aggressor 是同一概念，术语处写“最初侵害人”，叙事中的“先动手”可以保留。criminal、torts 术语表相应改。\n- self-defense：全书统一译作“自卫”。本文件 第 298 行“正当防卫”、第 463 行“正当防卫”、第 548 行“正当防卫”、第 589 行“正当防卫”、第 604 行“正当防卫”、第 619 行“正当防卫”、第 643 行“正当防卫”、第 648 行“正当防卫”、第 658 行“正当防卫”、第 671 行“正当防卫”、第 698 行“正当防卫”、第 730 行“正当防卫”。理由：中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。\n- sexual assault：全书统一译作“性侵”。本文件 第 906 行“性侵害”。理由：正文 86 处作“性侵”，13 处作“性侵害”，取多数；criminal C-2 作为罪名处写“性侵罪”。"
+  },
   {
    "file": "D-1",
    "code": "",
@@ -564,7 +787,27 @@
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- first aggressor：全科有几种译法（…先动手的一方 / …被害人先动手），本文件第 644 行作“…先动手的一方”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 195 行：“…和具体行为（Specific Instances of Conduct）”，术语表作“具体行为事例”。原文：- 名声（reputation）、意见（opinion）和具体行为（specific instances of conduct）三种形式，只要用来推断行为，都受禁止；用本案以外的具\n- 第 489 行：“…告的某一具体行为（Specific Instances of Conduct）”，术语表作“具体行为事例”。原文：- 交叉询问（cross-examine）辩方的品格证人，问他是否听说过（\"Have you heard\"）或知道（\"Do you know\"）被告的某一具体行为（specific\n- 第 890 行：“…外针对检方用物证（Physical Evidence）”，术语表作“实物证据”。原文：第一项例外针对检方用物证（physical evidence）证明被告实施了性行为的情形。检方主张精液或伤痕来自被告，被告就必须有机会证明它们另有来源。\n- admissible：全科有几种译法（…证言可采 / …才可采 / …通常可以采纳 / …承认可以采纳 / …可以采纳 / …可采），本文件第 235 行作“…可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- inadmissible：全科有几种译法（…不可采纳 / …不可采 / …本身不可采纳 / …则上不可采纳），本文件第 203 行作“…不可采”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- case-in-chief：全科有几种译法（…方在举证阶段 / …己的举证阶段 / …举证阶段 / …算在主诉举证 / …否在举证阶段），本文件第 337 行作“…在自己的举证阶段”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- self-defense：全科有几种译法（…主张正当防卫 / …被告主张自卫 / …正当防卫），本文件第 298 行作“…被告主张正当防卫”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- alibi：全科有几种译法（…作不在场证明 / …时自己在外地 / …有不在场证明 / …州），本文件第 746 行作“…案发时自己在外地”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- opinion testimony：全科有几种译法（…意见证言 / …或意见证言 / …发表什么意见），本文件第 470 行作“…或意见证言”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- intent：全科有几种译法（…看作证明故意 / …故意 / …意图），本文件第 247 行作“…行为看作证明故意”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- notice：全科有几种译法（…否遵守了通知 / …先得到了警告 / …人收到过通知），本文件第 60 行作“…是否遵守了通知”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- knowledge：全科有几种译法（…知情 / …来证明他明知），本文件第 94 行作“…知情”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- undue delay：全科有几种译法（…不当拖延 / …拖延时间），本文件第 208 行作“…拖延时间”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- unfair surprise：全科有几种译法（…遭到突然袭击 / …对方措手不及），本文件第 208 行作“…并使对方措手不及”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- homicide case：全科有几种译法（…件为杀人案件 / …杀人案），本文件第 728 行作“…是案件为杀人案件”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- first aggressor：全科有几种译法（…先动手的一方 / …被害人先动手），本文件第 728 行作“…先动手的一方”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- accident：全科有几种译法（…枪时意外走火 / …意外），本文件第 746 行作“…己擦枪时意外走火”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "G-5": [
+  {
+   "file": "G-5",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/evidence.tsv 已按决定更新，以它为准。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 354 行“预审<”、第 515 行“预审中”、第 511 行“预审与”、第 513 行“预审*”、第 513 行“预审证”、第 513 行“预审只”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- bailee（contracts 正文）：全书统一译作“受寄人”。本文件 第 1004 行“保管人”。理由：torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+  },
+  {
+   "file": "G-5",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 513 行：“…预审（Preliminary Hearing）”，术语表作“预审听证”。原文：**预审**（preliminary hearing）中，被告有律师在场并可以交叉询问，预审证言属于听证中的证言。预审只决定有没有**相当理由**（probable cause）把\n- lack of memory：全科有几种译法（…不记得 / …记得有关事项），本文件第 321 行作“…不记得”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- notice：全科有几种译法（…否遵守了通知 / …先得到了警告 / …人收到过通知），本文件第 858 行作“…明某人收到过通知”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- offered to prove the truth of the matter asserted：全科有几种译法（…明其内容属实 / …所述内容为真 / …明其内容为真），本文件第 56 行作“…来证明其内容为真”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- lack of trustworthiness：全科有几种译法（…明缺乏可信性 / …证明其不可信 / …况缺乏可信性），本文件第 988 行作“…他情况缺乏可信性”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- reliable authority：全科有几种译法（…靠的权威著作 / …为可靠的权威 / …可靠的权威），本文件第 712 行作“…可靠的权威”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- continuance：全科有几种译法（…延期审理 / …可以准许延期），本文件第 1257 行作“…院还可以准许延期”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- demeanor：全科有几种译法（…察证人的举止 / …作证时的神态），本文件第 294 行作“…证人作证时的神态”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- similar interest and motive：全科有几种译法（…的利益和动机 / …机与现在相似），本文件第 646 行作“…和动机与现在相似”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- successor in interest：全科有几种译法（…延伸到继受人 / …的权利承继人），本文件第 645 行作“…出者的权利承继人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ]
 }

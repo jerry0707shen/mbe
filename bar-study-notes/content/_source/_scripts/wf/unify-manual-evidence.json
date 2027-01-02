@@ -1,0 +1,12 @@
+[
+ {
+  "from": "evidence/G-2",
+  "file": "glossary/evidence.tsv",
+  "change": "建议补充，不是必须：证据法术语表现在没有 Confession 和 Severance 两条，而 F-3 第 233 行、G-6 第 366 行已经分别以加粗术语“**供述**（confession）”“**分开审理**（severance）”作了定义，这次的两处异译正是出在术语表没有收录的词上。可按字母顺序补两行（制表符分隔）：在“Conditional Relevance\t条件相关性”之后、“Confidential Communication\t秘密交流”之前加“Confession\t供述”；在“Similar Motive\t相似的动机”之前加“Severance\t分开审理”（与 glossary/criminal.tsv 第 321 行一致）。G-6、P1-1、F-3 的正文用语已经正确，不需要改。"
+ },
+ {
+  "from": "evidence/G-4",
+  "file": "glossary/evidence.tsv",
+  "change": "术语表里没有这两个词，建议补两行，免得再出现两种译法：“Clear and Convincing Evidence\t清楚且令人信服的证据”（conlaw、criminal、torts 三科的术语表已有同样的一行）和“Joint Trial\t合并审判”。"
+ }
+]

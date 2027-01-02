@@ -10,6 +10,41 @@
      "text": "刑法上的攻击罪（assault）有两种形态：使人预期即将被接触，或者殴击未遂。后一种不要求被害人察觉，所以室友持冰锥潜入、从背后挥拳打空，都可能构成犯罪（见 [[criminal:C.8]]）。侵权法上的威吓没有“未遂”这一形态，原告没有察觉就不成立。"
     }
    ],
+   "D-1": [
+    {
+     "line": 10,
+     "en": "Imputed Negligence",
+     "found": "人的过失在什么情况下归于原告",
+     "glossary": "他人过失的归责",
+     "text": "原告证明了过失（negligence）的全部要件，被告仍然可以用原告一方的行为来抗辩。这类抗辩有两种：原告没有为自身安全尽到合理注意（reasonable care）的，按**与有过失**（contributory negligence）或**比较过失**（comparative negligence）处理；原告明知某"
+    },
+    {
+     "line": 91,
+     "en": "Duty",
+     "found": "是否负有义务",
+     "glossary": "注意义务",
+     "text": "原告有没有过失、过错占多大比例、是否明知并自愿接受了风险，通常是事实问题（question of fact），由陪审团认定。主要自甘风险（primary assumption of risk）是例外：在把它当作义务问题的法域，被告对活动的固有风险（inherent risks）是否负有义务（duty），是由法院决定的法"
+    },
+    {
+     "line": 1048,
+     "en": "Duty",
+     "found": "风险本来就不负保护原告的义务",
+     "glossary": "注意义务",
+     "text": "**主要自甘风险**（primary assumption of risk）针对的是活动本身的固有风险（inherent risk）：被告对这种风险本来就不负保护原告的义务（duty），或者说没有违反义务（no breach of duty）。它名为抗辩，否定的其实是过失的义务要件，所以在比较过失法域仍然使原告完全不能"
+    },
+    {
+     "line": 91,
+     "en": "question of fact",
+     "found": "通常是事实问题",
+     "glossary": null,
+     "variants": [
+      "常是事实问题",
+      "团认定的事实",
+      "用是事实问题"
+     ],
+     "text": "原告有没有过失、过错占多大比例、是否明知并自愿接受了风险，通常是事实问题（question of fact），由陪审团认定。主要自甘风险（primary assumption of risk）是例外：在把它当作义务问题的法域，被告对活动的固有风险（inherent risks）是否负有义务（duty），是由法院决定的法"
+    }
+   ],
    "E-1": [
     {
      "line": 131,
@@ -50,7 +85,7 @@
      "text": "- **旁观者请求**（bystander claim）：被告的过失伤到的是别人，原告是受害人的近亲属（immediate family），并且同时目睹了伤害的发生（contemporaneous perception），见 [[E.1(b)]]。"
     },
     {
-     "line": 560,
+     "line": 570,
      "en": "contemporaneous perception",
      "found": "同时目睹",
      "glossary": null,
@@ -73,63 +108,47 @@
      "text": "- 财产受损（property damage）带来的难过。汽车被撞坏、宠物因他人的过失死亡，多数法院只赔财产损失。"
     }
    ],
-   "F-1": [
+   "H-1": [
     {
-     "line": 516,
-     "en": "Nondelegable Duty",
-     "found": "不可委托的保护义务",
-     "glossary": "不可委托的义务",
-     "text": "- 不可委托的保护义务（nondelegable duty）：按传统规则，公共承运人和旅店的责任更重，雇员侵害乘客、住客的，不问受雇范围，也不问承运人、旅店自己有无过失。"
+     "line": 1078,
+     "en": "Express Consent",
+     "found": "同意可以是明示的实际同意",
+     "glossary": "明示同意",
+     "text": "原告同意被告发表陈述的，这一同意是完全抗辩。同意可以是明示的实际同意（express consent），也可以是**表见同意**（apparent consent）：原告的言行使被告有理由认为，原告是在请他说这番话，或者同意他说。最常见的情形是原告自己或者通过代表去询问被告，并且知道或者有理由知道答复可能对自己不利；被"
     },
     {
-     "line": 313,
-     "en": "workers' compensation",
-     "found": "工伤赔偿法",
+     "line": 819,
+     "en": "question of fact",
+     "found": "则是由陪审团认定的事实",
      "glossary": null,
      "variants": [
-      "工伤赔偿法",
-      "经受工伤赔偿",
-      "工伤赔偿制度"
+      "常是事实问题",
+      "团认定的事实",
+      "用是事实问题"
      ],
-     "text": "- 受害人是同一雇主的另一名雇员的，工伤赔偿法（workers' compensation）通常是他对雇主的唯一救济，不适用本节的规则。"
+     "text": "原告是不是公职人员，由审理法官首先判断（*Rosenblatt v. Baer*）；公众人物的身份，下级法院照此处理，也当作由法官决定的法律问题（question of law）。被告有没有实际恶意或过失，则是由陪审团认定的事实（question of fact）。"
     },
     {
-     "line": 1475,
-     "en": "workers' compensation",
-     "found": "承揽人的雇员已经受工伤赔偿",
+     "line": 1230,
+     "en": "question of fact",
+     "found": "特权是否被滥用是事实问题",
      "glossary": null,
      "variants": [
-      "工伤赔偿法",
-      "经受工伤赔偿",
-      "工伤赔偿制度"
+      "常是事实问题",
+      "团认定的事实",
+      "用是事实问题"
      ],
-     "text": "受害人是承揽人自己的雇员时，多数法院不适用固有危险活动和不可委托的义务这两种例外：承揽人的雇员已经受工伤赔偿（workers' compensation）制度的保护，保费实际上已经计入承包价款，让委托人再承担替代责任并不公平。委托人自己有过失的，例如保留了对现场安全的控制而行使不当，仍要对承揽人的雇员负责。"
-    }
-   ],
-   "G-1": [
-    {
-     "line": 1208,
-     "en": "Fungible",
-     "found": "同质",
-     "glossary": "可互相替代",
-     "text": "市场份额责任（market share liability）是为一类特殊的产品案件创设的：产品按通用的配方生产，各家的产品**同质**（fungible），成分相同，可以互相替代；损害的潜伏期又极长，等到损害显现，已经无从追查产品出自哪一家。"
-    }
-   ],
-   "J-1": [
-    {
-     "line": 705,
-     "en": "workers' compensation",
-     "found": "原因在工伤赔偿制度",
-     "glossary": null,
-     "variants": [
-      "工伤赔偿法",
-      "经受工伤赔偿",
-      "工伤赔偿制度"
-     ],
-     "text": "这类案件的被告通常是设备制造商，原因在工伤赔偿制度（workers' compensation）：工人在工作中受伤，一般只能向雇主领取法定的工伤赔偿，不能再以过失起诉雇主，能够起诉的是雇主以外的第三人。"
+     "text": "有条件特权要同时满足两个条件：陈述是在法律认可的场合下作出的；被告没有滥用特权。场合是否受保护是法律问题（question of law），由法官判断；特权是否被滥用是事实问题（question of fact），由陪审团判断。"
     }
    ],
    "H-3": [
+    {
+     "line": 337,
+     "en": "Breach of the Peace",
+     "found": "也不得破坏治安",
+     "glossary": "破坏治安的行为",
+     "text": "**自力排除**（abatement by self-help）公共妨害的特权（privilege）同样以特殊损害为条件：受到特殊损害的私人可以自己动手，但不得超出排除对自己的妨害所必需的限度，也不得破坏治安（breach of the peace）。其他人只能请求政府处理。"
+    },
     {
      "line": 108,
      "en": "property damage",
@@ -140,6 +159,52 @@
       "和财产损害"
      ],
      "text": "过失之诉和严格责任赔偿的是人身伤害（personal injury）和财产损害（property damage）。没有这类损害相伴的**纯经济损失**（pure economic loss），在过失之诉中原则上不赔，这就是**纯经济损失规则**（economic loss rule，见 [[C.22]]）。严格责任只赔"
+    },
+    {
+     "line": 403,
+     "en": "landlord",
+     "found": "以及出租人",
+     "glossary": null,
+     "variants": [
+      "以及出租人",
+      "房东"
+     ],
+     "text": "私人妨害保护的是对土地的使用和享用，所以原告必须对受干扰的土地享有**占有利益**（possessory interest）。占有土地的所有人、承租人（tenant）和其他实际占有人都符合。地役权人（easement holder），以及出租人（landlord）这类没有占有土地的所有人，可以就自己的权益所受的损害起诉"
+    }
+   ],
+   "I-1": [
+    {
+     "line": 145,
+     "en": "landlord",
+     "found": "房东",
+     "glossary": null,
+     "variants": [
+      "以及出租人",
+      "房东"
+     ],
+     "text": "仅仅允许动物留在自己房产上的人，不是动物的占有人。房东（landlord）把房屋租给养狗的租户，并不因此对狗咬人负严格责任。房东只按过失（negligence）负责，通行的条件是他实际知道（actual knowledge）这只动物的恶性倾向，有能力排除危险（例如有权要求租户移走动物或者收回房屋）却放任不管；也有法域认"
+    },
+    {
+     "line": 253,
+     "en": "provocation",
+     "found": "狗被踩痛或受到挑逗",
+     "glossary": null,
+     "variants": [
+      "痛或受到挑逗",
+      "受害人挑逗狗"
+     ],
+     "text": "饲养人提醒过别人这只狗会咬人，是他知情的直接证据；仅仅把狗拴着或关着，单凭这一点不足以说明他知道狗危险。狗被踩痛或受到挑逗（provocation）时咬人，是同类动物的通常反应，不说明它有恶性倾向。下图列出常见的事实。"
+    },
+    {
+     "line": 405,
+     "en": "provocation",
+     "found": "本条没有把受害人挑逗狗",
+     "glossary": null,
+     "variants": [
+      "痛或受到挑逗",
+      "受害人挑逗狗"
+     ],
+     "text": "本条没有把受害人挑逗狗（provocation）列为免责事由。受害人挑逗狗或者有其他过失的，按比较过失（comparative negligence）减少赔偿。自甘风险（assumption of risk）可以对抗本条（*Gomes v. Byrne*，1959 年），现在依 *Knight v. Jewett* 分"
     }
    ]
   }

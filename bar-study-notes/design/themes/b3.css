@@ -4,10 +4,10 @@
    章          左栏大号朱红章号 + 标题下一条横贯左栏和正文的粗线（4px）
    节          左栏朱红节号 + 标题上一条横贯的中线（2px）
    小节        左栏朱红小节号 + 标题上一条横贯的细线（1px）
-   知识点      左栏黑色粗体序号 + 栏与正文之间一格粗短的刻度（4px），标题加粗
-   行首小标题  黑色细下划线（1px），字重略加，不倾斜
+   知识点      左栏黑色粗体序号 + 栏与正文之间一格粗短的刻度（4px 粗），标题加粗
+   行首小标题  字下一条黑色的线（2px），字重略加，不倾斜
    规则句      加粗；栏与正文之间一条朱红竖线（2px），到英文原句变细（1px）
-   术语 加粗 · 要记的数字 朱红加粗 · 条文号 衬线体 · 案名 斜体 · 交叉引用 灰色点线
+   术语 加粗 · 要记的数字 朱红加粗 · 条文号 衬线体 · 案名 斜体 · 交叉引用 浅灰细下划线
    提示框标签  左栏灰色小字（规则朱红、易错点褐、加州紫）+ 一条灰色细竖线（1px）标出起止
    图题、表题  正文栏里的小字，图号灰色，不进左栏，不配线
    线的规律：横线是结构，黑色，越长越粗级别越高；竖线是提示框；表里的横线是灰色。粗细只有 1、2、4px 三档。 */
@@ -16,9 +16,10 @@
 :root {
   --font-size: 15px;                       /* 1rem = 15px：.9334rem 是 14px，.8667rem 是 13px，.8rem 是 12px，.7334rem 是 11px */
   --lab: 4rem;                             /* 左栏的宽度 */
-  --gap: 1.0667rem;                        /* 左栏与正文栏之间的空：知识点的刻度横在里面，提示框的竖线画在它的正中 */
+  --gap: 1.4667rem;                        /* 左栏与正文栏之间的空（22px）：正中是一条轴，提示框的竖线画在轴上，知识点的刻度横跨在轴上 */
   --gut: calc(var(--lab) + var(--gap));    /* 正文栏左缘到版心左缘的距离 */
-  --axis: calc(var(--gap) / -2);           /* 提示框竖线的位置（从正文栏左缘算起） */
+  --axis: calc(var(--gap) / -2);           /* 轴的位置，从正文栏左缘算起 */
+  --tick: .8rem;                           /* 知识点刻度的长度 */
   --content-w: calc(52rem + var(--gut));   /* 正文栏 52rem：15px 的字，一行 52 个 */
   --lh: 1.5333;                            /* 正文行高：15px 的字，23px 的行 */
   --w1: 1px; --w2: 2px; --w4: 4px;         /* 线的三档粗细：细、中、粗 */
@@ -46,6 +47,8 @@
 
 /* ---------- 页面框架 ---------- */
 body { line-height: var(--lh); }
+/* 版心是一个查询容器：正文栏够宽才两端对齐（见“正文”一段） */
+.book { container-type: inline-size; }
 .chapter { padding: 1.1rem 0 0 var(--gut); }
 
 /* ---------- 标题 ---------- */
@@ -82,7 +85,7 @@ body { line-height: var(--lh); }
 .topic { font-size: 1.0667rem; margin: .8rem 0 0 !important; padding-left: 0; gap: 0 .7rem; }
 :root[data-examples="core"] .topic { font-size: 1.0667rem; }
 .book .topic + p { margin-top: .3rem; }
-.topic::before { left: calc(3px - var(--gap)); top: calc(.65em - 2px); width: calc(var(--gap) - 6px); height: 0; border-top: var(--w4) solid var(--strong); border-radius: 0; background: none; }
+.topic::before { left: calc(var(--axis) - var(--tick) / 2); top: calc(.65em - var(--w4) / 2); width: var(--tick); height: 0; border-top: var(--w4) solid var(--strong); border-radius: 0; background: none; }
 .topic .tno { flex: none; display: flex; justify-content: flex-end; width: var(--lab); margin: 0 calc(var(--gap) - .7rem) 0 calc(-1 * var(--gut)); font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .topic .en { font-size: .82em; }
 
@@ -91,15 +94,18 @@ body { line-height: var(--lh); }
 .book ol, .book ul { margin: .35rem 0 .4rem; padding-left: 1.55em; }
 .book li { margin: .06em 0; }
 .book li > ol, .book li > ul { margin: .1em 0 .15em; }
-/* 行尾对齐：正文、列表和提示框两端对齐 */
-.ch-intro, :is(.chapter, .sec, .sub) > :is(p, ul, ol), .box { text-align: justify; }
-/* 行首小标题：下划线 */
-.lead { font-style: italic; color: var(--strong); text-decoration: underline; text-decoration-thickness: var(--w1); text-underline-offset: .22em; text-decoration-skip-ink: none; }
+/* 行首小标题：字下一条黑线，字重略加（系统黑体有中等字重时）；里面的术语照常加粗 */
+.lead { font-weight: 500; color: var(--strong); text-decoration: underline var(--w2) var(--strong); text-underline-offset: .25em; text-decoration-skip-ink: none; }
 .cite { color: inherit; }
-a.xref { color: inherit; border-bottom: var(--w1) dotted var(--faint); }
-a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
+a.xref { color: inherit; border-bottom-color: var(--line-strong); }
+a.xref:hover { color: var(--accent); }
+/* 行尾对齐：正文栏不窄于 42 个字时，正文、列表和提示框两端对齐；更窄的栏（手机、窄窗口）里英文词和条文号会把字距拉散，不对齐 */
+@container (min-width: 47.4rem) {
+  .ch-intro, :is(.chapter, .sec, .sub) > :is(p, ul, ol), .box { text-align: justify; }
+  .box :is(.fig, .tbl) { text-align: start; }
+}
 /* 规则框以外的英文段（旧稿里还有的）：衬线体，略小，紧跟它对应的中文 */
-.book p.en { font-size: .9334rem; line-height: 1.4286; color: var(--text); text-align: start; }
+.book p.en { font-size: .9334rem; line-height: 1.4286; color: var(--text); }
 .book :is(p, ul, ol):has(+ .enl) { margin-bottom: 0; }
 .enl { margin: .3rem 0 .55rem !important; padding-left: 0; border-left: 0; }
 
@@ -114,7 +120,6 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .box-body > p:first-child { display: inline; }
 .box-body > p { margin: .3rem 0 0; }
 .box-body > :is(ul, ol, figure):first-child { margin-top: .3rem; }
-.box :is(.fig, .tbl) { text-align: start; }
 /* 规则：正文加粗，竖线换成朱红的中线；英文原句接在中文下面，衬线体，不加粗，旁边的竖线变细 */
 .box.rule { margin: .4rem 0 .6rem; }
 .box.rule::before { margin-left: -1px; border-left: var(--w2) solid var(--accent); }
@@ -133,7 +138,7 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
 /* 图和表共用：上下的间距；图题、表题在框的上方，从正文栏左缘起头，图号、表号在行内 */
 .fig, .tbl { margin: .6rem 0 .7rem; }
 .fig figcaption, .tbl figcaption { font-size: .8667rem; font-weight: 400; line-height: 1.4; margin-bottom: .3rem; }
-.fig-no { margin-right: 1em; font-weight: 400; color: var(--muted); }
+.fig-no { margin-right: 1em; font-weight: 400; font-variant-numeric: normal; color: var(--muted); }
 /* 表：只用灰色的横线，表头下面一条深一些，不铺底色，第一列与正文左缘对齐 */
 .tbl-scroll { border: 0; border-top: var(--w1) solid var(--line-strong); border-bottom: var(--w1) solid var(--line-strong); border-radius: 0; }
 .tbl table { font-size: .9rem; line-height: 1.4074; font-variant-numeric: tabular-nums; }

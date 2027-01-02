@@ -1,65 +1,87 @@
 {
  "byFile": {
   "conlaw": {
+   "F-1": [
+    {
+     "line": 770,
+     "en": "Preemption",
+     "found": "例通常把这类情形当作优先适用",
+     "glossary": "联邦法优先适用",
+     "text": "第三，州法与联邦法律冲突，或者实质妨碍这些人履行联邦职能。*Leslie Miller, Inc. v. Arkansas* (1956) 中，联邦机构已按联邦采购法规（federal procurement regulations）选定承包商，州以承包商没有州的承包商执照（contractor's license）为"
+    },
+    {
+     "line": 609,
+     "en": "exclusive jurisdiction",
+     "found": "在州把专属管辖权",
+     "glossary": null,
+     "variants": [
+      "专属管辖",
+      "把专属管辖权"
+     ],
+     "text": "规制方面，在州把专属管辖权（exclusive jurisdiction）让与（cede）联邦的飞地内，只有让与时已经生效的州法继续适用，并且不得妨碍联邦的目的。此后制定的州法不适用，除非州在让与时保留了相应的权力，或者国会同意（*Paul v. United States*；*James Stewart & Co. "
+    },
+    {
+     "line": 521,
+     "en": "direct tax",
+     "found": "是对联邦的直接征税",
+     "glossary": null,
+     "variants": [
+      "直接税",
+      "邦的直接征税"
+     ],
+     "text": "州法把税直接加在下列对象上的，是对联邦的直接征税（direct tax）。"
+    }
+   ],
    "A-1": [
     {
-     "line": 448,
-     "en": "Original Jurisdiction",
-     "found": "原审管辖",
-     "glossary": "初审管辖",
-     "text": "**原审管辖**（original jurisdiction）指最高法院作为第一审法院直接受理案件。宪法第三条第二款把它限定为两类：涉及大使、其他公使和领事的案件；州为当事方的案件。*Marbury v. Madison* 认定这一列举是穷尽的，国会立法授权最高法院对其他案件行使原审管辖，违宪。国会同样不能取消宪法授予"
+     "line": 28,
+     "en": "exclusive jurisdiction",
+     "found": "专属管辖",
+     "glossary": null,
+     "variants": [
+      "专属管辖",
+      "把专属管辖权"
+     ],
+     "text": "美国有两套法院。联邦法院依宪法第三条设立：宪法只设一个**联邦最高法院**（Supreme Court of the United States，以下简称最高法院），其余的联邦法院由国会设立，管辖范围也由国会在第三条的限度内规定。联邦法院的法官是**第三条法官**（Article III judge），品行良好即终身任"
     }
    ],
    "C-1": [
     {
-     "line": 657,
-     "en": "penalty",
-     "found": "罚款",
+     "line": 707,
+     "en": "direct tax",
+     "found": "直接税",
      "glossary": null,
      "variants": [
-      "罚款",
-      "对犯罪的处罚"
+      "直接税",
+      "邦的直接征税"
      ],
-     "text": "反过来，名为税的收费如果附带一整套与筹集收入无关的行为规范，以惩罚违反者为主旨，就是**罚款**（penalty），*Bailey v. Drexel Furniture Co.* 中的“童工税”是典型。两案在金额、故意、征收机关和附带规范四个方面的差别见下表。"
-    }
-   ],
-   "M-1": [
-    {
-     "line": 1120,
-     "en": "penalty",
-     "found": "法律把它称为对犯罪的处罚",
-     "glossary": null,
-     "variants": [
-      "罚款",
-      "对犯罪的处罚"
-     ],
-     "text": "被认定为刑罚的例子是刑事判决中的赔偿令。依联邦《强制被害人赔偿法》（Mandatory Victims Restitution Act）判令的赔偿，从法律的文字和结构看就是刑事处罚：法律把它称为对犯罪的处罚（penalty），只能对被定罪的被告在量刑时与监禁、罚金一并判处，条文规定在第 18 编的量刑部分，程序中与被告"
+     "text": "| **直接税**（direct tax） | 对人或财产课征的税：人头税；对不动产或动产的所有权本身课征的税 | 按各州人口分摊 | `art. I, § 2, cl. 3`；`art. I, § 9, cl. 4` |"
     }
    ],
    "D-1": [
     {
-     "line": 1037,
-     "en": "plenary power",
-     "found": "总统对行政事务享有全权",
+     "line": 670,
+     "en": "last-in-time rule",
+     "found": "后法优先规则",
      "glossary": null,
      "variants": [
-      "事务享有全权",
-      "有完全的权力"
+      "后法优先规则",
+      "后法优先"
      ],
-     "text": "支持总统的正确理由通常是“该行为属于对行政部门的管理，并且没有制定法禁止”，或者“该事项专属于总统”。“总统对行政事务享有全权（plenary power）”一类的表述过于绝对：除专属权力以外，国会一旦立法，总统就受其约束。"
+     "text": "第二，条约与联邦制定法效力相同。两者冲突时后制定的优先，称为**后法优先规则**（last-in-time rule）：后来的制定法在国内法上取代先前的条约，后来的自动执行条约也取代先前的制定法（*Whitney v. Robertson*）。被制定法取代的条约，在国际法上的义务并不消灭，只是国内法院不再适用它。"
     }
    ],
-   "F-1": [
+   "G-2": [
     {
-     "line": 368,
-     "en": "plenary power",
-     "found": "对本州内部事务享有完全的权力",
+     "line": 98,
+     "en": "last-in-time rule",
+     "found": "后法优先",
      "glossary": null,
      "variants": [
-      "事务享有全权",
-      "有完全的权力"
+      "后法优先规则",
+      "后法优先"
      ],
-     "text": "选择题中常见的错误选项是“州依第十修正案对本州内部事务享有完全的权力（plenary power）”。第十修正案只说明未授予联邦的权力由州保留，没有划出一块联邦法不能进入的领域。国会在列举权力范围内立法时，州法让位；州行使治安权，还要受休眠商业条款、正当程序和平等保护等条款的约束。"
+     "text": "联邦法内部也有位阶，如下图。**后法优先**（last-in-time rule）只在同一位阶内部起作用，即联邦制定法与条约之间（见 [[D.2]]）。"
     }
    ]
   }

@@ -1,216 +1,652 @@
 {
  "byFile": {
   "contracts": {
+   "C-2": [
+    {
+     "line": 285,
+     "en": "Rejection",
+     "found": "拒收",
+     "glossary": "拒绝",
+     "text": "普通法要求在两条路之间选择（election of remedies），不能一面撤销合同，一面又请求以合同有效为前提的赔偿。货物买卖不受这一限制：撤销合同、拒收（rejection）或退货（return of the goods），都不妨碍同时请求损害赔偿（`UCC § 2-721`）。加州的成文法也不要求这种选择，见"
+    },
+    {
+     "line": 557,
+     "en": "Warranty",
+     "found": "明知对方以为合同里有保修条款",
+     "glossary": "担保",
+     "text": "第三，对方误解书面文件的内容或效力（contents or effect of a writing）。一方知道对方对记载合同的书面文件的内容或法律效力有错误认识，例如明知对方以为合同里有保修条款（warranty）而其实没有，应当指出。"
+    },
+    {
+     "line": 1302,
+     "en": "Shocks the Conscience",
+     "found": "令良心震惊",
+     "glossary": "震惊良知",
+     "text": "**显失公平**（unconscionability）指合同或者其中的条款在订约时极不公平，达到**令良心震惊**（shocks the conscience）的程度。货物买卖适用 `UCC § 2-302`，其他合同适用内容相同的普通法规则（`Restatement (Second) § 208`）。通行的表述来自 "
+    },
+    {
+     "line": 100,
+     "en": "reasonable person",
+     "found": "陈述很可能促使一个合理的人",
+     "glossary": null,
+     "variants": [
+      "位置的合理人",
+      "一个合理的人",
+      "置上的合理人",
+      "合理人"
+     ],
+     "text": "非欺诈性的陈述只有在**重大**（material）时才使合同可撤销。重大有两种情形（`§ 162(2)`）：陈述很可能促使一个合理的人（reasonable person）同意订约；或者陈述人知道它很可能促使这个特定的受领人同意。"
+    },
+    {
+     "line": 626,
+     "en": "reasonable time",
+     "found": "必须在合理期间",
+     "glossary": null,
+     "variants": [
+      "须在合理期间",
+      "应在合理时间"
+     ],
+     "text": "撤销权人（the party with the power of avoidance）必须在合理期间（reasonable time）内向对方表示撤销（manifest an intention to avoid）。因欠缺行为能力、胁迫、不当影响或滥用信义关系（abuse of a fiduciary relation"
+    }
+   ],
+   "E-1": [
+    {
+     "line": 10,
+     "en": "Rejection",
+     "found": "和拒收",
+     "glossary": "拒绝",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 561,
+     "en": "Tender of Delivery",
+     "found": "提交交付",
+     "glossary": "提出交付",
+     "text": "卖方的义务是**提交交付**（tender of delivery）：把相符的货物置于买方的支配之下，并给买方取货所必需的通知（`UCC § 2-503`）。货物和卖方的行为与合同规定的义务一致，才是“相符”（`UCC § 2-106(2)`）。数量、质量、规格、包装、交付的时间和方式，任何一项与合同不一致，都是不符；"
+    },
+    {
+     "line": 10,
+     "en": "Perfect Tender Rule",
+     "found": "适用完美提交规则",
+     "glossary": "完美履行规则",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 565,
+     "en": "Perfect Tender Rule",
+     "found": "完美提交规则",
+     "glossary": "完美履行规则",
+     "text": "**完美提交规则**（perfect tender rule）的意思是，货物买卖不适用普通法的实质履行。卖方不能主张“货物基本合格”而要求买方收货，买方拒收也不必证明不符给自己造成了多大的损失。"
+    },
+    {
+     "line": 10,
+     "en": "Damages",
+     "found": "还是只能请求赔偿",
+     "glossary": "损害赔偿",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 10,
+     "en": "Installment Contract",
+     "found": "分期交付",
+     "glossary": "分期交付合同",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 10,
+     "en": "Good Faith",
+     "found": "之后依次是诚信义务",
+     "glossary": "诚信",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 10,
+     "en": "Frustration of Purpose",
+     "found": "与目的落空",
+     "glossary": "合同目的落空",
+     "text": "合同成立之后的争议集中在三个问题上：一方的履行义务是否已经到期（whether performance is due），实际作出的履行是否合格，履行有欠缺时对方可以中止履行（suspend performance）、解除自己的义务（discharge of duties），还是只能请求赔偿（damages）。本章先讲履"
+    },
+    {
+     "line": 69,
+     "en": "Governing Law",
+     "found": "适用的法律",
+     "glossary": "适用法律",
+     "text": "履行方面的争议，先确定适用普通法（common law）还是 UCC 第二编（见 [[A.1]]），再按下图的顺序分析。适用的法律（governing law）不同，后面每一步的结论都可能不同。"
+    },
+    {
+     "line": 117,
+     "en": "perfect tender",
+     "found": "任何不符都可以拒收",
+     "glossary": null,
+     "variants": [
+      "符都可以拒收",
+      "完美提交"
+     ],
+     "text": "| 拒绝瑕疵履行的门槛<br>right to refuse performance | 重大违约 material breach；轻微违约 minor breach 时只能请求赔偿 | 单次交付 single delivery：任何不符都可以拒收（perfect tender）<br>分期交付 installment"
+    }
+   ],
+   "F-1": [
+    {
+     "line": 10,
+     "en": "Rejection",
+     "found": "买方的拒收",
+     "glossary": "拒绝",
+     "text": "**担保**（warranty）是卖方就货物的权利状况和品质向买方承担的合同义务；货物不符合担保就是违约（breach of contract），不问卖方有没有过错。UCC 第二编（Article 2 of the Uniform Commercial Code）规定了四种担保，依次见 [[F.1]]、[[F.2]]、"
+    },
+    {
+     "line": 255,
+     "en": "Risk of Loss",
+     "found": "灭失的风险",
+     "glossary": "风险负担",
+     "text": "违反担保还影响货物意外毁损、灭失的风险（risk of loss）由谁承担。卖方提交的货物不符合担保、以致买方有权拒收（right of rejection）的，风险一直留在卖方，直到卖方补正（cure）或者买方受领（`UCC § 2-510(1)`）。买方正当撤销受领（rightfully revokes accep"
+    },
+    {
+     "line": 171,
+     "en": "Tender of Delivery",
+     "found": "违反担保的诉因在卖方提交交付",
+     "glossary": "提出交付",
+     "text": "诉讼须在诉因（cause of action）产生后 ==4 年==内提起。违反担保的诉因在卖方提交交付（tender of delivery）时产生，不论买方是否知道缺陷；只有担保明确及于货物将来的性能（explicitly extends to future performance）、违约须等到那时才能发现的，才从"
+    },
+    {
+     "line": 55,
+     "en": "Tender",
+     "found": "卖方的提交",
+     "glossary": "提出",
+     "text": "担保是买卖合同的内容。货物不符合担保，卖方的提交（tender）就与合同不符（nonconforming），构成**违反担保**（breach of warranty）。担保责任不以过错（fault）为条件：买方只需证明担保存在、货物在交付时不符合担保、损害由此造成。货物一经受领（acceptance），证明这些事实的"
+    },
+    {
+     "line": 55,
+     "en": "Acceptance",
+     "found": "货物一经受领",
+     "glossary": "承诺",
+     "text": "担保是买卖合同的内容。货物不符合担保，卖方的提交（tender）就与合同不符（nonconforming），构成**违反担保**（breach of warranty）。担保责任不以过错（fault）为条件：买方只需证明担保存在、货物在交付时不符合担保、损害由此造成。货物一经受领（acceptance），证明这些事实的"
+    },
+    {
+     "line": 223,
+     "en": "disclaimer",
+     "found": "卖方已经对买方有效排除担保",
+     "glossary": null,
+     "variants": [
+      "没有排除担保",
+      "有效排除担保",
+      "拒绝这项权利",
+      "的放弃"
+     ],
+     "text": "卖方不得以合同排除或限制 `§ 2-318` 的适用；备选 C 之下，这一禁止只及于人身伤害。条文禁止的是单独把受益人（beneficiary）排除在担保之外，受益人的权利仍以卖方对买方承担的担保为限：卖方已经对买方有效排除担保（disclaimer）或者限制救济（limitation of remedy）的，对受益人"
+    },
+    {
+     "line": 63,
+     "en": "mixed contract",
+     "found": "货物与服务混合的合同",
+     "glossary": null,
+     "variants": [
+      "混合合同",
+      "务混合的合同",
+      "务混合的交易"
+     ],
+     "text": "第二编的担保只适用于货物买卖合同（contract for the sale of goods），纯粹的服务合同没有这些担保。货物与服务混合的合同（mixed contract），传统的多数规则按主要目的检验（predominant purpose test）归类，MBE 也按这一检验作答。合同以服务为主的，整份合同适"
+    },
+    {
+     "line": 148,
+     "en": "lost profits",
+     "found": "利润损失",
+     "glossary": null,
+     "variants": [
+      "利润损失",
+      "去的销售利润"
+     ],
+     "text": "违反担保造成的人身伤害（personal injury）和财产损害（property damage）属于间接损害。这类损害只要求与违反担保之间有近因关系（proximately resulting from the breach），不要求卖方订约时有理由知道（`§ 2-715(2)(b)`）；利润损失（lost pro"
+    },
+    {
+     "line": 223,
+     "en": "limitation of remedy",
+     "found": "或者限制救济",
+     "glossary": null,
+     "variants": [
+      "制救济的条款",
+      "或者限制救济"
+     ],
+     "text": "卖方不得以合同排除或限制 `§ 2-318` 的适用；备选 C 之下，这一禁止只及于人身伤害。条文禁止的是单独把受益人（beneficiary）排除在担保之外，受益人的权利仍以卖方对买方承担的担保为限：卖方已经对买方有效排除担保（disclaimer）或者限制救济（limitation of remedy）的，对受益人"
+    }
+   ],
+   "D-2": [
+    {
+     "line": 78,
+     "en": "Risk of Loss",
+     "found": "风险转移",
+     "glossary": "风险负担",
+     "text": "**风险转移**（risk of loss）规则处理的情形是：货物在订约之后、到达买方手中之前，因火灾、盗窃、交通事故等意外（casualty）毁损或灭失，买卖双方都没有过错（without fault of either party）。损失是一方的过错造成的，由该方承担，不适用这套规则。"
+    },
+    {
+     "line": 111,
+     "en": "Tender of Delivery",
+     "found": "提交交付",
+     "glossary": "提出交付",
+     "text": "**提交交付**（tender of delivery）是指卖方把相符的货物（conforming goods）置于买方的支配之下（at the buyer's disposition）并保持这一状态，同时给买方合理必要的通知，使其能够提货（`UCC § 2-503(1)`）。提交须在合理的钟点（at a reason"
+    },
+    {
+     "line": 361,
+     "en": "Perfect Tender Rule",
+     "found": "完美提交规则",
+     "glossary": "完美履行规则",
+     "text": "买方何时有权拒收，因合同的类型而异。单次交付的买卖适用**完美提交规则**（perfect tender rule），任何不符都使买方有权拒收（见 [[E.2]]）；分期交付合同（installment contract）中，不符须实质性地损害该批货物的价值（substantially impairs the valu"
+    },
+    {
+     "line": 337,
+     "en": "final expression",
+     "found": "当事人作为最终表述",
+     "glossary": null,
+     "variants": [
+      "议的最终表达",
+      "最终表达",
+      "作为最终表述"
+     ],
+     "text": "“可退货”条款（or return term）在反欺诈法（statute of frauds）上视为一份独立的买卖合同，本身要符合反欺诈法的书面要求；在口头证据规则（parol evidence rule）上，它视为与买卖本身相抵触的条款（contradicting the sale aspect of the con"
+    },
+    {
+     "line": 211,
+     "en": "in good faith",
+     "found": "商人卖方出于诚信",
+     "glossary": null,
+     "variants": [
+      "形下保护善意",
+      "卖方出于诚信"
+     ],
+     "text": "- 卖方出售货物或者把货物特定化之后继续占有（retention of possession），依货物所在州的法律对债权人构成欺诈（fraudulent）的，债权人可以把这项买卖或者特定化视为无效（treat as void）。商人卖方出于诚信（in good faith）、按通常的营业做法（current cours"
+    },
+    {
+     "line": 78,
+     "en": "casualty",
+     "found": "交通事故等意外",
+     "glossary": null,
+     "variants": [
+      "通事故等意外",
+      "遭受意外毁损"
+     ],
+     "text": "**风险转移**（risk of loss）规则处理的情形是：货物在订约之后、到达买方手中之前，因火灾、盗窃、交通事故等意外（casualty）毁损或灭失，买卖双方都没有过错（without fault of either party）。损失是一方的过错造成的，由该方承担，不适用这套规则。"
+    },
+    {
+     "line": 211,
+     "en": "for a commercially reasonable time",
+     "found": "在商业上合理的期间内",
+     "glossary": null,
+     "variants": [
+      "合理的期间内",
+      "在商业上合理"
+     ],
+     "text": "- 卖方出售货物或者把货物特定化之后继续占有（retention of possession），依货物所在州的法律对债权人构成欺诈（fraudulent）的，债权人可以把这项买卖或者特定化视为无效（treat as void）。商人卖方出于诚信（in good faith）、按通常的营业做法（current cours"
+    },
+    {
+     "line": 264,
+     "en": "the contract is avoided",
+     "found": "合同解除",
+     "glossary": null,
+     "variants": [
+      "合同解除",
+      "合同被撤销"
+     ],
+     "text": "- 货物全部灭失的，合同解除（the contract is avoided）。卖方不必交货，买方不必付款，已付的价款应当退还。"
+    }
+   ],
+   "P1-1": [
+    {
+     "line": 406,
+     "en": "Risk of Loss",
+     "found": "交付时的风险转移",
+     "glossary": "风险负担",
+     "text": "- 履行类（范围宽）：不经承运人（carrier）交付时的风险转移（risk of loss）、商人买方（merchant buyer）拒收（rejection of goods）后的义务、列明缺陷和充分保证（adequate assurance）。当事人在“实务”或“货物”任一方面符合定义，就是这一组规则所说的商人。"
+    },
+    {
+     "line": 64,
+     "en": "mixed contract",
+     "found": "货物与服务混合的交易",
+     "glossary": null,
+     "variants": [
+      "混合合同",
+      "务混合的合同",
+      "务混合的交易"
+     ],
+     "text": "1. 确定交易的标的（subject matter）。货物买卖适用 UCC 第二编，其余合同适用普通法；货物与服务混合的交易（mixed contract）按 [[A.1]] 的规则处理。"
+    },
+    {
+     "line": 488,
+     "en": "for a commercially reasonable time",
+     "found": "而且期间在商业上合理",
+     "glossary": null,
+     "variants": [
+      "合理的期间内",
+      "在商业上合理"
+     ],
+     "text": "- 出售后继续占有（retention of possession）：商人卖方（merchant-seller）出售货物后继续占有货物，只要出于善意、符合通常的营业做法（current course of trade），而且期间在商业上合理（for a commercially reasonable time），就不构"
+    },
+    {
+     "line": 199,
+     "en": "perfect tender",
+     "found": "完美提交",
+     "glossary": null,
+     "variants": [
+      "符都可以拒收",
+      "完美提交"
+     ],
+     "text": "因此，货物买卖合同（contract for the sale of goods）中，要约与承诺的基本规则、对价，以及行为能力、欺诈、胁迫、错误等抗辩，仍按普通法分析。UCC 另有规定的问题才换用 UCC 的规则，主要是**商人的确定要约**（firm offer）、附加条款（additional terms）、合同的"
+    }
+   ],
    "E-2": [
     {
-     "line": 587,
-     "en": "Excuse of Condition",
-     "found": "条件被免除",
-     "glossary": "条件的免除",
-     "text": "条件被免除（excuse of condition）是指：条件虽然没有成就，附条件的义务照样到期，义务人不履行就是违约。免除的事由分为三组，见下图；其中不成比例的失权已如上述。"
+     "line": 1071,
+     "en": "Tender of Delivery",
+     "found": "提交交付",
+     "glossary": "提出交付",
+     "text": "货物买卖的默认规则也是同时履行。除非另有约定，卖方**提交交付**（tender of delivery）是买方受领和付款义务的条件（`UCC § 2-507(1)`），买方提交付款（tender of payment）是卖方交付义务的条件（`UCC § 2-511(1)`）；价款在买方收到货物的时间和地点支付（`UC"
     },
     {
-     "line": 1382,
-     "en": "executor",
-     "found": "遗产管理人",
-     "glossary": null,
-     "variants": [
-      "遗嘱执行人",
-      "遗产管理人"
-     ],
-     "text": "收藏家向酒商订购一批价值 2 万美元的红酒，约定一个月后交货付款。签约一周后，收藏家突发心脏病去世。遗产管理人（executor）主张合同因收藏家死亡而解除。"
+     "line": 988,
+     "en": "Tender",
+     "found": "提交",
+     "glossary": "提出",
+     "text": "同时条件的后果是：谁也不必先履行，但谁想主张对方违约，必须先**提交**（tender）自己的履行，即表明自己愿意并且当下有能力履行（ready, willing, and able）。卖方带着签好的契据到场，买方带着房款到场，就是提交。一方提交而对方不履行，对方违约；一方没有提交，就不能指责对方违约（`Restate"
     },
     {
-     "line": 553,
-     "en": "forfeiture",
-     "found": "失权",
+     "line": 184,
+     "en": "reasonable person",
+     "found": "一个处在付款方位置上的合理人",
      "glossary": null,
      "variants": [
-      "失权",
-      "点是防止没收"
+      "位置的合理人",
+      "一个合理的人",
+      "置上的合理人",
+      "合理人"
      ],
-     "text": "严格成就的后果可能很重：一方已经履行或者已经为履行作了准备，却因为一个细节拿不到对方的给付。这种损失称为**失权**（forfeiture）。法院用两条规则加以缓和。"
+     "text": "涉及机械性能、工程质量、商业价值等可以客观衡量的事项，如锅炉的热效率、机器的运转状况，适用**客观标准**（objective standard）：一个处在付款方位置上的合理人（reasonable person）会满意，条件即成就，本人实际上满意与否无关紧要。`Restatement (Second) § 228` "
     },
     {
-     "line": 555,
-     "en": "pay-when-paid",
-     "found": "多数法院解释为付款时间的约定",
+     "line": 1455,
+     "en": "casualty",
+     "found": "货物遭受意外毁损",
      "glossary": null,
      "variants": [
-      "款时间的约定",
-      "款时间的条款"
+      "通事故等意外",
+      "遭受意外毁损"
      ],
-     "text": "第一条是解释规则。条款究竟是条件还是允诺有疑问时，法院倾向于解释为允诺，或者解释为只规定了履行的时间，以降低失权的风险；事件在可能失权的一方的控制之内，或者情况表明他承担了这一风险的除外（`Restatement (Second) § 227`）。总包合同中“总承包人收到业主的付款后向分包人付款”的条款，多数法院解释为"
+     "text": "2. 货物遭受意外毁损（casualty）。"
     },
     {
-     "line": 897,
-     "en": "pay-when-paid",
-     "found": "只约定合理付款时间的条款",
+     "line": 1454,
+     "en": "identified when the contract is made",
+     "found": "就已经特定化",
      "glossary": null,
      "variants": [
-      "款时间的约定",
-      "款时间的条款"
+      "就已经特定化",
+      "够确定他是谁"
      ],
-     "text": "`Cal. Civ. Code §§ 1436–1438` 沿用先决条件、同时条件和解除条件的三分法。`§ 1442` 规定，涉及失权的条件应当作不利于受益方的严格解释。`§ 3275` 允许法院在一方因未遵守合同条款而失权时给予救济，前提是他向对方作出充分补偿，并且不存在重大过失、故意或欺诈。建筑合同中，加州最高法院"
+     "text": "1. 合同的履行需要某些货物，这些货物在**订约时**就已经特定化（identified when the contract is made）。"
+    }
+   ],
+   "H-3": [
+    {
+     "line": 402,
+     "en": "Tender of Delivery",
+     "found": "提交交付",
+     "glossary": "提出交付",
+     "text": "卖方没有转售，或者转售不符合 `§ 2-706` 的要求的，按**市价差额**（market damages）请求赔偿：未付的合同价减去**提交交付**（tender of delivery）的时间和地点的市价，加上附带损害，减去节省的费用（`UCC § 2-708(1)`）。"
     },
     {
-     "line": 555,
-     "en": "pay-if-paid",
-     "found": "有措辞明确把业主付款作为条件",
+     "line": 419,
+     "en": "lost profits",
+     "found": "利润损失",
      "glossary": null,
      "variants": [
-      "付款作为条件",
-      "分包付款条款"
+      "利润损失",
+      "去的销售利润"
      ],
-     "text": "第一条是解释规则。条款究竟是条件还是允诺有疑问时，法院倾向于解释为允诺，或者解释为只规定了履行的时间，以降低失权的风险；事件在可能失权的一方的控制之内，或者情况表明他承担了这一风险的除外（`Restatement (Second) § 227`）。总包合同中“总承包人收到业主的付款后向分包人付款”的条款，多数法院解释为"
+     "text": "转售差额和市价差额有一个共同的前提：卖方可以把同一批货物卖给别人，以此抵消大部分损失。前提不成立时，两种差额不足以使卖方处于买方履行时的地位，卖方可以改按**利润损失**（lost profits）请求赔偿（`UCC § 2-708(2)`）。数额是买方完全履行时卖方本可取得的利润，含合理的管理费用；加上附带损害和已经"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 489,
+     "en": "Tender",
+     "found": "即合同价与提交",
+     "glossary": "提出",
+     "text": "2 月 1 日硬币的市价跌到 8,000 美元，中间商拒绝收货付款；物主因此对中间商享有 2,000 美元的赔偿请求权，即合同价与提交（tender）时的市价之差（contract price less market price at the time and place for tender，`UCC § 2-708"
     },
     {
-     "line": 897,
-     "en": "pay-if-paid",
-     "found": "业主付款为条件的分包付款条款",
+     "line": 167,
+     "en": "disclaimer",
+     "found": "受益人可以拒绝这项权利",
      "glossary": null,
      "variants": [
-      "付款作为条件",
-      "分包付款条款"
+      "没有排除担保",
+      "有效排除担保",
+      "拒绝这项权利",
+      "的放弃"
      ],
-     "text": "`Cal. Civ. Code §§ 1436–1438` 沿用先决条件、同时条件和解除条件的三分法。`§ 1442` 规定，涉及失权的条件应当作不利于受益方的严格解释。`§ 3275` 允许法院在一方因未遵守合同条款而失权时给予救济，前提是他向对方作出充分补偿，并且不存在重大过失、故意或欺诈。建筑合同中，加州最高法院"
+     "text": "- 受益人可以拒绝这项权利（disclaimer）。他在得知允诺之后的合理期间内（within a reasonable time）表示放弃的，允诺人对他的义务视为自始不存在（inoperative from the beginning）；已经表示同意的，不能再这样放弃（重述 `§ 306`）。"
+    },
+    {
+     "line": 1117,
+     "en": "disclaimer",
+     "found": "的放弃",
+     "glossary": null,
+     "variants": [
+      "没有排除担保",
+      "有效排除担保",
+      "拒绝这项权利",
+      "的放弃"
+     ],
+     "text": "- 权利的确定。第三人可以在合理期限内拒绝，作用相当于重述 `§ 306` 的放弃（disclaimer）。第三人接受之后，当事人能否再变更或者解除合同，《民法典》没有明文，也没有与权利确定的三种事由对应的规定。"
+    },
+    {
+     "line": 336,
+     "en": "lost profits",
+     "found": "请求赔偿失去的销售利润",
+     "glossary": null,
+     "variants": [
+      "利润损失",
+      "去的销售利润"
+     ],
+     "text": "业主与承包商订立建房合同，合同写明全部水管必须使用甲厂生产的铜管（the contract specified copper pipe made by a named manufacturer）。承包商为了省钱，改用了另一家的管材。甲厂以受益人的身份起诉承包商，请求赔偿失去的销售利润（lost profits）。"
+    },
+    {
+     "line": 385,
+     "en": "identified when the contract is made",
+     "found": "订约时已经能够确定他是谁",
+     "glossary": null,
+     "variants": [
+      "就已经特定化",
+      "够确定他是谁"
+     ],
+     "text": "- 订约时已经能够确定他是谁（identified when the contract is made）；"
     }
    ],
    "G-2": [
     {
-     "line": 1350,
+     "line": 1373,
      "en": "Assumption",
      "found": "受托人对债权人的责任",
      "glossary": "义务承担",
      "text": "## G.7 受托人对债权人的责任（assumption） | Delegatee's Liability to the Obligee by Assumption"
     }
    ],
+   "H-2": [
+    {
+     "line": 47,
+     "en": "Penalty",
+     "found": "罚金",
+     "glossary": "惩罚性违约金",
+     "text": "合同有**约定违约金**（liquidated damages）条款，并且条款依 `§ 2-718(1)` 有效的，卖方保留约定的数额（`§ 2-718(2)(a)`）。条款是否有效，按 [[H.10]] 的标准判断。约定“买方违约的，已付款项一概不退”而数额明显过高的，属于**罚金**（penalty），不能据以扣款"
+    },
+    {
+     "line": 264,
+     "en": "Penalty",
+     "found": "罚金",
+     "glossary": "惩罚性违约金",
+     "text": "**约定违约金**（liquidated damages）是双方在订约时为将来的违约预先确定的赔偿数额。它可以是一笔固定的钱，也可以是一种计算方法，例如每迟延一天若干美元。这类条款省去了事后证明损失的成本，也让双方在订约时就知道违约的代价。法院对它的审查只有一个方向：防止它变成**罚金**（penalty）。合同救济以"
+    }
+   ],
+   "B-1": [
+    {
+     "line": 226,
+     "en": "reasonable person",
+     "found": "以处于对方位置的合理人",
+     "glossary": null,
+     "variants": [
+      "位置的合理人",
+      "一个合理的人",
+      "置上的合理人",
+      "合理人"
+     ],
+     "text": "合同的成立原则上要求双方对同一笔交易达成合意（mutual assent），并有对价（consideration）；没有对价的，允诺仍可因法律认可的替代（如允诺禁反言）而有约束力。这样成立的合同可以强制执行（enforceable），除非存在抗辩（defense）。合意按客观标准（objective standard）"
+    },
+    {
+     "line": 275,
+     "en": "cross-offers",
+     "found": "内容相同的要约在邮寄途中交叉",
+     "glossary": null,
+     "variants": [
+      "交叉要约",
+      "邮寄途中交叉"
+     ],
+     "text": "合意不一定能分解为要约和承诺。双方的言词和行为足以表明已经达成协议的，合同成立；指不出哪一句是要约、哪一句是承诺，或者说不清合同在哪一刻成立，都不影响这一结论（`Restatement (Second) § 22(2)`；货物买卖见 `UCC § 2-204`）。但每一方的表示必须是针对对方的表示作出的：两份内容相同的"
+    }
+   ],
+   "D-1": [
+    {
+     "line": 765,
+     "en": "reasonable person",
+     "found": "取决于处在对方位置上的合理人",
+     "glossary": null,
+     "variants": [
+      "位置的合理人",
+      "一个合理的人",
+      "置上的合理人",
+      "合理人"
+     ],
+     "text": "解释合同适用客观标准（objective standard，见 [[B.1]]）：用语的含义取决于处在对方位置上的合理人（reasonable person）会怎样理解，不取决于一方没有表示出来的内心想法（undisclosed subjective intent）。双方的理解是否一致，决定采用谁的含义，按下图判断（`"
+    },
+    {
+     "line": 45,
+     "en": "final expression",
+     "found": "断它是不是双方协议的最终表达",
+     "glossary": null,
+     "variants": [
+      "议的最终表达",
+      "最终表达",
+      "作为最终表述"
+     ],
+     "text": "2. 有书面合同的，判断它是不是双方协议的最终表达（final expression），也就是是否整合（integration）；已经整合的，再判断它载明的是部分条款（部分整合，partial integration）还是全部条款（完全整合，complete integration），见 [[D.1]]。"
+    },
+    {
+     "line": 180,
+     "en": "final expression",
+     "found": "最终表达",
+     "glossary": null,
+     "variants": [
+      "议的最终表达",
+      "最终表达",
+      "作为最终表述"
+     ],
+     "text": "规则适用的前提是书面已经**整合**（integration）：双方把这份书面当作协议中一项或多项条款的**最终表达**（final expression）（`Restatement (Second) § 209`）。谈判中的草稿（drafts）、备忘录（memoranda）、意向书（letters of intent"
+    },
+    {
+     "line": 1219,
+     "en": "reasonable time",
+     "found": "卖方应在合理时间",
+     "glossary": null,
+     "variants": [
+      "须在合理期间",
+      "应在合理时间"
+     ],
+     "text": "没有约定交付时间的，卖方应在合理时间（reasonable time）内交付（`UCC § 2-309(1)`）。什么是合理时间，取决于交易的性质、目的和具体情形（`§ 1-205`）。卖方提交货物必须在合理的钟点（reasonable hour），并把货物保留一段合理的时间，让买方能够接收（`§ 2-503(1)`）"
+    }
+   ],
+   "P2-1": [
+    {
+     "line": 322,
+     "en": "reasonable person",
+     "found": "合理人",
+     "glossary": null,
+     "variants": [
+      "位置的合理人",
+      "一个合理的人",
+      "置上的合理人",
+      "合理人"
+     ],
+     "text": "分析：成立事实默示合同。合理人（reasonable person）会把进店就座理解为同意按店里的价格付费，理发师动手理发则表示同意提供服务。合意是用行为表达的，顾客理完发不付钱构成违约。"
+    },
+    {
+     "line": 525,
+     "en": "the contract is avoided",
+     "found": "合同被撤销",
+     "glossary": null,
+     "variants": [
+      "合同解除",
+      "合同被撤销"
+     ],
+     "text": "合同不能再作为请求的依据时，准合同才有适用的余地。合同被撤销（the contract is avoided）、因欠缺书面而不能强制执行（unenforceable），或者因履行不能（impossibility）、合同目的落空（frustration of purpose）而解除的，一方已经给付的利益可以依准合同请求返"
+    }
+   ],
    "B-3": [
     {
-     "line": 400,
-     "en": "receipt",
-     "found": "到达",
+     "line": 62,
+     "en": "disclaimer",
+     "found": "又没有排除担保",
      "glossary": null,
      "variants": [
-      "到达",
-      "收到"
+      "没有排除担保",
+      "有效排除担保",
+      "拒绝这项权利",
+      "的放弃"
      ],
-     "text": "要约、要约的撤销、拒绝和反要约都在到达对方时生效。**到达**（receipt）指通知送到收件人本人或者有权代收的人手中，或者投放到收件人指定接收这类通知的地点，例如住所的信箱、公司的收发室。收件人是否拆阅并不重要。"
+     "text": "- 商人卖方的适销性默示担保（implied warranty of merchantability，见 [[F.3]]）。卖方是经营这类货物的商人（a merchant with respect to goods of that kind），又没有排除担保（disclaimer）的，买方回复“我接受，条件是货物附有适"
+    },
+    {
+     "line": 316,
+     "en": "limitation of remedy",
+     "found": "限制救济的条款",
+     "glossary": null,
+     "variants": [
+      "制救济的条款",
+      "或者限制救济"
+     ],
+     "text": "限制救济的条款（limitation of remedy）要看幅度。官方评注把“以合理方式限制救济”（limiting remedy in a reasonable manner）列为不构成实质性改变的例子，救济以修理或者更换为限的条款（repair-or-replacement clause，见 [[F.6]]）即属"
     }
    ],
-   "D-2": [
+   "A-1": [
     {
-     "line": 519,
-     "en": "receipt",
-     "found": "收到",
+     "line": 158,
+     "en": "mixed contract",
+     "found": "混合合同",
      "glossary": null,
      "variants": [
-      "到达",
-      "收到"
+      "混合合同",
+      "务混合的合同",
+      "务混合的交易"
      ],
-     "text": "**收到**（receipt）是指取得货物的实际占有（`UCC § 2-103(1)(c)`）。买方付清价款、取得所有权，或者卖方备好货物并通知买方来取，都不算收到，风险不因此转移。"
-    }
-   ],
-   "B-4": [
+     "text": "许多交易兼有货物和服务：面包店订购一台现成的烤箱，卖方送货时顺带安装；面包店请技师上门修理烤箱，技师顺带换了几个小零件；承包人施工时包工包料。这类合同通称**混合合同**（mixed contract）。"
+    },
     {
-     "line": 629,
-     "en": "reaffirmation agreement",
-     "found": "重新确认协议",
+     "line": 672,
+     "en": "cross-offers",
+     "found": "交叉要约",
      "glossary": null,
      "variants": [
-      "重新确认协议",
-      "被免除的债务"
+      "交叉要约",
+      "邮寄途中交叉"
      ],
-     "text": "普通法对破产免责的债务适用同样的规则，债务人事后的允诺不需要对价。联邦破产法已经取代了这一规则。债务人与债权人就将被免责的债务订立的**重新确认协议**（reaffirmation agreement），须符合 `11 U.S.C. § 524(c)` 的条件才能强制执行："
+     "text": "**交叉要约**（cross-offers）可以说明这一界限。双方互不知情地向对方发出内容相同的要约，两份要约都不是针对对方的表示作出的；承诺却必须是受要约人知道要约之后对它作出的回应，正如不知道有悬赏而送还失物的人不能请求赏金（见 [[B.1]]、[[B.2(a)]]）。UCC 没有条文改变这一传统规则，单纯的交叉要"
     }
    ],
    "C-1": [
     {
-     "line": 179,
-     "en": "reaffirmation agreement",
-     "found": "重新确认破产中将被免除的债务",
+     "line": 67,
+     "en": "in good faith",
+     "found": "法律在若干情形下保护善意",
      "glossary": null,
      "variants": [
-      "重新确认协议",
-      "被免除的债务"
+      "形下保护善意",
+      "卖方出于诚信"
      ],
-     "text": "| 重新确认破产中将被免除的债务（reaffirmation agreement） | ✓ 须符合联邦破产法的程序：协议在免责裁定之前订立并向法院备案（`11 U.S.C. § 524(c)`） | 符合程序的按协议执行；免责裁定作出之后才作出的允诺一律不能执行 |"
-    }
-   ],
-   "C-3": [
-    {
-     "line": 405,
-     "en": "executor",
-     "found": "遗嘱执行人",
-     "glossary": null,
-     "variants": [
-      "遗嘱执行人",
-      "遗产管理人"
-     ],
-     "text": "**遗嘱执行人**（executor）或**遗产管理人**（administrator）允诺以个人财产清偿死者生前债务的，须有书面。这其实是保证的一种：债务是遗产的，允诺人答应用自己的钱来还。允诺用遗产清偿遗产的债务，只是履行职责，不需要书面；执行人在管理遗产的过程中以自己的名义新订的合同，也不属于这一类。"
-    }
-   ],
-   "E-1": [
-    {
-     "line": 908,
-     "en": "reinstatement",
-     "found": "恢复",
-     "glossary": null,
-     "variants": [
-      "恢复",
-      "不能请求复职"
-     ],
-     "text": "对整个合同的违约发生后，受害方的下列行为使合同**恢复**（reinstatement），此后不能再以这一次违约为由解除整个合同（`UCC § 2-612(3)`）："
-    }
-   ],
-   "H-2": [
-    {
-     "line": 575,
-     "en": "reinstatement",
-     "found": "不能请求复职",
-     "glossary": null,
-     "variants": [
-      "恢复",
-      "不能请求复职"
-     ],
-     "text": "- 不强迫雇主留用雇员。被无理解雇的雇员依合同只能请求赔偿（计算见 [[H.15]]），不能请求复职（reinstatement）。"
-    },
-    {
-     "line": 15,
-     "en": "forfeiture",
-     "found": "的出发点是防止没收",
-     "glossary": null,
-     "variants": [
-      "失权",
-      "点是防止没收"
-     ],
-     "text": "预付款不因买方违约而当然归卖方所有。`UCC § 2-718(2)` 的出发点是防止没收（forfeiture）：卖方留下的钱，不应当超过双方事先合理约定的数额，或者违约实际给他造成的损失。这一条适用于货物没有交付的情形，预付的名目不限，定金、首付款、分期支付的部分价款都在其内。货物已经交付并被买方受领的，卖方请求的是"
-    }
-   ],
-   "E-3": [
-    {
-     "line": 1216,
-     "en": "cancellation",
-     "found": "因违约解除",
-     "glossary": null,
-     "variants": [
-      "因违约解除",
-      "解除合同"
-     ],
-     "text": "UCC 区分**终止**（termination）与**因违约解除**（cancellation）两个用语。两者都出于一方的行为，合意解除则出于双方的协议。三种方式的比较见下表。"
-    }
-   ],
-   "H-3": [
-    {
-     "line": 296,
-     "en": "cancellation",
-     "found": "解除合同",
-     "glossary": null,
-     "variants": [
-      "因违约解除",
-      "解除合同"
-     ],
-     "text": "**解除合同**（cancellation）是指一方因对方违约而终止合同：双方尚未履行的义务消灭，解除方就违约请求赔偿的权利保留下来（`UCC § 2-106(4)`）。它不同于使双方回到订约之前状态的撤销合同（见 [[H.12]]）。卖方在通知里用了“解除”“撤销”之类的字眼，不当然表示放弃赔偿请求，除非相反的意思十"
+     "text": "无效与可撤销的区别对善意的相对人和第三人尤其重要。合同无效时，相对人再善意也不能请求执行；合同只是可撤销时，法律在若干情形下保护善意（in good faith）并已给付对价（gives value）的人。来自第三人的胁迫是一例：相对人善意并已给付对价的，受害人不能撤销；相对人作出的对待允诺（return promis"
     }
    ]
   }

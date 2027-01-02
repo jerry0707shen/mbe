@@ -1,109 +1,765 @@
 {
  "byFile": {
   "civpro": {
+   "A-1": [
+    {
+     "line": 213,
+     "en": "Third-Party Claim",
+     "found": "被告对第三人提出的请求",
+     "glossary": "第三方请求",
+     "text": "事物管辖按请求逐项判断（claim-by-claim），不按案件整体判断。原告的每一项请求、被告的反诉（counterclaim）、共同当事人之间的交叉请求（crossclaim）、被告对第三人提出的请求（third-party claim），都要各自具备初审管辖或补充管辖。"
+    },
+    {
+     "line": 256,
+     "en": "Waiver",
+     "found": "不构成放弃",
+     "glossary": "弃权",
+     "text": "分析：上诉法院应当撤销判决并指示驳回。分散管辖要求争议金额超过 75,000 美元，恰好 75,000 美元不够，利息和诉讼费用又不计入（见 [[A.3]]）。乙在一审中没有提出异议，不构成放弃（waiver）。"
+    },
+    {
+     "line": 490,
+     "en": "Waiver",
+     "found": "当事人可能因放弃",
+     "glossary": "弃权",
+     "text": "| 逾越管辖权限的行为（act in excess of jurisdiction） | 法院有根本管辖权，但超出成文法允许的范围行事 | 可撤销（voidable），撤销之前有效；当事人可能因放弃（waiver）、禁反言（estoppel）或逾期而不得再争 |"
+    },
+    {
+     "line": 579,
+     "en": "Stay",
+     "found": "中止诉讼",
+     "glossary": "中止",
+     "text": "- 联邦法院对已经受理的请求依 `9 U.S.C. § 3` 中止诉讼（stay）、等待仲裁的，对其后确认或撤销该裁决的申请仍有管辖（*Jules v. Andre Balazs Properties*，2026 年）。"
+    },
+    {
+     "line": 795,
+     "en": "Failure to State a Claim",
+     "found": "驳回",
+     "glossary": "未陈述可获救济的请求",
+     "text": "起诉状主张了联邦法上的请求，联邦法院就有管辖权，即使这项请求最后不成立。请求是否成立属于实体问题（the merits），不成立的依 `Rule 12(b)(6)` 驳回（failure to state a claim）；只有联邦请求明显没有任何根据、纯粹为取得管辖而提出时，才以欠缺管辖驳回（*Bell v. Hoo"
+    },
+    {
+     "line": 1187,
+     "en": "Statute of Limitations",
+     "found": "例如时效已过",
+     "glossary": "诉讼时效",
+     "text": "法律上确定检验只看请求本身依法能否超过门槛，不看被告有没有抗辩。起诉状显示被告可能有一项有效的抗辩，例如时效已过（statute of limitations）、债务已经清偿（payment），原告因此可能败诉或者少得的，争议金额不受影响，法院也不丧失管辖；抗辩属于实体问题（*St. Paul Mercury*）。赔偿"
+    },
+    {
+     "line": 1187,
+     "en": "Payment",
+     "found": "债务已经清偿",
+     "glossary": "付款",
+     "text": "法律上确定检验只看请求本身依法能否超过门槛，不看被告有没有抗辩。起诉状显示被告可能有一项有效的抗辩，例如时效已过（statute of limitations）、债务已经清偿（payment），原告因此可能败诉或者少得的，争议金额不受影响，法院也不丧失管辖；抗辩属于实体问题（*St. Paul Mercury*）。赔偿"
+    },
+    {
+     "line": 294,
+     "en": "waived",
+     "found": "立即丧失",
+     "glossary": null,
+     "variants": [
+      "立即丧失",
+      "缺陷视为放弃",
+      "视为放弃",
+      "否则视为放弃",
+      "已经放弃"
+     ],
+     "text": "**对人管辖**（personal jurisdiction）、**地区管辖**（venue）和送达（service of process）的规则保护的是被告个人的利益，这三类异议必须在第一次回应中提出。被告提出了 `Rule 12` 动议而没有把它们写进去的，立即丧失（waived）。没有提出动议的，须写进答辩状；答"
+    },
+    {
+     "line": 345,
+     "en": "tolled",
+     "found": "内停止计算",
+     "glossary": null,
+     "variants": [
+      "内停止计算",
+      "内中止",
+      "应当中止计算"
+     ],
+     "text": "重新起诉要受**诉讼时效**（statute of limitations）的限制，在联邦法院进行诉讼的时间并不当然扣除。依补充管辖提出的州法请求有成文法保护：时效在联邦诉讼期间和驳回后 ==30 天==内停止计算（tolled），州法规定了更长期间的依州法（`28 U.S.C. § 1367(d)`；*Artis v"
+    },
+    {
+     "line": 357,
+     "en": "within a reasonable time",
+     "found": "提出的动议都必须在合理期间内",
+     "glossary": null,
+     "variants": [
+      "在合理期间内",
+      "合理的时间内",
+      "理时间内提出"
+     ],
+     "text": "例外很窄，限于法院明显越权、维持判决会严重侵害另一法院或政府机关的权限等情形。以判决无效（void）为由依 `Rule 60(b)(4)` 申请判决后救济（relief from judgment）的，同样只在法院对管辖连可争辩的依据（arguable basis）都没有时才获准（*United Student Aid"
+    },
+    {
+     "line": 701,
+     "en": "preempted by federal law",
+     "found": "为该州法已被联邦航空立法排除",
+     "glossary": null,
+     "variants": [
+      "航空立法排除",
+      "因此不能成立"
+     ],
+     "text": "A 州立法规定了航空公司在该州发布票价广告的方式，违者由州检察长起诉并处以罚款。甲航空公司认为该州法已被联邦航空立法排除（preempted by federal law），在联邦地区法院起诉 A 州的州检察长（state attorney general），请求禁止他对甲公司执行该州法（to enjoin enfor"
+    },
+    {
+     "line": 1159,
+     "en": "properly joined",
+     "found": "去掉一名适当加入的",
+     "glossary": null,
+     "variants": [
+      "名适当加入的",
+      "一名适当合并"
+     ],
+     "text": "移送时案中还有一名不分散的被告，联邦法院本应发回却留下审理并作出了判决的，判决能否维持，取决于这名被告后来怎样离开诉讼。他在终局判决（final judgment）前因原告撤诉或和解而确定地退出的，缺陷消除，判决维持（*Caterpillar Inc. v. Lewis*）。地区法院误认他属于**欺诈性合并**（fra"
+    }
+   ],
    "A-2": [
     {
-     "line": 376,
+     "line": 1813,
+     "en": "Waiver",
+     "found": "没有回答放弃",
+     "glossary": "弃权",
+     "text": "30 天的期限不适用衡平中止（equitable tolling）：被告逾期移送的，法院不能以情有可原为由宽免（*Enbridge Energy, LP v. Nessel*）。法条自己规定了几种变通，法院不得再添别的：后来才可以移送的案件重新起算；外国国家的移送和专利、版权案件的移送，可以因正当理由延长（`§ 144"
+    },
+    {
+     "line": 382,
      "en": "Stipulation",
      "found": "时在起诉状里附上一份书面约定",
      "glossary": "当事人约定",
      "text": "具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处分缺席集团成员的请求，他的约定对其他成员没有拘束力；法院判断金额时不考虑它，而是把全体成员请求的实际价值相加（*Standard Fire "
     },
     {
-     "line": 1054,
-     "en": "Dismissal Without Prejudice",
-     "found": "这种驳回不妨碍再诉",
-     "glossary": "不妨碍再诉的驳回",
-     "text": "拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院驳回州法请求，这种驳回不妨碍再诉（dismissal without prejudice），原告可以到州法院另行起诉。移送来的案件，法院可以把州法请求发回原来的州法院（*Carnegie-Mellon University v. Cohill*）；这种发回不是"
-    },
-    {
-     "line": 1454,
+     "line": 1460,
      "en": "Antitrust",
      "found": "即使是联邦反垄断法",
      "glossary": "反垄断",
-     "text": "- 联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（preemption）的抗辩也不算；被告依联邦法提出的反诉同样不算（*Holmes Group, Inc. v. Vornado Air Cir"
+     "text": "联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（preemption）的抗辩也不算；被告依联邦法提出的反诉同样不算（*Holmes Group, Inc. v. Vornado Air Circu"
     },
     {
-     "line": 1572,
+     "line": 1560,
      "en": "Patent",
      "found": "何一方提出的请求依联邦专利法",
      "glossary": "专利",
-     "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
+     "text": "特别规定可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2]"
     },
     {
-     "line": 1572,
+     "line": 1560,
      "en": "Copyright",
      "found": "或版权法",
      "glossary": "版权",
-     "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
+     "text": "特别规定可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2]"
     },
     {
-     "line": 1597,
-     "en": "Rule of Unanimity",
-     "found": "移送有程序性缺陷",
-     "glossary": "一致同意规则",
-     "text": "\"note\": \"两名被告都已受送达。缺少一名被告的同意，移送有程序性缺陷（rule of unanimity）。\","
+     "line": 1131,
+     "en": "tolled",
+     "found": "内中止",
+     "glossary": null,
+     "variants": [
+      "内停止计算",
+      "内中止",
+      "应当中止计算"
+     ],
+     "text": "补充管辖的请求被驳回时，州法的诉讼时效（statute of limitations）可能已经届满。`§ 1367(d)` 为此规定：依补充管辖提出的请求，以及在它被驳回的同时或之后自愿撤回的同案其他请求，诉讼时效在联邦诉讼期间和驳回后 ==30 天==内中止（tolled）；州法规定的中止期间更长的，从州法。"
+    },
+    {
+     "line": 1116,
+     "en": "preempted by federal law",
+     "found": "州法请求因此不能成立",
+     "glossary": null,
+     "variants": [
+      "航空立法排除",
+      "因此不能成立"
+     ],
+     "text": "借款人在联邦法院起诉银行，主张银行的计息方式违反联邦银行法，同时依州合同法请求返还多收的利息 30,000 美元。双方是同一州的公民。银行在答辩中主张联邦法优先适用，州法请求因此不能成立（preempted by federal law）。发现程序结束后，法院就联邦法请求作出有利于银行的简易判决。银行随即主张，法院对剩"
+    },
+    {
+     "line": 206,
+     "en": "properly joined",
+     "found": "去掉一名适当合并",
+     "glossary": null,
+     "variants": [
+      "名适当加入的",
+      "一名适当合并"
+     ],
+     "text": "*Newman-Green* 中请求去掉这名当事人的是原告自己。被告把案件移送（removed）到联邦法院、原告始终反对留在那里的，被告不能借 `Rule 21` 去掉一名适当合并（properly joined）进来的同州被告（*Hain Celestial Group, Inc. v. Palmquist*，见 ["
+    }
+   ],
+   "A-3": [
+    {
+     "line": 484,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "以欠缺事物管辖为由发回没有期限。移送期限的起算和法定的变通见 [[A.8]]。这一期限不是管辖要件，逾期移送属于程序性缺陷，原告不在 30 天内申请发回，就视为放弃。原告及时提出的，法院不得延长期限，也不得以衡平中止宽免：被告在送达后 887 天才移送、地区法院以衡平上的理由宽免的，案件仍然必须发回（*Enbridge"
+    },
+    {
+     "line": 244,
+     "en": "Stipulation",
+     "found": "还是出具不超过该数额的承诺书",
+     "glossary": "当事人约定",
+     "text": "分散管辖所依据的事实，即当事人的住所（domicile）和案件的价值，在移送以后发生变化的，不影响管辖。当事人移送后迁居，或者原告移送后把请求金额降到 75,000 美元以下，不论是修改起诉状（amending the complaint）还是出具不超过该数额的承诺书（stipulation），联邦法院已经取得的分散管"
+    },
+    {
+     "line": 496,
+     "en": "Forum Non Conveniens",
+     "found": "虚线",
+     "glossary": "不方便法院",
+     "text": "\"note\": \"虚线（forum non conveniens）表示案件并不移转（no transfer）：法院驳回或中止，原告到另一法院重新起诉。联邦法院与州法院之间只有移送（removal）和发回（remand）。\","
+    },
+    {
+     "line": 1023,
+     "en": "Original Jurisdiction",
+     "found": "联邦地区法院只有初审管辖权",
+     "glossary": "初审管辖",
+     "text": "**州法院败诉方**（state-court loser）不能到联邦地区法院起诉，请求推翻州法院的判决。这条规则以 *Rooker v. Fidelity Trust Co.* 和 *District of Columbia Court of Appeals v. Feldman* 两案命名。它的依据是成文法上的分工："
+    },
+    {
+     "line": 146,
+     "en": "waived",
+     "found": "缺陷视为放弃",
+     "glossary": null,
+     "variants": [
+      "立即丧失",
+      "缺陷视为放弃",
+      "视为放弃",
+      "否则视为放弃",
+      "已经放弃"
+     ],
+     "text": "- 逾期不提，缺陷视为放弃（waived），联邦法院继续审理，作出的判决有效；"
+    },
+    {
+     "line": 450,
+     "en": "certification",
+     "found": "认证",
+     "glossary": null,
+     "variants": [
+      "认证",
+      "区法院的认证",
+      "件的签署证明"
+     ],
+     "text": "地区法院驳回发回动议、把案件留下审理的，裁定是中间裁定（interlocutory order），不能立即上诉（见 [[O.1]]），除非地区法院依 `28 U.S.C. § 1292(b)` 认证（certification）、上诉法院同意受理（见 [[O.1(d)]]）。原告要等终局判决之后一并上诉，届时的结果取决"
+    },
+    {
+     "line": 830,
+     "en": "extraordinary circumstances",
+     "found": "其他特殊情形",
+     "glossary": null,
+     "variants": [
+      "其他特殊情形",
+      "明有特殊情况",
+      "非常情况"
+     ],
+     "text": "- 其他特殊情形（extraordinary circumstances）使当事人在州程序中得不到充分的救济，例如主持程序的州机构因自身的利害关系而有偏见（biased；*Gibson v. Berryhill*）。"
+    },
+    {
+     "line": 318,
+     "en": "products liability",
+     "found": "主张药品缺陷致害",
+     "glossary": null,
+     "variants": [
+      "药品缺陷致害",
+      "辖的产品责任"
+     ],
+     "text": "甲是加州公民，在加州州法院起诉新泽西州的乙制药公司，主张药品缺陷致害（products liability），请求赔偿 500,000 美元。乙公司依分散管辖移送。两个月后，甲申请修改起诉状，加入给她开药的加州医生丙为共同被告（to join the prescribing physician, a Californi"
+    }
+   ],
+   "K-1": [
+    {
+     "line": 930,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "没有按规定送达并提交请求的，视为**放弃**（waiver）陪审权（`Rule 38(d)`），有关争点由法官审理。放弃不以当事人有放弃的意思为条件，疏忽造成的逾期同样构成放弃。"
+    },
+    {
+     "line": 10,
+     "en": "Jury Selection",
+     "found": "陪审员怎样选任",
+     "glossary": "陪审员选任",
+     "text": "本章讲案件从诉答阶段走到陪审团评议之前的两组规则。第一组是 `Rule 16` 规定的审前管理（pretrial management）：法院通过日程令（scheduling order）、审前会议（pretrial conference）和最终审前令（final pretrial order）确定期限、整理争点，并制"
+    },
+    {
+     "line": 37,
+     "en": "Dismissal",
+     "found": "驳回起诉",
+     "glossary": "驳回",
+     "text": "2. 法院因当事人或律师违反审前义务而施加制裁的，把费用与其他制裁分开看。合理费用（reasonable expenses）原则上必须判给；驳回起诉（dismissal）、缺席判决（default judgment）这类终结案件的制裁，通常只适用于故意、恶意（bad faith）或一再违反的情形（见 [[K.1(b)]"
+    },
+    {
+     "line": 97,
+     "en": "Genuineness of Documents",
+     "found": "文件的真实性",
+     "glossary": "文件真实性",
+     "text": "有律师代理的当事人（represented party）**必须**授权至少一名出席会议的律师，就会议上可以合理预见（can reasonably be anticipated）的一切事项作出**当事人约定**（stipulation）和**自认**（admission）（`Rule 16(c)(1)`）。会议的作用是"
+    },
+    {
+     "line": 196,
+     "en": "Motion to Compel",
+     "found": "强制发现的动议",
+     "glossary": "强制发现动议",
+     "text": "分析：被告的主张不能成立。强制发现的动议（motion to compel）不决定任何请求或抗辩的命运，属于非决定性事项，治安法官可以直接裁定。被告应当在受送达裁定副本后 14 天内提出异议；逾期之后，不得再以该裁定的瑕疵主张错误，在上诉中也是如此。假如异议及时，地区法官也只在裁定明显错误或违反法律时才变更或撤销。"
+    },
+    {
+     "line": 242,
+     "en": "extraordinary circumstances",
+     "found": "也可以在当事人证明有特殊情况",
+     "glossary": null,
+     "variants": [
+      "其他特殊情形",
+      "明有特殊情况",
+      "非常情况"
+     ],
+     "text": "同意通常以书面作出，也可以从诉讼行为推定：当事人被告知有权由地区法官审理之后，仍然在治安法官面前出庭应诉而不提出异议的，视为同意（*Roell v. Withrow*）。交付之后，地区法官可以依职权（sua sponte）因正当理由（good cause）撤销交付，也可以在当事人证明有特殊情况（extraordinar"
+    },
+    {
+     "line": 340,
+     "en": "judicial arbitration",
+     "found": "司法仲裁",
+     "glossary": null,
+     "variants": [
+      "司法仲裁",
+      "法仲裁的案件"
+     ],
+     "text": "**司法仲裁**（judicial arbitration）是加州法院附设的替代性纠纷解决程序（`CCP § 1141.10` 以下；`Cal. Rules of Court, rules 3.810–3.830`）。案件是否交付司法仲裁，通常在案件管理会议上决定。《联邦民事诉讼规则》没有对应的规定；联邦地区法院依成文"
+    }
+   ],
+   "O-2": [
+    {
+     "line": 426,
+     "en": "Waiver",
+     "found": "放弃",
+     "glossary": "弃权",
+     "text": "还要区分**丧失**（forfeiture）与**放弃**（waiver）。没有适时主张权利是丧失，丧失之后，错误仍有可能依显见错误得到审查；明知有权利而有意舍弃是放弃，放弃之后就没有可供审查的错误。当事人自己请求的指示、自己提出的证据所造成的错误，属于**自己招致的错误**（invited error），不能在上诉中"
+    },
+    {
+     "line": 355,
+     "en": "Shocks the Conscience",
+     "found": "令良心震惊",
+     "glossary": "震惊良知",
+     "text": "第一种主张是：数额超出证据所能支持的范围，或者高到**令良心震惊**（shocks the conscience）。这种主张要通过新审动议提出。地区法官可以命令新审，也可以用**减额**（remittitur）处理，即告知原告：接受较低的数额，否则重新审理（见 [[L.5(a)]]）。原告接受了减额的，即使接受时声明不"
+    }
+   ],
+   "D-1": [
+    {
+     "line": 10,
+     "en": "Forum Non Conveniens",
+     "found": "时适用的不方便法院原则",
+     "glossary": "不方便法院",
+     "text": "**地区管辖**（venue）解决的问题是：在有事物管辖（subject-matter jurisdiction）、又能约束被告的联邦法院当中，案件应当由哪一个**司法区**（judicial district）的法院审理。它由国会的成文法规定，目的是让被告不必到不公平或不方便的地方应诉，所以被告可以事先同意在某地应诉"
+    },
+    {
+     "line": 550,
+     "en": "Forum Non Conveniens",
+     "found": "依不方便法院原则",
+     "glossary": "不方便法院",
+     "text": "原地区适当的，法院可以为当事人和证人的便利并为司法利益，把案件移转到本来可以起诉的其他司法区，或者全体当事人同意的司法区。原地区不当的，法院驳回起诉，或者为司法利益把案件移转到本来可以起诉的司法区。有效的排他性法院选择条款（mandatory forum selection clause）**不**使原本适当的地区变为"
+    },
+    {
+     "line": 801,
+     "en": "Forum Non Conveniens",
+     "found": "不方便法院原则申请驳回或中止",
+     "glossary": "不方便法院",
+     "text": "\"items\": [\"依不方便法院原则申请驳回或中止（forum non conveniens）\", \"原告到约定的法院另行起诉\"],"
+    },
+    {
+     "line": 420,
+     "en": "Joinder of Claims",
+     "found": "原告把几项请求合并起诉",
+     "glossary": "请求合并",
+     "text": "地区是否适当，要对每一项请求、每一名被告分别判断。原告把几项请求合并起诉（joinder of claims）的，不能只凭其中一项的事件地把其余请求带进来；部分法院对与主请求出自同一事实的请求承认**附随地区**（pendent venue）。被告提出的反诉（counterclaim）、交叉请求（crossclaim）"
+    },
+    {
+     "line": 1054,
+     "en": "Undue Delay",
+     "found": "拖延过久是不予移转的理由",
+     "glossary": "不当拖延",
+     "text": "\"items\": [\"不因漏提而放弃（not waived）\", \"答辩之后、发现程序（discovery）当中仍可申请\", \"拖延过久是不予移转的理由（undue delay）\"]"
+    },
+    {
+     "line": 1066,
+     "en": "Insufficient Service of Process",
+     "found": "只主张送达有瑕疵",
+     "glossary": "送达瑕疵",
+     "text": "外国原告在美国的联邦法院起诉一家美国公司，请求赔偿在国外发生的事故造成的损害。公司先提出答辩前动议（pre-answer motion），只主张送达有瑕疵（insufficient service of process），被法院驳回。公司随后又提出动议，请求依不方便法院原则驳回起诉。原告提出三点反对意见：公司在第一份动"
+    },
+    {
+     "line": 10,
+     "en": "waived",
+     "found": "视为放弃",
+     "glossary": null,
+     "variants": [
+      "立即丧失",
+      "缺陷视为放弃",
+      "视为放弃",
+      "否则视为放弃",
+      "已经放弃"
+     ],
+     "text": "**地区管辖**（venue）解决的问题是：在有事物管辖（subject-matter jurisdiction）、又能约束被告的联邦法院当中，案件应当由哪一个**司法区**（judicial district）的法院审理。它由国会的成文法规定，目的是让被告不必到不公平或不方便的地方应诉，所以被告可以事先同意在某地应诉"
+    },
+    {
+     "line": 72,
+     "en": "waived",
+     "found": "否则视为放弃",
+     "glossary": null,
+     "variants": [
+      "立即丧失",
+      "缺陷视为放弃",
+      "视为放弃",
+      "否则视为放弃",
+      "已经放弃"
+     ],
+     "text": "联邦民事案件的**适当地区**（proper venue）有三项依据，前两项并列：全体被告都居住在同一个州的，该州内**任一**被告居住的司法区（judicial district）；引起请求的事件或不作为的重要部分发生的司法区，或者争议财产的重要部分所在的司法区。**只有**依前两项在全美找不到任何司法区时，才适用第"
+    },
+    {
+     "line": 1035,
+     "en": "within a reasonable time",
+     "found": "这项动议应当在合理的时间内",
+     "glossary": null,
+     "variants": [
+      "在合理期间内",
+      "合理的时间内",
+      "理时间内提出"
+     ],
+     "text": "不方便法院不属于 `Rule 12(h)(1)` 所列的四项抗辩（欠缺对人管辖、地区不当、传票瑕疵、送达瑕疵；lack of personal jurisdiction, improper venue, insufficient process, insufficient service of process），不因没"
+    },
+    {
+     "line": 1059,
+     "en": "within a reasonable time",
+     "found": "应当在合理时间内提出",
+     "glossary": null,
+     "variants": [
+      "在合理期间内",
+      "合理的时间内",
+      "理时间内提出"
+     ],
+     "text": "\"items\": [\"不因漏提而放弃（not waived）\", \"其他动议被驳回之后仍可提出\", \"应当在合理时间内提出（within a reasonable time）\"]"
+    },
+    {
+     "line": 162,
+     "en": "moved to dismiss for improper venue",
+     "found": "被告提出地区不当的异议",
+     "glossary": null,
+     "variants": [
+      "区不当的异议",
+      "为由请求驳回"
+     ],
+     "text": "甲住在 A 州。他依联邦民权法（`42 U.S.C. § 1983`）起诉 B 州某市的两名警察，主张两人在 B 州东区非法逮捕了他，请求两人个人承担赔偿责任（sued in their individual capacities for damages）。两名警察都住在 B 州西区，甲在西区的联邦法院起诉。被告提出地"
+    },
+    {
+     "line": 777,
+     "en": "moved to dismiss for improper venue",
+     "found": "以地区不当为由请求驳回",
+     "glossary": null,
+     "variants": [
+      "区不当的异议",
+      "为由请求驳回"
+     ],
+     "text": "合同约定“一切争议专由 A 州的联邦法院审理”。合同在 B 州履行，违约也发生在 B 州。原告在 B 州的联邦法院起诉，被告依 `Rule 12(b)(3)` 以地区不当为由请求驳回（moved to dismiss for improper venue）。"
+    },
+    {
+     "line": 956,
+     "en": "moved to dismiss for forum non conveniens",
+     "found": "法院依不方便法院原则驳回起诉",
+     "glossary": null,
+     "variants": [
+      "原则驳回起诉",
+      "请求驳回"
+     ],
+     "text": "原告在 A 州的联邦法院起诉，那里地区适当。被告认为证人和证据都在 C 州，请求法院依不方便法院原则驳回起诉（moved to dismiss for forum non conveniens），让原告到 C 州的联邦法院重新起诉。"
+    },
+    {
+     "line": 1165,
+     "en": "moved to dismiss for forum non conveniens",
+     "found": "请求驳回",
+     "glossary": null,
+     "variants": [
+      "原则驳回起诉",
+      "请求驳回"
+     ],
+     "text": "甲住在加州，在 B 州的一家酒店受伤，酒店公司设在 B 州。甲在加州高等法院起诉，法院对酒店公司有对人管辖。酒店公司依 `CCP § 410.30` 请求驳回（moved to dismiss for forum non conveniens），理由是事故现场和证人都在 B 州。"
     }
    ],
    "B-1": [
     {
-     "line": 1241,
+     "line": 1271,
      "en": "In Personam",
      "found": "对人诉讼",
      "glossary": "对人",
      "text": "| **对人诉讼**（in personam） | 被告个人的责任，如侵权、违约的赔偿，或者禁令 | 约束被告本人；可就其全部财产执行，包括到外州执行 | 须有传统依据，或者最低联系加公平合理 |"
     },
     {
-     "line": 1242,
+     "line": 1272,
      "en": "In Rem",
      "found": "对物诉讼",
      "glossary": "对物",
      "text": "| **对物诉讼**（in rem） | 确定州内某项财产的归属，对一切人有效（against the world），如海事扣船、民事没收、遗嘱认证、政府征收 | 只及于该财产 | 财产在州内，通常满足 |"
-    },
-    {
-     "line": 941,
-     "en": "sliding scale",
-     "found": "网站交互分级",
-     "glossary": null,
-     "variants": [
-      "网站交互分级",
-      "滑动标尺"
-     ],
-     "text": "被告通过网站与法院所在州的居民发生联系时，下级法院广泛采用**网站交互分级**（sliding scale）的方法。它出自联邦地区法院的 *Zippo Manufacturing Co. v. Zippo Dot Com, Inc.*，按网站的交互程度和商业性质分为三档。"
     }
    ],
    "E-1": [
     {
-     "line": 10,
-     "en": "Erie Doctrine",
-     "found": "原则",
-     "glossary": "联邦法院适用的法律",
-     "text": "联邦法院审理依州法产生的请求时，实体问题适用州法，程序问题适用联邦法，这就是 **Erie 原则**（Erie doctrine）。本章先讲这一原则的适用范围，以及联邦法院怎样确定适用哪一州的法、怎样查明州法的内容；再讲州法与联邦法不一致时怎样划分实体与程序；最后讲联邦法院在少数领域仍可创设的联邦普通法。分散管辖见 ["
-    }
-   ],
-   "G-1": [
-    {
-     "line": 300,
-     "en": "Erie Doctrine",
-     "found": "原则",
-     "glossary": "联邦法院适用的法律",
-     "text": "一条有效的联邦规则已经回答了争议的问题，州法上相反的规定即被取代。这是 **Erie 原则**（Erie doctrine）之下两步分析的第一步，不必再问州法是实体法还是程序法（*Hanna v. Plumer*，见 [[E.1(a)]]）。"
+     "line": 238,
+     "en": "Venue",
+     "found": "地区",
+     "glossary": "地区管辖",
+     "text": "案件由**原受诉法院**（transferor court）移转到另一个州的**受移转法院**（transferee court），有两个问题要分开回答。一是案件能不能移转：地区（venue）是否适当、是否为便利而移转、法院选择条款（forum-selection clause）怎样执行，都由联邦成文法决定，属于联邦程"
     },
     {
-     "line": 1394,
-     "en": "lack of personal jurisdiction",
-     "found": "对人管辖欠缺",
+     "line": 692,
+     "en": "Shocks the Conscience",
+     "found": "令良心震惊",
+     "glossary": "震惊良知",
+     "text": "纽约州法规定，陪审团裁定的赔偿额“实质偏离合理赔偿”（deviates materially from what would be reasonable compensation）的，即属过高或过低，法院应当命令新审；州上诉法院直接按这一标准审查。联邦法院的传统标准宽松得多，只有赔偿额高到**令良心震惊**（shock"
+    },
+    {
+     "line": 852,
+     "en": "Release",
+     "found": "雇员签署的免责协议",
+     "glossary": "免除",
+     "text": "- 陪审权。FELA 案件中，雇员签署的免责协议（release）是否出于欺诈，是联邦法保障由陪审团认定的事项，州法院不能按本州做法交给法官（*Dice v. Akron, Canton & Youngstown Railroad Co.*）。"
+    },
+    {
+     "line": 586,
+     "en": "entry of judgment",
+     "found": "判决登记",
      "glossary": null,
      "variants": [
-      "对人管辖欠缺",
-      "欠缺对人管辖"
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
      ],
-     "text": "**对人管辖欠缺**（lack of personal jurisdiction）、**地区不当**（improper venue）、**传票瑕疵**（insufficient process）和**送达瑕疵**（insufficient service of process）保护的是被告个人的便利，被告可以放弃。规则"
+     "text": "联邦地区法院在一件分散管辖的医疗过失（medical malpractice）案件中判患者胜诉，判决金额 300 万美元。法院所在的 A 州规定，判决登记（entry of judgment）后 14 天内不得执行；治疗行为发生地 B 州规定的期间是 21 天。患者在判决登记后第 15 天申请强制执行（executio"
+    },
+    {
+     "line": 335,
+     "en": "products liability",
+     "found": "院审理一件分散管辖的产品责任",
+     "glossary": null,
+     "variants": [
+      "药品缺陷致害",
+      "辖的产品责任"
+     ],
+     "text": "联邦地区法院审理一件分散管辖的产品责任（products liability）案件。争点是 A 州是否承认某一项抗辩，A 州最高法院没有判例，也没有相关的附带意见。A 州中级上诉法院三年前有一份判决不承认这项抗辩。A 州设有认证程序（certification procedure）。被告指出多数州承认这项抗辩，并请求法"
+    },
+    {
+     "line": 569,
+     "en": "certified mail",
+     "found": "例如允许挂号信",
+     "glossary": null,
+     "variants": [
+      "认证邮件",
+      "如允许挂号信"
+     ],
+     "text": "`Rule 4(e)(1)` 另外允许按法院所在州或送达地所在州的州法送达。它给原告增加一种选择，并不是前提条件：州法更宽松的，例如允许挂号信（certified mail）送达，原告可以借用；州法更严格的，原告按 `Rule 4(e)(2)` 规定的当面送达（personal service）、住处留交或交给授权代理"
+    },
+    {
+     "line": 558,
+     "en": "automatic stay of execution",
+     "found": "判决登记后自动中止执行",
+     "glossary": null,
+     "variants": [
+      "自动中止执行",
+      "行的自动中止"
+     ],
+     "text": "- 判决登记后自动中止执行（automatic stay of execution）的期间：`Rule 62(a)`。"
+    }
+   ],
+   "L-2": [
+    {
+     "line": 1119,
+     "en": "Shocks the Conscience",
+     "found": "令良心震惊",
+     "glossary": "震惊良知",
+     "text": "- 依联邦法提出的请求，适用联邦的标准：赔偿额高到或低到**令良心震惊**（shocks the conscience），或者明显出于激情或偏见。"
+    },
+    {
+     "line": 59,
+     "en": "entry of judgment",
+     "found": "判决登记",
+     "glossary": null,
+     "variants": [
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
+     ],
+     "text": "评议期间提出的，以及裁决作出之后、判决登记（entry of judgment）之前提出的，都已逾期。陪审团作一般裁决（general verdict）还是**特别裁决**（special verdict），不影响这个时点。特别裁决只由陪审团回答具体的事实问题，不宣布哪一方胜诉，再由法官据此适用法律并登记判决（见 [["
+    }
+   ],
+   "H-1": [
+    {
+     "line": 574,
+     "en": "Release",
+     "found": "自己从未签过免责协议",
+     "glossary": "免除",
+     "text": "原告聘有律师。他向律师谎称（falsely told）自己从未签过免责协议（release），并销毁了手里的那一份。律师多方查证没有发现疑点，在起诉状中主张双方之间不存在任何免责协议。被告出示协议原件后，依程序送达了制裁动议；原告坚持不撤回这一主张，被告在 21 天后把动议提交法院。"
+    },
+    {
+     "line": 269,
+     "en": "Continuance",
+     "found": "被告的律师两次申请推迟开庭",
+     "glossary": "延期审理",
+     "text": "被告的律师两次申请推迟开庭（continuance），都被驳回。开庭前两天，他提交书面动议，请求取消原告律师的代理资格（motion to disqualify counsel），理由是原告律师曾短期代理过被告的关联公司。这一理由在法律上说得通，但所依据的事实他三个月前就已经知道。"
+    },
+    {
+     "line": 887,
+     "en": "Stipulation of Dismissal",
+     "found": "并提交了合意撤诉的文件",
+     "glossary": "合意撤诉",
+     "text": "原告的起诉状含有明显捏造的事实。双方在答辩期内达成和解，并提交了合意撤诉的文件（stipulation of dismissal）。两周后，法官翻阅案卷时发现了问题，主动签发说明理由令，随后命令原告的律师向法院缴纳罚款 5,000 美元。"
+    },
+    {
+     "line": 915,
+     "en": "Subject-Matter Jurisdiction",
+     "found": "法院事后被认定没有事物管辖权",
+     "glossary": "事物管辖",
+     "text": "制裁处理的是当事人和律师有没有遵守程序规则，属于附带于本案的问题（collateral issue），不是对实体的裁判（judgment on the merits）；因此，原告自愿撤诉，或者法院事后被认定没有事物管辖权（subject-matter jurisdiction），都不使法院丧失处理制裁的权力。"
+    },
+    {
+     "line": 143,
+     "en": "certification",
+     "found": "中动议以外各类文件的签署证明",
+     "glossary": null,
+     "variants": [
+      "认证",
+      "区法院的认证",
+      "件的签署证明"
+     ],
+     "text": "依 `Rule 26` 至 `Rule 37` 作出的披露和发现请求、答复、异议与动议（disclosures and discovery requests, responses, objections, and motions），由 `Rule 11(d)` 明文排除。其中动议以外各类文件的签署证明（certific"
+    },
+    {
+     "line": 618,
+     "en": "malicious prosecution",
+     "found": "害的一方可以另行提起恶意诉讼",
+     "glossary": null,
+     "variants": [
+      "据的恶意诉讼",
+      "提起恶意诉讼",
+      "恶意控告"
+     ],
+     "text": "- 受害的一方可以另行提起恶意诉讼（malicious prosecution）或滥用程序（abuse of process）的侵权之诉，`Rule 11` 不妨碍这类诉讼。"
+    },
+    {
+     "line": 492,
+     "en": "movant",
+     "found": "向动议方",
+     "glossary": null,
+     "variants": [
+      "申请人",
+      "向动议方"
+     ],
+     "text": "**非金钱指令**（nonmonetary directives）和**向法院缴纳的罚款**（penalty paid into court）的内容见本节开头的图；非金钱指令还包括谴责（censure），培训包括研讨课程（如职业道德课程）。第三种形式的条件最多。向动议方（movant）支付律师费和其他开支（attorn"
+    },
+    {
+     "line": 299,
+     "en": "on information and belief",
+     "found": "这一主张是基于所知所信",
+     "glossary": null,
+     "variants": [
+      "得信息和确信",
+      "基于所知所信"
+     ],
+     "text": "事实主张（factual contentions）应当在提出时已有**证据支持**（evidentiary support）。提出时还没有证据、但有合理理由相信事实存在的，可以在文书中**明确标明**（specifically so identified）这一主张是基于所知所信（on information and b"
+    },
+    {
+     "line": 688,
+     "en": "vexatious litigant",
+     "found": "滥诉人",
+     "glossary": null,
+     "variants": [
+      "滥诉人",
+      "滥诉人的认定"
+     ],
+     "text": "加州另有**滥诉人**（vexatious litigant）程序（`CCP §§ 391–391.8`），联邦规则中没有对应的条文。可以认定为滥诉人的主要情形有三种，主体都是无律师代理的当事人："
+    },
+    {
+     "line": 833,
+     "en": "prevailing party",
+     "found": "在制裁动议上胜诉的一方",
+     "glossary": null,
+     "variants": [
+      "上胜诉的一方",
+      "胜诉方"
+     ],
+     "text": "在制裁动议上胜诉的一方（prevailing party），不论是动议方还是被指违规的一方，法院都可以判给他为这一动议支出的合理开支和律师费（`Rule 11(c)(2)`）。被指违规的一方因此一般不必再提出反向的制裁动议（cross-motion）。"
+    }
+   ],
+   "F-1": [
+    {
+     "line": 228,
+     "en": "Reasonable Diligence",
+     "found": "的人一般应当表现出合理的勤勉",
+     "glossary": "合理勤勉",
+     "text": "申请人无故拖延（unexplained delay）会削弱不可弥补损害的主张：迟迟不申请，说明损害并不紧迫。这是下级法院的通行做法。最高法院在 *Benisek v. Lamone* 中则把申请人是否勤勉放在双方困难权衡和公共利益中考虑，作为衡平裁量的一部分。申请初步禁令的人一般应当表现出合理的勤勉（reasonabl"
+    },
+    {
+     "line": 537,
+     "en": "Ex Parte TRO",
+     "found": "法院不经通知签发的临时限制令",
+     "glossary": "不经通知的临时限制令",
+     "text": "案件从州法院移送（removal）到联邦法院之后，州法院此前签发的禁令和命令继续有效，直到联邦地区法院解除或修改（dissolved or modified，`28 U.S.C. § 1450`）。州法院不经通知签发的临时限制令（ex parte TRO）不会因此无限期存续：它的存续时间不超过州法规定的期限，也不超过自"
+    },
+    {
+     "line": 829,
+     "en": "Inadequacy of Legal Remedies",
+     "found": "普通法救济不充分",
+     "glossary": "普通法救济不足",
+     "text": "第二项是**普通法救济不充分**（inadequacy of legal remedies），即金钱赔偿（money damages）等普通法上的救济（remedies at law）不足以弥补损害。典型的情形有三种："
+    },
+    {
+     "line": 928,
+     "en": "Issuing Court",
+     "found": "签发它的法院",
+     "glossary": "签发法院",
+     "text": "“永久”只是相对于诉讼期间的临时措施而言。禁令面向将来持续生效，签发它的法院（issuing court）保留监督和调整的权力。法律或者事实情况发生重大变化，使继续执行不再公平（no longer equitable）的，受限制的一方可以依 `Rule 60(b)(5)` 申请修改或解除（*Rufo v. Inmate"
+    },
+    {
+     "line": 1006,
+     "en": "Nonparty",
+     "found": "禁止政府对包括非当事人",
+     "glossary": "案外人",
+     "text": "**全国普遍禁令**（universal injunction）禁止政府对包括非当事人（nonparties）在内的一切人执行某项法律或政策。*Trump v. CASA, Inc.*（2025 年）认定，这种禁令很可能超出国会授予联邦法院的衡平权力（equitable authority）。1789 年《司法法》（J"
+    },
+    {
+     "line": 1013,
+     "en": "Class Certification",
+     "found": "申请认证集团",
+     "glossary": "集团认证",
+     "text": "- 原告依 `Rule 23(b)(2)` 申请认证集团（class certification），为整个集团取得禁令，范围可以及于全州乃至全国（见 [[I.7(a)]]）。"
+    },
+    {
+     "line": 349,
+     "en": "certification",
+     "found": "甲也没有取得地区法院的认证",
+     "glossary": null,
+     "variants": [
+      "认证",
+      "区法院的认证",
+      "件的签署证明"
+     ],
+     "text": "甲起诉乙并申请初步禁令，法院经听证后裁定拒绝。案件尚未进入实体审理。甲在裁定登记后的第 20 天提交上诉通知。乙主张，拒绝初步禁令不是终局判决，甲也没有取得地区法院的认证（certification），上诉应当驳回。"
+    },
+    {
+     "line": 79,
+     "en": "movant",
+     "found": "申请人",
+     "glossary": null,
+     "variants": [
+      "申请人",
+      "向动议方"
+     ],
+     "text": "**初步禁令**（preliminary injunction）在终局判决（final judgment）之前签发，用来在诉讼期间维持现状。法院**必须**先通知对方当事人（notice to the adverse party），申请人（movant）**必须**提供担保金。申请人要证明四项条件：实体上很可能胜诉；不"
     }
    ],
    "J-1": [
     {
-     "line": 762,
+     "line": 10,
+     "en": "Nonparty",
+     "found": "非当事人",
+     "glossary": "案外人",
+     "text": "**发现程序**（discovery）是起诉之后、开庭之前，当事人互相索取信息并向**非当事人**（nonparty）调取证据的阶段。它由当事人自己推动：请求和答复在当事人之间直接往来，法院只在当事人发生争议、或者某项发现请求明显过度时介入。本章分五部分：可以发现的范围和开始发现的时间，各种发现手段，对发现的约束和制裁"
+    },
+    {
+     "line": 784,
      "en": "Officer",
      "found": "主持人员",
      "glossary": "高级职员",
@@ -119,106 +775,411 @@
      "text": "联邦地区法院的裁判由所在巡回区的上诉法院（court of appeals）审查，专利等少数案件由联邦巡回上诉法院（Federal Circuit）审查。上诉法院的裁判还可以由最高法院通过调卷令选择性地审查，这一层不在本章范围之内。"
     },
     {
+     "line": 1653,
+     "en": "death knell doctrine",
+     "found": "原则",
+     "glossary": null,
+     "variants": [
+      "原则",
+      "可以立即上诉"
+     ],
+     "text": "- “丧钟”原则（death knell doctrine）已被否定。过去有的上诉法院认为，拒绝认证使个人请求小得不值得继续诉讼时，裁定实际上终结了诉讼，应当允许上诉；最高法院认为这种逐案判断不符合终局判决规则（*Coopers & Lybrand*）。"
+    },
+    {
+     "line": 409,
+     "en": "separate document",
+     "found": "还必须另外写成一份单独的文件",
+     "glossary": null,
+     "variants": [
+      "份独立的文书",
+      "份单独的文件"
+     ],
+     "text": "- 多数判决还必须另外写成一份单独的文件（separate document）。法院没有这样做的，判决记入案卷登记表满 ==150 天==时视为登记（`Rule 58(c)`、`FRAP 4(a)(7)`）。处理判后动议的裁定不要求单独的文件（`Rule 58(a)`）。"
+    },
+    {
+     "line": 504,
+     "en": "extension",
+     "found": "延长",
+     "glossary": null,
+     "variants": [
+      "延长",
+      "延长上诉期"
+     ],
+     "text": "**延长**（extension）有两项条件（`FRAP 4(a)(5)`、`28 U.S.C. § 2107(c)`）："
+    },
+    {
+     "line": 518,
+     "en": "reopening",
+     "found": "重开",
+     "glossary": null,
+     "variants": [
+      "重开",
+      "重开上诉期"
+     ],
+     "text": "**重开**（reopening）专门针对当事人没有收到判决登记通知的情形，有三项条件（`FRAP 4(a)(6)`、`28 U.S.C. § 2107(c)`）："
+    }
+   ],
+   "T-1": [
+    {
+     "line": 39,
+     "en": "Motion to Remand",
+     "found": "以程序性缺陷申请发回",
+     "glossary": "发回动议",
+     "text": "| 以程序性缺陷申请发回（motion to remand） | ==30 天==，自移送通知提交联邦法院起（`§ 1447(c)`）<br>欠缺事物管辖的，终局判决之前任何时候都可以发回 | — | [[A.8]] [[A.9]] |"
+    },
+    {
+     "line": 96,
+     "en": "Answer",
+     "found": "答辩",
+     "glossary": "答辩状",
+     "text": "| 答辩（answer） | ==21 天==，自送达起（`Rule 12(a)(1)(A)`） | ==30 天==，自送达完成起（`CCP § 412.20(a)(3)`） | [[G.4]] [[C.1]] [[C.2]] |"
+    },
+    {
+     "line": 143,
+     "en": "Meet and Confer",
+     "found": "提出抗辩书之前的协商",
+     "glossary": "善意协商",
+     "text": "| 提出抗辩书之前的协商（meet and confer） | 没有统一的协商要求 | 最迟在回应期限届满前 ==5 天==<br>未能按期完成的，提出抗辩书的期限自动延长 ==30 天==（`CCP § 430.41`） | [[G.1]] [[L.1(b)]] |"
+    },
+    {
+     "line": 197,
+     "en": "Clawback",
+     "found": "追回电子存储信息的异议",
+     "glossary": "追回",
+     "text": "| 追回电子存储信息的异议（clawback） | — | 接到通知后 ==30 天==内提出动议（`CCP § 2031.285`） | [[J.11(a)]] |"
+    },
+    {
+     "line": 299,
+     "en": "Attorney's Fees",
+     "found": "律师费动议",
+     "glossary": "律师费",
+     "text": "{ \"time\": \"==14 天==内\", \"text\": \"律师费动议（attorney's fees）\", \"note\": \"`Rule 54(d)(2)(B)`\" },"
+    },
+    {
+     "line": 350,
+     "en": "Cross-Appeal",
+     "found": "其他当事人的上诉",
+     "glossary": "交叉上诉",
+     "text": "| 其他当事人的上诉（cross-appeal） | 第一份上诉通知提交后 ==14 天==；原期限届满更晚的，以原期限为准（`FRAP 4(a)(3)`） | 书记官就第一份上诉发出告知后 ==20 天== | [[O.1(a)]] |"
+    },
+    {
+     "line": 394,
+     "en": "Limited Civil Case",
+     "found": "无限额与有限额案件的分界",
+     "glossary": "有限额民事案件",
+     "text": "| 无限额与有限额案件的分界（limited civil case） | — | ==35,000 美元==（`CCP § 85`） | [[A.1]] [[J.4]] [[G.1]] |"
+    },
+    {
+     "line": 416,
+     "en": "Process Server",
+     "found": "送达人的资格",
+     "glossary": "送达人",
+     "text": "| 送达人的资格（process server） | 年满 ==18 岁==且不是当事人<br>传唤令的送达人相同 | 相同（`CCP § 414.10`） | [[C.1]] [[J.5]] |"
+    },
+    {
+     "line": 431,
+     "en": "Peremptory Challenge",
+     "found": "无因回避的次数",
+     "glossary": "无因回避",
+     "text": "| 无因回避的次数（peremptory challenges） | 每方 ==3 次==（`28 U.S.C. § 1870`） | 只有两方当事人时每方 ==6 次==<br>超过两方时每个阵营 ==8 次==（`CCP § 231(c)`） | [[K.3]] |"
+    },
+    {
+     "line": 436,
+     "en": "Numerosity",
+     "found": "集团的人数",
+     "glossary": "人数众多",
+     "text": "| 集团的人数（numerosity） | 超过 ==40 人==的通常满足<br>不到 ==20 至 25 人==的通常不满足 | — | [[I.7]] |"
+    },
+    {
+     "line": 26,
+     "en": "entry of judgment",
+     "found": "从判决登记",
+     "glossary": null,
+     "variants": [
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
+     ],
+     "text": "从判决登记（entry of judgment）起算的期限不从送达起算，邮寄送达的加时不适用。"
+    },
+    {
+     "line": 273,
+     "en": "entry of judgment",
+     "found": "判决登记的认定",
+     "glossary": null,
+     "variants": [
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
+     ],
+     "text": "| 判决登记的认定（entry of judgment） | 判决单独成文并记入民事案卷<br>记入案卷后满 ==150 天==仍未单独成文的，视为已经登记（`Rule 58(c)`） | 各项期限自判决登记通知起算，见下面各行 | [[L.6]] [[O.1(a)]] [[L.5]] |"
+    },
+    {
+     "line": 296,
+     "en": "entry of judgment",
+     "found": "各项期限都从判决登记",
+     "glossary": null,
+     "variants": [
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
+     ],
+     "text": "\"note\": \"各项期限都从判决登记（entry of judgment）起算，不从送达起算。\","
+    },
+    {
+     "line": 363,
+     "en": "death knell doctrine",
+     "found": "全拒绝认证的裁定可以立即上诉",
+     "glossary": null,
+     "variants": [
+      "原则",
+      "可以立即上诉"
+     ],
+     "text": "| 集团认证裁定的上诉申请（`Rule 23(f)` petition） | 裁定登记后 ==14 天==内<br>联邦政府一方是当事人的 ==45 天== | 没有对应的规定<br>完全拒绝认证的裁定可以立即上诉（death knell doctrine） | [[O.1(h)]] [[I.7]] [[O.1(a)]"
+    },
+    {
+     "line": 74,
+     "en": "substituted service",
+     "found": "替代送达的完成",
+     "glossary": null,
+     "variants": [
+      "替代送达",
+      "代送达的完成"
+     ],
+     "text": "| 替代送达的完成（substituted service） | 住处留交当天完成，不必补寄 | 先尝试当面送达至少 ==3 次==（`CCP § 415.20(b)`）<br>补寄之后，邮寄后第 ==10 天==完成 | [[C.1(a)]] |"
+    },
+    {
+     "line": 339,
+     "en": "automatic stay of execution",
+     "found": "判决执行的自动中止",
+     "glossary": null,
+     "variants": [
+      "自动中止执行",
+      "行的自动中止"
+     ],
+     "text": "| 判决执行的自动中止（automatic stay of execution） | 判决登记后 ==30 天==内（`Rule 62(a)`） | 没有自动中止期间<br>初审法院裁量中止：不得超过上诉期届满后 ==10 天==（`CCP § 918`） | [[L.6]] [[O.1]] |"
+    },
+    {
+     "line": 378,
+     "en": "vexatious litigant",
+     "found": "滥诉人的认定",
+     "glossary": null,
+     "variants": [
+      "滥诉人",
+      "滥诉人的认定"
+     ],
+     "text": "| 滥诉人的认定（vexatious litigant） | — | 此前 ==7 年==内至少 ==5 件==诉讼均以败诉终局 | [[H.2]] |"
+    },
+    {
+     "line": 396,
+     "en": "judicial arbitration",
+     "found": "应当交付司法仲裁的案件",
+     "glossary": null,
+     "variants": [
+      "司法仲裁",
+      "法仲裁的案件"
+     ],
+     "text": "| 应当交付司法仲裁的案件（judicial arbitration） | — | 法官人数达到 ==18 人==的高等法院，法院认为每名原告的争议金额不会超过 ==50,000 美元==的无限额民事案件（`CCP §§ 1141.11–1141.13`） | [[K.1]] |"
+    },
+    {
      "line": 352,
-     "en": "civil docket",
-     "found": "记官把判决记入民事案卷登记表",
+     "en": "extension",
+     "found": "延长上诉期",
      "glossary": null,
      "variants": [
-      "院的民事案卷",
-      "事案卷登记表"
+      "延长",
+      "延长上诉期"
      ],
-     "text": "上诉期从判决或裁定**登记**（entry）之日起算，不从法官当庭宣布裁判、陪审团作出裁决或者当事人收到通知之日起算。登记是指书记官把判决记入民事案卷登记表（civil docket）。登记日的认定和期间的计算适用下列规则："
-    }
-   ],
-   "F-1": [
+     "text": "| 延长上诉期（extension） | 原上诉期届满后 ==30 天==内申请<br>延长不超过原期限届满后 30 天或准许裁定登记后 ==14 天==，以较晚者为准（`FRAP 4(a)(5)`） | 没有这一制度 | [[O.1(a)]] |"
+    },
     {
-     "line": 234,
-     "en": "sliding scale",
-     "found": "滑动标尺",
+     "line": 353,
+     "en": "reopening",
+     "found": "重开上诉期",
      "glossary": null,
      "variants": [
-      "网站交互分级",
-      "滑动标尺"
+      "重开",
+      "重开上诉期"
      ],
-     "text": "第二、第九等巡回上诉法院保留了一种**滑动标尺**（sliding scale）。按这一标尺，申请人在实体上只提出了严重的问题（serious questions going to the merits）、未必很可能胜诉的，法院仍然可以签发，但要满足两个条件：双方困难权衡明显偏向申请人；其余两项条件照常满足。第四巡回上"
-    }
-   ],
-   "L-1": [
-    {
-     "line": 427,
-     "en": "lack of personal jurisdiction",
-     "found": "欠缺对人管辖",
-     "glossary": null,
-     "variants": [
-      "对人管辖欠缺",
-      "欠缺对人管辖"
-     ],
-     "text": "**欠缺对人管辖**（lack of personal jurisdiction）、**地区不当**（improper venue）、**传票瑕疵**（insufficient process）和**送达瑕疵**（insufficient service of process）保护的是被告个人的程序利益，被告可以放弃。"
-    }
-   ],
-   "I-1": [
-    {
-     "line": 78,
-     "en": "conservator",
-     "found": "财产监管人",
-     "glossary": null,
-     "variants": [
-      "财产监管人",
-      "财产管理人"
-     ],
-     "text": "加州的规定相近：诉讼以真正利害关系人的名义进行（`CCP § 367`），未成年人和无行为能力人由监护人、财产监管人（conservator）或者法院指定的诉讼监护人代为出庭（`CCP § 372`）。"
-    }
-   ],
-   "M-1": [
-    {
-     "line": 397,
-     "en": "conservator",
-     "found": "财产管理人",
-     "glossary": null,
-     "variants": [
-      "财产监管人",
-      "财产管理人"
-     ],
-     "text": "- 未成年人和无行为能力人。只有在他们由已经出庭的监护人（general guardian）、财产管理人（conservator）或其他类似的受托人代表时，法院才可以对他们作出缺席判决。"
-    }
-   ],
-   "I-2": [
-    {
-     "line": 386,
-     "en": "impracticable",
-     "found": "成员逐一合并为当事人不切实际",
-     "glossary": null,
-     "variants": [
-      "事人不切实际",
-      "它实际上无法"
-     ],
-     "text": "**人数众多**（numerosity）是指成员多到把全体成员逐一合并为当事人不切实际（impracticable）。不切实际不等于不可能，合并有很大的困难和不便就够了（`Rule 23(a)(1)`）。"
-    }
-   ],
-   "J-3": [
-    {
-     "line": 987,
-     "en": "impracticable",
-     "found": "它实际上无法",
-     "glossary": null,
-     "variants": [
-      "事人不切实际",
-      "它实际上无法"
-     ],
-     "text": "- **特殊情况**（exceptional circumstances）。请求方证明，在当时的情况下，它实际上无法（impracticable）以其他方法就同一主题取得事实或意见。"
+     "text": "| 重开上诉期（reopening） | 判决登记后 ==21 天==内没有收到登记通知<br>登记后 ==180 天==内或收到通知后 ==14 天==内申请，以先届满者为准<br>重开的期间是 ==14 天==（`FRAP 4(a)(6)`） | 没有这一制度 | [[O.1(a)]] |"
     }
    ],
    "L-3": [
     {
      "line": 40,
-     "en": "civil docket",
-     "found": "并记入法院的民事案卷",
+     "en": "entry of judgment",
+     "found": "判决登记",
      "glossary": null,
      "variants": [
-      "院的民事案卷",
-      "事案卷登记表"
+      "判决登记",
+      "从判决登记",
+      "决登记的认定",
+      "都从判决登记"
      ],
-     "text": "判决后各项动议的期限都从**判决登记**（entry of judgment）之日起算，不从判决宣告、当事人收到判决或者发现问题之日起算。判决原则上要写成一份单独的文件，并记入法院的民事案卷（civil docket）；两件事都完成，判决才算登记。法院一直没有制作单独文件的，自记入案卷之日起满 ==150 天==视为登"
+     "text": "判决后各项动议的期限都从**判决登记**（entry of judgment）之日起算，不从判决宣告、当事人收到判决或者发现问题之日起算。判决原则上要写成一份单独的文件，并记入法院的民事案卷登记表（civil docket）；两件事都完成，判决才算登记。法院一直没有制作单独文件的，自记入案卷登记表之日起满 ==150 "
+    },
+    {
+     "line": 140,
+     "en": "extraordinary circumstances",
+     "found": "非常情况",
+     "glossary": null,
+     "variants": [
+      "其他特殊情形",
+      "明有特殊情况",
+      "非常情况"
+     ],
+     "text": "与判决后救济动议相比，变更判决动议的标准较宽：动议方不必像依 `Rule 60(b)(6)` 请求救济那样证明存在**非常情况**（extraordinary circumstances），只要说明判决确有上述理由之一（*BLOM Bank SAL v. Honickman*）。代价是期限很短。28 天之内提出的，判决"
+    },
+    {
+     "line": 919,
+     "en": "prevailing party",
+     "found": "胜诉方",
+     "glossary": null,
+     "variants": [
+      "上胜诉的一方",
+      "胜诉方"
+     ],
+     "text": "除联邦成文法、联邦规则或法院命令另有规定外，诉讼费用应当判给**胜诉方**（prevailing party）（`Rule 54(d)(1)`）。这是有利于胜诉方的推定，但法院有裁量权，可以根据案件情况不判给或者少判（*Marx v. General Revenue Corp.*）。对美国政府及其官员、机构判付诉讼费用"
+    }
+   ],
+   "G-2": [
+    {
+     "line": 160,
+     "en": "waived",
+     "found": "已经放弃",
+     "glossary": null,
+     "variants": [
+      "立即丧失",
+      "缺陷视为放弃",
+      "视为放弃",
+      "否则视为放弃",
+      "已经放弃"
+     ],
+     "text": "甲起诉乙，主张乙在交通事故中过失致其受伤。乙的答辩状没有提出诉讼时效（statute of limitations）抗辩。庭审中，乙提出证据证明事故发生在起诉前两年零三个月，并主张两年的时效已过。甲没有以答辩状未写时效为由提出异议（did not object），反而提出证据证明乙事故后长期不在本州，时效应当中止计算（"
+    },
+    {
+     "line": 160,
+     "en": "tolled",
+     "found": "时效应当中止计算",
+     "glossary": null,
+     "variants": [
+      "内停止计算",
+      "内中止",
+      "应当中止计算"
+     ],
+     "text": "甲起诉乙，主张乙在交通事故中过失致其受伤。乙的答辩状没有提出诉讼时效（statute of limitations）抗辩。庭审中，乙提出证据证明事故发生在起诉前两年零三个月，并主张两年的时效已过。甲没有以答辩状未写时效为由提出异议（did not object），反而提出证据证明乙事故后长期不在本州，时效应当中止计算（"
+    },
+    {
+     "line": 288,
+     "en": "malicious prosecution",
+     "found": "本案起诉本身为依据的恶意诉讼",
+     "glossary": null,
+     "variants": [
+      "据的恶意诉讼",
+      "提起恶意诉讼",
+      "恶意控告"
+     ],
+     "text": "- 请求在送达答辩状之后才取得或成熟（matured or was acquired），例如诉讼期间对方再次违约。以本案起诉本身为依据的恶意诉讼（malicious prosecution）请求，要等本案以有利于被告的结果终结才成立，也属于这一类。"
+    },
+    {
+     "line": 218,
+     "en": "material",
+     "found": "或防御造成不利影响时才算重要",
+     "glossary": null,
+     "variants": [
+      "响时才算重要",
+      "重大"
+     ],
+     "text": "| 证据超出诉状<br>variance | `Rule 15(b)`：有异议的从宽准许修改；经同意审理的争点视为已经提出 | `CCP §§ 469–471`：主张与证明不一致（variance），只有实际误导对方（actually misled the adverse party）、对其在实体上的起诉或防御造成不利"
+    },
+    {
+     "line": 634,
+     "en": "separate document",
+     "found": "交叉起诉状是一份独立的文书",
+     "glossary": null,
+     "variants": [
+      "份独立的文书",
+      "份单独的文件"
+     ],
+     "text": "加州已经废除“反诉”这一名称（`CCP § 428.80`）。被诉的一方对原告、对共同当事人、对非当事人的请求，统一用**交叉起诉状**（cross-complaint）提出（`CCP § 428.10`）。交叉起诉状是一份独立的文书（separate document），不能写在答辩状里（`CCP § 428.40`"
+    }
+   ],
+   "L-1": [
+    {
+     "line": 1031,
+     "en": "malicious prosecution",
+     "found": "恶意控告",
+     "glossary": null,
+     "variants": [
+      "据的恶意诉讼",
+      "提起恶意诉讼",
+      "恶意控告"
+     ],
+     "text": "反SLAPP动议获准之后，原来的被告就前诉提起**恶意控告**（malicious prosecution）或**滥用程序**（abuse of process）之诉的，这种诉讼称为 SLAPPback。SLAPPback 的被告（前诉的原告）一般仍然可以提出特别删除动议，但适用 `CCP § 425.18` 的特别规"
+    },
+    {
+     "line": 1083,
+     "en": "material",
+     "found": "重大",
+     "glossary": null,
+     "variants": [
+      "响时才算重要",
+      "重大"
+     ],
+     "text": "- 重大（material）。按照适用的实体法，这一事实可能影响案件的结果。与结果无关的事实，争议再激烈也不妨碍简易判决。"
+    }
+   ],
+   "I-2": [
+    {
+     "line": 645,
+     "en": "death knell doctrine",
+     "found": "原则",
+     "glossary": null,
+     "variants": [
+      "原则",
+      "可以立即上诉"
+     ],
+     "text": "上诉规则也不同。完全拒绝认证的裁定等于终结了全体缺席成员的诉讼，依“丧钟”原则（death knell doctrine）可以立即上诉（*Daar v. Yellow Cab Co.*）；准许认证的裁定不能上诉，只能申请执行令审查。联邦法院已经否定这一原则，两类裁定都只能依 `Rule 23(f)` 申请许可上诉。"
+    }
+   ],
+   "C-1": [
+    {
+     "line": 399,
+     "en": "substituted service",
+     "found": "替代送达",
+     "glossary": null,
+     "variants": [
+      "替代送达",
+      "代送达的完成"
+     ],
+     "text": "| 答辩期限 | 送达后 ==21 天== | 送达完成后 ==30 天==（`CCP § 412.20(a)(3)`），送达完成的当天不计入；**替代送达**（substituted service）等方式在邮寄后第 10 天才算完成 |"
+    },
+    {
+     "line": 467,
+     "en": "certified mail",
+     "found": "认证邮件",
+     "glossary": null,
+     "variants": [
+      "认证邮件",
+      "如允许挂号信"
+     ],
+     "text": "第一，标准是方式合理，不要求被告实际收到。方式合理的，即使被告事实上没有收到，通知仍然合宪：*Dusenbery v. United States* 案中，政府向在押人所在的监狱寄**认证邮件**（certified mail），由监狱工作人员签收，已经足够。方式不合理的，即使合乎成文法的字面规定，仍然违宪。"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 476,
+     "en": "on information and belief",
+     "found": "依据所得信息和确信",
+     "glossary": null,
+     "variants": [
+      "得信息和确信",
+      "基于所知所信"
+     ],
+     "text": "有关事实只有对方掌握的，多数法院允许当事人**依据所得信息和确信**（on information and belief）提出主张，但要写明这种确信的事实依据。"
     }
    ]
   }

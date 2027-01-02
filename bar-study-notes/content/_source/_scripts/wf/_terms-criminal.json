@@ -3,232 +3,1307 @@
   "criminal": {
    "A-1": [
     {
-     "line": 274,
-     "en": "Possession",
-     "found": "持有",
-     "glossary": "占有",
-     "text": "**持有**（possession）在两种情形下构成行为：行为人有意识地取得或接受了该物品；或者行为人知道自己控制着该物品，并且有足够的时间结束这种控制（`MPC § 2.01(4)`）。别人刚把违禁品塞到手里、警察随即赶到的，行为人来不及摆脱，不构成持有。持有的形态和明知的内容见 [[C.11]]。"
-    }
-   ],
-   "C-3": [
-    {
-     "line": 581,
-     "en": "Possession",
-     "found": "持有",
-     "glossary": "占有",
-     "text": "**持有**（possession）是对物品的支配和控制（dominion and control）。它不要求所有权，也不要求物品是买来的，替人保管、受赠、捡到都可以构成持有。持有按控制的方式分为实际持有和推定持有，两者都可以由一人单独持有，或由数人共同持有。"
-    }
-   ],
-   "B-1": [
-    {
-     "line": 364,
-     "en": "Arson",
-     "found": "放火",
-     "glossary": "放火罪",
-     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+     "line": 10,
+     "en": "Voluntary Act",
+     "found": "自愿的行为",
+     "glossary": "自愿行为",
+     "text": "本章讲各种犯罪共通的成立条件：自愿的行为（voluntary act）或者违反法律义务的不作为（omission），罪名所要求的犯意（mens rea），两者同时存在（concurrence）；罪名以结果为要件的，行为还必须是结果的原因。前四节依次说明构成要素（elements of a crime）、作为与不作为、因"
     },
     {
-     "line": 364,
+     "line": 10,
+     "en": "Concurrence",
+     "found": "两者同时存在",
+     "glossary": "同时性",
+     "text": "本章讲各种犯罪共通的成立条件：自愿的行为（voluntary act）或者违反法律义务的不作为（omission），罪名所要求的犯意（mens rea），两者同时存在（concurrence）；罪名以结果为要件的，行为还必须是结果的原因。前四节依次说明构成要素（elements of a crime）、作为与不作为、因"
+    },
+    {
+     "line": 10,
+     "en": "Elements of a Crime",
+     "found": "前四节依次说明构成要素",
+     "glossary": "犯罪的构成要素",
+     "text": "本章讲各种犯罪共通的成立条件：自愿的行为（voluntary act）或者违反法律义务的不作为（omission），罪名所要求的犯意（mens rea），两者同时存在（concurrence）；罪名以结果为要件的，行为还必须是结果的原因。前四节依次说明构成要素（elements of a crime）、作为与不作为、因"
+    },
+    {
+     "line": 261,
+     "en": "Larceny",
+     "found": "盗窃",
+     "glossary": "盗窃罪",
+     "text": "各罪对同时性有具体的要求。盗窃（larceny）要求取走财物时就有永久剥夺他人财产的故意（intent to permanently deprive），入室盗窃要求进入时就有在屋内实施重罪的故意（见 [[C.1]]、[[C.5]]）。"
+    },
+    {
+     "line": 1017,
+     "en": "Larceny",
+     "found": "不构成盗窃",
+     "glossary": "盗窃罪",
+     "text": "分析：不构成盗窃（larceny）。盗窃是特定故意犯罪，要求取走时有永久剥夺他人财产的故意（intent to permanently deprive）。甲因醉酒误以为伞是自己的，这一故意没有形成；醉酒出于自愿、错误并不合理，都不妨碍他以此否定特定故意。"
+    },
+    {
+     "line": 396,
+     "en": "Possession",
+     "found": "持有",
+     "glossary": "占有",
+     "text": "**持有**（possession）在两种情形下构成行为：行为人有意识地取得或接受了该物品；或者行为人知道自己控制着该物品，并且有足够的时间结束这种控制（`MPC § 2.01(4)`）。别人刚把违禁品（contraband）塞到手里、警察随即赶到的，行为人来不及摆脱，不构成持有。持有的形态和明知的内容见 [[C.11"
+    },
+    {
+     "line": 635,
+     "en": "Intent to Kill",
+     "found": "有杀人故意",
+     "glossary": "杀人的故意",
+     "text": "因果关系任何一层不成立，被告都不对结果负责，但仍可能对自己的行为负责：有杀人故意（intent to kill）并已着手的，构成谋杀未遂（attempted murder，见 [[D.1]]）；行为本身构成其他犯罪的，按该罪处罚。"
+    },
+    {
+     "line": 739,
+     "en": "Battery",
+     "found": "在殴击",
+     "glossary": "殴击罪",
+     "text": "分析：甲的行为是乙死亡的事实原因和近因，但甲不构成谋杀。乙的特殊体质不切断因果链。因果关系成立之后还要看犯意：甲只有打人的故意，没有杀人或造成严重身体伤害的故意（intent to inflict great bodily harm），也谈不上极端漠视人命（depraved heart）。在殴击（battery）这一不"
+    },
+    {
+     "line": 1022,
+     "en": "Battery",
+     "found": "殴击",
+     "glossary": "殴击罪",
+     "text": "**一般故意**（general intent）只要求被告认识到自己在实施法律禁止的行为，以及罪名要求的附随情况存在，不要求更进一步的目的。陪审团可以从被告实施了行为本身推断出一般故意。殴击（battery）、强奸（rape）、绑架（kidnapping）和非法拘禁（false imprisonment）属于这一类；许"
+    },
+    {
+     "line": 1022,
      "en": "Rape",
      "found": "强奸",
      "glossary": "强奸罪",
-     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+     "text": "**一般故意**（general intent）只要求被告认识到自己在实施法律禁止的行为，以及罪名要求的附随情况存在，不要求更进一步的目的。陪审团可以从被告实施了行为本身推断出一般故意。殴击（battery）、强奸（rape）、绑架（kidnapping）和非法拘禁（false imprisonment）属于这一类；许"
     },
     {
-     "line": 364,
-     "en": "Robbery",
-     "found": "抢劫",
-     "glossary": "抢劫罪",
-     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+     "line": 1038,
+     "en": "Arson",
+     "found": "和放火",
+     "glossary": "放火罪",
+     "text": "**恶意**（malice）是一个技术概念，与日常所说的坏心眼无关。它指故意造成该罪所禁止的损害，或者意识到发生这种损害的明显风险而轻率地漠视（reckless disregard of an obvious risk）；后一种形态接近 MPC 的轻率。普通法的谋杀（murder）和放火（arson）属于这一类；谋杀的"
     },
     {
-     "line": 1118,
-     "en": "malum in se",
-     "found": "殴击之类本身具有不法性的行为",
+     "line": 1243,
+     "en": "Recklessly",
+     "found": "轻率",
+     "glossary": "鲁莽",
+     "text": "- **轻率**（recklessly）：有意识地漠视（consciously disregards）一个重大而不正当的风险（substantial and unjustifiable risk），即附随情况存在或者自己的行为造成结果的风险，并且这种漠视严重偏离（gross deviation）守法公民（law-abi"
+    },
+    {
+     "line": 1359,
+     "en": "Receiving Stolen Property",
+     "found": "明知是赃物而收受",
+     "glossary": "收受赃物罪",
+     "text": "许多罪名要求被告明知某一事实，例如明知是毒品而持有（knowingly possessing a controlled substance）、明知是赃物而收受（receiving stolen property）。行为人强烈怀疑这一事实存在，却故意不去确认，以便日后辩称不知情，这种情形称为**故意视而不见**（will"
+    },
+    {
+     "line": 63,
+     "en": "status",
+     "found": "也不允许把吸毒成瘾之类的身份",
      "glossary": null,
      "variants": [
-      "不法性的行为",
-      "自然犯"
+      "瘾之类的身份",
+      "种身份或状态",
+      "于被告的身份"
      ],
-     "text": "- **轻罪致死规则**（misdemeanor manslaughter rule）：被告在实施轻罪的过程中非故意致人死亡的，构成非故意杀人。多数法院加以限制：轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum），例如无证驾驶，只有在死亡是该违法"
+     "text": "- 第八修正案（Eighth Amendment）禁止**残酷和异常的刑罚**（cruel and unusual punishment），即本身野蛮或者与罪行严重不成比例（grossly disproportionate）的刑罚（见 [[L.7]]）；它也不允许把吸毒成瘾之类的身份（status）本身定为犯罪（见 ["
     },
     {
-     "line": 1118,
-     "en": "malum prohibitum",
-     "found": "仅因法律禁止而违法的行为",
+     "line": 386,
+     "en": "status",
+     "found": "不能处罚某种身份或状态",
      "glossary": null,
      "variants": [
-      "而违法的行为",
-      "法定犯"
+      "瘾之类的身份",
+      "种身份或状态",
+      "于被告的身份"
      ],
-     "text": "- **轻罪致死规则**（misdemeanor manslaughter rule）：被告在实施轻罪的过程中非故意致人死亡的，构成非故意杀人。多数法院加以限制：轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum），例如无证驾驶，只有在死亡是该违法"
+     "text": "法律只能处罚行为，不能处罚某种身份或状态（status）。把“吸毒成瘾”（being addicted to narcotics）本身规定为犯罪，违反第八修正案（Eighth Amendment；*Robinson v. California*）。"
+    },
+    {
+     "line": 121,
+     "en": "Three Strikes Law",
+     "found": "法",
+     "glossary": null,
+     "variants": [
+      "法"
+     ],
+     "text": "在四种根据之间如何取舍，属于立法机关的政策选择，第八修正案不要求采纳其中某一种理论。加州的“三振出局”法（Three Strikes Law）对累犯（recidivists）判处长期监禁，依据是剥夺犯罪能力和威慑；最高法院维持了依该法判处的刑罚，相对多数意见（plurality opinion）认为这是州可以作出的选择"
+    },
+    {
+     "line": 953,
+     "en": "permissive inference",
+     "found": "法律只能允许陪审团作这种推断",
+     "glossary": null,
+     "variants": [
+      "团作这种推断",
+      "为允许性推论",
+      "允许性推论"
+     ],
+     "text": "被告很少承认自己的心态，犯意通常用**间接证据**（circumstantial evidence）证明。陪审团可以从行为的方式推断心态，例如从对要害部位使用致命武器（deadly weapon）推断杀人的故意（intent to kill，见 [[B.1(a)]]）。法律只能允许陪审团作这种推断（permissive"
+    },
+    {
+     "line": 192,
+     "en": "public intoxication",
+     "found": "醉酒后出现在公共场所",
+     "glossary": null,
+     "variants": [
+      "现在公共场所",
+      "公共场所醉酒"
+     ],
+     "text": "只有罪名以特定结果为要件时，才需要证明因果关系。这类犯罪称为**结果犯**（result crime），例如杀人罪要求有人死亡，放火罪（arson）要求建筑被烧。持有毒品（possession of a controlled substance）、醉酒后出现在公共场所（public intoxication）之类的犯罪"
+    },
+    {
+     "line": 390,
+     "en": "public intoxication",
+     "found": "因在公共场所醉酒",
+     "glossary": null,
+     "variants": [
+      "现在公共场所",
+      "公共场所醉酒"
+     ],
+     "text": "法律处罚的如果是行为，即使这一行为与身份密切相关，也不违宪：长期酗酒者（chronic alcoholic）因在公共场所醉酒（public intoxication）而受罚（*Powell v. Texas*），无家可归者（homeless persons）因在公共场所露营（camping on public prop"
+    },
+    {
+     "line": 266,
+     "en": "decided to keep it",
+     "found": "决定留下不还",
+     "glossary": null,
+     "variants": [
+      "决定留下不还",
+      "决定留下自用"
+     ],
+     "text": "甲离开餐厅时，从伞架上拿走一把与自己的伞一模一样的伞，真诚地以为那是自己的（honestly believing it was his own）。回家后甲发现拿错了，决定留下不还（decided to keep it）。另一案中，乙明知伞架上的伞是别人的，仍然拿走，打算据为己有。"
+    },
+    {
+     "line": 346,
+     "en": "perjury",
+     "found": "和伪证",
+     "glossary": null,
+     "variants": [
+      "和伪证",
+      "伪证罪"
+     ],
+     "text": "**自愿行为**（voluntary act）是受意识支配的身体动作。单纯的思想不受处罚；言论是行为，教唆（solicitation）、共谋（conspiracy）和伪证（perjury）都以说话为行为。"
+    },
+    {
+     "line": 870,
+     "en": "mere words",
+     "found": "单纯的言语辱骂",
+     "glossary": null,
+     "variants": [
+      "纯的言语辱骂",
+      "仅有言词"
+     ],
+     "text": "罪名能否由谋杀减为非预谋故意杀人，取决于有没有充分挑衅（adequate provocation）。普通法公认的充分挑衅有遭受严重殴打或互殴（serious battery or mutual combat）、撞见配偶通奸（discovering a spouse in the act of adultery）、遭到非"
+    },
+    {
+     "line": 957,
+     "en": "mandatory presumption",
+     "found": "能把这句话理解为必须如此认定",
+     "glossary": null,
+     "variants": [
+      "必须如此认定",
+      "强制性推定"
+     ],
+     "text": "法官指示陪审团“法律推定一个人意图其自愿行为的通常后果”的，违反正当程序（due process）：陪审团可能把这句话理解为必须如此认定（mandatory presumption），检方对犯意的证明责任（burden of proof）等于被免除（*Sandstrom v. Montana*，见 [[N.1(b)]]"
+    },
+    {
+     "line": 1093,
+     "en": "bigamy",
+     "found": "部分州的重婚罪",
+     "glossary": null,
+     "variants": [
+      "分州的重婚罪",
+      "例如重婚"
+     ],
+     "text": "法定强奸是传统上的例外：它刑罚重，也不属于管制性规定，多数州仍对被害人的年龄实行严格责任。部分州的重婚罪（bigamy）同样不考虑被告对前一婚姻已经解除的误信。下图对照加强推定的情形和容易解释为严格责任的情形。"
     }
    ],
    "C-1": [
     {
-     "line": 122,
+     "line": 174,
+     "en": "Concurrence",
+     "found": "还必须与取得行为同时存在",
+     "glossary": "同时性",
+     "text": "盗窃罪有四个要件，下面四个小标题依次说明。犯意（mens rea）还必须与取得行为同时存在（concurrence）；这一要求的例外见“持续侵夺”，它在拾得和误交付案件中的适用见“遗失物、误放物与误交付的财物”。"
+    },
+    {
+     "line": 62,
+     "en": "Larceny",
+     "found": "盗窃",
+     "glossary": "盗窃罪",
+     "text": "3. 确定犯意及其时点。本章的财产犯罪多数要求**特定故意**（specific intent），故意必须与行为同时存在（concurrence，见 [[A.1]]）。盗窃（larceny）有持续侵夺（continuing trespass）的例外（最初的取得不法的，事后起意也成立盗窃，见 [[C.1]]），入室盗窃（"
+    },
+    {
+     "line": 421,
+     "en": "Robbery",
+     "found": "以暴力或胁迫讨债能否否定抢劫",
+     "glossary": "抢劫罪",
+     "text": "讨债是权利主张的一种常见情形。行为人真诚地相信对方欠自己一笔数额确定的债（liquidated debt），取走对方等额的钱款抵债的，传统规则认为他没有盗窃的故意，即使他知道法律不允许自己动手取偿（self-help）。取走的明显超过所欠数额的，超出的部分仍可成立盗窃。以暴力或胁迫讨债能否否定抢劫（robbery）的故"
+    },
+    {
+     "line": 752,
+     "en": "Robbery",
+     "found": "也不会使盗窃变成抢劫",
+     "glossary": "抢劫罪",
+     "text": "取得财物以后才说的谎（a lie told after the taking），不会使盗窃变成骗取占有或诈骗取财；这两个罪名都要求财物是因为欺骗才交到行为人手里的。取得财物以后隔了一段时间才使用的暴力或威胁（force or threats used later），也不会使盗窃变成抢劫（robbery）。扒手抓起乘客的"
+    },
+    {
+     "line": 1112,
+     "en": "Robbery",
+     "found": "抢劫",
+     "glossary": "抢劫罪",
+     "text": "合并免去的是选对罪名的负担，没有取消要件。检方仍须证明其中一种方式的全部要件，例如不法取得他人财产并意图剥夺，或者以欺骗取得他人财产。各州合并的范围不完全相同，至少包括盗窃、侵占和诈骗取财；收受赃物有的州并入，有的州仍然单列。抢劫（robbery）和入室盗窃（burglary）不在合并之列。"
+    },
+    {
+     "line": 61,
+     "en": "Custody",
+     "found": "犯罪看被告原来对财物只有看管",
+     "glossary": "羁押",
+     "text": "2. 确定行为侵害的对象和方式。财产犯罪看被告原来对财物只有看管（custody）还是已有占有（possession），取得的是占有还是所有权（title；看管、占有和所有权的区别见 [[C.1]]），财物是被拿走的还是被害人自己交出的；侵入类犯罪看进入的对象和方式；人身犯罪看接触或限制的方式。"
+    },
+    {
+     "line": 136,
      "en": "Custody",
      "found": "看管",
      "glossary": "羁押",
-     "text": "对财物的权利由弱到强分为三层：**看管**（custody）、**占有**（possession）和**所有权**（title）。"
+     "text": "对财物的权利分为三层，由强到弱依次是**所有权**（title）、**占有**（possession）和**看管**（custody）。"
     },
     {
-     "line": 283,
-     "en": "Constructive Possession",
-     "found": "推定占有",
-     "glossary": "推定持有",
-     "text": "分离与运走之间有明显间隔的，结论相反。分离下来的物已经成为动产，并处于土地所有人的**推定占有**（constructive possession）之下，行为人再回来把它运走，是对动产的盗窃。现代成文法和 MPC 已经废除这一区分，不法取得土地附着物一律是盗窃。"
+     "line": 859,
+     "en": "Custody",
+     "found": "雇员只有看管",
+     "glossary": "羁押",
+     "text": "- 雇主交给普通雇员使用或经手的财物，占有仍在雇主，雇员只有看管（custody）。收银员、店员和仓库工人拿走这类财物是盗窃。"
     },
     {
-     "line": 1067,
-     "en": "Theft",
-     "found": "占和诈骗取财合并为一个盗窃罪",
-     "glossary": "合并盗窃罪",
-     "text": "加州把盗窃、侵占和诈骗取财合并为一个盗窃罪（theft）：`Cal. Penal Code § 484` 在同一条文里列举了这几种取得方式，`Cal. Penal Code § 490a` 规定其他法律中的 larceny、embezzlement 和 stealing 一律读作 theft。"
+     "line": 64,
+     "en": "Merger",
+     "found": "较轻的罪名是否并入较重的罪名",
+     "glossary": "合并",
+     "text": "5. 检查相邻的罪名：较轻的罪名是否并入较重的罪名（merger），是否只成立未遂，被告有没有抗辩。"
     },
     {
-     "line": 304,
-     "en": "abandoned property",
-     "found": "抛弃物",
-     "glossary": null,
-     "variants": [
-      "抛弃物",
-      "遗弃的财物"
-     ],
-     "text": "- **抛弃物**（abandoned property）不属于任何人，例如扔在路边垃圾桶旁的旧家具，拿走它不是盗窃。行为人真诚地相信财物已被抛弃的，即使事实并非如此，也没有盗窃的故意（*Morissette v. United States*）。"
-    }
-   ],
-   "G-2": [
-    {
-     "line": 513,
-     "en": "Totality of the Circumstances",
-     "found": "法院按警察行动当时的全部情况",
-     "glossary": "综合全部情况",
-     "text": "**紧急情况**（exigent circumstances）例外的理由是：等令状签发下来，人已经受伤，嫌疑人已经逃走，或者证据已经不在了。法院按警察行动当时的全部情况（totality of the circumstances）客观地判断是否真有这样的紧迫性，不问警察内心的动机；证明责任在控方。"
-    }
-   ],
-   "I-1": [
-    {
-     "line": 183,
-     "en": "indictment",
-     "found": "大陪审团起诉",
-     "glossary": null,
-     "variants": [
-      "大陪审团起诉",
-      "陪审团起诉书"
-     ],
-     "text": "**第六修正案律师权**（Sixth Amendment right to counsel）在对抗性司法程序启动时**附着**（attachment）。*Kirby v. Illinois* 列举的启动方式有正式指控、预审听证（preliminary hearing）、大陪审团起诉（indictment）、检察官起诉书"
-    }
-   ],
-   "J-1": [
-    {
-     "line": 607,
-     "en": "indictment",
-     "found": "大陪审团起诉书",
-     "glossary": null,
-     "variants": [
-      "大陪审团起诉",
-      "陪审团起诉书"
-     ],
-     "text": "第六修正案律师权在**对抗性司法程序**（adversary judicial proceedings）启动时**附着**（attachment）。*Kirby v. Illinois* 列举了启动的方式：正式指控（formal charge）、预审听证（preliminary hearing）、大陪审团起诉书（ind"
+     "line": 106,
+     "en": "Intent to Permanently Deprive",
+     "found": "能因为没有形成永久剥夺的故意",
+     "glossary": "永久剥夺他人财产的故意",
+     "text": "**自愿醉态**（voluntary intoxication）和不合理的事实认识错误（unreasonable mistake of fact）只能否定特定故意（见 [[F.6]]、[[F.7]]）。同样是醉酒后的行为，拿走别人的外套可能因为没有形成永久剥夺的故意（intent to permanently depr"
     },
     {
-     "line": 714,
-     "en": "Muniz",
-     "found": "这类问题",
-     "glossary": null,
-     "variants": [
-      "这类问题",
-      "成的口齿不清"
-     ],
-     "text": "\"回答“六岁生日是哪一天”这类问题（Muniz）\","
+     "line": 907,
+     "en": "Intent to Permanently Deprive",
+     "found": "永久剥夺的故意",
+     "glossary": "永久剥夺他人财产的故意",
+     "text": "| 盗窃<br>larceny | 未经占有人同意而取得占有（trespassory taking），取得不法 | 永久剥夺的故意（intent to permanently deprive）；取走时具备，或者依持续侵夺（continuing trespass）在占有期间产生 | 商店行窃；收银员从收银机里拿钱 |"
     },
     {
-     "line": 730,
-     "en": "Muniz",
-     "found": "醉酒造成的口齿不清",
-     "glossary": null,
-     "variants": [
-      "这类问题",
-      "成的口齿不清"
-     ],
-     "text": "\"醉酒造成的口齿不清（Muniz）\""
-    }
-   ],
-   "M-1": [
-    {
-     "line": 465,
-     "en": "indictment",
-     "found": "在期间之内提出大陪审团起诉书",
-     "glossary": null,
-     "variants": [
-      "大陪审团起诉",
-      "陪审团起诉书"
-     ],
-     "text": "- 以起诉为准。检方在期间之内提出大陪审团起诉书（indictment）或检察官起诉书（information），时效即得到遵守。审判在期间届满之后才开始，不影响追诉。"
-    }
-   ],
-   "F-2": [
-    {
-     "line": 699,
-     "en": "malum in se",
-     "found": "自然犯",
-     "glossary": null,
-     "variants": [
-      "不法性的行为",
-      "自然犯"
-     ],
-     "text": "这一例外多见于单纯违反行政管制的**法定犯**（malum prohibitum）。杀人、抢劫这类**自然犯**（malum in se）的禁令人所共知，被告实际上无从主张。行政管制只是常见的背景，不是例外的要件；信赖官方陈述的例外也是如此。"
+     "line": 740,
+     "en": "Embezzlement",
+     "found": "或侵占",
+     "glossary": "侵占罪",
+     "text": "借钱不还（failed to repay the loan）、收了预付款不履行（took an advance payment and never performed）的事实，容易被认定为诈骗取财（false pretenses）或侵占（embezzlement）。前一种认定把事后的不履行当成了订约时的欺骗：只有事实写"
     },
     {
-     "line": 699,
-     "en": "malum prohibitum",
-     "found": "法定犯",
+     "line": 913,
+     "en": "Embezzlement",
+     "found": "是侵占",
+     "glossary": "侵占罪",
+     "text": "两者的财物都是占有人自己交出来的，容易只凭这一点就认定为侵占（embezzlement, because the owner voluntarily handed over the property）。区别在行为人起意的时间：取得占有以前就打算据为己有、靠欺骗拿到手的，是骗取占有（larceny by trick）；合"
+    },
+    {
+     "line": 907,
+     "en": "Trespassory Taking",
+     "found": "未经占有人同意而取得占有",
+     "glossary": "以侵夺方式取得",
+     "text": "| 盗窃<br>larceny | 未经占有人同意而取得占有（trespassory taking），取得不法 | 永久剥夺的故意（intent to permanently deprive）；取走时具备，或者依持续侵夺（continuing trespass）在占有期间产生 | 商店行窃；收银员从收银机里拿钱 |"
+    },
+    {
+     "line": 1205,
+     "en": "Trespassory Taking",
+     "found": "也不再要求最初的取得是侵夺",
+     "glossary": "以侵夺方式取得",
+     "text": "MPC 在行为和犯意两方面都比普通法宽。行为方面，对动产只要求不法取得或行使不法控制，不再要求带走，也不再要求最初的取得是侵夺（trespassory taking）；先合法占有、后来据为己有（conversion）的，以及误拿之后不归还的，都在其内。"
+    },
+    {
+     "line": 977,
+     "en": "undercover officer",
+     "found": "卧底警员",
      "glossary": null,
      "variants": [
-      "而违法的行为",
-      "法定犯"
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
      ],
-     "text": "这一例外多见于单纯违反行政管制的**法定犯**（malum prohibitum）。杀人、抢劫这类**自然犯**（malum in se）的禁令人所共知，被告实际上无从主张。行政管制只是常见的背景，不是例外的要件；信赖官方陈述的例外也是如此。"
+     "text": "| 卧底警员（undercover officer）假装入伙，窃贼偷到车后卖给被告，警方始终没有接管车辆 | ✓ 是 | ✗ 否 | ✓ 成立 |"
+    },
+    {
+     "line": 951,
+     "en": "knowledge",
+     "found": "明知",
+     "glossary": null,
+     "variants": [
+      "明知",
+      "要求两项明知",
+      "知情"
+     ],
+     "text": "明知（knowledge）必须存在于收受的当时。普通法和多数州要求行为人主观上知道或者相信财物是赃物，故意视而不见（willful blindness）的视同知道（见 [[A.4(c)]]）。只是有所怀疑或者应当知道（should have known）的不够；少数州的条文则写明有合理理由相信（reasonable g"
+    },
+    {
+     "line": 234,
+     "en": "innocent agent",
+     "found": "无辜代理人",
+     "glossary": null,
+     "variants": [
+      "无辜代理人",
+      "使不知情的人",
+      "的无辜代理人"
+     ],
+     "text": "分析：甲构成盗窃，而且是普通的盗窃，不是骗取占有。受骗的是乙，不是占有人；祖父从未同意交出这幅画。乙不知情，是**无辜代理人**（innocent agent），他的取走行为算作甲的行为（见 [[E.2]]），乙本人没有犯意，不构成犯罪。甲准备转卖，说明他有永久剥夺的故意。"
+    },
+    {
+     "line": 662,
+     "en": "breach of contract",
+     "found": "只承担违约责任",
+     "glossary": null,
+     "variants": [
+      "承担违约责任",
+      "不履行是违约",
+      "通常只是违约"
+     ],
+     "text": "分析：甲不构成诈骗取财，也不构成盗窃或侵占，只承担违约责任（breach of contract）。借款使钱的所有权转移给了借款人，甲不是在处分别人的财物，所以不是盗窃或侵占的问题。“到期归还”是对将来的允诺。没有证据表明甲借钱时就无意归还，所以无论按传统规则还是现代规则，都不能认定甲作了虚假陈述。"
+    },
+    {
+     "line": 790,
+     "en": "breach of contract",
+     "found": "不履行是违约",
+     "glossary": null,
+     "variants": [
+      "承担违约责任",
+      "不履行是违约",
+      "通常只是违约"
+     ],
+     "text": "合法占有的人包括受托保管人（bailees）、代理人（agents）、信托受托人（trustees）、遗产管理人（personal representatives）、保管客户款项的律师和顾问，以及有权管理和调度资金的雇员。财物必须是他人的：借款人和收取预付款的承揽人（contractor）已经取得钱款的所有权，事后不还"
+    },
+    {
+     "line": 1155,
+     "en": "breach of contract",
+     "found": "通常只是违约",
+     "glossary": null,
+     "variants": [
+      "承担违约责任",
+      "不履行是违约",
+      "通常只是违约"
+     ],
+     "text": "服务不是有体动产，普通法的盗窃、侵占和诈骗取财都不保护它：吃饭不付款、乘车逃票、拒付劳务费，在普通法上都不构成盗窃，通常只是违约（breach of contract）。"
+    },
+    {
+     "line": 481,
+     "en": "decided to keep it",
+     "found": "决定留下自用",
+     "glossary": null,
+     "variants": [
+      "决定留下不还",
+      "决定留下自用"
+     ],
+     "text": "甲离开餐厅时，把伞架上一把与自己的伞同款的黑伞当成自己的拿走了（took it by mistake, believing it was his own）。到家以后，甲发现伞柄上刻着别人的名字，决定留下自用（decided to keep it）。"
+    },
+    {
+     "line": 740,
+     "en": "title passed",
+     "found": "的所有权已经随借款或付款转移",
+     "glossary": null,
+     "variants": [
+      "款或付款转移",
+      "移了所有权的"
+     ],
+     "text": "借钱不还（failed to repay the loan）、收了预付款不履行（took an advance payment and never performed）的事实，容易被认定为诈骗取财（false pretenses）或侵占（embezzlement）。前一种认定把事后的不履行当成了订约时的欺骗：只有事实写"
+    },
+    {
+     "line": 1278,
+     "en": "title passed",
+     "found": "被害人受骗而转移了所有权的",
+     "glossary": null,
+     "variants": [
+      "款或付款转移",
+      "移了所有权的"
+     ],
+     "text": "选择题常描述一个明显不诚实的行为，再给出“构成盗窃”（guilty of larceny）的选项。适用普通法时，有四类事实不成立盗窃罪：拒付劳务费、逃票取得的是服务（services），不是有体动产；切下后立即运走的土地附着物（severed fixtures）不是动产；拾得或误拿之后才起意的（later-formed"
+    },
+    {
+     "line": 746,
+     "en": "complete",
+     "found": "窃在取得并稍加移动时已经既遂",
+     "glossary": null,
+     "variants": [
+      "动时已经既遂",
+      "完全"
+     ],
+     "text": "商店行窃（shoplifting）的题目常在行为人把商品藏好以后安排他放回货架，再给出“已经放弃，不构成犯罪”（not guilty, because he abandoned the plan and returned the property）的选项。盗窃在取得并稍加移动时已经既遂（complete），放回只是量刑"
+    },
+    {
+     "line": 805,
+     "en": "the very property taken",
+     "found": "只有打算归还原物本身",
+     "glossary": null,
+     "variants": [
+      "归还原物本身",
+      "还同一件原物"
+     ],
+     "text": "- 只有打算归还原物本身（the very property taken），并且有能力归还的，才可能否定犯意，例如借用受托保管的一件器物后原样放回。"
+    },
+    {
+     "line": 919,
+     "en": "the very property taken",
+     "found": "并且有能力很快归还同一件原物",
+     "glossary": null,
+     "variants": [
+      "归还原物本身",
+      "还同一件原物"
+     ],
+     "text": "侵占的题目常给出“被告打算归还，所以没有犯意”（not guilty, because he intended to repay the money）的选项。金钱一旦被挪用，日后归还的只能是等额的另一笔钱，这不是抗辩（no defense）；事后真的还了，甚至多还了，只影响量刑。能够否定犯意的只有一种情形：行为人借用的"
     }
    ],
-   "G-1": [
+   "C-3": [
     {
-     "line": 403,
-     "en": "abandoned property",
-     "found": "遗弃的财物",
+     "line": 335,
+     "en": "Larceny",
+     "found": "盗窃",
+     "glossary": "盗窃罪",
+     "text": "有些犯罪在时间和空间上延续，所经过的每一个州都有犯罪行为发生。绑架是**持续犯**（continuing offense）：从拘禁开始到被害人重获自由为止，犯罪一直在进行（*United States v. Rodriguez-Moreno*），被害人被带过的每一个州都可以追诉。**盗窃**（larceny）也是如此，"
+    },
+    {
+     "line": 733,
+     "en": "Possession",
+     "found": "持有",
+     "glossary": "占有",
+     "text": "**持有**（possession）是对物品的支配和控制（dominion and control）。它不要求所有权（title），也不要求物品是买来的，替人保管、受赠、捡到都可以构成持有。持有按控制的方式分为实际持有和推定持有，如下图。"
+    },
+    {
+     "line": 150,
+     "en": "Rape",
+     "found": "强奸",
+     "glossary": "强奸罪",
+     "text": "各州通常另设**加重绑架**（aggravated kidnapping），常见的加重情形有四种：勒索赎金；为实施抢劫（robbery）、强奸（rape）等其他犯罪；为伤害或恐吓被害人；拐带儿童。"
+    },
+    {
+     "line": 150,
+     "en": "Robbery",
+     "found": "为实施抢劫",
+     "glossary": "抢劫罪",
+     "text": "各州通常另设**加重绑架**（aggravated kidnapping），常见的加重情形有四种：勒索赎金；为实施抢劫（robbery）、强奸（rape）等其他犯罪；为伤害或恐吓被害人；拐带儿童。"
+    },
+    {
+     "line": 668,
+     "en": "Intent to Defraud",
+     "found": "但意图欺诈",
+     "glossary": "欺诈的故意",
+     "text": "加州的放火罪是故意且恶意地（willfully and maliciously）点燃、烧毁任何建筑物、林地或财产（any structure, forest land, or property，`Cal. Penal Code § 451`），对象不限于住宅，也不限于他人的建筑。烧自己的动产（one's own per"
+    },
+    {
+     "line": 790,
+     "en": "knowledge",
+     "found": "持有型犯罪一般要求两项明知",
      "glossary": null,
      "variants": [
-      "抛弃物",
-      "遗弃的财物"
+      "明知",
+      "要求两项明知",
+      "知情"
      ],
-     "text": "被告对自己**遗弃的财物**（abandoned property）不再有合理隐私期待，也就没有资格挑战对它的搜查。哪些情形属于遗弃、遗弃有什么限制，见 [[G.2]]。"
-    }
-   ],
-   "D-2": [
+     "text": "持有型犯罪一般要求两项明知（knowledge），缺一不可："
+    },
     {
-     "line": 493,
-     "en": "misprision of felony",
-     "found": "教唆谋杀和隐瞒重罪",
+     "line": 821,
+     "en": "status",
+     "found": "也适用于被告的身份",
      "glossary": null,
      "variants": [
-      "杀和隐瞒重罪",
-      "隐瞒重罪罪"
+      "瘾之类的身份",
+      "种身份或状态",
+      "于被告的身份"
      ],
-     "text": "某州对未遂采普通法的接近标准，对共谋采双边说。甲向乙出价 5,000 美元，请乙杀死甲的前妻。乙是卧底警察，假装答应。第二天甲带着现金去约定的地点，还没把钱交给乙就被捕。检方要在谋杀未遂、共谋谋杀、教唆谋杀和隐瞒重罪（misprision of felony）中确定能够成立的最重罪名，四个罪名在该州的法定刑依次递减。"
+     "text": "- *Rehaif v. United States*：在 `18 U.S.C. § 922(g)` 的禁止持枪罪（possession of a firearm by a prohibited person）中，“明知”既适用于持有枪支，也适用于被告的身份（status），被告须知道自己属于被禁止持枪的那一类人。"
+    },
+    {
+     "line": 772,
+     "en": "permissive inference",
+     "found": "这类规定只有作为允许性推论",
+     "glossary": null,
+     "variants": [
+      "团作这种推断",
+      "为允许性推论",
+      "允许性推论"
+     ],
+     "text": "成文法可以规定从在场推断持有，例如在车内查获枪支的，可以推断车上的人都持有。这类规定只有作为允许性推论（permissive inference），并且结合具体案件的事实，这一推论有合理的根据（a rational connection），才符合**正当程序**（due process，*County Court of"
+    },
+    {
+     "line": 508,
+     "en": "an explosion without fire",
+     "found": "或者只有爆炸而没有起火的",
+     "glossary": null,
+     "variants": [
+      "而没有起火的",
+      "只炸不烧"
+     ],
+     "text": "**焚烧**（burning）要求建筑物本身的材料被火**烧焦**（charring），也就是结构材料因燃烧而受到损坏。烧焦的范围再小也够，建筑不必被烧毁。相反，墙面只是被烟熏黑（blackening by smoke）或受热变色（scorching or discoloration by heat），只烧了窗帘、地毯"
+    },
+    {
+     "line": 662,
+     "en": "an explosion without fire",
+     "found": "只炸不烧",
+     "glossary": null,
+     "variants": [
+      "而没有起火的",
+      "只炸不烧"
+     ],
+     "text": "烧自己的房屋（burning one's own house）、烧商店或仓库（a store or warehouse）、只炸不烧（an explosion without fire），按普通法都不是放火罪，按多数州的现代成文法都可以是，结论取决于题目适用哪一种法律。没有给出法条的题目原则上按普通法的四个要件逐一检查，"
     }
    ],
    "E-1": [
     {
-     "line": 924,
-     "en": "misprision of felony",
-     "found": "隐瞒重罪罪",
+     "line": 179,
+     "en": "Larceny",
+     "found": "甲是入室盗窃和盗窃",
+     "glossary": "盗窃罪",
+     "text": "分析：甲是入室盗窃和盗窃（larceny）两罪的共犯，普通法和 MPC 的结论相同。甲递出撬棍时，帮助和鼓励都已完成：乙是带着甲的支持去作案的，工具最后有没有派上用场不影响甲的责任。入室盗窃与盗窃不合并，乙怀着盗窃的故意破门进入（breaking and entering）时成立前者，取走割草机时成立后者，正犯和共犯都"
+    },
+    {
+     "line": 802,
+     "en": "Larceny",
+     "found": "乙有盗窃",
+     "glossary": "盗窃罪",
+     "text": "- 在胁迫之下行事的人（见 [[F.1]]）。甲以立即杀害乙的孩子相威胁，逼乙去商店行窃的，乙有盗窃（larceny）的故意，也有责任能力，但因胁迫而免责（excused），甲是盗窃的正犯。"
+    },
+    {
+     "line": 1062,
+     "en": "Larceny",
+     "found": "盗窃",
+     "glossary": "盗窃罪",
+     "text": "加州和一些联邦法院采另一种规则。在加州，就共犯的责任而言，抢劫持续到财物被带到暂时安全的地方为止（判例见本节的加州部分）；一些联邦上诉法院在银行抢劫案中认为，逃离现场是抢劫的一部分（the escape phase is part of the robbery）。按这种规则，司机在此之前知情并帮助运走赃物（carryi"
+    },
+    {
+     "line": 866,
+     "en": "Battery",
+     "found": "小丑有殴击",
+     "glossary": "殴击罪",
+     "text": "亲手实施行为的人自己具备犯意和责任能力、又没有受到胁迫的，不适用无辜代理人规则。实施者是正犯，指使他的人是共犯，通常两人同罪。马戏团领班指使小丑故意打伤观众的，小丑有殴击（battery）的故意，又没有受到胁迫，是殴击罪的正犯，领班是共犯（见 [[A.6]]）。"
+    },
+    {
+     "line": 401,
+     "en": "Rape",
+     "found": "正犯却临时起意强奸",
+     "glossary": "强奸罪",
+     "text": "正犯的行为超出可以预见的范围的，共犯不负责。两人约定夜间去仓库行窃，正犯却临时起意强奸（rape）了值班员，这种与目标犯罪性质迥异的犯罪，通常不认为是盗窃自然而可能的后果。"
+    },
+    {
+     "line": 61,
+     "en": "Robbery",
+     "found": "约定抢劫",
+     "glossary": "抢劫罪",
+     "text": "同一个人可以既是共谋者又是共犯。约定抢劫（robbery）并负责望风（acting as a lookout）的人，既成立共谋抢劫，又作为共犯成立抢劫。两者也可以只成立其一：暗中帮忙而与正犯没有任何协议的，只有共犯责任；加入了协议，却没有对同伙的某一项犯罪提供帮助的，只能依 Pinkerton 规则对该罪负责（见 [["
+    },
+    {
+     "line": 715,
+     "en": "Robbery",
+     "found": "三人都可以被定抢劫",
+     "glossary": "抢劫罪",
+     "text": "分析：三人都可以被定抢劫（robbery）和谋杀（murder）。女子亲自实施抢劫，是一级正犯；抢劫中致人死亡，即使出于意外，也成立重罪谋杀（felony murder）。朋友在银行外等候接应，属于推定在场，是二级正犯。枪店老板不在现场，异常的高价说明他有促成抢劫的故意（intent to promote the ro"
+    },
+    {
+     "line": 948,
+     "en": "Robbery",
+     "found": "抢劫",
+     "glossary": "抢劫罪",
+     "text": "对方必须确实实施了一项重罪，而且帮助时重罪已经完成（the felony is complete）。重罪尚未完成时提供的帮助，属于事中的帮助，按共犯分析。抢劫（robbery）到什么时候完成有两种规则，见下文“接应司机的知情时点”。谋杀（murder）到被害人死亡时才完成，被害人受了致命伤（mortal wound）但"
+    },
+    {
+     "line": 10,
+     "en": "Solicitation",
+     "found": "教唆罪",
+     "glossary": "教唆",
+     "text": "**犯罪参与人**（parties to crime）的规则确定，没有亲手实施犯罪行为的人在什么条件下要为别人实施的犯罪负责。现代法把在犯罪之前或之中提供帮助、鼓励的人称为**共犯**（accomplice），与亲自实施犯罪的**正犯**（principal）同罪；重罪（felony）完成之后才帮助犯罪人逃避追究的人，"
+    },
+    {
+     "line": 86,
+     "en": "Murder",
+     "found": "帮助谋杀的人被定的是谋杀罪",
+     "glossary": "谋杀",
+     "text": "**共犯责任**（accomplice liability）不是一个罪名。帮助抢劫的人被定的是抢劫罪（robbery），帮助谋杀的人被定的是谋杀罪（murder），罪名和法定刑通常与正犯相同，角色的大小只在量刑（sentencing）时考虑。按心态分等的罪名是例外，各人按自己的心态定罪（见下文“正犯的定罪与罪名”）。成"
+    },
+    {
+     "line": 177,
+     "en": "Burglary",
+     "found": "该州的入室盗窃罪",
+     "glossary": "入室盗窃",
+     "text": "甲知道朋友乙打算夜里撬开邻居的工具棚，偷走里面的割草机，便把自己的撬棍借给乙（lent him a crowbar）。乙带着撬棍到了现场，发现挂锁已经锈坏，捡起一块砖头就砸开了，撬棍始终没有用上（never used the crowbar）。乙把割草机推回了家。该州的入室盗窃罪（burglary）适用于各类建筑物。"
+    },
+    {
+     "line": 179,
+     "en": "Breaking and Entering",
+     "found": "乙怀着盗窃的故意破门进入",
+     "glossary": "破门而入",
+     "text": "分析：甲是入室盗窃和盗窃（larceny）两罪的共犯，普通法和 MPC 的结论相同。甲递出撬棍时，帮助和鼓励都已完成：乙是带着甲的支持去作案的，工具最后有没有派上用场不影响甲的责任。入室盗窃与盗窃不合并，乙怀着盗窃的故意破门进入（breaking and entering）时成立前者，取走割草机时成立后者，正犯和共犯都"
+    },
+    {
+     "line": 833,
+     "en": "Breaking and Entering",
+     "found": "该州的入室盗窃罪是指破门进入",
+     "glossary": "破门而入",
+     "text": "女子看中了朋友放在谷仓里的一副马鞍，想据为己有。她对一名男子谎称马鞍是她借给朋友的（falsely told him the saddle was hers），请他去取。男子信以为真，推开没有上锁的谷仓门（pushed open the unlocked barn door），把马鞍拿给了女子。朋友发现后，用螺丝刀撬开"
+    },
+    {
+     "line": 227,
+     "en": "Hung Jury",
+     "found": "的陪审团对丁未能达成一致裁决",
+     "glossary": "悬而不决的陪审团",
+     "text": "乙在酒吧外殴打被害人时，朋友甲在一旁喊“打死他”（shouted \"Kill him\"）。另一案中，丙看着丁把人打倒在地，自始至终没有出声，等丁停手以后才喊了一句“快跑”。两案的被害人都因伤重死亡。丁案的陪审团对丁未能达成一致裁决（hung jury），丁至今没有被定罪。"
+    },
+    {
+     "line": 371,
+     "en": "Armed Robbery",
+     "found": "持枪抢劫",
+     "glossary": "持械抢劫",
+     "text": "普通法采**自然而可能的后果规则**（natural and probable consequences rule）。共犯除了对目标犯罪负责，还要对正犯在实施目标犯罪的过程中另外犯下的、可以合理预见（reasonably foreseeable）的犯罪负责，不论他是否希望这些犯罪发生。持枪抢劫（armed robber"
+    },
+    {
+     "line": 507,
+     "en": "Intent to Inflict Great Bodily Harm",
+     "found": "重伤的故意",
+     "glossary": "造成严重身体伤害的故意",
+     "text": "选项以“本州已经废除重罪谋杀规则”（the jurisdiction has abolished the felony murder rule）为由认定没有开枪的同伙不成立谋杀的，是错误的。废除的只是认定恶意的一条途径，仍要检查动手的同伙是否有杀人的故意、重伤的故意（intent to inflict great bo"
+    },
+    {
+     "line": 554,
+     "en": "Defense",
+     "found": "是共犯责任的抗辩",
+     "glossary": "抗辩事由",
+     "text": "**退出**（withdrawal）是共犯责任的抗辩（defense），判断步骤如下图。"
+    },
+    {
+     "line": 859,
+     "en": "Statutory Rape",
+     "found": "某州的法定强奸罪",
+     "glossary": "法定强奸",
+     "text": "某州的法定强奸罪（statutory rape）经立法修改，要求行为人明知对方未达同意年龄（knowledge that the victim is under the age of consent）。高中生知道一名女孩未达同意年龄，却向朋友隐瞒这一点，怂恿朋友与她发生了性关系。朋友确实不知道女孩的年龄（did not"
+    },
+    {
+     "line": 870,
+     "en": "Mistake of Fact",
+     "found": "实施者因认识错误",
+     "glossary": "事实认识错误",
+     "text": "实施者因认识错误（mistake of fact）只具备较轻的心态（a lesser mental state）的，各人按自己的心态负责。实施者对结果只有过失（negligence）的，可以成立过失犯罪；幕后有意促成结果的人，对故意的犯罪负责。"
+    },
+    {
+     "line": 1021,
+     "en": "Judgment of Acquittal",
+     "found": "张都不足以使法院直接判他无罪",
+     "glossary": "无罪判决",
+     "text": "分析：甲的两项主张都不足以使法院直接判他无罪（judgment of acquittal）。事后从犯不要求正犯已被起诉或定罪，也不要求被告知道追诉进行到了哪一步，甲知道表哥实施了重罪就够了。甲客观上帮表哥离开了本州，他的真实目的是不是帮助表哥逃避追究，由陪审团根据全部情况认定。"
+    },
+    {
+     "line": 519,
+     "en": "undercover officer",
+     "found": "是卧底警察",
      "glossary": null,
      "variants": [
-      "杀和隐瞒重罪",
-      "隐瞒重罪罪"
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
      ],
-     "text": "| 明知重罪发生而积极隐瞒 | **隐瞒重罪罪**（misprision of felony） | 联邦法和少数州保留；单纯不报告不构成 |"
+     "text": "选项以“被害人当时已经死亡”（the victim was already dead）“口袋里本来就是空的”（the pocket was empty）为由认定未遂不成立，并连带认定共犯无罪，是把事实不能当成了抗辩。朝尸体开枪、伸手去掏空口袋、扣动空枪的扳机、把面粉当作海洛因买下，都属于事实不能，不妨碍未遂成立，行为人"
+    },
+    {
+     "line": 812,
+     "en": "undercover officer",
+     "found": "被告落网而假装入伙的卧底警察",
+     "glossary": null,
+     "variants": [
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
+     ],
+     "text": "无辜代理人必须是被告当作工具利用的人：他不了解实情，或者没有能力、没有自由作出自己的选择。了解全部实情、出于自己的意志假意配合（feigns cooperation）的人不在其内，例如为了让被告落网而假装入伙的卧底警察（undercover officer）、线人（informant）或者被害人的亲属。普通法上，这种人"
+    },
+    {
+     "line": 353,
+     "en": "recklessness",
+     "found": "目标犯罪以轻率",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "目标犯罪以轻率（recklessness）或过失（negligence）为心态、以某种结果为要件的，共犯不必希望结果发生。多数法域（most jurisdictions）和 MPC 都认为，行为人有意帮助或鼓励正犯实施那个危险的行为，自己对结果又具备该罪所要求的轻率或过失的，就是该罪的共犯（*State v. McVa"
+    },
+    {
+     "line": 296,
+     "en": "knowledge",
+     "found": "明知",
+     "glossary": null,
+     "variants": [
+      "明知",
+      "要求两项明知",
+      "知情"
+     ],
+     "text": "多数规则（majority rule）和 MPC 要求的故意是**蓄意**（purpose），即以促成犯罪为目的；仅仅知情（mere knowledge），即**明知**（knowledge）对方要犯罪，不够。行为人知道对方打算犯罪，甚至知道自己提供的商品或服务会被用于犯罪，只要他对犯罪成功与否并不关心（indiffe"
+    },
+    {
+     "line": 154,
+     "en": "innocent agent",
+     "found": "线人也不是被告的无辜代理人",
+     "glossary": null,
+     "variants": [
+      "无辜代理人",
+      "使不知情的人",
+      "的无辜代理人"
+     ],
+     "text": "最后一行同样适用于假意配合的“正犯”。线人（informant）为了抓捕被告而假装行窃，他没有犯意（mens rea），行为不构成犯罪，帮助他的人无从成立共犯。线人也不是被告的无辜代理人（innocent agent），被告至多成立未遂、教唆或共谋（*State v. Hayes*，见 [[E.2]]）。"
+    },
+    {
+     "line": 527,
+     "en": "aggravated assault",
+     "found": "果规则对乙持枪实施的加重攻击",
+     "glossary": null,
+     "variants": [
+      "加重攻击",
+      "加重攻击罪",
+      "施的加重攻击"
+     ],
+     "text": "加州保留自然而可能的后果规则，但它不再适用于谋杀和谋杀未遂，对其他犯罪仍然适用。共犯要对正犯的杀人行为负谋杀罪责，须本人具有明示或默示的恶意（express or implied malice）（见 [[B.1(a)]] 的加州部分），或者符合 `§ 189(e)` 的重罪谋杀条件；要负谋杀未遂的罪责，须本人怀有杀人的"
+    },
+    {
+     "line": 480,
+     "en": "bigamy",
+     "found": "例如重婚",
+     "glossary": null,
+     "variants": [
+      "分州的重婚罪",
+      "例如重婚"
+     ],
+     "text": "必要参与方的规则容易与 Wharton 规则（Wharton's Rule）混淆。Wharton 规则只管共谋。犯罪按定义必须由两人实施、双方都受处罚的，例如重婚（bigamy）、通奸（adultery）、决斗（dueling），这两人之间的协议不另定共谋；有第三人加入时除外（unless a third person"
+    },
+    {
+     "line": 296,
+     "en": "purpose",
+     "found": "蓄意",
+     "glossary": null,
+     "variants": [
+      "对行为有目的",
+      "蓄意"
+     ],
+     "text": "多数规则（majority rule）和 MPC 要求的故意是**蓄意**（purpose），即以促成犯罪为目的；仅仅知情（mere knowledge），即**明知**（knowledge）对方要犯罪，不够。行为人知道对方打算犯罪，甚至知道自己提供的商品或服务会被用于犯罪，只要他对犯罪成功与否并不关心（indiffe"
+    },
+    {
+     "line": 279,
+     "en": "pretended to agree",
+     "found": "甲假装赞成",
+     "glossary": null,
+     "variants": [
+      "甲假装赞成",
+      "假装答应"
+     ],
+     "text": "甲怀疑乙偷了自己的手表，想让乙当场被抓（caught in the act）。乙提议夜里去偷一家药店，甲假装赞成（pretended to agree），托着乙从气窗翻进店里，随即跑去打电话报警，并把警察带到了现场。乙被抓获，甲被控入室盗窃的共犯。"
+    },
+    {
+     "line": 817,
+     "en": "pretended to agree",
+     "found": "假装答应",
+     "glossary": null,
+     "variants": [
+      "甲假装赞成",
+      "假装答应"
+     ],
+     "text": "甲提议夜里去偷一家杂货店，约乙同去。乙是店主的亲戚，假装答应（pretended to agree），事先把计划告诉了店主。当晚甲抬起窗户，托着乙爬进店里，自己留在窗外（stayed outside）。乙刚进到店里，守候在旁的店主和警察就抓住了甲。甲被控入室盗窃（burglary）。该州的入室盗窃罪适用于各类建筑物，其"
+    }
+   ],
+   "B-1": [
+    {
+     "line": 320,
+     "en": "Rape",
+     "found": "强奸",
+     "glossary": "强奸罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。重罪谋杀所依据的这项重罪称为**基础重罪**（underlyi"
+    },
+    {
+     "line": 320,
+     "en": "Arson",
+     "found": "放火",
+     "glossary": "放火罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。重罪谋杀所依据的这项重罪称为**基础重罪**（underlyi"
+    },
+    {
+     "line": 320,
+     "en": "Robbery",
+     "found": "抢劫",
+     "glossary": "抢劫罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。重罪谋杀所依据的这项重罪称为**基础重罪**（underlyi"
+    },
+    {
+     "line": 927,
+     "en": "mere words",
+     "found": "仅有言词",
+     "glossary": null,
+     "variants": [
+      "纯的言语辱骂",
+      "仅有言词"
+     ],
+     "text": "仅有言词（mere words）不构成充分挑衅，这是多数法域的规则，再恶毒的辱骂也一样。现代有些法院区分两种言词：单纯的辱骂仍然不够；告知某一事实的言词，例如配偶亲口承认通奸，则交给陪审团判断。MPC 完全放弃了这一限制（见 [[B.3(b)]]）。"
+    },
+    {
+     "line": 475,
+     "en": "lying in wait",
+     "found": "埋伏",
+     "glossary": null,
+     "variants": [
+      "埋伏",
+      "埋伏等候"
+     ],
+     "text": "成文法通常把以特定手段实施的谋杀直接列为一级，检方不必另行证明预谋。常见的手段是投毒（poison）、埋伏（lying in wait）、酷刑（torture）和使用爆炸物，有的州加上恐怖活动。"
+    }
+   ],
+   "D-1": [
+    {
+     "line": 668,
+     "en": "Receiving Stolen Property",
+     "found": "不属赃物的财物不成立收受赃物",
+     "glossary": "收受赃物罪",
+     "text": "介于两者之间的是混合型法律不能（hybrid legal impossibility）：被告的目标是法律所禁止的，但他对某一事实的法律属性（legal status）认识有误，致使犯罪不可能完成。例如所收买的财物已被警方追回而不再是赃物（stolen property），行贿的对象其实不是陪审员。早期的判例把这类情形称"
+    },
+    {
+     "line": 10,
+     "en": "Abandonment",
+     "found": "本章先讲未遂及其放弃抗辩",
+     "glossary": "放弃",
+     "text": "**未完成罪**（inchoate offenses）处罚目标犯罪（target offense）完成之前的行为，共三种：未遂（attempt）、共谋（conspiracy）和教唆（solicitation）。三者都要求特定故意（specific intent），区别在于各自处罚什么行为、在哪个时点成立、目标犯罪既遂以"
+    },
+    {
+     "line": 10,
+     "en": "Accomplice Liability",
+     "found": "助或鼓励他人犯罪而承担的责任",
+     "glossary": "共犯责任",
+     "text": "**未完成罪**（inchoate offenses）处罚目标犯罪（target offense）完成之前的行为，共三种：未遂（attempt）、共谋（conspiracy）和教唆（solicitation）。三者都要求特定故意（specific intent），区别在于各自处罚什么行为、在哪个时点成立、目标犯罪既遂以"
+    },
+    {
+     "line": 306,
+     "en": "undercover officer",
+     "found": "甲与一名自称毒贩的卧底警察",
+     "glossary": null,
+     "variants": [
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
+     ],
+     "text": "甲与一名自称毒贩的卧底警察（undercover officer）约定，十天后见面购买一批可卡因。第二天，警察没有逮捕令（without a warrant）就进入甲的住宅将他逮捕。甲被控持有可卡因未遂（attempted possession of cocaine），该法域对未遂采普通法的危险接近检验。"
+    },
+    {
+     "line": 578,
+     "en": "undercover officer",
+     "found": "是卧底警察",
+     "glossary": null,
+     "variants": [
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
+     ],
+     "text": "- 对方不会真的配合：交易的对方或“同伙”是卧底警察（undercover officer）。"
+    },
+    {
+     "line": 855,
+     "en": "undercover officer",
+     "found": "甲与一名卧底警察",
+     "glossary": null,
+     "variants": [
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
+     ],
+     "text": "甲与一名卧底警察（undercover officer）约定一起走私香烟，并付了买船的定金。"
+    },
+    {
+     "line": 42,
+     "en": "recklessness",
+     "found": "目标犯罪本身只要求轻率",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "三种未完成罪都是**特定故意犯罪**（specific intent crimes）：被告必须以目标犯罪的完成为目的。目标犯罪本身只要求轻率（recklessness）或过失（negligence）的，未完成罪的心态并不随之降低。目标犯罪对年龄之类的**附随情况**（attendant circumstances）实行"
+    },
+    {
+     "line": 164,
+     "en": "recklessness",
+     "found": "以轻率",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "以轻率（recklessness）或过失（negligence）为心态的犯罪没有未遂形态。未遂以追求结果为前提，这些犯罪的定义却是行为人并不追求结果，“意图非故意地造成死亡”在逻辑上不成立。重罪谋杀不问行为人对死亡的心态，同样没有未遂形态。因此下列犯罪没有未遂："
+    },
+    {
+     "line": 807,
+     "en": "recklessness",
+     "found": "以轻率",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "共谋要求两个故意：达成协议的故意（intent to agree），以及实现犯罪目标的故意（intent to achieve the unlawful objective）。后者使共谋成为特定故意犯罪（specific intent crime）。与未遂（attempt）一样，以轻率（recklessness）或过失"
+    },
+    {
+     "line": 797,
+     "en": "knowledge",
+     "found": "知情",
+     "glossary": null,
+     "variants": [
+      "明知",
+      "要求两项明知",
+      "知情"
+     ],
+     "text": "仅仅在场（mere presence）、知情（knowledge），或者与共谋者有往来（association），不等于同意。出售商品或提供服务的人明知对方用于犯罪的，单凭知情也不成立共谋，必须有促成犯罪的故意。这种故意可以从异常的高价、专供犯罪的物品、与正当需求明显不相称的交易量等情形中推断（*People v. L"
+    },
+    {
+     "line": 258,
+     "en": "innocent agent",
+     "found": "唆使不知情的人",
+     "glossary": null,
+     "variants": [
+      "无辜代理人",
+      "使不知情的人",
+      "的无辜代理人"
+     ],
+     "text": "- 唆使不知情的人（innocent agent）实施构成犯罪要件的行为。"
+    },
+    {
+     "line": 161,
+     "en": "aggravated assault",
+     "found": "加重攻击罪",
+     "glossary": null,
+     "variants": [
+      "加重攻击",
+      "加重攻击罪",
+      "施的加重攻击"
+     ],
+     "text": "分析：不成立谋杀未遂。甲没有杀人的故意，极端漠视人命只能支持谋杀既遂。甲可以成立殴击罪（battery）、加重攻击罪（aggravated assault）或者轻率危害他人安全（reckless endangerment）之类的罪名。假如同事死亡，结论就不同：甲成立极端漠视人命的谋杀（depraved-heart mu"
+    },
+    {
+     "line": 252,
+     "en": "lying in wait",
+     "found": "埋伏等候",
+     "glossary": null,
+     "variants": [
+      "埋伏",
+      "埋伏等候"
+     ],
+     "text": "- 埋伏等候（lying in wait）、搜寻或跟踪预定的被害人；"
+    },
+    {
+     "line": 441,
+     "en": "complete",
+     "found": "完全",
+     "glossary": null,
+     "variants": [
+      "动时已经既遂",
+      "完全"
+     ],
+     "text": "`MPC § 5.01(4)` 规定，被告停止实施犯罪，或者以其他方式阻止了犯罪的发生，并且情形表明他**自愿**（voluntary）而**完全**（complete）地放弃了犯罪目的（renunciation of criminal purpose）的，成立**积极抗辩**（affirmative defense）"
+    },
+    {
+     "line": 193,
+     "en": "purpose",
+     "found": "要求被告对行为有目的",
+     "glossary": null,
+     "variants": [
+      "对行为有目的",
+      "蓄意"
+     ],
+     "text": "分歧出在年龄这类附随情况（attendant circumstances）上。既遂罪对附随情况实行严格责任（strict liability）的，传统规则仍要求未遂的被告对这一情况有认识。MPC 的立场不同：`MPC § 5.01(1)` 要求被告对行为有目的（purpose），对结果有目的或者确信（belief）它会"
+    }
+   ],
+   "A-2": [
+    {
+     "line": 940,
+     "en": "MPC",
+     "found": "而彻底的放弃也表明危险性较小",
+     "glossary": "模范刑法典",
+     "text": "| 未遂的放弃（abandonment），见 [[D.1(a)]] | 未遂一旦成立，可责性已经具备，普通法不承认放弃是抗辩 | 承认抗辩可以鼓励行为人中途停止，自愿而彻底的放弃也表明危险性较小（MPC） |"
+    },
+    {
+     "line": 873,
+     "en": "Three Strikes Law",
+     "found": "法",
+     "glossary": null,
+     "variants": [
+      "法"
+     ],
+     "text": "**剥夺犯罪能力**（incapacitation）不指望改变犯罪人的想法，只在客观上使他无法再犯：监禁把他与社会隔离，死刑使他永远不能再犯，吊销执照、禁止担任特定职务也属于这一类。它以犯罪人今后仍有危险为前提，是累犯（recidivist）加重处罚和“三振出局”法（Three Strikes Law）的主要根据。主要"
+    }
+   ],
+   "J-1": [
+    {
+     "line": 48,
+     "en": "Unnecessarily Suggestive",
+     "found": "辨认程序是否有不必要的暗示",
+     "glossary": "不必要地具有暗示性",
+     "text": "3. 正当程序。辨认是否由警方安排，辨认程序是否有不必要的暗示（unnecessarily suggestive），综合全部情况（totality of the circumstances）是否存在误认的实质可能性（substantial likelihood of misidentification）。这一项不受阶段"
+    },
+    {
+     "line": 149,
+     "en": "Beyond a Reasonable Doubt",
+     "found": "控方必须排除合理怀疑地",
+     "glossary": "排除合理怀疑",
+     "text": "法院错误地采纳了应当排除的辨认证据，属于宪法性的审判错误（constitutional trial error），适用**无害错误**（harmless error）审查：控方必须排除合理怀疑地（beyond a reasonable doubt）证明错误没有影响判决，否则定罪撤销（*Chapman v. Califo"
+    },
+    {
+     "line": 386,
+     "en": "undercover officer",
+     "found": "便衣警察",
+     "glossary": null,
+     "variants": [
+      "卧底警员",
+      "贩的卧底警察",
+      "是卧底警察",
+      "一名卧底警察",
+      "伙的卧底警察",
+      "便衣警察"
+     ],
+     "text": "两个判例说明可靠性可以抵消很强的暗示。*Brathwaite* 案中，便衣警察（undercover officer）在公寓门口向毒贩买毒品，在自然光下与对方相距不到两英尺，面对面两三分钟，几分钟后就向同事作了详细描述。两天后，他独自看了同事留在办公室的一张照片，认出了被告。控方承认只出示一张照片是不必要的暗示，法院仍"
+    },
+    {
+     "line": 248,
+     "en": "chance encounter",
+     "found": "在警局走廊或法院门口偶然碰见",
+     "glossary": null,
+     "variants": [
+      "门口偶然碰见",
+      "偶然碰见被告"
+     ],
+     "text": "- 证人在警局走廊或法院门口偶然碰见（chance encounter）戴着手铐的被告；"
+    },
+    {
+     "line": 768,
+     "en": "chance encounter",
+     "found": "法院走廊或警局里偶然碰见被告",
+     "glossary": null,
+     "variants": [
+      "门口偶然碰见",
+      "偶然碰见被告"
+     ],
+     "text": "*Wade* 和 *Gilbert* 针对的是政府为取得辨认证据而安排的当面辨认（government-arranged confrontation）。律师权附着之后，证人在法院走廊或警局里偶然碰见被告（chance encounter）并当场认出他的，下级法院一般认为不需要律师在场，关于这次指认的证言不适用 *Gil"
+    }
+   ],
+   "L-1": [
+    {
+     "line": 190,
+     "en": "Jury Trial",
+     "found": "陪审团审判",
+     "glossary": "陪审团审理",
+     "text": "第六修正案保障刑事被告受**陪审团审判**（jury trial）的权利，但只限于严重犯罪：一项罪名的法定最高监禁刑超过==6 个月==的，是严重犯罪；不超过 6 个月的，推定为**轻微犯罪**（petty offense），没有这项权利。陪审团至少==6 人==，有罪裁决必须是**一致裁决**（unanimous v"
+    },
+    {
+     "line": 1877,
+     "en": "Three Strikes Law",
+     "found": "法",
+     "glossary": null,
+     "variants": [
+      "法"
+     ],
+     "text": "| *Ewing v. California* | 偷窃三根高尔夫球杆，每根价值 399 美元；此前有数项严重重罪 | 依加州“三振出局”法（Three Strikes Law）判处 25 年至终身监禁 | ✓ 合宪 |"
+    }
+   ],
+   "O-1": [
+    {
+     "line": 842,
+     "en": "Reasonable Suspicion",
+     "found": "合理怀疑",
+     "glossary": "合理嫌疑",
+     "text": "| 重新审查 | 法律结论 | 上诉法院独立判断，不尊重初审结论 | 法条和宪法的解释；陪审团指示是否正确表述了法律；已认定的事实是否构成拦停所需的**合理怀疑**（reasonable suspicion）、相当理由或羁押 |"
+    },
+    {
+     "line": 597,
+     "en": "waiver",
+     "found": "放弃",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "没有及时异议的后果，取决于被告是丧失了权利还是放弃了权利（*United States v. Olano*）。**丧失**（forfeiture）是没有及时主张权利，通常出于疏忽；错误仍然存在，上诉时可以请求显见错误审查。**放弃**（waiver）是有意地舍弃一项已知的权利，例如明确表示同意某项指示、撤回异议；权利既"
+    }
+   ],
+   "C-2": [
+    {
+     "line": 1215,
+     "en": "recklessness",
+     "found": "鲁莽",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "殴击罪是一般故意犯罪。行为人有意实施接触的动作即可，不要求意图伤害对方。多数法域还承认**鲁莽**（recklessness）或刑事过失造成的殴击。被害人在接触发生时是否察觉无关紧要，趁人熟睡时触碰同样成立。故意指向甲而打中乙的，适用转移故意（见 [[A.6]]）。"
+    },
+    {
+     "line": 1307,
+     "en": "aggravated assault",
+     "found": "加重攻击",
+     "glossary": null,
+     "variants": [
+      "加重攻击",
+      "加重攻击罪",
+      "施的加重攻击"
+     ],
+     "text": "**加重攻击**（aggravated assault）是重罪，常见的形态是持致命武器攻击，以及意图实施强奸、抢劫、谋杀等重罪的攻击。后一类是特定故意犯罪（见 [[C.7]]）。"
+    }
+   ],
+   "F-2": [
+    {
+     "line": 123,
+     "en": "recklessness",
+     "found": "鲁莽",
+     "glossary": null,
+     "variants": [
+      "鲁莽",
+      "身只要求轻率",
+      "以轻率",
+      "标犯罪以轻率"
+     ],
+     "text": "- 以**鲁莽**（recklessness）或**刑事过失**（criminal negligence）为心态的犯罪，如非故意杀人。行为人清醒时本来会意识到风险，因为自愿喝醉而没有意识到的，不能据此免责。"
+    }
+   ],
+   "H-1": [
+    {
+     "line": 46,
+     "en": "waiver",
+     "found": "弃权",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "3. Miranda。供述时嫌疑人是否处于**羁押**（custody）之中，供述是否出于**讯问**（interrogation）。两者都具备的，先看是否适用公共安全例外（public safety exception），再看警告是否完整、**弃权**（waiver）是否有效、嫌疑人此前有没有援引权利。"
+    },
+    {
+     "line": 111,
+     "en": "waiver",
+     "found": "他的弃权",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "嫌疑人的精神状态在两个方面仍有意义。第一，警察明知嫌疑人神志不清、身负重伤或者正处于毒品戒断的痛苦之中，仍然借此长时间施压的，嫌疑人的状况是“全部情况”的一部分，同样的警方行为更容易被认定为压倒了意志。第二，精神疾病严重到嫌疑人听不懂警告内容的，他的弃权（waiver）不符合明知且明智（knowing and inte"
+    },
+    {
+     "line": 1352,
+     "en": "waiver",
+     "found": "弃权",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "弃权（waiver）只及于作证的那一个程序，这是多数法院的规则。证人在大陪审团或者预审听证中作过证，到了审判阶段仍然可以重新主张特权。被告为支持依第四修正案提出的**排除证据动议**（motion to suppress）而在听证中作证的，不等于放弃在审判中不作证的权利，控方也不得在审判中用这份证言证明他有罪（*Sim"
+    },
+    {
+     "line": 1760,
+     "en": "waiver",
+     "found": "即弃权",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "第六修正案律师权可以放弃，即弃权（waiver），标准与 Miranda 相同：明知、明智且自愿。警方向已被指控的被告作了 Miranda 警告、被告表示弃权的，一般足以构成第六修正案律师权的有效弃权（*Patterson v. Illinois*）。"
+    },
+    {
+     "line": 1522,
+     "en": "perjury",
+     "found": "伪证罪",
+     "glossary": null,
+     "variants": [
+      "和伪证",
+      "伪证罪"
+     ],
+     "text": "- 豁免不保护假话。证人在豁免之下作伪证的，可以以**伪证罪**（perjury）追诉，其豁免证言可以在伪证案件中使用（*United States v. Apfelbaum*）。"
+    }
+   ],
+   "I-1": [
+    {
+     "line": 56,
+     "en": "waiver",
+     "found": "弃权",
+     "glossary": null,
+     "variants": [
+      "弃权",
+      "他的弃权",
+      "即弃权",
+      "放弃"
+     ],
+     "text": "4. 检查援引和弃权。第五修正案律师权须由嫌疑人明确援引；两种权利的**弃权**（waiver）都必须明知、明智、自愿。"
+    }
+   ],
+   "N-1": [
+    {
+     "line": 430,
+     "en": "permissive inference",
+     "found": "允许性推论",
+     "glossary": null,
+     "variants": [
+      "团作这种推断",
+      "为允许性推论",
+      "允许性推论"
+     ],
+     "text": "按对陪审团的约束力，指示分为两类三种。**强制性推定**（mandatory presumption）要求陪审团在基础事实成立时认定推定事实，又分两种：**结论性推定**（conclusive presumption）不许被告反驳，也称不可反驳的推定（irrebuttable presumption）；**可反驳的推定"
+    },
+    {
+     "line": 430,
+     "en": "mandatory presumption",
+     "found": "强制性推定",
+     "glossary": null,
+     "variants": [
+      "必须如此认定",
+      "强制性推定"
+     ],
+     "text": "按对陪审团的约束力，指示分为两类三种。**强制性推定**（mandatory presumption）要求陪审团在基础事实成立时认定推定事实，又分两种：**结论性推定**（conclusive presumption）不许被告反驳，也称不可反驳的推定（irrebuttable presumption）；**可反驳的推定"
     }
    ]
   }

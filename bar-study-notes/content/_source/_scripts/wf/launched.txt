@@ -139,3 +139,5 @@ criminal/H-1
 conlaw/O-2
 conlaw/O-1
 criminal/G-2
+criminal/L-1
+criminal/O-1

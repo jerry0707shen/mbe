@@ -69,6 +69,15 @@
    "detail": "Q-1 把 subpoena 一律写作“传票”，共 18 处：章首分析步骤“政府发出的传票才是州行为”；Q.2“强制披露”（“个案中用传票同样可以取得信息”“向个别组织发传票或审计函”）；“披露要求与起诉资格”全段、图“捐助人信息传票：损害何时发生”、例题“收到传票后立即起诉”。同一概念在本科 P.2 写作“传唤令”（“要求改用传唤令”）；民诉和证据两科的术语表都是“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons（随起诉状送达被告的文书）。AUTHORING.md 要求同一概念全书只用一个译名。应把这 18 处“传票”改为“传唤令”（图题改为“捐助人信息传唤令：损害何时发生”，例题标题改为“收到传唤令后立即起诉”）。本科 C.5、D.4、E-1、O.12 有同样的问题（另条），须一并改，避免本科内部一半改一半不改；如果统稿时决定本科保留“传票”，则反过来只改 P.2 那一处。",
    "evidence": "Q-1.md 第54、764、849、856、861、863、872、873、874、877、879、880、882、886行；P-1.md 第795行；glossary/civpro.tsv 第551、552、560行，glossary/evidence.tsv 第197行；conlaw.tsv 无 Subpoena 条目；全科“传票”58 处（D-1 30、Q-1 18、E-1 5、O-2 3、C-1 1、M-1 1，其中 M-1 第527行指民事诉讼中送达被告的传票，用法正确），“传唤令”只有 P-1 一处。刑法科也用“传票”（23 处），不在本科范围内。",
    "lens": "consistency"
+  },
+  {
+   "file": "Q-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 601 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- reckless disregard (for the truth)：全书统一译作“鲁莽漠视”。本文件 第 601 行“轻率漠视”。理由：reckless 既定为“鲁莽”，actual malice 里的 reckless disregard 随之改“鲁莽漠视”（“对真假的鲁莽漠视”）；“只有轻率的人才会传播”改“只有鲁莽的人才会传播”。conlaw 术语表 Reckless Disregard for the Truth 一行相应改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 54 行“传票”、第 865 行“传票”、第 968 行“传票”、第 975 行“传票”、第 980 行“传票”、第 982 行“传票”、第 989 行“传票”、第 990 行“传票”、第 992 行“传票”、第 997 行“传票”、第 998 行“传票”、第 999 行“传票” 等共 14 处。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- subpoena（criminal 正文）：全书统一译作“传唤令”。本文件 第 865 行“用传票”、第 975 行“发出传票”、第 990 行“发出传票”。理由：同上。criminal 里指 subpoena 的“传票”改“传唤令”（G-1、G-2、H-1、I-1，所列写法已覆盖全部）。G-1、K-1“开传票”是 citation，L-1“送达传票”是 summons，不改，所以只列具体写法。\n- burden of proof（conlaw、contracts、property、torts 正文）：全书统一译作“证明责任”。本文件 第 477 行“举证责任”。理由：各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。"
   }
  ],
  "M-1": [
@@ -115,11 +124,11 @@
   {
    "file": "M-1",
    "code": "",
-   "topic": "术语与术语表不一致（检查工具发现）",
+   "topic": "全书术语译名统一（总编决定）",
    "kind": "contradiction",
-   "severity": "low",
+   "severity": "medium",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- penalty：全科有几种译法（…罚款 / …对犯罪的处罚），本文件第 1120 行作“…称为对犯罪的处罚”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 526 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 547 行“罚金”、第 1023 行“罚金”、第 1119 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
   }
  ],
  "O-2": [
@@ -212,6 +221,15 @@
    "detail": "O.12 写“雇员在通常职责之外，应传票出庭如实作证，是以公民身份发言（*Lane*）”，例题标题“应传票出庭作证”，例题正文“后来丙收到传票”。民诉、证据术语表为“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons；本科 P.2 用的是“传唤令”。应改为“应传唤令出庭如实作证”“应传唤令出庭作证”“后来丙收到传唤令”，与 C.5、D.4、E-1、Q-1 同步（理由和替代方案见 D-1、Q-1 条）。",
    "evidence": "O-2.md 第1120、1137、1138行；glossary/civpro.tsv 第551、560行，glossary/evidence.tsv 第197行；P-1.md 第795行。",
    "lens": "consistency"
+  },
+  {
+   "file": "O-2",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- recklessness / recklessly：全书统一译作“鲁莽”。本文件 第 104 行“轻率”、第 410 行“轻率”、第 1291 行“轻率”。理由：既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。\n- reckless disregard (for the truth)：全书统一译作“鲁莽漠视”。本文件 第 104 行“轻率漠视”、第 410 行“轻率漠视”、第 1291 行“轻率漠视”。理由：reckless 既定为“鲁莽”，actual malice 里的 reckless disregard 随之改“鲁莽漠视”（“对真假的鲁莽漠视”）；“只有轻率的人才会传播”改“只有鲁莽的人才会传播”。conlaw 术语表 Reckless Disregard for the Truth 一行相应改。\n- subpoena（conlaw 正文）：全书统一译作“传唤令”。本文件 第 1219 行“传票”、第 1233 行“传票”、第 1253 行“传票”、第 1254 行“传票”。理由：civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。\n- independent contractor：全书统一译作“独立承揽人”。本文件 第 1208 行“独立承包人”、第 1352 行“独立承包人”、第 1363 行“独立承包人”、第 1381 行“独立承包人”。理由：torts 术语表和正文 48 处作“独立承揽人”；conlaw F-1、O-2 和 evidence B-1 的“独立承包商”“独立承包人”改从之。\n- arson：全书统一译作“放火罪”。本文件 第 167 行“纵火”、第 315 行“纵火”。理由：criminal 术语表 Arson“放火罪”，正文 165 处“放火”，与中国刑法的罪名相同；另有 28 处“纵火”（纵火案、纵火罪、有人纵火），统一改“放火”。\n- breach of the peace：全书统一译作“扰乱治安”。本文件 第 33 行“破坏治安”、第 180 行“破坏治安”。理由：conlaw、criminal、evidence 作“扰乱治安”（17 处，criminal F-1 带英文注），torts B-1、H-3 和 conlaw O-2 另有 16 处“破坏治安”。两者都说得通，“扰乱治安”与中文里“扰乱公共秩序”的说法相近，用得也略多，统一为“扰乱治安”。torts 术语表相应改。"
   }
  ],
  "K-1": [
@@ -254,6 +272,15 @@
    "detail": "K.1 陷阱“契约条款与契约自由”写“只要是为重大而正当的公共目的采取的合理手段，即可维持”。术语表为“Significant and Legitimate Public Purpose 重大且正当的公共目的”，M.4（术语定义及 10 余处）和 G.1 都写“重大且正当的公共目的”。应改为“重大且正当的公共目的”。",
    "evidence": "K-1.md 第828行；glossary/conlaw.tsv 第249行；M-1.md 第612、644、661、664、759、764、766、786、793行；G-1.md 第332行。",
    "lens": "consistency"
+  },
+  {
+   "file": "K-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 935 行“罚金”、第 946 行“罚金”、第 948 行“罚金”、第 953 行“罚金”、第 957 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
   }
  ],
  "J-1": [
@@ -306,6 +333,15 @@
    "detail": "J.3“被认定为敌方战斗人员的美国公民”写“正当程序要求两项：告知认定所依据的事实；给他在中立的裁决者面前反驳政府事实主张的公平机会（*Hamdi v. Rumsfeld*）”。C.6 同名小节的图“羁押美国公民的程序要求”把同一规则列为三项：告知事实依据、公平的反驳机会、中立的裁决者。内容相同，项数不同。判决原文是一句话：“notice of the factual basis for his classification, and a fair opportunity to rebut the Government's factual assertions before a neutral decisionmaker”。建议 J.3 去掉“两项”的计数，写成“正当程序要求：告知认定所依据的事实，并给他在中立的裁决者面前反驳政府事实主张的公平机会”；或者与 C.6 一样分三项列出。两章取同一种列法即可，不需要两边都改。",
    "evidence": "J-1.md 第1209、1219行；C-1.md C.6 图“羁押美国公民的程序要求”（三个 items）；D-1.md 第869行（不计数）；Cornell /supremecourt/text/542/507 判决原文。",
    "lens": "consistency"
+  },
+  {
+   "file": "J-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 962 行“罚金”、第 967 行“罚金”、第 969 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
   }
  ],
  "H-1": [
@@ -358,6 +394,15 @@
    "detail": "H.1 表“不经纳入而适用的主要保障”最后一行写“禁止奴隶制和强制劳役”。involuntary servitude 在 C.2（术语“**强迫劳役**（involuntary servitude）”，6 处）和 I.1（4 处，含加粗术语）都写“强迫劳役”。应改为“禁止奴隶制和强迫劳役”。",
    "evidence": "H-1.md 检索“强制劳役”1 处（复核时约在第591行，文件正在修改）；C-1.md C.2“第十三修正案”各处及 C.6 征兵一项；I-1.md 第147、151、169、180行；全科“强制劳役”仅此一处。",
    "lens": "consistency"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- preliminary hearing (preliminary examination)：全书统一译作“预审听证”。本文件 第 283 行“官预审”、第 389 行“官预审”、第 291 行“预审法”、第 283 行“预审、”。理由：采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 162 行“陪审团审判”、第 232 行“陪审团审判”、第 304 行“陪审团审判”、第 339 行“陪审团审判”、第 396 行“陪审团审判”、第 398 行“陪审团审判”、第 401 行“陪审团审判”、第 408 行“陪审团审判”、第 419 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 12 行“罚金”、第 106 行“罚金”、第 163 行“罚金”、第 221 行“罚金”、第 234 行“罚金”、第 401 行“罚金”、第 514 行“罚金”、第 516 行“罚金”、第 521 行“罚金”、第 528 行“罚金”、第 530 行“罚金”、第 534 行“罚金” 等共 26 处。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- venue：全书统一译作“地区管辖”。本文件 第 391 行“审判地”。理由：采纳审稿人的意见。civpro 以“地区管辖”译 venue（地区不当、地区移转，正文约 200 处），其他科还有 17 处“审判地”“审判地点”：conlaw M-1“审判地不当”改“地区不当”；civpro O-1、T-1、conlaw O-3、P-1、M-1、criminal L-1“变更/改变审判地点”改“地区移转”（必要时补一句“把案件移到别的地区审理”）；criminal A-2、M-1 和 conlaw H-1 的“审判地（点）”改“地区管辖”。"
   }
  ],
  "E-1": [
@@ -538,11 +583,20 @@
   {
    "file": "C-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 1387 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- national origin（conlaw 正文）：全书统一译作“原国籍”。本文件 第 1110 行“原籍国”、第 1150 行“原籍国”、第 1151 行“原籍国”。理由：property 术语表和 conlaw C-1、M-1 作“原国籍”，是民权立法中译的通行写法；conlaw I-1、K-1 的“原籍国”指的是一国而不是个人的出身，改“原国籍”，并请在 K-1 首次出现处说明它指本人或祖先来自的国家。conlaw 术语表新增 National Origin。criminal I-1 的“原籍国”指遣返的目的国，不属此项。\n- civil commitment：全书统一译作“民事收治”。本文件 第 1252 行“民事收容”。理由：采纳审稿人的意见。civil commitment 是把精神病人或有性侵危险的人送入医疗机构，“收容”使人想到中国已经废止的收容制度，conlaw J-1 的“民事收治”更贴切；两种写法各约 10 处，统一为“民事收治”。“强制收治”是对措施的描述，可以保留。"
+  },
+  {
+   "file": "C-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- penalty：全科有几种译法（…罚款 / …对犯罪的处罚），本文件第 657 行作“…罚款”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- direct tax：全科有几种译法（…直接税 / …邦的直接征税），本文件第 707 行作“…直接税”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "D-1": [
@@ -589,11 +643,20 @@
   {
    "file": "D-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- jury trial：全书统一译作“陪审团审理”；jury trial，各科用“陪审团审理”；right to (a) jury trial / right to trial by jury，各科用“陪审权”。本文件 第 668 行“陪审团审判”。理由：Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 405 行“罚金”、第 1249 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。\n- in camera review：全书统一译作“法官私下审阅”。本文件 第 1161 行“不公开地审查录音（in camera）”。理由：civpro 术语表和 civpro、evidence 正文作“法官私下审阅”；conlaw D-1、criminal L-1 三处改从之。evidence D-1“不公开听证（in camera hearing）”是另一术语，不动。"
+  },
+  {
+   "file": "D-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- plenary power：全科有几种译法（…事务享有全权 / …有完全的权力），本文件第 1037 行作“…行政事务享有全权”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- last-in-time rule：全科有几种译法（…后法优先规则 / …后法优先），本文件第 670 行作“…后法优先规则”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "A-1": [
@@ -614,7 +677,7 @@
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 448 行：“…原审管辖（Original Jurisdiction）”，术语表作“初审管辖”。原文：**原审管辖**（original jurisdiction）指最高法院作为第一审法院直接受理案件。宪法第三条第二款把它限定为两类：涉及大使、其他公使和领事的案件；州为当事方的案件"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- exclusive jurisdiction：全科有几种译法（…专属管辖 / …把专属管辖权），本文件第 28 行作“…专属管辖”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "B-1": [
@@ -663,11 +726,20 @@
   {
    "file": "F-1",
    "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- seller / vendor：全书统一译作“卖方”。本文件 第 652 行“出卖人”。理由：采纳审稿人的意见。全书讲美国法时用“卖方”“买方”（3000 余处），torts C-3 土地出卖人责任一节等处却写“出卖人”，统一为“卖方”；torts C-3 同一节的“买受人（buyer or vendee）”及其后的“买受人”相应改“买方”。例外：讲中国法的对照段落照《民法典》用“出卖人”“买受人”，保留（contracts D-2、E-1、F-1、H-3，property H-1、H-2、I-1、I-2、J-2、M-1，torts J-2）；property 里作 purchaser 译名的“买受人”（善意买受人等）不动。\n- independent contractor：全书统一译作“独立承揽人”。本文件 第 642 行“独立承包商”、第 672 行“独立承包商”、第 676 行“独立承包商”、第 683 行“独立承包商”、第 687 行“独立承包商”。理由：torts 术语表和正文 48 处作“独立承揽人”；conlaw F-1、O-2 和 evidence B-1 的“独立承包商”“独立承包人”改从之。"
+  },
+  {
+   "file": "F-1",
+   "code": "",
    "topic": "术语与术语表不一致（检查工具发现）",
    "kind": "contradiction",
    "severity": "low",
    "lens": "terms",
-   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- plenary power：全科有几种译法（…事务享有全权 / …有完全的权力），本文件第 368 行作“…务享有完全的权力”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 770 行：“…情形当作优先适用（Preemption）”，术语表作“联邦法优先适用”。原文：第三，州法与联邦法律冲突，或者实质妨碍这些人履行联邦职能。*Leslie Miller, Inc. v. Arkansas* (1956) 中，联邦机构已按联邦采购法规（feder\n- exclusive jurisdiction：全科有几种译法（…专属管辖 / …把专属管辖权），本文件第 609 行作“…在州把专属管辖权”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- direct tax：全科有几种译法（…直接税 / …邦的直接征税），本文件第 521 行作“…对联邦的直接征税”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-1": [
@@ -702,6 +774,15 @@
    "detail": "G.3 讲“州法的许可不是联邦法上的抗辩”一段写“依州法种植、持有大麻的人仍然违反联邦《受控物质法》”。N.2 和刑法科都写《管制物质法》，应改为“联邦《管制物质法》”，与 C.1 同步（见 C-1 条）。",
    "evidence": "G-2.md 第166行；N-1.md 第913、915行；criminal/F-1.md 第404行。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- last-in-time rule：全科有几种译法（…后法优先规则 / …后法优先），本文件第 98 行作“…后法优先”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "I-1": [
@@ -736,6 +817,15 @@
    "detail": "L.1(a)“Penn Central检验”写“举证责任在主张征收的所有人”。同一文件 L.1(b) 的术语是“**说服责任**（burden of persuasion）”（小标题“说服责任与审查标准”等 5 处），本科术语表同；“举证责任”不在术语表里。应改为“说服责任在主张征收的所有人”，与 L.1(b)“说服责任在政府”形成对照。",
    "evidence": "L-1.md 第491行；第736、739、741、779、780行；glossary/conlaw.tsv 第25行。",
    "lens": "consistency"
+  },
+  {
+   "file": "L-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 139 行“罚金”、第 168 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
   }
  ],
  "N-1": [
@@ -772,6 +862,15 @@
    "detail": "P.2 讲 *Zurcher v. Stanford Daily* 时写“第一修正案只要求法官在签发这类搜查令时格外严格地适用合理根据、特定性等要件”。这里指的是搜查令的 probable cause 要件。H.1 写“相当理由”（*Gerstein v. Pugh*），刑法术语表为“Probable Cause 相当理由”；刑法科正文还专门把“合理根据”用来指低于相当理由的标准（“法院调取令只要求‘合理根据’，标准低于相当理由”），照本书的用语读，这一句会被理解成较低的标准。应改为“格外严格地适用相当理由、特定性等要件”。",
    "evidence": "P-1.md 第795行；H-1.md H.1 中“相当理由”2 处（*Gerstein v. Pugh* 一句及其后一句）；glossary/criminal.tsv 第288行；criminal/G-1.md 第595行；全科“合理根据”只此一处。",
    "lens": "consistency"
+  },
+  {
+   "file": "P-1",
+   "code": "",
+   "topic": "全书术语译名统一（总编决定）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "lens": "terms",
+   "detail": "全书七科的术语译名已经统一，下列术语在本文件里还有旧的译法，请改为统一的译名：指这一法律概念的地方都改（标题、规则框、正文、例题、图表、表格），第一次出现处写成“**译名**（English）”；作普通词语使用的不改；改后读一遍上下文，句子要通顺。术语表 content/glossary/conlaw.tsv 已按决定更新，以它为准。\n- penalty（合同法）：全书统一译作“惩罚性违约金”。本文件 第 694 行“罚金”。理由：采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
   }
  ]
 }

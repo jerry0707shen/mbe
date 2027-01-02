@@ -1,0 +1,665 @@
+{
+ "0-1": {
+  "stages": [],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "A-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "加州法条无法在 LII 核对原文：Cal. Const. art. I § 24；art. I § 28(f)(2) 的现行编号（内容已由 California v. Greenwood 证实：1982 年起加州只在联邦法要求时排除证据，并引 In re Lance W.，但该判决用的是当时的编号 § 28(d)）；Cal. Gov. Code § 810 以下《政府索赔法》，以及“该法不构成放弃在联邦法院的豁免”的说法（凭记忆，出自第九巡回法院的判例）。Cal. Const. art. I §§ 2、3 已通过 PruneYard 判决核对。",
+   "新增的“加州的学区”提示框：Belanger v. Madera Unified School District（963 F.2d 248，1992 年）和 Sato v. Orange County Department of Education（861 F.3d 923，2017 年）是第九巡回判例，LII 查不到，凭记忆。第九巡回法院全院庭在 Kohn v. State Bar of California（2023 年）改用了新的判断标准，加上 2026 年的 Galette，加州学区是否仍算州的分支机构没有定论，框内已写明“不确定”，建议复核。",
+   "国会能否依第十三、第十五修正案的执行条款废除州豁免：最高法院没有直接裁决。正文保留“一般认为可以，答题以第十四修正案第 5 款为准”，与 C.2 的写法一致。",
+   "“没有下级裁判的‘上诉’”例题：The Alicia（74 U.S. 571，已核对）支持“上诉管辖以已有法院的裁判为前提”，但最高法院能否直接复审行政机关的裁决，在 Ortiz v. United States（2018 年）中被明确留待以后决定。例题“违宪”的结论是按原则推出的，没有直接判例，分析里已写明这一点。",
+   "Lapides v. Board of Regents 判决范围之外的情形（州在本州法院同样享有豁免的请求，移送是否构成放弃）：最高法院未裁决，各上诉法院有分歧，正文只写“没有裁决”。",
+   "“州自愿替官员支付赔偿，不使个人身份之诉变成对州的诉讼”：正文现在引 Lewis v. Clarke 并注明是印第安部落雇员案；针对州没有直接的最高法院判例，属下级法院通说。",
+   "“州立大学多数是州的分支机构”是下级法院的通常结论，2026 年的 Galette v. New Jersey Transit Corp. 之后个案可能改变。",
+   "“版权人剩下的救济”例题：现行版权法是否授权联邦机关为权利人起诉州并不确定，正文以“法律授权联邦机关起诉的”为条件。",
+   "Haywood v. Drown 的判决全文在 LII 打不开，事实细节（专门法庭、救济受限）依 LII 的案件预览、宪法注释和 Williams v. Reed 对该案的概述核对，没有对照判决原文。Whole Woman's Health v. Jackson 也只核对了宪法注释的概述。",
+   "调卷令“四名大法官同意即受理”和“以受理不当为由撤销调卷令”是最高法院的惯例，不是成文规则。Patchak v. Zinke 没有形成多数意见，正文已改为“相对多数意见”。",
+   "与中国法的对照（四级法院、司法解释和指导性案例、全国人大及其常委会监督宪法实施、《行政诉讼法》《国家赔偿法》）按一般知识写，没有查原文。",
+   "非法律问题，供后续步骤参考：（1）术语表的“初审管辖”需改为“原审管辖”，见上文未采纳项。（2）本章把《联邦侵权赔偿法》改为与 torts 术语表一致的《联邦侵权索赔法》，把加州《政府请求权法》改为与民诉 E-1、侵权 B-1 一致的《政府索赔法》；content/civpro/K-1.md 第 620 行仍写《联邦侵权赔偿法》。（3）本章只按任务指定的命令检查（不带 --english）；带 --english 的检查不会通过，规则框之外还没有英文规则句，新加的三张图和一个例题也没有英文，这属于另一步骤的工作。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "B-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "例题“审判结束后的转播请求”的结论已由“争议消灭”改为“不消灭”，与旧笔记和刷题要点 CL-0054 的结论相反。依据是 Nebraska Press、Globe Newspaper、Press-Enterprise II；这些判例都是报纸挑战不公开审理或禁言令，电视台挑战禁播命令适用同样的分析是推论。CL-0054 的完整题干看不到，如果原题的原告是只关心这一场审判的个人，原答案仍可成立。请对照原题决定是否保留现在的写法。刷题要点的两个判断点（一连串假设不够、问题重大不是例外）在该例和新增的 Murphy v. Hunt 例题中都保留了。",
+   "加州：Cal. Code Civ. Proc. § 526a 的现行条文，以及“加州判例把这类诉讼扩及州官员”在 2018 年修法（条文以 local agency 为对象）之后是否仍然成立。Cornell 站上没有加州法条和判例，这一框没有改动，需对照原文复核。",
+   "“与中国法的对照”：《行政诉讼法》第 13 条、第 25 条、第 53 条的条文序号和内容，以及对司法解释、公益诉讼起诉主体的概括，凭记忆看没有问题，但这个环境里查不到原文。",
+   "对各州法的概括没有逐州核对：不少州允许纳税人诉讼；一些州允许州最高法院出具咨询意见；不少州的法院可以审理已消灭但涉及重大公共利益的案件。只在 Cornell 的 Wex 条目中查到州法院可以出具咨询意见这一点。",
+   "州纳税人能否依 Flast 例外挑战州议会的拨款：正文写“比照同一框架判断”，依据是 Grand Rapids v. Ball 脚注 5 和 Winn 的分析方式。Ball 早于 Cuno、Hein 和 Winn，最高法院此后没有再正面处理，表述是否过于肯定可再斟酌。",
+   "第三方起诉资格仍归入审慎性限制：Lexmark 脚注 3 对它的归类留而未决，正文按 Kowalski v. Tesmer 以来的通行说法处理。",
+   "受让人的起诉资格按刷题要点加了“出于通常的商业目的”这一限定。Sprint v. APCC 提到转让出于通常的商业目的、没有恶意，但没有明确把它定为要件。",
+   "2025 至 2026 年的新判例（Diamond Alternative Energy v. EPA、Bost、First Choice、NRSC v. FEC、与 B.P.J. 合并判决的 Little v. Hecox）都已在 Cornell 核对原文，是否进入考试范围不确定；其中 NRSC 和 Hecox 两处是较细的规则。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "C-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final"
+  ],
+  "open_zh": [
+   "NFIB 认定强制的两层理由：“扩张是性质不同的新项目”是不是认定强制的必要条件，没有定论。笔记现在写的是：金额相当的既有拨款被全部撤回的，选择题通常按强制处理；新条件只涉及同一项目资金如何使用的，是否构成强制有争议。“选择题通常按强制处理”的依据是题库 CL-0042 的答案，不是判例；下级法院如何适用这两层理由，LII 上查不到，没有核实。为了与易错点一致，“鼓励与强制”里介绍 NFIB 的一段也改了（两层理由出自首席大法官执笔的意见；另外四名大法官只凭州没有实际的选择余地就认定强制，所以第二层理由是否必需没有定论），请一并复核。",
+   "C.4 图后新增的说明：新条件只要在州接受后续各期拨款之前已经明确写入法律，就满足条件明确的要求，是否有效主要看是否构成强制。依据是 Pennhurst、Dole 和 NFIB 主导意见。有一处细节没有写进笔记：NFIB 主导意见在论证医疗补助扩张是“新项目”时也援引了 Pennhurst，说州当初加入时无从预见国会会把项目改造得如此彻底；笔记把这一点放在强制一项之下。是否需要补一句，请人工判断。Ginsburg 意见为同一规则引用的 Bennett v. Kentucky Dept. of Education 只看到了引述，没有单独核对原文。",
+   "C.1 中“Lopez 之后，下级法院据此一致维持了这一条文（18 U.S.C. § 922(g)）”和“下级法院维持了修改后的条文（§ 922(q)）”是原有内容，本轮没有改动。LII 不收录上诉法院判决，没有核实；与我所知的情况一致，优先级低。",
+   "（非法律问题）新增的三张图（C.2 第十五修正案时间线、C.4 开支立法的 relation 图、C.5 国籍 columns 图）和改成竖排五格的 C.4 时间线，只通过了检查脚本，没有渲染查看：任务要求不运行 tools/build.mjs，而 tools/figshots.mjs 会调用它。relation 图的标签间距是按布局代码手算的，建议验收时看一眼。我没有做任何提交；/home/user/mbe/bar-study-notes/content/conlaw/C-1.md 此前的改动已被别的进程收进 checkpoint 提交 75b1b90，工作区相对 HEAD 还有两行未提交的改动（出口条款一句和 C.4 图后的一句）。",
+   "（非法律问题，需告知）我在任务开始时误把备份写到了共享暂存目录的根下：/tmp/claude-0/s/947319725202/scratchpad/C-1.before.md 。这个路径在 07:14:27 UTC 已有另一位编辑（科目不明）建立的同名文件，我在 08:10:14 UTC 的复制覆盖了它，原内容无法从该路径恢复。处理：我的备份已移到 /tmp/claude-0/s/947319725202/scratchpad/conlaw-C1-r2final-7h3w/C-1.before.md ，共享路径现已不存在，并留了说明 /tmp/claude-0/s/947319725202/scratchpad/C-1.before.md.MOVED-README.txt 。各科 C-1.md 在 07:14 之前的状态可以从 git 提交 15aaee0 取回。此后我只用自己的子目录；仓库里我只改了 content/conlaw/C-1.md 这一个文件。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "D-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final"
+  ],
+  "open_zh": [
+   "免职规则按 2026-06-29 的 Trump v. Slaughter（25-332）和 Trump v. Cook（25A312）写，两案原文已在 LII 核对，与本章表述一致（FTC 委员的正当理由保护违宪，Humphrey's 余下部分被推翻；第一条法院法官的保护留待以后；Cook 是中止申请阶段的裁定，认定联储理事的保护与宪法相符）。仍无判例的是：Morrison 式下级官员的保护和第一条法院法官的保护今后能否维持。考试（NCBE／加州）何时改按新判例命题，无法从 LII 核实，「考试适用的规则」提示框的说法需人工确认。",
+   "Trump v. Illinois（25A443，2025-12-23）：LII 页面只有 Alito、Gorsuch 两份反对意见，没有法院裁定本身的文字。本章的表述（驳回政府的中止申请，初步认为 10 U.S.C. § 12406(3) 的“正规部队”指军队而不是联邦文职执法人员）与反对意见对多数裁定的转述一致，但未能直接核对裁定原文。Learning Resources v. Trump（24-1287，2026-02-20）已按 LII 判决提要核对，无出入。",
+   "两处结论写的是通说，没有最高法院判决：（1）把参议院逾期不表决拟制为同意的法律违宪；（2）对外沟通和谈判专属于总统（只有 Curtiss-Wright 的附带意见和 Zivotofsky 的顺带表述；D.2 规则框英文已按法律意见加“on the prevailing view”）。选择题的标准答案是否与通说一致，需人工对照真题。",
+   "D.2 分栏图“专属于总统”一栏的“提名大使”没有加任职资格的限定（法律意见 L2 只要求改 D.1 的清单和图，已照改）。国会能否为大使职位设定有约束力的任职资格，LII 上查不到最高法院判例，是否加注请人工决定。",
+   "[过程说明，非法律问题] 核对时我误把 HTML 转文本的循环跑在共享缓存目录 /tmp/claude-0/s/947319725202/scratchpad/lii 上（08:21–08:23 UTC），在其他并行任务缓存的约 9000 个 .html 旁生成或覆盖了约 8949 个同名 .txt（按抽样估计约 13% 原先已有，被我的版本覆盖，内容是同一页面的去标签文本）；还在 scratchpad 根目录写过 /tmp/claude-0/s/947319725202/scratchpad/totext.py，可能覆盖了别的任务的同名脚本（该文件 08:25 和 08:40 已被其他任务重写）。发现后我只终止了自己的进程，没有删除该目录里的任何文件。该目录后来已被其他进程清空重建（现存文件都是 08:31 以后生成的），我写的文件已不在其中。并行任务如果在 08:21–08:31 之间读过该目录下的 .txt 或调用过 totext.py，结果可能受影响，建议知会。此后我的临时文件都放在私有目录 /tmp/claude-0/s/947319725202/scratchpad/d1final-r2/。交付情况：只改了 /home/user/mbe/bar-study-notes/content/conlaw/D-1.md，未提交 git，未运行 tools/build.mjs；改前版本备份在 /tmp/claude-0/s/947319725202/scratchpad/d1final-r2/D-1.orig.md。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "E-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "Trump v. Slaughter、Trump v. Cook（2026 年 6 月 29 日）和 Learning Resources, Inc. v. Trump（2026 年 2 月 20 日）已在 LII 核对。Cook 是就中止申请作出的裁定，不是终局判决；职责有限的下级官员（Morrison v. Olson）和第一条法院法官的任期保护仍未决。我的资料截至 2026 年年中，此后如有新判决，E.4“总统对三类人员的免职权”、章首判例表和 E.1 重大问题原则一段需要更新。",
+   "E.2 把“机关方案须经共同决议批准才生效”列为违宪的立法否决（列表第 4 项、新流程图最后一个分支）：依据是 Chadha 的“目的和效果”标准和 CONAN 对立法否决类型的归纳，最高法院没有专门就批准式决议作过判决。",
+   "口袋否决：两院休会较长、但指定官员代收否决文件时总统能否口袋否决，最高法院只处理过 The Pocket Veto Case 和 Wright 两种情形，正文写“尚无定论”。下级法院有过判决，是否要在正文点出，请人工决定。",
+   "E.3“议会或议员针对特定个人的雇用、解雇决定通常是行政行为，至多主张有限豁免”：Bogan 只区分了取消职位与解雇特定雇员，Forrester 把有限豁免问题留给了下级法院。“至多主张有限豁免”是通说性的概括，不是最高法院的原话。",
+   "新增例题“州议员在议会播放非法截听的录音”：Bartnicki v. Vopper 是民事损害赔偿案件，判决限于其事实；第一修正案抗辩在联邦刑事追诉中能否成立没有最高法院判例，正文只写“可以另行主张”。请确认这样处理是否合适。",
+   "“州法院中州议员通常享有绝对豁免”“多数州宪法有自己的言论或辩论条款”：依据是 Tenney v. Brandhove（1951）的统计和通说，没有逐州核对；本章没有加州法内容，加州的规定无法在 LII 核对。",
+   "Stern v. Marshall、Northern Pipeline、United States v. Grimaud、Ex parte Hennen、Sibbach v. Wilson 的判决全文在 LII 上取不到（404 或只有索引页），相关表述靠 CONAN 和其他判决的转述间接核对，包括“破产法院不能对债务人一方依州法提出的合同之诉或侵权反诉作出终局判决”一句。",
+   "弹劾实践：八名联邦法官被定罪免职、三位总统被弹劾（Trump 两次）、参议院审理过已离职官员，以及“取消任职资格只需简单多数”是参议院惯例，这些截至 2026 年年中，LII 上只能部分核对。",
+   "“与中国法的对照”提示框（《宪法》第 75、80 条，《立法法》关于授权决定和不得授权事项的条文，法官的选举和任免）无法在 LII 核对，只凭我的知识校对了措辞，请对照现行文本（2023 年修正的《立法法》）。",
+   "跨文件事项（本次只改了 E-1.md，以下未处理）：D-1.md 仍在被并行修改，at will 的译名曾在两个文件之间交叉，现在两边都是“任意免职”，全书定稿时请再核对一次；content/glossary/conlaw.tsv 缺“品行良好”（good behavior）、“岁入法案提出条款”（Origination Clause）、“司法豁免”（judicial immunity）等词条，并把 Original Jurisdiction 译作“初审管辖”，与 A.2 和本文件的“原审管辖”不一致；D.4 的豁免部分没有指向 E.3 新增的司法豁免段落。",
+   "图表版式：E.3“助理与议员共享立法豁免”和 E.4“免去第三条法官的唯一途径”两张三栏关系图，以及五列的“国会议员与州议员的立法豁免”表，在手机宽度下需要横向滚动约 182 到 216 px。这是原有版式，没有重排，留待看图验收时决定。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "F-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final"
+  ],
+  "open_zh": [
+   "F.2“国会的同意”（/home/user/mbe/bar-study-notes/content/conlaw/F-1.md）：42 U.S.C. § 7418 是否同意州对联邦设施过去的违规处以惩罚性罚款。已在 LII 核对：§ 7418(a) 原文（requirements、administrative authority、process and sanctions；列明实体和程序要求、许可、记录和报告、缴费）；33 U.S.C. § 1323(a) 原文；Department of Energy v. Ohio, 503 U.S. 607 (1992)（《清洁水法》的 process and sanctions 只指强制性措施，不放弃惩罚性罚款的豁免）。未能核对：审稿意见所说的上诉法院分歧，即 United States v. Tennessee Air Pollution Control Board, 185 F.3d 529 (6th Cir. 1999)（认定已放弃）和 City of Jacksonville v. Department of the Navy, 348 F.3d 1307 (11th Cir. 2003)（认定未放弃）。LII 不收 F.3d 判决，只能凭记忆，所以正文写“下级联邦法院意见不一”，没有写案名。请人工核对这两个判决，并确认此后没有最高法院判决或修法解决这个问题。正文的相应改动有四处，其中后三处超出了审稿意见给的写法：（1）清单项改为“包括排放标准、许可、报告和缴纳规费，并受州的行政和司法执行程序约束”；（2）其后一段新增两句，说明“程序和制裁”不当然包括惩罚性罚款，引 Department of Energy v. Ohio；（3）例题“联邦办公楼的锅炉”末尾注明这一同意是否包括对过去违规的罚款并无定论；（4）易错点“用州法的合理性为直接规制辩护”末句加“在国会同意的范围内”。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "G-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify"
+  ],
+  "open_zh": [
+   "第四条特权与豁免条款有没有国会授权例外：正文和对照表写“通说认为没有”，与 M.1 一致。最高法院没有直接判例，在 Cornell LII 上查不到可以引用的出处。",
+   "政府直接雇用的公职是否完全不受第四条特权与豁免条款保护：Camden 只说公职与私人部门的就业“性质不同”，没有正面裁决。正文写“最高法院没有认定它属于该条款保护的特权”。",
+   "州出售州有的自然资源时能否只卖给本州买方：Reeves 对自然资源作了保留，Wunnicke 的相对多数意见把自然资源列为区别因素。正文写明最高法院没有正面裁决，并写“MBE 仍按市场参与者例外处理”；这一答题口径出自刷题笔记和审稿人的判断，没有判例可以核对。",
+   "使用税拒绝抵免他州已缴销售税是否违宪：Williams v. Vermont 明确保留了这个问题。正文写“难以通过内部一致性的检验”，MBE 口径“按无效作答”出自刷题笔记 CL-0017，需要对照题库的标准答案复核。",
+   "直接对进出口运输途中的货物征税：Washington Stevedoring 的脚注和 Itel 都保留了 Michelin 标准是否适用的问题，Richfield Oil 没有被推翻。正文写“MBE 仍按不得征税作答”，这是通行的备考口径，不是最高法院的现行裁决。",
+   "Metropolitan Life v. Ward 的适用范围：正文写该判决“主要用在国会已经授权、休眠商业条款用不上的场合”，这是编辑判断。该案以 5 比 4 作出，并自限于“本案的情形”。",
+   "“与中国法的对照”提示框（《反垄断法》滥用行政权力排除、限制竞争专章，公平竞争审查，法院无权宣告地方性法规或规章无效）：本环境只能访问 Cornell LII，无法核对中国法原文。内容与一般了解相符，没有写条文序号。",
+   "例题“国会授权下的市政条例”的征收分析是概括性表述：没收性费率的标准只用一句带过（Duquesne Light v. Barasch），“利润下降八成也只按 Penn Central 检验判断”出自刷题笔记 CL-0038，例题中的联邦有线电视授权是假设事实。",
+   "“住所地州通常是公司的注册地州”是简化说法：Central Railroad 和 Braniff 两案的住所地都是注册地州，商业住所与注册地不一致时如何处理，正文没有展开。",
+   "非法律事项：全文 33 个 #### 小标题都没有英文名，其中“授权的界限”“歧视规则的例外”是这次新增的。带 --english 的检查会因此报错；这不在本次任务指定的检查命令之内，留给后续补英文的步骤。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "G-2": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final",
+   "fill",
+   "recheck"
+  ],
+  "open_zh": [
+   "Virginia Uranium, Inc. v. Warren（2019 年）没有多数意见。正文按主笔意见（Gorsuch 等三人）与协同意见（Ginsburg 等三人）的共同结论写：州法规制的是联邦法没有管的活动时，不论立法目的如何都不被排除；目的标准以州法规制联邦已经管起来的活动为前提。主笔意见对法院审查州立法目的的质疑范围更宽，目的标准今后还有多大适用余地没有定论，正文没有展开。判决提要和两份意见已在 LII 核对。",
+   "“不需要国会同意、但设定了相互的有拘束力义务的协定，州以立法损害其义务的，可能违反契约条款”一句：最高法院没有就未经国会同意的协定直接这样判过，Green v. Biddle 的协定是经国会同意的（正文已注明），所以只写“可能”。这一表述的把握程度请人工复核。",
+   "“各州保留取舍的自由、可以随时退出的安排没有拘束力，成员州可以单方改变本州的做法”一句，依据是 U.S. Steel Corp. v. Multistate Tax Commission 对多州税务协定的描述和 Northeast Bancorp 列举的协定标志（均已在 LII 核对），以及几个州最高法院关于成员州可以单方取消协定中选择性分摊公式的判决（Gillette Co. v. Franchise Tax Board, 62 Cal.4th 468 (2015)，另有密歇根、明尼苏达、俄勒冈等州的同类判决）。这些州判例在 LII 上查不到原文，只凭记忆，正文没有引用。",
+   "规则框英文的连带改动（/home/user/mbe/bar-study-notes/content/conlaw/G-2.md 第 12 行）：文字意见第 1 条只要求把中文泛指的“冲突”改为“抵触”，英文第一句有同样的一词两义，我同步把 “a state law that conflicts with … is without effect to the extent of the conflict” 改为 “a state law that is contrary to … is without effect to the extent of the inconsistency”，第二句专指冲突优先适用的 conflicts 未动。法律内容没有变，措辞请在英文核对时复核。"
+  ],
+  "fill_open": [
+   "content/outline/conlaw.txt 第6行和 content/skeleton.json 里的 A.2 标题仍是“原审与上诉管辖”。这两个文件不属于任何一章，逐文件修改的流程不会改到，需要在主流程里连同 A-1 的节标题一起改；改完之前，G-2 中 [[A.2]] 的链接文字仍显示“原审”。"
+  ],
+  "fill_rejected": [],
+  "other_files": [
+   {
+    "file": "A-1",
+    "change": "全文的“原审管辖/原审管辖权/原审诉讼/原审起诉/原审与上诉”统一改为“初审……”（检索“原审”共26行，现约在第19、50、71、195、428–535、612、628、629行）。其中与 G-2 直接相关的三处：（1）第428行节标题“## A.2 最高法院的原审与上诉管辖及国会的控制”改为“## A.2 最高法院的初审与上诉管辖及国会的控制”；G-2 里 [[A.2]] 的链接文字由这个标题生成，不改的话 G.4 会显示成“由最高法院行使初审管辖（见 A.2 最高法院的原审与上诉管辖……）”。（2）第448行术语定义“**原审管辖**（original jurisdiction）”改为“**初审管辖**（original jurisdiction）”。（3）第195行“州与州之间的诉讼由最高法院行使专属的原审管辖（见 [[A.2]]）”改为“专属的初审管辖”；第477行“原审管辖由宪法直接授予……州际协定引起的州际争议也在其中（见 [[G.4]]）”改为“初审管辖由宪法直接授予”。"
+   },
+   {
+    "file": "B-1",
+    "change": "B.3 例题“两个自称合法的政府”的分析（现第1202行）：“最高法院对涉及大使的案件确有原审管辖权……即使案件属于最高法院的原审管辖，法院仍然不能审理政治问题”改为“确有初审管辖权……即使案件属于最高法院的初审管辖”。"
+   },
+   {
+    "file": "E-1",
+    "change": "E.2 例题（参议院委员会裁决州界）的分析（现第604行）：“州与州之间的争议可以由最高法院行使原审管辖审理（见 [[A.2]]），也可以由两州订立协定并经国会同意解决（见 [[G.4]]）”中的“原审管辖”改为“初审管辖”。"
+   },
+   {
+    "file": "C-1",
+    "change": "C.1 两处《受控物质法》改为《管制物质法》：现第176行“联邦《受控物质法》（Controlled Substances Act）则一律禁止”改为“联邦《管制物质法》（Controlled Substances Act）则一律禁止”；现第246行例题分析“禁令又是《受控物质法》这一综合规制方案的必要部分”改为“禁令又是《管制物质法》这一综合规制方案的必要部分”。G.3 已改为《管制物质法》并引用 [[C.1]]，C-1 不改则同一部法在相互引用的两节里有两个译名。"
+   },
+   {
+    "file": "outline/conlaw.txt、skeleton.json",
+    "change": "content/outline/conlaw.txt 第6行和 content/skeleton.json 约第1036行的 A.2 标题“最高法院的原审与上诉管辖及国会的控制”改为“最高法院的初审与上诉管辖及国会的控制”，与 A-1 的节标题同步。"
+   }
+  ],
+  "recheck_open": [
+   "G.4 三处“初审管辖”核对无误（28 U.S.C. § 1251(a)；宪法注释 Compact Clause 各篇），未再改动。但本科其他地方还是“原审管辖”：conlaw/A-1.md 有 23 处（含 A.2 的节标题），B-1.md 第 1202 行、E-1.md 第 604 行各 1 处，outline/conlaw.txt 第 6 行的 A.2 标题也是“原审”。这些改完之前，G.4“初审管辖”后面的 [[A.2]] 链接文字仍会显示“最高法院的原审与上诉管辖……”。",
+   "conlaw/C-1.md 第 176、246 行仍写《受控物质法》，而 G.3 现在写《管制物质法》并引到 C.1；C-1.md 在工作区里还没有改动，需要同步。",
+   "C-1.md 第 176 行“联邦《受控物质法》……则一律禁止”和 criminal/F-1.md 第 428 行“国会……已经判定大麻没有可接受的医疗用途”，都是 Raich、Oakland Cannabis 判决当时的状态。2026 年的规章之后是否在这两处加一句说明，由这两个文件的统稿决定，本次没有动。",
+   "大麻的分级还可能再变：把全部大麻改列附表三的程序（2026 年 6 月底开始听证）在能查到的最新资料（2026 年 9 月）里尚无最终决定，Cornell 的现行 § 1308.11(d)(23) 仍把其余大麻列在附表一；2026 年规章有没有被诉、被中止，没有查到资料。统稿时建议重新核对 G.3 新增的这一段。该规章的签发和生效日期各来源有 4 月 22 日和 23 日两种说法，Federal Register 的起始页码有 22714 和 22721 两种说法；正文只写“2026 年”和 C.F.R. 条文号，不受影响。"
+  ],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "H-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final"
+  ],
+  "open_zh": [
+   "加州部分未能对照原文：`Cal. Const. art. I, §§ 14, 16, 24, 28(f)(2)`、*In re Lance W.*、*Price v. Superior Court* (2001)。本轮只是按意见把加州框拆成两个并移动位置，内容没有改；LII 上没有加州宪法和加州判例的原文，按通说保留，需要人工对照原文复核，尤其是证据求真条款现行的款项编号。",
+   "表 H-1“代表判例”一栏新标的对应关系已对照 LII 的 incorporation doctrine 词条。其中新闻自由，该词条列的是 *Near v. Minnesota* (1931)；本表沿用原稿和文字意见，把言论、新闻都标在 *Gitlow v. New York* (1925) 之下（*Gitlow* 的判词同时提到言论和新闻，与本章时间轴一致）。是否改标 *Near*，请人工决定。",
+   "（非法律问题）图 H-1（章首的 relation 图，本轮没有意见，未改）在手机宽度下仍要横向滚动约 182px。",
+   "（非法律问题，供知悉）核对 *Heller*、*Bruen* 原文时，我的第一次下载把共享缓存目录 /tmp/claude-0/s/947319725202/scratchpad/lii/ 里的 heller.html 和 bruen.html 误覆盖成了 404 页面，随后从 LII 重新下载恢复（现为 11,936 和 375,844 字节，内容正常）。恢复前读过这两个文件的其他步骤可能读到了错误页面；恢复后的文件与原来是否逐字节相同无法确认。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "I-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "加州购物中心规则无法联网核对原文：*Robins v. Pruneyard Shopping Center*、*Fashion Valley Mall v. NLRB*（不能按内容取舍）、*Ralphs Grocery v. UFCW Local 8* 及 *Trader Joe's*、*Costco* 等上诉法院判决（单体商店和店门口不在保护之内），以及 Cal. Const. art. I, § 2、§ 3 的现行文字。正文与 O.4(b) 一致，按通说保留。",
+   "新增的 *Golden Gateway Center v. Golden Gateway Tenants Assn.* (2001) 26 Cal.4th 1013 凭记忆引用，标为“相对多数意见”，未能核对原文。O.4(b) 目前没有提到该案，复核后可考虑同步。",
+   "新增的加州宪法隐私权可直接对私人主张（*Hill v. National Collegiate Athletic Assn.* (1994) 7 Cal.4th 1，Cal. Const. art. I, § 1）：写法与 J.1 的加州框一致，未能核对原文。",
+   "安鲁民权法 Cal. Civ. Code § 51 的受保护特征列举和“各类营业机构”的表述未能对照现行条文。",
+   "“与中国法的对照”中的齐玉苓批复（法释〔2001〕25号）及其 2008 年废止、法院一般不直接引用宪法裁判，按通说保留，未能核对。",
+   "新增的“州制造危险”例外是下级法院规则：正文写“多数联邦上诉法院（包括第九巡回法院）承认，最高法院没有采纳”。各巡回法院要件不一（第五巡回法院未采纳），未逐案核对。",
+   "新增的“私人只是报警、由警察自行决定是否逮捕的，不是州行为人”标为下级法院通说，未逐案核对；最高法院层面只有 Lugar 脚注 21 和 Dennis v. Sparks 关于援用法律程序、诉诸法院的表述。",
+   "按同等条件使用公共设施：Gilmore 对非独占使用没有终局认定，正文和表格已说明。“私人社团租用市政礼堂”例题、对照图和易错点仍按考试通行答案写“没有州行为”，没有直接的最高法院判例，请确认是否保留这一肯定结论。",
+   "征收权列入传统公共职能只有 Jackson 案的附带意见（原文已核对）。正文保留了“最高法院没有直接判决”的提示，是否保留由复核人决定。",
+   "第十三修正案第 1 款本身能否及于奴隶制和强迫劳役以外的私人歧视，Jones v. Alfred H. Mayer Co. 明确没有回答（已核对），正文按通说写“靠国会立法”。",
+   "Lindke v. Freed 只解决州行为问题，正文已加一句说明。删评、拉黑构成州行为之后适用哪一种论坛规则和审查标准，最高法院没有回答，本章没有展开。",
+   "若干例题的结论按一般规则推出，没有直接对应的判例：男性社团租用市政礼堂、银行拒绝录用、私立宗教大学解雇教授、私立高中的“最强论点”、市长致函书店、防汛通告账号。最后一例为使“构成州行为”的结论站得住，补了“市条例授权市长决定并公告封路”的事实。",
+   "Norwood 例题的起诉资格：按 Allen v. Wright 对 Norwood 的解释（已核对），在事实中写明原告是取消种族隔离命令的当事人。如果题库原题没有这一事实，请复核例题与题库答案是否一致。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "J-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "加州部分全部无法核对原文（本环境只能访问 LII，Wex 也没有相应条目）：Cal. Const. art. I, § 1 隐私权系 1972 年经选民投票加入、可对私人主张；Hill v. National Collegiate Athletic Assn. 三项要件和抗辩的措辞；art. I, § 1.1（2022 年修宪）的条文表述；art. I, § 7 与 People v. Ramirez 的“尊严利益”因素，以及其后判例要求主张者仍须有法律赋予的利益；Skelly v. State Personnel Board 的解雇前程序。按通说保留原文，需对照加州判决和法条复核。",
+   "中国法对照一段：《行政处罚法》关于告知、陈述申辩和听证范围的表述，以及《行政诉讼法》以违反法定程序为由撤销行政行为，未能对照现行条文逐字核对。",
+   "出自联邦上诉法院而非最高法院的三条规则，LII 上无法核对各巡回法院的判例：过重的学校惩戒按震惊良知认定违反实质正当程序；DeShaney 之外“政府造成或加重危险”的例外；机关未遵守州法规定的程序不当然违反正当程序条款。成稿保留了“联邦上诉法院多数认为”“不少联邦上诉法院”“一般认为”的限定语。",
+   "申请人（尚未取得利益的人）能否主张财产利益：最高法院没有直接裁判，宪法注释（CONAN）的财产利益一节也没有相应内容。“MBE 按上述区分作答”依据旧笔记和练习题，需对照题库确认。",
+   "Moore v. City of East Cleveland 的审查标准：相对多数意见只要求“仔细审查”政府利益及其促进程度（已核对）。成稿把“MBE 把这种审查归入严格审查”改为“应试时按严格审查作答”，这是备考惯例，不是判例原话，需对照题库确认。",
+   "“污名加其他损害”的四项条件是对 Paul v. Davis、Bishop v. Wood、Codd v. Velger 的归纳（三案原文和宪法注释已核对）。其中“与解雇同时发生”的表述参照下级法院的通行说法；宪法注释在这一处引用了 Siegert v. Gilley，判决原文未调取。",
+   "只能间接核对的判例：Ex parte Milligan（LII 上该卷页是另一案件，只通过 Hamdi 判决中的描述核对）；Landon v. Plasencia（LII 页面打不开，通过 Thuraissigiam 的引述核对）；Starns v. Malkerson 是不附意见的维持判决，通过 Vlandis、Maricopa 和宪法注释核对。",
+   "2025 至 2026 年的几项裁定都是紧急程序或临时救济阶段的判断，实体结论可能变化，需要跟进：Trump v. J.G.G. 和 A.A.R.P. v. Trump（《敌侨法》遣送的通知要求）；Mirabelli v. Bonta（父母权利，裁定没有指明审查标准）；Trump v. Cook（只依成文法裁判，只能因正当理由免职的官员对职位有无财产利益未决）。",
+   "驱逐出境的证明标准：Woodby v. INS 是在国会未作规定时由法院确定的标准，不是明确的正当程序判决，Santosky 的多数意见把它与民事收治并列为同类例子。成稿正文已改写并补上现行 8 U.S.C. § 1229a(c)(3)（已核对），但“正当程序要求的证明标准”一图仍把驱逐出境列在中间一档，是否保留请复核。",
+   "Sosna v. Iowa 的审查标准：成稿按法律审稿人的意见写“最高法院没有适用严格审查而予以维持”（依据是多数意见的理由和 Marshall 反对意见）；宪法注释的说法是法院没有说明使用哪一档审查。两种说法不矛盾，但题目问审查标准时需留意。",
+   "Gilbert v. Homar：成稿写“须告知停职的理由，并及时举行事后听证”。判决明确的是及时的事后听证；“告知理由”来自旧稿和一般的通知要求，不是该案的明确判示。",
+   "沿用旧笔记和练习题的假设案例结论，没有直接对应的最高法院判例，需对照题库答案：定罪后自动吊销行医执照合宪；仅凭匿名宣誓书吊销药剂师执照违宪；针对流动餐车的敌意立法违宪；美甲店通风条例、房东合规成本条例合宪；学校禁闭处分以实质正当程序为最有力的依据；服刑父母一律终止亲权的州法“很可能违宪”；海外被俘美国公民案适用违宪。结论与 Dixon v. Love、Loudermill、Moreno、Williamson、Santosky、Hamdi 的推理一致。",
+   "例题中为教学而简化的事实不是判例的原始事实：Troxel 例题的探视安排，Moore 例题的“家庭”定义和 500 美元罚款，Ward 例题“近一半”的收入比例。成稿以“事实模型”标明，是否改回判例的原始事实请定夺。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "K-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "加州法部分无法在 LII 核对原文：Sail'er Inn, Inc. v. Kirby（性别为可疑分类）、In re Marriage Cases（性取向为可疑分类）、Serrano v. Priest（教育为基本利益）、Cal. Const. art. I, § 7。内容与通说一致，未改动，建议对照加州一手来源复核。art. XIII A（第 13 号提案）的 1% 和 2% 与 Nordlinger v. Hahn 判决书的描述一致。",
+   "Cal. Const. art. I, § 31（第 209 号提案）的条文措辞和三项例外，以及第九巡回法院 Coalition for Economic Equity v. Wilson 的结论，在 LII 上查不到原文，未改动。",
+   "章首“与中国法的对照”中的《宪法》条文序号（第 4、32、33、34、48 条）、《就业促进法》《妇女权益保障法》和平等就业权纠纷案由，无法在允许访问的网站核对，未改动。",
+   "“第四条特权与豁免条款的限制通常也认为不能由国会的授权免除”：没有最高法院的直接判例，正文保留了“通常认为”的限定。",
+   "“州只是执行国会制定的全国统一规则时是否仍受严格审查，最高法院没有裁决”：Graham v. Richardson 关于国会无权授权各州违反平等保护条款的原话已核对；下级法院的分歧情况无法核对。",
+   "第十五修正案是否及于投票稀释仍未决。刷题要点 CL-0159 把“种族 + 投票稀释”直接归第十五修正案，与判例不符，正文没有照搬。遇到同类练习题时，标准答案可能与正文的分法不一致，需要人工确认以哪一种为准。",
+   "Callais 没有明文废弃“有力的证据基础”标准，只说此前的判例是“假定”它足够，并以第 2 条并不要求增设选区为由认定没有迫切利益。州对第 2 条善意而合理的误判今后能否构成迫切利益，判决没有正面回答，正文按判决的实际处理写。",
+   "例题“仲裁员名单上的无因回避”：最高法院没有关于仲裁员遴选的判例，结论是依 J.E.B. 和州行为的一般原理推出的。“以种族为由的回避适用严格审查”沿用练习题的归类，Batson 本身没有使用审查档次的措辞。",
+   "Abbott v. LULAC（2025 年 12 月）是紧急程序中的中止裁定，正文已注明；它对 Alexander 规则的重申有多大的先例效力存疑。",
+   "教育三判例图中 Pierce 一栏写“基本权利，严格审查”，是为了与 J.1 和练习题的归类一致。Pierce（1925 年）本身用的是“不合理地干涉”“无合理联系”的措辞，早于三档审查标准。Moore v. City of East Cleveland 同理，表中已注明最高法院未使用严格审查的措辞。",
+   "Starns v. Malkerson 是不附意见的维持（summary affirmance）。州内学费 1 年居住期限的规则以它和 Vlandis v. Kline 对它的认可为依据，先例分量有限。",
+   "性别一节把 Kahn v. Shevin、Schlesinger v. Ballard 列为补偿性优待获维持的例子。这两个判决早于 Craig v. Boren，当时还没有中度审查的提法，是 Califano v. Webster 事后把它们归入同一理由；图中只列了 Craig 之后的判决。",
+   "2025 至 2026 年的新判例（Skrmetti、West Virginia v. B.P.J.、Louisiana v. Callais、Abbott v. LULAC）已对照 LII 上的判决全文或判决书 PDF 核对，日期和要旨与正文一致。这些判决很新，下级法院如何适用尚不清楚。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "L-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix"
+  ],
+  "open_zh": [
+   "加州宪法 Cal. Const. art. I, § 19：LII 上没有加州宪法原文，以下内容全凭记忆，需要对照原文：“征收或损害”的条文；补偿数额由陪审团认定、当事人可以放弃；§ 19(b) 原则上禁止征收业主自住住宅后转让给私人及其例外；以及本次新增的“支付时间”一行（§ 19(a) 要求先付给所有人或提存法院，立法机关可以允许在提起征收程序之后、提存经法院认定的大致补偿额并及时发放的条件下先行占有）。",
+   "Cal. Code Civ. Proc. § 1263.510 商誉补偿的法定条件：未能核对条文，正文只写“符合法定条件的”。",
+   "加州公共工程的反向征收责任：正文表述（公共工程按其设计建造和运行直接损坏私人财产的，未达到联邦法上征收的程度也可以起诉）未引判例，需要对照 Albers v. County of Los Angeles (1965) 和 City of Oroville v. Superior Court (2019) 复核。公共工程只妨碍临街房屋的进出、采光而没有实际损坏财产的，在加州能否依“损害”获赔，正文没有下结论，新增的「间接损害」一节只指向加州框。",
+   "加州 Mitigation Fee Act（Cal. Gov. Code § 66000 起）的“合理关系”标准、San Remo Hotel (2002) 在加州法上的地位，以及 Sheetz 发回之后加州法院的处理结果：都未能核实。我记得加州上诉法院在发回重审中再次维持了该项收费，但无法查证，正文没有写，只写“留给加州法院决定”。",
+   "中国法条文凭记忆核对，内容与记忆一致，但未能对照原文：《宪法》第十条第三款、第十三条第三款，《民法典》第二百四十三条、第二百四十五条，《行政许可法》第八条，本次新增引用的《城乡规划法》第五十条，《国有土地上房屋征收与补偿条例》第十七条。",
+   "Horne v. Department of Agriculture (2015) 的全文在 LII 上打不开。事实、结论和新增的“种植者可以改种别的作物或把葡萄改作他用不是抗辩”一条，依据 Constitution Annotated 以及 Cedar Point、Sheetz 判决对该案的引述。",
+   "州在联邦法院能否以主权豁免对抗征收补偿请求：最高法院没有判决。正文已改成“下级法院一般认为……最高法院没有就此作出判决”，仍建议复核这一概括是否准确。",
+   "执法过程中毁损无辜第三人的财产是否须补偿：依据只有 Baker v. City of McKinney (2024) 和 O'Donnell v. City of Chicago (2026) 不予受理决定所附的个人陈述，不是判决。正文写“下级法院意见不一，最高法院尚未决定”。",
+   "Pung v. Isabella County (2026)：正文内容与 LII 上的判决一致，正式引注和后续发展待复核。2026 年 6 月之后是否还有新的征收判决，在只能访问 LII 的条件下无法穷尽检索。",
+   "“Kelo 之后多数州通过立法或者修宪限制为经济开发而征收”：没有查到可以引用的统计。",
+   "新增的「间接损害」一节依据 Transportation Co. v. Chicago（99 U.S. 635，属 1878 年开庭期，正文按最高法院后来的引法写 1879）和 Sauer v. City of New York (1907)，两案原文已在 LII 核对。Sauer 的结论以纽约州法不承认临街所有人对公共街道改良享有采光、通风和进出的地役权为前提。州法承认这类地役权而进出被实质阻断的情形，以及 Richards v. Washington Terminal Co. (1914) 一类特别损害的判例，正文没有展开；新例题的事实已避开完全阻断进出的情形。",
+   "加油站例题中的剩余地损害：进出通道受损能否计入，各法域规则不一，正文只写“征收如果使剩余土地的市价下降，可以另行请求”。",
+   "Tucker Act 一栏已加“一般”二字。成文法排除联邦索赔法院管辖的情形（如 Horne v. Department of Agriculture, 2013）没有展开。",
+   "Del Monte Dunes 的陪审团规则限于依 § 1983 提起的诉讼，判决明确不涉及普通反向征收之诉（州法诉因）中陪审团的作用，正文也只就 § 1983 之诉作了表述。该案当时以 Williamson County 的州法院先行要求为背景，Knick 之后这一规则的适用范围有无变化，建议复核。",
+   "判例年份：Kohl v. United States 写 1876，Bowditch v. Boston 写 1880，沿用最高法院近年判决的写法（两案分属 1875、1879 年开庭期）。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "M-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "国会能否授权州违反第四条特权与豁免条款：正文（M.1 比较表及其后一段、M.2 比较表）写的是“通说认为不能，最高法院对此没有直接的判例”。LII 上没有找到直接论述，学界也有相反观点，这一表述建议人工复核。",
+   "在州或市政府任职是否属于第四条的基本特权：Camden 只说公职“性质不同”而未作认定，正文照此写；下级法院的做法没有核对。",
+   "州立大学对外州学生收取较高学费在第四条之下的效力：最高法院没有直接判决，正文写“一般认为不违反本条款”，依据是 Vlandis v. Kline（正当程序案件）中的论述。",
+   "私人合同审查标准的备考表述“reasonably and narrowly tailored”：无法核对 NCBE 或备考资料的原文，正文只在 M.4(a) 的易错点里说明这不是最高法院的用语。",
+   "他州金钱判决的执行方式（起诉或登记）：正文只作一般表述；《统一外州判决执行法》和加州 Code Civ. Proc. § 1710.10 以下在本环境无法核对，没有写入具体条文。",
+   "当事人出过庭但没有提出事物管辖问题时，附带攻击的限制存在例外（Restatement (Second) of Judgments § 12）：正文依 Chicot County 写“一般也不得”再争，例外情形没有核对，也没有展开。",
+   "M.3 和 M.5 两个“与中国法的对照”提示框（《民事诉讼法》的委托执行和承认外国法院判决、内地与香港和澳门的判决认可安排、《刑法》第三条和第十二条、《立法法》的不溯及既往原则）按通常理解写成，本环境无法核对，需要人工复核。",
+   "2026 年的两个新判例按 LII 上的判决提要写入：Trump v. Barbara（No. 25-365，2026 年 6 月 30 日）和 Ellingburg v. United States（No. 24-482，2026 年 1 月 20 日）。Ellingburg 只决定赔偿令属于刑罚，发回后的处理以及两案的后续发展需要留意。",
+   "只通过 LII 宪法注释或其他判决的引述核对、没有读判决全文的判例：Paul v. Virginia、Slaughter-House Cases、Austin v. New Hampshire、Hicklin v. Orbeck、Cummings v. Missouri、Ex parte Garland、Fletcher v. Peck、Dartmouth College v. Woodward、Stone v. Mississippi、Flemming v. Nestor 等。写法与通行教科书一致，但具体事实和数字（如 Baldwin 的 7.5 倍和 25 倍、Allied Structural Steel 的约 18.5 万美元）建议抽查。",
+   "本章没有 :::ca 框。加州宪法第一条第 9 款有平行的契约条款、溯及既往和褫夺公权法案禁令，本环境打不开加州的法规网站，没有写入；是否需要补一处加州对照，请人工决定。",
+   "跨章一致性（其他文件本次不能改）：C-1.md 的 C.5 用“国籍”，本章新增的公民身份条款小节用“公民身份”；F-1.md 的 F.2 与本章 M.5 的提示框内容有重叠；O-1.md 对 Rust、Velazquez、Rosenberger、Finley 的写法应与本章 M.6 保持一致。另外，新增的 #### 小标题（如“公民身份条款”）还没有英文名，--english 严格检查没有运行，留给后面的英文环节。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "N-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "polish"
+  ],
+  "open_zh": [
+   "教室张贴十诫：Stone v. Graham 在 Kennedy 之后是否仍有拘束力。路易斯安那、得克萨斯、阿肯色的新法在下级法院的最新结果（第五巡回法院全院庭的 Roake v. Brumley 等）以及最高法院是否受理，本环境无法核实；LII 上没有看到最高法院就此作出的判决。正文只写“下级法院有争议……截至 2026 年底最高法院尚未就此作出判决”，需人工核对后更新。",
+   "St. Mary Catholic Parish v. Roy（No. 25-581）：LII 显示 2026 年 11 月 3 日开庭，2027 年 1 月 2 日查不到判决。判决后需更新三处：类别化的世俗例外到什么程度使法律不普遍适用；Carson 一类判例是否只适用于明文排除宗教的项目；“父母对子女的宗教教养”末尾的收束段。",
+   "Mirabelli v. Bonta（2026 年 3 月紧急程序中的裁定，已在 LII 核对原文）只是临时救济阶段的判断。有实体判决后，N.2 和 J.1 两处都要更新。",
+   "疫苗：州保留医疗豁免而取消宗教豁免是否合宪，正文写“在 Tandon 和 Mahmoud 之后有争议，最高法院没有决定”。这是凭记忆写的，LII 上无法核实下级法院的判决和最高法院的处理。",
+   "加州内容全部无法联网核对：Cal. Const. art. I § 4、art. XVI § 5、art. IX § 8 的措辞；Fox v. City of Los Angeles (1978) 的结论和依据；Catholic Charities of Sacramento (2004) 和 North Coast Women's Care (2008) 没有就州宪法的审查标准下结论；“加州没有制定本州的宗教自由恢复法”。内容与我的记忆一致，只按结构意见拆成两个加州框，文字未改。",
+   "中国法对照（《宪法》第三十六条、《教育法》第八条的文字，《宗教事务条例》的场所登记要求）与我的记忆一致，但没有条件查法条原文。",
+   "Tandon v. Newsom：LII 没有该案全文，只用 LII 的宪法注释里的引文核对过（any comparable secular activity；可比性按政府主张的利益和活动的风险判断；“三户”），与正文一致。没有对照判决原文。",
+   "Kennedy 之后的几处属于判断，没有最高法院的新判例：Lemon 时期看立法目的的判例（Wallace、Epperson、Edwards、McCreary）和直接资助的判例（Lemon、Nyquist、Tilton、Bowen v. Kendrick、Mitchell）没有被明确推翻，正文写“题目仍按这些结论作答”“直接资助的界线并不确定”；新设的节日展示写“目前没有确定的答案”；“不得专门优待宗教而薄待非宗教”这一原则部分大法官有保留，正文加了“一般”。",
+   "三处是依通说或推断写成的，没有最高法院判例直接支持：法院可以不顾父母的宗教反对，命令对未成年子女施行必要的治疗，有行为能力的成年人可以因信仰拒绝治疗（只核对了 Prince 的附带意见）；Holt v. Hobbs 中的胡须规定“依宪法很可能有效”（按 Turner 和 O'Lone 的标准推断）；第六条宗教测验条款是否及于州的公职（Torcaso 的脚注明确未决，正文已照此改写）。",
+   "（非法律问题，供决定）篇幅：/home/user/mbe/bar-study-notes/content/conlaw/N-1.md 现为 26,079 字，约为旧笔记加练习题（12,304 字）的 2.1 倍，高于规范 1.2 至 1.8 倍的参考范围；作者交稿时是 23,177 字。增加的都是两位审稿人要求补入的内容，按“不删减已有的正确内容”没有压缩，是否精简请人工决定。过程说明：项目内只改了这一个文件，没有提交；仓库内没有运行 tools/build.mjs。为核对图表，我把 TMPDIR 指到自己的临时目录后运行了 tools/figshots.mjs，它在临时副本里构建并渲染本章的图，结果是 21 张图表量得的问题为 0。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "O-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix"
+  ],
+  "open_zh": [
+   "加州判例和法条在 LII 上无法核对，均按通说保留：Cal. Const. art. I §§ 2、3 的措辞；Robins v. Pruneyard Shopping Center (1979) 的适用范围；Fashion Valley Mall v. NLRB (2007)；Trader Joe's v. Progressive Campaigns (1999)；Ralphs Grocery v. UFCW Local 8 (2012) 以及 Moscone Act、Lab. Code § 1138.1。新补入的 Golden Gateway Center v. Golden Gateway Tenants Assn. (2001) 同样凭记忆：结论是租户协会无权在不对公众开放的公寓楼内散发通讯，“加州言论条款以州行为为前提”只是相对多数意见。",
+   "Keller 加州框新增的出处“2017 年的立法（SB 36，Cal. Bus. & Prof. Code § 6056）”和 2018 年专业分会改组为 California Lawyers Association，是按审稿人的提示和记忆写入的，审稿人自己也没有核对，请对照法条原文。",
+   "Hill v. Colorado 和 Keller v. State Bar of California 至今没有被推翻：只能确认 Dobbs 对 Hill 的批评和 Janus 没有触及 Keller，无法在 LII 上排除 2025 至 2026 年有新判决。",
+   "两个 2026 年判决（Chiles v. Salazar，3 月 31 日；NRSC v. FEC，6 月 30 日）依据 LII 上的 slip opinion。NRSC 的几处已逐项核对原文：联邦政府不为上限辩护，由法院指定的法庭之友和民主党各委员会辩护；“连紧密剪裁标准也通不过”；推翻 Colorado II；脚注 7 说明判决不处理外部团体的协调支出；多数意见引述 SpeechNow。正式版本可能有文字修订。“政党以外的团体与候选人协调的支出仍按捐款对待”是从脚注 7 和现行法推出的说法。",
+   "Bluman v. FEC：LII 上没有判决全文。只在 LII 的宪法注释（CONAN，campaign finance contribution limits and source restrictions）里核对到 800 F. Supp. 2d 281 (D.D.C. 2011), summ. aff'd, 565 U.S. 1104 (2012) 及其“防止外国影响属于迫切利益”的理由。“由三名法官组成的地区法院”凭记忆；禁令及于独立支出一点依据的是 52 U.S.C. § 30121(a)(1)(C) 的条文。",
+   "Watchtower 之后，只适用于商业推销和募款的挨户登记要求是否合宪，没有最高法院的直接判决，判决里只有一句“arguably”的附带意见。正文写作“或可认为……相称”，是否需要更保守请复核。",
+   "新增内容中属于概括的几处：把 Schaumburg、Munson、Riley 概括为“直接限制募捐的规定必须为防止欺诈等利益精确剪裁”（前两案以过宽为由宣告无效，Riley 用的是 exacting scrutiny）；“要求筹款人登记并向州提交财务报告，由州向公众公布”出自 Riley 的附带说明；请愿权“受到的保护一般不高于言论自由”依据 McDonald v. Smith，而 Guarnieri 提醒两个条款并不总是等同；“公投议案主要有创制和复决两种，都要先征集联署”是常识性概括。",
+   "有限论坛的例子“只供讨论市政事务的市议会公众发言环节”没有最高法院的直接判例。已补上 Perry 脚注 7 所举的学区委员会会议（City of Madison，已核对原文）作为依据；该脚注把它归在“为有限目的设立的公共论坛”之下，与本书采用的“有限论坛适用合理且观点中立标准”的用法如何对应，见“术语的用法”提示框，请复核是否需要再说明。",
+   "作者凭通说写、这次也没有重读原文的几处：Fraser、Hazelwood、Morse 的一句话概括（属 O.11），Abood 的内容，Bantam Books 的事实，Holder v. Humanitarian Law Project 归入“通过严格审查”的通行说法，Ladue 和 Packingham 归入“被法院假定为内容中立”的分类。",
+   "概括性的说法没有逐州或逐条核对：“采取加州做法的州是少数，多数州的法院把本州宪法的言论条款解释为只约束政府”；“私营企业与工会之间的会费安排主要由联邦劳动法调整”。",
+   "中国法的表述（《宪法》第三十五条、第五十一条，《刑法》第二百九十九条，《集会游行示威法》的许可制）与我的记忆一致，但没有对照现行条文。",
+   "非法律事项，供人工查看：（1）没有运行 tools/build.mjs，交叉引用展开后的成品效果未实际查看；（2）强制言论和匿名言论移入 O.1 后，O.1 的标题仍是“政府言论与强制资助”；（3）Q-1.md 的 Q.2 已有 Meyer、ACLF 的详细论述，O.3 新增的“公投议案的联署”只写要点并指向 Q.2，两处结论一致；（4）本任务的临时文件原在 scratchpad 的 o1final/ 目录，发现另一个任务（刑事程序 O-1）也在用同名目录，已把本任务的文件移到 /tmp/claude-0/s/947319725202/scratchpad/conlaw_O1_final_ac30d/，仓库文件未受影响。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "O-2": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify"
+  ],
+  "open_zh": [
+   "加州法条在 Cornell LII 上查不到原文，无法联网核对：Cal. Penal Code § 415(3)、§ 422；Cal. Educ. Code §§ 48907、48950（含宗教学校例外）、94367；Cal. Lab. Code § 1102.5（“披露是否属于雇员职责在所不问”）和 §§ 1101–1102。现有表述与通行理解一致，未作改动，需对照条文原文人工复核。",
+   "“虚假商业广告不要求过错、州可以适用严格责任”：最高法院只说虚假或误导的商业言论不受保护（Virginia Pharmacy 脚注 24、Central Hudson、Bates、In re R.M.J.），没有直接以严格责任为判决理由的判例。表述保留，属于由“不受保护”推出的通说。",
+   "Paxton 的适用范围：正文和易错点写明中度审查以“内容对未成年人淫秽”为前提，对未成年人也受保护的内容（不雅、暴力等）即使只要求核验年龄，仍适用严格审查。这是对 Paxton 判决理由（含脚注 11）和 Reno、Brown 的解读，最高法院尚无直接判例。NetChoice v. Fitch（No. 25A97，2025 年 8 月 14 日）只是驳回紧急申请，Kavanaugh 大法官的协同意见认为密西西比州的社交媒体年龄核验法很可能违宪，可作旁证，未写入正文。",
+   "Hazelwood 的宽松标准是否适用于公立大学，最高法院没有决定（脚注 7 已核对），下级法院的分歧未能在 LII 核实。“Fraser 的规则不适用于大学”是由 Papish（1973 年，早于 Fraser）推出的通说，没有直接判例。",
+   "Pico（学校图书馆下架图书）只有相对多数意见，正文已注明；下级法院对下架的审查标准仍有分歧。",
+   "Sorrell v. IMS Health 提到的“加强审查”与Central Hudson检验的关系仍有争议。正文按“仍适用Central Hudson检验”处理（依据 Constitution Annotated 的综述和 City of Austin 的脚注）。",
+   "“各州的执业规则通常把实时电话招揽与当面招揽同样处理”出自 ABA 示范规则 7.3 和加州规则 7.3，不是最高法院判例（Ohralik 只涉及当面招揽）；LII 已不提供规则原文，未能联网核对。",
+   "政府雇员在工作之外、就与工作无关的话题所作的表达“即使不涉及公共关切事项也可能受保护”，是 City of San Diego v. Roe 对 NTEU 的概括（原文已核对），这条线的具体范围没有定论。",
+   "2025 年 7 月以后的判决：已用 LII 的 Bulletin 预览索引（案号 24-、25-、26- 开头的全部已辩论案件）和“2025 年 10 月 1 日以后的判决”列表排查到 2027 年 1 月 2 日，没有发现改变 O.5 至 O.12 实体规则的新判决（Chiles v. Salazar 已由 O-1、O-3 写入；First Choice、Olivier、NRSC v. FEC、Mirabelli v. Bonta、FCC v. Brown 等与本部分无关）。LII 的列表可能不全，未经辩论的简易处分可能遗漏。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "O-3": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish"
+  ],
+  "open_zh": [
+   "对当事人、证人发布禁言令的下级法院标准（O.14“对诉讼参与人的限制”）：正文按法律意见 8 改为“有的采用实质可能或者合理可能的标准，有的对被告本人的禁言令仍然要求明显而现实的危险或者严重而迫近的威胁”。依据是巡回法院判例（United States v. Ford, 6th Cir. 1987；United States v. Brown, 5th Cir. 2000；United States v. Trump, D.C. Cir. 2023），LII 不收录，只凭记忆；正文没有引这些判例。",
+   "新增的 :::ca“藐视法庭程序中可以主张禁令违宪”（O.14(a)）：In re Berry (1968) 68 Cal.2d 137 和 People v. Gonzalez (1996) 12 Cal.4th 804 的判旨（违宪的禁令属于超越管辖权，可以不遵守并在藐视法庭程序中主张无效）和引注凭记忆写成，本环境打不开加州判例，需要复核。",
+   "三个“与中国法的对照”框里的中国法内容无法联网核对：《民法典》第 997 条（人格权侵害禁令）；《集会游行示威法》关于申请许可、逾期不通知视为许可、申请复议的规定；《刑法》第 3 条与明确性要求；出版物、电影实行事前许可和内容审查的概括。与我的了解一致，未改动内容，只按结构意见拆到三节。",
+   "2025 年以后的新判决没有系统检索，只能在 LII 上逐案查证。Chiles v. Salazar（No. 24-539，2026 年 3 月 31 日）已对照 LII 上的判决原文核对；是否另有涉及事前限制、过宽或表达性行为的新判决，需要人工确认。",
+   "两处对考试出题习惯的判断没有可核对的一手出处：新增的“MBE 按 O'Brien检验分析这类法律”（裸体舞蹈；Barnes 和 Pap's A.M. 在实体问题上都只有相对多数意见，已在 LII 核对），以及原稿已有的“选择题通常把它表述为适用最严格的审查”（对媒体的禁言令）。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "P-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify"
+  ],
+  "open_zh": [
+   "加州法内容无法在 LII 核对，与我的记忆一致，原文保留：Cal. Const. art. I, § 2(b) 和 Evid. Code § 1070 的适用对象和保护范围；Delaney v. Superior Court (1990) 的“合理可能性”门槛和利益权衡；Miller v. Superior Court (1999)；记者本人是民事当事人时的不利后果（Mitchell 一系）；NBC Subsidiary (1999) 的四项认定；Cal. Code Civ. Proc. § 124；art. I, § 3(b)；《加州公开记录法》（2023 年起条文重新编号，正文未引条号）。",
+   "Smith v. Daily Mail Publishing Co.（443 U.S. 97）在 LII 上仍是 404（旧版地址重定向后也是 404）。案情和规则只通过 Florida Star v. B.J.F. 判决对它的转述核对过：州法禁止报纸未经少年法庭书面批准刊登被控少年的姓名，报社靠监听警用无线电并采访证人、警察和检察官得到姓名。表中相应一格已按这一转述改为“被控少年”。建议有条件时对照原文。",
+   "“实际恶意规则的现状”提示框：就我所知（截至 2026 年年中）最高法院没有受理要求推翻 Sullivan 的案件；此后有无变化无法核实。同理，“联邦没有保护消息来源的制定法”（PRESS Act 未成为法律）也请在定稿前确认现状。",
+   "对下级法院做法的几处概括凭通说，未逐案核对：普通警员算公职人员（与 torts:H.1 的写法一致）；民事审判的旁听权多获承认；少年法庭的程序多不承认推定公开（最高法院未决这一点已核实：Oklahoma Publishing 中州的不公开规定未受挑战，Cox 注 26 明确保留）；刑事案卷的有条件查阅权；一律封存已结刑事案件法院案卷是否合宪结论不一（Globe Newspaper Co. v. Pokaski, 1st Cir. 1989 凭记忆）。“大陪审团以外多数联邦上诉法院承认有限特权”一句已对照 LII 上的 Constitution Annotated 核对并据此改写。",
+   "私人原告为取得推定损害或惩罚性赔偿而证明实际恶意时的证明标准：Constitution Annotated 写的是 Times 或 Gertz 标准下都须清楚且令人信服，最高法院没有直接判决；正文写“通行的做法同样要求……最高法院没有就这一点直接作出判决”，表格写“通常也须”。",
+   "Dun & Bradstreet 中赞同“媒体与非媒体被告不作区分”的人数：Brennan 的反对意见自称“至少六位”（把 Burger 算在内），Burger 的协同意见本身没有这样说，Constitution Annotated 的说法是“多数大法官”。正文由“至少六位大法官明确表示”改为“多数大法官在各自的意见里表示”，请确认这一处理。",
+   "两道取自题库的例题：“获准观刑的记者”把“在报道前加上内容提示”当作限制更少的手段，是题库解析的思路，不是最高法院的原话；“封存的逮捕和追诉记录”的结论沿用题库（CL-0235），理由已收窄为执法机关的记录，NCBE 的标准答案无法核对。",
+   "中国法条文凭记忆核对，与我所知的现行条文一致，未能联网查证：《民法典》第 1025、1026 条，《刑法》第 246 条，《宪法》第 130 条，《刑事诉讼法》关于不公开审理的规定（第 188、285 条），《政府信息公开条例》。",
+   "非法律事项：本次只改了 /home/user/mbe/bar-study-notes/content/conlaw/P-1.md，没有提交，也没有运行 tools/build.mjs。作者提到检查点提交 7d760fe 里是这个文件写到一半的版本，下次提交需带上工作区的定稿。工作期间仓库里其他文件（其他科目的 md、search/*.json、index.html、design/）被别的进程改动过，与本任务无关。改动前的原稿备份在 /tmp/claude-0/s/947319725202/scratchpad/p1tools/P-1.orig.md。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "Q-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix"
+  ],
+  "open_zh": [
+   "加州宪法 art. XX, § 3 第二段的内容（1952 年增补、至今仍留在条文中、须申报此前五年内的成员身份、“以武力、暴力或其他非法手段”）以及 Vogel v. County of Los Angeles (1967) 认定该段违宪：LII 不收录加州宪法和加州判例，按法律审稿人的意见和通说改写，未能核对原文。",
+   "Unruh 民权法“营业机构”的解释和 Curran v. Mount Diablo Council of the Boy Scouts (Cal. 1998) 的确切判旨（童子军在会员资格问题上不是营业机构）：LII 上只能从 Rotary 核对到 § 51 的用语、从 Dale 核对到 Curran 被列为认定童子军不属公共场所的州判例，具体判旨按通说。",
+   "加州第 14 号提案（2010）、`Cal. Const. art. II, § 5` 的条文编号，以及前两名初选的适用范围（州公职和国会议员，不含总统初选）：无法在 LII 核对。第 198 号提案（1996）已由 Jones 判决书证实。",
+   "新增的加州框“加州的请愿权与反SLAPP动议”：`Cal. Const. art. I, § 3` 和 `CCP § 425.16` 的内容（两步审查中原告须证明有胜诉的可能；在立法、行政、司法程序中的陈述和提起诉讼属于受保护的请愿活动）按通说写，与本书民诉 L.2 的写法一致，未能核对法条原文。",
+   "Storer v. Brown 维持的是当时的加州《选举法》§ 6830(d)（已核对判决书），正文用“曾规定”。实行前两名初选之后，加州现行法对独立候选人脱党期限的规定没有查。",
+   "州能否不顾政党反对强制实行开放式初选：La Follette 和 Jones 的保留已核对原文，正文写“最高法院尚未决定”。下级法院的分歧（Idaho Republican Party v. Ysursa；Democratic Party of Hawaii v. Nago）无法核对，没有写进正文。",
+   "Konigsberg (1961) 与 Baird、Stolar (1971) 的关系：正文说明两组判例有张力，并建议作答时以 Wadmond 的分步提问为合宪范例、以 Baird 的笼统提问为违宪范例。这是编辑上的归纳，最高法院没有明示如何协调；规则框把这条规则同时用于“任职或执业资格”，而 Wadmond 一线的判例都出自律师资格审查。",
+   "亲密结社可以对抗强制接纳（流程图第一问“是”的出口写“反歧视法通常不能适用”）：依据是 Roberts、Rotary 的推理，最高法院没有一个判例实际以此为由否定反歧视法的适用。",
+   "Younger 回避审理是否适用于州检察长申请执行传票的州法院程序：First Choice 只说回避规则是狭窄的例外、本案无人主张；正文留作未决，没有下结论。",
+   "“严密审查介于严格审查与中度审查之间”是通行理解，最高法院没有明确排序；Bonta 中只有三位大法官明确表示严密审查适用于一切强制披露（已核对）。正文保留“一般认为”和“考试按严密审查作答”。",
+   "从未与政府有业务关系的投标人是否受 O'Hare、Umbehr 保护：Umbehr 明确保留（已核对），下级法院的处理没有查。",
+   "中国法对照的内容（《社会团体登记管理条例》50 个个人会员或 30 个单位会员、直接登记的范围，《刑法》第一百二十条和第二百九十四条的分档，宪法宣誓誓词）无法在 LII 核对，与我的了解一致；誓词一处由“誓词的内容是……”改为“誓词包括……等内容”，因为誓词全文还有其他内容。",
+   "没有直接对应判例的假设性例题，结论是推出来的：反堕胎团体、环保团体、公园集会名单、只需总人数（作者原有），以及新增的“警察局长的申诉”（Guarnieri 发回重审，最高法院没有自己认定该申诉是否涉及公共关切）和“联署征集人的姓名胸牌”（ACLF 中宣誓书要求由下级法院维持，最高法院是在说理中予以肯定）。",
+   "法律审稿人称加州考试范围把 Freedom to petition 单列为第一修正案的一项：未能核对考试范围原文。如果属实，大纲是否应为请愿权单设一节，需要人工决定；目前作为 Q.1 末尾的一个小标题。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ }
+}
