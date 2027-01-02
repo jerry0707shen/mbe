@@ -1,0 +1,400 @@
+{
+ "byFile": {
+  "civpro": {
+   "A-1": [
+    {
+     "line": 219,
+     "en": "Sua Sponte",
+     "found": "法院必须依职权主动审查",
+     "glossary": "依职权",
+     "text": "- 当事人都不提的，法院必须依职权主动审查（sua sponte）。`Rule 12(h)(3)` 规定，法院在任何时候认定自己欠缺事物管辖，都必须驳回诉讼。"
+    },
+    {
+     "line": 1117,
+     "en": "CAFA",
+     "found": "大型集团诉讼",
+     "glossary": "集团诉讼公平法",
+     "text": "| 大型集团诉讼（CAFA）<br>`28 U.S.C. § 1332(d)` | 至少一名集团成员与至少一名被告不同州 | 集团成员 ==100 人==以上，请求总额超过 ==500 万美元== | 见 [[A.5]] |"
+    },
+    {
+     "line": 1005,
+     "en": "realignment",
+     "found": "的真实利益重新排列原告和被告",
+     "glossary": null,
+     "variants": [
+      "列原告和被告",
+      "重新排列"
+     ],
+     "text": "法院不受起诉状排列当事人方式的拘束，可以按各方在主要争点上的真实利益重新排列原告和被告（realignment），再判断是否完全分散。判断完全分散只看争议的真正当事人（real parties to the controversy）。对诉讼结果没有实际利害关系、只在形式上列名的**名义当事人**（nominal par"
+    }
+   ],
+   "A-2": [
+    {
+     "line": 379,
+     "en": "Stipulation",
+     "found": "时在起诉状里附上一份书面约定",
+     "glossary": "当事人约定",
+     "text": "具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处分缺席集团成员的请求，他的约定对其他成员没有拘束力；法院判断金额时不考虑它，而是把全体成员请求的实际价值相加（*Standard Fire "
+    },
+    {
+     "line": 1051,
+     "en": "Dismissal Without Prejudice",
+     "found": "法院不妨碍再诉地驳回",
+     "glossary": "不妨碍再诉的驳回",
+     "text": "拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院不妨碍再诉地驳回（dismissal without prejudice）州法请求，原告可以到州法院另行起诉。移送来的案件，法院可以把州法请求发回原来的州法院（*Carnegie-Mellon University v. Cohill*）；这种发回不是因为欠缺"
+    },
+    {
+     "line": 1448,
+     "en": "Antitrust",
+     "found": "即使是联邦反垄断法",
+     "glossary": "反垄断",
+     "text": "- 联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（preemption）的抗辩也不算；被告依联邦法提出的反诉同样不算（*Holmes Group, Inc. v. Vornado Air Cir"
+    },
+    {
+     "line": 1566,
+     "en": "Patent",
+     "found": "何一方提出的请求依联邦专利法",
+     "glossary": "专利",
+     "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
+    },
+    {
+     "line": 1566,
+     "en": "Copyright",
+     "found": "或版权法",
+     "glossary": "版权",
+     "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
+    },
+    {
+     "line": 1591,
+     "en": "Rule of Unanimity",
+     "found": "移送有程序性缺陷",
+     "glossary": "一致同意规则",
+     "text": "\"note\": \"两名被告都已受送达。缺少一名被告的同意，移送有程序性缺陷（rule of unanimity）。\","
+    },
+    {
+     "line": 1671,
+     "en": "cured",
+     "found": "移送时的管辖缺陷没有得到补正",
+     "glossary": null,
+     "variants": [
+      "没有得到补正",
+      "决时已经消除"
+     ],
+     "text": "地区法院认定合并不当，驳回对同州被告的请求并拒绝发回，这一认定在上诉中被推翻的，移送时的管辖缺陷没有得到补正（cured）。驳回同州被告的裁定并入终局判决接受审查；它被撤销后，同州被告回到案中，完全分散不成立，地区法院对其余被告作出的判决必须撤销，案件发回州法院（*Hain Celestial Group, Inc. "
+    }
+   ],
+   "B-1": [
+    {
+     "line": 1194,
+     "en": "In Personam",
+     "found": "对人诉讼",
+     "glossary": "对人",
+     "text": "| **对人诉讼**（in personam） | 被告个人的责任，如侵权、违约的赔偿，或者禁令 | 约束被告本人；可就其全部财产执行，包括到外州执行 | 须有传统依据，或者最低联系加公平合理 |"
+    },
+    {
+     "line": 1195,
+     "en": "In Rem",
+     "found": "对物诉讼",
+     "glossary": "对物",
+     "text": "| **对物诉讼**（in rem） | 确定州内某项财产的归属，对所有人有效（against the world），如海事扣船、民事没收、遗嘱认证、政府征收 | 只及于该财产 | 通常满足；财产只是短暂过境，或者被原告以欺诈手段带入该州的除外 |"
+    },
+    {
+     "line": 892,
+     "en": "sliding scale",
+     "found": "网站交互分级",
+     "glossary": null,
+     "variants": [
+      "网站交互分级",
+      "滑动标准"
+     ],
+     "text": "被告通过网站与法院所在州的居民发生联系时，下级法院广泛采用**网站交互分级**（sliding scale）的方法。它出自联邦地区法院的 *Zippo Manufacturing Co. v. Zippo Dot Com, Inc.*，按网站的交互程度和商业性质分为三档。"
+    }
+   ],
+   "E-1": [
+    {
+     "line": 10,
+     "en": "Erie Doctrine",
+     "found": "原则",
+     "glossary": "联邦法院适用的法律",
+     "text": "联邦法院审理依州法产生的请求时，实体问题适用州法，程序问题适用联邦法，这就是 **Erie 原则**（Erie doctrine）。本章先讲这一原则的适用范围，以及联邦法院怎样确定适用哪一州的法、怎样查明州法的内容；再讲州法与联邦的做法不一致时怎样划分实体与程序；最后讲联邦法院在少数领域仍可创设的联邦普通法。分散管辖见"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 300,
+     "en": "Erie Doctrine",
+     "found": "原则",
+     "glossary": "联邦法院适用的法律",
+     "text": "一条有效的联邦规则已经回答了争议的问题，州法上相反的规定即被取代。这是 **Erie 原则**（Erie doctrine）之下两步分析的第一步，不必再问州法是实体法还是程序法（*Hanna v. Plumer*，见 [[E.1(a)]]）。"
+    },
+    {
+     "line": 1408,
+     "en": "lack of personal jurisdiction",
+     "found": "对人管辖欠缺",
+     "glossary": null,
+     "variants": [
+      "对人管辖欠缺",
+      "欠缺对人管辖"
+     ],
+     "text": "**对人管辖欠缺**（lack of personal jurisdiction）、**地区不当**（improper venue）、**传票瑕疵**（insufficient process）和**送达瑕疵**（insufficient service of process）保护的是被告个人的便利，被告可以放弃。规则"
+    }
+   ],
+   "F-1": [
+    {
+     "line": 508,
+     "en": "Ex Parte TRO",
+     "found": "对方或其律师而签发临时限制令",
+     "glossary": "不经通知的临时限制令",
+     "text": "法院**只有**在两项条件同时满足时，才能不通知对方或其律师而签发临时限制令（ex parte TRO）：宣誓书或经宣誓核实的起诉状以具体事实清楚表明，在法院听取对方意见之前，申请人就会遭受立即且不可弥补的损害；申请人的律师以书面证明已经作出的通知努力，以及不应要求通知的理由。申请人还须提供担保金。命令最长 ==14 "
+    },
+    {
+     "line": 226,
+     "en": "sliding scale",
+     "found": "滑动标准",
+     "glossary": null,
+     "variants": [
+      "网站交互分级",
+      "滑动标准"
+     ],
+     "text": "按照 *Winter*，四项条件各自独立，都要达到要求。第二、第九等巡回上诉法院保留了一种**滑动标准**（sliding scale）：申请人在实体上只提出了严重的问题（serious questions going to the merits）而未必很可能胜诉，但双方困难权衡明显偏向申请人的，仍然可以签发，前提是其"
+    }
+   ],
+   "J-1": [
+    {
+     "line": 715,
+     "en": "Officer",
+     "found": "主持人员",
+     "glossary": "高级职员",
+     "text": "接受录取的人称为**被录取人**（deponent），可以是当事人，也可以是非当事人，下文统称证人。录取在**主持人员**（officer）面前进行。主持人员是依法有权主持宣誓的人，通常是法庭速记员；当事人的亲属、雇员或律师，当事人律师的亲属或雇员，以及与案件有经济利害关系的人，都不得担任（`Rule 28(a)`、`"
+    }
+   ],
+   "J-2": [
+    {
+     "line": 48,
+     "en": "Subpoena Duces Tecum",
+     "found": "附交件传唤令",
+     "glossary": "文件传唤令",
+     "text": "- 提供其**占有、保管或控制**（possession, custody, or control）之下的文件、电子存储信息或有形物，供检查、复制、测试或取样。要求提供文件的传唤令习惯上称**附交件传唤令**（subpoena duces tecum）；"
+    },
+    {
+     "line": 445,
+     "en": "Litigation Hold",
+     "found": "诉讼保全通知",
+     "glossary": "诉讼保存通知",
+     "text": "履行保存义务的通常办法是发出**诉讼保全通知**（litigation hold）。它是当事人内部的指令，与法院裁定的证据保全无关：当事人书面通知掌握有关信息的员工和信息技术部门保留相关资料，暂停邮箱定期清空、备份介质循环覆盖等例行的删除程序，并在诉讼期间监督执行。这一做法由纽约南区联邦地区法院的 *Zubulake "
+    },
+    {
+     "line": 540,
+     "en": "Cost-Shifting",
+     "found": "费用分担",
+     "glossary": "费用转移",
+     "text": "费用方面的出发点是答复方自行负担答复发现请求的费用（*Oppenheimer Fund, Inc. v. Sanders*）。由请求方负担一部分或全部费用的安排称为**费用分担**（cost-shifting）。它是法院在保护令和上述附条件命令中可以采用的手段（`Rule 26(c)(1)(B)`），不是请求方当然的义"
+    },
+    {
+     "line": 694,
+     "en": "Prejudice",
+     "found": "损害",
+     "glossary": "不利影响",
+     "text": "前提具备之后，法院能够采取的措施取决于两项认定：对方是否受到**损害**（prejudice），当事人是否具有**剥夺对方使用的故意**（intent to deprive）。"
+    },
+    {
+     "line": 694,
+     "en": "Intent to Deprive",
+     "found": "剥夺对方使用的故意",
+     "glossary": "剥夺使用的故意",
+     "text": "前提具备之后，法院能够采取的措施取决于两项认定：对方是否受到**损害**（prejudice），当事人是否具有**剥夺对方使用的故意**（intent to deprive）。"
+    },
+    {
+     "line": 707,
+     "en": "Adverse Inference Instruction",
+     "found": "不利推定指示",
+     "glossary": "不利推论指示",
+     "text": "- 给陪审团**不利推定指示**（adverse inference instruction），指示其可以或者必须推定该信息对失职方不利；"
+    },
+    {
+     "line": 795,
+     "en": "Discovery Certification",
+     "found": "发现签署证明",
+     "glossary": "发现文件的签署证明",
+     "text": "发现文件在当事人之间往来，使用之前不提交法院（`Rule 5(d)(1)(A)`），`Rule 11` 对提交法院的文书所要求的证明管不到它们。`Rule 26(g)` 为发现文件另设了**发现签署证明**（discovery certification），作用与 `Rule 11` 相当，程序和后果则不同。"
+    },
+    {
+     "line": 1471,
+     "en": "Automatic Exclusion",
+     "found": "自动排除规则",
+     "glossary": "自动排除",
+     "text": "没有按 `Rule 26(a)` 披露或者没有按 `Rule 26(e)` 补充的，适用**自动排除规则**（automatic exclusion）：该方不得在动议、听审或庭审中使用未披露的证人或信息（`Rule 37(c)(1)`）。排除自动发生，不需要对方先申请强制披露。"
+    }
+   ],
+   "O-1": [
+    {
+     "line": 57,
+     "en": "Court of Appeal",
+     "found": "的裁判由所在巡回区的上诉法院",
+     "glossary": "加州上诉法院",
+     "text": "联邦地区法院的裁判由所在巡回区的上诉法院（court of appeals）审查，专利等少数案件由联邦巡回上诉法院（Federal Circuit）审查。上诉法院的裁判还可以由最高法院通过调卷令选择性地审查，这一层不在本章范围之内。"
+    },
+    {
+     "line": 352,
+     "en": "civil docket",
+     "found": "记官把判决记入民事案卷登记表",
+     "glossary": null,
+     "variants": [
+      "院的民事案卷",
+      "事案卷登记表"
+     ],
+     "text": "上诉期从判决或裁定**登记**（entry）之日起算，不从法官当庭宣布裁判、陪审团作出裁决或者当事人收到通知之日起算。登记是指书记官把判决记入民事案卷登记表（civil docket）。登记日的认定和期间的计算适用下列规则："
+    },
+    {
+     "line": 764,
+     "en": "consent decree",
+     "found": "同意令",
+     "glossary": null,
+     "variants": [
+      "合意判决",
+      "同意令"
+     ],
+     "text": "- 没有写明“禁令”的裁定，实际效果是准许或拒绝禁令，并且会造成严重的、可能无法弥补的后果，只有立即上诉才能有效争执的，可以依本项上诉。地区法院拒绝批准含有禁令条款的**同意令**（consent decree），等于拒绝了禁令，属于这种情形（*Carson v. American Brands, Inc.*）。"
+    }
+   ],
+   "I-1": [
+    {
+     "line": 783,
+     "en": "realignment",
+     "found": "重新排列",
+     "glossary": null,
+     "variants": [
+      "列原告和被告",
+      "重新排列"
+     ],
+     "text": "- 原诉仅以分散管辖为依据的，法院先按缺席者在纠纷中的真实利益把他归到原告一方或被告一方，这称为**重新排列**（realignment）；诉状把他列在哪一方并不算数（*City of Indianapolis v. Chase National Bank*）。归位之后他与对方任何一人同州的，完全分散被破坏。"
+    },
+    {
+     "line": 78,
+     "en": "conservator",
+     "found": "财产监管人",
+     "glossary": null,
+     "variants": [
+      "财产监管人",
+      "财产管理人"
+     ],
+     "text": "加州的规定相近：诉讼以真正利害关系人的名义进行（`CCP § 367`），未成年人和无行为能力人由监护人、财产监管人（conservator）或者法院指定的诉讼监护人代为出庭（`CCP § 372`）。"
+    }
+   ],
+   "A-3": [
+    {
+     "line": 397,
+     "en": "cured",
+     "found": "移送时的缺陷到判决时已经消除",
+     "glossary": null,
+     "variants": [
+      "没有得到补正",
+      "决时已经消除"
+     ],
+     "text": "地区法院驳回发回动议、把案件留下审理的，裁定是中间裁定，不能立即上诉（见 [[O.1]]），除非地区法院依 `28 U.S.C. § 1292(b)` 认证、上诉法院同意受理（见 [[O.1(d)]]）。原告要等终局判决之后一并上诉，届时的结果取决于缺陷的性质。判决作出时联邦法院仍然欠缺事物管辖的，判决撤销，案件发回州"
+    },
+    {
+     "line": 434,
+     "en": "forfeiture",
+     "found": "失权",
+     "glossary": null,
+     "variants": [
+      "失权",
+      "丧失"
+     ],
+     "text": "期限不是管辖要件。逾期移送属于管辖以外的缺陷，原告不在 30 天内申请发回，就视为放弃。*Enbridge* 案只排除了衡平中止；放弃（waiver）、失权（forfeiture）、禁反言（estoppel）等其他衡平规则能否用来宽免逾期的移送，判决没有回答。"
+    }
+   ],
+   "O-2": [
+    {
+     "line": 452,
+     "en": "forfeiture",
+     "found": "丧失",
+     "glossary": null,
+     "variants": [
+      "失权",
+      "丧失"
+     ],
+     "text": "还要区分**丧失**（forfeiture）与**放弃**（waiver）。没有适时主张权利是丧失，丧失的错误仍有可能依显见错误得到审查；明知有权利而有意舍弃是放弃，放弃之后就没有可供审查的错误。当事人自己请求的指示、自己提出的证据所造成的错误，属于**自己招致的错误**（invited error），不能在上诉中用来"
+    }
+   ],
+   "L-1": [
+    {
+     "line": 434,
+     "en": "lack of personal jurisdiction",
+     "found": "欠缺对人管辖",
+     "glossary": null,
+     "variants": [
+      "对人管辖欠缺",
+      "欠缺对人管辖"
+     ],
+     "text": "**欠缺对人管辖**（lack of personal jurisdiction）、**地区不当**（improper venue）、**传票瑕疵**（insufficient process）和**送达瑕疵**（insufficient service of process）保护的是被告个人的程序利益，被告可以放弃。"
+    }
+   ],
+   "M-1": [
+    {
+     "line": 360,
+     "en": "conservator",
+     "found": "财产管理人",
+     "glossary": null,
+     "variants": [
+      "财产监管人",
+      "财产管理人"
+     ],
+     "text": "- 未成年人和无行为能力人。只有在他们由已经出庭的监护人（general guardian）、财产管理人（conservator）或其他类似的受托人代表时，法院才可以对他们作出缺席判决。"
+    }
+   ],
+   "I-2": [
+    {
+     "line": 366,
+     "en": "impracticable",
+     "found": "成员逐一合并为当事人不切实际",
+     "glossary": null,
+     "variants": [
+      "事人不切实际",
+      "它实际上无法"
+     ],
+     "text": "**人数众多**（numerosity）是指成员多到把全体成员逐一合并为当事人不切实际（impracticable）。不切实际不等于不可能，合并有很大的困难和不便就够了（`Rule 23(a)(1)`）。"
+    }
+   ],
+   "J-3": [
+    {
+     "line": 965,
+     "en": "impracticable",
+     "found": "它实际上无法",
+     "glossary": null,
+     "variants": [
+      "事人不切实际",
+      "它实际上无法"
+     ],
+     "text": "- **特殊情况**（exceptional circumstances）。请求方证明，在当时的情况下，它实际上无法（impracticable）以其他方法就同一主题取得事实或意见。"
+    }
+   ],
+   "L-3": [
+    {
+     "line": 40,
+     "en": "civil docket",
+     "found": "并记入法院的民事案卷",
+     "glossary": null,
+     "variants": [
+      "院的民事案卷",
+      "事案卷登记表"
+     ],
+     "text": "判决后各项动议的期限都从**判决登记**（entry of judgment）之日起算，不从判决宣告、当事人收到判决或者发现问题之日起算。判决原则上要写成一份单独的文件，并记入法院的民事案卷（civil docket）；两件事都完成，判决才算登记。法院一直没有制作单独文件的，自记入案卷之日起满 ==150 天==视为登"
+    },
+    {
+     "line": 451,
+     "en": "consent decree",
+     "found": "合意判决",
+     "glossary": null,
+     "variants": [
+      "合意判决",
+      "同意令"
+     ],
+     "text": "第三种情形只适用于面向将来生效的判决，主要是永久禁令和**合意判决**（consent decree）。这类判决要求当事人在将来持续地作为或不作为，法院对它保有持续的监督权（见 [[F.3]]）。"
+    }
+   ]
+  }
+ },
+ "cross": []
+}

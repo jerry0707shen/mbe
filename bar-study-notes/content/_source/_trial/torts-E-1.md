@@ -53,7 +53,7 @@ part: 1
 
 区分的依据是因果的先后。身体伤害在先、精神痛苦随之而来的，是附带损害。精神上的冲击在先、由此引发心脏病或流产（a heart attack or miscarriage）的，仍然属于本章；这些身体后果的作用，是满足传统规则对身体症状（physical symptoms）的要求（见 [[E.1]]）。
 
-> The order of cause and effect controls: distress that follows a bodily injury is parasitic. When emotional shock comes first and brings on a heart attack or miscarriage, the claim remains one for negligent infliction of emotional distress, and the bodily consequence satisfies the traditional physical-symptoms requirement.
+> The order of cause and effect controls: distress that follows bodily harm is parasitic. When emotional shock comes first and brings on a heart attack or miscarriage, the claim remains one for negligent infliction of emotional distress, and the bodily consequence satisfies the traditional physical-symptoms requirement.
 
 #### 限制的理由 | Policy Reasons for Limiting Recovery
 
@@ -81,7 +81,7 @@ part: 1
   "bottom": "限制最宽",
   "levels": [
     { "label": "冲击规则", "text": "原告必须受到身体冲击，轻微的也算", "note": "impact rule；只有少数几个州保留" },
-    { "label": "危险区域规则", "text": "不要求接触，原告本人须面临即时的身体伤害危险", "note": "zone of danger；险些受害一类的通行规则" },
+    { "label": "危险区域规则", "text": "不要求接触，原告本人须面临即时的身体伤害危险", "note": "zone-of-danger rule；险些受害一类的通行规则" },
     { "label": "旁观者规则", "text": "原告不必身处危险，但须同时目睹近亲属受伤", "note": "bystander rule；1968 年 *Dillon v. Legg* 首创，现为多数州采纳" }
   ]
 }
@@ -184,7 +184,7 @@ part: 1
 
 三类请求都要求**严重的精神痛苦**（severe emotional distress）。一时的惊吓、难过、气愤不够。《侵权法第三次重述》（Restatement (Third) of Torts）的用语是“严重的精神损害”（serious emotional harm）。严重与否按客观标准（objective standard）判断：通常的人处在原告的位置，也难以承受这样的打击。
 
-> Each category requires severe emotional distress, which the Restatement (Third) calls serious emotional harm; momentary fright, upset, or anger is not enough. The standard is objective: the distress must be such that an ordinary person in the plaintiff's position would be unable to cope with it.
+> Each category requires severe emotional distress, which the Restatement (Third) calls serious emotional harm; momentary fright, upset, or anger is not enough. The standard is objective: the distress must be such that a reasonable person, normally constituted, would be unable to cope with it under the circumstances.
 
 #### 身体症状 | Physical Symptoms Requirement
 
@@ -231,7 +231,7 @@ part: 1
 - 财产受损（damage to property）带来的难过。汽车被撞坏、宠物因他人的过失死亡，多数法院只赔财产损失。
 - 目睹陌生人或朋友受伤，或者事后得知亲人遭遇不幸（见 [[E.1(b)]]）。
 
-> Distress that fits none of the three categories is not compensable, however negligent the defendant and however genuine the distress. Examples are everyday stress, distress over damaged property or a negligently killed pet (most courts award only property damages), and distress at seeing a stranger or friend injured or later learning of a relative's misfortune.
+> Stand-alone emotional distress that fits none of the three categories is not compensable, however negligent the defendant and however genuine the distress. Examples are everyday stress, distress over damaged property or a negligently killed pet (most courts award only property damages), and distress at seeing a stranger or friend injured or later learning of a relative's misfortune.
 
 :::example 工作压力导致的精神崩溃
 铁路公司裁员之后，一名调度员长期承担几个人的工作，连续数周每天工作十二到十五小时（12- to 15-hour shifts for weeks at a time），陆续出现失眠、头痛和抑郁，最终精神崩溃（a nervous breakdown）。他在工作中没有遇到过任何事故危险，以公司安排工作有过失为由请求赔偿。
@@ -299,7 +299,7 @@ part: 1
 :::
 
 :::note 接触致病物质后的恐惧
-原告因被告的过失接触了石棉（asbestos）等致病物质，尚未发病，只是担心将来患病的，属于没有身体伤害的情形。联邦最高法院在 *Metro-North Commuter Railroad Co. v. Buckley* 中认定，单纯接触致病物质不是危险区域规则所说的身体冲击（physical impact），原告在出现症状之前不能就恐惧获赔。已经患上石棉肺（asbestosis）的工人则可以把对癌症的恐惧（fear of cancer）作为现有疾病的附带损害请求赔偿，条件是恐惧真实而且严重（*Norfolk & Western Railway Co. v. Ayers*）。两案都依《联邦雇主责任法》作出，适用的是普通法的一般原则。
+原告因被告的过失接触了石棉（asbestos）等致病物质，尚未发病，只是担心将来患病的，属于没有身体伤害的情形。联邦最高法院在 *Metro-North Commuter Railroad Co. v. Buckley* 中认定，单纯接触致病物质不是危险区域规则所说的身体冲击（physical impact），原告在出现症状之前不能就恐惧获赔。已经患上石棉肺（asbestosis）的工人则可以把对癌症的恐惧（fear of cancer）作为现有疾病的附带损害请求赔偿，条件是恐惧真实而且严重（*Norfolk & Western Railway Co. v. Ayers*）。两案都依《联邦雇主责任法》（FELA）作出，适用的是普通法的一般原则。
 
 > Applying common-law principles under FELA, the Supreme Court has held that mere exposure to a disease-causing substance is not a physical impact, so a plaintiff without symptoms cannot recover for fear of future disease. A plaintiff who has already developed asbestosis may recover for a genuine and serious fear of cancer as part of the pain and suffering caused by that disease.
 :::
@@ -392,7 +392,7 @@ part: 1
 
 可以获赔的是原告因自己面临危险而产生的精神痛苦，也就是对自身安全的恐惧。同一事故中有没有别人伤亡、伤亡的人与原告是什么关系，都不影响这一请求。
 
-> The compensable distress is the distress caused by the danger to the plaintiff, that is, fear for the plaintiff's own safety. Whether anyone else was hurt, and how that person was related to the plaintiff, is irrelevant to a zone-of-danger claim.
+> The compensable distress is the distress caused by the danger to the plaintiff, that is, fear for the plaintiff's own safety. It is irrelevant to a zone-of-danger claim whether anyone else was hurt or how that person was related to the plaintiff.
 
 :::example 躲开汽车，陌生人被撞
 甲在人行道上等红灯。一辆超速的汽车失控冲上人行道，甲猛地向后跳开（jumped back），汽车从甲身前半米处冲过，撞死了站在旁边的一名陌生人（a stranger）。甲没有受伤，此后数月反复做噩梦，并因惊吓患上胃溃疡。
@@ -404,7 +404,7 @@ part: 1
 
 事故发生后上前施救的人（rescuer），如果施救时险情已经过去，本人没有面临身体伤害的危险，就不在危险区域之内。施救中满身是血、事后精神崩溃，说明的是场面惨烈，不说明施救者曾经身处危险。施救者冲进着火的汽车救人，本人也面临危险的，才可以依危险区域规则请求。
 
-> A rescuer who comes to the scene after the danger has passed was never in danger of bodily harm and is outside the zone of danger. A rescuer may recover under the zone-of-danger rule only if the rescue itself placed the rescuer in immediate danger of bodily harm.
+> A rescuer who comes to the victim's aid after the danger has passed, and who was never personally in danger of bodily harm, is outside the zone of danger. A rescuer may recover under the zone-of-danger rule only if personally placed in immediate danger of bodily harm, as when the rescuer enters a burning car.
 
 救助原则（rescue doctrine，见 [[C.19]]）不能使只有精神痛苦的施救者获赔。它解决的是被告对救助者有没有注意义务（duty of care），保护的是救助者在施救中受到的身体伤害，没有放宽对纯粹精神痛苦的限制。
 
@@ -499,7 +499,7 @@ part: 1
 
 #### 同时目睹 | Contemporaneous Perception
 
-**同时目睹**（contemporaneous perception，术语表作 contemporaneous witness）要求原告在伤害发生时就在现场（present at the scene when the injury occurs），并且通过自己的感官当场感知到伤害正在发生（sensory and contemporaneous perception）。通常是亲眼看到，亲耳听到也算：母亲在厨房里听到院子里的撞击声和孩子的惨叫，知道孩子正在院子里玩，就属于同时目睹。
+**同时目睹**（contemporaneous perception）要求原告在伤害发生时就在现场（present at the scene when the injury occurs），并且通过自己的感官当场感知到伤害正在发生（sensory and contemporaneous perception）。通常是亲眼看到，亲耳听到也算：母亲在厨房里听到院子里的撞击声和孩子的惨叫，知道孩子正在院子里玩，就属于同时目睹。
 
 > Contemporaneous perception requires that the plaintiff be present at the scene when the injury occurs and perceive it through the plaintiff's own senses as it happens. Seeing the event is typical, but hearing it is enough.
 
@@ -605,7 +605,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 
 加州不要求原告本人处于危险区域，也不要求身体症状。密切的亲属关系原则上限于同住的亲属（relatives residing in the same household），以及受害人的父母、子女、兄弟姐妹和祖父母（grandparents）；未婚同居的伴侣不在其内（*Elden v. Sheldon*），登记的家庭伴侣（registered domestic partners）依 `Cal. Civ. Code § 1714.01` 与配偶同等对待。
 
-> California does not require that the plaintiff be within the zone of danger and, unlike the traditional rule, does not require physical symptoms. Absent exceptional circumstances, recovery is limited to relatives residing in the same household and to the victim's parents, siblings, children, and grandparents; unmarried cohabitants are excluded, but registered domestic partners recover to the same extent as spouses.
+> California does not require that a bystander be within the zone of danger and, unlike the traditional rule, does not require physical symptoms. Absent exceptional circumstances, recovery is limited to relatives residing in the same household and to the victim's parents, siblings, children, and grandparents; unmarried cohabitants are excluded, but registered domestic partners recover to the same extent as spouses.
 
 第二项要件要求原告当时知道亲人正在受伤。家属在手术室外等候，事后才知道手术出了差错的，不满足（*Bird v. Saenz*）。原告不必当时就知道伤害出于被告的过失：母亲在电话里实时听到女儿遭遇车祸，不知道道路的缺陷与事故有关，不妨碍她的请求（*Downey v. City of Riverside*）。
 
@@ -667,7 +667,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 
 是否还要求身体症状（physical symptoms），各州做法不一；对前两种情形，多数法院不要求。
 
-> Jurisdictions are divided on whether physical symptoms are also required; for the first two situations, most courts do not require them.
+> Jurisdictions are divided on whether special-situation claims also require physical symptoms; for the two generally recognized situations, the erroneous report and the mishandled corpse, most courts do not require them.
 
 :::example 婚检样本弄混
 甲做婚前体检。检验科把甲的样本和别人的弄混（mixed up his sample with another patient's），医生据此告知甲患有不治的重病（told him he had an incurable disease）。甲当晚晕倒住院，一个月后复查，才知道那份结果是别人的。
@@ -702,7 +702,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 ```diagram
 {
   "type": "relation",
-  "title": "精神科医生的义务对象 Psychiatrist's Duties",
+  "title": "精神科医生的义务对象",
   "nodes": [
     { "id": "d", "text": "精神科医生", "note": "psychiatrist", "col": 2, "row": 1 },
     { "id": "v", "text": "可识别的第三人", "note": "identifiable person；患者威胁对其施暴", "col": 1, "row": 2 },
@@ -725,13 +725,13 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 
 前面父亲起诉精神科医生一例（见 [[E.1(b)]]）中，父亲可以主张的四种理由都不能成立：保护义务（duty to protect）只针对患者对他人的暴力，而患者危及的只是自己；父亲本人不在危险区域（zone of danger）之内；父亲没有同时目睹（contemporaneously perceive）儿子死亡；医生固然可以预见家属会悲痛，但可预见性（foreseeability）不足以把医生的义务扩大到患者的家属。
 
-> Foreseeability alone does not create a duty: although a psychiatrist can foresee that the family will grieve, the duty owed to the patient does not extend to the patient's family.
+> Foreseeability of emotional distress alone does not create a duty: although a psychiatrist can foresee that the patient's family will grieve, the duty owed to the patient does not extend to the family.
 
 #### 与其他诉因的区别 | Related Causes of Action Distinguished
 
 误报病情的事实还容易让人想到过失虚假陈述（negligent misrepresentation）和侵害隐私（invasion of privacy），这些诉因的要件与本类请求不同。
 
-> The same facts may suggest negligent misrepresentation or invasion of privacy, but those torts have different elements. Negligent misrepresentation requires false information supplied in a business setting, justifiable reliance, and pecuniary loss; public disclosure of private facts and false light require publicity.
+> An erroneous report of illness may also suggest negligent misrepresentation or invasion of privacy, but those torts have different elements. Negligent misrepresentation requires false information supplied in a business setting, justifiable reliance, and pecuniary loss; public disclosure of private facts and false light require publicity.
 
 :::example 体检档案弄混，误告患艾滋病
 甲按公司的要求到诊所做入职体检（pre-employment physical examination），并同意诊所把结果告知公司。诊所的职员弄混了两份档案（mixed up two files），通知甲和公司的人事主管：甲的艾滋病病毒检测呈阳性（had tested positive for HIV）。甲惊恐万分，当晚心脏病发作住院。十天后复查，诊所才发现弄错了人。甲起诉诊所。

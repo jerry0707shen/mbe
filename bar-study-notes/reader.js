@@ -306,6 +306,13 @@
         el('span', { class: 'n', text: String(k + 1) }), el('b', { text: s.name }), el('span', { class: 'en', lang: 'en', text: s.en }), el('span', { class: 'st', text: stats }))));
     });
     home.append(grid);
+    // Each subject's table of time limits and numbers is one step from the cover.
+    const tables = manifest.subjects.filter((s) => s.appendix);
+    if (tables.length) {
+      const quick = el('nav', { class: 'home-quick', 'aria-label': '各科的期限与数字对照表' }, el('b', { text: '期限与数字对照表' }));
+      for (const s of tables) quick.append(el('a', { href: `#${s.appendix}`, text: s.short || s.name }));
+      home.append(quick);
+    }
     const guide = el('section', { class: 'home-guide' }, el('h2', { text: '体例' }));
     const sample = (cls, tag, text) => el('div', { class: `box ${cls}` }, el('div', { class: 'box-head' }, el('span', { class: 'box-tag', text: tag })), el('div', { class: 'box-body' }, el('p', { text })));
     guide.append(

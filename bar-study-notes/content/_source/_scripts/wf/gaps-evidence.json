@@ -109,6 +109,15 @@
    "detail": "加州框“加州的线人特权”（约第 1058 行）写“争点是逮捕或搜查有无合理根据的，法官确信线人可靠，也可以不要求披露（§ 1042(c)）”。同一节正文（约第 963、972、973、1047 行）以及 G-1、G-5 都用“相当理由”，刑法科术语表 Probable Cause→相当理由。应改为“有无相当理由”。",
    "evidence": "Grep“合理根据|相当理由”：H-2:1058 与同节 H-2:963/972/973/1047 不一致；G-1:785/796/823/825、G-5:432/436/443 用“相当理由”。",
    "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- in camera review：全科有几种译法（…法官私下审阅 / …不公开审查），本文件第 961 行作“…先由法官私下审阅”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "H-1": [
@@ -131,6 +140,15 @@
    "detail": "H.2 加州框“公司雇员”一项只写“加州没有采用 Upjohn 的表述，法院依 D.I. Chadbourne, Inc. v. Superior Court 列举的原则判断，着眼于雇员是否按雇主的要求陈述、陈述的主要目的是不是传达给律师”。联邦一侧对 Upjohn 有完整的要件和例题，加州一侧据此写不出结论，也漏掉了最容易考到的“雇员只是目击证人”的情形。建议把这一项改写为三种情形：\n（1）雇员本人也是被告或者可能承担责任的人：他就有关事实向雇主所作、并转交给代理雇主或雇员的律师的陈述，受特权保护。\n（2）雇员与事件的联系来自其职务，属于公司在通常业务中要求作出的报告：他是代表公司说话的自然人选（the natural person to speak for the corporation），陈述视为公司的陈述；是否受保护看公司要求报告的主要目的（dominant purpose），主要目的是秘密转交律师以取得法律意见的，受保护；主要目的是日常经营管理的，不受保护。\n（3）雇员只是碰巧目击了事件、与事件没有职务上的联系：他是独立的证人（independent witness），即使雇主要求他写下陈述并转交律师，陈述也不受特权保护。\n与联邦的区别：Upjohn 看交流是否涉及雇员职责范围内的事项、是否为使公司取得法律意见而按上级的要求作出；加州按上述情形区分，纯粹的目击雇员不在保护之内。\n英文表述：California does not follow Upjohn. Under D.I. Chadbourne, Inc. v. Superior Court, an employee's communication to the corporation's lawyer is privileged if the employee is the natural person to speak for the corporation on the matter and the dominant purpose of the report is confidential transmittal to the lawyer, or if the employee may personally be charged with liability and reports to the lawyer at the employer's direction. A statement by an employee who is merely an independent witness is not privileged, even if the employer required it.",
    "evidence": "H-1 第 1358 行是全书唯一提到 Chadbourne 的地方（检索 Chadbourne 只此一处）；H.2 正文对 Upjohn 有专段和例题（H-1 第 978–1006 行）。",
    "lens": "essay"
+  },
+  {
+   "file": "H-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- in camera review：全科有几种译法（…法官私下审阅 / …不公开审查），本文件第 216 行作“…法官私下审阅”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-6": [
@@ -153,6 +171,15 @@
    "detail": "“紧急情况的结束”一段（约第 714 行）写“Davis 援引米兰达规则的**公共安全例外**（public safety exception，见 [[criminal:H.2(d)]]）”。全科其他各处一律保留原文写“Miranda 规则”“Miranda 警告”（B-1、E-1、F-3、G-2、H-2），刑法科术语表和章节标题也是“Miranda警告/Miranda权利”。应改为“Miranda 规则的公共安全例外”。",
    "evidence": "Grep“米兰达”只见 G-6:714；Grep“Miranda”见 B-1:660/678、E-1:328、F-3:495/641、G-2:364/568/801、H-2:657/747；glossary/criminal.tsv。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-6",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- redaction：全科有几种译法（…从文件中删去 / …删改），本文件第 345 行作“…删改”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-1": [
@@ -185,6 +212,15 @@
    "detail": "(1) F.2“交叉询问的范围”一段（约第 456 行）把术语首次定义为“**反对自证其罪特权**（privilege against self-incrimination）”，“证人退庭”一段（约第 664 行）又写“侵犯了反对自证其罪特权”。全科的标准译名是“不自证其罪特权”：术语译名表 evidence.tsv 如此，H-2 的 H.6 标题如此，A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2 正文都如此（共 30 余处）。两处都应改为“不自证其罪特权”，第 456 行的粗体定义改为“**不自证其罪特权**（privilege against self-incrimination）”。(2) 同节“询问的四个阶段”（约第 423 行）“拒绝回答的问题只涉及附带事项的，法院可以保留证言”，这里说的是 collateral matters，术语表定为“枝节问题”，E-1、E-2 共用了 40 余次，应改为“拒绝回答的问题只涉及枝节问题的”。",
    "evidence": "Grep“反对自证其罪”：现存于 E-1:294、E-2:117、F-1:456/664、F-3:745/849、G-3:85（H-2:655 只是注明“又译”）；“不自证其罪”见 A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2。content/glossary/evidence.tsv：Privilege Against Self-Incrimination→不自证其罪特权；Collateral Matter→枝节问题。刑法科章节总表 H 章标题也是“供述与不自证其罪特权”。",
    "lens": "consistency"
+  },
+  {
+   "file": "F-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- in camera review：全科有几种译法（…法官私下审阅 / …不公开审查），本文件第 323 行作“…法官私下审阅”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- bench trial：全科有几种译法（…法官审理 / …法官审判），本文件第 849 行作“…法官审理”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "A-1": [
@@ -207,6 +243,15 @@
    "detail": "A.1 加州框“政策性排除规则的加州规定”中“调解保密”一项（约第 154 行）写“调解中所说的话和所作的承认在民事程序中不可采、不可开示”。应与全科的“发现程序/发现”一致，改为“在民事程序中不可采，也不得成为发现的对象”（Cal. Evid. Code § 1119 的用语是 not admissible or subject to discovery）。",
    "evidence": "同上一条的 Grep 结果；H-1:231 “在民事案件的**发现程序**（discovery）中……可以发现的信息限于不受特权保护的事项”；H-2 加州工作成果表用“不得发现”。",
    "lens": "consistency"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- bench trial：全科有几种译法（…法官审理 / …法官审判），本文件第 450 行作“…法官审理”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "P1-1": [
@@ -293,6 +338,15 @@
    "detail": "F.8“陪审团不在场的听证”等处把 confession 定义为“**自白**（confession）”（约第 601 行），全节约 28 处用“自白”（第 495、554、622、639–668、697–756 行等，如“自白是否自愿”“自白的听证”）。其他各章一律用“供述”：B-1（4 处）、G-2（11 处）、G-3、G-4、G-6（16 处，“共同被告的供述”）、E-1、E-2、H-2，P1-1 的 Bruton 部分现也已统一为“供述”；本节引用的 [[criminal:H.1]] 标题是“正当程序与供述的自愿性”，[[criminal:L.4]] 是“共同被告供述（Bruton）”。应把 F.8 中的“自白”统一改为“供述”，粗体定义改为“**供述**（confession）”；加州框中 § 402(b) 的“被告的自白或承认”相应改为“被告的供述或承认”。",
    "evidence": "Grep“自白”：F-3 共 28 处、G-2:266 一处，其余文件为 0；Grep“供述”：B-1、E-1、E-2、G-2、G-3、G-4、G-6、H-2、P1-1。content/outline/criminal.txt：H“供述与不自证其罪特权”、H.1“正当程序与供述的自愿性”、L.4“对质权、共同被告供述（Bruton）与出庭在场权”。",
    "lens": "consistency"
+  },
+  {
+   "file": "F-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 339 行：“…以雇用司机有过失（Negligent Hiring）”，术语表作“过失雇用”。原文：原告被一名货车司机撞伤，以雇用司机有过失（negligent hiring）为由起诉其雇主，打算提出该司机此前的两次酒后驾驶定罪，证明雇主知道或者应当知道他不适合开车。雇主在开庭前\n- in camera review：全科有几种译法（…法官私下审阅 / …不公开审查），本文件第 486 行作“…不公开审查”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- bench trial：全科有几种译法（…法官审理 / …法官审判），本文件第 370 行作“…法官审判”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- substance：全科有几种译法（…是证据的实质 / …明陈述的内容），本文件第 271 行作“…内容是证据的实质”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- probation revocation hearing：全科有几种译法（…销缓刑的听证 / …或者撤销缓刑），本文件第 831 行作“…在撤销缓刑的听证”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-2": [
@@ -437,6 +491,15 @@
    "detail": "G.1(c) 讲权利前手的陈述处（约第 964 行）写“不承认普通法上基于权利继受关系（privity）的承认”。G-5 的 G.3(k) 把同一英文词定义为“**法定利害关系**（privity）”（约第 414 行），民诉术语表 Privity→法定利害关系。建议改为“基于法定利害关系（privity）的承认”，或与 G-5 统一为同一个译名。",
    "evidence": "Grep“privity”：G-1:964“权利继受关系（privity）”；G-5:414“有**法定利害关系**（privity）的前手”；glossary/civpro.tsv。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- memory：全科有几种译法（…记忆 / …不记得），本文件第 230 行作“…记忆”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- redaction：全科有几种译法（…从文件中删去 / …删改），本文件第 548 行作“…部分从文件中删去”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-2": [
@@ -471,6 +534,17 @@
    "detail": "例题“坐在旁听席上的同伙”的分析（约第 85 行）写“他如果在证人席上主张反对自证其罪特权并得到法院认可”。应改为“主张不自证其罪特权”，与术语表、H.6 标题以及 G-4 G.3(g)“五种情形”第 1 项的用语一致。",
    "evidence": "Grep“反对自证其罪”见 G-3:85；G-4:336、342 用“不自证其罪特权”。",
    "lens": "consistency"
+  }
+ ],
+ "G-5": [
+  {
+   "file": "G-5",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- substance：全科有几种译法（…是证据的实质 / …明陈述的内容），本文件第 1163 行作“…要写明陈述的内容”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- memory：全科有几种译法（…记忆 / …不记得），本文件第 300 行作“…不记得”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ]
 }

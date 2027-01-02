@@ -1,0 +1,133 @@
+##### apply torts/A-1
+你是一本中文的加州律师考试教材「侵权法」的统稿编辑。文件 content/torts/A-1.md 已经定稿：中文经过多轮审校，英文已经补全并审过。全书统稿时发现它还需要下面这些小的修改，请逐条处理。
+
+工作目录：/home/user/mbe/bar-study-notes
+先读 content/AUTHORING.md 和 content/ENGLISH.md（编写规范），再通读 content/torts/A-1.md。术语表是 content/glossary/torts.tsv。
+
+修改清单分四类：
+- other：别的章节的编辑在修改自己那一章时指出，本文件有一处应当相应修改（两章的说法矛盾、交叉引用指错了地方、同一规则的数字不一致等）。
+- decision：全书术语译名统一的决定。本文件里还在用旧译名的地方要改成统一的译名。
+- term：检查工具发现的“中文（English）”与术语表不一致的地方。
+- note：统稿人另外指出的问题。
+
+处理规则：
+- 每一条先核实。涉及法律对错的，判断哪一种说法正确，必要时核对原始资料，不要照单全收。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。 涉及术语的，看上下文是不是同一个法律概念：是，就改成统一的译名；是作普通词语使用，或者有意换一种说法解释这个术语，就不改。
+- 成立的就改，并且改全：同一处涉及的规则框中英文、正文、英文规则句、例题、易错点、图表、表格一起改，前后一致。术语第一次出现处仍写成“**译名**（English）”。
+- 改动要小。只改与清单有关的句子，不重写段落，不调整结构，不删减任何法律内容，不改动与清单无关的地方。
+- 不成立的不改，在报告里写明理由。拿不准的法律问题写进 open_questions，不要猜。
+- 改完运行：node tools/check.mjs content/torts/A-1.md --codes "A.1,A.2" --english
+  必须没有错误。
+- 改过图或表的，运行：node tools/figshots.mjs torts A-1 --out /tmp/claude-0/s/947319725202/scratchpad/figs/torts/A-1
+  然后用 Read 打开改过的图表的截图（NN-desk.png、NN-phone.png），确认文字没有被截断、挤成一团或者变得更难读。
+- 只修改这一个文件，不要修改术语表，不要运行 tools/build.mjs。
+
+修改清单（JSON）：
+[
+ {
+  "kind": "decision",
+  "text": "x"
+ }
+]
+
+##### apply torts/B-1
+你是一本中文的加州律师考试教材「侵权法」的统稿编辑。文件 content/torts/B-1.md 已经定稿：中文经过多轮审校，英文已经补全并审过。全书统稿时发现它还需要下面这些小的修改，请逐条处理。
+
+工作目录：/home/user/mbe/bar-study-notes
+先读 content/AUTHORING.md 和 content/ENGLISH.md（编写规范），再通读 content/torts/B-1.md。术语表是 content/glossary/torts.tsv。
+
+修改清单分四类：
+- other：别的章节的编辑在修改自己那一章时指出，本文件有一处应当相应修改（两章的说法矛盾、交叉引用指错了地方、同一规则的数字不一致等）。
+- decision：全书术语译名统一的决定。本文件里还在用旧译名的地方要改成统一的译名。
+- term：检查工具发现的“中文（English）”与术语表不一致的地方。
+- note：统稿人另外指出的问题。
+
+处理规则：
+- 每一条先核实。涉及法律对错的，判断哪一种说法正确，必要时核对原始资料，不要照单全收。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。 涉及术语的，看上下文是不是同一个法律概念：是，就改成统一的译名；是作普通词语使用，或者有意换一种说法解释这个术语，就不改。
+- 成立的就改，并且改全：同一处涉及的规则框中英文、正文、英文规则句、例题、易错点、图表、表格一起改，前后一致。术语第一次出现处仍写成“**译名**（English）”。
+- 改动要小。只改与清单有关的句子，不重写段落，不调整结构，不删减任何法律内容，不改动与清单无关的地方。
+- 不成立的不改，在报告里写明理由。拿不准的法律问题写进 open_questions，不要猜。
+- 改完运行：node tools/check.mjs content/torts/B-1.md --codes "B.1" --english
+  必须没有错误。
+- 改过图或表的，运行：node tools/figshots.mjs torts B-1 --out /tmp/claude-0/s/947319725202/scratchpad/figs/torts/B-1
+  然后用 Read 打开改过的图表的截图（NN-desk.png、NN-phone.png），确认文字没有被截断、挤成一团或者变得更难读。
+- 只修改这一个文件，不要修改术语表，不要运行 tools/build.mjs。
+
+修改清单（JSON）：
+[
+ {
+  "kind": "other",
+  "text": "y"
+ }
+]
+
+##### confirm torts/A-1
+你是一位严格的审稿人。中文的加州律师考试教材「侵权法」的文件 content/torts/A-1.md 在统稿阶段刚作了一批小的修改（术语译名统一、与别的章节对齐的更正）。请逐处核对这些改动，发现问题直接改正。
+
+工作目录：/home/user/mbe/bar-study-notes
+1. 运行 git diff -- content/torts/A-1.md 查看全部改动（相对于上一次提交）。
+2. 逐处判断：
+   - 这处改动是否对应下面处理报告里的某一条，有没有超出清单的改动（删掉了内容、重写了段落）。超出的按 git 里的原文恢复。
+   - 改得对不对：法律上是否正确（必要时核对原始资料）；术语是否确实是同一概念、有没有把普通词语当作术语替换；改后的中文句子是否通顺；对应的英文是否仍与中文说同一件事；同一规则在规则框、正文、图表里是否仍然一致。
+   - 处理报告里“不采纳”的条目，理由是否成立；不成立的由你来改。
+3. 运行：node tools/check.mjs content/torts/A-1.md --codes "A.1,A.2" --english
+   必须没有错误。
+4. 改动涉及图或表的，运行：node tools/figshots.mjs torts A-1 --out /tmp/claude-0/s/947319725202/scratchpad/figs/torts/A-1
+   用 Read 打开相应的截图确认显示正常。
+只修改这一个文件，不要修改术语表，不要运行 tools/build.mjs。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+修改清单（JSON）：
+[
+ {
+  "kind": "decision",
+  "text": "x"
+ }
+]
+
+编辑的处理报告（JSON）：
+{
+ "check_passed": true,
+ "applied": [
+  {
+   "item": "x",
+   "what": "w"
+  }
+ ],
+ "rejected": [],
+ "open_questions": []
+}
+
+##### confirm torts/B-1
+你是一位严格的审稿人。中文的加州律师考试教材「侵权法」的文件 content/torts/B-1.md 在统稿阶段刚作了一批小的修改（术语译名统一、与别的章节对齐的更正）。请逐处核对这些改动，发现问题直接改正。
+
+工作目录：/home/user/mbe/bar-study-notes
+1. 运行 git diff -- content/torts/B-1.md 查看全部改动（相对于上一次提交）。
+2. 逐处判断：
+   - 这处改动是否对应下面处理报告里的某一条，有没有超出清单的改动（删掉了内容、重写了段落）。超出的按 git 里的原文恢复。
+   - 改得对不对：法律上是否正确（必要时核对原始资料）；术语是否确实是同一概念、有没有把普通词语当作术语替换；改后的中文句子是否通顺；对应的英文是否仍与中文说同一件事；同一规则在规则框、正文、图表里是否仍然一致。
+   - 处理报告里“不采纳”的条目，理由是否成立；不成立的由你来改。
+3. 运行：node tools/check.mjs content/torts/B-1.md --codes "B.1" --english
+   必须没有错误。
+4. 改动涉及图或表的，运行：node tools/figshots.mjs torts B-1 --out /tmp/claude-0/s/947319725202/scratchpad/figs/torts/B-1
+   用 Read 打开相应的截图确认显示正常。
+只修改这一个文件，不要修改术语表，不要运行 tools/build.mjs。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+修改清单（JSON）：
+[
+ {
+  "kind": "other",
+  "text": "y"
+ }
+]
+
+编辑的处理报告（JSON）：
+{
+ "check_passed": true,
+ "applied": [
+  {
+   "item": "x",
+   "what": "w"
+  }
+ ],
+ "rejected": [],
+ "open_questions": []
+}

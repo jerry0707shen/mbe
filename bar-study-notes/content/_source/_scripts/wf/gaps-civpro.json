@@ -1,0 +1,1090 @@
+{
+ "M-1": [
+  {
+   "file": "M-1",
+   "code": "M.4",
+   "topic": "提纲 X.C 法官审理：加州裁判理由书（statement of decision）的请求程序自 2027-01-01 起已经改变（AB 515）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "M.4 加州框“法官审理”一项写“请求一般要在法院宣布初步决定后 10 天内提出”，这是 2026 年底以前的旧法。AB 515（Stats. 2025, ch. 559）重写了 `CCP § 632` 并修改 `§ 664`，新条文 2027 年 1 月 1 日起施行；`Cal. Rules of Court 3.1590、3.1591` 同日修订，删去法院须先宣布初步决定（tentative decision）的要求和短时审理的特别规定，并启用表格 CIV-175 至 CIV-177。应改写为：\n（1）请求时间：要求法院出具裁判理由书的，须在案件交付法院裁判（submission）之前提出，不再区分审理时间长短。旧法的两套期限（初步决定宣布后 10 天；审理不满 1 天或不足 8 小时的在交付裁判前）取消，条文不再提“初步决定”。\n（2）法院也可以主动出具裁判理由书（新 `§ 632(c)`）。\n（3）异议：法院送达裁判理由书后，当事人在 ==10 天==内提出异议；无人异议的，理由书即告确定。\n（4）判决登记：没有人请求理由书的，在法院的决定提交后 30 天内登记判决；请求了理由书的，在理由书确定后 30 天内登记（`CCP § 664`）。\n（5）不变的部分要写全：没有人请求的，上诉法院推定初审法院作出了支持判决所需的一切认定（现有文字已有）；已经请求、并把理由书的遗漏或含糊之处提请初审法院注意的，上诉法院不得就该争点作有利于胜诉方的推定（`CCP § 634`；*In re Marriage of Arceneaux* (1990) 51 Cal.3d 1130）。后半句现在没有，它说明了请求和异议两步的用处。\n（6）与联邦的对照句保留：`Rule 52(a)(1)` 要求法官主动写明认定和结论，加州以当事人请求为前提。\n请求应当写明哪些争点、异议之后如何处理等细节，补写前请对照现行 `§ 632` 和规则 3.1590 的原文。",
+   "evidence": "M-1.md:1088（加州框）；全科 grep “初步决定|tentative|§ 664” 只有这一处。联网检索：AB 515 于 2025-10-10 入册（ch. 559），修改、废止并新增 §§ 632、664，新条 2027-01-01 施行；司法委员会 2026-10-16 通过规则 3.1590、3.1591 的修订，自 2027-01-01 生效（[司法委员会征求意见稿 SPR26-14](https://courts.ca.gov/system/files/itc/spr26-14.pdf)、[Daily Journal](https://www.dailyjournal.com/articles/395809-statements-of-decision-get-a-makeover-in-2027)、[1court 摘要](https://state.1court.ai/deadlines/california-2027-changes)）。以上来自检索结果的摘要；legiscan.com 和 courts.ca.gov 在本会话的网络设置里未放行，无法打开原文核对，需要放行后再核。",
+   "lens": "scope"
+  },
+  {
+   "file": "M-1",
+   "code": "M.2",
+   "topic": "提纲 VIII.D 缺席判决：加州缺席登记和撤销缺席判决的新规（AB 747 的 `§ 585(b)`、`§ 473.2`）以及 `§ 473(d)` 的期限",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "M.2 加州框末段写“6 个月届满以后还有三条途径”（§ 473(d)、§ 473.5、衡平救济），没有反映 2027 年 1 月 1 日施行的 AB 747，也没有写 § 473(d) 的期限。应补：\n（1）缺席登记的条件。修改后的 `CCP § 585(b)` 明确：没有传票的送达证明，书记官不得登记缺席。\n（2）新增 `CCP § 473.2`（2027-01-01 施行；依 AB 2042，只适用于该日以后尝试或完成的送达）。被告以送达不合法为由申请撤销缺席登记或缺席判决的，先提出证据（宣誓声明等）说明送达没有合法完成；此后由取得缺席的一方以优势证据证明送达合法；法院须就送达是否合法听取证据，当事人合理地请求开庭并以口头证言举证的，法院不得拒绝；该条不限制其他救济途径，条文本身没有规定申请期限。\n（3）`§ 473(d)` 的期限。现有文字只有“当事人可以主张判决无效（`CCP § 473(d)`）”。应加一句：因没有合法送达而无效的判决，依 § 473(d) 申请撤销不受 2 年期限的限制（*California Capital Insurance Co. v. Hoehn* (2024) 17 Cal.5th 207，否定了下级法院类推适用 § 473.5 的 2 年上限的做法）。`§ 473.5` 的 2 年和 180 天只管“送达有效、但被告没有及时实际知悉”的情形。\n（4）“三条途径”改为四条，加入 § 473.2；与联邦的对照可以提 `Rule 60(b)(4)` 须在合理期间内提出（*Coney Island*，本章 M.1 已有）。",
+   "evidence": "M-1.md:502–517；全科 grep “Hoehn|473.2” 无结果，“§ 585”只在 M-1.md:509 和 G-1.md:1054 出现且未提送达证明。联网检索：§ 473.2 的举证责任和施行日期见 [FindLaw § 473.2](https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-473-2/)、[Romo Law Group](https://romolawgroup.com/blog/california-ab-747-service-of-process-default-judgment-2027/)、AB 2042（[CalMatters](https://calmatters.digitaldemocracy.org/bills/b-29760)）；*Hoehn* 2024-11-18 判决，17 Cal.5th 207（[Justia](https://law.justia.com/cases/california/supreme-court/2024/s277510.html)）。§ 473.2 各款的确切文字未能打开原文核对。",
+   "lens": "scope"
+  },
+  {
+   "file": "M-1",
+   "code": "M.2",
+   "topic": "加州框缺英文规则行（5 个框）：缺席判决的排除效力、缺席判决的数额与撤销、撤诉与迟延驳回、陪审团与法官审理、对照表",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) M.1「加州：缺席判决的排除效力」\n> Unlike the federal rule, a California default judgment has issue-preclusive effect as to the allegations of the complaint that were essential to the judgment. The compulsory cross-complaint rule does not bar a defendant who defaulted without answering (`CCP § 426.30(b)`).\n(2) M.2「加州：缺席判决的数额与撤销」\n> In California, a default judgment may not exceed the amount demanded in the complaint or, in a personal injury or wrongful death action, in the statement of damages, which must be served before the default is entered (`CCP §§ 425.11, 580(a)`). Discretionary relief from default must be sought within a reasonable time not exceeding 6 months, and relief is mandatory when the application is accompanied by an attorney's affidavit of fault (`CCP § 473(b)`).\n(3) M.3「加州：撤诉与迟延驳回」\n> In California, a plaintiff may voluntarily dismiss without prejudice at any time before the actual commencement of trial (`CCP § 581`), and there is no two-dismissal rule. The court may dismiss for delay after 2 years and must dismiss if the defendant is not served within 3 years or the action is not brought to trial within 5 years after it is commenced (`CCP §§ 583.210, 583.310, 583.420`); the dismissal is without prejudice.\n(4) M.4「加州：陪审团与法官审理」\n> A California civil jury has 12 members unless the parties agree to fewer, and three-fourths of the jurors may return a verdict. After a bench trial the court issues a statement of decision only on a party's timely request (`CCP § 632`), and its findings of fact are reviewed for substantial evidence rather than clear error.\n(5) M.4「本章联邦规则与加州法对照」\n> In California, relief from default must be sought within 6 months, a plaintiff may dismiss voluntarily until trial actually begins, dismissal for delay is governed by fixed 2-, 3-, and 5-year periods, and a civil verdict requires only three-fourths of a 12-person jury.",
+   "evidence": "M-1.md 的 5 个加州框（第 226、502、735、1084、1093 行）均无 `> ` 行。中文内容（§ 580、Greenup、§ 585、§ 581 各款、§ 583 各条的 2/3/5 年、§ 632 的 10 天）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "M-1",
+   "code": "M.2",
+   "topic": "M.2 至 M.4 的几处用词和一处案名与 L.6、B.1(b)、O.1(a)、A.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) M.2 加州部分「并附有律师的宣誓声明，承认缺席是由其本人的错误、疏忽、意外或过失造成的」、M.4 表「附有律师承认过错的宣誓声明」：L.6 讲同一条 CCP § 473(b) 时定名「**律师过错宣誓书**（attorney affidavit of fault）」，应统一为「律师过错宣誓书」。(2) M.2 例题「足以成立特别管辖」和时间线「特别管辖成立」：specific jurisdiction 在术语表和 B.1(b) 是「特定管辖」，应改。(3) M.2 表 Rule 60(b)(6) 一行「限于特殊情形」：L.6 写「**非常情况**（extraordinary circumstances）」，应改为「限于非常情况」。(4) M.4「书记官把判决记入民事案卷…记入案卷后满 150 天」：与 O.1(a) 统一为「民事案卷登记表」「记入案卷登记表后满 150 天」。(5) M.3 案名「Kokkonen v. Guardian Life Insurance Co.」，A.1 写「Kokkonen v. Guardian Life Insurance Co. of America」，建议补全。",
+   "evidence": "Grep：「宣誓声明」M-1 M.2×1、M.4×1（K.3 的一处指 CCP § 170.6，是另一回事），L-3 L.6「律师过错宣誓书」；「特别管辖」全科只有 M-1 M.2×2，「特定管辖」45 行；M-1「限于特殊情形」×1，L-3「非常情况」12 处；M-1 M.4「民事案卷」×1；术语表第 532 行 Specific Jurisdiction 特定管辖。",
+   "lens": "consistency"
+  },
+  {
+   "file": "M-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- conservator：全科有几种译法（…财产监管人 / …财产管理人），本文件第 360 行作“…财产管理人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "K-1": [
+  {
+   "file": "K-1",
+   "code": "K.3",
+   "topic": "提纲 X.B 陪审员选任：`CCP § 231.7` 对民事案件的适用范围（SB 645）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "K.3 加州框写“该条自 2022 年起适用于刑事案件，立法时规定自 2026 年 1 月 1 日起也适用于民事案件”，读者会以为加州民事陪审选任现在一律适用 § 231.7 的客观标准。2025 年的 SB 645（Stats. 2025, ch. 656，2025-10-11 签署）取消了扩及全部民事案件的安排：§ 231.7 原则上不适用于民事案件，只对法律列举的民事案件适用，包括依 Bane 民权法（`Civ. Code § 52.1`）或 Unruh 民权法（`Civ. Code § 51`）提起的诉讼、民事收容（civil commitment）程序、因仇恨犯罪请求损害赔偿的民事案件（完整清单见 § 231.7 中关于民事案件的一款，补写前请对照原文）。应改写两处：\n（1）末句改为：该条自 2022 年起适用于刑事案件。民事案件原则上不适用；立法时原定自 2026 年起扩及全部民事案件，2025 年的修正只保留了对法律列举的民权类等民事案件的适用。合同、侵权等普通民事案件中，对无因回避的异议仍按 *Batson*、*People v. Wheeler* 的三步审查处理，异议方须证明故意歧视，`CCP § 231.5` 照常适用。\n（2）表格“审查方法”一行的加州栏，把“适用 `CCP § 231.7` 的案件中”具体化为“刑事案件和法律列举的民权类民事案件”，并加一句“其他民事案件仍用三步审查”。",
+   "evidence": "K-1.md:1197、1200。联网检索：SB 645 的参议院司法委员会分析（[sjud](https://sjud.senate.ca.gov/media/1629)）称该法案取消 2026-01-01 的日落日期、使民事案件的豁免长期有效；加州律师协会 2026 年 10 月的文章称 § 231.7 自 2026-01-01 起只对部分民事案件生效（[Cal Lawyers](https://calawyers.org/publications/litigation/cal-litig-volume-39-issue-2-october-2026-goodbye-peremptory-strikes-hello-section-231-7-3/)）；法条文本见 [FindLaw § 231.7](https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-231-7/)。2025 年上半年的实务文章仍说“2026 年起适用于全部民事案件”，已被修正取代。原文未能直接打开核对。",
+   "lens": "scope"
+  },
+  {
+   "file": "K-1",
+   "code": "K.1",
+   "topic": "治安法官的权限、对其裁定的异议与经同意的审理（28 U.S.C. § 636；Rule 72、Rule 73）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "K.1 只有三处提到治安法官（可以签发日程令、主持审前会议，依据写的是 § 636(b)(1)(A)），没有讲治安法官能裁定什么、当事人怎样提出异议、地区法官按什么标准审查，也没有讲经同意由治安法官审理并作出判决。联邦审前程序中发现争议等事项大量由治安法官处理，题目事实里常出现治安法官，异议期限和审查标准属于容易考的数字和标准。建议在 K.1“会议可以处理的事项”之后加一小节（条文已对照 LII）：\n1. 非决定性事项（28 U.S.C. § 636(b)(1)(A)；Rule 72(a)）。地区法官可以把不决定请求或抗辩命运的审前事项（发现争议、日程等）交治安法官审理并裁定。当事人收到裁定副本后 ==14 天==内可以向地区法官提出异议；地区法官只在裁定明显错误或者违反法律（clearly erroneous or contrary to law）时变更或撤销。没有及时异议的，以后不得以该裁定的瑕疵主张错误。\n2. 决定性事项（§ 636(b)(1)(B)–(C)；Rule 72(b)）。禁令救济动议、诉答判决动议、简易判决动议、未陈述请求的驳回动议、非自愿驳回、驳回或准许维持集团诉讼的动议，未经当事人同意，治安法官只能举行听证，提出事实认定建议和处理建议。当事人收到副本后 ==14 天==内可以提出具体的书面异议，对方收到异议后 14 天内可以回应。地区法官对被适当异议的部分必须重新审查（de novo），可以接受、拒绝或修改建议，可以另行听取证据或者发回治安法官。没有提出异议的，上诉法院可以依其规则认定当事人放弃了对该问题的上诉审查（Thomas v. Arn, 474 U.S. 140 (1985)）。\n3. 经同意的审理（§ 636(c)；Rule 73）。全体当事人同意的，经地区法院指定的治安法官可以主持民事案件的全部程序，包括陪审团审理和非陪审团审理，并指示登记判决。书记官须书面告知当事人可以同意；法官可以提醒，但必须说明不同意不会带来实体上的不利后果；只有全体同意后才把各方的表态告知法官。同意可以从当事人的诉讼行为推定（Roell v. Withrow, 538 U.S. 580 (2003)）。地区法官可以依职权因正当理由、或者在当事人证明有特殊情况时撤销交付（Rule 73(b)(3)）。对判决的上诉直接向上诉法院提出，与对地区法院判决的上诉相同（§ 636(c)(3)；Rule 73(c)），O.1 可加一句交叉引用。\n4. 律师费动议可以比照决定性审前事项交治安法官（Rule 54(d)(2)(D)）。",
+   "evidence": "在 content/civpro 全部文件中 grep：“Rule 72|Rule 73|636(c)|636(b)(1)(B)|Thomas v. Arn|Roell”零命中；“治安法官|magistrate”只命中 K-1:85、129、138、235（签发日程令、主持审前会议）。条文在 LII 核对：/rules/frcp/rule_72、/rules/frcp/rule_73、/uscode/text/28/636；判例在 /supremecourt/text/474/140、/supremecourt/text/538/580 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "K-1",
+   "code": "K.2",
+   "topic": "加州框缺英文规则行（7 个框）：案件管理会议、审前期限、审前制裁、陪审权与陪审请求、陪审员回避、§ 170.6 法官回避、陪审团人数与表决",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "7 个加州框都没有英文。建议补：\n(1) K.1「加州的案件管理会议」\n> In California, the court reviews each civil case within 180 days after the complaint is filed, ordinarily at a case management conference; the parties must meet and confer at least 30 days before the conference and file case management statements at least 15 days before it (Cal. Rules of Court, rules 3.721–3.725).\n(2) K.1(a)「加州的审前期限」\n> California has no scheduling order comparable to Rule 16(b): pretrial deadlines are fixed by statute and run backward from the initial trial date, and a continuance of the trial date does not reopen discovery (`CCP § 2024.020`).\n(3) K.1(b)「加州的审前制裁与审理范围」\n> California has no final pretrial order that supersedes the pleadings. Sanctions for violating local rules or court orders rest on statute, and a penalty may not adversely affect a party's cause of action or defense when the failure is the responsibility of counsel (`CCP §§ 177.5, 575.2`).\n(4) K.2「加州的民事陪审权与陪审请求」\n> In California, the civil jury right arises under `Cal. Const. art. I, § 16` and depends on whether the gist of the action is legal or equitable; unlike a federal court, the court may try equitable issues first, and its findings may dispose of the legal claims. A jury is waived by failing to demand it when the case is first set for trial or to deposit the $150 jury fee (`CCP § 631`), and a predispute contractual jury waiver is unenforceable.\n(5) K.3「加州的陪审员回避」\n> In a California civil case each party has 6 peremptory challenges, or 8 per side when there are more than two parties (`CCP § 231(c)`), and counsel has the right to examine prospective jurors directly (`CCP § 222.5`). Under `CCP § 231.7`, an objection to a peremptory challenge is sustained if there is a substantial likelihood that an objectively reasonable person would view a protected characteristic as a factor in the challenge; purposeful discrimination need not be shown.\n(6) K.3「加州的法官回避」\n> Under `CCP § 170.6`, each side in a California action may disqualify the assigned judge once, without proving actual bias, by a timely motion supported by a sworn statement that the judge is prejudiced. Federal law has no peremptory challenge to a judge.\n(7) K.3「加州的陪审团人数、表决与指示」\n> A California civil jury consists of 12 persons unless the parties agree to fewer, and three-fourths of the jurors may render a verdict (`Cal. Const. art. I, § 16`; `CCP § 618`). Instructions given, refused, or modified are deemed excepted to, so a party may challenge a legally erroneous instruction on appeal without having objected at trial (`CCP § 647`).",
+   "evidence": "K-1.md 的 7 个加州框（第 204、351、557、864、1192、1205、1214 行）均无 `> ` 行。中文内容（rule 3.720 以下、§ 631 的 150 美元和 5 天、Grafton、§ 231(c) 的 6/8 次、§ 231.7、§ 170.6 的 15 天、§ 647）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "K-1",
+   "code": "K.1",
+   "topic": "加州的司法仲裁（judicial arbitration）全科没有提到",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "司法仲裁是加州审前阶段没有联邦对应制度的一项程序（`CCP § 1141.10` 以下）。官方范围的提纲没有单列，论述题很少考，但范围说明要求掌握联邦规则中没有对应制度的加州程序，K.1 加州框讲案件管理会议时又提到“是否适合替代性纠纷解决”。建议在该框末尾加三四句，不必另立一节：\n- 适用。法官人数达到 18 人的高等法院，法院认为每名原告的争议金额不会超过 50,000 美元的无限额民事案件，应当交付司法仲裁；其他法院可以用地方规则采用；当事人也可以约定交付（`CCP §§ 1141.11, 1141.12`）。请求衡平救济的案件原则上除外（`CCP § 1141.13`）。\n- 效力。裁决没有当然的拘束力：任何一方可以在仲裁员向法院提交裁决后 60 天内请求重新审理（trial de novo），由法官或陪审团就事实和法律重新审理；无人请求的，裁决登记为判决，不得上诉（`CCP §§ 1141.20, 1141.23`）。\n- 费用后果。请求重新审理的一方所得判决在赔偿数额或救济种类上不比仲裁裁决更有利的，须负担仲裁员的报酬、对方的诉讼费用和合理的专家证人费（`CCP § 1141.21`），作用与 § 998 相近。\n- 与合同仲裁的区别。当事人依仲裁协议进行的仲裁适用 `CCP § 1280` 以下，裁决有拘束力。\n英文：\n> Judicial arbitration under `CCP § 1141.10` et seq. is mandatory in larger superior courts for unlimited civil cases in which the amount in controversy will not exceed $50,000 for each plaintiff. The award is not binding: any party may request a trial de novo within 60 days after the award is filed, but a party who fails to obtain a more favorable judgment must pay the arbitrator's compensation and the other party's costs and expert witness fees (`CCP §§ 1141.20, 1141.21`).\n金额、人数和期限按我对现行条文的记忆写出，本环境查不到加州法典，写入前请核对。",
+   "evidence": "grep “1141”“司法仲裁”“judicial arbitration” 在 content/civpro 全部 24 个文件中为 0；K-1.md 第 204 行起的加州框只有“是否适合替代性纠纷解决”一语。同时查过 § 877.6、§ 664.6、§ 1021.5 也是 0，这几项更偏实体法和救济，没有另行报告。",
+   "lens": "essay"
+  }
+ ],
+ "C-1": [
+  {
+   "file": "C-1",
+   "code": "C.1(a)",
+   "topic": "提纲 III 送达：加州替代送达的“合理勤勉”、送达证明和法院命令的电子送达（AB 747、SB 85）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "C.1(a) 加州框和其后的流程图写“以合理勤勉尝试当面送达，通常是在不同日期和时段上门两三次”，这是 2026 年底以前判例形成的标准。两部新法改变了这一部分：\n（1）`CCP § 415.20(b)`。AB 747（Stats. 2025, ch. 563，通称 SPARE Act）把“合理勤勉”写进条文，2027 年 1 月 1 日起施行：对个人作替代送达之前，须善意地尝试当面交付至少 ==3 次==，分在 3 个不同的日期、3 个不同的时段；消费债务案件中，住处已知或可以合理查明的，至少一次须在住处尝试。AB 2042（2026 年）明确新规适用于 2027-01-01 以后尝试或完成的送达，此前的送达仍按旧法判断。对组织在办公室留交（`§ 415.20(a)`）不变，仍不要求先尝试当面送达。\n（2）送达证明。当面送达、替代送达和张贴送达的送达证明须附照片，拍摄每一次送达或尝试送达的地点（`CCP § 417.10` 等）。立法的背景是虚假的送达证明（所谓 sewer service），可以与本章“以欺骗手段完成的送达”相呼应。\n（3）`CCP § 413.30`。SB 85（Stats. 2025, ch. 403，2026-01-01 生效）明文规定：原告经合理勤勉仍无法用法定方式送达的，法院可以依动议命令以电子邮件或其他电子技术送达，只要该方式合理地足以使被告实际知悉，送达证明按法院指定的方式提交。现有加州框没有提到 § 413.30，应在“公告送达”一行之前加一行，并与联邦 `Rule 4(f)(3)`（对境外被告由法院命令的其他方式）对照。\n（4）相应修改：表格“个人不在家”一行和流程图第一个节点的 note 改为“至少三次，分在不同日期和时段”；C.1 加州框末段在 `§ 473.5` 之后加一句，指向 [[M.2]] 的新 `§ 473.2`。",
+   "evidence": "C-1.md:821、840（“两三次”）；C-1.md:815–831 的加州框没有 § 413.30；全科 grep “413.30|417.10” 无结果。联网检索：AB 747 于 2025-10-10 签署，修改 CCP §§ 415.20、415.45、417.10、417.40、473、473.5、585、1166，2027-01-01 施行；立法摘要把合理勤勉定义为至少三次、三个不同日期、三个不同时段（[legiscan AB 747](https://legiscan.com/CA/text/AB747/2025)、[Romo Law Group](https://romolawgroup.com/blog/california-ab-747-service-of-process-default-judgment-2027/)、[司法委员会 SPR26-08](https://courts.ca.gov/system/files/itc/spr26-08.pdf)）；SB 85 见 [legiscan SB 85](https://legiscan.com/CA/text/SB85/2025)；AB 2042 见 [CalMatters](https://calmatters.digitaldemocracy.org/bills/b-29760)。条款编号和照片要求的确切文字各来源表述不一，原文未能打开，补写前请对照现行条文。",
+   "lens": "scope"
+  },
+  {
+   "file": "C-1",
+   "code": "C.1",
+   "topic": "加州框缺英文规则行（3 个框）：送达期限与异议、送达方式、通知与收件确认书；陈述意见的机会只有中文",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "3 个加州框都没有英文。建议补：\n(1) C.1「加州：期限、送达异议与送达豁免」\n> In California, the complaint must be served and proof of service filed within 60 days after filing (Cal. Rules of Court, rule 3.110(b)); the court may dismiss if service is not made within 2 years and must dismiss if it is not made within 3 years (`CCP §§ 583.210, 583.250, 583.420`). The defendant must respond within 30 days after service is complete and challenges service by a motion to quash (`CCP §§ 412.20, 418.10`).\n(2) C.1(a)「加州：送达方式」\n> Unlike Rule 4(e), California permits substituted service on an individual only after reasonably diligent attempts at personal delivery. The papers are left at the defendant's dwelling, usual place of business, or usual mailing address with a competent member of the household or a person apparently in charge, at least 18 years old, who is told their contents; a copy is then mailed, and service is complete on the 10th day after mailing (`CCP § 415.20(b)`).\n(3) C.2「加州：通知与收件确认书」\n> California has no waiver of service. Under `CCP § 415.30`, the summons and complaint may be mailed with a notice and acknowledgment of receipt; service is complete when the defendant signs the acknowledgment, the time to respond remains 30 days, and a defendant who fails to return it within 20 days is liable for the reasonable expenses of later service.\n\n另外，官方范围 III.C “Opportunity to be heard” 对应的 `####` 陈述意见的机会（第 489–504 行）只有中文，C.1(a) 规则框的英文只写了 Mullane 的通知标准。建议在 *Doehr* 一段后加：\n> Due process requires notice and an opportunity to be heard before a prejudgment seizure of property. Under *Connecticut v. Doehr*, the court weighs the private interest affected, the risk of erroneous deprivation and the value of additional safeguards, and the interest of the party seeking the remedy, with due regard for any ancillary government interest.",
+   "evidence": "C-1.md 的 3 个加州框（第 365、926、1140 行）均无 `> ` 行；全文件英文只有第 64、410、973 行三个 `:::rule` 框；`opportunity to be heard` 只作为术语出现在第 491 行的括号里。中文数字（60 天/2 年/3 年、30 天、第 10 天、20 天、§ 1013 的 5/10/20 天）已核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-1",
+   "code": "C.1",
+   "topic": "Rule 60(c)(1) 的 reasonable time 写作「合理时间」，M.1、M.2、L.6 写「合理期间」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.1 写「Coney Island Auto Parts Unlimited, Inc. v. Burton（2026 年）判定，Rule 60(c)(1) 的“合理时间”也适用于依 Rule 60(b)(4) 提出的动议」，加州部分写「被告可以在合理时间内请求撤销（CCP § 473.5）」。同一判决在 M.1 写作「Rule 60(c)(1) 的“合理期间”」，M.2 的表和 L.6 讲 Rule 60、CCP § 473 时一律写「合理期间」。C.1 两处应改为「合理期间」。",
+   "evidence": "Grep：C-1 C.1「合理时间」×2；「合理期间」M-1×8 行、L-3×30 行、L-2×6 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.1(a)",
+   "topic": "hearing 写作「听审」，与 F.2 对同一组判例的表述不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.1(a)「陈述意见的机会」部分（Sniadach、Fuentes、Mitchell、Di-Chem、Doehr 的表格、规则框和例题）把 hearing 写作「听审」12 处，如「不经通知和听审」「可以先扣押后听审」「及时的事后听审」「给予听审的机会」。F.2 讲同一组判例时写「事先通知被告并给予听证的机会」「先扣押后听证」「不经事先通知和听证就扣押工资」，全科其余章节也写「听证」。C.1(a) 的 12 处应改为「听证」。",
+   "evidence": "Grep：C-1「听审」C.1(a)×12，「听证」0 处；F-1 F.2 相应句子均为「听证」。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.1(a)",
+   "topic": "Hanna v. Plumer 的交叉引用指向 E.1，内容在 E.1(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "C.1(a) 讲 Hanna v. Plumer 案时写「最高法院认定送达有效（见 [[E.1]]）」。E.1 本节只在讲 Erie 原则的两项目的时提到 Hanna；该案的送达事实和「联邦规则直接规定时适用联邦规则」的分析在 E.1(a)（「联邦规定直接适用的情形」、例题「留交同住的妻子」、主要判例表）。应改为「见 [[E.1(a)]]」。C.1 另一处「这是 Erie 原则的适用，见 [[E.1(a)]]」已经指向子节。",
+   "evidence": "Grep「Hanna」：E-1 E.1×1（两项目的），E.1(a)×5；C-1 C.1(a) 在 06:48 UTC 仍为 [[E.1]]。",
+   "lens": "consistency"
+  }
+ ],
+ "J-2": [
+  {
+   "file": "J-2",
+   "code": "J.9",
+   "topic": "提纲 VII.A 初始披露：`CCP § 2016.090` 的日落条款已经删除（SB 66）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "J.9 加州框末段写“该条附有日落条款，原定到 2027 年 1 月 1 日失效并恢复旧规则，除非立法机关延长；引用时应当核对该条的现行文本”，把现行法留成了悬案；今天已过 2027 年 1 月 1 日，读者无从判断表格里的规则是否仍然有效。2025 年的 SB 66（Stats. 2025, ch. 50，2025-07-14 入册）已经删除 2027 年 1 月 1 日的废止日期，经要求才进行的初始披露成为常设制度。应把这一句改为：这些规则由 2023 年的立法（SB 235）写入，适用于 2024 年 1 月 1 日以后起诉的民事案件；该条原附 2027 年 1 月 1 日失效的日落条款，2025 年的 SB 66 已将其删除。在此之前，加州的初始披露只有在全体当事人约定并经法院命令时才进行。表格中的各项内容（任何一方要求即启动、60 天、范围及于与诉讼标的相关的知情人和文件、保险和补偿合同、不适用的案件）不需要改。",
+   "evidence": "J-2.md:1542。联网检索：SB 66 于 2025-07-14 入册为 Stats. 2025, ch. 50，立法摘要写明删除 2027-01-01 的废止日期、使该条长期有效（[legiscan SB 66](https://legiscan.com/CA/text/SB66/2025)）；Proskauer 2025 年 9 月的文章题为“Compulsory Initial Disclosures are Here to Stay in California”（[链接](https://www.proskauer.com/blog/compulsory-initial-disclosures-are-here-to-stay-in-california-now-what)）。个别旧文章仍把废止日期写作未决，已过时。原文未能直接打开核对。",
+   "lens": "scope"
+  },
+  {
+   "file": "J-2",
+   "code": "J.8",
+   "topic": "加州框缺英文规则行（6 个框）：证言录取传唤令、电子存储信息、毁灭证据、答复的宣誓确认、强制发现与制裁、初始披露",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "6 个加州框都没有英文。建议补：\n(1) J.5「加州：证言录取传唤令」\n> In California, a deposition notice alone compels the attendance of a party and of a party's officer, director, managing agent, or employee (`CCP § 2025.280`); a nonparty must be served with a deposition subpoena. An organization named as deponent must designate the persons most qualified to testify on its behalf (`CCP § 2025.230`).\n(2) J.6「加州：电子存储信息的发现」\n> California's rules on electronically stored information largely track the federal rules, but documents produced must be identified with the specific request to which they respond, and the reasonable expense of translating data compilations into usable form is borne by the demanding party (`CCP § 2031.280`).\n(3) J.6(a)「加州：毁灭证据的后果」\n> California has no counterpart to Rule 37(e) and recognizes no tort cause of action for spoliation of evidence. The remedies are discovery sanctions under `CCP § 2023.030` and the adverse inference permitted by `Evid. Code § 413`.\n(4) J.7(a)「加州：答复的宣誓确认与滥用发现的制裁」\n> California has no counterpart to Rule 26(g). Responses to interrogatories, inspection demands, and requests for admission must be verified under oath by the party unless they contain only objections, and misuse of the discovery process is sanctionable under `CCP §§ 2023.010` and `2023.030`.\n(5) J.8「加州：强制发现与制裁」\n> In California, a party that fails to serve a timely response waives all objections, including privilege and work product, and a motion to compel a response has no deadline. A motion to compel further responses must be made within 45 days after service of the verified response, with a meet and confer declaration, and the court must impose a monetary sanction on the losing party unless that party acted with substantial justification.\n(6) J.9「加州：经要求才进行的初始披露」（先按本报告 J.9 一条核对 § 2016.090 的现行文本，再定这一句）\n> Unlike Rule 26(a)(1), California does not require automatic initial disclosures; under `CCP § 2016.090`, each party must make them within 60 days after any party demands them.",
+   "evidence": "J-2.md 的 6 个加州框（第 404、606、774、941、1289、1529 行）均无 `> ` 行。中文内容（§§ 2025.230、2025.280、2031.280、2023.010、2023.030、45 天、PricewaterhouseCoopers）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "J-2",
+   "code": "J.9",
+   "topic": "CCP § 2016.090 的日落日期（2027 年 1 月 1 日）已过，加州初始披露的规则需要按现行条文定稿",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "J.9 加州框（J-2 第 1529–1543 行）和 J.2 加州框（J-1 第 644–657 行表格“初始披露”一行及第 655 行的说明）都把“任何一方提出要求后 60 天内披露”写成现行规则，同时提示该条“原定 2027 年 1 月 1 日失效……引用时应当核对该条的现行文本”。本书的日期已经过了这一天，“Initial disclosures” 又是官方范围 VII.A 单列的一项，读者需要一个确定的规则。本环境只能访问 Cornell LII，查不到加州法典，我无法核实立法机关是否延长，请编辑核对后二选一定稿：\n(a) 已经延长或删除日落条款的：保留现有表格，删去“原定……失效”“应当核对”的提示，写明延长后的期限。\n(b) 没有延长的：2027 年 1 月 1 日起恢复旧规则，即初始披露只在全体当事人约定并经法院命令后进行，各方在法院命令后 45 天内披露；内容限于披露方可能用来支持自己的请求或抗辩的知情人和文件（仅用于弹劾的除外），以及保险协议和可能使他人负担判决的赔偿、补偿合同（这是我对 2020–2023 年条文的记忆，请以现行条文为准）。J-2 表格的“启动”“期限”“知情人和文件”三行和 J-1 表格的“初始披露”一行相应改写。\n不论哪一种，论述题要写的对比不变，英文按核对结果选用：\n> Unlike Rule 26(a)(1), California does not require automatic initial disclosures. Under `CCP § 2016.090`, they are made only on a party's demand, within 60 days.（或者：only on stipulation of all parties and court order, within 45 days of the order.）",
+   "evidence": "J-2.md 第 1542 行、J-1.md 第 655 行原文；系统日期为 2027-01-02。该条不在 Cornell LII 的收录范围内，未能联网核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "J-2",
+   "code": "J.5",
+   "topic": "Request for Production 写作「文件提交请求」，与术语表和 J.4 不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "J-2 把 Rule 34 的 request for production 一律写作「文件提交请求」，共 25 处（J.5×6、J.6×1、J.7×3、J.7(a)×1、J.8×11、J.9×3），例如 J.5「文件提交请求见 [[J.4]]」「向该当事人提出文件提交请求」。术语表定为「文件出示请求」，主讲节 J.4 以及 J-1 全文、J-3、A.1、K.1(a) 都写「文件出示请求」。J-2 的 25 处应全部改为「文件出示请求」。",
+   "evidence": "Grep：「文件提交请求」25 处全部在 J-2；「文件出示请求」见 A-1×1、J-1×27 行、J-3×9 行、K-1×1；glossary/civpro.tsv 第 485 行 Request for Production 文件出示请求。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.6",
+   "topic": "litigation hold、cost-shifting、burden of proof 的译名与术语表和 J.1、L.6 不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "(1) J.6 小标题「保存义务与诉讼保全通知」、正文「**诉讼保全通知**（litigation hold）」、时间线「发出诉讼保全通知」、例题「及时发出了诉讼保全通知」共 4 处：术语表和 J.1 都是「**诉讼保存通知**（litigation hold）」；「保全」在本书另指判决前的财产保全措施（F.2），应改为「诉讼保存通知」。(2) J.6「由请求方负担一部分或全部费用的安排称为**费用分担**（cost-shifting）」：术语表 Cost-Shifting 译「费用转移」，L.6 也写「费用转移」，应改为「**费用转移**（cost-shifting）」。(3) J.6 加州部分「举证责任、正当理由和附条件命令的安排与联邦相同」：术语表 Burden of Proof 译「证明责任」，全科讲美国法时都写「证明责任」，应改为「证明责任」。",
+   "evidence": "Grep：「诉讼保全通知」J-2 J.6×4，「诉讼保存通知」J-1 J.1×1 和术语表第 321 行；「费用分担」J-2 J.6×1，「费用转移」L-3 L.6×3 和术语表第 120 行；「举证责任」讲美国法的只有 J-2 J.6、J-3 J.10 两处（另 3 处在与中国法对照的说明里），「证明责任」68 行，分布在 15 个文件；术语表第 62 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.6(a)",
+   "topic": "Rule 37(e) 的三个术语与 H.3、J.1 和术语表不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "J.6(a) 与 H.3 讲的是同一条 Rule 37(e)，用词却不同：(1)「**不利推定指示**（adverse inference instruction）」「不利推定」共 15 处（J.6×1、J.6(a)×14）；H.3 和术语表是「不利推论指示」，J.1 是「不利推论」。应统一为「不利推论指示」「不利推论」。Rule 37(e)(2)(A) 中法院「推定灭失的信息对该方不利」这一动词用法可以保留，H.3 也这样写。(2)「对方是否受到**损害**（prejudice）」：术语表 Prejudice 译「不利影响」，H.3 写「受到不利影响（prejudice）」，应改为「**不利影响**（prejudice）」。(3)「**剥夺对方使用的故意**（intent to deprive）」及其后两处：术语表和 H.3 是「**剥夺使用的故意**」，应改。规则的实质内容两处一致（合理措施、无法恢复或替代、有不利影响时的补救以必要为限、只有故意才可以作不利推论指示或驳回起诉、缺席判决），不必改。",
+   "evidence": "Grep：「不利推定」只在 J-2（J.6×1、J.6(a)×14）；「不利推论」H-1 H.3×1、J-1 J.1×4；H.3 原文「向陪审团作出不利推论指示（adverse inference instruction）」「受到不利影响（prejudice）」「**剥夺使用的故意**（intent to deprive）」；「剥夺对方使用的故意」J-2 J.6(a)×3；术语表第 15、424、277 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.5",
+   "topic": "传唤令部分四个术语与术语表、J.3、J.4、J.8 不一致，另有一处判例名称",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) J.5「习惯上称**附交件传唤令**（subpoena duces tecum）」和同节「功能上接近附交件传唤令」：术语表和 J.3、J.4 是「**文件传唤令**（subpoena duces tecum）」，应改。(2) J.5 三处「向履行地法院申请强制令」（正文、图注、例题）：应改为「申请强制发现令」或「提出强制发现动议」，与 J.8、H.3 和术语表 Motion to Compel 强制发现动议一致。(3) J.5「履行地法院可以把动议**移送**给审理本案的法院（Rule 45(f)）。移送之后…」、图中「移送动议」、J.8 表「履行地法院，可以移送（见 [[J.5]]）」共 4 处：Rule 45(f) 是 transfer，术语表 Transfer 译「移转」，「移送」在本书专指 removal，应改为「移转」。(4) J.7「Rule 26(g) 为发现文件另设了**发现签署证明**（discovery certification）」：术语表、J.7 节标题和 H.3 都是「发现文件的签署证明」，加粗定义应改为「**发现文件的签署证明**（discovery certification）」。(5) J.8 案名写「National Hockey League v. Metropolitan Hockey Club」，K.1(b) 写「…Metropolitan Hockey Club, Inc.」，建议补上「, Inc.」使两处一致。",
+   "evidence": "Grep：「附交件传唤令」J-2 J.5×2，「文件传唤令」J-1 J.3×1、J.4×2；J-2「强制令」J.5×3，J-2 自己在 J.8 写「强制发现令」8 行；J-2「移送」J.5×3、J.8×1；「发现签署证明」J-2 J.7×1；术语表第 552、346、580、479、157 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.9",
+   "topic": "hearing 写作「听审」，全科其余章节写「听证」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "J-2 把 hearing 写作「听审」10 处：J.5 七处（「出席庭审、听审或证言录取」等，对应 Rule 45 的 trial, hearing, or deposition）、J.7(a) 一处（加州部分「法院经通知和听审」）、J.9 两处（「不得在动议、听审或庭审中使用未披露的证人或信息」及图中同句）。全科其余章节约 160 处都写「听证」，例如 J.3「在庭审或听证中使用」、G.1「在听证或庭审中提出的除外」、F.1 和 F.2「经通知和听证」、M.2、L.3；其他科目也统一用「听证」。J-2 的 10 处应全部改为「听证」。",
+   "evidence": "Grep：「听审」J-2 J.5×7、J.7(a)×1、J.9×2；全科「听证」159 处，见 F-1、M-1、I-2、L-1、N-1、G-1、H-1、O-1、J-1、O-2、B-1。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.9",
+   "topic": "2027 年 1 月 1 日之后加州初始披露规则（CCP § 2016.090）的表述",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "与 J-1.md 同一问题：加州框“经要求才进行的初始披露”末段的日落条款说明，请与 J-1.md 的写法保持一致（两种规则各是什么、日落日期、答题时点明依据的版本；不要断言是否已延长）。",
+   "lens": "manual"
+  },
+  {
+   "file": "J-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 48 行：“…附交件传唤令（Subpoena Duces Tecum）”，术语表作“文件传唤令”。原文：- 提供其**占有、保管或控制**（possession, custody, or control）之下的文件、电子存储信息或有形物，供检查、复制、测试或取样。要求提供文件的传唤令\n- 第 445 行：“…诉讼保全通知（Litigation Hold）”，术语表作“诉讼保存通知”。原文：履行保存义务的通常办法是发出**诉讼保全通知**（litigation hold）。它是当事人内部的指令，与法院裁定的证据保全无关：当事人书面通知掌握有关信息的员工和信息技术部门保\n- 第 540 行：“…费用分担（Cost-Shifting）”，术语表作“费用转移”。原文：费用方面的出发点是答复方自行负担答复发现请求的费用（*Oppenheimer Fund, Inc. v. Sanders*）。由请求方负担一部分或全部费用的安排称为**费用分担**\n- 第 694 行：“…损害（Prejudice）”，术语表作“不利影响”。原文：前提具备之后，法院能够采取的措施取决于两项认定：对方是否受到**损害**（prejudice），当事人是否具有**剥夺对方使用的故意**（intent to deprive）。\n- 第 694 行：“…夺对方使用的故意（Intent to Deprive）”，术语表作“剥夺使用的故意”。原文：前提具备之后，法院能够采取的措施取决于两项认定：对方是否受到**损害**（prejudice），当事人是否具有**剥夺对方使用的故意**（intent to deprive）。\n- 第 707 行：“…不利推定指示（Adverse Inference Instruction）”，术语表作“不利推论指示”。原文：- 给陪审团**不利推定指示**（adverse inference instruction），指示其可以或者必须推定该信息对失职方不利；\n- 第 795 行：“…发现签署证明（Discovery Certification）”，术语表作“发现文件的签署证明”。原文：发现文件在当事人之间往来，使用之前不提交法院（`Rule 5(d)(1)(A)`），`Rule 11` 对提交法院的文书所要求的证明管不到它们。`Rule 26(g)` 为发现文件\n- 第 1471 行：“…自动排除规则（Automatic Exclusion）”，术语表作“自动排除”。原文：没有按 `Rule 26(a)` 披露或者没有按 `Rule 26(e)` 补充的，适用**自动排除规则**（automatic exclusion）：该方不得在动议、听审或庭审中"
+  }
+ ],
+ "J-1": [
+  {
+   "file": "J-1",
+   "code": "J.2",
+   "topic": "`CCP § 2016.090` 的日落条款（J.2 加州框中的同一句话）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "J.2 加州框“加州：发现的开始与截止”第三段写“这一修正附有日落条款，原定 2027 年 1 月 1 日失效，失效后恢复为当事人约定并经法院命令才适用；立法机关是否延长，须查对现行条文”。与 J.9 同步改为：该条原附 2027 年 1 月 1 日失效的日落条款，2025 年的 SB 66（Stats. 2025, ch. 50）已将其删除，经要求的初始披露是常设制度（见 [[J.9]]）。",
+   "evidence": "J-1.md:655；依据同 J.9 一条。",
+   "lens": "scope"
+  },
+  {
+   "file": "J-1",
+   "code": "J.1",
+   "topic": "加州框缺英文规则行（5 个框）：发现范围与隐私、发现的开始与截止、证言录取、录取中的异议、各手段的数量限制",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) J.1「加州：发现范围、隐私与证据的毁弃」\n> In California, a party may obtain discovery of any nonprivileged matter that is relevant to the subject matter of the pending action, if the matter is itself admissible or appears reasonably calculated to lead to the discovery of admissible evidence (`CCP § 2017.010`). Proportionality is not part of the definition of scope, and discovery that intrudes on the state constitutional right of privacy requires the court to balance the seriousness of the intrusion against the need for the information.\n(2) J.2「加州：发现的开始与截止」\n> California has no discovery conference requirement: a defendant may begin discovery at once, while a plaintiff must wait 10 days (written discovery) or 20 days (deposition notices) after service of the summons or the defendant's appearance. Discovery must be completed 30 days, and discovery motions heard 15 days, before the initial trial date (`CCP § 2024.020`).\n(3) J.3「加州：证言录取」\n> In a California unlimited civil case the number of depositions is not limited, but a natural person may be deposed only once, and the examination is limited to 7 hours of total testimony, subject to statutory exceptions (`CCP §§ 2025.290, 2025.610`). A deposition requires at least 10 days' notice and must be taken within 75 miles of the deponent's residence, or within the county where the action is pending and 150 miles of the residence (`CCP §§ 2025.250, 2025.270`).\n(4) J.3(a)「加州：录取中的异议」\n> Under `CCP § 2025.460`, objections based on privilege or work product, and objections to curable defects such as the form of a question, are waived unless made at the deposition; objections to competency, relevancy, materiality, or admissibility are preserved without being made. A motion to compel an answer must be made within 60 days after completion of the deposition record (`CCP § 2025.480`).\n(5) J.4「加州：各种发现手段的数量与期限」\n> In a California unlimited civil case, a party may propound 35 specially prepared interrogatories and 35 requests for admission that do not relate to the genuineness of documents, and more only with a supporting declaration; inspection demands are unlimited. Unlike Rule 36, unanswered requests are not automatically admitted: the requesting party must move for an order that they be deemed admitted (`CCP § 2033.280`).",
+   "evidence": "J-1.md 的 5 个加州框（第 372、644、923、1128、1519 行）均无 `> ` 行。中文数字（10/20 天等待期、30/15 与 15/10 天截止、7 小时、75/150 英里、35 项、45 天、60 天）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "J-1",
+   "code": "J.4",
+   "topic": "加州的身体、精神检查：法院许可的标准、精神检查的特别限制和律师到场规则没有写",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "J.4 加州框（J-1 第 1527、1534 行）只写了“人身伤害案件的被告可以凭书面要求对原告作 1 次身体检查；其他身体检查和一切精神检查须经法院许可”，没有写法院凭什么标准许可。“Physical and mental exams” 是官方范围 VII.B.4 单列的一项，原告主张精神损害、被告申请精神检查是现成的论述题事实。建议在该框“身体或精神检查”一项补上：\n(1) 前提。有关的身体或精神状况必须处于争议中（in controversy，`CCP § 2032.020(a)`）。\n(2) 凭要求进行的检查。要求须写明时间（送达要求后至少 30 天）、地点、方式、条件、范围、性质和检查医生的身份与专科，原告在 20 天内答复（`CCP §§ 2032.220, 2032.230`）。\n(3) 须经许可的检查。其他身体检查和一切精神检查须经动议取得法院许可；动议写明检查的时间、地点、方式、条件、范围、性质和检查人的身份与专科，并附善意协商的声明（`CCP § 2032.310`）；法院只在有正当理由（good cause）时准许（`CCP § 2032.320(a)`）。\n(4) 精神检查的特别限制。原告约定不主张超出所称身体伤害通常伴随的程度的精神和情绪痛苦，并且不在庭审中就这种通常的痛苦提出专家证言的，除非有特殊情形（exceptional circumstances），法院不得命令精神检查（`CCP § 2032.320(b)–(c)`）。原告主张持续的严重精神痛苦的，其精神状况即处于争议中（*Vinson v. Superior Court*）。精神检查须由执业医师，或者有心理学博士学位并有至少 5 年诊断经验的临床心理学家进行（`CCP § 2032.020(c)`）。\n(5) 到场与记录。受检人的律师或其代表可以到场旁观身体检查并录音或速记（`CCP § 2032.510`，框内已有）；精神检查时律师没有到场的权利，检查人和受检人都可以录音（`CCP § 2032.530`；*Vinson*）。\n英文（放在这一项后面）：\n> In California, a defendant in a personal injury case may demand one physical examination of the plaintiff without leave of court; any other physical examination and every mental examination requires a court order on a showing of good cause, and the condition must be in controversy (`CCP §§ 2032.020, 2032.220, 2032.310, 2032.320`). Absent exceptional circumstances, the court may not order a mental examination if the plaintiff stipulates that no claim is made for mental and emotional distress beyond that usually associated with the physical injuries claimed and that no expert testimony on that distress will be offered.\n条文细节按我对 CCP 第 2032 章的记忆写出，本环境查不到加州法典原文，写入前请核对款号。",
+   "evidence": "J-1.md 第 1519–1537 行加州框全文已读；grep “2032”“精神检查”“正当理由” 在 J-1 中涉及加州的只有第 1527、1534 行，good cause 和 in controversy 的标准只出现在联邦 Rule 35 部分（第 1141、1172、1289–1313 行）。",
+   "lens": "essay"
+  },
+  {
+   "file": "J-1",
+   "code": "J.3",
+   "topic": "J.2 至 J.4 中强制发现令、移转、听证三个术语的写法与本章其他节和术语表不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) J.3「法院不必先作出强制令，可以直接制裁」「法院可以直接制裁，不必先有强制令」、J.4「请求方可以不经强制令直接申请制裁」共 3 处：这里说的是强制发现的命令，J.8 和 H.3 写「强制发现令」，术语表 Motion to Compel 译「强制发现动议」，应改为「强制发现令」。(2) J.3「有关动议移送之后，签发法院也可以」、J.4「该法院可以在受传唤人同意或有特殊情况时移送给签发法院」：Rule 45(f) 是 transfer，术语表 Transfer 译「移转」，「移送」是 removal 的专用译名（A.8、A.9），应改为「移转」。(3) hearing 写作「听审」6 处：J.2 三处（「起诉之前保存证言的听审通知」「听审之日」）、J.3 两处（「申请书和听审通知至迟在听审日之前 21 天送达」）、J.4 一处（「除非对方在听审之前送达了实质上合规的答复」）；同一文件 J.3、J.3(a) 写「在庭审或听证中使用」，全科其余章节写「听证」，应统一为「听证」。",
+   "evidence": "06:53 UTC Grep：J-1「强制令」J.3×2、J.4×1；「移送」J.3×1、J.4×1；「听审」J.2×3、J.3×2、J.4×1；「听证」J.3×1、J.3(a)×1。术语表第 346、580、479 行。J-1 此刻正被其他编辑修改，J.2 的三处是刚写入的。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-1",
+   "code": "J.5",
+   "topic": "2027 年 1 月 1 日之后加州初始披露规则（CCP § 2016.090）的表述",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "J-1.md 和 J-2.md 的加州框都写：CCP § 2016.090 经 2023 年立法修正后，一方提出要求即须在 60 天内初始披露，该修正附日落条款，原定 2027 年 1 月 1 日失效，“是否延长，须查对现行条文”。读者使用本书时已在 2027 年。请把这句话写得对读者更有用：先写清两种可能的规则各是什么（要求即披露的 2024–2026 年规则；当事人约定并经法院命令才披露的旧规则），再写明日落条款定在 2027 年 1 月 1 日、立法机关如已延长则继续适用前一种，并提示答题时点明所依据的版本。本环境无法核对加州法典原文，不要断言已经延长或没有延长。",
+   "lens": "manual"
+  },
+  {
+   "file": "J-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 715 行：“…主持人员（Officer）”，术语表作“高级职员”。原文：接受录取的人称为**被录取人**（deponent），可以是当事人，也可以是非当事人，下文统称证人。录取在**主持人员**（officer）面前进行。主持人员是依法有权主持宣誓的人"
+  }
+ ],
+ "L-1": [
+  {
+   "file": "L-1",
+   "code": "L.3",
+   "topic": "提纲 VIII.C 简易判决：加州动议通知期中电子送达的 2 个法院工作日延长已取消（AB 540）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "L.3 加州框“送达方式对通知期的影响”一行写“适用电子送达延长期的，增加 2 个法院工作日”，其上的时间线图注写“邮寄或电子送达动议通知的，通知期相应延长”。AB 540（Stats. 2026, ch. 263）自 2027 年 1 月 1 日起删除了 `CCP § 1010.6` 中电子送达加 2 个法院日的规定，并在 `§ 437c(a)(2)` 的隔夜递送一项中写明“不包括电子送达”。应改为：听证前 ==81 天==的通知期不变；以邮寄送达的，寄往加州境内、美国其他州、美国境外分别增加 5 天、10 天、20 天；以传真、快递或其他隔夜递送方式送达的，增加 2 个法院日；电子送达自 2027 年起不再增加时间。图注改为“邮寄、传真或隔夜递送的，通知期相应延长；电子送达不延长”。该法没有过渡条款，2026 年 12 月以电子方式送达、期限落在 2027 年的文书如何计算，来源中未见定论，不必写入。",
+   "evidence": "L-1.md:1297、1314；全科 grep “法院工作日|1010.6” 只有这两处相关。联网检索：[JD Supra：AB 540 Ends the Two-Court Day Extension for E-Service](https://www.jdsupra.com/legalnews/ab-540-ends-the-two-court-day-extension-2494460/)、[Blackletter：California Summary Judgment Deadlines 2027](https://blackletterapc.com/insights/california-summary-judgment-deadlines-2027-ab-540/)。该法 2026 年通过，在我的知识截止日期之后，只有检索结果为据，原文未能打开核对。",
+   "lens": "scope"
+  },
+  {
+   "file": "L-1",
+   "code": "L.2",
+   "topic": "提纲 V.D 反SLAPP动议：不适用的情形、审理时间和上诉期间的程序中止",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "L.2 的两个反SLAPP加州框已经写清两步审查、四类受保护行为、60 天、发现中止、律师费、可以立即上诉和 `§ 425.17` 的豁免。缺下列几条，其中前两条是主要的例外：\n（1）公诉机关的执法诉讼不适用：以加州人民的名义、由州检察长、地区检察官或市检察官作为公诉人提起的执法诉讼，不得对其提出反SLAPP动议（`CCP § 425.16(d)`）。\n（2）违法行为例外：被告承认，或者证据确定无疑地表明，所主张的言论或请愿行为本身在法律上是违法的（例如敲诈勒索），该行为不受保护，动议在第一步即不成立（*Flatley v. Mauro* (2006) 39 Cal.4th 299）。行为是否违法仍有争议的，留到第二步处理。\n（3）“公共利益”的判断：适用兜底类别 `§ 425.16(e)(4)` 时，法院先确定言论涉及什么公共议题，再看言论与该议题的公共讨论之间的功能联系，要结合发言人、受众和目的等语境（*FilmOn.com Inc. v. DoubleVerify Inc.* (2019) 7 Cal.5th 133）；私下向付费客户提供的商业报告不因话题重要就受保护。\n（4）审理时间：动议送达后 ==30 天==内排期听证，法院日程不允许的除外（`§ 425.16(f)`）。\n（5）上诉期间：对不准许动议的裁定提起上诉的，初审法院就受动议影响的诉因的实体程序自动中止（*Varian Medical Systems, Inc. v. Delfino* (2005) 35 Cal.4th 180）。\n（6）原告不能在动议提出后靠修改起诉状躲开动议（*Simmons v. Allstate Insurance Co.* (2001) 92 Cal.App.4th 1068）；原告自愿撤诉的，法院仍可就被告的律师费作出裁定。",
+   "evidence": "L-1.md:934–994；全科 grep “Flatley|Varian|FilmOn|425.16(d)|425.16(f)|Simmons” 均无结果，只有 O-1.md:372、950 提到该裁定可以上诉。联网检索未发现 2025、2026 年对 § 425.16 的实质修正（最近一次是 Stats. 2024, ch. 444）。",
+   "lens": "scope"
+  },
+  {
+   "file": "L-1",
+   "code": "L.1",
+   "topic": "加州框缺英文规则行（9 个框）：一般抗辩书、各项异议的提出方式、诉答判决动议、特别抗辩书、删除动议、反SLAPP动议及两步审查、简易判决",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "抗辩书、反SLAPP动议和 `CCP § 437c` 是本章导语点名的加州论述题重点，9 个加州框都没有英文。建议在各框末尾补：\n(1) L.1「加州：一般抗辩书的审查」\n> A general demurrer tests the legal sufficiency of the complaint on its face and on matters subject to judicial notice; the court assumes the truth of properly pleaded facts but not of contentions, deductions, or conclusions of law (*Blank v. Kirwan*). It is an abuse of discretion to sustain a demurrer without leave to amend if there is a reasonable possibility that the defect can be cured by amendment.\n(2) L.1(a)「加州：各项异议的提出方式」\n> In California, lack of personal jurisdiction and defective service are raised by a motion to quash, improper venue by a motion to transfer, and forum non conveniens by a motion to stay or dismiss. Grounds for special demurrer are waived unless raised by demurrer or answer, but failure to state a cause of action and lack of subject-matter jurisdiction are never waived (`CCP § 430.80`).\n(3) L.1(b)「加州：审前质疑诉状的程序」\n> A demurrer must be filed within 30 days after service of the complaint, and before filing a demurrer or a motion for judgment on the pleadings the moving party must meet and confer in person, by telephone, or by video conference (`CCP §§ 430.40, 430.41, 439`). After answering, a defendant may move for judgment on the pleadings on the ground that the complaint does not state a cause of action or that the court lacks subject-matter jurisdiction (`CCP § 438`).\n(4) L.2「加州：以特别抗辩书指出诉状含糊」\n> California has no motion for a more definite statement; a defendant attacks an uncertain, ambiguous, or unintelligible pleading by special demurrer (`CCP § 430.10(f)`). The objection is waived unless raised by demurrer or answer and is not available in a limited civil case.\n(5) L.2「加州：普通删除动议」\n> A California motion to strike reaches irrelevant, false, or improper matter and any part of a pleading not drawn or filed in conformity with law, a court rule, or a court order (`CCP § 436`). It is the usual means of striking a prayer for punitive damages that is not supported by facts showing malice, oppression, or fraud.\n(6) L.2「加州：反SLAPP特别删除动议」\n> Under `CCP § 425.16`, a defendant may file a special motion to strike a cause of action arising from protected speech or petitioning activity within 60 days after service of the complaint, and filing the motion stays discovery. A prevailing defendant is entitled to attorney's fees and costs, and an order granting or denying the motion is immediately appealable.\n(7) L.2「加州：反SLAPP动议的两步审查」\n> The court applies a two-step test. The defendant must first show that the claim arises from an act in furtherance of the right of petition or free speech in connection with a public issue (`CCP § 425.16(e)`); the burden then shifts to the plaintiff to establish a probability of prevailing, that is, a legally sufficient claim supported by a prima facie showing of facts. If the plaintiff fails, the claim is stricken.\n(8) L.3「加州：被告不能只指出原告没有证据」\n> Unlike a federal defendant under *Celotex*, a California defendant moving for summary judgment may not simply point out the absence of evidence: it must present evidence that negates an element of the cause of action or shows that the plaintiff does not possess, and cannot reasonably obtain, needed evidence (*Aguilar v. Atlantic Richfield Co.*). The burden then shifts to the plaintiff to show a triable issue of material fact (`CCP § 437c(p)(2)`).\n(9) L.3「加州：简易判决与简易裁决」\n> Under `CCP § 437c`, a summary judgment motion must be served at least 81 days before the hearing, the hearing must be held at least 30 days before trial, and each side must file a separate statement of material facts. Summary adjudication is proper only if it completely disposes of a cause of action, an affirmative defense, a claim for punitive damages, or an issue of duty.",
+   "evidence": "L-1.md 的 9 个加州框（第 324、579、760、917、921、934、981、1276、1309 行）逐框扫描均无 `> ` 行；本文件的 `> ` 行都在联邦规则的 `:::rule` 框里。中文内容已读全文并核对（60 天、发现中止、§ 425.16(e) 四类、Aguilar、81/20/11/30 天等无误）。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-1",
+   "code": "L.2",
+   "topic": "反SLAPP动议：听证期限、违法行为例外、原告事后修改或撤诉的后果没有写",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "L.2 的两个反SLAPP加州框、流程图和例题（L-1 第 934–993 行）已经写了两步审查、四类受保护行为、60 天、发现中止、律师费、上诉和法定豁免，足够写论述题的主干。下面三点是反SLAPP题里常见的追问，建议在「反SLAPP动议的两步审查」框里各加一句：\n(1) 听证。书记官应当把动议排在动议送达后 30 天内听证，法院日程确有需要的除外（`CCP § 425.16(f)`）。\n(2) 违法行为例外。被告承认、或者证据无可争辩地表明其言论或请愿行为在法律上属于违法（例如敲诈勒索）的，该行为不受保护，第一步即不成立（*Flatley v. Mauro*）。\n(3) 原告不能用修改或撤诉回避动议。动议提出之后，原告不能通过修改起诉状删去有关主张使动议落空（*Simmons v. Allstate Ins. Co.*）；原告在动议审理前自愿撤诉的，法院仍然可以审查动议本应如何裁定，并据此判给被告律师费（*Liu v. Moore*）。\n可以再带一句：动议被准许之后，原来的被告就前诉提起恶意诉讼或滥用程序之诉的，称为 SLAPPback，适用 `CCP § 425.18` 的特别规则。\n英文：\n> The special motion to strike must be set for hearing within 30 days after service of the motion unless the court's docket requires a later hearing (`CCP § 425.16(f)`). Speech or petitioning activity that is conceded or conclusively shown to be illegal as a matter of law is not protected (*Flatley v. Mauro*), and a plaintiff may not avoid the motion or the fee award by amending or dismissing the complaint after the motion is filed.",
+   "evidence": "L-1.md 第 934–993 行全文已读；grep “Flatley”“425.18”“SLAPPback”“30 天内听证” 在 L-1 中均为 0；E-1 新增的加州框只讲该动议在联邦法院的适用。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- lack of personal jurisdiction：全科有几种译法（…对人管辖欠缺 / …欠缺对人管辖），本文件第 434 行作“…欠缺对人管辖”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "L-3": [
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "加州撤销判决的途径一表：缺少 `§ 473.2`，`§ 473(d)` 未写期限",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "L.6 的图“加州撤销判决的四种途径”和加州框“撤销判决的途径与期限”列了 § 473(b) 裁量救济、律师过错的强制救济、§ 473.5、衡平救济和 § 473(d)。与 M.2 同步补两点：（1）表格“笔误与无效判决”一行加一句：因没有合法送达而无效的判决，依 `§ 473(d)` 申请撤销不受 2 年期限的限制（*California Capital Insurance Co. v. Hoehn* (2024) 17 Cal.5th 207）；联邦一栏可对照 `Rule 60(b)(4)` 须在合理期间内提出（*Coney Island*，本节已有）。（2）增加一行“送达不合法”：`CCP § 473.2`（2027-01-01 施行，适用于该日以后尝试或完成的送达），被告提出送达不合法的证据后，由取得缺席的一方以优势证据证明送达合法，法院须听取证据；详见 [[M.2]]。图的标题相应改为五种途径，或者在图注中说明。",
+   "evidence": "L-3.md:636–672；依据同 M.2 一条。",
+   "lens": "scope"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "提纲 VIII.E 和解要约：`CCP § 998` 对开庭前和解结案的适用（*Madrigal*）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "加州框只讨论“判决”不比要约有利的情形。加州最高法院在 *Madrigal v. Hyundai Motor America* (2025) 17 Cal.5th 592 中判定：原告拒绝（或未在期限内接受）被告的 § 998 要约，后来在开庭前以不比该要约有利的条件和解结案的，同样适用 `§ 998(c)(1)` 的费用转移，即原告不能获偿要约之后的诉讼费用，并须负担被告要约之后的诉讼费用；条文并不要求案件经过审理才结案。这是默认规则，当事人可以在和解协议中另行约定费用的负担。建议在表格“原告胜诉但不比被告的要约有利”一行之后加一行“拒绝要约后以更低数额和解”，联邦栏写“`Rule 68` 以受要约人取得的判决为准”，加州栏写上述规则和案名。",
+   "evidence": "L-3.md:838–852 的加州框和 829–836 的例题；全科 grep “Madrigal” 无结果。联网检索确认判决日期 2025-03-20、引注 17 Cal.5th 592 和结论（[Gibson Dunn 简报](https://www.gibsondunn.com/california-supreme-court-holds-that-plaintiffs-who-refuse-a-section-998-settlement-offer-can-be-liable-for-costs-and-fees-when-they-later-settle-before-trial/)）。",
+   "lens": "scope"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "诉讼费用的一般规则与律师费的美国规则（Rule 54(d)；Alyeska；Buckhannon；Lackey v. Stinnie，2025 年）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "教材只在“判决要约”部分顺带说费用“依 Rule 54(d)(1) 的一般规则处理，原则上判给胜诉方”；“律师费各自负担”只出现在 :::note 的中美比较（L-3:923）和几个例题的事实里，没有作为美国法的规则写出，例外也没有集中列出；Rule 54(d)(2) 只提到 14 天。建议在 L.6“判决要约”之前加一小节“诉讼费用与律师费”（条文已对照 LII）：\n1. 诉讼费用。除联邦成文法、联邦规则或法院命令另有规定外，律师费以外的诉讼费用应当判给胜诉方；对合众国及其官员、机构判付费用以法律允许的为限。书记官可以在通知 ==14 天==后核定费用；当事人可以在其后 ==7 天==内送达动议，请求法院审查书记官的核定（Rule 54(d)(1)）。可以计入的项目以 28 U.S.C. § 1920 为限（教材已列）。\n2. 美国规则（American Rule）。胜诉方原则上不能要求败诉方负担自己的律师费，除非成文法明文授权或者合同有约定；法院不能自行创设“私人检察总长”之类的例外（Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240 (1975)）。公认的例外：成文法的费用转移规定，例如 42 U.S.C. § 1988(b)；合同约定；共同基金，即为一群人取得或保全一笔基金的当事人可以从基金中获偿律师费（Boeing Co. v. Van Gemert；集团诉讼的律师费见 I.8）；对方恶意诉讼或故意违抗法院命令时，法院凭固有权力判付（Chambers v. NASCO，见 H.2）；规则和法律规定的制裁，例如 Rule 11、Rule 37、28 U.S.C. § 1927、§ 1447(c)。\n3. “胜诉方”（prevailing party）。须有法院认可的、持久改变双方法律关系的实体救济，即实体判决或法院批准的合意判令；被告因诉讼压力自愿改变做法的不算，“催化剂理论”已被否定（Buckhannon Board & Care Home, Inc. v. West Virginia DHHR, 532 U.S. 598 (2001)）。原告只取得初步禁令、案件在终局判决前因争议消灭而终结的，也不是 § 1988(b) 意义上的胜诉方：初步禁令只认定很可能胜诉，没有终局地决定请求（Lackey v. Stinnie，2025 年 2 月 25 日）。F.1“性质与目的”可加一句交叉引用。\n4. 程序。律师费请求以动议提出，除非实体法要求把律师费作为损害赔偿的一项在庭审中证明；除法律或法院命令另有规定外，动议须在判决登记后 14 天内提交，写明所依据的判决和据以请求的法律、规则或其他依据，并写明数额或合理的估计（Rule 54(d)(2)(A)–(B)）。律师费动议待决不影响实体判决的终局性和上诉期，除非法院依 Rule 58(e) 另作命令（O.1(a) 已述）。",
+   "evidence": "在 content/civpro 全部文件中 grep：“American rule|美国规则|Alyeska|Buckhannon|Lackey|common fund|共同基金”零命中；“律师费.*各自|各自.*律师费”只命中 L-3:923（:::note 中美比较）和 A-1:1033（金额计算）；“54(d)(1)”只在 L-3:802–819 的 Rule 68 讨论中出现，“书记官.{0,20}核定|tax costs”零命中；F-1 中没有“prevailing party|§ 1988”。条文在 LII /rules/frcp/rule_54 核对；Lackey 在 /supremecourt/text/23-621 核对（判决提要引用 Alyeska、Buckhannon、Sole v. Wyner）；Alyeska 在 /supremecourt/text/421/240 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "Rule 87 民事规则紧急状态：判后动议期限“不得延长”的唯一例外（2023 年 12 月 1 日生效）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "L.6“期限的起算与延长”及其陷阱提示把 Rule 6(b)(2) 写成没有例外的规则（法院不得延长 Rule 50(b)、50(d)、52(b)、59(b)、59(d)、59(e)、60(b) 的期限），O.1(a) 据此说逾期的判后动议一律不能使上诉期重新起算。2023 年 12 月 1 日生效的新增 Rule 87 规定了一个例外，全书没有提到。建议在 L.6 该处加两三句（不必展开），O.1(a) 和 C.1 各加一句交叉引用（条文已对照 LII）：\n- 美国司法会议认定与公共健康或安全有关、或者影响进出法院或电子访问的非常情况严重妨碍法院依规则履行职能的，可以宣告民事规则紧急状态（Civil Rules emergency），指明受影响的法院，期限不超过 ==90 天==，可以提前终止，也可以再次宣告（Rule 87(a)–(b)）。\n- 紧急状态下，法院可以裁定适用 Rule 6(b)(1)(A)，延长上述判后动议的期限，但不得超过延期裁定登记后 ==30 天==（Emergency Rule 6(b)(2)，Rule 87(c)(2)(A)）。获准延期并在延长期内提出的动议，就 FRAP 4(a)(4)(A) 而言视为在规则允许的期间内提出，上诉期照常重新起算；法院拒绝延期的，上诉期自拒绝裁定登记之日起对各方计算；获准延期而无人提出动议的，自延长期届满起算；原有的上诉期更长的从其长（Rule 87(c)(2)(B)）。\n- 紧急状态下，法院还可以裁定对 Rule 4(e)、(h)(1)、(i)、(j)(2) 所列的被告以及美国境内的未成年人、无行为能力人，采用足以合理通知的其他方式送达（Rule 87(c)(1)）。\n- 提示读者：没有宣告紧急状态时，Rule 6(b)(2) 的禁止没有例外，选择题仍按“法官批准延期无效”作答。",
+   "evidence": "在 content/civpro 全部文件中 grep：“Rule 87|Civil Rules emergency|民事规则紧急|紧急状态”零命中（“紧急”的其他命中是家庭紧急情况、紧急的 TRO 等）。L-3:47–64 和 O-1 的“判后动议与上诉期的重新起算”一段已逐句读过，均未提例外。Rule 87 条文和 2023 年委员会说明在 LII /rules/frcp/rule_87 核对；同时确认 LII 的 FRCP 目录标注为 as amended to December 1, 2025，已下载的各条（4、5、6、12、15、16、16.1、23、26、30、41、45、62、81 等）没有 2026 年修订说明，即 2026 年 12 月 1 日一批没有民事规则的修订。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "加州框缺英文规则行（5 个框）：上诉期间判决的排除效力、§ 473(b) 撤销判决、判决的执行与中止、§ 998 和解要约、判决后动议",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文（“Statutory offer to compromise” 是官方范围单列的一项）。建议补：\n(1) L.6「加州：上诉期间判决的排除效力」\n> Unlike a federal judgment, a California judgment is not final for purposes of claim or issue preclusion until the appeal is concluded or the time to appeal has expired (`CCP § 1049`).\n(2) L.6「加州：撤销判决的途径与期限」\n> Under `CCP § 473(b)`, a court may relieve a party from a judgment, dismissal, or order taken through mistake, inadvertence, surprise, or excusable neglect on an application made within a reasonable time, not exceeding 6 months. Relief from a default, default judgment, or dismissal is mandatory when a timely application is accompanied by the attorney's sworn affidavit of fault, unless the court finds that the default or dismissal was not in fact caused by the attorney.\n(3) L.6「加州：判决的执行与中止」\n> California has no automatic stay comparable to Rule 62(a): a judgment is enforceable upon entry. Perfecting an appeal stays enforcement of most judgments (`CCP § 916`), but a money judgment is stayed only if the appellant gives an undertaking (`CCP § 917.1`).\n(4) L.6「加州：和解要约」\n> Under `CCP § 998`, either party may serve a written offer to compromise at least 10 days before trial; it is deemed withdrawn if not accepted within 30 days or before trial, whichever occurs first. A plaintiff who rejects a defendant's offer and fails to obtain a more favorable judgment may not recover postoffer costs, must pay the defendant's postoffer costs, and may be ordered to pay the defendant's postoffer expert witness fees; a defendant who rejects a plaintiff's offer and fails to obtain a more favorable judgment may be ordered to pay the plaintiff's postoffer expert witness fees.\n(5) L.6「加州：判决后动议、增减额与和解要约」\n> California has two motions with no direct federal counterpart: a motion to vacate the judgment and enter a different judgment when the judgment rests on an incorrect legal basis or is inconsistent with the facts found or the special verdict (`CCP § 663`), and a motion to reconsider a prejudgment order, made within 10 days and based on new or different facts, circumstances, or law (`CCP § 1008`).",
+   "evidence": "L-3.md 的 5 个加州框（第 475、659、753、838、896 行）均无 `> ` 行。中文内容（§ 473(b) 的 6 个月和律师过错宣誓书、§ 473.5、§ 917.1 的 1.5 倍/2 倍、§ 998 的 10 天/30 天、Civ. Code § 3291 的 10%）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "§ 998 框没有交代加州诉讼费用的一般规则（CCP § 1032、§ 1033.5）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "L.6 加州框「和解要约」（L-3 第 838 行起）把 § 998 的后果写全了，但没有先讲加州诉讼费用的基线，读者看不出“不能获偿要约后的诉讼费用”“可以判给专家证人费”改变的是什么。联邦一侧的基线（`Rule 54(d)(1)`）在第 802、808 行已经写了。建议在该框表格前加两句：除法律另有规定外，胜诉方（prevailing party）有权当然获偿诉讼费用（`CCP § 1032(b)`）；可以列入的费用由 `CCP § 1033.5` 列举，律师费只有合同、成文法或法律另有规定时才列入，当事人自行聘请的专家证人的费用不在其内（法院指定的专家除外）。§ 998 因此有两层后果：把胜诉原告本来可以获偿的要约后费用取消，并倒过来由原告负担被告的费用；让法院可以判给平时不能获偿的专家证人费。英文：\n> In California, a prevailing party is entitled as a matter of right to recover costs (`CCP § 1032(b)`), but the fees of experts not ordered by the court are not allowable costs (`CCP § 1033.5(b)(1)`). `CCP § 998` alters both rules against a party who rejects an offer and fails to obtain a more favorable judgment.",
+   "evidence": "grep “1032”“1033.5”“prevailing party” 在 L-3、L-2、M-1 中均为 0；L-3.md 第 838 行起的加州框和第 896 行起的对照框全文已读。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "consent decree、mandatory injunction、prohibitory injunction 的译名与 N.1、O.1(c)、F.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) L.6「永久禁令和**同意判决**（consent decree）」及后文「同意判决」：O.1(c) 把同一英文写作「**同意令**（consent decree）」，N.1、N.2、G.7 把 consent judgment 写作「合意判决」。三个名称应当统一，建议 L.6 改为「**合意判决**（consent decree）」，与 N.1 的「合意判决」「合意撤诉」一致。(2) L.6 加州部分「命令作为的禁令（mandatory injunction）因上诉而自动中止，禁止作为的禁令（prohibitory injunction）不中止」：F.1 的定义是「**禁止性禁令**（prohibitory injunction）和**强制性禁令**（mandatory injunction）」，F.1 加州表和 O.1(c) 都用这两个名称。应改为「强制性禁令（mandatory injunction）」「禁止性禁令（prohibitory injunction）」。规则内容三处一致（加州强制性禁令因上诉自动中止，禁止性禁令不中止）。",
+   "evidence": "Grep：「consent decree」L-3 L.6 为「同意判决」，O-1 O.1(c) 为「同意令」；「合意判决」N-1×6 行、G-2 G.7×1；「强制性禁令」「禁止性禁令」见 F-1 F.1、O-1 O.1(c)；术语表无这几条。",
+   "lens": "consistency"
+  },
+  {
+   "file": "L-3",
+   "code": "L.6",
+   "topic": "hearing、civil docket、material fact 三处用词与 L.3、O.1(a) 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) L.6「须在为此排定的听审日之前的合理期间内送达」（Rule 68(c)）和「加州简易判决动议的通知期是听审前 81 天」：改为「听证日」「听证前 81 天」，与 L.3 一致。(2) L.6「在法院的民事案卷（civil docket）中登记」「自案卷登记之日起满 150 天」：O.1(a) 写「书记官把判决记入民事案卷登记表（civil docket）」，O.2 写「案卷登记表」，而「案卷」在 O.2 指上诉案卷（record）。应改为「民事案卷登记表（civil docket）」「自记入案卷登记表之日起满 150 天」。(3) L.6 图注「依宣誓书等证据材料，重要事实没有真正的争议」：改为「重大事实没有真实争议」，与 L.3 和术语表一致。",
+   "evidence": "Grep：L-3「听审」L.6×2；「civil docket」L-3 L.6 为「民事案卷」，O-1 O.1(a) 为「民事案卷登记表」；L-3「重要事实」L.6×1；术语表第 237 行 Genuine Dispute of Material Fact 重大事实的真实争议。",
+   "lens": "consistency"
+  },
+  {
+   "file": "L-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- civil docket：全科有几种译法（…院的民事案卷 / …事案卷登记表），本文件第 40 行作“…入法院的民事案卷”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- consent decree：全科有几种译法（…合意判决 / …同意令），本文件第 451 行作“…合意判决”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "D-1": [
+  {
+   "file": "D-1",
+   "code": "D.1",
+   "topic": "提纲 IV.A.1、IV.A.2：分散管辖案件与联邦问题案件适用同一条地区规则",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲把“分散管辖案件的地区”和“联邦问题案件的地区”列为两项，D.1 通篇只讲一套规则，没有一句话说明两类案件适用同一规则，读者对照提纲时会以为漏了内容。建议在“地区管辖的性质”或“被告居住地”之前加一小段：`28 U.S.C. § 1391(a)(1)` 规定，除法律另有规定外，本条适用于在联邦地区法院提起的一切民事诉讼；`§ 1391(b)` 的三项依据不区分管辖的基础，分散管辖案件和联邦问题案件完全相同。2011 年《联邦法院管辖与地区澄清法》生效（适用于 2012 年 1 月 6 日以后提起的诉讼）之前，旧 `§ 1391(a)` 管仅以分散管辖为依据的案件，旧 `§ 1391(b)` 管其他案件；两者的前两项相同，只有兜底一项不同，前者是任一被告“受对人管辖”的司法区，后者是任一被告“可以被找到”的司法区。旧教材和旧题里的这种区分现在已经没有意义。实际的差别只在特别规定（如专利 `§ 1400(b)`、FTCA `§ 1402(b)`）和移送案件。",
+   "evidence": "D-1.md:65–345 全文读过；grep “联邦问题|分散管辖案件|2011|不区分” 只有 139 行提到 1990 年删去分散管辖案件的原告居住地依据，以及 D.1(a) 关于冲突法的内容，没有说明两类案件规则相同。",
+   "lens": "scope"
+  },
+  {
+   "file": "D-1",
+   "code": "D.1(a)",
+   "topic": "加州法院选择条款与陪审权（*EpicentRx*）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "D.1(a) 加州框写法院选择条款的例外之一是“执行条款会使当事人丧失加州法不许放弃的权利的，不予执行”，K.2 加州框又写纠纷发生前以合同放弃陪审权的条款无效（*Grafton*）。两处合在一起，读者容易推出“指定到不设民事陪审的法院的条款在加州不能执行”，这正是加州上诉法院此前的做法，已被加州最高法院推翻。应在 D.1(a) 加州框该句之后加一句：条款指定的法院不提供民事陪审（该案是特拉华州衡平法院），单凭这一点不足以拒绝执行；法院选择条款决定的是在哪里诉讼，不等于纠纷前放弃陪审权的条款，*Grafton* 的规则针对的是在加州法院进行的诉讼（*EpicentRx, Inc. v. Superior Court*，加州最高法院 2025 年 7 月 21 日，S282521）。陪审权与其他因素结合时是否影响执行，判决留有余地。K.2 的 *Grafton* 一行加交叉引用。",
+   "evidence": "D-1.md:671–673；K-1.md:873；全科 grep “EpicentRx|Handoush” 无结果。联网检索确认判决日期和结论（[Sheppard Mullin 简报](https://www.sheppard.com/insights/blogs/california-supreme-court-holds-that-lack-of-jury-trial-right-is-insufficient-to-reject-enforcement-of-forum-selection-clause)）；官方汇编页码（我记得是 18 Cal.5th 58）检索未能确认，引用前请核对。",
+   "lens": "scope"
+  },
+  {
+   "file": "D-1",
+   "code": "D.1",
+   "topic": "加州框缺英文规则行（3 个框）：按县确定审判地、县与县之间的移转、不方便法院",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "官方范围单列 “Venue in state court” 和 “Forum non conveniens: California state court”，3 个加州框都没有英文。建议补：\n(1) D.1「加州按县确定审判地」\n> Unlike federal venue, California venue is determined by county: a transitory action may be tried where any defendant resides when the action is commenced and, in personal injury and contract cases, also where the injury occurred or where the contract was made or was to be performed (`CCP § 395(a)`). A local action concerning title to, possession of, or injury to real property must be tried in the county where the land is located (`CCP § 392`).\n(2) D.1(a)「加州：县与县之间的移转」\n> When an action is filed in the wrong county, a California court does not dismiss; on a motion made when the defendant answers, demurs, or moves to strike, it must transfer the action to a proper county (`CCP § 396b`). Even when venue is proper, the court may transfer if an impartial trial cannot be had, for the convenience of witnesses and the ends of justice, or if no judge is qualified to act (`CCP § 397`).\n(3) D.2「加州的不方便法院」\n> Under `CCP § 410.30`, a California court must stay or dismiss an action that, in the interest of substantial justice, should be heard in a forum outside the state. The court first determines whether a suitable alternative forum exists and then balances the private and public interests (*Stangvik v. Shiley Inc.*); when the plaintiff is a California resident, the court ordinarily stays rather than dismisses.",
+   "evidence": "D-1.md 的 3 个加州框（第 399、661、882 行）均无 `> ` 行；文件里的英文只有第 70、433、687 行三个联邦 `:::rule` 框。中文内容（CCP §§ 392、395、395.5、396b、397、400 的 20 天、410.30、Stangvik、Archibald）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "D-1",
+   "code": "D.1",
+   "topic": "wrongful death 写作「不当致死」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "D.1 加州部分的图（「人身伤害、不当致死：另可在伤害发生县」）和表（「人身伤害、不当致死和动产损害：伤害发生的县」）两处，应改为「不法致死」，与 G.1、G.4、M.2、M.4 和侵权法术语表（Wrongful Death Action 不法致死之诉）一致。",
+   "evidence": "06:50 UTC Grep：D-1 D.1「不当致死」×2；「不法致死」G-1×4、M-1×4；glossary/torts.tsv 第 332 行。",
+   "lens": "consistency"
+  }
+ ],
+ "B-1": [
+  {
+   "file": "B-1",
+   "code": "B.1(a)",
+   "topic": "writ of mandate 的译名前后不一",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.1(a) 加州框“撤销传票送达动议”把 writ of mandate 译作“强制令”（表格“动议被驳回以后”一行、其下两段正文和时间线图，共五六处）。全科其他地方讲同一程序时都用“执行令”：C.1 加州框（`CCP § 418.10(c)`）、D.1(a)（`CCP § 400`）、L.1(a)、L.3（`CCP § 437c(m)`）、K.2、O.1 各节。“强制令”在 J.3、J.5 又用来指强制发现的命令。同一个撤销传票送达动议被驳回后的救济，B.1(a) 说申请强制令，C.1 和 O.1 说申请执行令，读者会以为是两种程序。B.1(a) 应统一改为“执行令”。",
+   "evidence": "grep “writ of mandate|强制令|执行令”：B-1.md:648、650、652、666、667 用“强制令”；C-1.md:372、D-1.md:669、L-1.md:590、1319、O-1.md:127、374、379 等用“执行令”；J-1.md:819、J-2.md:205 的“强制令”指发现命令。",
+   "lens": "scope"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1",
+   "topic": "对外国国家的对人管辖：28 U.S.C. § 1330(b) 与 CC/Devas (Mauritius) Ltd. v. Antrix Corp.（2025 年）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "教材讲了对外国国家的事物管辖（A.4：§ 1330(a)，不问金额、不用陪审团）和送达（C.1：§ 1608），但没有讲对人管辖怎样成立，也没有反映 2025 年的判决；B.1 在讲联邦法院的管辖范围时已经写了同一年的 Fuld。建议在 B.1 讲 Fuld 的一段之后加两三句（判决已在 LII 核对）：\n- 依《外国主权豁免法》，只要 (1) 某项豁免例外适用，联邦地区法院因而依 § 1330(a) 有事物管辖，并且 (2) 已依 § 1608 完成送达，法院对该外国国家就有对人管辖（28 U.S.C. § 1330(b)）。\n- CC/Devas (Mauritius) Ltd. v. Antrix Corp.（2025 年 6 月 5 日，全体一致）：该法在所列豁免例外本身要求的联系之外，不再要求证明最低联系；第九巡回上诉法院另加最低联系要件是错误的。外国国家或其国有公司能否援引第五修正案正当程序条款另行提出抗辩，判决没有决定，发回下级法院。\n- 与 A.4、C.1 相互交叉引用，使事物管辖、送达、对人管辖三步连成一条线。",
+   "evidence": "在 content/civpro 全部文件中 grep：“Devas|Antrix|1330(b)”零命中；“§ 1330|FSIA|外国主权豁免”只命中 A-2:50、292（事物管辖）、C-1:777（送达）、E-1:150（Cassirer 的法律适用）。B-1:314 的 Fuld 一段已读，未涉及外国国家作被告的情形。判决提要在 LII /supremecourt/text/23-1201 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1",
+   "topic": "加州框缺英文规则行（5 个框）：长臂法、撤销传票送达动议、出庭豁免、特定管辖的举证、财产管辖；另有两条论述题常用的要件只有中文",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) B.1「加州州法院的对人管辖」\n> California's long-arm statute authorizes jurisdiction on any basis not inconsistent with the California or United States Constitution (`CCP § 410.10`), so the statutory and due process inquiries merge. A general appearance is equivalent to personal service of summons (`CCP § 410.50`).\n(2) B.1(a)「为出庭而入境时的送达」\n> Unlike federal courts and most states, California does not recognize immunity from service of process for a nonresident who enters the state to attend court proceedings (*Silverman v. Superior Court*). Service is still invalid if the defendant was induced to enter the state by fraud or brought there by force.\n(3) B.1(a)「撤销传票送达动议」\n> In California, a defendant challenges personal jurisdiction or service by a motion to quash service of summons, filed on or before the last day to plead (`CCP § 418.10`); answering, demurring, or moving to strike without also moving to quash is a general appearance that waives the objection. An order denying the motion is not appealable and is reviewed by a petition for writ of mandate filed within 10 days after service of notice of the order.\n(4) B.1(b)「加州的长臂管辖」\n> Because `CCP § 410.10` reaches the constitutional limit, a California court needs no enumerated-act analysis. Specific jurisdiction requires purposeful availment, a claim that arises out of or relates to the defendant's California contacts, and reasonableness; the plaintiff must prove the first two by a preponderance of the evidence, and the defendant must then show that jurisdiction would be unreasonable.\n(5) B.2「加州的财产管辖与扣押」\n> Jurisdiction based on property in California also rests on `CCP § 410.10` and is subject to *Shaffer*. Compliance with the attachment statutes (`CCP § 481.010` et seq.) authorizes the seizure but does not supply jurisdiction to adjudicate a claim unrelated to the property.\n\n另外，对人管辖几乎每次都要写的两条要件目前只有中文，`:::rule` 框的英文也没有覆盖，建议在对应段落后各加一行：\n- 公平合理的五项因素（第 981 行起）：\n> In deciding whether jurisdiction is reasonable, courts consider the burden on the defendant, the forum state's interest in adjudicating the dispute, the plaintiff's interest in obtaining convenient and effective relief, the interstate judicial system's interest in the efficient resolution of controversies, and the shared interest of the states in furthering fundamental substantive social policies.\n- 以欺诈或强制使被告入境后送达（第 489 行，官方范围 III.B “Deceitful actions regarding service”）：\n> Service on a defendant who was lured into the forum by fraud or brought there by force is invalid and does not confer personal jurisdiction.",
+   "evidence": "B-1.md 的 5 个加州框（第 389、632、640、1080、1277 行）均无 `> ` 行；全文件只有第 74、402、677、1103 行四条英文，都在 `:::rule` 框里，其中没有五项公平因素和欺诈诱使入境的英文表述；`####` 英文名 0/31。",
+   "lens": "essay"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1(a)",
+   "topic": "writ of mandate 在 B-1 译作“强制令”，其余各章和术语表都作“执行令”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.1(a) 加州框「撤销传票送达动议」及其后的时间线图（B-1 第 648、650、652、666、667 行，共 8 处）把 writ of mandate 写成“强制令”。术语表 content/glossary/civpro.tsv 第 623–624 行和 A-3、C-1、D-1、I-2、K-1、L-1、L-2、L-3、O-1（O-1 一章 33 处）都用“执行令”；J-1、J-2 又用“强制令”指强制发现的命令。同一个英文术语两个译名，同一个译名两个意思，读者从 B.1(a) 跳到 C.1 或 O.1(f) 会以为是两种令状。建议 B-1 这 8 处一律改为“执行令（writ of mandate）”。",
+   "evidence": "grep “强制令” 全科：B-1 5 行 8 处指 writ of mandate，J-1 第 819、1281 行和 J-2 第 194、205、216 行指强制发现的命令；grep “执行令” 出现在 A-3、C-1、D-1、I-2、K-1、L-1、L-2、L-3、O-1 共 9 个文件；术语表第 623–624 行。",
+   "lens": "essay"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1(a)",
+   "topic": "writ of mandate 的译名与全科不一致",
+   "kind": "inconsistent",
+   "severity": "medium",
+   "detail": "B-1.md 的加州框“撤销传票送达动议”及其后的时间线图里，把 writ of mandate 译成“强制令”（共 5 处）。术语表 content/glossary/civpro.tsv 和 C-1、D-1、L-1、O-1 等章都译作“执行令”。请把本文件里指 writ of mandate 的“强制令”全部改为“执行令”，第一次出现处写成“**执行令**（writ of mandate）”。",
+   "lens": "manual"
+  },
+  {
+   "file": "B-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 1194 行：“…对人诉讼（In Personam）”，术语表作“对人”。原文：| **对人诉讼**（in personam） | 被告个人的责任，如侵权、违约的赔偿，或者禁令 | 约束被告本人；可就其全部财产执行，包括到外州执行 | 须有传统依据，或者最低联\n- 第 1195 行：“…对物诉讼（In Rem）”，术语表作“对物”。原文：| **对物诉讼**（in rem） | 确定州内某项财产的归属，对所有人有效（against the world），如海事扣船、民事没收、遗嘱认证、政府征收 | 只及于该财产 |\n- sliding scale：全科有几种译法（…网站交互分级 / …滑动标准），本文件第 892 行作“…网站交互分级”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "I-2": [
+  {
+   "file": "I-2",
+   "code": "I.9",
+   "topic": "股东派生诉讼与非法人团体的代表诉讼（Rule 23.1、Rule 23.2）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "教材没有任何一节讲派生诉讼本身的规则，只在三处顺带提到：H.1（起诉状须宣誓，Rule 23.1(b)）、M.3（撤诉须经法院批准，Rule 23.1(c)、Rule 23.2）、E.1(a)（Cohen 案的费用担保）。Rule 23.1 属于大纲“当事人与请求的合并（含集团诉讼）”一项，与 I.7、I.8 相邻，现有各节都放不进去，需要在 I 章末尾新增一节 I.9（可与下一条 Rule 17、Rule 25 合写为“当事人适格、替换与派生诉讼”）。应写入的内容（条文已对照 LII 现行文本，2007 年文体修订后未再修改）：\n1. 性质。公司或非法人团体的一名或数名股东、成员，为执行公司本可主张而没有主张的权利起诉；请求属于公司，胜诉所得归公司（Rule 23.1(a)）。与集团诉讼的区别：集团成员主张的是各自的请求；派生诉讼不适用 Rule 23(a) 的四项前提，也没有退出权。\n2. 代表充分。原告看来不能公平、充分地代表处境相似的其他股东或成员执行公司权利的，诉讼不得维持（Rule 23.1(a)）。\n3. 起诉状必须经宣誓核实，并且必须（Rule 23.1(b)）：(1) 主张原告在所诉交易发生时是股东或成员，或者其股份、成员资格是此后依法律的运作（例如继承）转移给他的，即同时持股规则（contemporaneous ownership）；(2) 主张本诉不是为使法院取得本来没有的管辖而串通提起的（与 28 U.S.C. § 1359 呼应，见 A.3）；(3) 具体陈述（with particularity）原告为促使董事或类似机关、必要时还有股东或成员采取所希望的行动而作的努力，以及没有取得该行动或者没有作此努力的理由。\n4. 请求前置及其豁免由实体法决定。Rule 23.1 只规定诉答要写到多具体；是否必须先向董事会提出请求、什么情形下请求属于徒劳而可以免除（demand futility），依公司设立州的法律，请求依联邦法产生时也是如此（Kamen v. Kemper Financial Services, Inc., 500 U.S. 90 (1991)）。\n5. 和解、自愿撤诉、妥协必须经法院批准，并按法院指定的方式通知股东或成员（Rule 23.1(c)）；原告不能依 Rule 41(a)(1) 单方撤诉。\n6. 管辖与地区。公司是必要当事人。公司的管理层与原告股东对立（拒绝起诉、反对诉讼）的，判断分散管辖时公司列为被告（Smith v. Sperling, 354 U.S. 91 (1957)），原告须与公司及其他被告都不同州。争议金额按公司主张所受的损害计算，不按原告个人的利害计算（Koster v. (American) Lumbermens Mutual Casualty Co., 330 U.S. 518 (1947)）。地区：公司本来可以起诉同一批被告的任何司法区都可以（28 U.S.C. § 1401）。\n7. 交叉引用：陪审权按公司请求的性质逐个争点判断（Ross v. Bernhard，见 K.2）；州法要求原告提供费用担保的，分散管辖案件适用州法（Cohen v. Beneficial，见 E.1(a)）。\n8. Rule 23.2。以若干成员为代表人、代表非法人团体及其成员起诉或应诉的，只有代表人看来能公平、充分地保护团体及其成员的利益才可以维持；法院可以作出相当于 Rule 23(d) 的命令，和解、自愿撤诉、妥协的程序比照 Rule 23(e)。",
+   "evidence": "在 content/civpro 全部 24 个文件中 grep：“Rule 23.1”只命中 H-1:104 和 M-1:566（均为一句带过）；“derivative|派生诉讼|股东代表”其余命中是 Rule 14 的派生责任、G-1:291、E-1 的 Cohen、B-1 的 Shaffer 事实；“同时持股|contemporaneous|Kamen|demand futility|Smith v. Sperling|§ 1401”零命中。digest.txt 与 outline/civpro.txt 中 I 章只有 I.1–I.8，没有派生诉讼的小节。条文和判例已在 LII 核对：/rules/frcp/rule_23.1、/rules/frcp/rule_23.2、/uscode/text/28/1401、/supremecourt/text/500/90、/supremecourt/text/354/91、/supremecourt/text/330/518。",
+   "lens": "mbe"
+  },
+  {
+   "file": "I-2",
+   "code": "I.9",
+   "topic": "真正利害关系人、诉讼能力、未成年人的代表与当事人替换（Rule 17、Rule 25）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "全书没有 Rule 17 的内容；Rule 25 只在 A.3 讲分散管辖时提到 (c) 款（Freeport-McMoRan）。G.2 已讲 Rule 9(a)（诉讼能力不必主张、异议须具体否认），但“诉讼能力依哪里的法”“谁的名义起诉”“当事人死亡后怎么办”都没有讲。现有各节放不进去，建议写进 I 章末尾的新节 I.9（与 Rule 23.1 同节）。应写入的内容（条文已对照 LII 现行文本）：\nA. 真正利害关系人（Rule 17(a)）\n1. 诉讼必须以真正利害关系人（real party in interest）的名义进行，即依实体法享有所主张权利的人。下列人可以以自己的名义起诉，不必把受益人列为当事人：遗嘱执行人、遗产管理人、监护人、受托保管人（bailee）、明示信托的受托人、为他人利益而以自己名义订立合同的人、成文法授权的人。\n2. 典型适用：保险人赔付全部损失后代位的，保险人是唯一的真正利害关系人，必须以自己的名义起诉；只赔付一部分的，被保险人和保险人都是真正利害关系人（United States v. Aetna Casualty & Surety Co., 338 U.S. 366 (1949)）。债权全部转让后，受让人是真正利害关系人。\n3. 先补救、后驳回：法院不得因为没有以真正利害关系人的名义起诉而驳回，须在对方提出异议之后给予合理时间，让真正利害关系人追认、加入或者替换进来；此后诉讼视为自始由真正利害关系人提起（Rule 17(a)(3)），时效不重新计算。\n4. 三个概念要分开：真正利害关系人（谁享有实体权利）、诉讼能力（能否以自己的名义进行诉讼）、起诉资格（宪法第三条）。分散管辖看真正有利害关系的当事人的公民身份（A.3 已讲 Navarro 和 § 1332(c)(2)，加交叉引用即可）。\nB. 诉讼能力（Rule 17(b)）\n- 不以代表身份行事的自然人：依其住所地法；\n- 公司：依其设立所依据的法律；\n- 其他当事人：依法院所在州的法律；但合伙或其他非法人团体依该州法没有诉讼能力的，仍然可以用共同名称起诉或被诉，以执行依美国宪法或联邦法律存在的实体权利（Rule 17(b)(3)(A)）。\n- 对诉讼能力的异议须以具体否认提出（Rule 9(a)(2)，见 G.2）；多数法院认为不及时提出即放弃。\nC. 未成年人与无行为能力人（Rule 17(c)）\n- 有一般监护人、保佐人等代表人的，由代表人起诉或应诉；\n- 没有正式指定的代表人的，可以由 next friend 或 guardian ad litem 代为起诉；对诉讼中没有代表人的未成年人或无行为能力人，法院必须指定 guardian ad litem 或者作出其他适当的命令保护其利益。与 M.2 衔接：对这类被告，书记官不得作出缺席判决，法院作出缺席判决也以其代表人已经出庭为前提（Rule 55(b)）。\nD. 公职人员（Rule 17(d)）：以公务身份起诉或被诉的，可以只写职务名称，法院可以命令加上姓名。\nE. 当事人替换（Rule 25）\n1. 死亡（Rule 25(a)）：当事人死亡而请求不因此消灭的（是否消灭依实体法），法院可以命令由适当的人替换；任何当事人或者死者的继承人、代表人都可以提出动议。载明死亡事实的声明（statement noting the death）送达后 ==90 天==内没有提出替换动议的，由死者提起或针对死者的诉讼必须驳回；这 90 天可以依 Rule 6(b) 延长（1963 年修订说明）。替换动议和死亡声明，对当事人依 Rule 5 送达，对非当事人依 Rule 4 送达。数名原告或被告之一死亡、权利只对其余当事人存续的，诉讼在其余当事人之间继续。\n2. 丧失行为能力（Rule 25(b)）：法院可以依动议准许由代表人继续诉讼。\n3. 利益转让（Rule 25(c)）：诉讼可以由原当事人继续进行，除非法院依动议命令受让人替换或者与原当事人一并列为当事人（对分散管辖的影响 A.3 已述）。\n4. 公职人员（Rule 25(d)）：以公务身份为当事人的官员死亡、辞职或离任的，诉讼不中断，继任者自动替换；法院可以随时命令替换，没有命令不影响替换的效力。",
+   "evidence": "在 content/civpro 全部文件中 grep：“Rule 17|17(a)|17(b)|17(c)|real party in interest|真正利害关系人|实际利害关系人|guardian ad litem|next friend|诉讼监护”零命中；“诉讼能力|capacity”只命中 G-1 的 Rule 9(a) 和 L-1 的加州比较；“Rule 25|25(a)|25(c)|25(d)|substitution|替换当事人|承继”只命中 A-1:929（Rule 25(c) 与分散管辖）；“死亡声明|statement noting”零命中。digest.txt 中也没有相应标题。条文在 LII 核对：/rules/frcp/rule_17、/rules/frcp/rule_25（含 1963 年修订说明）；Aetna 案在 /supremecourt/text/338/366 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "I-2",
+   "code": "I.7",
+   "topic": "加州框缺英文规则行（5 个框）：互争权利诉讼、交叉起诉状、集团诉讼要件、不划分三种类型、通知与和解",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) I.6「加州的互争权利诉讼」\n> Under `CCP § 386`, a stakeholder facing conflicting claims that may give rise to double or multiple liability may bring an action in interpleader or, if already sued, may interplead by cross-complaint. Because the superior court has general jurisdiction, neither diversity nor a minimum amount is required, but there is no nationwide service of process.\n(2) I.6「加州统一使用交叉起诉状」\n> California uses a single pleading, the cross-complaint, in place of the federal counterclaim, crossclaim, and third-party complaint (`CCP § 428.10`).\n(3) I.7「加州的集团诉讼」\n> Under `CCP § 382`, a California class action requires an ascertainable and sufficiently numerous class, a well-defined community of interest (predominant common questions of law or fact, class representatives with typical claims, and adequate representation), and substantial benefits that make class treatment superior to the alternatives. An order denying certification entirely is immediately appealable under the death knell doctrine.\n(4) I.7(a)「加州不划分三种类型」\n> California does not divide class actions into the Rule 23(b) categories: every class must show that common questions predominate and that class treatment offers substantial benefits. Notice and the right to opt out are determined by the court as due process and the nature of the case require.\n(5) I.8「加州：通知、费用、和解与上诉」\n> In California, the court decides whether and how class notice is given and may allocate its cost to either party; a class action may be settled or dismissed only with court approval. An unnamed class member must become a party of record, by intervening or moving to vacate the judgment, before appealing (*Hernandez v. Restoration Hardware, Inc.*).",
+   "evidence": "I-2.md 的 5 个加州框（第 244、255、531、695、894 行）均无 `> ` 行。中文内容（Brinker、Sav-On、Noel、Linder、Daar、Hernandez、§ 386 各款）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "I-2",
+   "code": "I.7",
+   "topic": "Allapattah 的交叉引用指向 A.6，内容在 A.6(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "I.7 写「成员金额不足的请求可以依补充管辖并入（*Exxon Mobil Corp. v. Allapattah Services, Inc.*，见 [[A.6]]）」。A.6 本节没有提到 Allapattah，也没有讲集团成员金额不足时的补充管辖；这部分内容在子节 A.6(a)（「金额不足的请求可以依补充管辖留在案中（Exxon Mobil Corp. v. Allapattah Services, Inc.）。集团诉讼中缺席集团成员…」）。A.5 引同一内容时写的就是「见 [[A.6(a)]]」。应改为「见 [[A.6(a)]]」。",
+   "evidence": "Grep「Allapattah」：A-2 中只在 A.5（引 [[A.6(a)]]）和 A.6(a) 出现，A.6 本节没有；I-2 I.7 在 06:53 UTC 仍为 [[A.6]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "I-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- impracticable：全科有几种译法（…事人不切实际 / …它实际上无法），本文件第 366 行作“…为当事人不切实际”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "N-1": [
+  {
+   "file": "N-1",
+   "code": "N.2",
+   "topic": "司法禁反言的判断因素与 Keathley v. Buddy Ayers Construction（2026 年）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "N.2 的“争点排除与相邻制度”表里司法禁反言只有一行（New Hampshire v. Maine），没有判断因素，也没有反映最高法院 2026 年的判决。建议在表后加一小段（判决已在 LII 核对）：\n1. 判断因素（New Hampshire v. Maine, 532 U.S. 742 (2001)）：后一主张与先前的主张明显不一致；当事人已经说服法院采纳了先前的主张，以致接受后一主张会让人觉得前后两个法院之一受了误导；不加禁止，主张者会取得不公平的利益或者使对方承受不公平的不利。这些因素不是僵硬的要件，也没有穷尽。\n2. 性质：衡平法上的原则，由法院裁量适用，目的是维护司法程序的诚信；先前的主张出于疏忽或错误的，通常不适用。\n3. Keathley v. Buddy Ayers Construction, Inc.（2026 年 6 月 11 日，全体一致）：债务人在第 13 章破产程序进行期间遭遇车祸，没有向破产法院申报这项人身损害请求，随后在联邦地区法院起诉；被告以司法禁反言为由取得简易判决。最高法院撤销原判：在假定（而未决定）司法禁反言可以适用于破产中未申报请求的情形、并且疏忽或错误可以构成例外的前提下，遗漏是否出于疏忽或错误，要看围绕遗漏的全部情况；第五巡回上诉法院只问债务人是否知道有关事实、是否有隐瞒的潜在动机，这一规则过于僵硬，又过于宽泛，不符合衡平原则个案判断的要求。",
+   "evidence": "在 content/civpro 全部文件中 grep：“judicial estoppel|司法禁反言|New Hampshire v. Maine”只命中 N-1:976（比较表中的一行）；“Keathley”零命中。Keathley 判决提要在 LII /supremecourt/text/25-6 核对；New Hampshire v. Maine 的三项因素在 /supremecourt/text/532/742 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "N-1",
+   "code": "N.1",
+   "topic": "加州框缺英文规则行（5 个框）：首要权利理论、终局性、实体裁判的范围、争点排除、对照表；非相互争点排除只有中文",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "首要权利理论是加州既判力题必写的区别，5 个加州框都没有英文。建议补：\n(1) N.1「首要权利理论」\n> California defines a cause of action by the primary right invaded rather than by the transaction: a cause of action consists of the plaintiff's primary right, the defendant's corresponding duty, and a breach of that duty. A single injury gives rise to one cause of action however many legal theories or remedies are asserted, but one accident that causes both personal injury and property damage invades two primary rights and supports two causes of action.\n(2) N.1「判决的终局性与另案待决」\n> In California, a judgment is not final for purposes of preclusion while an appeal is pending or the time to appeal has not expired (`CCP § 1049`). A second action on the same cause of action between the same parties may instead be met by a demurrer or answer pleading that another action is pending (`CCP § 430.10(c)`).\n(3) N.1「实体裁判的范围」\n> In California, a dismissal for delay in prosecution and a voluntary dismissal before trial are without prejudice, there is no two-dismissal rule, and a judgment based on the statute of limitations is not on the merits. A judgment entered after a general demurrer is sustained bars only a later action on the same facts.\n(4) N.2「加州的争点排除」\n> In California, issue preclusion requires that the issue be identical, actually litigated, and necessarily decided in a prior proceeding that ended in a final judgment on the merits, and that it be asserted against a party to that proceeding or one in privity with a party (*Lucido v. Superior Court*). Mutuality is not required (*Bernhard v. Bank of America*); unlike the federal rule, a judgment is not final while an appeal is pending, and a default judgment is preclusive as to allegations essential to the judgment.\n(5) N.2「联邦规则与加州规则的对照」\n> California differs from the federal law of preclusion in three main respects: it defines the claim by primary rights rather than by transaction, it treats a judgment as final only when the appeal is concluded or the time to appeal has expired, and it gives issue-preclusive effect to default judgments.\n\n另外，N.2 的 `####` 相互性及其废除、防御性和进攻性的非相互援用（第 796–908 行）只有中文，N.2 规则框的英文也没有写，而案外人援用前诉认定是论述题最常见的问法。建议在「进攻性的非相互援用」一段后加：\n> Mutuality is no longer required. A nonparty to the first action may invoke issue preclusion defensively against a party who lost on the issue; offensive use is within the trial court's discretion and should be denied if the plaintiff could easily have joined the earlier action or if preclusion would be unfair to the defendant (*Parklane Hosiery Co. v. Shore*).",
+   "evidence": "N-1.md 的 5 个加州框（第 521、553、557、1018、1029 行）均无 `> ` 行；全文件只有第 73、582 行两条英文（N.1、N.2 的规则框），没有非相互援用的英文。中文内容（Crowley、Mycogen、Boeken、§ 1049、Lucido、Bernhard 等）已核对无误。",
+   "lens": "essay"
+  }
+ ],
+ "G-1": [
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "加州框缺英文规则行（9 个框）：事实诉答、起诉状金额、抗辩书、欺诈与惩罚性赔偿、概括否认、答辩期限、修改诉状、撤销传票送达动议、无名氏被告",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "全科情况先说明一次：122 个加州框的中文内容我逐个读过，法条、期限、金额基本准确，问题集中在英文。只有 A-2 的 6 个框和 H-1 的 1 个框有 ENGLISH.md 要求的 `> ` 英文规则行，其余 115 个框都没有；除 A-2 外各文件的 `####` 小标题也没有英文名和英文规则句（`:::rule` 框的英文是齐的）。加州论述题要用英文写出加州规则并点明与联邦规则的区别，现在读者只能自己翻译。以下按文件分条给出应补的英文行，放在各框最后一行。\n\n本文件 9 个框：\n(1) G.1「加州：事实诉答」\n> Unlike federal notice pleading, California requires fact pleading: the complaint must state the ultimate facts constituting each element of each cause of action (`CCP § 425.10(a)(1)`). Properly pleaded facts are assumed to be true and are tested only for legal sufficiency; there is no plausibility inquiry.\n(2) G.1「加州：起诉状中的金额」\n> A California complaint for money or damages must state the amount demanded, but a personal injury or wrongful death complaint may not state an amount, and no complaint may state the amount of punitive damages sought. In those cases the plaintiff must serve a statement of damages within 15 days after a request and, in any event, before a default may be entered (`CCP §§ 425.10, 425.11`).\n(3) G.1「加州：抗辩书、删除动议与善意协商」（中文先按本报告另一条改正“这两项理由”的指代）\n> California has no Rule 12(b)(6) motion. A general demurrer asserts that the complaint does not state facts sufficient to constitute a cause of action or that the court lacks subject-matter jurisdiction, and these two objections are never waived; a special demurrer attacks defects of form, such as uncertainty, and is waived unless raised by demurrer or answer (`CCP §§ 430.10, 430.80`). A demurrer must be filed within 30 days after service of the complaint, after the parties meet and confer (`CCP §§ 430.40, 430.41`).\n(4) G.2「加州：欺诈与惩罚性赔偿的陈述」\n> In California, fraud must be pleaded with specificity: how, when, where, to whom, and by what means the representations were made. A claim for punitive damages must allege ultimate facts showing malice, oppression, or fraud (`Civ. Code § 3294`) and may not state an amount; a deficient claim is subject to a motion to strike.\n(5) G.3「加州：概括否认与答辩状的核实」\n> In California, a general denial suffices when the complaint is unverified or the action is a limited civil case. If the complaint in an unlimited civil case is verified, the answer must also be verified and must deny the allegations specifically; new matter constituting a defense must be stated separately, and no reply is filed (`CCP §§ 431.20, 431.30, 446`).\n(6) G.4「加州：诉状种类与答辩期限」\n> The pleadings allowed in California are complaints, demurrers, answers, and cross-complaints (`CCP § 422.10`); there is no reply. A California defendant has 30 days after service is complete, rather than the 21 days allowed by Rule 12(a), to answer, demur, move to strike, or move to quash (`CCP § 412.20`).\n(7) G.5「加州：修改诉状」\n> In California, a party may amend once without leave before the answer, demurrer, or motion to strike is filed, or after a demurrer or motion to strike is filed if the amended pleading is filed and served by the date the opposition is due (`CCP § 472`). After that, amendment requires a stipulation or leave of court, which may be granted in furtherance of justice at any stage (`CCP §§ 473(a)(1), 576`).\n(8) G.5(b)「加州：撤销传票送达动议与一般出庭」\n> Unlike Rule 12(h), California requires objections to personal jurisdiction and service to be raised by a motion to quash (`CCP § 418.10`) and improper venue by a motion to transfer (`CCP § 396b`), each made at or before the time to plead. Failure to state a cause of action and lack of subject-matter jurisdiction are not waived (`CCP § 430.80`).\n(9) G.5(c)「加州：溯及与无名氏被告」\n> Under `CCP § 474`, a plaintiff who is genuinely ignorant of a defendant's identity, or of the facts giving rise to that defendant's liability, may sue the defendant by a fictitious name; an amendment substituting the true name relates back to the filing of the original complaint if that complaint stated a cause of action against the Doe defendant and the defendant is served within 3 years. An amendment adding a cause of action against an existing defendant relates back if it rests on the same general set of facts, involves the same injury, and refers to the same instrumentality (*Norgart v. Upjohn Co.*).",
+   "evidence": "用脚本逐框扫描各文件 `:::ca` 到结束标记之间有无以 `> ` 开头的行（2027-01-02 06:29 UTC 的文件状态）：全科 122 个框，A-2 6/6，H-1 1/5，其余 22 个文件 0；G-1 的 9 个框在第 349、363、415、608、833、1043、1269、1492、1746 行，均无英文行。`grep -c '^#### .* | '` 只有 A-2 是 44/44，其余文件为 0。依据 content/ENGLISH.md 第一部分第 7 点（`:::ca` 最后必须有一行 `> `）。各框中文已对照 CCP 条文内容逐项核过，英文与中文对应。",
+   "lens": "essay"
+  },
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "一般抗辩书的放弃规则：“这两项理由”指代不清，读起来是时效抗辩不放弃",
+   "kind": "wrong",
+   "severity": "medium",
+   "detail": "G.1 加州框「抗辩书、删除动议与善意协商」第一段（G-1 第 416 行）：“诉状表面已经显示时效届满或被告享有绝对特权的，也可以用一般抗辩书提出。这两项理由不因没有在抗辩书或答辩状中提出而放弃（`CCP § 430.80`）。”“这两项理由”紧接在时效和绝对特权之后，读者会理解成时效抗辩、特权抗辩不放弃，这是错的。`CCP § 430.80(a)` 保留的只有两项：法院对诉因的标的没有管辖权，诉状的事实不足以构成诉因。时效是积极抗辩（新事项），既没有用抗辩书提出、也没有写进答辩状的，即告放弃（`CCP §§ 431.30(b), 458`）。\n\n建议改为：“一般抗辩书的两项理由，即事实不足以构成诉因和法院没有事物管辖，不因没有在抗辩书或答辩状中提出而放弃（`CCP § 430.80(a)`），此后仍可以用诉答判决动议或者在庭审中提出。诉状表面已经显示时效届满或被告享有绝对特权的，也可以用一般抗辩书提出；但时效是积极抗辩，既没有用抗辩书提出、也没有写进答辩状的，视为放弃。”\n\n英文：\n> Only two objections survive a failure to demur or answer: that the complaint does not state facts sufficient to constitute a cause of action and that the court lacks subject-matter jurisdiction (`CCP § 430.80(a)`). A statute of limitations defense that appears on the face of the complaint may be raised by general demurrer, but it is waived if it is neither raised by demurrer nor pleaded in the answer.",
+   "evidence": "G-1.md 第 416 行原文。对照 L-1.md 第 587 行（L.1(a) 加州框表格：事实不足以构成诉因、欠缺事物管辖……不放弃）、G-1.md 第 1499 行和 A-1 的 A.1 加州框「欠缺事物管辖的提出与后果」，三处表述正确，只有这一句的指代会读出错误的规则。",
+   "lens": "essay"
+  },
+  {
+   "file": "G-1",
+   "code": "G.4",
+   "topic": "“附回执的邮寄送达在回执签署之日完成”与 C.1(a) 的用语冲突",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.4 加州框表格“期限的起算”一行（G-1 第 1049 行）写“替代送达和向州外的邮寄送达在邮寄后第 10 天完成，附回执的邮寄送达在回执签署之日完成”。在 C-1 的 C.1(a)、C.2 加州框里，“回执”指的是 `CCP § 415.40` 向州外的人寄送的“要求回执的一等邮件”（邮寄后第 10 天完成），在签署之日完成的是 `CCP § 415.30` 的“通知与收件确认书”。两处对照，读者会以为 § 415.40 的回执邮件在回执签署时完成，答辩期限的起算就错了。建议把后半句改成：“依 `CCP § 415.30` 邮寄并附通知与收件确认书（notice and acknowledgment of receipt）的，在被告签署确认书之日完成”。英文：\n> Service by mail with a notice and acknowledgment of receipt is complete on the date the defendant signs the acknowledgment (`CCP § 415.30`); substituted service and mail service on a person outside California are complete on the 10th day after mailing (`CCP §§ 415.20, 415.40`).",
+   "evidence": "G-1.md 第 1049 行原文；C-1.md 的 C.1(a) 加州框「送达方式」表格“邮寄并由被告签回”“向州外的人邮寄”两行和 C.2 加州框「通知与收件确认书」。",
+   "lens": "essay"
+  },
+  {
+   "file": "G-1",
+   "code": "G.4",
+   "topic": "加州送达完成时间的表述与 C.1(a)、C.2 矛盾",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "G.4 加州表「期限的起算」一行写：「送达完成之日：亲自送达当日完成，替代送达和向州外的邮寄送达在邮寄后第 10 天完成，附回执的邮寄送达在回执签署之日完成（见 [[C.1(a)]]）」。C.1(a) 的加州表是：当面送达交付时完成（CCP § 415.10）；替代送达在补寄后第 10 天完成（§ 415.20）；向州外的人邮寄用「要求回执的一等邮件，邮寄后第 10 天完成」（§ 415.40）；「通知与收件确认书（CCP § 415.30）：签署之日完成」。也就是说，附回执的邮寄正是 § 415.40 的州外邮寄，在邮寄后第 10 天完成；在签署之日完成的是 § 415.30 的通知与收件确认书，不是回执。G.4 把两者混在一起，后半句又与前半句自相矛盾。应改为：「送达完成之日：当面送达在交付时完成；替代送达和向州外的人邮寄送达（要求回执）在邮寄后第 10 天完成；以通知与收件确认书邮寄送达的，在确认书签署之日完成（见 [[C.1(a)]]、[[C.2]]）」。同一行的「亲自送达」应改为术语表的「当面送达」。另外 G.4 联邦答辩期限表和正文两处「联邦机关」，C.1(a) 等八个文件约 30 处写「联邦机构」，建议一并统一。",
+   "evidence": "06:53 UTC 核对：G-1 G.4 该行原文如上（Grep「亲自送达」「回执签署之日」各 1 处）。C-1 C.1(a) 加州对照表四行分别引 CCP §§ 415.10、415.20、415.30、415.40，C.2 有「加州：通知与收件确认书（CCP § 415.30）」。glossary/civpro.tsv 第 407 行 Personal Service 当面送达。Grep「联邦机关」G-1 G.4×2，「联邦机构」见 C-1、D-1、E-1、F-1、I-2、L-2、N-1、O-1。G-1 此刻正被其他编辑自上而下修改（G.1、G.2 已改），G.4 这一行尚未动。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "G.5(b)",
+   "topic": "CCP § 396b 的交叉引用指向 D.1，内容在 D.1(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G.5(b) 加州表写「提出移转动议，须在答辩或提出抗辩书之时或之前提出（CCP § 396b，见 [[D.1]]）」。§ 396b 移转申请的提出时间、后果和费用规定在 D.1(a) 的「加州：县与县之间的移转」；D.1 的加州部分讲的是适当的县。应改为「见 [[D.1(a)]]」。",
+   "evidence": "Grep「396b」：D-1 的规则性表述都在 D.1(a)（§ 396b(a)、(b)、(d) 和表中「提出的时间」一行），D.1 只有一个例题顺带引到 § 396b(d)；G-1 G.5(b) 在 06:53 UTC 仍为 [[D.1]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "G.5(c)",
+   "topic": "Erie 的交叉引用指向 E.1，内容在 E.1(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G.5(c) 写「联邦规则已经直接规定了这个问题，以联邦规则为准（见 [[E.1]]）」。联邦规则直接适用时的分析和 Rule 15(c) 溯及的例题都在 E.1(a)「联邦规定直接适用的情形」；E.1 本节讲请求的来源和冲突法规则，图中自注「判断方法见 E.1(a)」。应改为「见 [[E.1(a)]]」。同一文件 G.3 和 G.5(c) 的另一处已经写 [[E.1(a)]]；G.1、G.2 原来的同类引用在 06:50 前后已被其他编辑改正，只剩这一处。",
+   "evidence": "Grep：E-1 中「Rule 15(c)」「溯及」全部在 E.1(a)；G-1 G.5(c) 在 06:53 UTC 仍有一处 [[E.1]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 300 行：“…原则（Erie Doctrine）”，术语表作“联邦法院适用的法律”。原文：一条有效的联邦规则已经回答了争议的问题，州法上相反的规定即被取代。这是 **Erie 原则**（Erie doctrine）之下两步分析的第一步，不必再问州法是实体法还是程序法（*\n- lack of personal jurisdiction：全科有几种译法（…对人管辖欠缺 / …欠缺对人管辖），本文件第 1408 行作“…对人管辖欠缺”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "J-3": [
+  {
+   "file": "J-3",
+   "code": "J.11",
+   "topic": "加州框缺英文规则行（4 个框）：律师工作成果、误交文件、专家信息交换与补充义务、专家证言录取与排除",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "工作成果的绝对保护与有条件保护是加州发现题最常写的区别，4 个加州框都没有英文。建议补：\n(1) J.10「专家信息的交换与答复的补充」\n> In California, expert disclosure occurs only on demand: after the initial trial date is set, any party may demand a simultaneous exchange of expert witness information, which takes place 50 days before trial or 20 days after service of the demand, whichever is closer to the trial date (`CCP §§ 2034.210–2034.230`). Unlike Rule 26(e), California imposes no continuing duty to supplement discovery responses; the propounding party must serve supplemental interrogatories or inspection demands.\n(2) J.11「加州的律师工作成果」\n> In California, a writing that reflects an attorney's impressions, conclusions, opinions, or legal research or theories is not discoverable under any circumstances (`CCP § 2018.030(a)`). Other attorney work product is discoverable only if the court determines that denial of discovery will unfairly prejudice the party seeking it in preparing its claim or defense or will result in an injustice (`CCP § 2018.030(b)`); the protection belongs to the attorney and is not limited to material prepared in anticipation of litigation.\n(3) J.11(a)「加州的特权日志与误交文件」\n> California has no counterpart to `FRE 502`: waiver requires a voluntary disclosure by the holder of the privilege (`Evid. Code § 912`), so inadvertent production by counsel ordinarily does not waive it. An attorney who receives materials that obviously appear to be privileged and inadvertently produced may examine them no more than necessary to determine their nature and must immediately notify the sender (*Rico v. Mitsubishi Motors Corp.*).\n(4) J.12「加州的专家证言录取与排除」\n> In California, after the exchange of expert witness information any party may depose a listed expert, and the party noticing the deposition pays the expert's reasonable and customary fee (`CCP §§ 2034.410–2034.430`). On objection by a party that has fully complied with the exchange requirements, the court must exclude the opinion of an expert whom the offering party unreasonably failed to list, support with a declaration, or make available for deposition (`CCP § 2034.300`).",
+   "evidence": "J-3.md 的 4 个加州框（第 320、590、751、999 行）均无 `> ` 行；全文件英文只有第 12、338、613、765 行四个联邦 `:::rule` 框。中文内容（§ 2018.030、Coito、§ 2031.285 的 30 天、§ 2034 各条）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "J-3",
+   "code": "J.10",
+   "topic": "hearing 写作「听审」，burden of proof 写作「举证责任」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) J.10「该方不得在动议、听审或庭审中使用未披露的证人或信息」（Rule 37(c)(1)）：应改为「听证」，与 J.3、G.1、F 章等一致。J.10 时间线「有关动议听审」和 J.12「有关动议最迟在开庭前 10 天听审」是动词用法，可以改成「有关动议的听证」以求一致。(2) J.10「在某一争点上负举证责任的一方往往被要求先披露」：术语表 Burden of Proof 译「证明责任」，应改为「负证明责任的一方」。",
+   "evidence": "06:52 UTC Grep：J-3「听审」J.10×2、J.12×1；「举证责任」J.10×1；术语表第 62 行 Burden of Proof 证明责任。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- impracticable：全科有几种译法（…事人不切实际 / …它实际上无法），本文件第 965 行作“…它实际上无法”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A.1",
+   "topic": "加州框缺英文规则行（5 个框）：高等法院的一般管辖与案件分类、三类民事程序、欠缺事物管辖、联邦请求的并行管辖、金额与州籍",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) A.1「加州高等法院的一般管辖与案件分类」\n> Unlike a federal district court, the California superior court is a court of general jurisdiction with no minimum amount in controversy. The amount demanded only classifies the case: an action for $35,000 or less is a limited civil case, and a misclassified case is reclassified, not dismissed (`CCP §§ 85, 403.040`).\n(2) A.1「加州的三类民事程序」\n> California civil cases are unlimited civil cases, limited civil cases ($35,000 or less), or small claims cases ($12,500 or less for a natural person; $6,250 for other parties). A court may not grant a permanent injunction or determine title to real property in a limited civil case, and attorneys may not appear at a small claims hearing.\n(3) A.1「加州：欠缺事物管辖的提出与后果」\n> In California, lack of subject-matter jurisdiction may be raised by general demurrer, in the answer, or by motion for judgment on the pleadings, and the objection is never waived (`CCP § 430.80(a)`). A judgment entered without fundamental jurisdiction is void; an act merely in excess of jurisdiction is voidable and may be insulated by waiver, estoppel, or the passage of time.\n(4) A.2「加州高等法院审理联邦法上的请求」\n> California superior courts have concurrent jurisdiction over federal claims unless federal jurisdiction is exclusive. In state court the well-pleaded complaint rule matters only in deciding whether the defendant may remove the action.\n(5) A.3「加州：金额与当事人所属州的作用」\n> In California superior court, the parties' citizenship is irrelevant, and the amount in controversy determines only whether the case is limited or unlimited. A personal injury or wrongful death complaint may not state the amount of damages demanded (`CCP § 425.10(b)`), so a removing defendant must allege the amount in the notice of removal.",
+   "evidence": "A-1.md 的 5 个加州框（06:29 UTC 时在第 387、402、420、718、1150 行，文件正在被编辑，行号会变）均无 `> ` 行。中文数字（35,000、12,500/6,250 美元、每年 2 件、30 天）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-1",
+   "code": "A.3",
+   "topic": "Daimler 的交叉引用指向 B.1，内容在 B.1(b)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "A.3 写「公司在那里受一般管辖（*Daimler AG v. Bauman*，见 [[B.1]]）」。B.1 本节只在时间线里列了「Goodyear、Daimler」一行；一般管辖、「以之为家」的规则和 Daimler 的讨论都在子节 B.1(b)。应改为「见 [[B.1(b)]]」。",
+   "evidence": "Grep「Daimler」：B-1 中 B.1 只有时间线 1 处，B.1(b) 有 4 处正文讨论；A-1 A.3 仍为 [[B.1]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-1",
+   "code": "A.3",
+   "topic": "wrongful death 写作「不当致死」；A.1 的 hearing 写作「听审」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) A.3 加州部分「加州的人身伤害和不当致死起诉状不得写明请求赔偿的数额（CCP § 425.10(b)）」：同一条规则在 G.1、G.4、M.2、M.4 都写「不法致死」，侵权法术语表 Wrongful Death Action 译「不法致死之诉」，应改为「不法致死」。(2) A.1 加州表「法院经通知和听审，可以依申请或依职权重新分类」：应改为「经通知和听证」，与全科其余章节一致。",
+   "evidence": "Grep：「不当致死」A-1 A.3×1、A-2 A.8×1、D-1 D.1×2；「不法致死」G-1×4、M-1×4；glossary/torts.tsv 第 332 行；A-1「听审」A.1×1。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 219 行：“…须依职权主动审查（Sua Sponte）”，术语表作“依职权”。原文：- 当事人都不提的，法院必须依职权主动审查（sua sponte）。`Rule 12(h)(3)` 规定，法院在任何时候认定自己欠缺事物管辖，都必须驳回诉讼。\n- 第 1117 行：“…大型集团诉讼（CAFA）”，术语表作“集团诉讼公平法”。原文：| 大型集团诉讼（CAFA）<br>`28 U.S.C. § 1332(d)` | 至少一名集团成员与至少一名被告不同州 | 集团成员 ==100 人==以上，请求总额超过 ==5\n- realignment：全科有几种译法（…列原告和被告 / …重新排列），本文件第 1005 行作“…新排列原告和被告”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "F-1": [
+  {
+   "file": "F-1",
+   "code": "F.1",
+   "topic": "加州框缺英文规则行（5 个框）：初步禁令的两项因素、临时限制令与财产扣押、不经通知的临时限制令、衡平优先与永久禁令、不适用禁止附带攻击规则",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) F.1「加州的初步禁令」\n> In ruling on a preliminary injunction, a California court weighs two interrelated factors: the likelihood that the plaintiff will prevail on the merits and the relative interim harm to the parties if the injunction is granted or denied; the stronger the showing on one, the less is required on the other. Notice is required, and the court must require an undertaking (`CCP §§ 527(a), 529`).\n(2) F.2「加州的临时限制令与财产保全」\n> In California, an undertaking is mandatory for a preliminary injunction but discretionary for a temporary restraining order, and an order granting or denying a TRO is generally appealable (`CCP § 904.1(a)(6)`). Prejudgment attachment is available only on a contract claim for a fixed or readily ascertainable amount of at least $500, on a showing of the probable validity of the claim (`CCP §§ 483.010, 484.090`).\n(3) F.2(a)「加州不经通知的临时限制令」\n> In California, a TRO may issue without notice only if an affidavit or verified complaint shows that great or irreparable injury will result before the matter can be heard on notice (`CCP § 527(c)`). The hearing on the order to show cause for a preliminary injunction must be held within 15 days, or 22 days for good cause (`CCP § 527(d)`).\n(4) F.3「加州的衡平优先与永久禁令」\n> Unlike a federal court, a California court may try the equitable issues first, and if its findings dispose of the legal claims no jury trial is required. A final injunction may be granted when damages would not afford adequate relief or would be extremely difficult to ascertain, to prevent a multiplicity of proceedings, or when the obligation arises from a trust (`Civ. Code § 3422`).\n(5) F.4「加州：禁令的拘束范围与效力的争辩」\n> Unlike federal courts, California does not apply the collateral bar rule: a person charged with contempt may defend on the ground that the injunction is void because it is unconstitutional or exceeds the court's jurisdiction. An order that is merely erroneous must be obeyed.",
+   "evidence": "F-1.md 的 5 个加州框（06:29 UTC 时在第 311、479、614、749、993 行，文件正在被编辑）均无 `> ` 行。中文内容（IT Corp.、Butt、§ 527 的 15/22 天和 5/2 天、§ 529、§ 483.010 的 500 美元、In re Berry）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "F-1",
+   "code": "F.2",
+   "topic": "Sniadach 的交叉引用指向 C.1，内容在 C.1(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "F.2「判决前的财产保全措施」写「不经事先通知和听证就扣押工资，违反正当程序（*Sniadach v. Family Finance Corp.*，见 [[C.1]]）」。Sniadach 及同组判例的表格在 C.1(a)「陈述意见的机会」，C.1 本节没有。应改为「见 [[C.1(a)]]」。",
+   "evidence": "Grep「Sniadach」：C-1 只在 C.1(a) 出现；F-1 F.2 在 06:52 UTC 仍为 [[C.1]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-1",
+   "code": "F.4",
+   "topic": "Bagwell、Raedeke 两案的名称与 J.3(a)、K.2 的写法不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.4 写「International Union, UMWA v. Bagwell」，J.3(a) 写「International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994)」；F.3 写「Raedeke v. Gibraltar Savings & Loan Assn.」，K.2 写「Raedeke v. Gibraltar Savings & Loan Association」。同一判例应当用同一写法，建议 F.4 改为「International Union, United Mine Workers v. Bagwell」，F.3 改为「…Savings & Loan Association」。两案的要旨（民事与刑事藐视法庭的区分；衡平优先）各处一致。",
+   "evidence": "同一脚本比对；Grep：F-1 F.4「UMWA v. Bagwell」×1、J-1 J.3(a)「United Mine Workers v. Bagwell」×1；F-1 F.3「Loan Assn.」×1、K-1 K.2「Loan Association」×1。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 508 行：“…而签发临时限制令（Ex Parte TRO）”，术语表作“不经通知的临时限制令”。原文：法院**只有**在两项条件同时满足时，才能不通知对方或其律师而签发临时限制令（ex parte TRO）：宣誓书或经宣誓核实的起诉状以具体事实清楚表明，在法院听取对方意见之前，申请\n- sliding scale：全科有几种译法（…网站交互分级 / …滑动标准），本文件第 226 行作“…滑动标准”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "G-2": [
+  {
+   "file": "G-2",
+   "code": "G.7",
+   "topic": "加州框缺英文规则行（4 个框）：补充诉状与主张证明不一致、交叉起诉状、相关诉因、对共同当事人和非当事人的交叉起诉状",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "4 个加州框都没有英文。建议补：\n(1) G.6「加州：补充诉状与主张、证明不一致」\n> In California, facts occurring after the pleading was filed are alleged by a supplemental complaint or answer, on motion (`CCP § 464`). A variance between pleading and proof is material only if it actually misled the adverse party to its prejudice; otherwise the court may find the facts according to the evidence or order an immediate amendment (`CCP §§ 469, 470`).\n(2) G.7「加州：交叉起诉状」\n> California has abolished the counterclaim: a defendant asserts any claim against the plaintiff, a co-party, or a nonparty by a separate cross-complaint (`CCP §§ 428.10, 428.80`). A related cause of action against the plaintiff, meaning one arising out of the same transaction, occurrence, or series of transactions or occurrences, is barred in any later action if it existed when the answer was served and was not alleged in a cross-complaint (`CCP § 426.30`).\n(3) G.7(a)「加州：相关诉因的范围」\n> California's compulsory cross-complaint rule uses a transactional test (`CCP § 426.10(c)`), which is broader than the primary rights theory that defines a cause of action for claim preclusion in California.\n(4) G.8「加州：对共同当事人和非当事人的交叉起诉状」\n> In California, a cross-complaint against a co-party or a nonparty is permissive; it is proper if the cause of action arises out of the same transaction or occurrence as the cause brought against the cross-complainant or asserts a claim or interest in the property or controversy at issue (`CCP § 428.10(b)`). Unlike Rule 14 impleader, it is not limited to claims for indemnity or contribution.",
+   "evidence": "G-2.md 的 4 个加州框（06:29 UTC 时在第 179、494、617、786 行，文件正在被编辑，G.7 框标题已改为「加州：交叉起诉状」）均无 `> ` 行。中文内容（§§ 426.10、426.30、426.50、428.10、428.50、431.70、432.10）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "G-2",
+   "code": "G.7",
+   "topic": "hearing 写作「听审」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.7「没有回应性诉状的，须在听审或庭审中提出证据之前（Rule 41(c)）」：对应 Rule 41(c) 的 at a hearing or trial，G.1 写「在听证或庭审中提出的除外」，全科其余章节写「听证」。应改为「须在听证或庭审中提出证据之前」。",
+   "evidence": "Grep：G-2「听审」G.7×1；G-1「听证」4 行。",
+   "lens": "consistency"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "加州框缺英文规则行（5 个框中的 4 个）：§ 128.7 的证明义务、轻率上诉与滥诉人、安全港与法院主动制裁、金钱制裁令的上诉",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "本文件正在补英文，H.2「加州的两套制裁规则」已有英文行，其余 4 个框还没有。建议补：\n(1) H.1「加州的签署与证明义务」\n> California's counterpart to Rule 11 is `CCP § 128.7`: by presenting a paper to the court, an attorney or unrepresented party certifies, after reasonable inquiry, that it is not presented primarily for an improper purpose and that its legal and factual contentions are warranted. `CCP § 128.5` separately authorizes an award of expenses for bad-faith actions or tactics that are frivolous or solely intended to cause unnecessary delay.\n(2) H.2「加州的轻率上诉、滥诉人和制裁报告」\n> A California appellate court may impose sanctions for an appeal that is frivolous or taken solely for delay (`CCP § 907`). A self-represented litigant found to be a vexatious litigant may be ordered to furnish security and may be barred from filing new litigation without leave of the presiding judge (`CCP §§ 391–391.8`).\n(3) H.3「加州的安全港与法院主动制裁」\n> Like Rule 11, `CCP § 128.7` requires a separate sanctions motion to be served 21 days before it is filed. Unlike Rule 11, the 21-day safe harbor also applies when the court issues an order to show cause on its own motion (`CCP § 128.7(c)(2)`).\n(4) H.3「金钱制裁令的上诉」\n> In a California unlimited civil case, an order directing a party or attorney to pay monetary sanctions exceeding $5,000 is immediately appealable (`CCP § 904.1(a)(11)–(12)`). A smaller sanction is reviewed on appeal from the final judgment or, in the appellate court's discretion, by extraordinary writ.",
+   "evidence": "H-1.md 5 个加州框中第 340、578、830、844 行的 4 个无 `> ` 行，第 557 行的框已有（06:29 UTC 时的状态）。中文内容（§ 128.7(b)(1) 的 primarily、§ 128.7(c)(2)、§ 128.5、Bauguess、5,000 美元）已核对无误。",
+   "lens": "essay"
+  }
+ ],
+ "I-1": [
+  {
+   "file": "I-1",
+   "code": "I.3",
+   "topic": "加州框缺英文规则行（5 个框）：任意合并、请求合并与交叉起诉状、必要当事人与不可或缺的当事人、参加诉讼、对案外人的交叉起诉状",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文（官方范围把 “Conditionally necessary parties” 单列）。建议补：\n(1) I.1「加州的任意合并」\n> In California, parties may be joined if the right to relief arises out of the same transaction, occurrence, or series of transactions or occurrences and a common question of law or fact will arise, or if they have, or there is asserted against them, a claim, right, or interest adverse to the other side in the property or controversy that is the subject of the action (`CCP §§ 378, 379`). An objection to misjoinder is waived unless raised by demurrer or answer.\n(2) I.2「加州的请求合并与交叉起诉状」\n> A California plaintiff may join any causes of action it has against the defendant (`CCP § 427.10`), and a defendant asserts its own claims against the plaintiff, a co-party, or a nonparty by cross-complaint (`CCP § 428.10`). The court may consolidate actions involving a common question of law or fact or order separate trials (`CCP § 1048`).\n(3) I.3(b)「加州的必要当事人与不可或缺的当事人」\n> `CCP § 389` tracks Rule 19. A person who is subject to service and whose joinder will not deprive the court of subject-matter jurisdiction must be joined if complete relief cannot be accorded without that person, or if the person's claimed interest may be impaired or may expose a party to inconsistent obligations; if joinder is impossible, the court decides whether in equity and good conscience the action should proceed or be dismissed without prejudice, the absent person then being regarded as indispensable.\n(4) I.4「加州的参加诉讼」\n> Under `CCP § 387`, intervention of right tracks Rule 24(a). Permissive intervention is narrower than under Rule 24(b): the applicant must have a direct and immediate interest in the action, the intervention must not enlarge the issues, and the reasons for intervention must outweigh the existing parties' opposition.\n(5) I.5「加州：交叉起诉状不限于派生责任」\n> California has no third-party complaint. A defendant brings in a nonparty by cross-complaint, which need only arise out of the same transaction or occurrence as the claim against the defendant and, unlike Rule 14 impleader, is not limited to derivative liability (`CCP § 428.10(b)`). It may be filed without leave until the court sets a trial date (`CCP § 428.50`).",
+   "evidence": "I-1.md 的 5 个加州框（第 249、460、845、1076、1318 行）均无 `> ` 行。中文内容（§§ 378、379、387、389、428.10、428.50、428.70）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "I-1",
+   "code": "I.5",
+   "topic": "100-mile bulge rule 的中文名称与 B.1、C.1(a)、G.7、I.6 不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "I-1 把 Rule 4(k)(1)(B) 的 100-mile bulge rule 写作「100 英里凸起规则」，共 14 处：I.1 两处（加粗定义「**100 英里凸起规则**（100-mile bulge rule）」和陷阱标题「100 英里凸起规则的适用范围」）、I.3(b) 四处、I.5 八处。这条规则的主讲节 B.1 定名为「**一百英里延伸规则**（100-mile bulge rule）」，C.1(a)、G.7、I.6 都用这个名称。I-1 的 14 处应全部改为「一百英里延伸规则」，首次出现处保留英文。规则内容本身各章一致（只适用于依 Rule 14、Rule 19 追加的当事人，距传票签发地 100 英里以内，可以跨越州界，任意合并的被告不适用），不必改。术语表没有这一条，建议同时补入「100-Mile Bulge Rule 一百英里延伸规则」。",
+   "evidence": "06:52 UTC Grep：「凸起规则」只出现在 I-1（I.1×2、I.3(b)×4、I.5×8）；「一百英里延伸规则」见 B-1（B.1×8、B.1(a)×1、B.1(b)×1）、C-1 C.1(a)×1、G-2 G.7×1、I-2 I.6×1；glossary/civpro.tsv 无 bulge 条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "I-1",
+   "code": "I.2",
+   "topic": "multidistrict litigation 写作「跨区诉讼」，D.1(a)、K.1、O.1 写「多区诉讼」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "I.2 写「**跨区诉讼**（multidistrict litigation，简称 MDL）」和「跨区诉讼司法专门小组」。D.1(a)、K.1 都写「**多区诉讼**（multidistrict litigation，简称 MDL）」和「多区诉讼司法委员会（Judicial Panel on Multidistrict Litigation）」，O.1 也写「多区诉讼」。I.2 应改为「**多区诉讼**」和「多区诉讼司法委员会」。",
+   "evidence": "06:52 UTC Grep：「跨区诉讼」只在 I-1 I.2 两处；「多区诉讼」见 D-1 D.1(a)×3、K-1 K.1×3、O-1 O.1×1；术语表无此条。",
+   "lens": "consistency"
+  },
+  {
+   "file": "I-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- realignment：全科有几种译法（…列原告和被告 / …重新排列），本文件第 783 行作“…重新排列”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- conservator：全科有几种译法（…财产监管人 / …财产管理人），本文件第 78 行作“…财产监管人”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "L-2": [
+  {
+   "file": "L-2",
+   "code": "L.4",
+   "topic": "加州框缺英文规则行（5 个框）：诉讼驳回与指示裁决、不顾裁决的判决、新审程序、新审理由与增减额、动议对照",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "5 个加州框都没有英文。建议补：\n(1) L.4「加州的诉讼驳回与指示裁决」\n> In California, a defendant may move for nonsuit after the plaintiff's opening statement or after the plaintiff's evidence (`CCP § 581c`), and any party may move for a directed verdict after all parties have presented their evidence (`CCP § 630`). The court views the evidence most favorably to the opposing party, without weighing it or judging credibility, and grants the motion only if that evidence is legally insufficient.\n(2) L.4(a)「加州的不顾裁决的判决」\n> Unlike a renewed motion under Rule 50(b), a California motion for judgment notwithstanding the verdict does not require a prior motion for directed verdict, and the court may grant JNOV on its own motion after 5 days' notice (`CCP § 629`). The motion must be made within 15 days after service of notice of entry of judgment or 180 days after entry of judgment, whichever is earlier.\n(3) L.5「加州的新审程序」\n> In California, a party seeks a new trial by filing a notice of intention to move for a new trial within 15 days after service of notice of entry of judgment or 180 days after entry of judgment, whichever is earlier (`CCP § 659`); the court may not order a new trial on its own motion. The court must rule within 75 days or the motion is denied by operation of law (`CCP § 660`), and an order granting a new trial is immediately appealable.\n(4) L.5(a)「加州的新审理由与增减额」\n> The grounds for a new trial in California are the seven listed in `CCP § 657`: irregularity in the proceedings, jury misconduct, accident or surprise, newly discovered evidence, excessive or inadequate damages, insufficiency of the evidence, and error in law. Unlike federal courts, California courts may use additur as well as remittitur (`CCP § 662.5`).\n(5) L.5(a)「加州对应的动议与期限」\n> The California counterparts of the federal dispositive motions are the demurrer (Rule 12(b)(6)), nonsuit and directed verdict (Rule 50(a)), and judgment notwithstanding the verdict (Rule 50(b)).",
+   "evidence": "L-2.md 的 5 个加州框（第 280、550、788、1220、1242 行）均无 `> ` 行。中文内容（§§ 581c、630、629 的 5 天通知、659 的 15/180 天、660 的 75 天、657 七项、662.5、Jehl）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-2",
+   "code": "L.5(a)",
+   "topic": "hearing 写作「听审」，与 L.3 对同一加州期限的表述不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "L.5(a) 加州表写「动议通知至少在听审前 81 天送达，2025 年以前是 75 天；听审至少在审理日前 30 天举行」，L.5 例题写「并安排了听审」。L.3 讲同一条 CCP § 437c 时写「动议和支持材料至少在听证日前 81 天送达…听证原则上最迟在开庭日前 30 天举行」。应改为「听证」；同一句的「审理日」也宜与 L.3 统一为「开庭日」。L.5「重新听审」对应 rehearing，可以保留。",
+   "evidence": "06:52 UTC Grep：L-2「听审」L.5×2、L.5(a)×2；L-1 L.3「听证前 ==81 天==」「听证原则上最迟在开庭日前 ==30 天==举行」。L-2 此刻正被其他编辑修改，L.5 部分尚未动。",
+   "lens": "consistency"
+  }
+ ],
+ "O-1": [
+  {
+   "file": "O-1",
+   "code": "O.1",
+   "topic": "加州框缺英文规则行（9 个框）：单一终局判决规则、上诉期、没有部分终局判决、§ 904.1 清单、没有认证上诉、附带裁定、执行令、§ 906、丧钟原则",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "9 个加州框都没有英文。建议补：\n(1) O.1「加州：单一终局判决规则」\n> Under California's one final judgment rule, an appeal lies only from a judgment that disposes of all causes of action between the parties, unless a statute makes the order appealable (`CCP § 904.1`). An order denying a motion to quash service of summons is not appealable; the defendant must petition for a writ of mandate within 10 days (`CCP § 418.10(c)`).\n(2) O.1(a)「加州的上诉期」\n> In a California unlimited civil case, a notice of appeal must be filed by the earliest of 60 days after the clerk serves notice of entry of judgment, 60 days after a party serves it, or 180 days after entry of judgment (Cal. Rules of Court, rule 8.104(a)). The deadline is jurisdictional, and no court may extend it.\n(3) O.1(b)「加州没有部分终局判决」\n> California has no counterpart to Rule 54(b): a judgment that leaves any cause of action pending between the same parties is not appealable. In a multiparty case, however, a judgment that disposes of all issues as to one party is final and appealable as to that party.\n(4) O.1(c)「加州：法定清单与上诉的效力」\n> `CCP § 904.1(a)` lists the appealable judgments and orders, including orders granting a new trial, denying JNOV, granting or refusing an injunction, granting a motion to quash service of summons, and granting or denying an anti-SLAPP motion. An appealable order must be appealed within the time to appeal from it and may not be reviewed on a later appeal from the final judgment (`CCP § 906`).\n(5) O.1(d)「加州没有认证上诉」\n> California has no counterpart to `28 U.S.C. § 1292(b)`. A trial judge's statement under `CCP § 166.1` that an interlocutory order involves a controlling question of law does not make the order appealable; review must be sought by writ petition.\n(6) O.1(e)「加州的附带裁定原则」\n> In California, a collateral order is appealable only if it finally determines a matter collateral to the main issue and, as a general rule, directs the payment of money or the performance of an act.\n(7) O.1(f)「加州的执行令」\n> In California, interlocutory orders that are not appealable are reviewed by petition for an extraordinary writ, chiefly the writ of mandate (`CCP § 1085`). The petitioner must show that there is no plain, speedy, and adequate remedy in the ordinary course of law (`CCP § 1086`), and the appellate court has discretion whether to grant review.\n(8) O.1(g)「加州：上诉中可以一并审查的裁定」\n> On appeal from an appealable judgment or order, a California court may review any intermediate ruling that involves the merits, necessarily affects the judgment or order, or substantially affects the rights of a party, but not a ruling that was itself appealable (`CCP § 906`).\n(9) O.1(h)「加州的丧钟原则」\n> California retains the death knell doctrine, which the federal courts have rejected: an order that denies class certification entirely, or strikes all class allegations while the named plaintiff's individual claims continue, is immediately appealable and must be appealed at that time.",
+   "evidence": "O-1.md 的 9 个加州框（第 353、639、773、940、1074、1283、1391、1483、1581 行）均无 `> ` 行。中文内容（rule 8.104 的 60/180 天、rule 8.108、rule 8.822、§ 904.1 各项、Kurwa、Morehart、§ 166.1、Sjoberg、§§ 1085–1086、Daar、Baycol）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-1",
+   "code": "O.1",
+   "topic": "联邦法院驳回加州反SLAPP动议的裁定能否立即上诉：E.1(a) 指向 O.1，O.1 只有表格里一格“做法不一”",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "E-1 新增的加州框「加州法在联邦法院的适用」末句写“驳回动议的裁定能否立即上诉，见 [[O.1]]”，而 O-1 全章只在第 372 行的表格里写“准许或驳回反SLAPP动议 | △ 各上诉法院做法不一”，读者顺着引用查不到加州所在的第九巡回区怎么处理。建议在 O.1 加州框的表格下（或 O.1(e) 附带裁定原则里）补两三句：第九巡回上诉法院自 *Batzel v. Smith*（2003 年）起认为，驳回加州反SLAPP动议的裁定符合附带裁定原则，可以立即上诉；第二巡回上诉法院等持相反意见。\n\n需要核实的一点：按我的记忆，第九巡回上诉法院全院庭审在 *Gopher Media LLC v. Melone*（2025 年）中推翻了 *Batzel*，认定这类裁定与案件实体交织，不符合附带裁定原则，不能立即上诉。Cornell LII 不收巡回法院判决，本环境无法核对，写入前请核实案名、年份和结论。核实无误的，表格该格改为“✗ 第九巡回区自 2025 年起不可以；其他上诉法院做法不一”，并加英文：\n> In California state court, an order granting or denying an anti-SLAPP motion is immediately appealable (`CCP § 425.16(i)`). In federal court, the Ninth Circuit no longer permits an immediate appeal from the denial of such a motion under the collateral order doctrine.\n核实不了的，至少写明第九巡回区的立场有过变化、以现行判例为准，不要让 E.1(a) 的引用落空。州法院一侧（`CCP §§ 425.16(i), 904.1(a)(13)`）教材已经写清楚。",
+   "evidence": "O-1.md 第 372、950 行是全章仅有的两处反SLAPP；grep “Batzel”“Gopher” 在 content/civpro 全部文件中为 0；E-1.md 加州框「加州法在联邦法院的适用」（06:29 UTC 时在第 697 行起）末句的交叉引用。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-1",
+   "code": "O.1(c)",
+   "topic": "consent decree 写作「同意令」，L.6 写「同意判决」",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "O.1(c)「地区法院拒绝批准含有禁令条款的**同意令**（consent decree）」：L.6 把同一英文写作「同意判决」，N.1 把 consent judgment 写作「合意判决」。应与 L.6 一并统一，建议改为「**合意判决**（consent decree）」。",
+   "evidence": "Grep：「consent decree」O-1 O.1(c) 为「同意令」，L-3 L.6 为「同意判决」；「合意判决」N-1×6 行、G-2 G.7×1。",
+   "lens": "consistency"
+  },
+  {
+   "file": "O-1",
+   "code": "O.1(f)",
+   "topic": "CCP § 400 的交叉引用指向 D.1，内容在 D.1(a)；动议名称不一致；O.1(a) 一处案名",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "(1) O.1(f) 加州部分写「准许或驳回变更审判地点动议的，20 天（CCP § 400，见 [[D.1]]）」：§ 400 的 20 天执行令期限在 D.1(a)「加州：县与县之间的移转」表的最后一行，应改为「见 [[D.1(a)]]」。(2)「变更审判地点动议」：D.1(a) 称县与县之间的「移转」，G.5(b)、L.1(a) 称「移转动议」，应改为「准许或驳回移转动议的」。(3) O.1(a) 案名「Browder v. Director, Department of Corrections」，L.6 两处写「…Department of Corrections of Illinois」，建议补全以求一致。",
+   "evidence": "D-1 D.1(a) 表「对移转裁定的救济」一行：书面通知送达后 ==20 天==内向上诉法院申请执行令（CCP § 400）；Grep「变更审判地点」全科只有 O-1 O.1(f)×1；O-1 O.1(f) 同节另一处已写「见 [[D.1(a)]]」。",
+   "lens": "consistency"
+  },
+  {
+   "file": "O-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 57 行：“…巡回区的上诉法院（Court of Appeal）”，术语表作“加州上诉法院”。原文：联邦地区法院的裁判由所在巡回区的上诉法院（court of appeals）审查，专利等少数案件由联邦巡回上诉法院（Federal Circuit）审查。上诉法院的裁判还可以由最高\n- civil docket：全科有几种译法（…院的民事案卷 / …事案卷登记表），本文件第 352 行作“…入民事案卷登记表”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- consent decree：全科有几种译法（…合意判决 / …同意令），本文件第 764 行作“…同意令”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "A-3": [
+  {
+   "file": "A-3",
+   "code": "A.9",
+   "topic": "加州框缺英文规则行（2 个框）：发回之后的程序、另案待决与中止",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "2 个加州框都没有英文。建议补：\n(1) A.9「加州：发回之后的程序」\n> After remand, a defendant who did not answer in state court before removal has 30 days from the day the superior court receives the remanded case to answer, demur, or move to strike (`CCP § 430.90`). The time during which the action was in federal court is excluded from California's five-year period for bringing the action to trial (`CCP § 583.340`).\n(2) A.10「加州：另案待决与中止」\n> California courts do not apply the federal abstention doctrines. If another action between the same parties on the same cause of action is pending in a California court, the defendant may plead it by demurrer or answer and the later action is stayed (`CCP §§ 430.10(c), 597`); if the earlier action is pending in another state or in federal court, a stay is discretionary.",
+   "evidence": "A-3.md 的 2 个加州框（06:29 UTC 时在第 495、957 行，文件正在被编辑）均无 `> ` 行。中文内容（§ 430.90 的 30 天、§ 583.340、§ 597、rule 8.548、§ 526(b)(2)）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-3",
+   "code": "A.9",
+   "topic": "加州县与县之间移转的交叉引用指向 D.1，内容在 D.1(a)",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "A.9 加州部分写「审理的县不对的在县与县之间移转（见 [[D.1]]）」。D.1 的加州部分讲的是哪一个县适当（CCP §§ 392–395.5）；县与县之间移转的规则（CCP §§ 396b–400：申请时间、必须移转、费用负担、20 天内申请执行令）在 D.1(a) 的「加州：县与县之间的移转」。应改为「见 [[D.1(a)]]」。",
+   "evidence": "D-1 D.1(a) 有「加州：县与县之间的移转」一栏，D.1 的加州表只列适当的县；A-3 A.9 在 06:48 UTC 仍为 [[D.1]]。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-3",
+   "code": "A.9",
+   "topic": "forfeiture、courtesy copy 的译名与 O.2、A.8 不一致；A.10 的 hearing",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) A.9「放弃（waiver）、失权（forfeiture）、禁反言（estoppel）」：O.2 的定义是「**丧失**（forfeiture）与**放弃**（waiver）」，A.9 应改为「丧失（forfeiture）」。(2) A.9 表格和正文共 3 处「礼节性副本（courtesy copy）」：A.8 讲同一规则（Murphy Brothers 案）时写「只是非正式地收到一份起诉状副本（courtesy copy）」。两处须一致，建议 A.9 改为「非正式送来的起诉状副本（courtesy copy）」；如果保留「礼节性副本」，则 A.8 要同步改。(3) A.10 例题「警察局长可以不经通知和听审」：改为「不经通知和听证」。",
+   "evidence": "Grep：「（forfeiture」A-3 A.9 为「失权」，O-2 O.2 为「**丧失**」；「courtesy copy」A-2 A.8 为「起诉状副本」，A-3 A.9 为「礼节性副本」；A-3「听审」A.10×2，其中「州法官听审后驳回申请」是动词，可以不改。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- cured：全科有几种译法（…没有得到补正 / …决时已经消除），本文件第 397 行作“…到判决时已经消除”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- forfeiture：全科有几种译法（…失权 / …丧失），本文件第 434 行作“…失权”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "E-1": [
+  {
+   "file": "E-1",
+   "code": "E.1",
+   "topic": "加州框缺英文规则行（4 个框）：冲突法规则与认证、反向 Erie、加州法在联邦法院的适用、联邦普通法",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "4 个加州框都没有英文（其中「加州法在联邦法院的适用」是刚加的）。建议补：\n(1) E.1「加州的冲突法规则与认证程序」\n> A federal court sitting in California applies California's choice-of-law rules: for most issues, governmental interest analysis, under which a true conflict is resolved by applying the law of the state whose interest would be more impaired if its law were not applied. A federal district court may not certify a question of California law to the California Supreme Court; only the United States Supreme Court, a federal court of appeals, or another state's court of last resort may do so.\n(2) E.1(a)「Erie 与反向 Erie」\n> When a California court hears a federal claim, it applies federal substantive law and its own neutral procedural rules, but a state rule may not discriminate against the federal claim or substantially burden the federal right.\n(3) E.1(a)「加州法在联邦法院的适用」\n> In the Ninth Circuit, California's anti-SLAPP motion (`CCP § 425.16`) applies to state-law claims in federal court, but it is decided under the Rule 12(b)(6) or Rule 56 standard, and the statute's discovery stay and 60-day deadline do not apply. California rules that are substantive, such as the Government Claims Act's claim-presentation requirement, also govern California claims in federal court.\n(4) E.2「加州法院与联邦普通法」\n> Unlike federal courts, California courts are common-law courts (`Civ. Code § 22.2`), and their decisions are the state law that a federal court applies under *Erie*. Valid federal common law binds California courts and displaces conflicting California law.",
+   "evidence": "E-1.md 的 4 个加州框（06:29 UTC 时在第 316、677、697、994 行，文件正在被编辑）均无 `> ` 行。中文内容（Kearney、McCann、Nedlloyd、§ 361、rule 8.548、Felder、Newsham、Hilton、Metabolife、Karim-Panahi）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "E-1",
+   "code": "E.1(a)",
+   "topic": "Byrd、Shady Grove 两案的全称与 K.2、I.7 的写法不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "E.1(a) 写「Byrd v. Blue Ridge Rural Electric Cooperative」，K.2 写「Byrd v. Blue Ridge Rural Electric Cooperative, Inc.」；E.1(a) 写「Shady Grove Orthopedic Associates v. Allstate Insurance Co.」，I.7 写「Shady Grove Orthopedic Associates, P.A. v. Allstate Insurance Co.」。两案的要旨各处一致，只是全称详略不同。建议 E.1(a) 首次引用处分别补上「, Inc.」和「, P.A.」，与判例的正式名称和另一章一致。",
+   "evidence": "用脚本把全科斜体案名按双方当事人的首词归组比对（06:52 UTC）；跨文件全称不一致的只有本条和 A-2、F-1、J-2、M-1、O-1 各条所列的几例。",
+   "lens": "consistency"
+  },
+  {
+   "file": "E-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 10 行：“…原则（Erie Doctrine）”，术语表作“联邦法院适用的法律”。原文：联邦法院审理依州法产生的请求时，实体问题适用州法，程序问题适用联邦法，这就是 **Erie 原则**（Erie doctrine）。本章先讲这一原则的适用范围，以及联邦法院怎样确定"
+  }
+ ],
+ "O-2": [
+  {
+   "file": "O-2",
+   "code": "O.2",
+   "topic": "加州框缺英文规则行（1 个框）：实质证据标准与有害错误",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "O.2 加州框「加州的事实审查与有害错误」末段已经提示论述题要写明联邦的明显错误标准和加州的实质证据标准，但没有英文。建议补：\n> A California appellate court reviews findings of fact, whether made by a judge or a jury, for substantial evidence, viewing the record in the light most favorable to the prevailing party. A judgment is reversed only for an error that resulted in a miscarriage of justice, that is, when it is reasonably probable that the appellant would have obtained a more favorable result without the error (`Cal. Const. art. VI, § 13`).",
+   "evidence": "O-2.md 唯一的加州框（第 529 行）无 `> ` 行。中文内容（实质证据标准、§ 632、加州宪法第 6 条第 13 款、§ 475、§ 647、§ 662.5）已核对无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-2",
+   "code": "O.2",
+   "topic": "material fact、affidavit、exception 三处用词与术语表、L.3、K.3 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) O.2 两处「重要事实的真实争议」（审查简易判决的段落和例题）：改为「重大事实的真实争议」，与术语表和 L.3 一致。(2) O.2 两处「宣誓陈述书」（「不能在上诉状后面附上初审中没有提交的宣誓陈述书或文件」和例题「附上一份新的宣誓陈述书」）：术语表 Affidavit 译「宣誓书」，应改为「宣誓书」，例题中「这份陈述书」相应改为「这份宣誓书」。(3) O.2「正式的“保留异议”（exception）已经废除」：K.3 讲同一条 Rule 46 时写「已经取消了正式的例外声明（exception）」；O.2 同段又用「保留」指保留异议以备上诉，再把 exception 译作「保留异议」容易混淆，应改为「正式的例外声明（exception）已经废除」。",
+   "evidence": "Grep：O-2 O.2「重要事实」×2、「宣誓陈述书」×2、「“保留异议”（exception）」×1；K-1 K.3「例外声明（exception）」；术语表第 237、18 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "O-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- forfeiture：全科有几种译法（…失权 / …丧失），本文件第 452 行作“…丧失”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ],
+ "A-2": [
+  {
+   "file": "A-2",
+   "code": "A.8",
+   "topic": "wrongful death、attachment 的译名，Murphy Bros. 的案名写法，联邦机关",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) A.8 加州部分「加州的人身伤害和不当致死起诉状不得写明请求的数额」：改为「不法致死」，依据同 G.1、M.2 和侵权法术语表。(2) A.8「州法院在移送前作出的禁令（injunction）、扣押（attachment）等命令继续有效」：术语表 Attachment 译「财产扣押」，B.2 和 F.2 的加粗定义都是「**财产扣押**（attachment）」，应改为「财产扣押（attachment）」。(3) A.8 把同一判例写作「Murphy Bros., Inc. v. Michetti Pipe Stringing, Inc.」和简称「Murphy Bros.」，A.9 和 C.1 写作「Murphy Brothers, Inc. v. Michetti Pipe Stringing, Inc.」。全书应当只用一种写法，建议 A.8 两处改为「Murphy Brothers」，与另两处一致。(4) A.8「美国政府、联邦机关、联邦官员」：全科约 30 处写「联邦机构」，建议统一。",
+   "evidence": "06:53 UTC Grep：案名「Murphy Bros.」A-2 A.8×2，「Murphy Brothers」A-3 A.9×1、C-1 C.1×1；「（attachment」A-2 A.8 为「扣押」，B-1 B.2、F-1 F.2 为「财产扣押」；术语表第 46 行 Attachment 财产扣押；「不当致死」A-2 A.8×1。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-2",
+   "code": "A.8",
+   "topic": "improper joinder 译作「不当合并」，与 misjoinder 的译名相撞",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "A.8 写「欺诈性合并也称不当合并（improper joinder）」，并在图和例题中写「地区法院以不当合并为由驳回同州被告」「上诉中被推翻的不当合并认定」「主张超市是不当合并进来的（improperly joined）」。术语表把「不当合并」定给 Misjoinder，I.1 专门讲「**不当合并**（misjoinder）」，并强调「不当合并不是驳回诉讼的理由」（Rule 21）。两处同名而后果相反，读者会混淆。A.8 应全文只用「欺诈性合并」（A.3、A.9、I.1 引这一规则时都用这个名称）；需要提别名的，写成「也称 improper joinder」，不再译作「不当合并」；图和例题里的三处相应改为「欺诈性合并」。",
+   "evidence": "Grep：A-2 A.8「不当合并」4 处；I-1 I.1 的「不当合并」都指 misjoinder；「欺诈性合并」见 A-1 A.3×2、A-2 A.8×5、A-3 A.9×2、I-1 I.1×1；术语表第 335 行 Misjoinder 不当合并。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 379 行：“…附上一份书面约定（Stipulation）”，术语表作“当事人约定”。原文：具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处\n- 第 1051 行：“…不妨碍再诉地驳回（Dismissal Without Prejudice）”，术语表作“不妨碍再诉的驳回”。原文：拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院不妨碍再诉地驳回（dismissal without prejudice）州法请求，原告可以到州法院另行起诉。移送来的案\n- 第 1448 行：“…使是联邦反垄断法（Antitrust）”，术语表作“反垄断”。原文：- 联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（pr\n- 第 1566 行：“…请求依联邦专利法（Patent）”，术语表作“专利”。原文：特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant va\n- 第 1566 行：“…或版权法（Copyright）”，术语表作“版权”。原文：特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant va\n- 第 1591 行：“…移送有程序性缺陷（Rule of Unanimity）”，术语表作“一致同意规则”。原文：\"note\": \"两名被告都已受送达。缺少一名被告的同意，移送有程序性缺陷（rule of unanimity）。\",\n- cured：全科有几种译法（…没有得到补正 / …决时已经消除），本文件第 1671 行作“…缺陷没有得到补正”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
+  }
+ ]
+}

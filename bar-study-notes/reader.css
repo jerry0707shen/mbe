@@ -260,6 +260,10 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .home-grid b { color: var(--strong); font-size: 1.08rem; }
 .home-grid .en { font-size: .88rem; color: var(--muted); }
 .home-grid .st { font-size: .8rem; color: var(--faint); margin-top: .35rem; }
+.home-quick { margin-top: 1.1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem .5rem; font-family: var(--sans); font-size: .92rem; }
+.home-quick b { color: var(--strong); margin-right: .35rem; }
+.home-quick a { padding: .16rem .75rem; border: 1px solid var(--line-strong); border-radius: 999px; text-decoration: none; color: var(--text); }
+.home-quick a:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
 .home-guide { margin-top: 2.8rem; }
 .home-guide h2 { font-size: 1.15rem; padding-bottom: .45rem; margin-bottom: 1rem; border-bottom: 1.5px solid var(--line-strong); }
 .home-guide .box { margin: .6rem 0; }
@@ -323,9 +327,14 @@ a.xref:hover { border-bottom-color: var(--accent); }
 /* Figures only: the headings of each section, its diagrams and its tables. */
 :root[data-examples="figs"] :is(.chapter, .sec, .sub) > :is(p, ul, ol, .box, .topic, .ch-intro) { display: none; }
 :root[data-examples="figs"] :is(.fig, .tbl) { margin: 1rem 0 1.4rem; }
+/* The appendix of time limits is tables under group headings; its short notes and headings stay in every view. */
+:root[data-examples="core"] .chapter.appendix > :is(p, ul, ol) { display: revert; }
+:root[data-examples="figs"] .chapter.appendix > .topic { display: flex; }
 
 .fig, .tbl { margin: 1.3rem 0 1.5rem; }
-.fig figcaption, .tbl figcaption { text-wrap: balance; font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }
+/* flow-root keeps the floated "可左右滑动" hint inside the caption; otherwise, when the caption's last line is full,
+   the hint drops beside the figure and narrows it. */
+.fig figcaption, .tbl figcaption { display: flow-root; text-wrap: balance; font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }
 .fig-no { color: var(--accent); margin-right: .7em; font-variant-numeric: tabular-nums; }
 .fig-note { font-size: .86rem; color: var(--muted); margin: .45rem 0 0 !important; }
 .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line-strong); border-radius: 8px; }

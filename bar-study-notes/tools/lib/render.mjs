@@ -92,6 +92,7 @@ export function renderChapter(ch, subject) {
   };
 
   let html = '', intro = '';
+  const groups = [];
   let openSec = false, openSub = false;
   const closeSub = () => { if (openSub) { html += '</section>'; openSub = false; } };
   const closeSec = () => { closeSub(); if (openSec) { html += '</section>'; openSec = false; } };
@@ -121,7 +122,10 @@ export function renderChapter(ch, subject) {
           openSub = true;
         } else {
           rec('小标题', plain(b.title) + (b.en ? ' ' + b.en : ''));
-          html += `<h4 class="topic"><span class="ttl">${inline(b.title, ctx)}</span>${b.en ? `<span class="en" lang="en">${esc(b.en)}</span>` : ''}</h4>`;
+          // In the appendix the sub-headings are the groups of the tables; they get anchors and are listed at the top.
+          let tid = '';
+          if (ch.kind === 'appendix') { groups.push({ id: `${cid}-g${groups.length + 1}`, title: plain(b.title), en: b.en }); tid = ` id="${groups[groups.length - 1].id}"`; }
+          html += `<h4 class="topic"${tid}><span class="ttl">${inline(b.title, ctx)}</span>${b.en ? `<span class="en" lang="en">${esc(b.en)}</span>` : ''}</h4>`;
         }
         break;
       case 'p': rec('', plain(b.src)); html += `<p>${inline(b.src, ctx)}</p>`; break;
@@ -139,12 +143,14 @@ export function renderChapter(ch, subject) {
   const firstSec = html.indexOf('<section class="sec"');
   const lead = firstSec < 0 ? html : html.slice(0, firstSec);
   const rest = firstSec < 0 ? '' : html.slice(firstSec);
-  const chToc = toc.sections.length
+  const chToc = groups.length > 1
+    ? `<nav class="ch-toc" aria-label="本附录各组"><ol>${groups.map((g) => `<li><a href="#${g.id}"><span class="tt">${esc(g.title)}<span class="en" lang="en">${esc(g.en)}</span></span></a></li>`).join('')}</ol></nav>`
+    : toc.sections.length
     ? `<nav class="ch-toc" aria-label="本章各节"><ol>${toc.sections.map((s) => `<li><a href="#${s.id}"><span class="code">${esc(s.code)}</span><span class="tt">${esc(s.title)}<span class="en" lang="en">${esc(s.en)}</span></span></a></li>`).join('')}</ol></nav>` : '';
   const head = ch.key === '0'
     ? `<header class="book-head"><p class="book-kicker">CA Bar · MBE</p><h1>${esc(subject.name)}<span class="en" lang="en">${esc(subject.en)}</span></h1></header>`
     : `<header class="ch-head"><span class="ch-code">${esc(ch.code)}</span><h1>${esc(ch.title)}<span class="en" lang="en">${esc(ch.en)}</span></h1></header>`;
-  const out = `<section class="chapter${ch.key === '0' ? ' overview' : ''}" id="${cid}" data-code="${esc(ch.code)}">${head}${intro}${chToc}${lead}${rest}</section>`;
+  const out = `<section class="chapter${ch.key === '0' ? ' overview' : ch.kind === 'appendix' ? ' appendix' : ''}" id="${cid}" data-code="${esc(ch.code)}">${head}${intro}${chToc}${lead}${rest}</section>`;
   return { html: out, toc, search, refs, stats };
 }
 

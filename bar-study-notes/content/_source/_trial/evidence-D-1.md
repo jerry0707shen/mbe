@@ -42,7 +42,7 @@ part: 1
 
 #### 提出品格证据的三种目的 | Three Purposes of Character Evidence
 
-同一份品格证据，用途不同，适用的规则就不同。分析时先确定提出方想用它证明什么。
+同一份品格证据，用途不同，适用的规则就不同。分析时先确定提出方（proponent）想用它证明什么。
 
 - 证明行为与品格一致（action in accordance with character）：某人有某种品格，所以他在争议的场合照此行事。这是倾向推理，原则上禁止，例外限于 [[D.2]]、[[D.3]] 和 [[D.6]] 列出的情形。
 - **品格本身是争点**（character in issue）：品格就是指控、请求或抗辩的要件（an essential element of a charge, claim, or defense），证明品格就是证明要件事实，不涉及倾向推理，不受禁令限制（见 [[D.1]]）。
@@ -59,7 +59,7 @@ part: 1
 5. 用什么方法证明：**名声**（reputation）、**意见**（opinion），还是**具体行为事例**（specific instances of conduct）。各种方法的适用场合见 [[D.4]]。
 6. 是否通过 `FRE 403` 的权衡（balancing），是否遵守了通知（notice）、披露（disclosure）或动议（motion）的程序。证据只为有限目的采纳的，对方可以请求**限制性指示**（limiting instruction，见 [[P1]]）。
 
-> Ask in order: what the evidence is offered to prove; whether the case is criminal or civil; whose character is involved and who raised it first; and whether the trait is pertinent. Then check the permitted method of proof, `FRE 403`, and any notice, disclosure, or motion requirement.
+> Ask in order: what the evidence is offered to prove; whether the case is criminal or civil; whose character is involved and who raised it first; and whether the trait is pertinent. Then check the same-trait limit on rebuttal, the permitted method of proof, `FRE 403`, and any notice, disclosure, or motion requirement.
 
 #### 不经过倾向推理的三条路径 | Three Non-Propensity Routes
 
@@ -75,7 +75,7 @@ part: 1
     {
       "title": "品格本身是争点",
       "sub": "character in issue，`FRE 405(b)`",
-      "items": ["品格就是指控、请求或抗辩的要件 essential element", "诽谤 defamation、过失委托 negligent entrustment、过失雇用 negligent hiring、子女监护、警察圈套 entrapment", "名声 reputation、意见 opinion、具体行为事例 specific instances 都可以用", "具体行为可以用外部证据 extrinsic evidence 证明"]
+      "items": ["品格就是指控、请求或抗辩的要件 essential element", "诽谤 defamation、过失委托 negligent entrustment、过失雇用 negligent hiring", "子女监护 child custody、警察圈套 entrapment", "名声 reputation、意见 opinion、具体行为事例 specific instances 都可以用", "具体行为可以用外部证据 extrinsic evidence 证明"]
     },
     {
       "title": "非倾向用途",
@@ -97,7 +97,7 @@ part: 1
 
 法律允许从品格推断行为的情形是逐项列举的，下表按“谁的品格”排列，各行的细节见表后各节。
 
-> The propensity inference is allowed only under enumerated exceptions: a criminal defendant's or alleged victim's pertinent trait, a homicide victim's peacefulness, and, in a case based on sexual assault or child molestation, a party's other such acts. `FRE 412` separately restricts evidence of a victim's sexual behavior or sexual predisposition, and outside these exceptions no party in a civil case may use character to prove conduct.
+> The propensity inference is allowed only under enumerated exceptions, which include a criminal defendant's or alleged victim's pertinent trait, a homicide victim's peacefulness, and, in a case based on sexual assault or child molestation, a party's other such acts. `FRE 412` separately restricts evidence of a victim's sexual behavior or sexual predisposition, and outside these exceptions no party in a civil case may use character to prove conduct.
 
 表：用品格证明行为的例外一览
 
@@ -117,7 +117,7 @@ part: 1
 :::
 
 :::note 与中国法的对照
-中国的诉讼法没有成文的品格证据规则。法官既认定事实又适用法律，被告人的前科（prior convictions）通常写入起诉书，主要在量刑时作为累犯（`《刑法》第 65 条`）或酌定情节考虑，定罪仍然要求证据与待证事实有关联。美国法把“这个人是什么样的人”挡在陪审团之外，再逐项规定例外，所以分析时先要确定证据的用途，再看案件类型和提出证据的一方。
+中国的诉讼法没有成文的品格证据规则。法官既认定事实又适用法律，被告人的前科（criminal record）通常写入起诉书，主要在量刑时作为累犯（`《刑法》第 65 条`）或酌定情节考虑，定罪仍然要求证据与待证事实有关联。美国法把“这个人是什么样的人”挡在陪审团之外，再逐项规定例外，所以分析时先要确定证据的用途，再看案件类型和提出证据的一方。
 :::
 
 ## D.1 品格证据的一般规则 | General Rules for Character Evidence
@@ -172,7 +172,7 @@ part: 1
 
 **品格**（character）是一个人在某方面的一般性情，如诚实、平和、谨慎、守法（honesty, peacefulness, carefulness, law-abidingness）；其中的某一方面称为**品格特点**（character trait）。用品格证明行为要经过两步推论：先从证据推出此人有某种品格，再从品格推出他在争议的场合照此行事。第二步就是倾向推理（propensity reasoning），也是 `FRE 404(a)(1)` 禁止的对象。
 
-> Character is a person's general disposition, such as honesty, peacefulness, or carefulness. Propensity reasoning infers from a character trait that the person acted in accordance with it on the occasion in question, and `FRE 404(a)(1)` prohibits that inference.
+> Character is a person's general disposition with respect to a trait such as honesty, peacefulness, carefulness, or law-abidingness. Propensity reasoning infers from a character trait that the person acted in accordance with it on the occasion in question, and `FRE 404(a)(1)` prohibits that inference.
 
 这一禁令的范围很宽：
 
@@ -249,7 +249,7 @@ part: 1
 
 品格是争点与用品格推断行为，在证明方法上差别最大，对照如下。
 
-> When character is used circumstantially, it may be proved only by reputation or opinion, and specific instances may be raised only on cross-examination of the character witness. When character is in issue, all three methods are available.
+> When character is used circumstantially under `FRE 404(a)(2)`, it may be proved only by reputation or opinion, and specific instances may be raised only on cross-examination of the character witness. When character is in issue, all three methods are available.
 
 ```diagram
 {
@@ -260,7 +260,7 @@ part: 1
       "title": "用品格推断行为",
       "sub": "circumstantial use",
       "tone": "bad",
-      "items": ["品格只是推断某次行为的中间环节", "原则上禁止，例外由法律列举", "例外成立时只能用名声或意见 reputation or opinion", "具体行为只能在交叉询问 cross-examination 品格证人时问及，不得用外部证据证明"]
+      "items": ["品格只是推断某次行为的中间环节", "原则上禁止，例外由法律列举", "`FRE 404(a)(2)` 的例外成立时只能用名声或意见 reputation or opinion", "具体行为只能在交叉询问 cross-examination 品格证人时问及，不得用外部证据证明"]
     },
     {
       "title": "品格本身是争点",
@@ -291,7 +291,7 @@ part: 1
 > Evidence admissible for one purpose but not for another remains subject to `FRE 403`. If it is admitted, the court, on timely request, must restrict the evidence to its proper scope and instruct the jury accordingly (`FRE 105`).
 
 :::trap 把普通案件当作品格是争点
-品格是不是争点，取决于实体法的要件，不取决于庭上有没有人谈到品格。普通的交通事故过失案件中，要件是司机当时是否尽到注意义务，不是司机是不是谨慎的人；民事殴击案件和刑事盗窃案件中，要件是被告有没有实施那一次行为。在这些案件里提出“他一向小心”（a careful driver）“他从不偷东西”（would never steal），是用品格推断行为。同是车祸，只有原告起诉的是车主过失委托或雇主过失雇用时，司机的品格才成为要件。被告主张正当防卫（self-defense）而提出被害人一向暴力，也是用品格推断被害人先动手，适用 [[D.2(b)]] 的规则。在品格不是要件的案件里，选项说“可采，因为品格是争点”（admissible because character is in issue）的，是错误的。
+品格是不是争点，取决于实体法的要件，不取决于庭上有没有人谈到品格。普通的交通事故过失案件中，要件是司机当时是否尽到注意义务，不是司机是不是谨慎的人；民事殴击案件和刑事盗窃案件中，要件是被告有没有实施那一次行为。在这些案件里提出“他一向小心”（a careful driver）“他从不偷东西”（would never steal），是用品格推断行为。同是车祸，只有原告起诉的是车主过失委托或雇主过失雇用时，司机的品格才成为要件。被告主张正当防卫（self-defense）而提出被害人一向暴力，也是用品格推断被害人先动手（first aggressor），适用 [[D.2(b)]] 的规则。在品格不是要件的案件里，选项说“可采，因为品格是争点”（admissible because character is in issue）的，是错误的。
 
 > Character is in issue only when the substantive law makes it an essential element of the charge, claim, or defense. In an ordinary negligence, battery, or theft case, and on a claim of self-defense, character is only circumstantial evidence of conduct.
 :::
@@ -303,7 +303,7 @@ part: 1
 :::
 
 :::ca 加州的一般规则
-`Cal. Evid. Code § 1101(a)` 与联邦规则相同：品格证据不论采取意见、名声还是具体行为事例的形式，都不得用来证明某人在特定场合的行为（conduct on a specified occasion）。`§ 1101(b)` 保留了动机、意图、身份等非倾向用途，`§ 1101(c)` 说明这一禁令不影响攻击或支持证人可信性（credibility）的证据。品格本身是争点时，`§ 1100` 允许用意见、名声和具体行为事例证明，结论与 `FRE 405(b)` 一致。加州刑事案件中的**证据求真条款**（Truth-in-Evidence，即 1982 年的第八号提案）原则上要求采纳一切相关证据，但条款本身保留了 `§ 352`、`§ 782` 和 `§ 1103`，通说认为品格证据的其他限制也没有被取消。
+`Cal. Evid. Code § 1101(a)` 与联邦规则相同：品格证据不论采取意见、名声还是具体行为事例的形式，都不得用来证明某人在特定场合的行为（conduct on a specified occasion）。`§ 1101(b)` 保留了动机、意图、身份等非倾向用途，`§ 1101(c)` 说明这一禁令不影响攻击或支持证人可信性（credibility）的证据。品格本身是争点时，`§ 1100` 允许用意见、名声和具体行为事例证明，结论与 `FRE 405(b)` 一致。加州刑事案件中的**证据求真条款**（Truth-in-Evidence，即 1982 年的第八号提案）原则上要求采纳一切相关证据，但条款本身保留了 `§ 352`、`§ 782` 和 `§ 1103`，通说认为用品格证明行为的其他限制也没有被取消。
 
 > Like the federal rule, `Cal. Evid. Code § 1101(a)` bars character evidence, whether opinion, reputation, or specific instances, to prove conduct on a specified occasion; `§ 1101(b)` preserves non-propensity uses, and `§ 1100` allows all three methods when character is in issue. In criminal cases, Proposition 8's Truth-in-Evidence provision makes relevant evidence admissible but expressly preserves `§ 352`, `§ 782`, and `§ 1103`, and the other limits on character evidence to prove conduct are generally understood to survive it.
 :::
@@ -357,7 +357,7 @@ part: 1
 
 | 被控罪行<br>crime charged | 相关品格特点<br>pertinent trait | 说明 |
 |---|---|---|
-| 谋杀、殴击、攻击、抢劫等暴力犯罪<br>murder, battery, assault, robbery | **平和**（peacefulness） | 诚实与这类指控无关 |
+| 谋杀、殴击、攻击、抢劫等暴力犯罪<br>murder, battery, assault, robbery | **平和**（peacefulness） | 诚实与这类指控无关；抢劫是例外，它兼有侵财的要件，诚实也可能被认定为相关 |
 | 欺诈、伪证、侵占、盗窃等欺骗或侵财犯罪<br>fraud, perjury, embezzlement, theft | 诚实 honesty | 平和与这类指控无关 |
 | 任何罪名<br>any charge | 守法（law-abidingness） | 多数联邦法院认为守法对任何指控都相关 |
 
@@ -711,7 +711,7 @@ part: 1
 
 检方可以提出的只有被害人平和这一项品格，方法仍是名声或意见。特别规则不允许检方顺带证明被告暴力：证明被告的同一特点，前提是被告提出了被害人的品格证据，而讲述案发经过并不是提出品格证据。
 
-> Under `FRE 404(a)(2)(C)`, the prosecutor may prove only the victim's peacefulness, and only by reputation or opinion testimony. The rule does not open the door to the defendant's violent character, which the prosecutor may prove only if the defendant offers evidence of the victim's character; an account of the incident is not character evidence.
+> Under `FRE 404(a)(2)(C)`, the prosecutor may prove only the victim's peacefulness, and only by reputation or opinion testimony. The rule does not open the door to the defendant's violent character; `FRE 404(a)(2)(B)(ii)` does so only when the defendant offers evidence of the victim's character, and an account of the incident is not character evidence.
 
 :::example 检方顺带证明被告暴躁
 被告被控谋杀，只作证说死者先拔刀，没有提出死者的品格（offered no evidence of the victim's character）。检方除了证明死者温和，还想传被告的邻居作证：“被告在社区里以暴躁好斗著称。”
@@ -802,7 +802,7 @@ part: 1
 `FRE 412` 通称**强奸盾牌规则**（rape shield rule）。它保护性不当行为的被害人不因私生活被公开而受到羞辱，防止陪审团凭对其私生活的成见（sexual stereotyping）裁判，也鼓励被害人报案和作证。它禁止两类证据：
 
 - 被害人的其他**性行为**（sexual behavior）：被指控的行为之外的一切性活动，包括实际的身体接触，足以推知性活动的事实（如使用避孕措施、患性传播疾病、非婚生育），以及性幻想。
-- 被害人的**性癖性**（sexual predisposition）：不直接涉及性活动、但提出方认为带有性暗示的事实，如衣着、言谈和生活方式（mode of dress, speech, or lifestyle）。
+- 被害人的**性癖性**（sexual predisposition）：不直接涉及性活动、但提出方（proponent）认为带有性暗示的事实，如衣着、言谈和生活方式（mode of dress, speech, or lifestyle）。
 
 > Under `FRE 412`, the rape shield rule, "other sexual behavior" covers all sexual activity apart from the charged conduct: physical contact, facts that imply sexual activity, and sexual fantasies. "Sexual predisposition" covers evidence that does not directly refer to sexual activity but that the proponent believes may carry a sexual connotation, such as the victim's mode of dress, speech, or lifestyle.
 
@@ -957,9 +957,9 @@ part: 1
 ## D.3 民事案件 | Civil Cases
 
 :::rule
-民事案件中，任何一方都不得用品格证明某人在某一场合的行为与品格一致，刑事被告和被害人的例外不适用。品格证据只在三种情形下进入民事审判：品格本身是请求或抗辩的要件（essential element）；请求以性侵（sexual assault）或儿童猥亵（child molestation）为依据时，被告的其他同类行为；性不当行为（sexual misconduct）案件中，通过反向权衡（reverse balancing test）的被害人性行为或性癖性证据。
+民事案件中，任何一方都不得用品格证明某人在某一场合的行为与品格一致，刑事被告和被害人的例外不适用。品格证据只在三种情形下进入民事审判：品格本身是请求或抗辩的要件（essential element）；请求以性侵（sexual assault）或儿童猥亵（child molestation）为依据时，被告的其他同类行为；性不当行为（sexual misconduct）案件中，通过反向权衡（reverse balancing test）的被害人性行为或性癖性证据。证人的诚实品格（character for truthfulness）不受这一限制：它是 `FRE 404(a)(3)` 保留的例外，民事案件中照常按弹劾规则处理（见 [[E]]）。
 
-> In a civil case, evidence of a person's character is not admissible to prove that on a particular occasion the person acted in accordance with it; the exceptions for a criminal defendant and an alleged victim do not apply. Three routes remain: character that is an essential element of a claim or defense; a party's other sexual assaults or child molestation when the claim is based on such conduct (`FRE 415`); and a victim's sexual behavior or predisposition that passes the balancing test of `FRE 412(b)(2)`.
+> In a civil case, no party may use character to prove action in accordance with it on a particular occasion; the exceptions for a criminal defendant and an alleged victim do not apply. Apart from a witness's character for truthfulness, three routes remain: character that is an essential element of a claim or defense; a party's other sexual assaults or child molestation when the claim is based on such conduct (`FRE 415`); and a victim's sexual behavior or predisposition that passes the balancing test of `FRE 412(b)(2)`.
 :::
 
 品格证据进入民事案件的三种情形如下图：第一种不涉及倾向推理（propensity reasoning），后两种是为性不当行为案件专设的规则。
@@ -1028,7 +1028,7 @@ part: 1
 #### 品格证据进入民事案件的情形 | Character Evidence Admissible in Civil Cases
 
 1. 品格本身是争点（character in issue）。诽谤（defamation）、过失委托（negligent entrustment）、过失雇用（negligent hiring）和子女监护（child custody）都是民事案件，规则见 [[D.1]]。
-2. 以性侵或儿童猥亵为依据的民事请求。被告实施的其他性侵或儿童猥亵行为可以采纳，并可以用来证明倾向（`FRE 415`）；儿童指未满 ==14 岁==的人。提出方须在审判前至少 ==15 天==向对方披露（disclose），证据仍受 `FRE 403` 约束，详见 [[D.6]]。
+2. 以性侵或儿童猥亵为依据的民事请求。被告实施的其他性侵或儿童猥亵行为可以采纳，并可以用来证明倾向（`FRE 415`）；儿童指未满 ==14 岁==的人。提出方（proponent）须在审判前至少 ==15 天==向对方披露（disclose），证据仍受 `FRE 403` 约束，详见 [[D.6]]。
 3. 性不当行为案件中被害人的性行为（sexual behavior）和性癖性（sexual predisposition），适用 [[D.3(b)]] 的反向权衡。
 
 > Under `FRE 415`, in a civil case involving a claim based on a party's alleged sexual assault or child molestation, the court may admit evidence that the party committed any other sexual assault or child molestation, including to show propensity. "Child" means a person below the age of 14; the proponent must disclose the evidence at least 15 days before trial, and `FRE 403` still applies.
@@ -1067,7 +1067,7 @@ part: 1
 :::trap 把刑事规则套用到民事案件
 题目是民事侵权诉讼，例如车祸过失赔偿、民事殴击或欺诈之诉，选项却说“可采，因为被告有权先提出自己的良好品格”（admissible because a defendant may offer evidence of his good character），这是把刑事被告的例外搬到了民事案件。题干出现殴击（battery）、攻击或威吓（assault）、欺诈（fraud）时，先确认案件是刑事还是民事。民事案件中，被告不能先提出自己的良好品格，也不能用对方的不良品格证明对方先动手。
 
-> The exception that allows a criminal defendant to introduce evidence of good character does not apply in a civil case, even one for battery, assault, or fraud. A civil defendant may not offer evidence of good character or use the plaintiff's bad character to prove that the plaintiff was the first aggressor.
+> The exception that allows a criminal defendant to introduce evidence of good character does not apply in a civil case, even one for battery, assault, or fraud. A civil defendant may not offer evidence of good character to prove action in accordance with it, or use the plaintiff's bad character to prove that the plaintiff was the first aggressor.
 :::
 
 :::ca 加州：民事案件
@@ -1143,7 +1143,7 @@ part: 1
 
 程序与刑事案件相同：提出方须在审判前至少 ==14 天==提出动议（motion），法院在采纳前举行不公开听证（in camera hearing），被害人有权出席并陈述意见（见 [[D.2(d)]]）。这一程序只管证据在庭审中的采纳。发现程序（discovery）中对被害人性经历的调查由民事诉讼规则规范，法院通常以保护令（protective order）加以限制（见 [[civpro:J.8]]）；在性骚扰诉讼中，工作场所以外的行为一般与争点无关。
 
-> The procedure is the same as in a criminal case: a motion at least 14 days before trial and an in camera hearing at which the victim has a right to be present and to be heard. It governs only admission at trial; discovery of a victim's sexual history is governed by the civil discovery rules, under which courts ordinarily issue protective orders, and in a harassment case conduct outside the workplace is usually irrelevant.
+> The procedure is the same as in a criminal case: a motion at least 14 days before trial and an in camera hearing at which the victim has a right to attend and be heard. It governs only admission at trial; discovery of a victim's sexual history is governed by the civil discovery rules, under which courts ordinarily issue protective orders, and in a harassment case conduct outside the workplace is usually irrelevant.
 
 #### 刑事与民事的对照 | Criminal and Civil Cases Compared
 

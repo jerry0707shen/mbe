@@ -153,6 +153,10 @@ export function lintFile(parsed, opts = {}) {
 
   // --- document structure ---
   const isOverview = meta.chapter === '0';
+  // The appendix of time limits and numbers (skeleton: kind "appendix") is free-form like the overview:
+  // sub-headings, tables and figures, no numbered sections.
+  const isAppendix = !!opts.appendix;
+  const free = isOverview || isAppendix;
   if (!meta.subject) err(1, '文件头缺少 subject');
   if (!meta.chapter) err(1, '文件头缺少 chapter');
   const part = Number(meta.part || 1);
@@ -180,7 +184,7 @@ export function lintFile(parsed, opts = {}) {
         const next = blocks[idx + 1];
         if (!(next?.t === 'box' && next.kind === 'intro')) err(b.line, '章标题后面紧跟 :::intro 章导语');
       } else if (b.level === 2) {
-        if (isOverview) err(b.line, '科目导读里不分节，只用 #### 小标题');
+        if (free) err(b.line, isAppendix ? '附录里不分节，只用 #### 小标题' : '科目导读里不分节，只用 #### 小标题');
         stats.sections++;
         section = b; sub = null;
         if (!new RegExp('^' + escapeRe(display) + '\\.\\d+$').test(b.code || '')) err(b.line, `节编号应形如 “${display}.1”，现在是 “${b.code}”`);
@@ -200,7 +204,7 @@ export function lintFile(parsed, opts = {}) {
           else if (!next.blocks.some((x) => x.t === 'quote')) err(next.line, `${b.code || ''} 的规则框里要有一行 “> 英文规则表述”`);
         }
       } else if (b.level === 4) {
-        if (!section && !isOverview && !sawChapterHead) err(b.line, '小标题（####）必须在章或节之内');
+        if (!section && !free && !sawChapterHead) err(b.line, '小标题（####）必须在章或节之内');
         stats.topics++;
         topic = { h: b, en: 0 };
         topicList.push(topic);
@@ -227,7 +231,7 @@ export function lintFile(parsed, opts = {}) {
   if (part === 1 && !sawChapterHead) err(1, 'part 1 的文件要以章标题（# 编号 标题 | English）开头');
 
   // Each section should show at least one diagram or table.
-  if (!isOverview) {
+  if (!free) {
     let cur = null;
     const flush = () => { if (cur && !cur.visual) warn(cur.h.line, `${cur.h.code} 这一节没有图表，也没有表格`); };
     for (const b of blocks) {
@@ -240,7 +244,11 @@ export function lintFile(parsed, opts = {}) {
   }
   // How much English the file carries: sentences after the rules they state, and the share of Latin letters.
   stats.enShare = stats.latin + stats.cjk ? +(stats.latin / (stats.latin + stats.cjk)).toFixed(3) : 0;
-  if (strict && !isOverview) {
+  if (isAppendix) {
+    if (!blocks.some((b) => b.t === 'table')) err(1, '附录至少要有一张对照表');
+    if (strict && stats.enShare < 0.22) err(1, `附录里英文偏少（英文字母占 ${(stats.enShare * 100).toFixed(0)}%，至少 22%）：每个事项写出英文名称和条文号`);
+  }
+  if (strict && !free) {
     const need = stats.topics;
     if (stats.enLines < need) {
       err(1, `英文规则句不足：本文件有 ${stats.topics} 个小标题，规则框之外至少需要 ${need} 条 “> ” 开头的英文规则句（现在 ${stats.enLines} 条）`);

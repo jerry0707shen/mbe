@@ -988,6 +988,15 @@
        "freq": "H"
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -1799,6 +1808,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -2803,6 +2821,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -3810,6 +3837,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -4564,6 +4600,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -5665,6 +5710,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   },
@@ -6662,6 +6716,15 @@
        "freq": ""
       }
      ]
+    },
+    {
+     "key": "T",
+     "code": "附",
+     "figPrefix": "附",
+     "title": "期限与数字对照表",
+     "en": "Time Limits and Key Numbers",
+     "kind": "appendix",
+     "sections": []
     }
    ]
   }

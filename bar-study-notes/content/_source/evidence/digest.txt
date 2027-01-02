@@ -2,39 +2,40 @@
 ===== P1-1.md =====
 # 序 定义 | Definitions
       导语：本章说明证据法各章共用的三组基本概念：案件适用联邦证据规则还是加州证据法典；可采性、证明力与充分性怎样区分，法官和事实认定者各管什么；证据只能为特定目的或针对特定当事人使用时，怎样限定它的用途。证明责任、证明标准以及直接证据与间接证据的定义也放在这里。相关性的标准见 A.1，前提问题、异议和证据规则不适用的程序见 F.8。
-      [图 columns] 本章的三组基本概念
     #### 分析顺序
       [图 flow] 一项证据的基本分析顺序
     #### 联邦证据规则与加州证据法典
       [图 tree] 按审理法院确定适用的证据规则
-      [加州] 论述题中的两套规则：加州律师考试的证据法论述题既考联邦证据规则，也考加州证据法典，并要求比较两者的差异，尤其是加州有规定而联邦规则没有对应条文的地方。题目指明适用加州证据法典的，按加州法逐项判断。题目要求比较两套规则的，对同一项证据分别写出它在联邦规则和加州法典下能否采纳，并各自说明理由。加州刑事案件还要先考虑第八号提
+      [加州] 论述题中的两套规则：加州律师考试的证据法论述题既考联邦证据规则，也考加州证据法典，并要求比较两者的差异，尤其是加州有规定而联邦规则没有对应条文的地方。题目指明适用加州证据法典的，按加州法逐项判断。题目要求比较两套规则的，对同一项证据分别写出它在联邦规则和加州法典下能否采纳，并各自说明理由。加州刑事案件要先考虑第八号提案
     #### 可采性
-      [图 nest] 从提出到采信，范围逐层缩小
+      [图 nest] 提出、相关、可采与采信的包含关系
     #### 证明力
       [例] 没戴眼镜的目击证人
+      [易错点] 以证明力不足为由反对采纳：题目问的是法院应否采纳某项证据时，只需要判断可采性。“证人不可信”“证言前后矛盾”“陪审团不会相信”之类的理由，针对的是证明力，不能支持排除。正确的处理是采纳证据，由对方通过交叉询问、弹劾和相反证据削弱它。反过来，专家意见的依据是否充分、方法是否可靠，是 FRE 702 规定的可采性条件；选项说这类
     #### 充分性
+      [例] 可采但不充分的证据
+      [易错点] 要求单项证据足以定案：选项说某项证据“单独不足以证明被告有责任，所以不相关”或者“所以不应采纳”，是把充分性的要求加在了单项证据上。一项证据单独不足以定案，不说明它没有证明价值。法院先逐项审查可采性，再由事实认定者结合全案衡量证明力；全部证据够不够，到举证结束时才判断。
+    #### 可采性、证明力与充分性的区别
       [图 timeline] 三个问题在审判中出现的先后
       [表] 可采性、证明力与充分性（5 行：问题、由谁判断、对象、依据、对方手段）
-      [例] 可采但不充分的证据
     #### 证明责任与证明标准
+      [图 columns] 证明责任的两层含义
       [图 ladder] 三种证明标准
     #### 直接证据与间接证据
       [例] 只有间接证据的纵火案
-      [易错点] 以证明力不足为由反对采纳：题目问的是法院应否采纳某项证据时，只需要判断可采性。“证人不可信”“证言前后矛盾”“陪审团不会相信”之类的理由，针对的是证明力，不能支持排除。正确的处理是采纳证据，由对方通过交叉询问、弹劾和相反证据削弱它。
-      [易错点] 要求单项证据足以定案：选项说某项证据“单独不足以证明被告有责任，所以不相关”或者“所以不应采纳”，是把充分性的要求加在了单项证据上。一项证据单独不足以定案，不说明它没有证明价值。法院先逐项审查可采性，再由事实认定者结合全案衡量证明力；全部证据够不够，到举证结束时才判断。
     #### 有限可采性
       [例] 维修单用于证明过失
       [例] 同一张维修单用于证明所有权
       [图 columns] 同一张维修单的两种证明目的
-      [图 relation] 同一陈述对两名被告的可采性
       [例] 只对一名被告可采的陈述
-      [表] 常见的有限可采证据（6 行：事后补救措施、和解要约与谈判中的陈述、责任保险、其他犯罪、不法行为或行为、证人的先前定罪、庭外陈述）
+      [图 relation] 同一陈述对两名被告的可采性
+      [表] 常见的有限可采证据（6 行：B.1、B.2、B.5、D.5、E.2、庭外陈述）
+      [易错点] 只看证据的种类，不看证明目的：选择题中常见的错误选项是“不可采，因为这是事后补救措施”或者“不可采，因为涉及责任保险”。这类规则只禁止特定的证明目的。提出方改用规则允许的目的（例如证明有争议的所有权，或者证人的偏见）时，证据可以采纳，再由对方请求限制性指示。“可以采纳，因为它相关”同样不完整，还要看提出的目的是否为某条规则所禁止
     #### 限制性指示
       [图 flow] 有限可采证据的处理步骤
-      [例] 共同被告的自白
-      [易错点] 只看证据的种类，不看证明目的：选择题中常见的错误选项是“不可采，因为这是事后补救措施”或者“不可采，因为涉及责任保险”。这类规则只禁止特定的证明目的。提出方改用规则允许的目的（例如证明有争议的所有权，或者证人的偏见）时，证据可以采纳，再由对方请求限制性指示。“可以采纳，因为它相关”同样不完整，还要看提出的目的是否为某条规则所禁止
-      [易错点] 限制性指示与不予考虑的指示：限制性指示针对的是已经合法采纳、但用途或对象受限的证据。证据根本不可采而陪审团已经听到的，对方应当提出异议并申请删除，由法官指示陪审团不予考虑（见 F.8）。两种指示的前提不同，不能互相替代。
-      [加州] 加州的对应规定：本章的几组概念在加州法下与联邦规则一致，条文出处如下：
+      [易错点] 限制性指示与不予考虑的指示：选择题中常见的错误选项是：证据对任何目的、任何当事人都不可采，陪审团却已经听到，选项说“法院应当给限制性指示”。限制性指示只用于已经合法采纳、但用途或对象受限的证据。证据根本不可采的，对方应当提出异议并申请删除，由法官指示陪审团不予考虑（见 F.8）。反过来，证据为某一目的可采的，对方不能要求把它删
+      [例] 共同被告的供述
+      [加州] 加州的对应规定：法官与陪审团的基本分工、有限可采性和两种证明责任，在加州法下与联邦规则一致，条文出处如下： / 有两处与联邦规则不同：
       [补充] 先前不一致陈述与 2026 年修订
       [补充] 与中国法的对照
 
@@ -47,14 +48,14 @@
       [补充] 与中国法的对照
 ## A.1 相关性与不公平偏见排除 | Relevance and Exclusion for Unfair Prejudice
       规则：证据必须相关才可采。相关的证据原则上可采，除非宪法、联邦法律或证据规则另有排除；即使没有专门的排除规则，法官在不公平偏见等危险明显超过证明价值时，仍然可以排除。 / Relevant evidence is admissible unless the Constitution, a federal statute, or the rules of evidence provide otherwise; irrelevant evidence is not admissible. The court may exclude relevant evidence if its probative value is substantially outweighed by a danger of unfair prejudice, confusing the issues, misleading the jury, undue delay, wasting time, or needlessly presenting cumulative evidence.
-      [图 flow] 相关证据的三道审查
+      [图 flow] 证据可采性的三道审查
     #### 三道审查的关系
       [例] 路口事故的现场照片
-    #### 政策性排除规则概览
-      [表] 五条政策性排除规则概览（5 行：事后补救措施FRE 407，见 B.1、和解要约与和解谈判FRE 408，见 B.2、支付或表示支付医疗费FRE 409，见 B.4、答辩与认罪协商FRE 410，见 B.3、责任保险FRE 411，见 B.5）
-      [加州] 政策性排除规则的三处不同：加州的对应条文与联邦规则大体一致，有三处不同，详见各节。
+    #### 五条政策性排除规则
+      [表] 五条政策性排除规则的禁止用途与其他用途（5 行：事后补救措施FRE 407，见 B.1、和解要约与和解谈判FRE 408，见 B.2、支付或表示支付医疗费FRE 409，见 B.4、答辩与认罪协商FRE 410，见 B.3、责任保险FRE 411，见 B.5）
       [例] 纵火案中的火灾保险
-      [易错点] 财产保险与人寿保险不是责任保险：FRE 411 只禁止一种推论：因为投保了（或者没有投保）责任险，所以当事人不谨慎或有过错。 / 这一结构与事后补救措施规则相同：都不得直接证明过失或责任，都允许证明所有权、控制等其他事项。
+      [易错点] 把财产保险、人寿保险当作责任保险：FRE 411 只禁止一种推论：因为投保了（或者没有投保）责任险，所以当事人不谨慎或有过错。 / 这一结构与事后补救措施规则相同：都不得直接证明过失或责任，都允许证明所有权、控制等其他事项。
+      [加州] 政策性排除规则的加州规定：加州的对应条文与联邦规则大体一致，下列几处不同，详见各节。 / 刑事案件中，这些州法上的排除规则还受第八号提案（Proposition 8）影响，见 A.1(a) 和 B.3 的加州部分。
   ### A.1(a) 相关性 | Relevance
       规则：证据只要有任何倾向，使一项对裁判有意义的事实比没有这项证据时更可能或更不可能成立，就是相关的。相关的证据可采，除非美国宪法、联邦法律、联邦证据规则或最高法院制定的其他规则另有规定；不相关的证据不可采。 / Evidence is relevant if it has any tendency to make a fact more or less probable than it would be without the evidence, and the fact is of consequence in determining the action. Relevant evidence is admissible unless the United States Constitution, a federal statute, the Federal Rules of Evidence, or other rules prescribed by the Supreme Court provide otherwise. Irrelevant evidence is not admissible.
       [图 elements] 相关性的两个要件
@@ -64,8 +65,7 @@
     #### 对裁判有意义的事实
       [例] 与争点无关的政治言论
     #### 直接证据与间接证据
-    #### 相关性、充分性与其他解释
-      [图 ladder] 三个高低不同的门槛
+    #### 另有解释的证据
       [例] 突然还清的债务
       [例] 现场的鞋印
       [例] 事故前从未背痛
@@ -73,13 +73,17 @@
       [图 flow] 有罪意识证据的推论链
       [例] 保释期间用化名买机票
     #### 条件相关性
+    #### 相关性与充分性
+      [图 ladder] 相关性与更高的证明标准
     #### 类似事件
-      [表] 类似事件证据的常见用途（5 行：同一物品或场所发生过的其他事故、长期没有发生过事故、原告以往的请求或诉讼、类似财产的成交价、行业惯例）
-    #### 相关只是第一步
+      [表] 类似事件证据的常见用途（7 行：同一物品或场所发生过的其他事故、长期没有发生过事故、原告以往的请求或诉讼、同一人以往的类似行为、同一物品在其他场合的表现、类似财产的成交价、行业惯例）
+      [例] 同一处台阶上的其他事故
+    #### 相关性与其他排除规则
       [例] 路人转述的超速
       [例] 事故时醉酒与去年的酒驾
       [易错点] 以相关为由主张采纳：选择题中常见的错误选项是“应当采纳，因为证据相关”。相关只通过了第一道审查。看到这样的选项，应当检查事实里有没有传闻、品格证据、事后补救措施、特权等专门规则所针对的情形。
       [易错点] 把充分性当作相关性：“这项证据证明不了被告有罪，所以不相关”是把两个标准混在了一起。相关性只要求任何倾向；证据是否充分，是在全部证据提出之后，针对全案或某一要件判断的。反过来，“证据相关，所以足以认定事实”也不成立。
+      [易错点] 把有罪意识证据当作动机证据：选择题中常见的错误选项把审判前潜逃、使用化名、毁灭证据说成用来证明动机。这类证据证明的是行为人事后的心理，由此推论他实施了被控的行为，与他为什么犯罪无关。把它的用途说成证明动机，是认错了证明目的。
       [加州] 有争议的事实与第八号提案：加州对相关性的定义与联邦规则有一处不同，刑事案件另有一条宪法规定。 / Cal. Evid. Code § 210 把相关证据定义为在理性上有任何倾向证明或否定一项对裁判有意义的有争议的事实（disputed fact）的证据，并明文包括与证人或传闻陈述人的可信性有关的证据。联邦规则不要求事实有争议
       [图 flow] 加州刑事案件中的相关证据
   ### A.1(b) 不公平偏见排除 | Exclusion for Unfair Prejudice
@@ -98,23 +102,26 @@
       [例] 死因有争议时的尸检照片
       [例] 伤情照片与医生的证言
     #### 替代证据与被告的承认
+      [图 flow] 被告愿意承认时检方的举证
     #### 限制性指示的作用
-    #### 意外不是排除理由
+    #### 意外与事先通知
       [例] 出乎意料的证言
+      [表] 明文要求事先通知或披露的规则（6 行：FRE 413–FRE 415，见 D.6、FRE 412(c)，见 D.2(d)、FRE 404(b)(3)，见 D.5、FRE 609(b)，见 E.2(a)、FRE 807(b)，见 G.3(n)、FRCP 37(c)(1)，见 ci）
     #### 其他规则中的权衡标准
       [图 ladder] 各条规则的权衡标准
     #### 补救性可采与开门
       [图 flow] 不可采的内容被陪审团听到之后
       [例] 脱口而出的其他诉讼
       [例] 质疑感知能力与测谎结果
-      [易错点] 以对被告非常不利为由排除：“应当排除，因为这项证据对被告非常不利”是错误的理由。证据对一方不利，正说明它有证明力。FRE 403 针对的是不公平的偏见，即证据诱使陪审团凭情绪或不允许的推理裁决，并且这种危险必须明显超过证明价值。
-      [易错点] 已有其他证据不等于不相关：对方已经承认某一事实，或者同一事实已有其他证据证明，都不使新提出的证据变得不相关。这时正确的异议是 FRE 403：证明价值因为有替代证据而降低，不公平偏见或重复举证的危险可能明显超过它。以不相关为由反对，理由选错了。
-      [易错点] 把另案的民事判决当作证据：另案的民事判决用来证明其中认定的事实，属于传闻。判决的传闻例外有两项，普通的民事判决都不符合。一是重罪的终局定罪判决，即罪名可判处死刑或一年以上监禁、经审判或认罪答辩作出（不争辩答辩除外）的判决，用来证明该判决所必需的事实（FRE 803(22)）。二是用来证明个人史、家族史、一般历史或地界的判决（
+      [例] 诱导性问题与答非所问
+      [易错点] 以对被告非常不利为由排除：“应当排除，因为这项证据对被告非常不利”是错误的理由。证据对一方不利，正说明它有证明价值。FRE 403 针对的是不公平的偏见，即证据诱使陪审团凭情绪或不允许的推理裁决，并且这种危险必须明显超过证明价值。
+      [易错点] 以已有其他证据为由主张不相关：对方已经承认某一事实，或者同一事实已有其他证据证明，都不使新提出的证据变得不相关。这时正确的异议是 FRE 403：证明价值因为有替代证据而降低，不公平偏见或重复举证的危险可能明显超过它。以不相关为由反对，理由选错了。
+      [易错点] 把另案的民事判决当作证据：另案的民事判决用来证明其中认定的事实，属于传闻。判决的传闻例外有两项，普通的民事判决都不符合。一是重罪的终局定罪判决，即罪名可判处死刑或超过一年监禁、经审判或认罪答辩作出（不争辩答辩除外）的判决，用来证明该判决所必需的事实；检方在刑事案件中为弹劾以外的目的提出的，该判决须是针对被告本人的（FRE 8
       [加州] 加州的裁量排除：Cal. Evid. Code § 352 与 FRE 403 的标准相同，措辞略有差别：证明价值被下列任一情形明显超过时，法官可以依裁量排除证据，一是采纳证据将不当耗费时间，二是采纳证据有造成不当偏见、混淆争点或误导陪审团的重大危险。条文没有单列重复举证，这种情形归入不当耗费时间；意外同样不是排除
 ## A.2 示范性证据与实验 | Demonstrative Evidence and Experiments
       规则：照片、图示、模型和实验结果作为证据提出时，必须相关、准确反映所要显示的事物，并通过 FRE 403 的权衡。用来重现事件经过的实验，必须在与该事件实质相似的条件下进行。只用来帮助理解证据或论证的示意材料不是证据，它帮助理解的作用没有被不公平偏见等危险明显超过时，法院可以准许使用。 / Demonstrative evidence is admissible if it is relevant, fairly and accurately represents what it depicts, and survives Rule 403. An experiment offered to show how an event occurred must be conducted under conditions substantially similar to those of the event. An illustrative aid is not evidence; the court may allow it if its utility in assisting comprehension is not substantially outweighed by the danger of unfair prejudice, confusing the issues, misleading the jury, undue delay, or wasting time.
       [图 tree] 庭审中展示的物品和材料
-    #### 三类材料
+    #### 材料的分类
     #### 采纳的基础
       [图 elements] 示范性证据的采纳基础
     #### 照片和录像的冲击力
@@ -123,12 +130,13 @@
       [例] 干燥跑道上的刹车录像
       [例] 湿滑坡道上的测试
       [例] 防抱死系统的原理演示
+      [例] 翻车致死案中的四项证据
     #### 计算机动画与模拟
+      [图 columns] 动画与模拟
     #### 当庭演示与现场查看
     #### 示意材料与摘要
       [表] 示意材料与摘要的区别（6 行：性质、使用条件、适用阶段、陪审团评议时、对陪审团的指示、记录）
       [例] 结案陈词中的时间轴动画
-      [例] 翻车致死案中的四项证据
       [易错点] 把示意材料当作证据：示意材料可以展示，不等于它是证据。反对方说“它不是证据，所以不能播放”不成立；提出方说“已经展示过，所以可以带进评议室”也不成立。反过来，依 FRE 1006 采纳的摘要是证据，不能以它只是一张图表为由，要求法官指示陪审团不把它当证据。
       [易错点] 实验条件的差异与可采性：实验条件有差异不一定导致排除。关键条件已经实质相似时，细微差异只影响证明力；关键条件不同，例如把湿滑的下坡换成干燥的平地，才导致排除。判断时先找出本案争议的是哪一项条件。
       [加州] 加州的示范性证据与实验：加州的规则与联邦规则基本一致，有三点需要说明。 / 第八号提案保留了 § 352，刑事案件中的血腥照片仍然由法官依该条权衡。
@@ -140,9 +148,10 @@
     #### 共同的结构
       [图 elements] 一项证据要通过的几道审查
     #### 分析顺序
-      [图 flow] 政策性排除的分析顺序
+      [图 flow] 四条规则的分析顺序（FRE 410 除外）
       [表] 五条规则一览（5 行：事后补救措施FRE 407、和解要约与和解谈判FRE 408、答辩与认罪协商FRE 410、支付或表示支付医疗费FRE 409、责任保险FRE 411）
-      [加州] 加州证据法典的对应条文：加州证据法典对五类证据都有规定，另有联邦规则没有的调解保密和同情表示两项制度。下表列出对应的条文，差别在各节的加州部分说明。 / 有两点适用于各条。其一，加州的相关性定义本身要求待证事实有争议（§ 210，见 A.1(a)）。所有权、控制之类的其他用途在本案中没有争议的，为此提出的证据在加州不相关，
+      [加州] 加州证据法典的对应条文：加州证据法典对五类证据都有规定，另有联邦规则没有的调解保密和同情表示两项制度。下表列出对应的条文，差别在各节的加州部分说明。 / 有两点适用于各条：
+      [补充] 与中国法的对照
 ## B.1 事后补救措施 | Subsequent Remedial Measures
       规则：损害发生以后采取的措施，如果事先采取本可使损害较不容易发生，不得用来证明过失、可归责的行为、产品或其设计有缺陷，或者需要警示或说明。为其他目的提出时法院可以采纳，例如用于弹劾，或者在有争议时证明所有权、控制或预防措施的可行性。 / When measures are taken that would have made an earlier injury or harm less likely to occur, evidence of the subsequent measures is not admissible to prove negligence, culpable conduct, a defect in a product or its design, or a need for a warning or instruction. But the court may admit this evidence for another purpose, such as impeachment or — if disputed — proving ownership, control, or the feasibility of precautionary measures.
       [图 flow] 事后补救措施的判断步骤
@@ -155,8 +164,9 @@
       [例] 售出后、受伤前的改款
     #### 第三人采取的措施
       [例] 市政部门更换地砖
+    #### 其他用途
+      [图 columns] 被告的主张是否使其他用途成立
     #### 所有权与控制
-      [图 columns] 事后补救措施的两类用途
       [例] 否认管理楼梯的店主
       [例] 填平停车场坑洼的录像
     #### 可行性
@@ -166,22 +176,22 @@
       [例] 自称全城最安全的楼梯
     #### 限制性指示与规则 403
       [易错点] 换一种说法的过失：用事后修理证明“那里原来就有危险”“被告知道有危险”或者“被告本应早点修”，证明的都是过失或缺陷，属于禁止的用途。选择题中的错误选项常把这类目的包装成“其他用途”。判断时看这项证据最终要让陪审团得出什么结论，结论是被告有过错的，就排除。
-      [易错点] 一般性否认不等于提出争议：被告否认有过失，或者说自己的场所、产品是安全的，既没有对可行性提出争议，也不足以成为弹劾的理由。要采纳事后补救措施，被告必须作出更具体的主张：该处不归自己所有或管理，措施做不到，或者作出与事后措施直接矛盾的证言。
+      [易错点] 把一般性否认当作提出争议：被告否认有过失，或者说自己的场所、产品是安全的，既没有对可行性提出争议，也不足以成为弹劾的理由。要采纳事后补救措施，被告必须作出更具体的主张：该处不归自己所有或管理，措施做不到，或者作出与事后措施直接矛盾的证言。
       [易错点] 只看“修理”二字：并非所有修理和改进都受本条保护。选择题常在两处设置事实：措施是在原告受伤之前采取的，或者措施是当事人以外的人采取的。两种情形本条都不适用，证据按相关性和 FRE 403 判断。
       [加州] 严格产品责任中的事后补救：Cal. Evid. Code § 1151 只规定事后补救措施不得用来证明“过失或可归责的行为”，没有提到产品缺陷。加州最高法院在 Ault v. International Harvester Co. 中认定，该条不适用于严格产品责任之诉：大批量生产的制造商不会因为一条证据规则就放弃改进产品，排
-      [图 columns] 事后修改设计能否证明原设计有缺陷
 ## B.2 和解要约与和解谈判 | Settlement Offers and Negotiations
-      规则：对于有效性或金额有争议的请求，和解要约及其接受，以及和解谈判中的行为和陈述，任何一方都不得用来证明或否定该请求的有效性或金额，也不得用来以先前不一致陈述或矛盾弹劾。为其他目的提出时法院可以采纳，例如证明证人的偏见、反驳不当拖延的主张、证明妨碍刑事调查或追诉的行为。 / Evidence of an offer or acceptance of valuable consideration to compromise a disputed claim, or of conduct or a statement made during compromise negotiations, is not admissible — on behalf of any party — to prove or disprove the validity or amount of the claim or to impeach by a prior inconsistent statement or a contradiction. The court may admit it for another purpose, such as proving a witness's bias, negating a contention of undue delay, or proving obstruction of a criminal investigation or prosecution.
+      规则：对于有效性或金额有争议的请求，和解要约及其接受，以及和解谈判中的行为和陈述，任何一方都不得用来证明或否定该请求的有效性或金额，也不得用来以先前不一致陈述或矛盾弹劾。 / Evidence of an offer or acceptance of valuable consideration to compromise a disputed claim, or of conduct or a statement made during compromise negotiations about the claim, is not admissible — on behalf of any party — to prove or disprove the validity or amount of the claim or to impeach by a prior inconsistent statement or a contradiction. / 谈判中的行为和陈述有一项例外：谈判涉及公共机构行使监管、调查或执法职权提出的请求，而证据在刑事案件中提出的，不受本条排除；要约和接受本身仍然排除。为其他目的提出时法院可以采纳，例如证明证人的偏见、反驳不当拖延的主张、证明妨碍刑事调查或追诉的行为。 / Conduct or a statement made during the negotiations — but not the offer or acceptance itself — is not excluded when offered in a criminal case and when the negotiations related to a claim by a public office in the exercise of its regulatory, investigative, or enforcement authority. The court may admit compromise evidence for another purpose, such as proving a witness's bias or prejudice, negating a contention of undue delay, or proving an effort to obstruct a criminal investigation or prosecution.
       [图 elements] 和解证据被排除的四个条件
-    #### 排除的理由与保护范围
+    #### 排除的理由
+    #### 受保护的证据
     #### 有争议的请求
       [图 timeline] 保护从争议形成时开始
-      [例] 路边的道歉与十天后的来信
+      [例] 路边的道歉与九天后的来信
       [例] 承认欠款后请求减免
-    #### 两种禁止的用途
-      [例] 谈判中承认闯红灯
     #### 以放弃请求为条件的给付
       [例] 付医疗费换取放弃索赔
+    #### 两种禁止的用途
+      [例] 谈判中承认闯红灯
     #### 其他用途
       [图 columns] 和解证据的用途
       [例] 和解后出庭指证另一名司机
@@ -192,16 +202,16 @@
       [例] 民事和解谈判与醉驾追诉
     #### 既存的文件和信息
       [图 timeline] 既存文件与为谈判准备的材料
-      [例] 谈判中出示的质检报告
+      [例] 谈判中出示的质检报告与损失估算
     #### 判决要约
-      [易错点] 尚未起诉不等于没有争议：判断有没有争议，看请求是否已经提出或者以提出相威胁，以及对方是否对责任或金额持不同意见，不看是否已经立案。反过来，事故刚发生、还没有人提出任何要求时说的话，即使带有赔偿的意思，也不是和解谈判中的陈述；其中表示付医疗费的部分另受 FRE 409 保护，认错的部分可以采纳。
+      [易错点] 争议形成的时间：常见的错误有两种。一种是以尚未起诉为由认为没有争议：判断有没有争议，看请求是否已经提出或者以提出相威胁，以及对方是否对责任或金额持不同意见，不看是否已经立案。另一种是把事故刚发生时说的话当作和解谈判中的陈述：当时还没有人提出任何要求，这些话即使带有赔偿的意思，也不受 FRE 408 保护；其中表示付
       [易错点] 证明偏见与指出矛盾：同样是弹劾，用和解的事实证明证人有偏见是允许的，用谈判中的陈述指出证人前后矛盾是禁止的。前者利用的是和解这层关系，后者利用的是陈述的内容，会把谈判中的坦白原样带到陪审团面前。
       [易错点] 刑事案件中的和解证据：“和解证据只在民事案件中排除”和“与政府谈判的一切材料在刑事案件中都可采”都是错误的说法。与私人谈判的要约和陈述在刑事案件中照样排除；与公共机构谈判的，只有陈述和行为可以在刑事案件中采纳，要约和接受和解本身仍然排除。
-      [加州] 加州的和解规则与调解保密：加州把和解规则分成两条。Cal. Evid. Code § 1152 规定，为和解而给付、表示给付或承诺给付的证据，以及为此进行谈判时的行为和陈述，不得用来证明给付方的责任。Cal. Evid. Code § 1154 规定，请求方接受或表示愿意接受某一数额以了结请求的证据，以及谈判中的言行，不得用
+      [加州] 加州的和解规则与调解保密：加州把和解规则分成两条，另有联邦证据规则没有的调解保密制度（Cal. Evid. Code § 1115 以下）。三者的比较见下表。 / Cal. Evid. Code § 1152 规定，为和解而给付、表示给付或承诺给付的证据，以及为此进行谈判时的行为和陈述，不得用来证明给付方的责任。Cal. E
       [例] 加州调解中的承认
       [补充] 与中国法的对照
 ## B.3 答辩与认罪协商 | Pleas and Plea Discussions
-      规则：在民事或刑事案件中，下列证据不得对作出答辩或参与协商的被告使用：后来撤回的认罪答辩；不争辩答辩；在法院就这两种答辩进行的程序中所作的陈述；与检察官进行认罪协商时所作的陈述，只要协商没有形成认罪答辩，或者形成的认罪答辩后来被撤回。 / In a civil or criminal case, the following are not admissible against the defendant who made the plea or participated in the plea discussions: a guilty plea that was later withdrawn; a nolo contendere plea; a statement made during a proceeding on either of those pleas; and a statement made during plea discussions with an attorney for the prosecuting authority if the discussions did not result in a guilty plea or resulted in a later-withdrawn guilty plea.
+      规则：在民事或刑事案件中，下列证据不得对作出答辩或参与协商的被告使用：后来撤回的认罪答辩；不争辩答辩；在法院就这两种答辩进行的程序中所作的陈述；与检察官进行认罪协商时所作的陈述，只要协商没有形成认罪答辩，或者形成的认罪答辩后来被撤回。 / In a civil or criminal case, the following are not admissible against the defendant who made the plea or participated in the plea discussions: a guilty plea that was later withdrawn; a nolo contendere plea; a statement made during a proceeding on either of those pleas; and a statement made during plea discussions with an attorney for the prosecuting authority if the discussions did not result in a guilty plea or resulted in a later-withdrawn guilty plea. / 后两类陈述有两项例外：同一答辩或协商中的另一段陈述已被提出，为公平起见应当一并考虑的，可以在任何程序中采纳；在就伪证或虚假陈述提起的刑事程序中，陈述是被告经宣誓、记录在案并有律师在场时作出的，可以采纳。 / The court may admit a statement made during such a proceeding or such plea discussions (1) in any proceeding in which another statement made during the same plea or plea discussions has been introduced, if in fairness the statements ought to be considered together; or (2) in a criminal proceeding for perjury or false statement, if the defendant made the statement under oath, on the record, and with counsel present.
       [图 columns] 受保护与不受保护的材料
     #### 排除的理由
     #### 四类受保护的材料
@@ -224,8 +234,8 @@
       [图 flow] 认罪协商中的陈述能否对被告使用
       [易错点] 向警察所作的陈述：选择题常把被告在警察局为求从轻处理所说的话描述成“认罪协商”。FRE 410 只保护与检察官或者经其授权的人员进行的协商。对警察说的话不因本条而排除，应当转而检查 Miranda 规则和供述的自愿性。
       [易错点] 认罪答辩与不争辩答辩：“认罪答辩一律不得在民事诉讼中使用”是错误的：只有撤回的认罪答辩受保护，没有撤回的可以作为对方当事人的陈述采纳。“不争辩答辩没有撤回就可以使用”也是错误的：不争辩答辩无论是否撤回，都不得对被告使用。
-      [易错点] 例外只适用于陈述：完整性和伪证两项例外只针对答辩程序和协商中的陈述。撤回的认罪答辩和不争辩答辩本身没有任何例外，也不能用来弹劾。
-      [加州] 加州的答辩规则：Cal. Evid. Code § 1153 规定，撤回的认罪答辩，以及被告提出的认罪要约，在任何诉讼或程序中都不可采纳；Cal. Penal Code § 1192.4 对没有获得批准而视为撤回的协商答辩作了同样的规定。判例把保护延伸到善意的认罪协商中所作的陈述。 / 不争辩答辩在加州的效力按罪名
+      [易错点] 扩大两项例外的范围：错误的推理有两种。一种是：被告出庭作了相反的证言，检方就可以用撤回的认罪答辩或协商中的陈述弹劾他。FRE 410 没有弹劾例外，协商破裂或者被告改口都不使保护丧失，只有被告事先有效放弃了保护才可以。另一种是：被告提到了协商中的半句话，检方就可以提出撤回的认罪答辩。完整性例外只允许补上同一答辩或协商中
+      [加州] 加州的答辩规则：Cal. Evid. Code § 1153 规定，撤回的认罪答辩，以及被告提出的认罪要约，在任何诉讼或程序中都不可采纳；Cal. Penal Code § 1192.4 对没有获得批准而视为撤回的协商答辩作了同样的规定。判例把保护延伸到善意的认罪协商中所作的陈述。 / § 1153 的排除范围比 
 ## B.4 支付或表示支付医疗费 | Payments or Offers to Pay Medical Expenses
       规则：支付、承诺支付或表示愿意支付因伤害而产生的医疗、住院或类似费用，不得用来证明对该伤害负有责任。付费表示以外的行为和陈述不受本条保护，同时说出的事实陈述或过错承认可以采纳。 / Evidence of furnishing, promising to pay, or offering to pay medical, hospital, or similar expenses resulting from an injury is not admissible to prove liability for the injury. The rule does not extend to conduct or statements that are not part of the act of furnishing, offering, or promising to pay.
       [图 columns] 一句话里的两个部分
@@ -239,12 +249,13 @@
     #### 与和解规则的区别
       [图 flow] 表示付钱的话适用哪一条规则
       [例] 两周后的一揽子方案
-      [表] 三条规则对附带陈述的处理（5 行：适用前提、出价、给付或答辩本身、附带的事实陈述、用陈述弹劾前后矛盾、范围上的限制）
+    #### 三条规则的比较
+      [表] 和解谈判、支付医疗费与认罪协商的比较（5 行：适用前提、出价、给付或答辩本身、附带的事实陈述、用陈述弹劾前后矛盾、范围上的限制）
     #### 医疗费以外的给付
       [例] 表示赔修车费
-      [易错点] 通过传闻审查不等于可采：错误选项常说“这是对方当事人的陈述，所以可采”或者“这是激动陈述，所以可采”。传闻规则和政策性排除是两道独立的审查，付医疗费的表示即使完全不受传闻规则排除，用来证明责任时仍然排除。
+      [易错点] 以不属于传闻为由主张采纳：错误选项常说“这是对方当事人的陈述，所以可采”或者“这是激动陈述，所以可采”。传闻规则和政策性排除是两道独立的审查，付医疗费的表示即使完全不受传闻规则排除，用来证明责任时仍然排除。
       [易错点] 把认错的话一并排除：FRE 409 不保护道歉和认错。选择题中常见的错误是把“是我没看路”连同“医药费我来付”一起排除，这是把 FRE 408 的保护范围套到了 FRE 409 上。只有在就有争议的请求进行和解谈判时，事实陈述才随要约一并排除。
-      [加州] 人道给付与同情表示：Cal. Evid. Code § 1152 把出于人道动机的给付与和解要约规定在同一条里：出于人道动机给付、表示给付或承诺给付金钱或其他财物、行为、服务的证据，以及为此进行商谈时的行为和陈述，不得用来证明给付方的责任。与 FRE 409 相比有两点不同。其一，保护不限于医疗费，出于人道动机表示赔偿
+      [加州] 人道给付与同情表示：Cal. Evid. Code § 1152 把出于人道动机的给付与和解要约规定在同一条里：出于人道动机给付、表示给付或承诺给付金钱或其他财物、行为、服务的证据，以及为此进行商谈时的行为和陈述，不得用来证明给付方的责任。与 FRE 409 相比有两点不同： / Cal. Evid. Code § 1
 ## B.5 责任保险 | Liability Insurance
       规则：一个人有没有投保责任保险，不得用来证明他的行为有过失或其他不当之处。为其他目的提出时法院可以采纳，例如证明证人的偏见，或者证明代理关系、所有权或控制。 / Evidence that a person was or was not insured against liability is not admissible to prove whether the person acted negligently or otherwise wrongfully. But the court may admit this evidence for another purpose, such as proving a witness's bias or prejudice or proving agency, ownership, or control.
       [图 columns] 责任保险证据的两类用途
@@ -269,43 +280,43 @@
 
 ===== C-1.md =====
 # C 实物与书证 | Physical and Documentary Evidence
-      导语：本章讲实物证据（physical evidence）和书证（documentary evidence）在法庭上要通过的三项审查。鉴真（authentication）要求提出方证明证物就是他所说的那件东西；最佳证据规则（best evidence rule）要求证明文书、录音或照片的内容时提交原件或副本；完整性规则（rule of completeness）允许对方在一方只提出陈述的一部分而造成误导时，要求当时一并提出其余部分。三项审查彼此独立，通过之后，证据还要另行经过相关性（见 A.1）、传闻（见 G）和特权（见 H）的审查。
-      [图 columns] 本章的三项审查
+      导语：本章讲三条规则。前两条是实物证据（physical evidence）和书证（documentary evidence）在法庭上要通过的审查：鉴真（authentication）要求提出方证明证物就是他所说的那件东西；最佳证据规则（best evidence rule）要求证明文书、录音或照片的内容时提交原件或副本。第三条是完整性规则（rule of completeness）：一方只提出陈述的一部分而造成误导的，对方可以要求当时一并提出其余部分。鉴真和最佳证据规则彼此独立；通过之后，证据还要另行经过相关性（见 A.1）、传闻（见 G）和特权（见 H）的审查。
+      [图 columns] 本章的三条规则
     #### 分析顺序
       [图 flow] 实物和书证的审查顺序
       [表] 同一份登记记录副本要通过的审查（3 行：鉴真、最佳证据规则、传闻）
       [补充] 与中国法的对照
 ## C.1 证据的鉴真 | Authentication of Evidence
-      规则：提出一件证物，提出方必须提出证据，足以支持认定该证物就是提出方所主张的那件东西。法官只审查这些证据能否让合理的陪审团作出这一认定；证物是否为真、有多大证明力，由陪审团决定。 / To authenticate or identify an item of evidence, the proponent must produce evidence sufficient to support a finding that the item is what the proponent claims it is. The court asks only whether a reasonable jury could so find; whether the item is in fact genuine is for the jury.
+      规则：提出方要使一件证物被采纳，必须举出证据，足以支持认定该证物就是其所主张的那件东西。法官只审查这些证据能否让合理的陪审团作出这一认定；证物是否为真、有多大证明力，由陪审团决定。 / To authenticate or identify an item of evidence, the proponent must produce evidence sufficient to support a finding that the item is what the proponent claims it is. The court asks only whether a reasonable jury could so find; whether the item is in fact genuine is for the jury.
       [图 flow] 鉴真的审查过程
     #### 需要鉴真的对象
     #### 证明标准
       [图 ladder] 鉴真的标准与其他证明标准
-      [易错点] 法官须确信证物为真：选择题中常见的错误选项是“法官须依优势证据认定证物为真之后才能采纳”，或者“法官不相信签名是真的，所以应当排除”。这是把 FRE 104(a) 的标准用到了鉴真上。鉴真适用 FRE 104(b)：证据足以让合理的陪审团认定证物为真，法官就应当采纳，真伪留给陪审团。
+      [易错点] 把法官的确信当作采纳条件：选择题中常见的错误选项是“法官须依优势证据认定证物为真之后才能采纳”，或者“法官不相信签名是真的，所以应当排除”。这是把 FRE 104(a) 的标准用到了鉴真上。鉴真适用 FRE 104(b)：证据足以让合理的陪审团认定证物为真，法官就应当采纳，真伪留给陪审团。
       [易错点] 只凭相关性就采纳：题干没有交代照片或文件已经鉴真时，“可采，因为它与案件相关”不如“可采，前提是经过适当的鉴真”准确。相关性和鉴真是两项要求，一件来历不明的证物无从判断与案件有没有关系。
-    #### 鉴真的方法
+    #### 鉴真方法的分类
       [图 tree] 鉴真方法的分类
-    #### 实物与保管链
       [图 columns] 三类证物各自的鉴真基础
+    #### 实物与保管链
       [例] 保管记录缺一天的签名
       [例] 密封信封里的海洛因
       [图 timeline] 海洛因案的保管链
       [易错点] 见到实物就要求保管链：保管链只对外观无法区分、容易被调换或改变的物品才是必需的。带序列号的枪、写有姓名的信件、特征明显的衣物，由经手人或认得它的人当庭辨认即可。以“检察官没有证明完整的保管链”为由主张排除一把刻有编号的手枪，是错误的选项。
+    #### 保管链与对质条款
     #### 照片、录像与模型
       [例] 路口照片与冲印店
       [例] 夜间自动拍摄的红外照片
-    #### 笔迹
-      [例] 开庭前专门熟悉声音和笔迹
+    #### 笔迹与声音
       [例] 七十五张支票
       [图 relation] 七十五张支票的两步鉴真
-    #### 声音
+      [例] 开庭前专门熟悉声音和笔迹
       [表] 笔迹与声音的辨认（4 行：普通证人辨认笔迹、专家比对笔迹、陪审团自行比对笔迹、任何证人辨认声音）
+    #### 独特特征与回信规则
+      [例] 寄往住址后收到的回件
     #### 电话通话
       [表] 电话和信件中对方身份的鉴真（6 行：拨出电话给个人、拨出电话给企业、接到来电、接到来电、寄信后收到回信、收到署名来信）
       [例] 来电者自报姓名
       [例] 未公开的号码
-    #### 独特特征与回信规则
-      [例] 寄往住址后收到的回件
     #### 公共记录、古旧文书与其他方法
       [图 flow] 公共记录及其副本的鉴真路径
       [例] 没有盖章的登记副本
@@ -313,32 +324,33 @@
       [表] FRE 902 列举的自我鉴真证据（12 行：盖章并签署的国内公文书、未盖章但经证明的国内公文书、外国公文书、公共记录的认证副本、官方出版物、报纸和期刊、商业标识、经公证确认的文书、商业票据及相关文件、联邦制定法推定为真的文件、附证明书的业务记录、附证明书的电子记录和数据）
       [例] 四份没有证人的文件
       [例] 报纸上的召回报道
-      [易错点] 公司抬头信纸：印有公司名称和标志的信纸不是商业标识，也不在 FRE 902 的任何一类之中。商业标识指在商业活动中附在商品、包装或标签上、表明来源或归属的标记，如饮料罐上的商标、披萨盒上的品牌、轮胎侧壁的厂标。用信纸上的抬头证明一封信或备忘录出自该公司或其负责人，仍须另行鉴真。
+      [易错点] 公司抬头信纸：印有公司名称和标志的信纸（letterhead）不是商业标识，也不在 FRE 902 的任何一类之中。商业标识指在商业活动中附在商品、包装或标签上、表明来源或归属的标记，如饮料罐上的商标、披萨盒上的品牌、轮胎侧壁的厂标。用信纸上的抬头证明一封信或备忘录出自该公司或其负责人，仍须另行鉴真。
       [加州] 加州的鉴真规则：加州的鉴真标准与联邦规则相同：提出方须提出足以支持认定文书为真的证据（Cal. Evid. Code §§ 1400–1401），文书是否真实属于由陪审团最终认定的前提事实（§ 403）。加州法上“文书”的定义很宽，包括照片、录音和录像（§ 250）。法典列举的鉴真方法与联邦规则大体对应，如目击签署
 ## C.2 最佳证据规则 | Best Evidence Rule
       规则：证明文书、录音或照片的内容，必须提交原件，联邦证据规则或联邦制定法另有规定的除外。副本与原件同等可采，除非对原件的真实性确有疑问，或者采纳副本在当时的情况下不公平。 / An original writing, recording, or photograph is required in order to prove its content unless the Federal Rules of Evidence or a federal statute provides otherwise. A duplicate is admissible to the same extent as the original unless a genuine question is raised about the original's authenticity or the circumstances make it unfair to admit the duplicate.
       [图 flow] 最佳证据规则的判断步骤
     #### 名称与目的
+      [易错点] 规则名称的字面含义：最佳证据规则不是“必须提出最有说服力的证据”的一般规则。选项以“检察官应当提交凶器本身”“目击者的证言优于间接证据”为由援引最佳证据规则，是错误的。它只在证明文书、录音或照片的内容时适用。
     #### 文书、录音和照片
     #### 规则适用的情形
-    #### 规则不适用的情形
       [图 columns] 最佳证据规则适用与不适用的情形
-      [例] 合同条款与送货日期
+      [例] 口述诽谤信的内容
       [例] 翻阅发票档案的经理
       [表] 同一次送货的三种证明方式（3 行：司机或收货员工作证、办公室经理作证、提交发票的原件或副本）
+    #### 规则不适用的情形
+      [例] 合同条款与送货日期
       [例] 隔壁的探员与听录音的探员
       [例] 用复印件唤起记忆
-      [例] 口述诽谤信的内容
       [例] 目击者、看录像的人与模型
       [易错点] 文件也记载了同一事实：“付款时开了收据，所以必须提交收据”“谈话被录了音，所以必须播放录音”都是错误的推理。文件或录音的存在本身不使规则适用；要看证人的知识从哪里来。证人亲历了付款或谈话，就可以直接作证。选择题在这类事实后面加上“录音有几段听不清”“手里只有复印件”等细节，都不改变结论，因为规则根本没有适用。
     #### 原件
     #### 副本
     #### 可以用其他证据证明内容的情形
       [图 tree] 不提交原件而证明内容的途径
-      [例] 锁在被告保险柜里的合同
-      [例] 境外机构保存的报告
       [例] 被抹掉的新闻录像
       [易错点] 过失遗失与恶意毁损：原件遗失或毁损的情形只排除提出方的“恶意”。选项说“原件是原告自己不小心弄丢的，所以不得用其他证据”，是错误的：过失遗失、按惯例销毁都可以援引这一情形。反过来，对方主张原件是提出方为隐瞒不利内容而故意毁掉的，这一争议由法官认定，不交给陪审团。
+      [例] 境外机构保存的报告
+      [例] 锁在被告保险柜里的合同
     #### 公共记录
     #### 大量材料的摘要
       [图 elements] 摘要作为证据的四个条件
@@ -350,23 +362,23 @@
       [例] 证言录取笔录与酒桌上的话
     #### 法官与陪审团的分工
       [图 columns] 最佳证据规则下法官与陪审团的分工
-      [例] 原件遗失还是从未签约
+      [例] 原件遗失与从未签约
       [例] 洪水冲毁的租约
     #### 与其他规则的关系
-      [易错点] 规则名称的字面含义：最佳证据规则不是“必须提出最有说服力的证据”的一般规则。选项以“检察官应当提交凶器本身”“目击者的证言优于间接证据”为由援引最佳证据规则，是错误的。它只在证明文书、录音或照片的内容时适用。
       [易错点] 手抄件与复印件：复印件、扫描件是副本，原则上与原件同等可采，提出方不必解释原件在哪里。手抄件和口头复述不是副本，提出方须先证明有不要求原件的情形。把手抄件当作副本采纳，或者要求复印件的提出方先证明原件遗失，都是错误的。
       [加州] 次要证据规则：加州在 1998 年立法废除了最佳证据规则，自 1999 年起代之以次要证据规则（Secondary Evidence Rule，Cal. Evid. Code §§ 1520–1523）。文书的内容可以用原件证明，也可以用其他可采的次要证据证明，副本和手抄件都在其内。加州法上的“文书”包括照片、录
 ## C.3 完整性规则 | Rule of Completeness
       规则：一方提出一项陈述的全部或一部分时，对方可以要求当时一并提出该陈述的其他部分，或者另一项陈述，只要为公平起见这些内容应当同时考虑。对方提出这一要求不受传闻异议的阻止。 / If a party introduces all or part of a statement, an adverse party may require the introduction, at that time, of any other part — or any other statement — that in fairness ought to be considered at the same time. The adverse party may do so over a hearsay objection.
       [图 flow] 能否依完整性规则要求补充
-    #### 规则的内容
+    #### 补充的范围与时间
+      [图 timeline] 补充内容可以在何时提出
+      [例] 寄给报社的两份声明
     #### 2023 年的修订
       [图 columns] FRE 106 修订前后
+      [例] 事故现场的后半句话
     #### 公平标准
       [例] 只念了一句的信
       [例] 信末对原告的评价
-      [例] 事故现场的后半句话
-      [例] 寄给报社的两份声明
     #### 其他规则中的类似规定
       [表] 联邦规则中体现完整性要求的规定（3 行：FRE 106、FRCP 32(a)(6)、FRE 410(b)(1)）
       [易错点] 按修订前的规则作答：“完整性规则只适用于书面或录音的陈述”“补充部分是传闻，所以不可采”这两种说法，在 2023 年 12 月 1 日以前有法院支持，现在都是错误的。现行规则适用于口头陈述，补充部分不受传闻异议阻止。考试以现行规则为准。
@@ -381,9 +393,9 @@
     #### 分析顺序
     #### 不经过倾向推理的三条路径
       [图 columns] 不受倾向禁令限制的三条路径
-    #### 用品格证明行为的各项例外
-      [表] 用品格证明行为的例外一览（6 行：刑事被告自己的品格、刑事案件被害人的品格、杀人案件被害人的平和品格、被害人的性行为和性癖性、被告以前的性侵或儿童猥亵行为、民事案件中其他的品格证据）
-      [加州] 加州证据法典的对应规定：加州的品格证据规则在 Cal. Evid. Code § 1100–1109，框架与联邦规则相同：§ 1101(a) 禁止用品格证明行为，§ 1102 和 § 1103 规定刑事被告和被害人的例外。主要区别有三点。第一，被害人的品格可以用具体行为事例证明和反驳。第二，检方只有在被告提出被害人的暴力品
+    #### 谁可以提出谁的品格
+      [表] 各类品格证据的提出规则（6 行：刑事被告自己的品格、刑事案件被害人的品格、杀人案件被害人的平和品格、被害人的性行为和性癖性、被告的其他性侵或儿童猥亵行为、民事案件中其他的品格证据）
+      [加州] 加州证据法典的对应规定：加州的品格证据规则在 Cal. Evid. Code § 1100–1109，框架与联邦规则相同：§ 1101(a) 禁止用品格证明行为，§ 1102 和 § 1103 规定刑事被告和被害人的例外。主要区别有三点： / 加州刑事案件还要考虑第八号提案（Proposition 8）对这些规则的影响，见
       [补充] 与中国法的对照
 ## D.1 品格证据的一般规则 | General Rules for Character Evidence
       规则：不得用一个人的品格或品格特点，证明他在某一具体场合的行为与该品格一致。品格本身是指控、请求或抗辩的要件时，或者证据用于品格以外的目的时，不在禁止之列。 / Evidence of a person's character or character trait is not admissible to prove that on a particular occasion the person acted in accordance with the character or trait. The prohibition does not apply when character is an essential element of a charge, claim, or defense, or when the evidence is offered for a purpose other than proving action in accordance with character.
@@ -394,25 +406,26 @@
     #### 品格本身是争点
       [表] 品格本身是争点的常见情形（5 行：诽谤（defamation）、过失委托（negligent entrustment）、过失雇用（negligent hiring）、子女监护（child custody）、警察圈套（entrapment））
       [例] 诽谤案中的“惯骗”
-      [例] 未被起诉的偷窃行为
-      [例] 邻居关于原告名声的证言
       [例] 借车人的鲁莽驾驶
       [例] 警察圈套抗辩中的贩毒经历
-      [图 columns] 倾向用途与品格本身是争点
+      [例] 未被起诉的偷窃行为
+      [例] 邻居关于原告名声的证言
+      [表] 用品格推断行为与品格本身是争点的区别（4 行：品格在案件中的位置、是否受禁令限制、证明方法、具体行为与外部证据）
     #### 非倾向用途与法定的倾向例外
       [易错点] 把普通案件当作品格是争点：品格是不是争点，取决于实体法的要件，不取决于庭上有没有人谈到品格。普通的交通事故过失案件中，要件是司机当时是否尽到注意义务，不是司机是不是谨慎的人；民事殴击案件和刑事盗窃案件中，要件是被告有没有实施那一次行为。在这些案件里提出“他一向小心”“他从不偷东西”，是用品格推断行为。同是车祸，只有原告起诉的
       [易错点] 品格是争点时的证明方法：选择题中有两种相反的错误说法。一种是“品格只能用名声或意见证明，具体行为一律不可采”，它忽略了 FRE 405(b)。另一种是“品格是争点时只能用具体行为证明”，这也不对：具体行为是在名声和意见之外增加的方法，三种都可以用。
-      [加州] 加州的一般规则：Cal. Evid. Code § 1101(a) 与联邦规则相同：品格证据不论采取意见、名声还是具体行为事例的形式，都不得用来证明某人在特定场合的行为。§ 1101(b) 保留了动机、意图、身份等非倾向用途，§ 1101(c) 说明这一禁令不影响攻击或支持证人可信性的证据。品格本身是争点时，§ 1
+      [加州] 加州的一般规则：Cal. Evid. Code § 1101(a) 与联邦规则相同：品格证据不论采取意见、名声还是具体行为事例的形式，都不得用来证明某人在特定场合的行为。§ 1101(b) 保留了动机、故意、身份等非倾向用途，§ 1101(c) 说明这一禁令不影响攻击或支持证人可信性的证据。品格本身是争点时，§ 1
 ## D.2 刑事案件 | Criminal Cases
       规则：刑事案件中，用品格证明行为的例外由被告启动。被告可以提出自己的相关品格特点，或者在 FRE 412 的限度内提出被害人的相关品格特点；证据被采纳后，检方可以反驳，被告提出的是被害人品格的，检方还可以证明被告具有同一特点。杀人案件中，被告提出被害人先动手的证据后，检方可以证明被害人性情平和。 / In a criminal case, a defendant may offer evidence of the defendant's pertinent trait or, subject to Rule 412, of an alleged victim's pertinent trait; if the evidence is admitted, the prosecutor may rebut it and, where the defendant has offered evidence of the victim's trait, may offer evidence of the defendant's same trait. In a homicide case, the prosecutor may offer evidence of the victim's peacefulness to rebut evidence that the victim was the first aggressor.
       [图 timeline] 刑事审判中品格证据出场的先后
   ### D.2(a) 被告的品格 | The Defendant's Character
       规则：刑事被告可以先提出自己与指控相关的品格特点，用来证明自己不大可能实施被控的罪行。证据被采纳后，检方可以就同一特点反驳。双方都只能用名声或意见证明；检方交叉询问品格证人时，可以问及相关的具体行为。 / A defendant may offer evidence of the defendant's pertinent trait, and if the evidence is admitted, the prosecutor may offer evidence to rebut it. The trait may be proved only by reputation or opinion testimony, but on cross-examination of the character witness the court may allow an inquiry into relevant specific instances of the person's conduct.
     #### 相关品格特点
-      [表] 常见罪名与相关品格特点（3 行：谋杀、殴击、攻击、抢劫等暴力犯罪、欺诈、伪证、贪污、盗窃等欺骗或侵财犯罪、任何罪名）
+      [表] 常见罪名与相关品格特点（4 行：谋杀、殴击、攻击等暴力犯罪、抢劫、欺诈、伪证、贪污、盗窃等欺骗或侵财犯罪、任何罪名）
       [例] 诈骗案中的平和品格
     #### 诚实品格的两条途径
       [图 tree] 被告证明自己诚实的两条途径
+      [图 columns] 诚实品格是否受到攻击
       [例] 攻击罪案件中的诚实品格
       [例] 谋杀案的第一位辩方证人
       [例] 各执一词的殴击案
@@ -424,21 +437,22 @@
       [例] 邮件欺诈案中关于逮捕的提问
       [图 relation] 交叉询问品格证人的允许用途与禁止用途
     #### 开门的范围
-      [易错点] 开门只限于同一特点：被告被控伤害，传证人证明自己诚实；即使法院认为诚实与指控有关而采纳，检方也只能反驳诚实，不能顺势证明被告暴力。选项以“被告已经把品格置于争议之中”为由，允许检方证明任何不良品格的，是错误的。
+      [易错点] 开门只限于同一特点：被告被控欺诈，传证人证明自己诚实；检方只能就诚实反驳，不能顺势证明被告暴力。选项以“被告已经把品格置于争议之中”为由，允许检方证明任何不良品格的，是错误的。
       [易错点] 关于逮捕的提问：能不能问“是否被捕过”，取决于提问的目的。用具体行为攻击一名证人自己的诚实品格时（FRE 608(b)，见 E.3），不能问他是否因贪污被捕，只能问他是否实施过贪污行为，因为逮捕只是警方的指控，不是证人的不诚实行为。交叉询问品格证人时，则可以问“是否听说被告曾因贪污被捕”，因为这里检验的是证人对被告
-      [加州] 加州：被告的品格：Cal. Evid. Code § 1102 与联邦规则一致：刑事被告可以用意见或名声证据证明自己的相关品格，检方随后可以用意见或名声证据反驳；具体行为事例不能用来证明被告的品格。检方主动证明被告品格的途径另有两条：被告提出被害人的暴力品格之后，检方可以证明被告的暴力品格（§ 1103(b)，见 D
+      [加州] 加州：被告的品格：Cal. Evid. Code § 1102 与联邦规则一致：刑事被告可以用意见或名声证据证明自己的相关品格，检方随后可以用意见或名声证据反驳；具体行为事例不能用来证明被告的品格。被告没有提出自己的品格时，检方证明被告品格的途径另有两条：被告提出被害人的暴力品格之后，检方可以证明被告的暴力品格（§ 
   ### D.2(b) 被害人的品格（非性犯罪案件） | The Victim's Character in Cases Other Than Sex Offenses
-      规则：性犯罪以外的刑事案件中，被告可以先提出被害人的相关品格特点。证据被采纳后，检方可以证明被害人在同一特点上品格良好，还可以证明被告本人具有同一特点。 / Subject to the limitations in Rule 412, a defendant may offer evidence of an alleged victim's pertinent trait, and if the evidence is admitted, the prosecutor may offer evidence to rebut it and may offer evidence of the defendant's same trait.
+      规则：刑事案件中，被告可以先提出被害人的相关品格特点；被害人的性行为和性癖性另受 FRE 412 限制。证据被采纳后，检方可以证明被害人在同一特点上品格良好，还可以证明被告本人具有同一特点。 / In a criminal case, subject to the limitations in Rule 412, a defendant may offer evidence of an alleged victim's pertinent trait, and if the evidence is admitted, the prosecutor may offer evidence to rebut it and may offer evidence of the defendant's same trait.
       [图 flow] 被告提出被害人品格之后
     #### 被告先提出
     #### 检方的两种回应
       [例] 斗殴案中的两扇门
       [例] 检方先提出被告好斗
     #### 被害人的具体暴力行为
-      [图 columns] 被害人暴力行为的两种用途
+      [表] 被害人暴力行为的两种用途（4 行：推理、证明方法、被告案发时是否须知情、是否为检方开门）
       [例] 被告事先知道的持刀伤人
+      [例] 没有传到被告耳中的威胁
     #### 不构成开门的情形
-      [易错点] 攻击被害人品格的代价：被告提出被害人的某一品格特点，打开的是两扇门：检方既可以证明被害人在这一特点上品格良好，也可以证明被告本人在同一特点上品格不良。后一项容易被忽略。它的前提是被告先提出了被害人的品格；被告从未这样做的，检方不能一开始就证明被告好斗。
+      [易错点] 被告提出被害人品格之后的两种回应：选择题中常见的错误有两种。一种是以“被告没有提出自己的品格”为由，排除检方关于被告品格的证言：被告提出被害人的某一品格特点并被采纳后，检方除了证明被害人在这一特点上品格良好，还可以证明被告本人具有同一特点。另一种相反：被告从未提出被害人的品格，只是否认指控或讲述案发经过，选项却允许检方证明被告好斗；
       [加州] 加州：被害人的品格：Cal. Evid. Code § 1103 在两点上与联邦规则不同。第一，证明方法更宽：被告可以用意见、名声或具体行为事例证明被害人的相关品格，检方反驳时也可以使用这三种方法。第二，检方证明被告品格的范围更窄：只有被告提出了被害人具有暴力品格的证据之后，检方才可以证明被告的暴力品格（§ 1103(
       [例] 加州法院审理的伤害案
   ### D.2(c) 被害人的品格（杀人案件） | The Victim's Character in Homicide Cases
@@ -463,17 +477,17 @@
       [例] 精液的另一来源
       [例] 用交往史证明同意
       [例] 与被告之间的亲密关系
-      [例] 邻居关于被害人名声的证言
       [例] 被害人说谎的动机
+      [例] 邻居关于被害人名声的证言
     #### 程序
       [图 timeline] FRE 412(c) 的程序
-    #### 与被告先前性侵行为规则的区别
+    #### 与被告其他性侵行为规则的区别
       [表] FRE 412 与 FRE 413–415 的区别（6 行：证据涉及的人、证据的内容、基本态度、是否要求定罪、权衡、期限）
-      [易错点] 先分清性行为发生在谁与谁之间：被害人与被告之间的性行为，和被害人与第三人之间的性行为，适用不同的例外，可以证明的事项也不同。与第三人的行为，除宪法要求采纳的情形外，只能用来证明物证另有来源，不能证明同意；与被告的行为，被告可以用来证明同意。选项把被害人与前男友的关系用于证明同意的，是错误的。
+      [易错点] 用与第三人的性行为证明同意：被害人与被告之间的性行为，和被害人与第三人之间的性行为，适用不同的例外，可以证明的事项也不同。与第三人的行为，除宪法要求采纳的情形外，只能用来证明物证另有来源，不能证明同意；与被告的行为，被告可以用来证明同意。选项把被害人与前男友的关系用于证明同意的，是错误的。
       [易错点] 刑事案件不适用反向权衡：“证明价值明显超过对被害人的伤害和不公平偏见”是民事案件的标准（见 D.3(b)）。刑事案件采用列举的办法：证据必须落入三项例外之一，然后接受 FRE 403 的普通权衡。刑事案件的选项使用反向权衡的措辞的，是用错了规则。
       [加州] 加州：性犯罪案件中的被害人：加州的规定在 Cal. Evid. Code § 1103(c) 和 § 782，结构与联邦规则不同，按证据的用途划线：
 ## D.3 民事案件 | Civil Cases
-      规则：民事案件中，任何一方都不得用品格证明某人在某一场合的行为与品格一致，刑事被告和被害人的例外不适用。品格证据只在三种情形下进入民事审判：品格本身是请求或抗辩的要件；请求以性侵或儿童猥亵为依据时，被告以前的同类行为；性不当行为案件中，通过反向权衡的被害人性行为或性癖性证据。 / In a civil case, evidence of a person's character is not admissible to prove that on a particular occasion the person acted in accordance with it; the exceptions for a criminal defendant and victim do not apply. Character may be proved when it is an essential element of a claim or defense, and special rules govern a party's other acts of sexual assault or child molestation (Rule 415) and a victim's sexual behavior or predisposition (Rule 412).
+      规则：民事案件中，任何一方都不得用品格证明某人在某一场合的行为与品格一致，刑事被告和被害人的例外不适用。证人的诚实品格是 FRE 404(a)(3) 保留的例外，按弹劾规则处理；除此之外，品格证据只在三种情形下进入民事审判：品格本身是请求或抗辩的要件；请求以一方当事人的性侵或儿童猥亵为依据时，该当事人的其他性侵或儿童猥亵行为（发生在本案行为之前或之后均可）；性不当行为案件中，通过反向权衡的被害人性行为或性癖性证据。 / In a civil case, evidence of a person's character is not admissible to prove that on a particular occasion the person acted in accordance with it; the exceptions for a criminal defendant and victim do not apply. Apart from a witness's character for truthfulness (Rules 607–609), character may be proved when it is an essential element of a claim or defense, and special rules govern a party's other acts of sexual assault or child molestation (Rule 415) and a victim's sexual behavior or predisposition (Rule 412).
       [图 columns] 品格证据进入民事案件的三种情形
   ### D.3(a) 一般规则 | General Rule
     #### 不得用品格证明行为
@@ -481,13 +495,13 @@
       [例] 民事殴击案中的两种名声
       [例] 民事殴击案中原告的好斗名声
     #### 品格证据进入民事案件的情形
-      [例] 酒吧保安的暴力前科
-      [例] 前雇主以前的性侵行为
-    #### 民事与刑事的对照
-      [表] 平和名声与诚实名声在不同案件中的处理（4 行：刑事谋杀案，辩方第一位证人，被告尚未作证、刑事殴击案，被告已作证，诚实品格未受攻击、民事殴击案，被告已作证，诚实品格未受攻击、被告已作证，并被以欺诈罪的先前定罪弹劾）
-      [易错点] 把刑事规则套用到民事案件：题目是民事侵权诉讼，例如车祸过失赔偿、民事殴击或欺诈之诉，选项却说“可采，因为被告有权先提出自己的良好品格”，这是把刑事被告的例外搬到了民事案件。题干出现殴击（battery）、攻击或威吓（assault）、欺诈（fraud）时，先确认案件是刑事还是民事。民事案件中，被告不能先提出自己的良好品格，也
-      [加州] 加州：民事案件：Cal. Evid. Code § 1101(a) 同样禁止在民事案件中用品格证明行为，§ 1104 还专门规定，关于谨慎或技能的品格特点不得用来证明某人在特定场合的行为质量。加州没有 FRE 415 那样的民事例外：§ 1108 和 § 1109 只适用于刑事案件，民事性侵案件中被告以前的同类行为
-  ### D.3(b) 被害人的品格（性犯罪案件） | The Victim's Character in Civil Sex Misconduct Cases
+      [例] 酒吧保安以往的伤人行为
+      [例] 前雇主的其他性侵行为
+    #### 平和名声与诚实名声的处理
+      [表] 两种名声证据在不同案件中的可采性（4 行：刑事谋杀案，辩方第一位证人，被告尚未作证、刑事殴击案，被告已作证，诚实品格未受攻击、民事殴击案，被告已作证，诚实品格未受攻击、被告已作证，并被以欺诈罪的先前定罪弹劾）
+      [易错点] 把刑事规则套用到民事案件：题目是民事侵权诉讼，例如车祸过失赔偿、民事殴击或欺诈之诉，选项却说“可采，因为被告有权先提出自己的良好品格”，这是把刑事被告的例外搬到了民事案件。殴击（battery）、攻击或威吓（assault）、欺诈（fraud）既是罪名，也是民事诉因；案件是刑事还是民事，要看提起诉讼的是检方还是原告、请求的是
+      [加州] 加州：民事案件：Cal. Evid. Code § 1101(a) 同样禁止在民事案件中用品格证明行为，§ 1104 还专门规定，关于谨慎或技能的品格特点不得用来证明某人在特定场合的行为质量。加州没有 FRE 415 那样的民事例外：§ 1108 和 § 1109 只适用于刑事案件，民事性侵案件中被告的其他同类行为
+  ### D.3(b) 被害人的品格（民事性不当行为案件） | The Victim's Character in Civil Sex Misconduct Cases
       规则：涉及性不当行为的民事诉讼中，证明被害人性行为或性癖性的证据，只有在证明价值明显超过对任何被害人的伤害和对任何一方的不公平偏见时，法院才可以采纳。被害人的名声证据，只有在被害人自己把名声置于争议之中时才可以采纳。 / In a civil case, the court may admit evidence offered to prove a victim's sexual behavior or sexual predisposition if its probative value substantially outweighs the danger of harm to any victim and of unfair prejudice to any party. The court may admit evidence of a victim's reputation only if the victim has placed it in controversy.
       [图 balance] FRE 412(b)(2) 的反向权衡
     #### 反向权衡
@@ -496,10 +510,10 @@
     #### 名声证据
       [例] 原告主张名声受损
     #### 适用范围与程序
-    #### 刑事与民事的对照
-      [表] 被害人性行为证据在刑事与民事案件中的处理（4 行：采纳的条件、权衡标准、证明方法、程序）
+    #### 与刑事案件的对照
+      [表] 被害人性行为证据在刑事与民事案件中的处理（4 行：采纳的条件、说服责任、证明方法、程序）
       [易错点] 误用普通权衡的措辞：论述题中写民事性不当行为案件的标准时，不能写成“除非证明价值被不公平偏见明显超过，否则采纳”，那是 FRE 403 的表述。这里天平的起点和说服责任都是反过来的：证据原则上排除，由提出方证明其证明价值明显超过对被害人的伤害和对各方的不公平偏见。
-      [加州] 加州：民事性不当行为案件：加州不采用反向权衡，而是按用途划线。Cal. Evid. Code § 1106 规定，在主张性骚扰、性侵或性殴击的民事诉讼中，被告不得提出原告性行为的意见、名声或具体事例证据，来证明原告同意或者没有受到伤害，除非原告主张的损害是配偶权损失（loss of consortium）。这一禁令不适用于原
+      [加州] 加州：民事性不当行为案件：加州不采用反向权衡，按证据的用途划线（Cal. Evid. Code § 1106、§ 783）：
 
 ===== D-2.md =====
 ## D.4 证明品格的方法 | Methods of Proving Character
@@ -728,39 +742,41 @@
 
 ===== E-2.md =====
 ## E.3 具体行为事例 | Specific Instances of Conduct
-      规则：证人做过、但没有被定罪的具体行为，只有在能够说明其诚实或不诚实的品格时，法院才可以准许在交叉询问中提问。无论证人如何回答，都不得用外部证据证明这一行为；刑事定罪另按 FRE 609 处理。 / Except for a criminal conviction under Rule 609, extrinsic evidence is not admissible to prove specific instances of a witness's conduct in order to attack or support the witness's character for truthfulness. But the court may, on cross-examination, allow them to be inquired into if they are probative of the character for truthfulness or untruthfulness of the witness, or of another witness whose character the witness being cross-examined has testified about.
+      规则：证人本人没有被定罪的具体行为，或者该证人作证评价过其品格的另一名证人的这类行为，只有在能够说明诚实或不诚实的品格时，法院才可以准许在交叉询问中提问。为攻击或支持证人的诚实品格，不得用外部证据证明这类行为，无论证人如何回答；刑事定罪另按 FRE 609 处理。 / Except for a criminal conviction under Rule 609, extrinsic evidence is not admissible to prove specific instances of a witness's conduct in order to attack or support the witness's character for truthfulness. But the court may, on cross-examination, allow them to be inquired into if they are probative of the character for truthfulness or untruthfulness of the witness, or of another witness whose character the witness being cross-examined has testified about.
       [图 flow] 就证人的具体行为提问的判断顺序
     #### 与诚实有关的行为
-      [图 columns] 哪些行为可以在交叉询问中提问
-      [例] 简历上的硕士学位
-      [例] 酒吧斗殴与因挪用公款被捕
+      [图 columns] 可以提问和不得提问的行为
+      [例] 酒吧斗殴
     #### 善意的事实根据与法院的裁量
     #### 外部证据的禁止
+      [例] 简历上的硕士学位
       [例] 名声证人顺带提到的抽奖作弊
-      [例] 不在场证人的三个问题
     #### 逮捕、起诉与处分后果
+      [例] 因挪用公款被捕
       [例] 伪造签名之后的停职处分
-      [表] 同一类不诚实行为的几种材料（4 行：不诚实的行为本身，没有定罪、因该行为被逮捕、起诉、解雇或停职、因该行为被定罪，罪名以不诚实或虚假陈述为要件、与诚实无关的轻罪定罪，如扰乱治安）
+      [表] 行为、逮捕与定罪的处理（4 行：不诚实的行为本身，没有定罪、因该行为被逮捕、起诉、解雇或停职、因该行为被定罪，罪名以不诚实或虚假陈述为要件、与诚实无关的轻罪定罪，如扰乱治安）
       [例] 另案中的虚假证言
-    #### 对品格证人的交叉询问
-      [图 columns] 交叉询问品格证人时的两类问题
-      [例] 品格证人自己的假宣誓书
-    #### 禁止外部证据的范围
+    #### 不受禁止的其他用途
       [图 tree] 同一件往事的不同用途
+      [例] 不在场证人的三个问题
       [例] 反驳阶段的四项证据
+    #### 对品格证人的交叉询问
+      [表] 交叉询问品格证人时的两类问题（4 行：依据、典型问题、用途、证人否认后）
+      [例] 品格证人自己的假宣誓书
       [易错点] 证人已经离庭的情形：外部证据是否以先向证人提问为条件，各种弹劾方式并不相同。先前不一致陈述的外部证据，须在证人有机会解释或否认之后才可采，除非法院另有命令，或者该陈述是对方当事人的陈述（见 E.1(a)）。不诚实的名声或意见、先前定罪和偏见，联邦规则的条文都没有这一要求，证人离庭后仍可在反驳阶段提出；偏见的询问基础由法
       [易错点] 以证人已经否认为由采纳外部证据：选择题中常见的错误选项是“可采，因为证人否认了该行为”，或者“可采，因为证据清楚而有说服力”。在 FRE 608(b) 之下，证人一旦否认，提问方只能到此为止。另一类错误选项走向反面，以“没有定罪”或“属于品格证据”为由认为连提问都不允许；只要行为与诚实有关并且有善意的事实根据，法院就可以准许提问。
-      [易错点] 对普通证人和对品格证人问及逮捕：对普通证人，不能问“你是否因贪污被捕过”，只能问“你是否贪污过”。对被告的品格证人，却可以问“你有没有听说被告曾因贪污被捕”（见 D.4）。两者的目的不同：前者是用逮捕说明证人本人不诚实，而逮捕不能说明这一点；后者检验的是品格证人对被告名声的了解，一个人被捕的消息确实会影响他在社区中的名声。
-      [加州] 未定罪的不良行为：加州按案件类型区别对待。 / 道德败坏（moral turpitude）指表现出作恶倾向的行为，范围比联邦法上“与诚实有关”更宽，除欺诈、盗窃外还包括某些暴力行为。同一事实如果用来证明偏见或利害关系，则不受 § 787 限制，按 § 780 单独判断。
+      [易错点] 对普通证人和对品格证人问及逮捕：对普通证人，不能问“你是否因挪用公款被捕过”，只能问“你是否挪用过公款”。对被告的品格证人，却可以问“你有没有听说被告曾因挪用公款被捕”（见 D.4）。两者的目的不同：前者是用逮捕说明证人本人不诚实，而逮捕不能说明这一点；后者检验的是品格证人对被告名声的了解，一个人被捕的消息确实会影响他在社区中的名
+      [加州] 未定罪的不良行为：加州按案件类型区别对待。 / 道德败坏（moral turpitude）指显示出作恶意愿的行为，范围比联邦法上“与诚实有关”更宽，除欺诈、盗窃外还包括某些暴力行为。同一事实如果用来证明偏见或利害关系，则不受 § 787 限制，按 § 780 单独判断。
       [例] 加州民事案件中的报销单
 ## E.4 诚实品格 | Character for Truthfulness
       规则：证人的可信性可以用关于其诚实或不诚实品格的名声证言或意见证言来攻击或支持。支持诚实品格的证据，只有在该品格已经受到攻击之后才可采。 / A witness's credibility may be attacked or supported by testimony about the witness's reputation for having a character for truthfulness or untruthfulness, or by testimony in the form of an opinion about that character. But evidence of truthful character is admissible only after the witness's character for truthfulness has been attacked.
-      [图 columns] 品格证人证言的两个方向
+      [图 elements] 诚实品格证言的三项限制
     #### 名声与意见
       [表] 证明诚实品格的三种方式（3 行：名声、意见、具体事例）
     #### 适用的案件与证人
+      [图 flow] 检方能否攻击刑事被告的诚实品格
     #### 攻击在先
-      [图 columns] 哪些弹劾构成对诚实品格的攻击
+      [图 columns] 构成和不构成攻击的弹劾方式
       [例] 证人作证后立即传唤的牧师
       [例] 表弟身份与前后不一的描述
       [例] 专家证人的税务欺诈定罪
@@ -770,7 +786,6 @@
       [例] 邻居的名声证言与同事的意见
     #### 其他恢复可信性的方式
       [易错点] 把一切弹劾都当作对诚实品格的攻击：错误的选项常说“可采，因为证人的可信性已经受到攻击”。FRE 608(a) 要求受到攻击的是诚实品格。偏见、视力或记忆的缺陷、单纯的证言冲突都质疑了证言，却没有指称证人不诚实，不能以诚实品格证据回应。
-      [易错点] 品格证人讲述具体事例：品格证人在直接询问中只能说名声或意见。攻击一方的证人说“他去年在抽奖中作弊”，支持一方的证人说“他捡到钱包原样奉还”，都应排除。具体事例只能在交叉询问中由对方提出，并且不得另行举证（见 E.3）。
       [易错点] 专家对证人是否诚实的意见：心理学家作证说某个证人在说谎，或者说有某种背景的人惯于编造，不属于 FRE 608(a) 的意见证言。这种意见不是基于对该证人品格的了解，对陪审团没有帮助，还代替陪审团判断了可信性，法院通常予以排除（见 F.7）。
       [加州] 诚实品格证据：加州的民事案件与联邦规则基本一致。Cal. Evid. Code § 786 把用于攻击或支持可信性的品格证据限于诚实或其反面；§ 787 不允许使用具体行为事例；§ 790 规定，证人的不良品格证据被采纳之前，不得提出良好品格证据来支持其可信性。名声证据的传闻例外规定在 § 1324。 / 刑事案
 ## E.5 感知、记忆与表达能力 | Capacity to Perceive, Remember, and Communicate
@@ -785,12 +800,12 @@
       [例] 交叉询问中的四个问题
     #### 与作证资格和亲身知识的关系
       [图 columns] 排除证言与弹劾证人的分界
-      [易错点] 把外部证据的禁止扩大到能力缺陷：“不可采，因为不得用外部证据弹劾证人”是常见的错误选项。禁止外部证据的只有两种情形：未定罪的具体不诚实行为，以及枝节问题上的矛盾或不一致陈述。证人在案发时醉酒、现场噪音很大、视力有缺陷，都可以另传证人或出示记录证明，而且不要求先向该证人提问。
-      [易错点] 用酗酒史代替案发时的状态：“你当晚喝了多少酒”针对的是感知能力，可以问。“你是不是个酒鬼”“你是不是在参加戒酒互助会”只是给证人贴标签，既不属于与诚实有关的具体行为，也没有与案发时或作证时的状态联系起来，不应准许。
+      [易错点] 把外部证据的禁止扩大到能力缺陷：“不可采，因为不得用外部证据弹劾证人”是常见的错误选项。禁止外部证据的只有两种情形：只为证明诚实品格而提出的未定罪行为，以及枝节问题上的矛盾或不一致陈述。证人在案发时醉酒、现场噪音很大、视力有缺陷，都可以另传证人或出示记录证明，而且不要求先向该证人提问。
       [加州] 感知、记忆与表达能力：Cal. Evid. Code § 780 列举了事实认定者判断可信性时可以考虑的事项，其中 (c) 项是证人感知、记忆或表达的能力，(d) 项是证人感知有关事实的机会。加州因此有明文依据，结论与联邦相同，外部证据须通过 § 352 的权衡。 / 在作证资格上加州更严格。依 § 701(a)，不能把
 ## E.6 偏见 | Bias
       规则：证人与一方当事人的关系，或者证人自身的利益，可能使其有意或无意地偏向或敌视一方的，任何一方都可以提出证据证明。偏见不是枝节问题，可以在交叉询问中提问，也可以用外部证据证明。 / A witness may be impeached by evidence of bias—any relationship between the witness and a party, or any self-interest, that might lead the witness to slant testimony, unconsciously or otherwise, in favor of or against a party. Proof of bias is almost always relevant and may be made on cross-examination and by extrinsic evidence, subject to Rule 403.
       [图 tree] 偏见的来源
+      [例] 害怕被告的妻子
     #### 不要求行为不诚实
       [例] 被公司处分的前员工
     #### 检方证人的合作协议
@@ -803,16 +818,14 @@
       [例] 共同经营地下赌场的证人
     #### 同一事实的多种用途
       [例] 解雇前得知的举报
-      [图 columns] “解雇前是否得知举报”一问的用途
-      [例] 害怕被告的妻子
     #### 宗教信仰
       [例] 不信神的证人
       [例] 教会的财务长老
       [例] 反对军费的教派成员
       [表] 按用途决定可采性的四条规则（4 行：FRE 610、FRE 411（见 B.5）、FRE 407（见 B.1）、FRE 408（见 B.2））
     #### 偏见与恢复可信性
-      [易错点] 把偏见证据归入具体行为事例：同一份材料，归类不同，结论相反。捐款记录、帮派关系、对被告的暴力行为、受过的处分，如果说成“说明诚实品格的具体行为”，要么因与诚实无关而不能提问，要么因 FRE 608(b) 而不能用外部证据证明；作为偏见证据，提问和外部证据都可以。分析时先问这一事实能否显示证人偏向或敌视一方。
-      [易错点] “只能用于弹劾”的选项：选择题的选项说某一事实“只能用于证明偏见”或“只能用于弹劾”时，要检查它是否同时证明案件的实体争点。主管是否知道原告举报过她，既显示敌意，又证明报复动机，两种用途都成立。
+      [易错点] 把偏见证据归入具体行为事例：捐款记录、帮派关系、对被告的暴力行为、受过的处分，如果说成“说明诚实品格的具体行为”，要么因与诚实无关而不能提问，要么因 FRE 608(b) 而不能用外部证据证明；作为偏见证据，提问和外部证据都可以。分析时先问这一事实能否显示证人偏向或敌视一方。
+      [易错点] “只能用于弹劾”的选项：选择题的选项说某一事实“只能用于证明偏见”或“只能用于弹劾”时，要检查它是否同时证明案件的实体争点；同时证明实体争点的，这样的选项不成立。
       [易错点] 认为合作协议属于传闻或受保护：“不可采，因为协议是传闻”和“不可采，因为认罪协商受 FRE 410 保护”都是错误的理由。协议用来显示证人的动机，不为证明其内容真实；FRE 410 保护的是参与协商的被告本人，不保护因协商而获益的证人。
       [加州] 偏见：加州有明文规定，结论与联邦相同。Cal. Evid. Code § 780(f) 把偏见、利害关系或其他动机的存在与否列为判断可信性的事项，外部证据可采，须通过 § 352 的权衡。§ 789 与 FRE 610 一致，宗教信仰不得用来攻击或支持可信性。§ 722(b) 还规定，传唤专家证人的一方向
 ## E.7 以矛盾弹劾与枝节问题 | Impeachment by Contradiction and Collateral Matters
@@ -822,27 +835,27 @@
       [例] 红色大衣与蓝色羽绒服
       [例] 事故当天的登机记录
     #### 具体行为事例与以矛盾弹劾
-      [图 columns] 同一件往事的两种用法
       [例] 从未碰过毒品的被告
     #### 笼统的否认与具体的否认
-      [图 tree] 过去的同类行为能否用来反驳证言
+      [图 flow] 过去的同类行为能否用来反驳证言
       [例] 停车标志前的两种说法
+    #### 排除规则的弹劾例外
     #### 各种弹劾方式对外部证据的限制
-      [表] 弹劾方式与外部证据（7 行：先前不一致陈述（见 E.1）、先前定罪（见 E.2）、未定罪的不诚实行为、不诚实的名声或意见、感知、记忆或表达能力、偏见、以矛盾弹劾）
+      [图 ladder] 外部证据受限制的程度
       [易错点] 证人否认后就枝节问题举证：“可采，因为证人否认了”在枝节问题上是错误的理由。证人否认之后能否另行举证，取决于被反驳的事实是否与实体争点有关，或者是否可以独立用于弹劾。衣服的颜色、午饭吃了什么这类细节，证人否认后只能到此为止。
       [易错点] 把否认本次行为当作开门：被告说“这次我没有贩毒”，原告说“这次我停了车”，都只是否认被指控的行为，不允许对方借反驳之名提出过去的同类行为。只有“从未”“绝不”这样超出本次事件的断言，才使过去的行为与证言矛盾。
       [易错点] 反驳证据的用途：用来反驳证言的证据，如果按品格证据规则或排除规则原本不可采，采纳之后也只用于评价证人的可信性，不能当作证明案件事实的实体证据。对方提出请求的，法院须依 FRE 105 作出限制性指示。
-      [加州] 枝节问题：加州证据法典没有硬性的枝节问题规则。Cal. Evid. Code § 780(i) 把“证人所述事实是否存在”列为判断可信性的事项；立法说明指出，该条取消了一概排除枝节反驳证据的旧规则，改由法院依 § 352 权衡证明价值与耗费时间、混淆争点的危险。衣服颜色这类证据在加州多半同样会被排除，但理由是
+      [加州] 枝节问题：加州证据法典没有硬性的枝节问题规则。Cal. Evid. Code § 780(i) 把“证人所述事实是否存在”列为判断可信性的事项；加州法律修订委员会（Law Revision Commission）的评注指出，该条取消了一概排除枝节反驳证据的旧规则，改由法院依 § 352 权衡证明价值与耗费时间
       [补充] 与中国法的对照
 ## E.8 弹劾传闻陈述人 | Impeaching a Hearsay Declarant
-      规则：传闻陈述，或者对方当事人授权的人、其代理人或雇员、其共谋者的陈述被采纳之后，陈述人的可信性可以用假如他出庭作证时可采的任何证据来攻击，受到攻击后也可以用同样的证据来支持。陈述人前后不一致的陈述或行为，不论发生在何时，也不论陈述人有没有机会解释或否认，都可以采纳。 / When a hearsay statement—or a statement described in Rule 801(d)(2)(C), (D), or (E)—has been admitted in evidence, the declarant's credibility may be attacked, and then supported, by any evidence that would be admissible for those purposes if the declarant had testified as a witness. The court may admit evidence of the declarant's inconsistent statement or conduct, regardless of when it occurred or whether the declarant had an opportunity to explain or deny it.
+      规则：传闻陈述被采纳之后（对方当事人授权的人、其代理人或雇员、其共谋者的陈述亦同），陈述人的可信性可以受到攻击，受到攻击后可以得到支持，所用的证据以陈述人出庭作证时可采的为限。陈述人前后不一致的陈述或行为，不论发生在何时，也不论陈述人有没有机会解释或否认，法院都可以采纳。 / When a hearsay statement—or a statement described in Rule 801(d)(2)(C), (D), or (E)—has been admitted in evidence, the declarant's credibility may be attacked, and then supported, by any evidence that would be admissible for those purposes if the declarant had testified as a witness. The court may admit evidence of the declarant's inconsistent statement or conduct, regardless of when it occurred or whether the declarant had an opportunity to explain or deny it.
       [图 relation] 弹劾未出庭陈述人的两条途径
     #### 适用的陈述
-      [图 tree] 哪些陈述被采纳后可以弹劾陈述人
+      [图 tree] FRE 806 适用和不适用的陈述
     #### 可以使用的弹劾方式
-      [例] 车祸现场的喊声
       [例] 陈述人的诈骗定罪与名声
     #### 不一致的陈述或行为
+      [例] 喊声之后的改口
       [表] 弹劾出庭证人与弹劾传闻陈述人（5 行：不一致陈述的时间、解释或否认的机会、不一致陈述能否作实体证据、未定罪的不诚实行为、定罪、名声或意见、偏见、能力缺陷）
       [例] 银行劫案中哥哥的两句话
       [图 timeline] 银行劫案中的两句话
@@ -855,32 +868,30 @@
     #### 不出庭作证的刑事被告
       [易错点] 以没有解释机会或属于传闻为由排除：弹劾未出庭的陈述人时，“不可采，因为陈述人没有机会解释或否认”“不可采，因为事后的陈述不是先前陈述”“不可采，因为弹劾材料本身是传闻”都是错误的理由。FRE 806 明文免除了前两项要求；不一致陈述用于弹劾时不是为了证明内容真实，不构成传闻。
       [易错点] 把弹劾用的陈述当作实体证据：旁观者在现场喊出一种说法，这句话被采纳；第二天他私下改口。第二天的话无论对哪一方有利，都只能用于弹劾。认为它“可采，用以证明事故的真实经过”的选项是错误的，除非这句话另外符合某项传闻例外，或者是对方当事人的陈述。
-      [易错点] 认为弹劾陈述人可以不受其他规则限制：FRE 806 只是把陈述人放到证人的位置上，各种弹劾方式原有的限制照样适用。不以不诚实为要件的轻罪定罪仍然不可用，与诚实无关的不良行为仍然不能提问，未定罪的行为仍然不能由另一名证人证明。各种方式之中，偏见受到的限制最少。
+      [易错点] 认为弹劾陈述人可以不受其他规则限制：FRE 806 只是把陈述人放到证人的位置上，各种弹劾方式原有的限制照样适用。不以不诚实为要件的轻罪定罪仍然不可用，与诚实无关的不良行为仍然不能提问，只为证明诚实品格而提出的未定罪行为仍然不能由另一名证人证明。各种方式之中，偏见受到的限制最少。
       [加州] 弹劾传闻陈述人：Cal. Evid. Code § 1202 与 FRE 806 的内容基本相同：传闻陈述人前后不一致的陈述或行为可以用来攻击其可信性，不要求陈述人有过解释或否认的机会；其他攻击或支持其可信性的证据，只要在陈述人出庭作证时可采，同样可采。依该条采纳的不一致陈述只用于弹劾，不用于证明其内容真实；出庭证
 
 ===== F-1.md =====
 # F 证据的提出 | Presentation of Evidence
-      导语：本章讲证据在法庭上怎样提出：证人怎样接受询问，哪些事实不必举证，证人可以发表什么意见，发生争议时由谁裁断。这一部分是前四节，依次说明证人想不起来时怎样帮助他回忆，询问证人按什么方式和顺序进行，哪些事实可以由法院直接认知，推定怎样改变举证的负担（F.1 至 F.4）。后四节讲普通证人的证言、作证资格、专家证言，以及异议、前提问题和证据规则的适用范围（F.5 至 F.8）。证明责任的两层含义见 P1，证人始终想不起来时宣读记录的传闻例外见 G.3(j)。
+      导语：本章讲证据在法庭上怎样提出：证人怎样接受询问，哪些事实不必举证，证人可以发表什么意见，发生争议时由谁裁断。前四节（F.1 至 F.4）讲询问证人的程序和不必举证的事实，后四节（F.5 至 F.8）讲证人的资格与意见，以及法院怎样裁断证据争议。证明责任的两层含义见 P1，证人始终想不起来时宣读记录的传闻例外见 G.3(j)。
       [图 tree] 本章的结构
     #### 证人作证的基本条件
     #### 普通证人与专家证人的意见
       [图 columns] 普通证人与专家证人的意见
     #### 法院的权限
-      [表] 法院必须、可以与不得作出的处理（3 行：法院必须、法院可以裁量、法院不得）
+      [图 columns] 法院必须、可以与不得作出的处理
     #### 分析顺序
-      [加州] 加州的主要差异：这一部分的规则，加州证据法典（California Evidence Code）有四处重要的不同，细节见各节： / 本章后半部分的两处差异也先列在这里，见 F.7。对新的科学方法，加州适用凯利-弗莱标准（Kelly-Frye standard），要求该方法为相关科学界普遍接受。专家不得把针对本案具体
+      [加州] 加州的主要差异：前四节的规则，加州证据法典（California Evidence Code）有四处重要的不同，细节见各节： / F.7 还有两处差异：对新的科学方法，加州适用凯利-弗莱标准（Kelly-Frye standard），要求该方法为相关科学界普遍接受；专家不得把针对本案具体事实的庭外陈述当作真实情况向
       [补充] 与中国法的对照
 ## F.1 唤起记忆 | Refreshing Recollection
       规则：证人对自己曾经亲身知道的事项一时想不起来的，询问方可以用任何材料帮助他恢复记忆，证人随后必须凭恢复的记忆作证；作为证据的是证言，不是材料。 / A witness whose memory fails may be shown any writing or object to refresh it, but must then testify from present recollection; the evidence is the testimony, not the item used to refresh. / 证人在作证时用书面材料唤起记忆的，对方当事人有权要求当庭出示该材料、查阅它、就它交叉询问证人，并把其中与证言有关的部分提出作为证据。材料是在作证以前查阅的，只有法院认为公正有此需要，对方才享有这些权利。 / If a witness uses a writing to refresh memory while testifying, an adverse party is entitled to have the writing produced at the hearing, to inspect it, to cross-examine the witness about it, and to introduce in evidence any portion that relates to the witness's testimony. If the witness used the writing before testifying, the adverse party has those options only if the court decides that justice requires it.
       [图 flow] 证人想不起来时的处理
+      [例] 警官的执勤笔记
     #### 适用的前提
     #### 可以使用的材料
-      [例] 警官的执勤笔记
       [例] 路人拍的照片
-      [例] 律师自己写的笔记
       [例] 警方的事故报告
-    #### 通常的做法
-      [图 timeline] 唤起记忆的通常步骤
+    #### 出示材料的步骤
       [例] 照着日记念
     #### 对方当事人的权利
       [图 columns] 对方查阅唤起记忆材料的权利
@@ -890,6 +901,7 @@
       [例] 保密备忘录
     #### 与记录的过去回忆的区别
       [表] 唤起记忆与记录的过去回忆（6 行：证人看过材料之后、什么是证据、对材料的要求、鉴真、原件与传闻规则、提出方可以怎样使用、谁可以把材料提交为证物）
+      [例] 律师自己写的笔记
       [易错点] 把唤起记忆的材料当作证物：检察官让警官看笔记唤起记忆之后，接着请求把笔记提交为证物，这一请求不能仅凭唤起记忆获准。材料只是帮助回忆的工具，借这一程序把它提交给陪审团的权利只属于对方当事人。检方要提交笔记，必须另找可采的依据；即使笔记符合记录的过去回忆，检方也只能宣读，不能提交。
       [易错点] 对唤起记忆的材料提出传闻异议：选择题常让一方对用来唤起记忆的文件提出传闻、未经鉴真或者不是原件的异议。这些异议都不成立，因为文件没有作为证据提出。正确的异议针对的是证人：证人没有恢复记忆，只是在念文件。
       [易错点] 作证时使用与作证前使用：“证人用过的材料，对方一律有权查阅”是错误的表述。联邦规则下，只有证人作证时使用的材料，法院才必须准许对方查阅；作证前使用的，取决于法院是否认为公正有此需要。加州不作这一区分。
@@ -900,7 +912,7 @@
     #### 法院的控制权
     #### 询问的四个阶段
     #### 交叉询问的范围
-      [图 flow] 交叉询问的问题是否在范围之内
+      [图 flow] 判断交叉询问是否超出范围
       [例] 四个方面的交叉询问
       [例] 医学专家与范围之外的问题
     #### 再直接询问与再交叉询问
@@ -933,13 +945,13 @@
       [图 tree] 法院不经举证而考虑的事项
     #### 可以认知的两类事实
       [例] 日历上的星期
-      [例] 案发当晚的月相
     #### 法官的个人知识
       [例] 法官的通勤经验
       [例] 证明一项定罪的四种办法
     #### 认知的启动与陈述意见的机会
     #### 对陪审团的效力
       [表] 司法认知对陪审团的效力（4 行：法官是否必须认知、对陪审团的指示、陪审团能否不接受、理由）
+      [例] 案发当晚的月相
       [例] 国家公园的位置
     #### 上诉审中的司法认知
       [图 columns] 上诉法院能否第一次认知不利的事实
@@ -959,7 +971,6 @@
       [图 flow] 联邦民事案件中推定的运作
       [例] 没有反证的邮件推定
       [例] 收发员的证言
-      [图 timeline] 保费邮寄案中推定的四个阶段
       [例] 否认收到通知
       [例] 争执基础事实
     #### 以州法为裁判依据的请求
@@ -992,13 +1003,15 @@
       [图 columns] 常见的普通证人意见
       [例] 酒吧里的目击者
       [例] 目击者估算血液酒精浓度
+      [例] 警察评价被害人的陈述
     #### 笔迹和声音的辨认
       [例] 开庭前研究旧信的朋友
       [例] 银行柜员辨认熟客的签名
     #### 财产价值与经营状况
       [例] 股东解释股价下跌
     #### 凭个人经验辨认物质
-      [图 columns] 前提事实由谁认定
+    #### 意见的前提事实由谁认定
+      [图 columns] 普通证人证言的两类前提事实
       [例] 线人辨认可卡因
     #### 同一证人的两种证言
       [例] 缉毒警官的两段证言
@@ -1170,7 +1183,7 @@
 ===== G-1.md =====
 # G 传闻 | Hearsay
       导语：传闻（hearsay）是在本次审判或听证作证之外作出、又被用来证明其内容属实的陈述。它原则上不可采纳，因为说话的人没有宣誓，事实认定者看不到他，对方也无法对他进行交叉询问。本章按分析的顺序展开：G.1 讲传闻的定义、多重传闻和非传闻用途，G.2 讲规则明文列为不属于传闻的陈述，G.3 讲传闻例外，G.4 讲刑事被告的对质权。对传闻陈述人的弹劾见 E.8，异议和前提事实的认定见 F.8。
-      [图 tree] 本章的结构
+      [图 tree] 本章各节
     #### 分析顺序
       [图 flow] 庭外陈述的四步分析
     #### 不属于传闻的两类陈述
@@ -1178,42 +1191,44 @@
     #### 三组传闻例外
       [图 columns] 三组传闻例外
     #### 对质条款的作用范围
-      [加州] 加州证据法典的体例与主要差异：加州的传闻规则规定在加州证据法典（California Evidence Code，简称 CEC）§ 1200 以下。分析顺序与联邦规则相同，主要差异有五处，细节见各节。 / 对质条款是联邦宪法的要求，在加州的刑事案件中同样适用。
+      [加州] 加州证据法典的体例与主要差异：加州的传闻规则规定在加州证据法典（California Evidence Code，简称 CEC）§ 1200 以下，分析顺序与联邦规则相同。在传闻的定义和 FRE 801(d)、807 这一层，差异有以下几处。 / 各项例外的差异同样重要，加州论述题中常见的有五处：即时感觉印象限于陈述人说明自己正
       [补充] 与中国法的对照
 ## G.1 传闻与非传闻 | Hearsay and Nonhearsay
-      规则：陈述不是陈述人在本次审判或听证作证时作出，又由当事人用来证明其所主张的事项为真的，是传闻。传闻不可采纳，除非联邦制定法、联邦证据规则或最高法院制定的其他规则另有规定。陈述不是用来证明其内容为真的，不是传闻。 / Hearsay is a statement that the declarant does not make while testifying at the current trial or hearing and that a party offers in evidence to prove the truth of the matter asserted in the statement. Hearsay is not admissible unless a federal statute, the Federal Rules of Evidence, or other rules prescribed by the Supreme Court provide otherwise. A statement offered for a purpose other than proving the truth of the matter it asserts is not hearsay.
+      规则：传闻是用来证明其内容属实的庭外陈述；除联邦制定法、联邦证据规则或最高法院制定的其他规则另有规定外，传闻不可采纳。庭外陈述用于其他证明目的的，不是传闻。 / Hearsay, an out-of-court statement offered to prove the truth of the matter it asserts, is not admissible unless a federal statute, the Federal Rules of Evidence, or other rules prescribed by the Supreme Court provide otherwise. A statement offered for any other purpose is not hearsay.
       [图 elements] 传闻的构成
     #### 排除传闻的理由
-      [图 columns] 当庭证言与庭外陈述
-    #### 两个基本问题
+      [图 timeline] 庭外陈述的四种风险
+    #### 陈述与证明目的
       [例] 有人喊“楼梯湿了”
-      [图 columns] “楼梯湿了”的两种证明目的
     #### 传闻与亲身知识
       [例] 听妻子说的红灯
     #### 异议与适用范围
+      [例] 第三人的三次承认
       [易错点] 与传闻的定义无关的理由：选择题中常见的错误选项，是用下面这些理由决定采纳或排除。
-      [易错点] 只看证据的形式，不看证明目的：“证人转述了别人的话，因此是传闻”和“文件不是证人说的话，因此不是传闻”都不成立。转述的话用来证明有人说过、听者已经知情时，不是传闻。证人没有转述任何人的话，只提交一份记录来证明记录的内容属实时，却是传闻。判断的对象始终是提出方的推理。
-      [加州] 加州的传闻定义：Cal. Evid. Code § 1200 的定义与联邦规则实质相同：传闻证据是证人在本次听审作证之外作出、用来证明所述事项为真的陈述，除法律另有规定外不可采纳。陈述的定义在 § 225，同样限于口头或书面的言词表达，以及行为人有意用来代替言词的非言语行为。另有两点。
+      [易错点] 只看证据的形式，不看证明目的：“证人转述了别人的话，因此是传闻”和“文件不是证人说的话，因此不是传闻”都不成立。转述的话用来证明有人说过、听者已经知情时，不是传闻。证人没有转述任何人的话，只提交一份记录来证明记录的内容属实时，却是传闻。
+      [加州] 加州的传闻定义：Cal. Evid. Code § 1200 的定义与联邦规则实质相同：传闻证据是证人在本次听审作证之外作出、用来证明所述事项为真的陈述，除法律另有规定外不可采纳。陈述的定义见 G.1(a)。另有两点。
   ### G.1(a) 传闻的定义 | Definition of Hearsay
-      规则：陈述是指一个人的口头主张、书面主张，或者他有意用来表达主张的非言语行为。陈述人是作出陈述的人。陈述不是陈述人在本次审判或听证作证时作出，并且被用来证明其所主张的事项为真的，构成传闻。 / "Statement" means a person's oral assertion, written assertion, or nonverbal conduct, if the person intended it as an assertion. "Declarant" means the person who made the statement. "Hearsay" means a statement that the declarant does not make while testifying at the current trial or hearing and that a party offers in evidence to prove the truth of the matter asserted in the statement.
+      规则：陈述是指一个人的口头主张、书面主张，或者他有意用来表达主张的非言语行为。陈述人是作出陈述的人。传闻是陈述人在本次审判或听证作证之外作出、并被用来证明其所主张事项为真的陈述。 / "Statement" means a person's oral assertion, written assertion, or nonverbal conduct, if the person intended it as an assertion. "Declarant" means the person who made the statement. "Hearsay" means a statement that the declarant does not make while testifying at the current trial or hearing and that a party offers in evidence to prove the truth of the matter asserted in the statement.
       [图 tree] 陈述的范围
-    #### 陈述人必须是人
-      [表] 机器生成的数据与人录入的记录（4 行：例子、有没有陈述人、是否受传闻规则限制、采纳的条件）
-      [例] 基站定位记录
-      [例] 收银员录入的销售账目
     #### 主张
+      [图 columns] 默示主张的两种处理
       [例] 打进来的下注电话
     #### 非言语行为
       [例] 指认嫌疑人
       [例] 船长携家人登船
+    #### 机器数据与动物的反应
+      [表] 机器生成的数据与人录入的记录（4 行：例子、有没有陈述人、是否受传闻规则限制、采纳的条件）
+      [例] 基站定位记录
+      [例] 收银员录入的销售账目
     #### 庭外作出
       [例] 复述自己对警察说过的话
     #### 用来证明所主张事项为真
       [例] 抢劫犯的红外套
-      [例] 提醒店员地上有水
-      [易错点] 证人出庭不改变陈述的性质：“陈述人现在就在法庭上，可以接受交叉询问，因此不是传闻”是错误选项。证人在庭上说“我当时告诉警察那辆车是红色的”，用来证明车是红色的，这句旧话照样是庭外陈述，照样是传闻。证人本人出庭只影响能否适用证人的先前陈述等规则，不改变传闻的定义。“证人转述的是自己的话，因此可采”同样是错的。
+      [例] 谈话之后逮捕被告
+      [例] 喊的是水，洒的是油
+      [易错点] 把出庭证人的庭外陈述当作非传闻：“陈述人现在就在法庭上，可以接受交叉询问，因此不是传闻”是错误选项。是否庭外，看陈述作出的场合，不看陈述人现在在哪里。证人在庭上说“我当时告诉警察那辆车是红色的”，这句话是他过去在庭外说的，仍是庭外陈述；用来证明车是红色的，就是传闻。证人本人出庭只影响能否适用证人的先前陈述等规则，不改变传闻的定义。
       [易错点] 把没有主张意图的行为当作传闻：选项说“行为人的举动暗示了他的看法，因此是传闻”时，先看行为人有没有表达的意图。撑伞、逃离火场、船长登船都不是陈述。反过来，点头、指认、在地图上画叉是陈述，但是陈述不等于是传闻，还要看它是不是在庭外作出、是不是用来证明所表达的内容属实。
-      [加州] 加州：陈述的定义与机器数据：Cal. Evid. Code § 225 把陈述定义为口头或书面的言词表达，以及行为人有意用来代替言词表达的非言语行为，与联邦规则一致；没有主张意图的行为在加州同样不是传闻。 / 机器生成的数据在加州也不是传闻。加州最高法院在 People v. Goldsmith 中认定，闯红灯自动拍照系统生成
+      [加州] 加州的陈述定义与机器数据：Cal. Evid. Code § 225 把陈述定义为口头或书面的言词表达，以及行为人有意用来代替言词表达的非言语行为，与联邦规则一致；没有主张意图的行为在加州同样不是传闻。 / 机器生成的数据在加州也不是传闻。加州最高法院在 People v. Goldsmith 中认定，闯红灯自动拍照系统生成
   ### G.1(b) 多重传闻 | Hearsay Within Hearsay
       规则：一份证据包含几层庭外陈述的，只有每一层陈述都符合传闻例外，它才不受传闻规则排除。 / Hearsay within hearsay is not excluded by the rule against hearsay if each part of the combined statements conforms with an exception to the rule.
     #### 逐层判断
@@ -1230,6 +1245,7 @@
       [图 relation] 地毯案中谁听到了什么
       [表] 同一句提醒与三种证人（3 行：室友本人、当时在场的承租人、事后听室友转述的承租人）
       [例] 丈夫转述邻居的威胁
+      [表] 丈夫转述邻居威胁的四种情形（4 行：晚饭时平静地转述下午的事、妻子当时在场，亲耳听到邻居的威胁、丈夫脸色苍白、浑身发抖地冲进家门，喊道“邻居刚才拿枪指着我，说要轰掉我的脑袋”、丈夫在街上遇到邻居的当时，或者事情刚过，就打电话向妻子描述经过）
     #### 各层陈述人的身份
       [例] 清洁工转述主管的话
       [例] 离职保安的证言笔录
@@ -1237,10 +1253,11 @@
     #### 对质条款与陈述人的弹劾
       [易错点] 只解决外层：“该报告属于公共记录，因此可以采纳”“病历是业务记录，因此全部可采”是多重传闻题目中最常见的错误选项。它们只说明记录本身可以进入法庭，没有检验记录里转述的路人、目击者或病人的话。正确的做法是把转述的每一句话单独拿出来找依据，找不到的删去。
       [易错点] 只解决内层：内层符合某项规则，不等于证言可采。房东收到提醒是非传闻用途，被告的威胁是对方当事人的陈述，主管的指示是雇员的陈述，但出庭的证人都不是亲耳听到这些话的人，外层的转述没有依据，内层就证明不了。两个选项分别以“对方当事人的陈述”和“说明被告的心理状态”为由主张可采时，先核对证人是不是亲耳听到了被告说话。
-      [易错点] 雇员的话不等于雇主的陈述：“说话的人是公司雇员，因此属于公司的陈述”只说对了一半。还要看两点。一是所说的事是否在这名雇员自己的职责范围之内：清洁工负责清扫，不负责人事。二是说话时雇佣关系是否仍然存续：题目交代某人“已不在该公司工作”（no longer working for）时，指向的就是这一条件。雇主没有参加雇员的刑事审
+      [易错点] 外层不成立就不再看内层：选择题常把“只有外层是传闻”“只有内层是传闻”“两层都是传闻”并列为选项。外层没有依据时，证言已经不可采，但内层是不是传闻仍要单独判断。清洁工转述主管的例子里，主管的话属于雇员的陈述，只有清洁工的转述是传闻，“两层都是传闻”是错误选项。
+      [易错点] 把雇员的话一律当作雇主的陈述：“说话的人是公司雇员，因此属于公司的陈述”只说对了一半。还要看两点。一是所说的事是否在这名雇员自己的职责范围之内：清洁工负责清扫，不负责人事。二是说话时雇佣关系是否仍然存续：题目交代某人“已不在该公司工作”（no longer working for）时，指向的就是这一条件。雇主没有参加雇员的刑事审
       [加州] 加州的多重传闻：Cal. Evid. Code § 1201 规定，多重传闻中的每一层陈述都符合传闻例外的，证据不因含有多层传闻而被排除，规则与 FRE 805 相同。各层的依据按加州法判断，结论可能与联邦规则不同。
   ### G.1(c) 非传闻用途 | Nonhearsay Uses of Statements
-      规则：庭外陈述不是用来证明其所主张的事项为真的，不是传闻。陈述的意义仅仅在于有人说过这句话时，不发生内容是否属实的问题，陈述不受传闻规则排除。证据只对这一用途可采的，法院经对方及时请求，必须限定其用途并指示陪审团。 / A statement is not hearsay if it is offered for a purpose other than to prove the truth of the matter asserted. If the significance of an offered statement lies solely in the fact that it was made, no issue is raised as to the truth of anything asserted, and the statement is not hearsay. On timely request, the court must restrict the evidence to its proper scope and instruct the jury accordingly.
+      规则：陈述的意义仅仅在于有人说过这句话时，不发生内容是否属实的问题，陈述不是传闻。证据只对这一用途可采的，法院经对方及时请求，必须限定其用途并指示陪审团。 / If the significance of an offered statement lies solely in the fact that it was made, no issue is raised as to the truth of anything asserted, and the statement is not hearsay. On timely request, the court must restrict the evidence to its proper scope and instruct the jury accordingly.
     #### 判断方法
       [图 flow] 判断陈述是否用于非传闻用途
       [表] 四种常见的非传闻用途（4 行：具有独立法律意义的言语行为、对听者的影响、仅用于弹劾的先前不一致陈述、心理状态的间接证据）
@@ -1260,6 +1277,7 @@
       [图 timeline] 投诉信的收到时间与用途
     #### 仅用于弹劾的先前不一致陈述
       [例] 当庭说绿灯，此前说红灯
+      [例] 没有出庭的路人事后改口
     #### 心理状态的间接证据
       [例] 自称拿破仑的立遗嘱人
       [图 columns] 间接显示与直接说出心理状态
@@ -1277,7 +1295,7 @@
 
 ===== G-2.md =====
 ## G.2 不属于传闻的陈述 | Statements Excluded from Hearsay
-      规则：有两类庭外陈述即使用来证明其内容为真，依规则也不是传闻。一类是证人的先前陈述：陈述人在本次庭审中作证并就该陈述接受交叉询问，陈述是不一致陈述、符合条件的一致陈述或者辨认的陈述。另一类是对方当事人的陈述：陈述由对方提出、用来对该当事人不利，并且是他本人所作、为他所采纳、经他授权，或者出自他的代理人、雇员或共谋者。 / Under Rule 801(d), two kinds of out-of-court statements are not hearsay even when offered for their truth: (1) certain prior statements of a declarant who testifies and is subject to cross-examination about the statement; and (2) a statement offered against an opposing party that the party made, adopted, or authorized, or that was made by the party's agent or employee within the scope of that relationship or by the party's coconspirator during and in furtherance of the conspiracy.
+      规则：有两类庭外陈述即使用来证明其内容为真，依规则也不是传闻。一类是证人的先前陈述：陈述人在本次庭审中作证并就该陈述接受交叉询问，陈述是不一致陈述、符合条件的一致陈述或者辨认的陈述。另一类是对方当事人的陈述：陈述由对方提出、用来对该当事人不利，并且是他本人所作、为他所采纳、由他授权的人所作，或者由他的代理人或雇员在关系存续期间就该关系范围内的事项所作，或者由他的共谋者在共谋期间为推进共谋所作。 / Under Rule 801(d), two kinds of out-of-court statements are not hearsay even when offered for their truth: (1) certain prior statements of a declarant who testifies and is subject to cross-examination about the statement; and (2) a statement offered against an opposing party that the party made, adopted, or authorized, or that was made by the party's agent or employee on a matter within the scope of that relationship and while it existed, or by the party's coconspirator during and in furtherance of the conspiracy.
       [图 tree] 不属于传闻的陈述的分类
     #### 排除的理由
     #### 与非传闻用途、传闻例外的区别
@@ -1285,9 +1303,9 @@
       [例] 修车工的提醒与车主的回答
     #### 陈述人是否出庭
       [图 columns] 各类规则对陈述人出庭的要求
+      [例] 证人席上的陈述人
       [表] 以陈述人不能出庭为条件的例外（5 行：不能出庭的情形FRE 804(a)，见 G.3(g)、先前证言FRE 804(b)(1)，见 G.3(k)、临终陈述FRE 804(b)(2)，见 G.3(f)、违背利益的陈述FRE 804(b)(3)，见 G.3(h)、因不法行为而失权F）
       [表] 不问陈述人能否出庭的例外（11 行：即时感觉印象FRE 803(1)，见 G.3(a)、激动陈述FRE 803(2)，见 G.3(b)、当时的心理、情绪或身体状况FRE 803(3)，见 G.3(e)、为医疗诊断或治疗所作的陈述FRE 803(4)，见 G.3(d)、业务记录）
-      [例] 证人席上的陈述人
       [易错点] “不是传闻”与“是传闻但适用例外”：选择题的选项常把这两种表述并列。按联邦规则，对方当事人的陈述、证人的先前陈述和共谋者的陈述应当选“不是传闻”；激动陈述、业务记录、违背利益的陈述应当选“是传闻，但适用例外”。两者的结果都是陈述可以用来证明内容为真，题目考查的是定性。选项说“可采，因为当事人的自认是传闻例外”的，在联邦规则下理由不准确
       [易错点] 陈述人在庭作证时援引 `FRE 804`：陈述人正在法庭上正常作证，提出方却援引先前证言、临终陈述或违背利益的陈述，这类选项可以排除，因为 FRE 804 的例外一律以陈述人不能出庭为条件。此时应当检验的是证人的先前陈述和 FRE 803 的例外；陈述人是对方当事人的，检验 FRE 801(d)(2)。反过来，“陈述人已经去世”也不是采纳传
       [加州] 加州把这些陈述列为传闻例外：Cal. Evid. Code § 1200 定义传闻并规定传闻原则上不可采，没有“不属于传闻的陈述”这一类别。联邦规则排除在传闻之外的陈述，在加州都是传闻，依专门的例外采纳： / 两套规则的结果通常相同，陈述都可以用来证明内容为真，差别在表述。加州的论述题写“这是传闻，但属于当事人自认的例外”，联
@@ -1308,9 +1326,9 @@
       [例] 下班后对邻居说的话
       [例] 被解雇后对记者说的话
       [例] 周末开私家车的事故
-      [例] 公司禁止谈论事故
       [例] 出庭改口的司机
       [表] 医院里的道歉可以依据的规则（4 行：雇员的陈述FRE 801(d)(2)(D)、先前不一致陈述FRE 801(d)(1)(A)、违背利益的陈述FRE 804(b)(3)、当时的心理状态FRE 803(3)）
+      [例] 公司禁止谈论事故
     #### 前提事实的认定
       [图 columns] 两类前提事实由谁认定
       [例] 自称区域经理的人
@@ -1348,13 +1366,6 @@
       [表] 先前不一致陈述的三种用途（3 行：弹劾、依本条作为实体证据、依其他规则作为实体证据）
       [表] 对方当事人的陈述与证人的先前不一致陈述（6 行：规则、陈述人、陈述人是否须出庭并接受交叉询问、是否须与当庭证言不一致、提出外部证据前是否须给解释或否认的机会、2026 年 12 月 1 日以前未经宣誓的陈述）
       [例] 被告的两种说法
-    #### 辨认的陈述
-      [图 flow] 先前辨认能否作为实体证据
-      [例] 当庭认不出被告
-      [例] 拒绝回答的证人
-      [例] 昏迷前的指认
-      [例] 警官转述照片辨认
-      [例] 供出上线后拒绝作证
     #### 先前一致陈述
       [例] 闹翻之后说的话
       [例] 教授与系主任
@@ -1363,6 +1374,13 @@
       [例] 被捕半年后的说法
       [图 timeline] 被捕之后才说的话
       [例] 记忆受到质疑之后
+    #### 辨认的陈述
+      [例] 当庭认不出被告
+      [例] 拒绝回答的证人
+      [图 flow] 先前辨认能否作为实体证据
+      [例] 昏迷前的指认
+      [例] 警官转述照片辨认
+      [例] 供出上线后拒绝作证
       [易错点] 坐上证人席不等于接受交叉询问：证人出庭但拒绝回答任何问题，或者主张特权的，先前陈述不能依 FRE 801(d)(1) 采纳。反过来，证人愿意回答而只是记不起来的，仍然算接受了交叉询问。判断的标准是证人是否愿意回答提问，不是他的回答对询问方有没有用。
       [易错点] 以有说谎动机为由排除：“陈述是自利的”“陈述人有说谎的动机”都不是联邦证据规则上的排除理由。当事人提出自己说过的话被排除，是因为它是传闻，又没有可以适用的例外。同一句话由对方提出时，是对方当事人的陈述，可以采纳。
       [易错点] 按旧条文设计的练习题：2026 年 12 月以前编写的题目常以“陈述未经宣誓，只能用于弹劾，不能作为实体证据”为正确选项，或者据此区分普通证人和当事人：普通证人未经宣誓的不一致陈述只能弹劾，当事人的则兼有两种效力。按现行规则，证人出庭并接受交叉询问的，未经宣誓的不一致陈述同样是实体证据。两者余下的差别是：当事人的陈述不要
@@ -1371,16 +1389,15 @@
       规则：当事人的共谋者在共谋存续期间、为推进共谋所作的陈述，由对方提出、用来对该当事人不利的，不是传闻。共谋是否存在、陈述人和该当事人是否都参与其中，由法官按优势证据认定；法官必须考虑陈述本身，但仅凭陈述本身不足以认定。 / A statement is not hearsay if it is offered against an opposing party and was made by the party's coconspirator during and in furtherance of the conspiracy. The court decides the preliminary facts by a preponderance of the evidence under Rule 104(a); the statement must be considered but does not by itself establish the existence of the conspiracy or participation in it.
       [图 elements] 共谋者的陈述的四项条件
     #### 适用范围
+      [例] 加入之前的电话
     #### 共谋存续期间
       [图 timeline] 陈述的时间与共谋的存续
+      [例] 审讯室里的供述
+      [例] 保险金到手之前
     #### 为推进共谋
       [图 columns] 陈述是否为推进共谋而作
       [例] 安排交货的电话
-      [例] 审讯室里的供述
-      [图 columns] 甲被捕后的供述对谁可采
       [例] 酒吧里的夸口
-      [例] 加入之前的电话
-      [例] 保险金到手之前
     #### 前提事实的认定
       [例] 只有一句话的共谋
       [图 columns] 共谋的前提事实：联邦规则与加州
@@ -1614,18 +1631,19 @@
     #### 适用条件 | Foundation Requirements
       [图 elements] 宣读记录之前须证明的事项 Foundation
       [例] 一年前的盘点清单
-    #### 他人制作、证人认可的记录 | Records Made by Another and Adopted by the Witness
       [例] 目击者的报警电话
-      [图 relation] 报警录音的形成与认可 Adoption
+    #### 他人制作、证人认可的记录 | Records Made by Another and Adopted by the Witness
       [例] 望远镜里的车牌号
-      [图 columns] 一人观察、另一人记录时谁须出庭
+      [图 relation] 报警录音的形成与认可 Adoption
+      [图 flow] 一人观察、另一人记录时谁须出庭
     #### 宣读与证物 | Read into Evidence, Not Received as an Exhibit
       [例] 带进评议室的清单
     #### 警察的报告 | Police Reports in Criminal Cases
       [例] 现场勘查报告
       [易错点] 把没有记忆当作排除的理由：错误选项常说，记录不可采，因为证人对有关事项已经没有独立的记忆（no independent recollection），或者因为唤起记忆的尝试失败了（the attempt to refresh failed）。证人记不清正是本例外的适用条件。反过来，证人看过材料后恢复了记忆的，应当凭记忆作证，记
-      [易错点] 把记录作为证物提出：提出记录的一方请求把它作为证物采纳（admissible as an exhibit），或者交给陪审团查看，认可这一请求的选项是错的。正确的说法是记录可以宣读（may be read into evidence）。另一种错误是以“记录者没有亲身知识”为由排除他人制作的记录：证人在记忆清晰时核对并认可
-      [加州] 加州的记录的过去回忆：Cal. Evid. Code § 1237 与联邦规则基本一致，条件写得更细：陈述须记载在一份文书（writing）中；文书是在事实发生时或者证人记忆清晰时制作的；制作人是证人本人、受证人指示的人，或者为了记下证人当时的陈述而记录的其他人；证人作证说他当时的陈述属实；文书经鉴真是该陈述的准确记录。
+      [易错点] 把记录作为证物提出：提出记录的一方请求把它作为证物采纳（admissible as an exhibit），或者交给陪审团查看，认可这一请求的选项是错的。正确的说法是记录可以宣读（may be read into evidence）。只有记录另外符合业务记录等其他例外时，提出方才可以依那一例外把它作为证物提出。 / A
+      [易错点] 以记录者没有亲身知识为由排除：错误选项说他人制作的记录不可采，因为动手记录的人没有亲眼看到所记的事项（the person who made the record lacked personal knowledge）。本例外要求的是证人有亲身知识：记录是证人在记忆清晰时核对并认可的，记录者有没有亲身知识、是否出庭，都不影响。只有
+      [加州] 加州的记录的过去回忆：Cal. Evid. Code § 1237 与联邦规则基本一致，条件写得更细。证人现在记不清、无法完整准确地作证的，他先前的陈述符合下列条件即不受传闻规则排除： / 文书同样只能宣读，只有对方当事人可以把它作为证物提出。 / 用来唤起记忆的文书适用 Cal. Evid. Code § 771，与联
   ### G.3(k) 先前证言 | Former Testimony
       规则：陈述人不能出庭时，他在审判、听证或合法的证言录取中作为证人所作的证言不受传闻规则排除，条件是：该证言现在针对的一方当事人，当时有机会并且有相似的动机，通过直接询问、交叉询问或再直接询问来展开这一证言。民事案件中，由该当事人的权利前手具备这一机会和动机也可以。 / Testimony given as a witness at a trial, hearing, or lawful deposition, whether in the current proceeding or a different one, is not excluded by the rule against hearsay if the declarant is unavailable and the testimony is now offered against a party who had, or, in a civil case, whose predecessor in interest had, an opportunity and similar motive to develop it by direct, cross-, or redirect examination.
       [图 elements] 先前证言的条件 Former Testimony
@@ -1636,20 +1654,21 @@
       [表] 各种程序中的陈述能否作为先前证言（6 行：审判trial、证言录取deposition、预审preliminary hearing、其他听证hearing、大陪审团grand jury、宣誓书、警察询问affidavit, police interview）
     #### 询问的机会 | Opportunity to Examine
       [例] 证言录取中只问了两句
+      [例] 没有用上的弹劾材料
     #### 相似的动机 | Similar Motive
       [例] 审判无效后的重审
       [图 timeline] 审判无效之后使用先前证言
-      [例] 没有用上的弹劾材料
-      [例] 妻子在事故现场说的话
     #### 证言针对的当事人 | The Party Against Whom the Testimony Is Offered
       [图 columns] 先前证言可以针对谁提出
       [例] 另一起抢劫案中的证言
       [例] 另一名乘客提起的诉讼
     #### 预审与大陪审团 | Preliminary Hearings and Grand Jury Testimony
       [例] 对被告有利的大陪审团证言
-      [表] 大陪审团证言进入证据的途径（5 行：先前证言former testimony、先前证言、证人的先前不一致陈述prior inconsistent statement、因不法行为而失权forfeiture by wrongdoing、剩余例外residual exception）
+      [表] 大陪审团证言进入证据的途径（6 行：先前证言former testimony、先前证言、对方当事人的陈述opposing party's statement、证人的先前不一致陈述prior inconsistent statement、因不法行为而失权forfeiture b）
     #### 对质条款 | The Confrontation Clause
     #### 民事诉讼规则中的证言录取 | Depositions Under the Civil Rules
+      [表] 证言录取在庭审中使用的两条途径（5 行：适用的证言录取、证人方面的条件、针对谁使用、相似的动机similar motive、加州的对应规定）
+    #### 刑事案件中的证言录取 | Depositions in Criminal Cases
       [易错点] 以当年问得不充分为由排除：错误选项说证言不可采，因为对方的律师当时没有实际交叉询问（did not actually cross-examine），或者交叉询问不充分、没有用上弹劾材料。先前证言和对质条款看的都是有没有询问的机会，不看机会用得好不好。 / Former testimony requires an opport
       [易错点] 以证人已经搬走为由认定不能出庭：证人已经迁居外州或身在国外（has moved out of state），只是事实，不是结论。提出方没有证明用传唤令或其他合理手段都无法使证人到庭的，证人不算不能出庭，先前证言不可采。只说自己不愿意作证的证人，在法官命令他作证而他仍然拒绝之前，也不算不能出庭。 / Absence alone do
       [易错点] 以经过宣誓为由采纳大陪审团证言：大陪审团证言是宣誓证言，但宣誓不是先前证言的全部条件。“可采，因为证言是宣誓后作出的”（because it was given under oath）是错误选项：针对被告提出时，被告没有询问的机会；针对检方提出时，还要证明检方当时有相似的动机。另一种错误是以提出证言的一方不是前案当事人为由排除；规

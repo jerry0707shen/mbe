@@ -1,0 +1,732 @@
+{
+ "Q-1": [
+  {
+   "file": "Q-1",
+   "code": "Q.3",
+   "topic": "请愿自由（官方提纲 VI.A.5 Freedom to petition）整项缺失",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "全科没有一处给出请愿条款的规则，章节总表也没有这一节。需要在 Q 章章末新增一节「Q.3 请愿自由 | Freedom to Petition」（写在 Q-1 末尾，章首导语和 outline 总表同步加一行）。应写入：\n（1）规则框。第一修正案禁止剥夺人民和平集会和「向政府请愿申冤」的权利；经第十四修正案正当程序条款适用于州和地方政府（De Jonge v. Oregon, 1937；Edwards v. South Carolina, 1963）。请愿的对象是政府的一切部门：向议会游说、向行政机关申诉举报、向法院起诉，都是请愿（California Motor Transport Co. v. Trucking Unlimited, 1972；Bill Johnson's Restaurants v. NLRB, 1983；BE&K Construction Co. v. NLRB, 2002）。\n（2）审查标准。请愿权与言论自由同源，没有高于言论的特殊地位（McDonald v. Smith：两者 cut from the same cloth）；通常按言论自由的同一套规则分析，集会、游行式的请愿受内容中立的时间、地点、方式规制（见 O.2、O.4）。Guarnieri 提醒两个条款并非在一切情形下完全等同，但至今没有哪一类案件给请愿更强的保护。\n（3）四条具体规则。\na. 请愿中的诽谤没有绝对豁免：写信给总统反对某人出任联邦检察官，信中有诽谤性虚假陈述的，适用与其他言论相同的诽谤规则，公职人员和公众人物仍须证明实际恶意（McDonald v. Smith, 1985；见 P.1）。\nb. 政府没有听取或答复的义务：条款保障的是提出请求而不因此受罚，不要求政府倾听、答复、谈判或采纳（Smith v. Arkansas State Highway Employees, 1979；Minnesota State Board for Community Colleges v. Knight, 1984）。\nc. 政府雇员：雇员以内部申诉或诉讼的方式请愿，只有内容涉及公共关切事项时才受保护，然后作 Pickering 权衡；纯属个人雇佣待遇的申诉，雇主因此给予不利处分不违反请愿条款（Borough of Duryea v. Guarnieri, 2011；与 O.12 一致）。\nd. 不得因请愿而报复：政府不得因某人起诉政府、举报或游说而逮捕、处罚或拒发利益。因果关系适用 Mt. Healthy 规则；主张报复性逮捕的，原则上还须证明逮捕没有相当理由（Nieves v. Bartlett, 2019），例外是有客观证据表明没有从事该言论的同类人不会被逮捕，或者报复出自市政府的正式政策（Lozman v. City of Riviera Beach, 2018，原告因起诉市政府并在市议会发言被捕）。\n（4）Noerr-Pennington 原则。为影响立法、行政或司法决定而进行的游说、宣传和诉讼，即使动机是打击竞争对手，也不因此承担反垄断责任（Eastern Railroad Presidents Conference v. Noerr Motor Freight, 1961；United Mine Workers v. Pennington, 1965；California Motor Transport 把它扩展到行政和司法程序）。例外是虚假请愿（sham），两步判断：诉讼在客观上毫无根据，任何理性的当事人都不可能期待胜诉；满足这一条之后再看主观目的，即是否想借程序本身而不是程序的结果直接妨害对手（Professional Real Estate Investors v. Columbia Pictures, 1993）。有合理依据的诉讼即使败诉、即使出于报复动机，也不能仅因此被认定违法（BE&K）。\n（5）游说的规制。要求受雇游说者登记并披露委托人和收支的法律合宪（United States v. Harriss, 1954）；政府不必以免税等方式补贴游说（Regan v. Taxation With Representation，M.6 如已讲则指引）。\n（6）指引。团体为诉讼而联合见 Q.1（NAACP v. Button）；诉讼费用与诉诸法院的权利见 J、K。\n（7）加州框。Cal. Const. art. I, § 3 保障请愿和集会；反SLAPP动议（CCP § 425.16）保护为行使请愿权或言论自由而实施的行为，见 civpro:L.2。\n（8）例题和易错点各一。例题可用：居民在市议会听证会上指控开发商违规，被诉诽谤——发言是请愿，但没有宪法上的绝对豁免，结果取决于诽谤规则（加州另有反SLAPP动议）。易错点：「请愿条款要求政府举行听证或作出答复」「请愿比言论受更强的保护」都是错误选项。",
+   "evidence": "在 content/ 全部科目检索「请愿|Petition Clause|Noerr|Guarnieri|BE&K|California Motor|De Jonge|McDonald v. Smith|Knight|Harriss|Lozman|Nieves」。宪法一科只有零星提及：P-1 第 197 行一句（McDonald v. Smith，没有绝对豁免）；M-1 第 277、298 行把「向联邦政府请愿」列为美国公民身份的权利；B-1 第 756 行、M-1 第 1198 行例题里各一句；H-1 第 183 行纳入表；Q-1 第 10、72、108 行把请愿列为结社自由的来源，第 291 行 De Jonge（因结社归罪），第 410 行 Smith v. Arkansas（工会）；A-1 第 949 行、I-1 第 377 行、O-1 第 1266 行提到加州宪法第 1 条第 3 款。outline/conlaw.txt 没有请愿一节。Noerr、Guarnieri、Harriss、Knight、Lozman、Nieves 全书没有。反SLAPP 在 civpro/L-1.md 第 934–990 行（civpro:L.2）讲得完整，可以指引。",
+   "lens": "scope"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.3",
+   "topic": "请愿权（Petition Clause）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "加州官方范围把 Freedom to petition 列为第一修正案之下与新闻自由、结社自由并列的一项，教材没有任何一节讲请愿权：只有 P.1 一句（*McDonald v. Smith*）、Q.1 一句（*Smith v. Arkansas State Highway Employees*）和 H.1 纳入表里的一个词。现有各节都放不进去，需要在 Q 章末新增一节 Q.3「请愿权 | Right to Petition」（篇幅可以很短）。内容：（1）条文与对象：第一修正案保障人民向政府请愿申冤（to petition the Government for a redress of grievances）的权利，经第十四修正案适用于各州（见 H.1）。请愿的对象包括立法、行政、司法三个部门：向议员游说、向行政机关投诉或申请、向法院起诉都是请愿；诉诸法院的权利是请愿权的一个方面（*California Motor Transport Co. v. Trucking Unlimited*, 1972）。（2）保护程度与言论自由相同，不更高：请愿中的诽谤性陈述没有绝对豁免，写给总统的信中诽谤他人的，照样适用实际恶意标准（*McDonald v. Smith*, 1985，P.1 已有）。以游行、集会的方式请愿的，时间、地点、方式限制按公共论坛规则审查（见 O.4）。（3）政府没有回应的义务：请愿权是提出请求而不受处罚的权利，不包括要求政府听取、答复或与之谈判的权利（*Minnesota State Board for Community Colleges v. Knight*, 1984；*Smith v. Arkansas State Highway Employees*, 1979）。（4）公职人员的请愿：政府雇员以内部申诉、诉讼的形式向雇主主张权利，称因此遭到报复的，适用与言论相同的检验——请愿须涉及公共关切事项，再作 *Pickering* 权衡；只关乎本人雇佣条件的申诉或诉讼属于私人事务，不受保护（*Borough of Duryea v. Guarnieri*, 2011；与 O.12 衔接）。（5）游说的规制：要求受雇游说者登记并披露资金来源合宪（*United States v. Harriss*, 1954）；政府可以不用税收优惠补贴游说（*Regan v. Taxation With Representation*，M.6 已有），但不能以补助为条件要求受助人放弃用自有资金游说。（6）对竞争者的责任豁免：真实地请求政府采取行动，即使出于排挤竞争对手的动机，也不因此承担反垄断责任；“虚假请愿”（sham）除外，例如客观上毫无根据、只为借程序本身拖累对手的诉讼（*Eastern Railroad Presidents Conference v. Noerr Motor Freight*, 1961；*Professional Real Estate Investors v. Columbia Pictures*, 1993）。（7）加州：`Cal. Const. art. I, § 3` 另行保障请愿权（I.1、O.4(b) 的购物中心规则已提到），在此交叉引用即可。",
+   "evidence": "content/scope/conlaw.txt 第 82 行列有 Freedom to petition。检索 请愿/petition 在 content/conlaw/*.md 只有顺带提及：P-1.md 第 197 行、Q-1.md 第 10、72、108、410 行、H-1.md 第 183 行、M-1.md 第 277、298、1198 行、B-1.md 第 756 行，以及 I-1.md、O-1.md 关于加州宪法第 1 条第 3 款的几处；Guarnieri、Knight、Noerr、Harriss、California Motor Transport、Professional Real Estate 均无命中。Guarnieri 的判决要旨核对自 Cornell LII /supremecourt/text/09-1476。",
+   "lens": "mbe"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.3",
+   "topic": "请愿权（Petition Clause）：Content Map 单列，全科没有规则表述",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：Freedom to petition 是 Content Map VI.A.5 单列的一项。全科只有 P-1.md:197 一句（请愿信中的诽谤没有绝对豁免，*McDonald v. Smith*），另在 H-1.md:183 的纳入表、Q-1.md:10 和 72、几个加州框里顺带出现“请愿”二字，没有一条能写进答卷的规则。这是一个完整的主题，现有各节放不进去，需要在 Q 章末新增一节 Q.3“请愿权 | Right to Petition”，P-1.md:197 指向新节。应写入：\n（1）条文与适用：第一修正案保障 the right of the people to petition the Government for a redress of grievances，经第十四修正案适用于各州。\n（2）范围：向政府三个分支提出诉求都是请愿，包括向议会游说、递交联署书，向行政机关投诉或申请，向法院起诉（*California Motor Transport Co. v. Trucking Unlimited*，1972）。\n（3）标准：请愿权与言论自由同源，一般按同一套规则分析，不享有更高的保护。请愿信里的诽谤适用实际恶意规则，没有绝对豁免（*McDonald v. Smith*）。政府雇员以申诉或诉讼的方式请愿而受报复的，与言论一样处理：须涉及公共关切事项，再作 Pickering 平衡；只关乎个人雇佣待遇的申诉不受保护（*Borough of Duryea v. Guarnieri*，2011；见 [[O.12]]）。内容中立的时间、地点、方式限制同样适用。\n（4）政府没有回应的义务：请愿权不包括要求政府听取、答复或采纳的权利（*Smith v. Arkansas State Highway Employees*，Q-1.md:410 已引；*Minnesota State Board for Community Colleges v. Knight*，1984）。\n（5）Noerr-Pennington 原则：真诚地试图影响政府决定的行为（游说、起诉、向行政机关申请），即使出于排挤竞争者的动机，也不因此承担反垄断法等制定法上的责任（*Eastern Railroad Presidents Conference v. Noerr Motor Freight*，1961；*United Mine Workers v. Pennington*，1965）。例外是虚假请愿（sham），须同时具备两点：诉讼客观上毫无根据，任何理性的当事人都不可能合理期待胜诉；主观上意在借程序本身、而不是借程序的结果直接干扰竞争者（*Professional Real Estate Investors v. Columbia Pictures Industries*，1993）。\n（6）报复：政府不得因公民起诉政府或在议会公开批评而报复。市议会依其正式政策下令逮捕在公众发言环节发言的批评者，即使逮捕有合理根据，也不当然阻却报复性逮捕的请求（*Lozman v. City of Riviera Beach*，2018）。\n（7）加州：州宪法另行保障请愿权（`Cal. Const. art. I, § 3`，I.1 和 O.4(b) 的加州框已有）；针对请愿或言论行为提起的诉讼可用反 SLAPP 动议对抗，交叉引用 [[civpro:L.2]] 即可。\n英文规则：The Petition Clause protects the right to seek redress from any branch of government, including by lobbying, filing complaints, and bringing lawsuits. Petitioning is generally governed by the same standards as speech: it enjoys no absolute immunity from defamation liability, a public employee's petition is protected against retaliation only if it addresses a matter of public concern and survives Pickering balancing, and the government has no duty to listen or respond. Genuine efforts to influence government action are immune from statutory liability under Noerr-Pennington unless the petitioning is a sham.",
+   "evidence": "grep “请愿” 全科 12 处，逐条看过：只有 P-1.md:197 是规则，其余是纳入表（H-1.md:183）、结社自由的来源（Q-1.md:10、72）、加州框（A-1.md:949、I-1.md:377、O-1.md:1266）和例题中的顺带提及。grep “Guarnieri|Noerr|Lozman|California Motor Transport|Knight|Professional Real Estate” 均 0 次。scope/conlaw.txt 第 82 行列有 Freedom to petition。Guarnieri、Lozman 的判决要旨在 LII（/supremecourt/text/09-1476、/17-21）核对过。",
+   "lens": "essay"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.1",
+   "topic": "强制言论的交叉引用指向 [[O.1]]，而 O.1 并不讲强制言论",
+   "kind": "wrong",
+   "severity": "medium",
+   "detail": "Q-1 有三处把“强制言论”引到 [[O.1]]：（1）章首导语“强制言论与强制资助见 [[O.1]]”；（2）Q.1 判例对照表 *Hurley* 一行“游行是主办方的表达，由主办方决定表达什么（见 [[O.1]]）”；（3）Q.1“政府强迫的是创作或发表某种表达……这属于强制言论（*303 Creative LLC v. Elenis*，见 [[O.1]]）”。O.1“政府言论与强制资助”只讲政府言论、强制资助、学生活动费和律师协会会费，全节没有 *Hurley*、*303 Creative*、*Barnette*、*Tornillo*。强制言论的规则、图“强制容纳他人言论的判断”、表“强制言论的主要判例”以及这两个判例，都在 O 章章首的“不说话的自由与强制言论”小节（位于 O.1 之前）。应改为：导语写“强制言论见 [[O]]（章首“不说话的自由与强制言论”），强制资助见 [[O.1]]”；*Hurley* 一行和 *303 Creative* 一句的“见 [[O.1]]”改为“见 [[O]]”。Q.1 另外两处就强制资助引用 [[O.1]]（“也不被强迫出资支持团体的表达（见……[[O.1]]）”“前一方面的规则在 [[O.1]] 展开”）是对的，不要改。依据：AUTHORING.md 规定引用整章写 [[O]] 这种形式。",
+   "evidence": "Q-1.md 第10、243、250行（第79、541行正确）；O-1.md 第146–222行是“不说话的自由与强制言论”（*303 Creative* 在第179–208行，*Hurley* 在第204行），第223–376行是 O.1，逐一列出 O.1 内的全部判例名，没有上述判例；其余各章对 [[O.1]] 的 8 处引用（I-1:765、M-1:1177、N-1:380、O-1:74/100/101/187/927）都指政府言论或强制资助，无误；O-2 第883行引同一内容时写的是“强制言论的一般规则见本章开头”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.2",
+   "topic": "匿名言论的交叉引用指向 [[O.1]]",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "Q.2 写“要求传单载明作者或出资人姓名的法律，涉及的是匿名发表的自由，规则见 [[O.1]]（*Talley v. California*；*McIntyre v. Ohio Elections Commission*）”。O.1 没有匿名言论的内容，也没有这两个判例。匿名言论的规则和例题“匿名传单”在 O 章章首的“匿名言论”小节。应改为“规则见 [[O]]（章首“匿名言论”）”。",
+   "evidence": "Q-1.md 第836行；O-1.md 第134–145行“匿名言论”；在 O.1（第223–376行）内检索“匿名”、Talley、McIntyre 均无结果。",
+   "lens": "consistency"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.1",
+   "topic": "加州框里 Unruh Civil Rights Act 的名称、例题里的“举证责任”与他章不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "（1）Q.1 的加州框标题是“加州的Unruh民权法与会员制组织”，正文写“加州Unruh民权法（`Cal. Civ. Code § 51`）”“Unruh法根本不适用”；I.1 的加州框对同一部法律写“《安鲁民权法》（Unruh Civil Rights Act，`Cal. Civ. Code § 51`）”，标题“安鲁民权法”。同一部法律在本科两章名称不同，Q.1 既没有译名也没有书名号。应照 I.1 改为：标题“《安鲁民权法》与会员制组织”，首次出现写“加州《安鲁民权法》（Unruh Civil Rights Act，`Cal. Civ. Code § 51`）”，其后写“《安鲁民权法》”。术语表没有这一条；不动产 M-1 写的是《昂鲁民权法》，统稿时全书还要定一个译名，若取“昂鲁”，I.1 和这里一并改。（2）Q.1 例题“学生社团与全国性组织”的分析写“举证责任在学校”。本科术语表只有“Burden of Persuasion 说服责任”，K 章、J.1(a)、L.1(b) 讲同类问题都用“说服责任”，应改为“说服责任在学校”。",
+   "evidence": "Q-1.md 第283、284、286行和第372行；I-1.md 第824–825行；property/M-1.md 第660行；glossary/conlaw.tsv 第25行；各科术语表均无 Unruh 条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "Q-1",
+   "code": "Q.2",
+   "topic": "subpoena 写作“传票”，与 P.2 的“传唤令”及民诉、证据术语表不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "Q-1 把 subpoena 一律写作“传票”，共 18 处：章首分析步骤“政府发出的传票才是州行为”；Q.2“强制披露”（“个案中用传票同样可以取得信息”“向个别组织发传票或审计函”）；“披露要求与起诉资格”全段、图“捐助人信息传票：损害何时发生”、例题“收到传票后立即起诉”。同一概念在本科 P.2 写作“传唤令”（“要求改用传唤令”）；民诉和证据两科的术语表都是“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons（随起诉状送达被告的文书）。AUTHORING.md 要求同一概念全书只用一个译名。应把这 18 处“传票”改为“传唤令”（图题改为“捐助人信息传唤令：损害何时发生”，例题标题改为“收到传唤令后立即起诉”）。本科 C.5、D.4、E-1、O.12 有同样的问题（另条），须一并改，避免本科内部一半改一半不改；如果统稿时决定本科保留“传票”，则反过来只改 P.2 那一处。",
+   "evidence": "Q-1.md 第54、764、849、856、861、863、872、873、874、877、879、880、882、886行；P-1.md 第795行；glossary/civpro.tsv 第551、552、560行，glossary/evidence.tsv 第197行；conlaw.tsv 无 Subpoena 条目；全科“传票”58 处（D-1 30、Q-1 18、E-1 5、O-2 3、C-1 1、M-1 1，其中 M-1 第527行指民事诉讼中送达被告的传票，用法正确），“传唤令”只有 P-1 一处。刑法科也用“传票”（23 处），不在本科范围内。",
+   "lens": "consistency"
+  }
+ ],
+ "M-1": [
+  {
+   "file": "M-1",
+   "code": "M.2",
+   "topic": "第十四修正案公民身份条款（官方提纲 VII.D.1）只有一句，且缺 2026 年 6 月 30 日的 Trump v. Barbara",
+   "kind": "thin",
+   "severity": "high",
+   "detail": "教材只在 C.5 讲归化权时有一句（C-1 第 968 行：在美国出生或归化并受其管辖的人是公民，非自愿不得取消国籍，Afroyim）。讲第十四修正案的 J、K、M 各章都没有这一条款，M.2 列举「美国公民身份的权利」之前也没有说明谁是公民。建议在 M.2 正文「美国公民身份的权利」之前加一小节「公民身份条款」，C.5 那一句改为指向这里。应写入：\n（1）条文与目的。第十四修正案第 1 款第一句：凡在合众国出生或归化、并受其管辖的人，都是合众国公民和其居住州的公民。它推翻了 Dred Scott v. Sandford（非洲人后裔不能成为公民），把公民身份的取得写进宪法，国会立法、总统命令和州法都不能改变。\n（2）出生取得的两个要件：在美国境内出生；出生时受美国管辖。United States v. Wong Kim Ark (1898)：父母是中国臣民、在美国有住所且不是外交人员的，其在旧金山出生的子女是美国公民。「受其管辖」排除的只有：外国外交官的子女、外国公船上出生的人、敌国占领军在占领区内所生的子女，以及历史上效忠部落的印第安人（Elk v. Wilkins, 1884；1924 年以后印第安人一律依法律取得公民身份，8 U.S.C. § 1401(b)）。\n（3）新判例（教材未收）。Trump v. Barbara（2026 年 6 月 30 日）认定第 14160 号行政命令无效。该命令试图否认两类在美出生子女的公民身份：母亲非法居留，或者母亲合法但临时居留，而父亲又不是公民或永久居民。法院沿用 Wong Kim Ark，认定公民身份条款及于父母临时居留或非法居留者在美国出生的子女。据检索到的报道，首席大法官 Roberts 执笔，Thomas、Alito、Gorsuch 反对，Kavanaugh 另以联邦法律（8 U.S.C. § 1401）为依据发表意见；各家对票数的说法不一（6:3 或 5:1:3）。我没能打开判决原文，落笔前请按判决书核对票数、各意见的依据和对「受其管辖」的表述。\n（4）州公民身份。美国公民在哪个州居住就是哪个州的公民，州不能拒绝承认，也不能按居住时间长短把公民分等（与本节 Saenz v. Roe 衔接）。\n（5）公民身份的丧失。国会不能违背本人意愿剥夺依本条款取得的公民身份（Afroyim v. Rusk, 1967：在外国选举中投票不丧失国籍）；政府须证明本人自愿实施了放弃国籍的行为并且有放弃的意图，证明标准可以是优势证据（Vance v. Terrazas, 1980）。以剥夺国籍作为对逃兵的刑罚违反第八修正案（Trop v. Dulles, 1958，相对多数意见）。\n（6）归化公民。与出生公民权利相同，国会不能只对归化公民规定回原籍国连续居住三年即丧失国籍（Schneider v. Rusk, 1964）；宪法上唯一的差别是总统须为生来就是公民的人（Art. II, § 1, cl. 5）。归化是以欺诈、隐瞒重要事实取得或者不符合法定条件的，可以撤销（8 U.S.C. § 1451(a)；Fedorenko v. United States, 1981），政府须以清楚、明确且令人信服的证据证明（Schneiderman v. United States, 1943）；以归化程序中的虚假陈述定罪并撤销归化的，该陈述须对取得公民身份起了作用（Maslenjak v. United States, 2017）。\n（7）在国外出生的人不在本条款之内。美国公民在国外所生的子女只依国会立法取得公民身份，国会可以附加居住等条件，条件不成就的可以丧失（Rogers v. Bellei, 1971）；这类法律不得作性别区分（Sessions v. Morales-Santana，K.1 已收）。\n（8）例题两个、易错点一个。例题一：州法规定父母无合法身份者在本州出生的子女不视为本州公民、不发出生证明——违反公民身份条款。例题二：国会规定加入外国军队者自动丧失国籍——须证明本人有放弃国籍的意图（Afroyim、Terrazas）。易错点：公民身份条款回答谁是公民；特权或豁免条款回答公民有什么权利；平等保护和正当程序条款保护一切「人」，不限公民。",
+   "evidence": "在 content/conlaw 检索「公民身份条款|Citizenship Clause|Wong Kim Ark|Dred Scott|出生公民|Afroyim|Terrazas|Bellei|Barbara|国籍|公民身份」：关于这一条款全科只有 C-1 第 968 行一句；M-1 第 262–300 行（M.2）没有；K-1 第 514 行只在性别分类处提到 Morales-Santana。Trump v. Barbara 的结论来自网络检索，只看到新闻和摘要：[SCOTUSblog 案件页](https://www.scotusblog.com/case-files/cases/trump-v-barbara/)、[JURIST](https://www.jurist.org/news/2026/06/us-supreme-court-rejects-trump-executive-order-limiting-birthright-citizenship/)、[Brookings](https://brookings.edu/articles/supreme-court-upholds-birthright-citizenship-rejects-trump-order)、[CRS Legal Sidebar LSB11468](https://www.everycrsreport.com/files/2026-08-13_LSB11468_c57ee30e88cca795806da1b1f2e11bc6bd7035fe.html)。CRS 简报所在的 www.everycrsreport.com 不在本会话允许访问的网络范围内，要核对原文须在会话的网络设置里放行该主机，或由编辑另行核对。同一轮检索确认 D-1 第 248–284 行对 Trump v. Slaughter、Trump v. Cook（2026 年 6 月 29 日）的表述与报道一致（[Paul Weiss](https://www.paulweiss.com/insights/client-memos/supreme-court-overrules-humphrey-s-executor-but-preserves-the-fed-s-independence)、[NPR](https://www.npr.org/2026/06/29/nx-s1-5816232)），教材收到 6 月 29 日，缺的正是次日这一件。",
+   "lens": "scope"
+  },
+  {
+   "file": "M-1",
+   "code": "M.5",
+   "topic": "溯及既往的刑事法律：量刑中的强制赔偿是刑罚（Ellingburg v. United States, 2026）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "M.5「刑罚的加重」和「不在禁止之列的法律」所列判例止于 *Peugh*、*Smith v. Doe*，没有 2026 年的 *Ellingburg v. United States*（No. 24-482，2026 年 1 月 20 日，全体一致，Kavanaugh 执笔）。应补：（1）规则：依《强制被害人赔偿法》（Mandatory Victims Restitution Act of 1996，`18 U.S.C. § 3663A`）在量刑时判令被告向被害人支付的赔偿（restitution）是刑罚，受溯及既往的刑事法律禁令约束。第八巡回法院认为这种赔偿是民事救济、不在禁令之内，被撤销。对该法生效（1996 年 4 月 24 日）以前实施的犯罪适用该法，是否确实使被告的负担比行为时的法律更重，发回下级法院审理。（2）判断方法：一项制裁是刑罚还是民事措施，首先是制定法解释问题，看条文和结构（*Smith v. Doe*）。本案的依据：法律把赔偿称为对“犯罪”的“刑罚”（penalty）；只能对被定罪的被告、在量刑时判处，与监禁、罚金并处，轻罪案件中还可以代替其他刑罚；量刑程序中与被告对立的是政府，不是被害人；条文编在美国法典第 18 编的量刑章节，适用刑事程序规则；不履行的，法院可以变更缓刑或监督释放的条件，直至监禁；被害人不能自行启动或和解。（3）双重目的不改变定性：立法既为惩罚又为补偿被害人的，只要条文和结构表明立法机关至少意在惩罚，分析到此为止；只有立法机关意在设立民事制度时，才进入第二步，由挑战者以最清楚的证据证明其目的或效果具有惩罚性（*Kansas v. Hendricks*）。（4）界限：判决没有说一切赔偿立法都是刑罚，也没有说量刑时作出的一切决定都属于刑罚。（5）对照：性犯罪者登记采用明显的民事程序，是民事措施（*Smith v. Doe*）；定罪之后作为刑事程序一部分的没收是刑罚（*United States v. Bajakajian*），独立的对物没收程序是民事制裁。建议在本节“违宪／不违宪”对照图或例题中加一个“事后提高量刑中的强制赔偿”的情形。",
+   "evidence": "检索 Ellingburg、restitution、MVRA、赔偿令、退赔、被害人赔偿 在 content/conlaw/*.md 及其他各科均无命中；content/conlaw/M-1.md 第 1034–1052 行所列判例为 Lindsey、Weaver、Lynce、Peugh、Morales、Garner、Carlton、Galvan、Hendricks、Smith v. Doe、Hopt、Dobbert、Hawker、Gryger。判决核对自 Cornell LII /supremecourt/text/24-482（要旨与判决正文）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "M-1",
+   "code": "M.5",
+   "topic": "溯及既往的刑事法律：未收 2026 年的 Ellingburg v. United States（赔偿令是刑罚）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "M.5 已收 *Peugh*、*Stogner*、*Smith v. Doe*，未收 2026 年 1 月 20 日的 *Ellingburg v. United States*（一致意见）。在“刑罚的加重”列举处或“不在禁止之列的法律”中“性质上属于民事的管制措施”之后加一项：\n刑事判决中依《强制被害人赔偿法》（MVRA，`18 U.S.C. § 3663A`）判处的赔偿令是刑事处罚，受溯及既往条款约束。理由在法律的文字和结构：该法把赔偿称为对犯罪的 penalty；只能对被定罪的被告、在量刑时与监禁和罚金一并判处；对方当事人是政府而不是被害人，被害人不能自行启动或和解。最高法院只认定它是刑罚，把行为之后制定的赔偿规定适用于此前的犯罪是否违宪，发回下级法院判断。判断某项制裁是刑罚还是民事措施，仍从法律的文字和结构入手（*Smith v. Doe*）。\n英文：Restitution imposed under the Mandatory Victims Restitution Act is criminal punishment for purposes of the Ex Post Facto Clause.",
+   "evidence": "grep “Ellingburg” 在 conlaw、civpro、criminal 三科均 0 次；M-1.md:982–1110（M.5 的类型、刑罚的加重、不在禁止之列的法律）读过。在 LII（/supremecourt/text/24-482）读了判决提要并核对日期和要旨。",
+   "lens": "essay"
+  },
+  {
+   "file": "M-1",
+   "code": "M.1",
+   "topic": "“公共关切的事项”与术语表的“公共关切事项”不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "M.1 例题“被辞退的州雇员”写“向联邦机关举报违法涉及公共关切的事项（见 [[O.12]]）”，M.6 表“违宪条件原则在各领域的体现”写“不得因雇员就公共关切的事项发言”。术语表为“Matter of Public Concern 公共关切事项”，O.12 和 P 章 54 处都写“公共关切事项”。应把这两处改为“公共关切事项”。",
+   "evidence": "M-1.md 第135、1243行；glossary/conlaw.tsv 第161行；O-2.md 20 处、P-1.md 33 处、O-1.md 1 处“公共关切事项”。",
+   "lens": "consistency"
+  }
+ ],
+ "O-2": [
+  {
+   "file": "O-2",
+   "code": "O.5",
+   "topic": "欺诈与伪证（官方提纲 VI.A.2.j(5) Fraud and perjury）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "官方提纲把欺诈与伪证单列为不受保护的一类。教材里它只是 O.5 分类树上的一片叶子（全树唯一没有节号指引的叶子），另有 Alvarez 的几处一句话提及；伪证的规则全书没有。建议在 O.5「各类别共同适用的规则」之后加一小节「虚假陈述、欺诈与伪证」，树上那片叶子改为指向它（也可以在 O-3 末尾另立 O.16，但放在 O.5 与现有的诽谤提要并列更顺）。应写入：\n（1）总则。虚假陈述本身不是不受保护的类别。United States v. Alvarez (2012) 宣告处罚谎称获得军功勋章的《窃取荣誉法》违宪：四位大法官的相对多数意见适用最严格的审查，Breyer 大法官的协同意见（两票）适用中度审查，都认为有限制更少的手段（公开的获奖者数据库、反驳言论）。此后国会把该法改为：以取得金钱、财产或其他有形利益为目的谎称获勋的才处罚（18 U.S.C. § 704(b)），这就落入欺诈。\n（2）不受保护的虚假陈述有一个共同点：陈述与法律上可以认定的损害或者说谎者取得的实际利益相联系，并且通常要求明知虚假。\n- 欺诈（fraud）：明知虚假而就重要事实作出陈述，意在使对方信赖，对方因此交付金钱或财产。州可以追究募捐人就捐款用途故意作出的虚假陈述（Illinois ex rel. Madigan v. Telemarketing Associates, 2003）。但慈善募捐本身受完全保护，州不能用「募捐成本超过某一比例即推定欺诈」之类的预防性规则代替逐案证明（Village of Schaumburg v. Citizens for a Better Environment, 1980；Secretary of State of Maryland v. Joseph H. Munson Co., 1984；Riley v. National Federation of the Blind, 1988）。\n- 伪证（perjury）：宣誓之后就重要事项故意作出自己不相信为真的陈述（18 U.S.C. § 1621）。可以处罚，理由是它破坏司法程序认定事实的功能，Alvarez 的各份意见都承认这一点。记错、表达意见不构成；字面真实但答非所问的回答也不构成（Bronston v. United States）。\n- 向政府机关作虚假陈述（18 U.S.C. § 1001）、冒充政府官员（18 U.S.C. § 912）。\n- 诽谤（P.1）和虚假的商业广告（O.10，不要求过错）。\n（3）审查方式。法律处罚的虚假陈述不在上述范围之内、又不要求损害或利益的，例如一概处罚竞选中的不实之词，是基于内容的限制，适用严格审查；条文写成「任何虚假陈述」的，还要想到过宽（O.15）。\n（4）例题。州法规定谎称自己有大学学位的构成轻罪，不问场合和目的。甲在酒吧里向朋友吹嘘自己是名校毕业，被起诉——违宪（Alvarez）。甲在求职申请中谎报学历并因此获得职位的，州可以按欺诈处罚。\n（5）易错点。把「虚假」等同于「不受保护」。",
+   "evidence": "在 content/conlaw 检索「伪证|perjury|Madigan|Telemarketing|Riley v. National|Schaumburg|Munson|Stolen Valor|Alvarez」：O-2 第 31 行树叶「欺诈和构成犯罪组成部分的言论」；Alvarez 在 O-1 第 78 行、O-2 第 52 行、O-2 第 798 行（O.10 表末行）、P-1 第 169 行各一句；C-1 第 991 行例题里一句「以虚假陈述骗取钱财属于诈骗，不受保护」。「伪证」只出现在 P-1 第 263 行和 Q-1 第 580、633、635 行的例题事实里，没有规则。Madigan 和慈善募捐三案全科没有。",
+   "lens": "scope"
+  },
+  {
+   "file": "O-2",
+   "code": "O.6",
+   "topic": "构成犯罪行为组成部分的言论（官方提纲 VI.A.2.j(6)）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "O.6「与相邻规则的区别」里只有一条，规则本身写对了（教唆、共谋、买卖违禁品的要约不受保护，也不适用 Brandenburg；抽象鼓吹与教唆帮助的区别）。作为官方提纲单列的一类，缺出处、范围和界限。建议把这一条扩成一小段（也可以并入 O.5 新增的「虚假陈述、欺诈与伪证」小节，此处留指引），O.5 分类树上那片叶子加上节号：\n（1）出处和表述。以言论为手段实施一项本来就可以处罚的犯罪行为的，言论是犯罪行为的组成部分，不受保护（Giboney v. Empire Storage & Ice Co., 1949：工会设置纠察线，迫使批发商参加违反州反垄断法的协议，可以禁止；行为不因为是用语言发起、证明或完成的，就成为受保护的言论）。\n（2）范围。教唆、共谋、帮助他人实施特定犯罪（Williams；Hansen），行贿受贿的约定，敲诈勒索，串通定价的协议；雇主张贴「只招白人」的告示可以依禁止就业歧视的法律禁止（Rumsfeld v. FAIR 举的例子）。儿童色情不受保护的理由之一，也是它的制作和流通与虐待儿童的犯罪不可分（New York v. Ferber，见 O.9）。\n（3）两条界限。其一，须有一项独立于言论内容的犯罪行为：政府不能先把受保护的言论规定为犯罪，再说它是犯罪行为的组成部分；处罚的理由只是言论传达的信息有害的，仍按内容限制审查。其二，抽象地鼓吹违法不在此列，适用 Brandenburg；只有针对特定的人、特定的犯罪，并有促成犯罪的故意的，才是教唆或帮助。\n（4）例题。甲在网上发文论证逃税是正当的——鼓吹，受保护。乙替客户填写虚假的报税单，并教他如何隐瞒收入——帮助犯罪，不受保护。\n（5）指引。条文把抽象鼓吹一并覆盖的，是过宽问题，见 O.15（Hansen 的限缩解释）。",
+   "evidence": "在 content/conlaw 检索「Giboney|犯罪行为组成部分|integral to criminal|犯罪组成部分|Hansen|United States v. Williams」：O-2 第 296 行一条、第 31 行树叶、第 584 行（Williams，兜售儿童色情的要约）；O-3 第 792、821 行的 Hansen 只讲过宽和限缩解释。Giboney 全科没有，也没有例题。",
+   "lens": "scope"
+  },
+  {
+   "file": "O-2",
+   "code": "O.5",
+   "topic": "伪证等可以处罚的虚假陈述（加州范围“Fraud and perjury”）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "加州官方范围在不受保护的言论之下列有 Fraud and perjury。教材 O.5 的类别树和「各类别共同适用的规则」有“欺诈”，也引了 *Alvarez*（单纯的谎言受保护），但没有写伪证及同类的虚假陈述。建议在 O.5 引 *Alvarez* 的那一条之后补：虚假本身不使言论失去保护，但虚假陈述与法律上可以认定的损害或政府程序的公正相联系时可以处罚。*Alvarez* 的相对多数意见自己列举了这几类：欺诈（以虚假陈述骗取财物或其他有价值的利益）；诽谤；伪证（perjury，在官方程序中宣誓后故意作虚假陈述，损害裁判的公正）；就联邦机关管辖的事项向政府官员作虚假陈述（`18 U.S.C. § 1001`）；冒充政府官员或谎称代表政府发言。《窃取荣誉法》被宣告违宪，是因为它不问场合、不问有无损害或获利，一律处罚谎称获得军功勋章的言论，而公开受勋名册、由他人反驳等限制更少的办法足以保护勋章的声誉；国会随后把该法改为只处罚意图骗取金钱、财产或其他有形利益的谎称，即欺诈。同时在类别树“欺诈和构成犯罪组成部分的言论”一项的注里加上“伪证”。",
+   "evidence": "content/scope/conlaw.txt 第 73 行列有 Fraud and perjury。检索 伪证、perjury 在 O-1.md、O-2.md、O-3.md 无命中（只见于 Q-1.md 第 580 行誓词处和 P-1.md 第 263 行例题）；检索 Stolen Valor、§ 1001、冒充 无相关命中；O-2.md 第 31、41、52、798 行只有“欺诈”和 Alvarez 的结论。",
+   "lens": "mbe"
+  },
+  {
+   "file": "O-2",
+   "code": "O.10",
+   "topic": "慈善募捐：按筹款成本比例设限和强制披露比例违宪（Schaumburg、Munson、Riley）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "O.10「商业言论的范围」只有一句“慈善募捐是请人出钱的……享有完全的保护”，O.4 有场所方面的募捐规则（*Heffron*、*Kokinda*、*Lee*），但没有“按比例限制募捐”这一组判例。应在该句之后补：（1）慈善募捐（上门或街头）与传播信息、倡导主张交织在一起，不是商业言论，对它的直接限制须精确剪裁（*Village of Schaumburg v. Citizens for a Better Environment*, 1980）。（2）以筹款成本比例为标准的限制无效：条例规定所得款项用于慈善目的不足 75% 的组织不得募捐，因过宽而表面违宪，因为成本高的组织可能正是以宣传、倡导为主业，比例高低与欺诈没有必然联系（*Schaumburg*）；把筹款费用限定在所得的 25% 以内，即使设有豁免程序也无效（*Secretary of State of Maryland v. Joseph H. Munson Co.*, 1984）；按职业筹款人收费的比例推定收费不合理，同样无效（*Riley v. National Federation of the Blind of North Carolina*, 1988）。（3）强制披露：要求职业筹款人在开口募捐之前先说明过去一年实际交给慈善机构的比例，是强制言论，违宪（*Riley*）；州可以自己公布筹款人向州申报的财务报告。（4）州可以用的手段：事后追究欺诈，筹款人就善款用途作出明知虚假的陈述的，可以提起欺诈诉讼（*Illinois ex rel. Madigan v. Telemarketing Associates*, 2003）；要求登记并向州申报；内容中立的时间、地点、方式限制。",
+   "evidence": "检索 Schaumburg、Munson、Riley v. National Federation、Madigan、Telemarketing 在 content/conlaw/*.md 无命中；募捐一词只出现在 O-2.md 第 771 行的一句和 O-1.md 关于 Heffron、Kokinda、Cornelius、Lee 的场所规则（第 639、939、1143、1151 行）。判决要旨核对自 Cornell LII /supremecourt/text/444/620、/supremecourt/text/467/947、/supremecourt/text/487/781。",
+   "lens": "mbe"
+  },
+  {
+   "file": "O-2",
+   "code": "O.12",
+   "topic": "官员因言论报复普通公民：报复性逮捕须证明没有合理根据（Nieves、Gonzalez v. Trevino）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "教材讲了政府雇主因言论报复雇员（O.12，*Pickering*、*Mt. Healthy*）和官员胁迫第三方（I.1，*Vullo*），没有讲官员因言论报复普通公民，尤其是报复性逮捕。这不是 MBE 的高频考点，但近年最高法院连续有判决，建议在 O.12 末尾以“相邻规则”的形式补一小段：（1）一般要件：原告从事了受保护的言论；官员采取了足以使普通人不敢再发言的不利行动；报复动机是该行动的若非原因（but-for cause）。政府证明即使没有该言论也会采取同样行动的，不承担责任（*Mt. Healthy*）。（2）报复性起诉和报复性逮捕：原告一般还须主张并证明起诉或逮捕没有合理根据（probable cause）；有合理根据的，请求原则上不成立（*Hartman v. Moore*, 2006，起诉；*Nieves v. Bartlett*, 2019，逮捕）。（3）例外：原告提出客观证据，证明处境相同但没有发表同类言论的人通常不会因同样的行为被逮捕的，有合理根据也不妨碍请求（*Nieves*）。客观证据不限于找出几乎完全相同的具体对照人；证明当地从未有人因这类行为被捕，也可以（*Gonzalez v. Trevino*, 2024）。（4）针对市政府的请求：主张逮捕出自市政府正式的报复政策的，不适用“无合理根据”的要求，按 *Mt. Healthy* 判断（*Lozman v. City of Riviera Beach*, 2018）。（5）界限：民选机构对本机构成员作出的纯粹口头的谴责（censure），不构成可诉的报复（*Houston Community College System v. Wilson*, 2022）。",
+   "evidence": "检索 Nieves、Gonzalez v. Trevino、Lozman、Hartman、Reichle、Houston Community College、报复性逮捕 在 content/ 各科的 .md 文件中均无命中；“报复”在 O 章只出现于雇员言论（O-2.md 第 1080–1204 行）和匿名、披露部分。规则核对自 Cornell LII /supremecourt/text/17-1174（Nieves v. Bartlett 要旨）、/supremecourt/text/22-1025（Gonzalez v. Trevino）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "O-2",
+   "code": "O.5",
+   "topic": "虚假陈述：欺诈与伪证（Content Map 列为不受保护的类别，教材只有图中一个节点）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：Content Map 把 Fraud and perjury 列为不受保护言论的一类（VI.A.2.j(5)）。教材只在 O-2.md:31 的类别图里有“欺诈和构成犯罪组成部分的言论”一个节点，在 O-1.md:78、O-2.md:52 各有一句、O-2.md:798 有一格表提到 *Alvarez*；欺诈没有定义，伪证作为言论类别没有出现，*Alvarez* 的规则没有展开。处罚虚假陈述的法律（虚假竞选言论、谎报资历）是现成的论述题题材。建议在 O.5“各类别共同适用的规则”之后加小标题“虚假陈述：欺诈与伪证”，写入：\n（1）基本规则：虚假的事实陈述本身不是一个不受保护的类别。《窃取荣誉法》（Stolen Valor Act）处罚谎称获得军功勋章，不问有无损害、是否图利，违宪（*United States v. Alvarez*，2012）。该案没有多数意见：四人的相对多数意见适用严格审查；Breyer、Kagan 的协同意见适用中度审查，认为有限制更少的办法，例如公开的授勋数据库，或者把法律限于造成具体损害的情形。\n（2）可以处罚的虚假陈述，共同点是明知虚假，并且造成法律上可认定的损害或者妨害政府职能：欺诈（为取得金钱或其他利益明知地作虚假陈述，使对方信赖而受损）；伪证（宣誓后就重要事项故意作虚假陈述，`18 U.S.C. § 1621`）；就联邦机关职权内的事项向政府作重要的虚假陈述（`18 U.S.C. § 1001`）；冒充政府官员（`18 U.S.C. § 912`）；诽谤（[[P.1]]）；虚假的商业广告（[[O.10]]）。募捐人明知地谎称善款用途的，州可以依反欺诈法追究（*Illinois ex rel. Madigan v. Telemarketing Associates*，2003）。\n（3）*Alvarez* 之后国会把该法改为只处罚意图取得金钱、财产或其他有形利益而谎称获勋（`18 U.S.C. § 704(b)`），也就是欺诈。\n（4）答题顺序：法律处罚“虚假陈述”时，先看它是否限于上述传统类别（明知，加上具体损害或图利）；超出的部分是按内容规制，须通过严格审查（至少中度审查），通常因为可以用反驳言论（counterspeech）等限制更少的办法而违宪；再查过宽和模糊（[[O.15]]）。执法前能否起诉见 B.2 的 *Susan B. Anthony List v. Driehaus*（B-1.md:797 已有）。\n英文规则：False statements of fact are not categorically unprotected. The government may punish fraud, perjury, defamation, knowingly false statements to government officials, and similar knowing falsehoods that cause a legally cognizable harm or secure a material gain; but a law that punishes falsity as such is a content-based restriction subject to heightened scrutiny (United States v. Alvarez).",
+   "evidence": "grep “伪证|perjury” 在 O-1/O-2/O-3 为 0 次（Q-1.md 的 3 处是效忠誓词以伪证罪为后盾，P-1.md:263 是诽谤例题）。grep “欺诈” 在 O-2.md 只有第 31 行图节点和第 798 行表格；grep “Alvarez” 只有 O-1.md:78、O-2.md:52、O-2.md:798 三处；“Stolen Valor|窃取荣誉|Madigan” 0 次。O.6“与相邻规则的区别”（O-2.md:296）只讲了构成犯罪组成部分的言论。scope/conlaw.txt 第 73 行列有 Fraud and perjury。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-2",
+   "code": "O.10",
+   "topic": "户外广告牌：缺 Metromedia v. City of San Diego 和 Linmark",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "现状：标志规制已有 *Reed*、*City of Austin*（O-1.md:434）、*Taxpayers for Vincent*（O-1.md:621）、*Ladue*、*Lorillard*（O-2.md:839），但没有 *Metromedia, Inc. v. City of San Diego* (1981) 和 *Linmark Associates v. Township of Willingboro* (1977)；P-1.md:449 的 Metromedia 是诽谤案 *Rosenbloom v. Metromedia*。广告牌条例同时涉及商业和非商业言论，是论述题里两套标准并用的典型事实。建议在 O.10“Central Hudson检验”之后加一段“户外广告牌”：\n（1）市可以为交通安全和市容禁止场外（off-site）商业广告牌：两项利益是实质的，法院尊重立法机关关于广告牌妨碍安全和市容的判断，禁令直接促进利益，也没有超出必要限度，通过 Central Hudson 检验（*Metromedia*）。\n（2）条例不得优待商业言论而压制非商业言论：允许场内（on-site）商业广告牌，却不许在同一位置设置非商业内容的广告牌，违宪；也不得在非商业信息之间按主题设例外（只许宗教标志、纪念牌、临时竞选牌等），那是按内容区别对待（*Metromedia* 相对多数意见；与 *Reed* 一致）。\n（3）按场内、场外的位置区分本身内容中立，适用中度审查（*City of Austin*，O.2 已有），加交叉引用。\n（4）*Linmark*：镇为阻止白人居民迁离，禁止在住宅前竖立“出售”“已售”牌，违宪。信息真实、合法，政府不能因为担心居民知道后作出它不乐见的选择而压制信息，其他渠道也不足以替代。\n（5）答题顺序：先把条例覆盖的标志分成商业和非商业两部分；商业部分走 Central Hudson 检验；非商业部分看条例是内容中立（时间、地点、方式）还是按内容（严格审查）；最后查条例对商业言论是否比对非商业言论更宽。\n英文规则：A city may ban off-site commercial billboards to promote traffic safety and aesthetics, but it may not allow commercial messages where it forbids noncommercial ones, or choose among noncommercial messages by subject matter.",
+   "evidence": "grep “Metromedia” 全科只有 P-1.md:449（Rosenbloom v. Metromedia）；grep “Linmark” 0 次；grep “广告牌|户外广告|场外|on-premises|off-premises” 只有 O-1.md:434、618–621 和 O-2.md:839。O.10 全节（O-2.md:736–926）读过，没有广告牌的内容。Metromedia 的判决提要在 LII（/supremecourt/text/453/490）核对过。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-2",
+   "code": "O.11",
+   "topic": "学校图书馆下架图书：缺 Board of Education v. Pico",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "O.11 没有学校图书馆下架图书的规则，*Board of Education, Island Trees Union Free School District No. 26 v. Pico* (1982) 全科 0 次出现。下架图书是近年常见的事实，出现时需要与 *Hazelwood* 区分。在 O.11“三条较宽松的规则”之后加一段：\n学校董事会对课程和学校主办的表达有广泛的决定权（*Hazelwood*），对图书馆的藏书也有很大的裁量。但图书馆是学生自愿阅读的地方，董事会不得仅仅因为不喜欢书中的思想、意在规定政治、宗教等问题上什么是正统，就把书从学校图书馆下架；因内容粗俗下流，或者在教育上不适合该年龄的学生而下架，则可以。决定结论的是下架的动机。该案只有相对多数意见（Brennan 执笔，Marshall、Stevens 加入），范围限于已有藏书的下架，不涉及购书和必修课程；下级法院对它的效力看法不一，答题时写明这一点，再按动机分析。\n英文规则：Under the Pico plurality, a school board may not remove books from a school library simply because it dislikes the ideas they contain and seeks to prescribe what shall be orthodox; removal based on pervasive vulgarity or educational unsuitability is permissible. The board's motivation is decisive.",
+   "evidence": "grep “Pico” 全科 0 次；grep “图书馆|下架|藏书|教科书” 在 O 章只有 O-2.md:624（图书馆过滤软件的拨款条件）和 O-3.md:291（Bantam Books）。O.11 全节（O-2.md:928–1073）读过。Pico 的判决提要在 LII（/supremecourt/text/457/853）核对过。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-2",
+   "code": "O.12",
+   "topic": "subpoena 写作“传票”（3 处）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "O.12 写“雇员在通常职责之外，应传票出庭如实作证，是以公民身份发言（*Lane*）”，例题标题“应传票出庭作证”，例题正文“后来丙收到传票”。民诉、证据术语表为“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons；本科 P.2 用的是“传唤令”。应改为“应传唤令出庭如实作证”“应传唤令出庭作证”“后来丙收到传唤令”，与 C.5、D.4、E-1、Q-1 同步（理由和替代方案见 D-1、Q-1 条）。",
+   "evidence": "O-2.md 第1120、1137、1138行；glossary/civpro.tsv 第551、560行，glossary/evidence.tsv 第197行；P-1.md 第795行。",
+   "lens": "consistency"
+  }
+ ],
+ "K-1": [
+  {
+   "file": "K-1",
+   "code": "K.3",
+   "topic": "第十二修正案：选举人对总统和副总统分别投票（官方提纲 VII.B）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "官方提纲要求的是「各州选举人对总统和副总统分别投票」。宪法一科没有出现第十二修正案，分别投票的规则没有写；只有 E.2 表「一院或两院单独行使的权力」里两行讲到无人过半数时由众议院选总统、参议院选副总统，K.3 讲了州对选举人的控制。建议在 K.3「总统选举人与国会议员的资格」里 Chiafalo 一段之后加一段「第十二修正案：选举人的投票与计票」，E.2 表中两行加指引。内容：\n（1）背景。原第二条第 1 款第 3 项让每名选举人投两票而不区分总统和副总统，得票第二的人任副总统；1800 年 Jefferson 与 Burr 得票相同，1804 年批准的第十二修正案取代了这一项。\n（2）规则。选举人在各自的州集会，用分开的选票（distinct ballots）分别选举总统和副总统；所投的两个人选中至少有一人不得与选举人是同一州的居民；选举人对两个职位分别造册，签名、证明并密封，送交参议院议长；参议院议长在参众两院全体在场时开启，然后计票。\n（3）当选。获得被任命的选举人总数过半数的票当选，现在是 538 票中的 270 票（538 = 435 + 100 + 第二十三修正案给哥伦比亚特区的 3 票）。\n（4）无人过半数时的补选。总统：众议院从得票最多的不超过三人中立即投票选举，按州投票，每州一票，法定人数是三分之二的州有议员出席，须获全部州的过半数（26 州）。副总统：参议院从得票最多的两人中选举，法定人数是参议员总数的三分之二，须获参议员总数的过半数（51 票）。\n（5）副总统的资格。依宪法没有资格任总统的人，也没有资格任副总统。\n（6）相关条款。任期开始（1 月 20 日）时总统尚未选出的，由当选副总统代行总统职务直到总统产生（第二十修正案第 3 款，取代了第十二修正案原文中的 3 月 4 日规定）；国会决定选任选举人的时间和选举人投票的日期，投票日全国一致（Art. II, § 1, cl. 4）；国会议员和担任合众国受信任或有薪俸职务的人不得被任命为选举人（Art. II, § 1, cl. 2）；任命方式由州议会决定（McPherson v. Blacker），州可以要求选举人作出承诺并约束其投票（Ray v. Blair；Chiafalo，本节已讲）。\n（7）易错点。选举人不是投一张联名票，而是对两个职位各投一票，各自计票、各自须过半数；两个职位的补选机构、候选人范围和表决方式都不同（众议院、前三名、按州；参议院、前两名、按人）。",
+   "evidence": "在 content/conlaw 检索「第十二修正案|Twelfth|选举人|第二十修正案|第二十三修正案」：没有出现「第十二修正案」；E-1 第 547、551 行（E.2 表）两行讲补选但未点明出处，也没有前三名、前两名和法定人数；K-1 第 1408–1440 行只讲 Art. II § 1 cl. 2 和 Chiafalo；K-1 第 1259 行一句「选举人团由宪法自己规定」。",
+   "lens": "scope"
+  },
+  {
+   "file": "K-1",
+   "code": "K.3",
+   "topic": "第十二修正案：选举人分别投票选举总统和副总统",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "加州官方范围单列 Twelfth Amendment（总统、副总统由选举人分别投票），教材 K.3「总统选举人与国会议员的资格」只讲第二条第 1 款和 *Chiafalo*，各科通篇没有提到第十二修正案。建议在该小标题下补一段（不必另立一节）：（1）第十二修正案（1804 年）改变了选举人的投票方式。原先每名选举人投两票而不区分总统和副总统，得票最多者任总统、次多者任副总统；修正案要求选举人在各自的州集会，用不同的选票分别选举总统和副总统，所投的两人中至少有一人不是与选举人同州的居民；各州的结果签署封存后送交参议院议长，由其在参众两院面前开启，然后计票。（2）当选条件：得票最多，并且达到被任命的选举人总数的过半数。（3）无人过半数时的补充选举：总统由众议院在得票最多的不超过三人中立即选出，按州投票、每州一票，须有三分之二的州有议员出席才构成法定人数，获得全部州的过半数才当选；副总统由参议院在得票最多的两人中选出，法定人数是参议员总数的三分之二，须获参议员总数的过半数。（4）资格：依宪法没有资格担任总统的人，也没有资格担任副总统。（5）衔接：选举人如何任命由各州议会决定，州可以约束并处罚不按承诺投票的选举人（*Chiafalo*，本节已有）；选举人团不适用一人一票（本节已有）。",
+   "evidence": "content/scope/conlaw.txt 第 119–120 行列有 Twelfth Amendment。检索 第十二修正案、Twelfth、12th、分别投票 在 content/ 各科的 .md 文件中均无命中；content/conlaw/K-1.md 第 1408–1440 行只引用 `U.S. Const. art. II, § 1, cl. 2` 和 Chiafalo。条文核对自 Cornell LII /constitution/amendmentxii。",
+   "lens": "mbe"
+  },
+  {
+   "file": "K-1",
+   "code": "K.3",
+   "topic": "第十二修正案：全科没有点名，缺“分别投票”",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "全科没有出现“第十二修正案”（Content Map VII.B）。E-1.md:547、551 的表里有“无人获得选举人票过半数时众议院选总统、参议院选副总统”，K-1.md:1433 讲了第二条的选举人任命和 *Chiafalo*，但都没有点明出处，也没有“分别投票”这一条。在 K.3“总统选举人与国会议员的资格”加两三句即可：\n`U.S. Const. amend. XII`（1804 年）规定，选举人在本州集会，对总统和副总统分别投票，所投的两人中至少一人不得与选举人同为一州居民；当选须获得被任命的选举人总数的过半数。无人过半数时，众议院从得票最多的不超过三人中选举总统，每州一票，须有三分之二的州有议员出席、获全部州的过半数；参议院从得票最多的两人中选举副总统，须有全体参议员的三分之二出席、获全体参议员的过半数。依宪法没有资格任总统的人，也没有资格任副总统。修正案只规定选举人如何投票和计票，没有赋予选举人自行决定的权利，州可以约束选举人（*Chiafalo*，已有）。\n英文规则：Under the Twelfth Amendment, electors cast distinct ballots for President and Vice President. A candidate needs a majority of the electors appointed; failing that, the House chooses the President from the top three candidates, voting by state with each state having one vote, and the Senate chooses the Vice President from the top two.",
+   "evidence": "grep “第十二修正案|amend. XII|Twelfth” 全科 0 次；grep “选举人票|选举人团” 只有 E-1.md:547、551 和 K-1.md:1259；K-1.md:1408–1441（K.3 末段）读过。scope/conlaw.txt 第 119–120 行列有 Twelfth Amendment。",
+   "lens": "essay"
+  },
+  {
+   "file": "K-1",
+   "code": "K.1",
+   "topic": "契约条款的标准写“重大而正当的公共目的”，术语表和 M.4 写“重大且正当”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "K.1 陷阱“契约条款与契约自由”写“只要是为重大而正当的公共目的采取的合理手段，即可维持”。术语表为“Significant and Legitimate Public Purpose 重大且正当的公共目的”，M.4（术语定义及 10 余处）和 G.1 都写“重大且正当的公共目的”。应改为“重大且正当的公共目的”。",
+   "evidence": "K-1.md 第828行；glossary/conlaw.tsv 第249行；M-1.md 第612、644、661、664、759、764、766、786、793行；G-1.md 第332行。",
+   "lens": "consistency"
+  }
+ ],
+ "J-1": [
+  {
+   "file": "J-1",
+   "code": "J.1",
+   "topic": "第九修正案（官方提纲 VI.I：未列举的人民权利）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "全科只有 H.1 纳入表后的半句话（「前者是一条解释规则，列举某些权利不得解释为否定人民保留的其他权利」）；J.1 讲未列举权利的认定时没有提它。建议在 J.1「新权利的认定」开头加一段，并加一个易错点：\n（1）条文。宪法列举某些权利，不得解释为否定或贬低人民保留的其他权利。\n（2）性质。这是一条解释规则，说明《权利法案》的列举不是穷尽的；它本身不创设可以据以起诉的权利，也不说明哪些未列举的权利受保护。最高法院从未单独依据第九修正案宣告法律无效。\n（3）与实质正当程序的关系。未列举的权利是在第五、第十四修正案正当程序条款的「自由」之下认定的，标准是是否深深植根于本国的历史和传统、为有序自由的概念所蕴含（Glucksberg；Dobbs）。Griswold v. Connecticut (1965) 的多数意见把第九修正案与第一、第三、第四、第五修正案并列，作为隐私「晕影」（penumbra）的来源；Goldberg 大法官的协同意见用它说明「自由」不限于前八条修正案列举的权利，同时明言它不是独立的权利来源，也不是经第十四修正案适用于各州。Roe v. Wade 提到下级法院以第九修正案为据，最高法院自己仍把权利放在第十四修正案之下。\n（4）不限制已授予的权力。国会行使的是宪法授予的权力时，以第九、第十修正案为由的抗辩不成立（United Public Workers v. Mitchell, 1947）。\n（5）与第十修正案的区别。第九条讲人民保留的权利，第十条讲未授予联邦的权力保留给各州或人民（F.1）；两者都不发生纳入问题（H.1）。\n（6）易错点。选择题里「该法违反第九修正案」几乎总是错误选项，正确的依据是正当程序条款（实质正当程序）或平等保护条款的基本权利分析。论述题可以用一句话交代第九修正案说明未列举权利的存在，然后转入实质正当程序。",
+   "evidence": "在 content/conlaw 检索「第九修正案|Ninth|未列举|晕影|penumbra|Griswold」：只有 H-1 第 192 行半句；H-1 第 159 行提到未列举的基本权利见 J.1；J-1 第 188、206 行的 Griswold 只作避孕权的判例，没有提第九修正案。",
+   "lens": "scope"
+  },
+  {
+   "file": "J-1",
+   "code": "J.3",
+   "topic": "民事没收扣押动产之后的程序：及时的没收听证即可，不必另设初步听证（Culley v. Marshall, 2024）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "J.3「债权人的临时救济与财产没收」的表格在民事没收部分只有 *James Daniel Good*（不动产须事先通知和听证）和 *Calero-Toledo*（动产可以先扣押），没有回答“动产先扣押之后要给什么程序”。应补 *Culley v. Marshall*（2024）：（1）规则：民事没收中扣押动产之后（该案是警察在毒品案中扣下的汽车，车主本人并非被捕的驾驶人），正当程序要求及时举行没收听证（timely forfeiture hearing），但不要求在此之前另行举行一次初步听证（preliminary hearing 或 retention hearing）来决定政府在没收程序终结前能否继续扣留财产。（2）是否及时，按 *United States v. $8,850*（1983）的四项因素判断，这些因素借自迅速审判的 *Barker v. Wingo*：拖延的长短、拖延的理由、财产所有人是否主张过权利、所有人受到的损害（*United States v. Von Neumann*, 1986 同旨）。（3）与表中两行的关系：不动产不会被转移、藏匿，扣押前须通知和听证；动产可能被转移、毁损或藏匿，可以先扣押，事后及时的没收听证本身就是宪法要求的程序。各州可以用立法提供更快的救济（交保取回、无辜所有人的快速听证等），但这不是宪法的要求。建议在表格中加一行：“扣押动产之后的程序（*Culley v. Marshall*）| ✓ 及时的没收听证即可，不必另设初步听证 | 是否及时按四项因素判断”。",
+   "evidence": "检索 Culley、Von Neumann、8,850 在 content/conlaw/*.md 及其他各科无命中；content/conlaw/J-1.md 第 1145–1158 行的表格只有六行，止于 Calero-Toledo；H-1.md「过度罚金条款与民事没收」只讲第八修正案。判决要旨核对自 Cornell LII /supremecourt/text/22-585、/supremecourt/text/474/242。",
+   "lens": "mbe"
+  },
+  {
+   "file": "J-1",
+   "code": "J.1(a)",
+   "topic": "溯及既往的刑事法律：J.1(a) 表中列的四类与 M.5 的四类不同",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "J.1(a) 表“涉及溯及既往的四个条款”中“禁止溯及既往的刑事法律”一行写“只限刑事法律：事后入罪，事后加重刑罚，事后取消行为时可以主张的抗辩，事后降低定罪所需的证据”，并注明“见 [[M.5]]”。M.5 的规则框和图按 *Calder v. Bull* 列的四类是“事后入罪、加重罪行、加重刑罚、降低定罪所需证据”，取消行为时法律承认的抗辩不单列，而是说明“效果等于事后入罪，同样在禁止之列（*Collins v. Youngblood*）”。两处各列四项而内容不同：J 缺“事后加重罪行”，又把取消抗辩单列。两种列法在判例上都有出处（*Calder* 的四类；*Collins* 引用的 *Beazell* 表述把取消抗辩单列），但读者会得到两套“四类”。应以主节 M.5 为准，把这一格改为“只限刑事法律：事后入罪，事后加重罪行，事后加重刑罚，事后降低定罪所需的证据；事后取消行为时可以主张的抗辩视同事后入罪”。",
+   "evidence": "J-1.md 第625行；M-1.md 第900行规则框、第984–998行（图中四类及 *Collins* 一句）、第1062行；Cornell /supremecourt/text/3/386（*Calder* 的四类原文）、/supremecourt/text/497/37（*Collins* 引 *Beazell*）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-1",
+   "code": "J.1",
+   "topic": "同一概念在 J-1 写“举证责任”，术语表和 K、L 章写“说服责任”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "J-1 用“举证责任”指各档审查之下由哪一方负责说服法院，共 8 行 9 处：J.1 表“实质正当程序的两档审查”的行名“举证责任”、其下一段“严格审查下，举证责任在政府”、陷阱“严格审查的措辞”（“再看举证责任是不是在政府”）；J.1(a) 小标题“审查的内容与举证责任”、例题“房东的合规成本”（“举证责任在房东协会”）、“不成立的几种主张”（“政府不负举证责任”）、陷阱“合理依据审查下的举证责任”（标题和正文共 3 处）。同一节的规则框和正文却写“说服责任在挑战者”“**说服责任**（burden of persuasion）在挑战者”，小标题和它下面的第一句用了两个名称。本科术语表只有“Burden of Persuasion 说服责任”；K 章 23 处（K.1 表的栏名即“说服责任”）、L.1(b) 5 处都用“说服责任”；“举证责任”不在任何一科的术语表里。应把上述各处改为“说服责任”（表的行名、小标题“审查的内容与说服责任”、陷阱标题“合理依据审查下的说服责任”等）。另有两处指程序中的证明负担：J.2 小标题“举证责任与救济”、J.3 例题“没有解雇前回应的解雇”中的“听证中由市政府负举证责任”，宜改为全书术语表的“证明责任”（Burden of Proof）。“政府可以不举证”“由被羁押者举证反驳”中的动词“举证”不必改。",
+   "evidence": "J-1.md 第162、165、486、528、572、589、653、654、949、1054行；J-1.md 第508、532行“说服责任”；K-1.md 第62、340行等 23 处；L-1.md 第736–780行；glossary/conlaw.tsv 第25行，evidence.tsv 第14–16行，civpro.tsv 第62行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-1",
+   "code": "J.3",
+   "topic": "*Hamdi* 的程序要求：J.3 称“两项”，C.6 的图列三项",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "J.3“被认定为敌方战斗人员的美国公民”写“正当程序要求两项：告知认定所依据的事实；给他在中立的裁决者面前反驳政府事实主张的公平机会（*Hamdi v. Rumsfeld*）”。C.6 同名小节的图“羁押美国公民的程序要求”把同一规则列为三项：告知事实依据、公平的反驳机会、中立的裁决者。内容相同，项数不同。判决原文是一句话：“notice of the factual basis for his classification, and a fair opportunity to rebut the Government's factual assertions before a neutral decisionmaker”。建议 J.3 去掉“两项”的计数，写成“正当程序要求：告知认定所依据的事实，并给他在中立的裁决者面前反驳政府事实主张的公平机会”；或者与 C.6 一样分三项列出。两章取同一种列法即可，不需要两边都改。",
+   "evidence": "J-1.md 第1209、1219行；C-1.md C.6 图“羁押美国公民的程序要求”（三个 items）；D-1.md 第869行（不计数）；Cornell /supremecourt/text/542/507 判决原文。",
+   "lens": "consistency"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "第六修正案获知指控的权利（官方提纲 VI.F.3 Notice of charges）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "全书（含刑法与刑事诉讼一科）只有 H.1 纳入表里「获知指控」四个字，没有规则。建议在 H.1「已纳入的保障」表后加一小段；刑事一科如愿意，也可在 criminal:L.1「没有单独成节的审判保障」表里加一行，这里留指引。应写入：\n（1）规则。第六修正案保障被告获知指控的性质和理由（to be informed of the nature and cause of the accusation）。州案件同样适用：最高法院把获知具体指控并有机会就该指控辩护，认定为正当程序的基本要求（In re Oliver, 1948；Cole v. Arkansas, 1948）。\n（2）内容。\n- 起诉书（大陪审团起诉书或检察官起诉书）须写明所控罪名的各项要件，并有足够具体的事实，使被告能够准备辩护，并在日后就同一罪行主张一事不再理（Russell v. United States, 1962；Hamling v. United States, 1974）。照抄法条用语一般足够；法条用语没有写全要件或者过于概括的，还须写明具体事实。\n- 被告只能因被指控的罪名被定罪。上诉法院不能以被告事实上犯了另一项未被指控、陪审团也未审理的罪为由维持定罪（Cole）。法官在秘密程序中当场以藐视法庭定罪，没有告知指控、没有辩护机会的，违反正当程序（In re Oliver）。\n- 审判中的证据与起诉书不一致。证据或法官指示实质上把指控换成了起诉书没有指控的罪行的，是推定的修改（constructive amendment），联邦重罪案件中当然撤销定罪（Stirone v. United States, 1960，同时违反第五修正案大陪审团条款）。只是细节出入（variance）的，被告须证明辩护因此受到损害（Berger v. United States, 1935）。\n- 起诉书不够具体的，被告可以申请控方提供明细（bill of particulars，Fed. R. Crim. P. 7(f)）；起诉书的形式要求见 Fed. R. Crim. P. 7(c)(1)。\n（3）相邻规则，各一句并指引。提高法定最高刑或强制最低刑的事实是犯罪的要件，须由陪审团认定，联邦案件中还须写入起诉书（Apprendi，见 criminal:L.1）；刑法条文本身含义不明是模糊无效问题（O.15），那是对法律的公平告知要求，不是本条款；认罪答辩时被告须了解指控的性质和要件，是正当程序对认罪的要求（criminal:L.6）。",
+   "evidence": "在 content/ 全部科目检索「获知指控|被告知指控|nature and cause|Cole v. Arkansas|In re Oliver|Russell v. United States|Stirone|constructive amendment|bill of particulars|Hamling」：只有 H-1 第 188 行纳入表中的四个字。H-1 第 236 行讲的是大陪审团起诉条款；criminal/L-1.md 第 94–108 行的表没有这一项，第 1446、1534 行讲的是认罪答辩时了解指控的性质（Henderson v. Morgan）；O-2 第 472 行的 Hamling 只用于淫秽的明知要件。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "第三修正案（官方提纲 VI.C）只写了和平时期的一半",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H.1「尚无裁决的条款」只有一句「禁止和平时期未经房主同意在民宅驻扎士兵」，其余都在讲是否纳入。补全为：\n（1）条文的两半。和平时期，未经房主同意不得在任何住宅驻扎士兵；战时，也只能按法律规定的方式驻扎，即战时驻军须有立法机关的授权，行政和军事部门不能自行决定。\n（2）适用要点（Engblom v. Carey, 2d Cir. 1982：狱警罢工期间，州把国民警卫队安置在狱警租住的员工宿舍）。国民警卫队员属于「士兵」；「房主」不限于所有权人，及于对住所有合法占有并有权排除他人的承租人；该院认定本修正案经第十四修正案适用于各州。下级法院认为地方警察不是「士兵」。\n（3）体系位置。Griswold 把它列为住宅隐私的来源之一；Youngstown 案 Jackson 大法官的协同意见引用它说明，即使在战时，军队占用民宅也要由国会授权（见 D.3）。\n（4）答题提示。事实里出现军人住进民宅才用它；警察进入住宅是第四修正案问题，政府占用房屋是征收问题（L.1）。",
+   "evidence": "在 content/conlaw 检索「第三修正案|Engblom」：H-1 第 40 行、第 224–228 行的图、第 279 行，都只涉及是否纳入与和平时期一句；战时一半和 Engblom 的具体认定没有。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "第八修正案过高保释金、残酷和异常的刑罚（官方提纲 VI.H.1、VI.H.3）及对质权：宪法一科没有规则也没有指引",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "这几项的规则在刑事一科讲得完整（criminal:L.7：Stack v. Boyle、Salerno，刑罚方式、比例原则、身份犯；对质权在 criminal:L.4），不需要重写。问题在宪法一科找不到入口：H.1「已纳入的保障」开头的指引清单只列了 criminal:G、H.2、I.1、L.1、M.1；「过度罚金条款与民事没收」开头只列出第八修正案三个条款的名称，随即转入过度罚金。需要做两处小改：\n（1）指引清单补上 [[criminal:L.4]]（对质权）和 [[criminal:L.7]]（第八修正案）。\n（2）在「过度罚金条款与民事没收」开头那一段补两三句并加指引：\n- 过高保释金：条款不保障获得保释的权利，只要求定了保释金的，数额不得高于保证被告到庭所合理需要的程度（Stack v. Boyle）；经对抗式听证、以清楚且令人信服的证据认定任何释放条件都不足以保障他人和社区安全的，可以命令审前羁押（United States v. Salerno）。\n- 残酷和异常的刑罚：约束定罪之后的刑罚，包括刑罚的方式、刑罚与罪行的比例（死刑和未成年人的范畴规则）、不得把身份本身定为犯罪（Robinson v. California）；详见 [[criminal:L.7]]。",
+   "evidence": "H-1 第 177 行的指引清单；第 190、192 行纳入表及说明（过高保释金按已纳入处理）；第 326 行只列条款名称。在 H-1 检索「保释|Stack v. Boyle|Salerno|criminal:L|残酷」确认没有规则和指向 L.7 的指引。刑事一科的内容在 criminal/L-1.md 第 1763–2062 行（Stack、Salerno 在第 2062 行；Robinson、Grants Pass 在第 2012–2048 行）。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "第七修正案重新审查条款（官方提纲 VI.G.2：法官不得重新审查陪审团认定的事实）在宪法一科没有提及",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H.1「民事陪审」只讲了第七修正案的前半句（陪审权及其未纳入）。后半句的规则在民事诉讼一科讲得完整，这里只需加一段并指引：\n（1）条文。经陪审团审理的事实，除依普通法规则外，不得在合众国的任何法院重新审查（Re-examination Clause）。\n（2）含义。法官和上诉法院不能以自己对证据的评价取代陪审团的认定；普通法上原有的控制手段仍然可用：证据在法律上不足时作出法律上判决（裁决之后改判的，须在交付陪审团之前提出过动议，Baltimore & Carolina Line v. Redman），裁决违背证据的明显分量时命令重新审理。\n（3）赔偿额。法院认为赔偿额过高的，可以让原告在接受减额与重新审理之间选择（remittitur），不能不给选择就直接改判较低的数额（Hetzel v. Prince William County）；联邦法院不能不经重新审理而增加赔偿额（additur，Dimick v. Schiedt）。上诉法院只按滥用裁量权的标准审查初审法官对赔偿额是否过高的决定（Gasperini v. Center for Humanities）；惩罚性赔偿是否违宪地过高不是陪审团认定的事实，上诉法院可以重新审查（Cooper Industries v. Leatherman Tool Group）。\n（4）范围。条款约束联邦法院，也禁止联邦法院重新审查州法院陪审团认定的事实；它没有纳入，州法院可以采用增额。\n（5）指引：[[civpro:K.2]]、[[civpro:L.4]]、[[civpro:L.5(a)]]。",
+   "evidence": "在 content/conlaw 检索「Re-examination|重新审查条款|重审条款|Dimick|additur|remittitur|Gasperini|不得重新审查」无结果；H-1 第 257–275 行「民事陪审」只讲前半句，指引到 civpro:E.1、K.2、M.4。规则在民事诉讼一科：civpro/K-1.md 第 606 行（K.2，条文两半句）、civpro/L-2.md 第 334 行（Redman）及其后关于新审、减额和增额的部分、civpro/E-1.md 第 566 行（Gasperini）。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "involuntary servitude 写“强制劳役”，C.2、I.1 写“强迫劳役”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "H.1 表“不经纳入而适用的主要保障”最后一行写“禁止奴隶制和强制劳役”。involuntary servitude 在 C.2（术语“**强迫劳役**（involuntary servitude）”，6 处）和 I.1（4 处，含加粗术语）都写“强迫劳役”。应改为“禁止奴隶制和强迫劳役”。",
+   "evidence": "H-1.md 检索“强制劳役”1 处（复核时约在第591行，文件正在修改）；C-1.md C.2“第十三修正案”各处及 C.6 征兵一项；I-1.md 第147、151、169、180行；全科“强制劳役”仅此一处。",
+   "lens": "consistency"
+  }
+ ],
+ "E-1": [
+  {
+   "file": "E-1",
+   "code": "E.3",
+   "topic": "司法豁免（官方提纲 IV.C 中的 judicial privileges and immunities）只有表格一行",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "行政（D.4）和国会（E.3）的豁免各有整节，司法豁免只有 E.3 表「三个分支人员的豁免」里一行（司法行为民事绝对豁免，除非明显完全没有管辖权，Stump；人事管理等行政行为至多有限豁免，Forrester）。建议在表后加一小段：\n（1）规则。法官就其司法行为享有绝对豁免，不承担民事赔偿责任，即使行为出于恶意、有严重的程序错误或者超出了权限（Bradley v. Fisher；Pierson v. Ray，§ 1983 诉讼同样适用；Stump v. Sparkman；Mireles v. Waco）。豁免是免于被诉，不只是免于赔偿。\n（2）两项例外。其一，行为不是司法行为：看它是不是通常由法官履行的职能、当事人是不是把法官当作法官来打交道（Stump）；解雇、降职法院工作人员是行政行为（Forrester v. White）；法院以制定规则的方式行事的，适用立法豁免的规则（Supreme Court of Virginia v. Consumers Union）。其二，法官明显完全没有管辖权：超越管辖权不够，须是对该类事项根本无权审理，例如遗嘱检验法官审判刑事案件。\n（3）豁免不及于的责任。刑事责任：法官受贿或故意侵犯宪法权利可以被起诉（O'Shea v. Littleton；Ex parte Virginia）。弹劾（E.4）。将来的禁令救济：Pulliam v. Allen (1984) 认定司法豁免不阻止针对法官的禁令和律师费；国会 1996 年修改 § 1983，对法官以司法身份所为的行为，只有在法官违反了确认判决或者无法获得确认救济时才可以发禁令。\n（4）比照司法职能的人员。检察官的公诉职能（表中已有）；证人就其证言，包括警察出庭作证和大陪审团证言（Briscoe v. LaHue；Rehberg v. Paulk）；行政法官和行使裁决职能的机关官员（Butz v. Economou）。法庭记录员没有绝对豁免（Antoine v. Byers & Anderson）。与法官共谋的私人不能分享法官的豁免（Dennis v. Sparks，I.1 已有）。\n（5）例题。州法官未经听证，单方批准一位母亲提出的对其未成年女儿实施绝育的申请，女儿成年后起诉法官——法官免责：批准申请是司法行为，普通管辖法院对此并非明显完全没有管辖权（Stump）。对照：法官因性别解雇缓刑官——行政行为，没有绝对豁免（Forrester）。",
+   "evidence": "在 content/conlaw 检索「Stump|Mireles|Pierson|Forrester|Pulliam|Briscoe|Ex parte Virginia|司法豁免|法官…豁免」：只有 E-1 第 771 行表中一行，以及 I-1 第 508 行一句（Dennis v. Sparks）。第三条法官的任期和薪俸保障在 E.4，已讲清楚，不在此列。",
+   "lens": "scope"
+  },
+  {
+   "file": "E-1",
+   "code": "E.2",
+   "topic": "“原审管辖权”应为“初审管辖权”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "E.2 例题“参议院委员会裁决州界”的分析写“州与州之间的争议可以由最高法院依原审管辖权审理（见 [[A.2]]）”。术语表为“Original Jurisdiction 初审管辖”，应改为“依初审管辖权审理”，依据同 A-1 条。",
+   "evidence": "E-1.md 检索“原审”1 处（复核时约在第595行，文件正在修改）；glossary/conlaw.tsv 第184行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "E-1",
+   "code": "E.4",
+   "topic": "总统免职权的用语与 D.1 不一致（“行使执行权的官员”“任意免职”）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "E.4 讲总统免职权时写“总统对行使执行权的官员有免职权（见 [[D.1]]）”（“第三条法官的保障”），图“总统对三类人员的免职权”写“行使执行权的官员 / 可以任意免职；国会不得设置‘因正当理由’的限制”，其下正文写“对行使执行权的官员，总统原则上可以任意免职（at will），不需要说明理由（*Myers v. United States*）”。D.1 是免职权的主节，术语是“**行政权**（executive power）”“行使行政权的官员”（11 处）和“不附理由**随时免职**（at will）”（6 处）；E-1 章首导语自己也写“把立法权、行政权和司法权分别交给国会、总统和联邦法院”，章首“本章的主导判例”表 *Trump v. Slaughter* 一行现已写作“行使行政权的官员须可由总统随时免职”。“执行权”在本科其他章专指国会依内战修正案执行条款享有的立法权（A.1、C.2、I.1、K.3）。应把 E.4 这三处改为“行使行政权的官员”“可以随时免职”“总统原则上可以随时免职（at will）”。E.1 的“国会不得自留执行权”指执行法律之权，可以保留。",
+   "evidence": "E-1.md 检索“行使执行权的官员”3 处、“任意免职”2 处（复核时约在第896、972、979行，文件正在修改），章首表 *Slaughter* 一行（约第156行）；D-1.md 第48、82、98、233、258、291、453行；A-1.md 第194行、C-1.md C.2、I-1.md 第151–158行、K-1.md 第1124行的“执行权”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "E-1",
+   "code": "E.3",
+   "topic": "总统刑事豁免写“核心宪法权力”，D.4 写“专属宪法权力”；subpoena 写作“传票”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "（1）E.3 表“三个分支人员的豁免”中总统一行写“刑事：核心宪法权力绝对豁免，其他职务行为至少推定豁免（*Trump v. United States*）”，并注明见 [[D.4]]。D.4 的规则框和图写的是“行使专属宪法权力的行为绝对不受刑事追诉”“专属宪法权力 / 绝对豁免”（英文 conclusive and preclusive constitutional authority）。两种说法都出自该判决，但同一类行为在两章用了两个名称，读者会以为是两个范畴。应照 D.4 改为“刑事：专属宪法权力范围内的行为绝对豁免，其他职务行为至少推定豁免”。（2）E-1 有 5 处把 subpoena 写作“传票”：章首导语“国会以调查传票调取总统个人信息”，章首“这三种做法以外……各院进行调查、签发传票”，E.2“进行调查并签发传票（见 [[C.5]]）”，E.3“执行调查传票（*Eastland*）”“委员会签发传票（*Eastland*）”。民诉、证据术语表为“Subpoena 传唤令”，“传票”是 Summons；本科 P.2 用“传唤令”。应改为“传唤令”，与 C.5、D.4、O.12、Q-1 同步（理由和替代方案见 D-1、Q-1 条）。",
+   "evidence": "E-1.md 检索“核心宪法权力”1 处（复核时约在第786行）、“传票”5 处（约第10、123、497、636、648行，文件正在修改）；D-1.md 第886–888行规则框及英文、第912行图；glossary/civpro.tsv 第551、560行。",
+   "lens": "consistency"
+  }
+ ],
+ "O-1": [
+  {
+   "file": "O-1",
+   "code": "O.2",
+   "topic": "政治言论（官方提纲 VI.A.2.h）缺两条常考规则：法官候选人的言论、创制提案的签名征集",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "政治言论的主体内容教材已有（竞选资金 O.3、投票站周围拉票 Burson、投票站内着装 Mansky、匿名传单 McIntyre、联署书公开 Doe v. Reed、政府雇员的政治活动）。只缺两条，而且 O.2「严格审查」一段现在对法官选举只给了例外、没有给原则：\n（1）法官候选人的言论。州司法行为准则禁止法官候选人表明自己对有争议的法律或政治问题的看法，是对核心政治言论的内容限制，适用严格审查，违宪（Republican Party of Minnesota v. White, 2002）。州既然选择用选举产生法官，就不能不让候选人谈选民关心的问题；「公正」如果指对当事人没有偏见，该规则并不针对当事人，如果指对法律问题没有成见，则不是迫切的利益。Williams-Yulee（禁止法官候选人亲自募款，维持）是这一原则之下少见的例外：利益是维护公众对司法廉正的信心，禁令很窄，竞选委员会仍可募款。在「通过严格审查的情形很少」一段的 Williams-Yulee 之后补上这一对照。\n（2）创制提案和联署的征集。为创制提案征集签名是核心政治言论。州不得禁止付酬雇人征集签名（Meyer v. Grant, 1988）；不得要求征集人必须是本州登记选民、佩戴写有姓名的胸牌，或者逐人公开受雇征集人的姓名和报酬（Buckley v. American Constitutional Law Foundation, 1999）；可以要求征集人提交载明姓名住址的宣誓书，也可以公开联署书（Doe v. Reed，Q.2 已讲）。\n（3）可以顺带各一句：州不得把选举日当天刊登呼吁投票的社论定为犯罪（Mills v. Alabama, 1966）；候选人的竞选承诺不能当作贿选处罚（Brown v. Hartlage, 1982）。\n放在 O.2「严格审查」或 O.3 开头均可，并在 K.3 的选票准入处留指引。",
+   "evidence": "在 content/conlaw 检索「Republican Party of Minnesota|Meyer v. Grant|American Constitutional Law Foundation|Mills v. Alabama|Brown v. Hartlage|法官选举|司法选举」无结果；O-1 第 556 行只有 Burson 和 Williams-Yulee。其余政治言论内容已核对在位：O-1 第 134–143 行（McIntyre）、O.3（第 693 行起）、Q-1 第 820 行（Doe v. Reed）、Q-1 第 404 行（政治任用）。",
+   "lens": "scope"
+  },
+  {
+   "file": "O-1",
+   "code": "O.2",
+   "topic": "法官候选人的竞选言论：Republican Party of Minnesota v. White 与 Williams-Yulee 的对照",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "O.2「严格审查」一段举了 *Williams-Yulee*（禁止法官候选人亲自募集竞选捐款，通过严格审查），没有与它成对出现的 *Republican Party of Minnesota v. White*（2002）。应补：州的司法行为准则禁止法官候选人（包括寻求连任的在任法官）就有争议的法律或政治问题宣布自己的观点（announce clause）的，是按内容限制竞选言论，而关于公职候选人资格的言论处于第一修正案保护的核心，适用严格审查，违宪。理由分三层：如果“公正”指对当事人没有偏见，该规定针对的是议题而不是当事人，没有精确剪裁；如果指对法律问题没有先入之见，这不是迫切利益，法官不可能也不应当对法律问题毫无看法；如果指保持开放的心态，规定只管竞选期间，候选人在参选之前和当选之后发表同样的观点都不受限制，涵盖严重不足，说明它并非为这一利益而设。州选择以选举产生法官，就不能同时不许候选人谈论选举所涉的议题。对照：*Williams-Yulee*（2015）中，禁止法官候选人亲自向人募集竞选捐款，服务于公众对司法廉正的信心这一迫切利益，限制的范围又很窄（候选人仍可通过竞选委员会募款，可以就任何议题发言），是少数通过严格审查的例子。题目常把两者放在一起：限制候选人说什么的违宪，限制候选人亲自开口要钱的合宪。当事人对法官的大额竞选支持引起的回避问题属于正当程序（*Caperton*，教材已有）。",
+   "evidence": "检索 Republican Party of Minnesota、announce、司法选举、法官候选人 在 content/conlaw/*.md 只命中 O-1.md 第 556 行（Williams-Yulee）。判决要旨核对自 Cornell LII /supremecourt/text/536/765。",
+   "lens": "mbe"
+  },
+  {
+   "file": "O-1",
+   "code": "O.1",
+   "topic": "商标注册的内容限制：按内容但观点中立的姓名条款合宪（Vidal v. Elster, 2024）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "O.1「政府言论与私人言论的界限」写商标是私人言论，禁止注册贬损他人的商标（*Tam*）或不道德、有伤风化的商标（*Brunetti*）都构成观点歧视，没有 2024 年的 *Vidal v. Elster*，读者容易推出“商标注册的内容限制一律违宪”。应补一句：《兰哈姆法》的姓名条款（`15 U.S.C. § 1052(c)`）规定，未经本人书面同意，不得把足以识别某一在世个人的姓名注册为商标；申请人要注册讽刺政治人物的 TRUMP TOO SMALL 被拒。最高法院一致认定该条款合宪（理由有分歧）：它按内容区分（看商标是否含有他人姓名），但不区分观点，对被提到的人是褒是贬都须经其同意；商标法自始就按内容设限，对姓名的限制有长久的历史和传统，这类按内容但观点中立的商标注册限制不必经受严格审查。判决范围很窄，没有为一切观点中立的商标限制确立统一的检验。对照：*Tam*、*Brunetti* 中的条款按观点区分，所以违宪。拒绝注册并不禁止申请人使用该标志。",
+   "evidence": "检索 Vidal、Elster、姓名条款 在 content/conlaw/*.md 无命中；O-1.md 第 278、281 行只有 Matal v. Tam 与 Iancu v. Brunetti。判决要旨核对自 Cornell LII /supremecourt/text/22-704；条文核对自 /uscode/text/15/1052。",
+   "lens": "mbe"
+  },
+  {
+   "file": "O-1",
+   "code": "O（章首“分析顺序”，在 O.1 之前）",
+   "topic": "言论自由的分析顺序没有“表面挑战”这一步（事前限制、模糊、过宽）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "O-1.md:73–76 的四步顺序是：州行为、是否表达、是否属于不受保护的类别、确定审查标准（内容基于或中立、论坛、专门规则）；O-1.md:52–71 的流程图也只有这四个节点。模糊和过宽只出现在随后的表格里（O-1.md:99），事前限制和许可裁量只在第 4 步末尾作为“专门规则”带过。加州论述题的言论自由题多以市条例、许可条例、公园或学校的禁令为事实，答卷通常要先对条文本身提出表面挑战，再进入内容和论坛分析；Content Map 也把 Vagueness/overbreadth 和 Prior restraint 与内容分类、公共论坛并列。O.14、O.14(a)、O.15 的规则写得完整，但章首的顺序没有提示考生去写这一步。建议在第 3 步和第 4 步之间加一步，并在流程图“确定审查标准”之前加一个节点：\n“检查法律本身的缺陷（表面挑战）。不论言论的内容和场所，下面三项任何一项成立，法律即可整体无效，论述题应当各写一段：（a）事前限制：法律是否要求先取得许可，或者以禁令事先禁止；许可制度有无具体、客观、明确的标准，是否把发证与否交给官员裁量（见 [[O.14]]、[[O.14(a)]]）。（b）模糊：普通人能否知道什么被禁止，执法者有无标准（见 [[O.15]]）。（c）过宽：是否把相当数量受保护的言论一并禁止（见 [[O.15]]）。”\n英文：Before selecting the level of scrutiny, test the law on its face: a speech restriction may be invalid as a prior restraint lacking narrow, objective, and definite standards, as void for vagueness, or as substantially overbroad.",
+   "evidence": "读了 O-1.md:48–101（分析顺序、流程图 JSON 和审查标准汇总表）：四步和图节点都没有模糊、过宽；grep “表面挑战” 在 O-1.md 只有 1 处（不在章首）。O-3.md:496–959（O.14(a)、O.15）逐段读过，规则本身齐全，所以只报顺序上的缺口。scope/conlaw.txt 第 62–63 行把 Vagueness/overbreadth、Prior restraint 单列。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-1",
+   "code": "O.4(b)",
+   "topic": "慈善募捐的规制：缺 Schaumburg、Munson、Riley、Madigan",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "现状：募捐只有零散的落点：O-2.md:771 一句“慈善募捐……享有完全的保护”，O-3.md:534 表内的 *Cantwell*，论坛部分的 *Heffron*、*Kokinda*、*ISKCON v. Lee*（O-1.md:639、939、1151），上门宣传的 *Martin*、*Watchtower*（O-1.md:1290–1291）。规制募捐本身的主导判例全科没有。上门或街头募捐的许可条例是论述题的常见事实，建议在 O.4(b)“自己的财产与住户的意愿”之后加一段“募捐的规制”：\n（1）定性：为慈善、宗教、政治事业募捐与传播信息、宣传主张交织在一起，是受完全保护的言论，不是商业言论，不适用 Central Hudson 检验（*Village of Schaumburg v. Citizens for a Better Environment*，1980）。\n（2）按筹款成本比例设限，违宪：条例禁止用于慈善目的的款项不足 75% 的组织上门或街头募捐（*Schaumburg*）；州法禁止筹款费用超过募得款项 25% 的慈善组织募捐，设有豁免程序也不行（*Secretary of State of Maryland v. Joseph H. Munson Co.*，1984）；按职业募捐人收费比例推定收费“不合理”的三档制度（*Riley v. National Federation of the Blind of North Carolina*，1988）。理由：筹款成本高不等于欺诈，倡导型或新设的组织成本本来就高；防止欺诈可以用负担更小的办法。\n（3）强制披露：要求职业募捐人在开口募捐之前主动告知过去 12 个月实际交给慈善组织的款项比例，是按内容强制的言论，通不过严格审查（*Riley*）。州可以要求募捐人登记并提交财务报告、由州公布，可以要求如实回答捐款人的询问。\n（4）许可：发证与否不得交给官员裁量，也不得没有决定期限（*Cantwell*；*Riley*；见 [[O.14(a)]]）。\n（5）欺诈：州可以依反欺诈法追究募捐人明知的虚假或误导性陈述，例如谎称大部分捐款用于慈善；留成比例高本身不是欺诈（*Illinois ex rel. Madigan v. Telemarketing Associates*，2003）。\n（6）场所：在非公共论坛可以合理地禁止当面募捐，见 [[O.4(a)]]。\n英文规则：Charitable solicitation is fully protected speech, not commercial speech. A state may not bar solicitation by organizations whose fundraising costs exceed a fixed percentage of receipts, nor compel professional fundraisers to disclose at the point of solicitation the percentage of donations they retain; it may require registration and financial reporting and may prosecute knowingly false representations about how donations will be used.",
+   "evidence": "grep “Schaumburg|Munson|Riley v. National|Madigan” 全科 0 次；grep “募捐|solicit|招揽” 逐条看过（O-1.md、O-2.md、O-3.md、N-1.md、Q-1.md），只有上述零散落点。Riley 的三项判示在 LII（/supremecourt/text/487/781）核对过。",
+   "lens": "essay"
+  },
+  {
+   "file": "O-1",
+   "code": "O.2",
+   "topic": "法官候选人的言论：有 Williams-Yulee，缺 Republican Party of Minnesota v. White",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "O-1.md:556 举了 *Williams-Yulee*（禁止法官候选人亲自募款，通过严格审查），但没有与之成对的 *Republican Party of Minnesota v. White* (2002)，全科 0 次出现。加州法官由选举产生，这一对判例容易出现在言论自由与职业责任的交叉题里。在 O.2“严格审查”举例处加两句：\n州的司法行为准则禁止法官候选人就有争议的法律或政治问题表明自己的观点（announce clause），是按内容限制核心的政治言论，适用严格审查，违宪。如果“公正”指对当事人不偏不倚，这一禁令针对的是议题而不是当事人，没有精确剪裁；如果“公正”指对法律问题没有成见，那不是迫切利益（*White*）。相反，禁止法官候选人亲自向人募集竞选捐款可以维持，因为它直接服务于公众对司法廉正的信任，并且只限制一种募款方式（*Williams-Yulee*）。法官因一方当事人的巨额竞选支持而必须回避的规则见 [[J.2]] 的 *Caperton*。\n英文规则：A state may not bar candidates for judicial office from announcing their views on disputed legal or political issues, but it may prohibit them from personally soliciting campaign contributions.",
+   "evidence": "grep “Republican Party of Minnesota” 全科 0 次；grep “Williams-Yulee” 只有 O-1.md:556；grep “法官候选人|法官选举|法官的竞选” 只有 O-1.md:556 和 J-1.md:897（Caperton）。",
+   "lens": "essay"
+  }
+ ],
+ "C-1": [
+  {
+   "file": "C-1",
+   "code": "C.5",
+   "topic": "第十四修正案公民身份条款（出生公民权）与 Trump v. Barbara（2026）",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "全科只有 C.5「归化与移民」末尾一句（“在美国出生或归化并受其管辖的人，依第十四修正案是美国公民”），没有点出条款名称，没有解释“受其管辖”和例外，也没有 2026 年的主导判例；加州官方范围在第十四修正案下单列 Citizenship clause。建议把这一句扩写成 C.5 内的一个小标题「公民身份条款」，并在 M.2 开头加一句交叉引用。应写入：（1）条文与地位：第十四修正案第 1 款第一句规定，凡在合众国出生或归化、并受其管辖的人，都是合众国公民和其居住州的公民（All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside）。它推翻 *Dred Scott v. Sandford*（1857），把普通法的出生地主义（jus soli）写入宪法；出生公民身份来自宪法本身，国会立法和总统的行政命令都不能缩减。（2）两项要件：出生在美国境内；出生时“受其管辖”，指受美国的统治权力和法律约束，不是指父母对美国负有政治效忠。父母的国籍、移民身份、在美国有无住所（domicile）都不相干。（3）判例：*United States v. Wong Kim Ark*（1898）——父母是中国籍居民、依当时法律不得归化，本人出生在旧金山，生而为美国公民。*Trump v. Barbara*（No. 25-365，2026 年 6 月 30 日，Roberts 首席大法官执笔）——父母非法居留或者只是临时居留的，在美国出生的子女同样“受其管辖”，出生即为公民；2025 年 1 月 20 日第 14160 号行政命令否认这两类子女的公民身份，与公民身份条款不符。判决明确拒绝以父母在美国有住所为条件，并指出“管辖”沿用 *Schooner Exchange v. McFaddon* 的含义，即一国在其领土内的完整统治权。（4）狭窄的例外（不“受其管辖”）：外国大使、公使等享有外交豁免者的子女；敌军占领美国领土期间占领者所生的子女；历史上出生在部落主权之下的印第安部落成员（*Elk v. Wilkins*, 1884），这一类现已由国会立法给予出生公民身份（`8 U.S.C. § 1401(b)`）。（5）与归化权的分界：在美国境外出生、因父母是美国公民而取得国籍的人，公民身份来自国会立法而不是第十四修正案，国会可以附加在美国居住满一定年限等条件，不满足即丧失（*Rogers v. Bellei*, 1971）。（6）丧失：宪法上的公民身份只能因本人自愿放弃而丧失（*Afroyim v. Rusk*，教材已有）；政府须证明当事人不仅自愿实施了法定的脱籍行为，而且有放弃国籍的意思，证明标准可以是优势证据（*Vance v. Terrazas*, 1980）。归化公民与出生公民地位平等，国会不能规定归化公民回原籍国连续居住三年即丧失国籍（*Schneider v. Rusk*, 1964）；以欺诈或非法手段取得的归化可以撤销。（7）州公民身份：合众国公民在哪个州居住就是哪个州的公民，州不能按居住时间长短把公民分成等级（与 M.2 的 *Saenz v. Roe* 衔接）。（8）答题提示：题目给出国会立法或总统命令规定“父母无合法身份或仅持临时签证者在美国出生的子女不是公民”，结论是违宪，依据是公民身份条款，不是平等保护或正当程序；只需排查外交官子女等例外。",
+   "evidence": "在 content/conlaw/*.md 检索 Wong Kim Ark、Barbara、Citizenship Clause、公民身份条款、出生公民、jus soli、出生地、属地、Dred Scott、Bellei、Terrazas、Schneider v. Rusk、Elk v. Wilkins 均无命中；唯一相关文字是 content/conlaw/C-1.md 第 968 行一句；M-1.md 的 M.2（第 259 行起）只讲特权或豁免条款。其他各科也无命中。content/scope/conlaw.txt 第 125 行列有 Citizenship clause。判决内容核对自 Cornell LII：/supremecourt/text/25-365（Trump v. Barbara 判决要旨与表决）、/supremecourt/text/401/815（Rogers v. Bellei）、/supremecourt/text/444/252（Vance v. Terrazas）、/uscode/text/8/1401。",
+   "lens": "mbe"
+  },
+  {
+   "file": "C-1",
+   "code": "C.4",
+   "topic": "开支权：条件只约束自愿并知情接受的人，未同意的个人不承担个人赔偿责任（Landor, 2026）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "C.4「条件明确及其后果」讲到违反条件通常导致停拨款项、私人能否依 § 1983 起诉（*Gonzaga*、*Talevski*、*Medina*），没有 2026 年的 *Landor v. Louisiana Department of Corrections and Public Safety*（No. 23-1197，2026 年 6 月 23 日，6 比 3，Gorsuch 执笔）。应补一项后果：（1）规则：开支权不是规制行为的权力。国会可以给拨款附条件，接受者违反条件的，通常的后果是终止拨款；终止拨款以外的制裁（例如允许私人起诉索赔），只能加在自愿并且知情地同意承担的人身上（合同类比，*Pennhurst*）。因此，依开支权制定的法律不能使没有与联邦政府达成协议的个人以个人身份（personal capacity）承担赔偿责任。（2）案情与结论：州监狱的狱警强行剃掉一名拉斯塔法里教徒囚犯的头发，囚犯依 RLUIPA（作为接受联邦经费的条件适用于州监狱系统）起诉狱警个人请求赔偿。接受拨款的是州监狱系统，狱警个人不是协议的当事人，也没有人主张他们同意过应诉，诉讼不能对狱警个人进行。（3）被否定的四个理由：狱警是接受者的代理人（本人违约，代理人不因此对第三人负责）；*Dole* 的各项要求已经满足（那些要求是在自愿、知情的同意之外另加的，不能替代同意）；狱警的工资里有联邦的钱（照此推论，只要有一分钱联邦经费流到某人手里，国会就能直接规制他，等于一般治安权）；必要且适当条款（*Sabri v. United States* 允许国会处罚对受资助机构人员的贿赂，是为了保护联邦经费不被侵蚀；对未同意的个人设诉因，保护的不是经费）。（4）与已有内容的衔接：州接受 RLUIPA 经费不等于放弃对金钱赔偿的主权豁免（*Sossamon v. Texas*，A.1 已引用）；加上本案，RLUIPA 之下对州和州官员实际上只剩禁令和确认判决。RFRA 不是开支权立法，联邦官员可以被以个人身份请求赔偿（*Tanzin v. Tanvir*, 2020）。建议在 N.2「制定法上的保护」表格中 RLUIPA 一行的说明栏加一句交叉引用。（5）答题提示：题目问国会能否凭开支权直接给没有接受拨款的私人或州雇员设定义务和赔偿责任，答案是否定的；要这样做须另有商业条款、第十四修正案第 5 款等规制权作依据。",
+   "evidence": "检索 Landor、Tanzin、Sabri、personal capacity 在 content/conlaw/*.md 无命中（Sossamon 只见于 A-1.md 第 168 行）；content/conlaw/C-1.md 第 806–853 行的后果部分止于 Medina（2025）；N-1.md 第 896–908 行的 RLUIPA 说明未涉及救济。判决核对自 Cornell LII /supremecourt/text/23-1197（要旨与表决）、/supremecourt/text/541/600（Sabri）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "C-1",
+   "code": "C.5",
+   "topic": "第十四修正案公民身份条款（出生公民权）：只有一句话，未收 Wong Kim Ark 和 2026 年的 Trump v. Barbara",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：公民身份条款是加州 Content Map 单列的一项（VII.D.1），全科只有 C-1.md:968 一句（出生或归化并受管辖者是公民；国会不能取消国籍，*Afroyim*）。没有要件和例外，没有 *Wong Kim Ark*，也没有 2026 年 6 月 30 日的 *Trump v. Barbara*；教材其他章已收同月的 *Slaughter*、*Cook*、*NRSC*、*B.P.J.*，此案漏收。建议把 C.5“归化与移民”里的这一句扩成小标题“公民身份条款”，并在 M.2“美国公民身份的权利”加交叉引用。应写入：\n（1）条文：`U.S. Const. amend. XIV, § 1` 第一句，All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside。它推翻 *Dred Scott v. Sandford*，把普通法的出生地原则（jus soli）写入宪法；美国公民住在哪个州就是哪个州的公民，州不能另设条件。\n（2）要件两项：在美国出生（或归化）；受美国管辖。“受管辖”指受美国的统治权和法律约束，不看父母的国籍、住所或移民身份。例外很窄：外国外交官的子女；敌军占领区内敌方人员的子女；历史上属于印第安部落成员的人（*Elk v. Wilkins*，1884；后由国会立法赋予公民身份，现 `8 U.S.C. § 1401(b)`）。\n（3）*United States v. Wong Kim Ark* (1898)：父母是在美国有住所的中国公民、依当时法律不能归化，本人生于旧金山，生来就是美国公民。\n（4）*Trump v. Barbara* (2026)：第 14160 号行政命令规定，父母非法居留或只是临时居留的，其在美国出生的子女不“受美国管辖”、不是公民。最高法院维持了禁止执行该命令的初步禁令：这些子女受美国管辖，依公民身份条款生来就是公民；条款沿用普通法规则，没有“父母须在美国有住所”的要求，*Wong Kim Ark* 也不能作这样的限缩解读。法院意见由首席大法官 Roberts 撰写（Sotomayor、Kagan、Barrett、Jackson 加入），Kavanaugh 同意判决结果并部分反对，Thomas、Alito、Gorsuch 反对。\n（5）丧失：依条款取得的公民身份，国会和总统都不能剥夺，只能由本人自愿放弃（*Afroyim*；放弃的意图由政府以优势证据证明，*Vance v. Terrazas*）。\n英文规则：Under the Citizenship Clause, every person born in the United States and subject to its jurisdiction is a citizen at birth, regardless of the parents' citizenship, domicile, or immigration status. The only exceptions are children of foreign diplomats, children of enemy forces in hostile occupation, and, historically, members of Indian tribes. Citizenship so acquired cannot be withdrawn by Congress or the President; it is lost only by voluntary relinquishment.\n答题提示：行政命令或州法按父母的身份否认出生公民权的，直接依公民身份条款认定违宪，不必进入平等保护的审查档次。",
+   "evidence": "在 content/conlaw/*.md 中 grep “Wong Kim Ark|Trump v. Barbara|公民身份条款|Citizenship Clause|出生公民|jus soli|Dred Scott|Elk v. Wilkins|Terrazas” 全部 0 次；相关内容只有 C-1.md:968 一句，M-1.md:262–273（M.2）只讲特权或豁免条款。scope/conlaw.txt 第 125 行列有 Citizenship clause。在 www.law.cornell.edu/supremecourt/text/25-365 读了 Trump v. Barbara 的判决提要（2026-06-30 判决，Affirmed），要旨和表决情况据此核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-1",
+   "code": "C.2",
+   "topic": "第十五修正案执行权的范围：C.2 的说法与 K.3（*Louisiana v. Callais*）不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "C.2“第十五修正案”小节说，最高法院“也曾认可国会禁止只有歧视效果、未能证明歧视目的的投票做法（*City of Rome v. United States*）”，随后讲限度时只举了 *Shelby County v. Holder*。读者由此得到的结论是：国会可以依第十五修正案第 2 款禁止只有歧视效果的投票做法。K.3 对现行法的表述相反：2026 年的 *Louisiana v. Callais*“第十五修正案只禁止有意的歧视，国会的执行立法不能把单纯的差别影响定为违法；因此，只有在全部情况足以有力地推断存在有意歧视时，第 2 条才成立责任”，并明说“‘依《投票权法》只需证明歧视性的结果、与意图无关’这一概括已不准确”。两节对同一项权力的范围说法不一致，C-1 全章没有提到 *Callais*。C.2 应与 K.3 对齐：把 *City of Rome* 一句写成历史性的陈述（1980 年的 *City of Rome* 曾维持《投票权法》只看歧视效果的预先审查标准），并在“这项权力也有限度”一段补上第二项限度：“2026 年的 *Louisiana v. Callais* 认定，第十五修正案只禁止有意的歧视，国会的执行立法不能把单纯的差别影响定为违法；《投票权法》第 2 条只在全部情况足以有力推断存在有意歧视时成立责任（见 [[K.3]]）。”C.2 规则框和表“三条内战修正案及其执行条款”里“禁止投票中的种族歧视”的概括可以保留。注意：C.2 对 *City of Rome* 的描述本身与判决相符（已在 Cornell 核对 446 U.S. 156）；*Callais* 2026 年的判决文本在 Cornell 上查不到，该案页面（/supremecourt/text/24-109）只有 2025 年 6 月 27 日恢复辩论的命令。本条只确认两章不一致，改 C.2 之前请先确认 K.3 对 *Callais* 的表述，以 K.3 的最终表述为准。",
+   "evidence": "C-1.md“#### 第十五修正案”小节三段（复核时约在第534–538行，该文件正在修改，行号以文字为准），全章检索 Callais 为 0；K-1.md 第368、1312、1363–1369、1379、1389行；其余各章无 Callais；Cornell /supremecourt/text/446/156 载有“the Act's ban on electoral changes that are discriminatory in effect is an appropriate method of promoting the Fifteenth Amendment's purposes”；Cornell /supremecourt/text/24-109 仅载 2025-06-27 命令和 Thomas 大法官的异议。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.2",
+   "topic": "disability 在 C-1 写“残障”，本科其他各章写“残疾”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C-1 把作为歧视理由或分类的 disability 写作“残障”，复核时共 9 行 10 处：章首表“常见联邦立法与最直接的权力依据”（“基于性别、宗教、年龄、残障、性取向的歧视”），C.1“私人歧视与商业条款”及例题“本地房东拒租”，C.2“第十三修正案”（“基于性别、宗教、年龄、残障或性取向的私人歧视”）、“一致性与相称性的判断”（“年龄、残障（*City of Cleburne*）”“《美国残疾人法》第一章禁止雇主的残障歧视，第二章禁止公共服务中的残障歧视”，同一句里法名用“残疾”、歧视理由用“残障”）、表“反歧视立法可以依据的权力”、陷阱“以第十四修正案支持对私人的规制”，C.4 例题“修缮旧法院的补助”。本科其他各章一律写“残疾”：A.1“残疾分类只受合理依据审查”（*Garrett*），K.1“年龄、财富、残疾”“残疾（*City of Cleburne*）”，I.1 加州框，N.1“种族、性别、年龄、残疾等就业歧视请求”。K.1 是讲分类和审查标准的主节，C-1 应统一改为“残疾”（“残疾歧视”“残疾分类”）。本科术语表没有这一条；不动产术语表有“Disability 残障”，统稿时如果全书改取“残障”，则 A-1、I-1、K-1、N-1 的分类用语一并改，《美国残疾人法》的法名不变。无论取哪一个，本科各章须一致。",
+   "evidence": "C-1.md 检索“残障”（复核时在第86、196、201、370、449、459、549、554、847行附近，文件正在修改，行号以文字为准）；A-1.md 第225行；K-1.md 第99、148、611、824行；I-1.md 第825行；N-1.md 第857行；glossary/property.tsv 第106行；conlaw.tsv 无 disability 条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.1",
+   "topic": "Controlled Substances Act 在 C.1 译《受控物质法》，N.2 和刑法科译《管制物质法》",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.1 把 Controlled Substances Act 译作《受控物质法》：“实质影响与聚合原则”写“联邦《受控物质法》（Controlled Substances Act）则一律禁止”，例题“自制的野草茶”写“禁令又是《受控物质法》这一综合规制方案的必要部分”。N.2 例题“联邦禁毒法与宗教用茶”两处写《管制物质法》；刑法科也写《管制物质法》（criminal/F-1 第404行），并以“管制物质”“**管制物质类似物**（controlled substance analogue）”为通用术语。同一部法律在本科内有两个译名。应统一为《管制物质法》：C.1 两处改为“联邦《管制物质法》（Controlled Substances Act）”“《管制物质法》这一综合规制方案”。G.3 同样要改（另条）。",
+   "evidence": "C-1.md 检索“受控物质法”2 处（复核时约在第176、246行）；G-2.md 第166行；N-1.md 第913、915行；criminal/F-1.md 第404行，criminal/C-3.md 第635–705行“管制物质”；各科术语表无此条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.5",
+   "topic": "subpoena 写作“传票”（1 处）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.5“必要且适当条款”列举国会的附带权力时写“为立法的需要进行调查、举行听证、发出传票”。民诉、证据术语表为“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons；本科 P.2 用的是“传唤令”。应改为“发出传唤令”，与 D.4、E-1、O.12、Q-1 同步（理由和替代方案见 D-1、Q-1 条）。",
+   "evidence": "C-1.md“为立法的需要进行调查、举行听证、发出传票”一句（复核时约在第1073行）；glossary/civpro.tsv 第551、560行；P-1.md 第795行。",
+   "lens": "consistency"
+  }
+ ],
+ "D-1": [
+  {
+   "file": "D-1",
+   "code": "D.1",
+   "topic": "藐视国会与追诉裁量专属行政部门",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "C.5 只有一句“为立法的需要进行调查、举行听证、发出传票”（*Watkins*），D.4「国会的传票」讲 *McGrain* 和 *Mazars*，D.1「执行法律与行政命令」讲忠实执行条款，但都没有写证人拒绝作证的后果，也没有正面写是否追诉由行政部门决定（只在 D.4 讲总统刑事豁免时提到“决定司法部调查和起诉哪些案件”）。这是 MBE 的老题型：众议院指令司法部长起诉藐视国会的证人，司法部长拒绝在起诉书上签字。应补两段。D.1「执行法律与行政命令」之下：决定是否调查、起诉某人是行政权的核心，行政部门对此有专属的权力和裁量（*United States v. Nixon*）；国会可以规定罪名和移送程序，但不能命令司法部长起诉特定的人，法院也不能强制起诉，行政机关不执法的决定推定不受司法审查（*Heckler v. Chaney*；与 B.1 已有的 *Linda R.S.*、*United States v. Texas* 衔接）。裁量的界限：不得基于种族、宗教或行使宪法权利而选择性起诉，主张者须证明歧视的效果和歧视的目的（*Yick Wo*；*Wayte v. United States*；*United States v. Armstrong*）。D.4「国会的传票」或 C.5 调查权一项之下：（1）藐视国会（contempt of Congress）：被国会任一院或其委员会传唤的证人，故意不到场，或者到场后拒绝回答与调查事项有关（pertinent）的问题的，构成轻罪（`2 U.S.C. § 192`，罚金 100 至 1,000 美元，监禁 1 至 12 个月），由该院议长把事实移送联邦检察官提交大陪审团（`2 U.S.C. § 194`）；各院另有自行拘押藐视者的固有权力（*Anderson v. Dunn*；*McGrain*）。（2）证人的抗辩：调查不在委员会的授权范围之内，或者与国会可以立法的事项无关，所问问题与调查事项的关联没有向证人说明（*Watkins*）；不自证其罪的特权；第一修正案的利益须与国会的调查利益权衡（*Barenblatt v. United States*）；行政特权。国会不能为揭露而揭露。（3）答题提示：问“司法部长拒绝起诉是否合法”，答案是合法，因为起诉决定是专属的行政行为；问“证人最有力的抗辩”，答案是所问事项与国会可以立法的事项无关。",
+   "evidence": "检索 藐视国会、contempt of Congress、Barenblatt、Anderson v. Dunn、Heckler v. Chaney、Wayte、United States v. Armstrong、起诉裁量、prosecutorial discretion 在 content/conlaw/*.md 无命中；相关文字只有 C-1.md 第 1066 行、D-1.md 第 109 行（忠实执行条款）、第 950 行（豁免语境）、第 1030 行（McGrain），B-1.md 第 211 行（Linda R.S.）。条文核对自 Cornell LII /uscode/text/2/192、/uscode/text/2/194。",
+   "lens": "mbe"
+  },
+  {
+   "file": "D-1",
+   "code": "D.3",
+   "topic": "*Hamdi* 的程序要求引到 [[J.2]]，内容在 J.3",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "D.3“战时拘押与军事法庭”写“被拘押的美国公民仍受正当程序保护，政府必须告知把他列为敌方战斗人员的事实依据，并给他在中立的裁决者面前反驳的公平机会（见 [[J.2]]）”。J.2 没有 *Hamdi*，也没有敌方战斗人员的内容；这一规则在 J.3“被认定为敌方战斗人员的美国公民”和表“军事羁押与审判中的宪法保障”。C.6 讲同一内容时引的是 [[J.3]]。应改为“（见 [[J.3]]）”。",
+   "evidence": "D-1.md 第869行；J-1.md 中 *Hamdi* 只出现在第1209、1219行（J.3 自第979行起）；C-1.md C.6“各类剥夺所需的程序见 [[J.3]]”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "D-1",
+   "code": "D.3",
+   "topic": "敌方战斗人员的 detention 在 D.3 写“拘押”，C.6、J.3 写“羁押”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "D.3 对敌方战斗人员的 detention 一律写“拘押”，共 6 行 9 处：*Youngstown* 三类对照表 *Hamdi* 一行（“包括拘押敌方战斗人员；拘押有依据”）、小标题“战时拘押与军事法庭”、图中“作为敌方战斗人员拘押”“国会已经授权拘押”“被拘押者有权申请人身保护令”、正文“使拘押敌方战斗人员有了依据”“被拘押的美国公民”、陷阱“公民被拘押而得不到申辩的机会”。讲同一批判例（*Hamdi*、*Boumediene*）的 C.6 和 J.3 一律写“羁押”（“羁押敌方战斗人员”“被羁押者”“羁押程序”），全科其余各章也只用“羁押”。应把 D.3 的“拘押”统一改为“羁押”，小标题改为“战时羁押与军事法庭”。",
+   "evidence": "D-1.md 第732、838、850、862、869、880行；C-1.md C.6“被认定为敌方战斗人员的美国公民”及图“羁押美国公民的程序要求”；J-1.md 第1209–1227行；全科“拘押”只出现在 D-1，“羁押”40 处分布于 B、C、G、H、I、J、P 各章；术语表无此条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "D-1",
+   "code": "D.4",
+   "topic": "subpoena 写作“传票”，与 P.2 的“传唤令”及民诉、证据术语表不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "D-1 把 subpoena 一律写作“传票”，共 17 行 30 处，除章首导语“各类传票面前受到的保护”外都在 D.4：*United States v. Nixon* 一段“申请法院签发传票调取”，小标题“州大陪审团的传票”“国会的传票”及其下各段和四项考虑，例题，表“联邦刑事审判的传票 | 州大陪审团的传票 | 国会委员会的传票”，陷阱。民诉和证据两科的术语表都是“Subpoena 传唤令”，“传票”在民诉术语表里是 Summons；本科 P.2 用的是“传唤令”。AUTHORING.md 要求同一概念全书只用一个译名。应把这 30 处“传票”改为“传唤令”（小标题改为“州大陪审团的传唤令”“国会的传唤令”，“传票权”改为“签发传唤令的权力”）。C.5、E-1、O.12、Q-1 同步修改（另条）；如果统稿时决定本科保留“传票”，则反过来只改 P.2 那一处。",
+   "evidence": "D-1.md 第10、1017、1022、1024、1026、1028、1030、1032、1035、1036、1037、1039、1042、1044、1049、1059、1063行；glossary/civpro.tsv 第551、560行，glossary/evidence.tsv 第197行；P-1.md 第795行。",
+   "lens": "consistency"
+  }
+ ],
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A.2",
+   "topic": "Original Jurisdiction 的译名：正文和节标题用“原审管辖”，术语表是“初审管辖”",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "A-1 通篇把 original jurisdiction 写作“原审管辖”，共 26 行：章首结构图（“A.2 最高法院的管辖 / 原审与上诉”“原审管辖由宪法限定”“另有原审管辖”）和分析步骤，A.1“州与州之间的诉讼由最高法院行使专属的原审管辖”，A.2 节标题“最高法院的原审与上诉管辖及国会的控制”、小标题“原审管辖”、术语定义“**原审管辖**（original jurisdiction）”、图“最高法院原审管辖的分类”、例题“县提起的原审诉讼”、图中“原审起诉”、陷阱“原审与上诉的区分”等。本科术语表和民诉术语表都是“Original Jurisdiction 初审管辖”，民诉正文 51 处全用“初审管辖”、没有“原审管辖”；AUTHORING.md 规定译名以术语表为准、同一概念全书只用一个译名；统稿待办（content/_source/_scripts/TODO-final.md 第7行）已写明“Original Jurisdiction：统一为‘初审管辖’”，并注明术语表已改、正文和标题在统稿时改。中文里“原审”通常指作出被复审裁判的下级法院，与这里“第一审”的意思正好相反。应把 A-1 中的“原审管辖/原审管辖权/原审诉讼/原审起诉/原审与上诉”一律改为“初审管辖/初审管辖权/初审诉讼/初审起诉/初审与上诉”，术语定义写“**初审管辖**（original jurisdiction）指最高法院作为第一审法院直接受理案件”，A.2 节标题改为“最高法院的初审与上诉管辖及国会的控制”。content/outline/conlaw.txt 第6行的 A.2 标题须同步修改，因为各章 [[A.2]] 的链接文字由提纲生成。B-1、E-1、G-2 的零星用法另条报告。",
+   "evidence": "检索“原审”：A-1.md 第19、44、65、156、378、381、392、396、398、400、405、407、424、426、431、434、437、441、443、453、460、476、482、538、566、567行，B-1 1 行，E-1 1 行，G-2 2 行；glossary/conlaw.tsv 第184行、glossary/civpro.tsv 第385行；civpro/*.md“初审管辖”51 处、“原审管辖”0 处；outline/conlaw.txt 第6行；TODO-final.md 第7行；AUTHORING.md“术语、引注和强调”。",
+   "lens": "consistency"
+  }
+ ],
+ "B-1": [
+  {
+   "file": "B-1",
+   "code": "B.3",
+   "topic": "“原审管辖权”应为“初审管辖权”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.3 例题“两个自称合法的政府”的分析写“最高法院对涉及大使的案件确有原审管辖权……即使有原审管辖，法院也不能审理政治问题”。术语表为“Original Jurisdiction 初审管辖”，应改为“确有初审管辖权……即使有初审管辖”，与 A.2 的改动同步（见 A-1 条）。",
+   "evidence": "B-1.md 第1105行；glossary/conlaw.tsv 第184行；TODO-final.md 第7行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "B.2",
+   "topic": "成人场所分区（*Renton*）的规则只引到 [[O.13]]，该节没有这一内容",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B.2 例题“市民团体的游说”的分析写“政府为防止附带效应而对成人场所分区（*City of Renton v. Playtime Theatres, Inc.*）或者禁止全裸（*City of Erie v. Pap's A.M.*）的，按内容中立的规制适用中度审查，针对表演内容一概禁止的则推定违宪（见 [[O.13]]）”。O.13 讲裸体舞蹈和普遍禁止公共场所裸露（*Barnes*、*Pap's A.M.*），没有 *Renton*，也不讲成人场所分区；分区和附带效应理论在 O.2 的“附带效应”小节。应改为“（见 [[O.2]]、[[O.13]]）”。",
+   "evidence": "B-1.md 第756行；O-1.md 第649–690行“附带效应”（*Renton* 在第668–669行）；O-3.md 全文无 Renton，O.13 只在讲 *Barnes*、*Pap's A.M.* 时提到附带效应（第126、151行）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1",
+   "topic": "小标题“举证责任与判断时点”的用语不在术语表内",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.1 小标题写“举证责任与判断时点”。“举证责任”不在任何一科的术语表里；全书术语表对 burden of proof 的译名是“证明责任”（民诉、刑法、证据三科），本章 B.2(a) 也写“被告同样承担沉重的证明责任”。应改为“证明责任与判断时点”。",
+   "evidence": "B-1.md 第310行、第1018行；glossary/civpro.tsv 第62行、criminal.tsv 第47行、evidence.tsv 第16行。",
+   "lens": "consistency"
+  }
+ ],
+ "F-1": [
+  {
+   "file": "F-1",
+   "code": "F.1",
+   "topic": "附条件拨款的第一项要求写“公共福利”，C.4 和 M.6 写“一般福利”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.1 表“国会促使各州配合联邦政策的手段”之后讲附条件拨款的一段写“条件必须服务于公共福利、表述明确、与拨款项目相关、不要求州从事违宪的行为，并且不得构成强制，具体要件见 [[C.4]]”。C.4 的第一项要求是“服务于一般福利”（图“附条件拨款的五项要求”，术语“**一般福利**（general welfare）”），M.6 复述 *Dole* 时也写“为了一般福利”。“公共福利”在本科另指政府向公众发放的福利项目（N.2“公共福利与宗教身份”）。应改为“条件必须服务于一般福利”。",
+   "evidence": "F-1.md 第255行；C-1.md C.4 规则框、图“附条件拨款的五项要求”和“五项要求的内容”第1项；M-1.md 第1246行；N-1.md 第794–798行；全科“一般福利”34 处，“公共福利”在 F-1 仅此一处。",
+   "lens": "consistency"
+  }
+ ],
+ "G-1": [
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "第四条特权与豁免条款的检验用语与 M.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.1 表“休眠商业条款与第四条特权与豁免条款”的审查标准一栏写“州须有实质理由，差别待遇须与该理由有实质关系”；G.1(a) 例题“市政工程的本地雇工比例”的分析写“市政府必须证明差别待遇有实质理由并与该理由密切相关”。M.1 是这一条款的主节，检验的两项是“实质理由”和“**实质关联**（substantial relationship）”，全节及两张对照表都写“州证明实质理由和实质关联”；术语表为“Substantial Relationship 实质关联”。同一检验在 G-1 内部就有两种说法，又都与 M.1 不同。应改为：表中写“州须证明实质理由和实质关联”，例题写“市政府必须证明差别待遇有实质理由，并与该理由有实质关联”。",
+   "evidence": "G-1.md 第200、566行；M-1.md 第40、76、94、186、194、203、219、233、256、408行；glossary/conlaw.tsv 第272行。",
+   "lens": "consistency"
+  }
+ ],
+ "G-2": [
+  {
+   "file": "G-2",
+   "code": "G.4",
+   "topic": "“原审管辖”应为“初审管辖”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.4“国会同意的效力”写“州与州之间因协定发生的争议，由最高法院行使原审管辖（见 [[A.2]]）”，例题“协定与缔约州的法律冲突”的分析写“由最高法院行使原审管辖并作出最终解释”。两处“原审管辖”应改为“初审管辖”，依据同 A-1 条（术语表为“Original Jurisdiction 初审管辖”）。",
+   "evidence": "G-2.md 第630、635行（该文件仍在修改，行号以文字为准）；glossary/conlaw.tsv 第184行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "G.3",
+   "topic": "Controlled Substances Act 译《受控物质法》，与 N.2、刑法科的《管制物质法》不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.3 讲“州法的许可不是联邦法上的抗辩”一段写“依州法种植、持有大麻的人仍然违反联邦《受控物质法》”。N.2 和刑法科都写《管制物质法》，应改为“联邦《管制物质法》”，与 C.1 同步（见 C-1 条）。",
+   "evidence": "G-2.md 第166行；N-1.md 第913、915行；criminal/F-1.md 第404行。",
+   "lens": "consistency"
+  }
+ ],
+ "I-1": [
+  {
+   "file": "I-1",
+   "code": "I.1",
+   "topic": "三处译名与他章不一致：badges and incidents、Title II、restrictive covenant",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "（1）“第十三修正案与国会立法”写“奴隶制的标记和附带后果（badges and incidents of slavery）”；C.2 的术语是“奴隶制的**标记与残余**（badges and incidents of slavery）”，规则框、表和图共 6 处都用“标记与残余”，而 I.1 此处注明“执行权见 [[C.2]]”。应改为“奴隶制的标记与残余”。（2）同一小节写“1964 年《民权法》第二编（`42 U.S.C. § 2000a`）”；C.1 写“1964 年《民权法》第二章”，全科其余各处 Title 一律译“章”（《民权法》第六章、第七章，《美国残疾人法》第一章、第二章）。应改为“第二章”。（3）“法院执行私人安排”写“**种族限制性约定**（racially restrictive covenant）”，图“代表判例对照”写“法院执行种族限制性约定”；B.1(a) 和 P 章都写“种族限制性契约”，不动产术语表为“Restrictive Covenant 限制性契约”。应改为“**种族限制性契约**（racially restrictive covenant）”“法院执行种族限制性契约”，同句“约定本身和当事人的自愿遵守都不是州行为”改为“契约本身……”。",
+   "evidence": "I-1.md 第151、158、468、688行；C-1.md C.1“私人歧视与商业条款”、C.2 规则框和“第十三修正案”；B-1.md 第401行；P-1.md 第101行；glossary/property.tsv 第340行；A-1:607、K-1:594 等“《民权法》第七章/第六章”11 处。",
+   "lens": "consistency"
+  }
+ ],
+ "L-1": [
+  {
+   "file": "L-1",
+   "code": "L.1",
+   "topic": "没收的程序要求引到 [[J.2]]，内容在 J.3",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "L.1“不产生补偿义务的政府行为”中“刑事程序与没收”一项末尾写“程序上的要求见 [[J.2]]”。J.2 是程序性正当程序的一般规则，全节没有“没收”；没收的程序要求（民事没收中扣押不动产须事先通知和听证，*United States v. James Daniel Good Real Property*；扣押游艇等可移动的财产可以先扣押，*Calero-Toledo v. Pearson Yacht Leasing Co.*）在 J.3“债权人的临时救济与财产没收”和表“判决前的扣押与民事没收”。应改为“程序上的要求见 [[J.3]]”。章首导语“剥夺财产的程序保障见 [[J.2]]”指一般规则，不必改。",
+   "evidence": "L-1.md 第254行、第10行；J-1.md 中“没收”只出现在第1145–1158行（J.3 自第979行起）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "L-1",
+   "code": "L.1(a)",
+   "topic": "“举证责任”与本章 L.1(b) 及术语表的“说服责任”不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "L.1(a)“Penn Central检验”写“举证责任在主张征收的所有人”。同一文件 L.1(b) 的术语是“**说服责任**（burden of persuasion）”（小标题“说服责任与审查标准”等 5 处），本科术语表同；“举证责任”不在术语表里。应改为“说服责任在主张征收的所有人”，与 L.1(b)“说服责任在政府”形成对照。",
+   "evidence": "L-1.md 第491行；第736、739、741、779、780行；glossary/conlaw.tsv 第25行。",
+   "lens": "consistency"
+  }
+ ],
+ "N-1": [
+  {
+   "file": "N-1",
+   "code": "N.2",
+   "topic": "“举证责任”应为“说服责任”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "N.2 例题“拒绝治疗致死不发抚恤金”之后写“严格审查之下，举证责任在政府”，表“两类法律的审查”的行名是“举证责任”。本科术语表为“Burden of Persuasion 说服责任”，K 章、J.1(a)、L.1(b) 讲同一问题（各档审查由谁负责说服法院）都用“说服责任”；“举证责任”不在任何一科的术语表里。应改为“严格审查之下，说服责任在政府”，表的行名改为“说服责任”。",
+   "evidence": "N-1.md 第752、761行；K-1.md 第340行等 23 处；J-1.md 第508、532行；glossary/conlaw.tsv 第25行。",
+   "lens": "consistency"
+  }
+ ],
+ "O-3": [
+  {
+   "file": "O-3",
+   "code": "O.13",
+   "topic": "*Chiles v. Salazar* 的用语与 O.2 不一致（“持证咨询师”“转变疗法”）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "O.13“与压制表达有关的规制”写“*Chiles v. Salazar*（2026 年）重申了这一点。州法禁止持证咨询师对未成年人实施‘转变疗法’”。O.2“执业者的言论”讲同一判决时写“科罗拉多州禁止持照咨询师对未成年人实施**扭转治疗**（conversion therapy）”。同一判决、同一事实在本章两节用了两套词。O.2 先出现并给出了术语，O.13 应改为“州法禁止持照咨询师对未成年人实施扭转治疗”。",
+   "evidence": "O-3.md 第91行；O-1.md 第534、537、539行；全科“转变疗法”“持证咨询师”只此一处。",
+   "lens": "consistency"
+  }
+ ],
+ "P-1": [
+  {
+   "file": "P-1",
+   "code": "P.2",
+   "topic": "probable cause 写“合理根据”，H.1 和刑法科写“相当理由”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "P.2 讲 *Zurcher v. Stanford Daily* 时写“第一修正案只要求法官在签发这类搜查令时格外严格地适用合理根据、特定性等要件”。这里指的是搜查令的 probable cause 要件。H.1 写“相当理由”（*Gerstein v. Pugh*），刑法术语表为“Probable Cause 相当理由”；刑法科正文还专门把“合理根据”用来指低于相当理由的标准（“法院调取令只要求‘合理根据’，标准低于相当理由”），照本书的用语读，这一句会被理解成较低的标准。应改为“格外严格地适用相当理由、特定性等要件”。",
+   "evidence": "P-1.md 第795行；H-1.md H.1 中“相当理由”2 处（*Gerstein v. Pugh* 一句及其后一句）；glossary/criminal.tsv 第288行；criminal/G-1.md 第595行；全科“合理根据”只此一处。",
+   "lens": "consistency"
+  }
+ ]
+}

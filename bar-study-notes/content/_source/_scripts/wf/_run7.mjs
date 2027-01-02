@@ -1,0 +1,23 @@
+// Dry run of terms-decide.js and unify scripts with canned answers.
+import fs from 'node:fs';
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+const src = fs.readFileSync(process.argv[2], 'utf8').replace(/^export const meta/, 'const meta');
+const calls = [];
+const D = { en: 'Waiver', zh: '弃权', deprecated: ['放弃'], find: ['放弃（waiver）'], subjects: ['civpro'], reason: 'r' };
+const agent = async (prompt, opts) => { calls.push({ label: opts.label, phase: opts.phase, prompt });
+  const l = opts.label;
+  if (l === 'propose') return { decisions: [D], keep: [{ en: 'Arson', reason: 'r' }] };
+  if (l.startsWith('review')) return { objections: [{ en: 'Waiver', problem: 'p', better: '弃权', severity: 'low' }], missed: [] };
+  if (l === 'decide') return { decisions: [D], glossaryChanges: [{ subject: 'civpro', en: 'Waiver', before: '放弃', after: '弃权' }] };
+  if (l === 'check') return { ok: true, fixed: [], problems: [] };
+  if (l.startsWith('apply')) return { check_passed: true, applied: [{ item: 'x', what: 'w' }], rejected: [], open_questions: [] };
+  if (l.startsWith('confirm')) return { ok: true, fixed: [], problems: [] };
+  throw new Error('unexpected label ' + l);
+};
+const parallel = async (ts) => Promise.all(ts.map((t) => t().catch((e) => { console.log('ERR', e.message); return null; })));
+const pipeline = async (items, ...stages) => Promise.all(items.map(async (it, k) => { let v = it; try { for (const st of stages) v = await st(v, it, k); return v; } catch (e) { console.log('ERR', e.stack.split('\n').slice(0, 3).join(' ')); return null; } }));
+const fn = new AsyncFunction('agent', 'parallel', 'pipeline', 'phase', 'log', 'args', src);
+const out = await fn(agent, parallel, pipeline, () => {}, console.log, undefined);
+console.log(JSON.stringify(out).slice(0, 500));
+console.log(calls.length, 'calls:', calls.map((c) => c.label).join(' | '));
+fs.writeFileSync('/tmp/claude-0/s/947319725202/scratchpad/wf/_terms_prompts.txt', calls.map((c) => `##### ${c.label}\n${c.prompt}`).join('\n\n'));

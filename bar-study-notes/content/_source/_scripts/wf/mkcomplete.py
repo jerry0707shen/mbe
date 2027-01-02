@@ -47,12 +47,16 @@ else:
     tags=[str(k+1) for k in range(parts)]
     if like:
         # one group with the units of a post-<base>-<k>.js script (plus --plus names; the overview only with --overview)
-        m=re.search(r'^const units = (\[.*\])\s*$',open(WF+like,encoding='utf8').read(),re.M)
-        want=[x['name'] for x in json.loads(m.group(1))]+plus
+        if like.startswith('units:'):
+            # explicit list: --like units:A-2,C-1 --tag 4
+            want=[x for x in like[6:].split(',') if x]+plus
+        else:
+            m=re.search(r'^const units = (\[.*\])\s*$',open(WF+like,encoding='utf8').read(),re.M)
+            want=[x['name'] for x in json.loads(m.group(1))]+plus
         missing=[n for n in want if n not in {u['name'] for u in todo}]
         assert not missing, missing
         g=[u for u in todo if u['name'] in want]
-        tag=re.sub(r'^post-[a-z]+-?','',re.sub(r'\.js$','',like)) or '1'
+        tag=sys.argv[sys.argv.index('--tag')+1] if '--tag' in sys.argv else (re.sub(r'^post-[a-z]+-?','',re.sub(r'\.js$','',like)) or '1')
         if ov and '--overview' in sys.argv: g=ov+g
         chunk=int(sys.argv[sys.argv.index('--chunk')+1]) if '--chunk' in sys.argv else 0
         if chunk and len(g)>chunk:

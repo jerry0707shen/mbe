@@ -1,1 +1,454 @@
-{}
+{
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A.3",
+   "topic": "恶意控告（官方提纲 I.B.3 Malicious prosecution；I.D 的抗辩也涵盖它）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：恶意控告在官方提纲里是独立条目，教材只在 A.3「非法拘禁」末尾的无编号小节「恶意控告与滥用程序」里讲：五个要件各一句，加上适用于民事诉讼、检察官绝对豁免两段话和一个三点的加州框。没有规则框和英文规则表述，没有例题和易错点，章节编号总表里也查不到这个主题。各要件没有判断标准，抗辩和赔偿范围没有讲。建议在该小节内扩写（如认为应当独立成节，可在 A-2 章末新增 A.11，A.3 只留交叉引用），补以下内容：\n(1) 规则框：私人发动或促成针对原告的刑事程序，没有相当理由，主要出于使违法者受追究以外的目的，程序以有利于原告的结果终结的，负恶意控告责任（Restatement (Second) of Torts § 653）；民事程序结构相同（§ 674，已引）。\n(2) 发动或促成：签署控告书、宣誓申请逮捕令，或者向警方、检察官提供明知虚假的信息、施压要求起诉，算。如实陈述自己所知的情况、由检察官独立裁量决定起诉的，不算，即使信息事后证明有误（§ 653 cmt. g）。\n(3) 有利终结：算的有无罪判决、预审后被释放、大陪审团拒绝起诉、检察官正式放弃追诉、起诉书被撤销、上诉法院作出有利的终局裁定（§ 659）。不算的有：依与被追诉人的和解或妥协而撤诉、因被追诉人的不当行为使审判无法进行而撤诉、应其请求出于宽恕而放弃、已就同一事实另行起诉且尚未终结（§ 660）。程序未终结的不得起诉。\n(4) 相当理由：以被告发动程序时知道的事实为准，合理的人是否会相信原告实施了所控行为（§ 662）；事后查明无辜不等于当初没有相当理由。证据规则（§§ 663–667）：大陪审团起诉、预审后决定交付审判，是有相当理由的证据；原告曾被定罪的，即使上诉后撤销，也终局地确立相当理由，定罪系以欺诈、伪证取得的除外；无罪判决本身不是欠缺相当理由的证据。律师意见：被告向律师充分、如实披露了自己所知的全部事实，并善意依律师的意见行事的，确立相当理由（§ 666）。民事程序的门槛较低：合理相信所主张的事实存在，并合理相信依这些事实请求可能成立即可（§ 675）。\n(5) 恶意：主要目的不是追究违法或取得正当裁判，例如逼债、报复、逼迫对方和解。可以从欠缺相当理由推断恶意，不能反过来从恶意推断欠缺相当理由，两项须分别证明（§ 669、§ 669A）。\n(6) 抗辩：原告事实上有罪是完全抗辩，被告可以在本诉中以优势证据证明，不受原刑事程序结果的约束（§ 657）；法官、检察官享有绝对豁免（Imbler 已引）。\n(7) 赔偿：名誉损害、精神痛苦、被逮捕羁押的损害、为原程序辩护支出的合理费用（含律师费）和其他金钱损失；可以判惩罚性赔偿（§§ 670、671、681）。\n(8) 例题至少两个：店主向警方谎称顾客偷窃，顾客被起诉后宣告无罪（成立）；店主如实陈述所见，检察官自行决定起诉，后宣告无罪（不成立：没有促成，且有相当理由）。易错点一个：把无罪判决直接当作没有相当理由。\n(9) 加州框补充（现有三点保留）：要件为三项，即由被告提起或指使提起并以有利于原告的结果终结、没有相当理由、出于恶意（Bertero v. National General Corp., 1974）；一个诉讼含数项请求或数种责任理论的，其中任何一项没有相当理由并出于恶意即可成立（Bertero；Crowley v. Katleman, 1994）；向律师充分如实披露后善意依赖律师意见是完全抗辩（Bertero）；中间不利裁决规则：原诉法院曾在实体上驳回对方的简易判决或指示裁决动议，或者原诉原告曾在一审胜诉的，一般即确立相当理由，除非该裁决系以欺诈或伪证取得（Wilson v. Parker, Covert & Chidester, 2002；Parrish v. Latham & Watkins, 2017）；也适用于行政程序（Hardy v. Vial, 1957）；诉讼特权（Civ. Code § 47(b)）不阻却恶意控告之诉（H.1(c) 加州框已提到，应互相引用），但恶意控告之诉属于反 SLAPP 动议的适用对象，原告须在动议阶段证明有胜诉可能（CCP § 425.16；Jarrow Formulas, Inc. v. LaMarche, 2003）；公职人员在职务范围内发动或追行司法、行政程序的，即使出于恶意并且没有相当理由也不负责（Gov. Code § 821.6）。",
+   "evidence": "读 A-1.md 第 797–852 行（小节「恶意控告与滥用程序」及加州框，第 845 行起）；全科 grep「恶意控告|malicious prosecution」只在 A-1 该小节、B-1（FTCA 列举清单）、C-4（存续之诉）、H-1（诉讼特权的例外）出现；A-1 中 grep「advice of counsel|律师意见|SLAPP|Bertero|Crowley|interim adverse|instigat|821.6」无命中；content/outline/torts.txt 中没有恶意控告的节号。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-1",
+   "code": "A.3",
+   "topic": "滥用程序（官方提纲 I.B.4 Abuse of process）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "现状：A.3 末尾小节里只有一段话（定义、两项要件、借扣押令或传票逼迫对方的例子、不要求有利终结和欠缺相当理由）加对比表一行，没有规则框、例题和加州规则。应补：\n(1) 规则表述及英文：把刑事或民事的法律程序主要用于其本来用途之外的目的的，对由此造成的损害负责（Restatement (Second) of Torts § 682）。\n(2) 判断标准：仅仅出于不良动机起诉、把诉讼进行到底，不构成滥用程序，那是恶意控告的问题；必须在程序启动之后，另有把扣押、查封、逮捕令、传票、证据开示等具体程序当作筹码，谋取该程序本身不应给予的附带利益的行为或威胁，典型形态近于勒索（交出与案件无关的财产或放弃另一项权利，才撤回扣押）。程序用于其正常目的、只是附带有泄愤的动机的，不成立。被告起诉有相当理由、甚至最终胜诉，也不妨碍成立。\n(3) 典型例子：超额扣押以逼迫就另一件事和解；以刑事控告逼还民事债务；反复签发传票骚扰证人；借证据开示刺探与案件无关的商业秘密。\n(4) 赔偿：滥用行为造成的实际损害（财产被扣的损失、精神痛苦、名誉损害），出于恶意的可以判惩罚性赔偿。\n(5) 加州：要件相同（别有目的，加上程序进行中不属于正常用途的故意行为）；单纯提起或维持诉讼，即使目的不正当，也不构成滥用程序（Oren Royal Oaks Venture v. Greenberg, Bernhard, Weiss & Karma, Inc., 1986）；诉讼特权（Civ. Code § 47(b)）覆盖诉讼中的沟通行为，以这类行为为基础的滥用程序请求多被阻却（Rusheen v. Cohen, 2006），而恶意控告不受诉讼特权阻却。\n(6) 一个例题（债权人对价值远超债额的财产申请扣押，并表示对方就另一笔无关争议让步才解除），一个易错点（「原告必须证明原程序以有利于自己的结果终结」是恶意控告的要件，用于滥用程序是错误选项）。",
+   "evidence": "读 A-1.md 第 813 行（滥用程序一段）和第 817–823 行对比表；全科 grep「滥用程序|abuse of process」只在 A-1 该小节和 B-1 的 FTCA 列举清单出现；grep「Rusheen|Oren Royal|§ 682」无命中。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-1",
+   "code": "A.3",
+   "topic": "恶意控告与滥用程序（malicious prosecution / abuse of process）没有规则框和英文表述，要件没有展开",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：加州考试范围提纲把 Malicious prosecution 和 Abuse of process 列为两个独立考点（I.B.3、I.B.4），教材只在 A.3「非法拘禁」末尾用一个 #### 小节处理：中文列出恶意控告五要件、滥用程序两要件和一张三方对比表，另有一个加州框。没有 :::rule 框，没有可以直接写进答卷的英文规则表述，没有例题；“发动或促成”“相当理由”“恶意”的判断方法、赔偿范围和抗辩都没有写。\n\n建议在该小节内补写（若编辑认为应独立成节，可移到 A-2 章末作新节）：\n\n1. 恶意控告规则框。中文：被告发动、促成或继续推进针对原告的刑事程序（多数州也包括民事诉讼），程序以有利于原告的结果终结，被告没有相当理由，并且主要出于使违法者受追究或使请求得到正当裁判以外的目的，原告因此受到损害的，构成恶意控告。\n> To recover for malicious prosecution, the plaintiff must prove that (1) the defendant initiated, procured, or continued a criminal proceeding (or, in most states, a civil proceeding) against the plaintiff, (2) the proceeding terminated in the plaintiff's favor, (3) the defendant lacked probable cause, (4) the defendant acted with malice, that is, primarily for a purpose other than bringing an offender to justice or securing the proper adjudication of the claim, and (5) the plaintiff suffered damages.\n\n2. 要件展开（出处为 Restatement (Second) of Torts，落笔时请核对条文号）：\n- 发动或促成（§ 653 评注）：如实向警方或检察官提供情况、是否追诉完全由官员自行决定的，不算发动程序；明知虚假而告发，或者施压、坚持要求追诉的，算。\n- 有利终结（§§ 658–660）：无罪判决、预审中被释放、大陪审团不予起诉、检察官正式放弃追诉都算；因和解、因被告人请求宽宥、因被告人自己的不当行为使审判无法进行而终结的不算。\n- 相当理由（§ 662）：被告合理地相信原告实施了所控的行为，并且该行为构成所控的罪名。民事程序中是合理地相信请求依法可能成立（§ 675）。向律师充分、如实披露全部事实后善意依其意见行事的，有相当理由（advice of counsel，§ 666）。治安法官裁定交付审判或大陪审团起诉，是有相当理由的证据；有罪判决即使后来被撤销，除非出于欺诈或伪证，也确定有相当理由；审判后的无罪判决本身不说明没有相当理由（§§ 663–667）。事实有争议时由陪审团认定事实，有无相当理由由法官判断。\n- 恶意（§ 668）：可以从没有相当理由推论恶意（§ 669），但不能从恶意反推没有相当理由，两项要件须分别证明。\n- 损害（§§ 670–671）：名誉损害、精神痛苦、因逮捕或羁押所受的损失、在原程序中支出的律师费等辩护费用；可以判惩罚性赔偿。\n- 抗辩：原告事实上有罪是完全抗辩，被告可以在本案中证明，原程序的无罪判决不妨碍（§ 657）；检察官和法官的绝对豁免（教材已有 Imbler）。\n- 民事程序（§ 674）：\n> One who takes an active part in the initiation, continuation, or procurement of civil proceedings against another is subject to liability for wrongful civil proceedings if he acts without probable cause and primarily for a purpose other than that of securing the proper adjudication of the claim, and the proceedings have terminated in favor of the person against whom they are brought.\n\n3. 滥用程序规则框。中文：把民事或刑事的法律程序主要用于该程序本来不是为之设计的目的的人，对由此造成的损害负责。要件是别有目的，以及在程序进行中故意实施了不属于该程序正常用途的行为；不要求程序以有利于原告的结果终结，也不要求没有相当理由。\n> One who uses a legal process, whether criminal or civil, against another primarily to accomplish a purpose for which it is not designed is subject to liability to the other for harm caused by the abuse of process (Restatement (Second) of Torts § 682). The plaintiff must show (1) an ulterior purpose and (2) a willful act in the use of the process that is not proper in the regular conduct of the proceeding. Favorable termination and lack of probable cause are not required.\n补一句界线：典型形态是把程序当作筹码，索取与案件无关的利益（近于敲诈）；仅仅出于恶意起诉、但按程序的正常用途把诉讼进行到底的，不是滥用程序，只可能是恶意控告。\n\n4. 分析顺序：拘禁或程序有无法律根据（没有 → 非法拘禁）→ 有表面有效的程序，且已以有利于原告的结果终结 → 恶意控告五要件 → 程序尚未终结或被告有相当理由 → 看程序启动之后有无滥用程序的行为。\n\n5. 例题两则：店主明知顾客没有偷窃仍报警并坚持追诉，指控因证据不足被撤回（恶意控告成立；改为店主如实陈述、由警方自行决定，则不算发动程序）；债权人申请扣押债务人的货车，表示只要债务人放弃另一宗无关的索赔就解除扣押（滥用程序成立，不必等原程序终结）。\n\n6. 加州框可补一句：加州滥用程序的要件相同；以诉讼中的沟通行为（提交诉状、声明等）为依据的滥用程序请求被诉讼特权阻却（Rusheen v. Cohen，2006；Cal. Civ. Code § 47(b)），恶意控告不受诉讼特权限制，与 H.1(c) 加州框一致。",
+   "evidence": "/home/user/mbe/bar-study-notes/content/torts/A-1.md 第 797–823 行（小节全文，只有中文，无 :::rule、无例题；该文件正在被编辑，行号可能移动）和第 845–851 行（加州框，只讲 Sheldon Appel、Lackner、Zamos 三点）。Grep “malicious prosecution|abuse of process|恶意控告|滥用程序” 于 content/torts/*.md：其余只在 B-1（FTCA 列举）、C-4（生存之诉）、H-1（诉讼特权）顺带出现。提取的全部 110 个 :::rule 框中这两个词 0 次命中。content/scope/torts.txt 的 I.B.3、I.B.4 把两者列为独立考点。已用 law.cornell.edu/wex/malicious_prosecution 和 /wex/abuse_of_process 核对要件的一般表述。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-1",
+   "code": "A.4",
+   "topic": "innkeeper 的译名：A.4 作“旅店经营者”，C.3 等处作“旅馆”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "A.4「极端恶劣的行为」讲公共承运人严重侮辱顾客的规则（`Restatement (Second) of Torts § 48`）时写：“判例把旅店经营者对住客的责任也包括在内”。C.3（C-1）等处对同一类主体用“旅馆”。应改为“旅馆经营者”。",
+   "evidence": "A-1 A.4 该句（全文唯一一处“旅店”）；C-1 C.3、C.6，C-4 C.18(a) 的“旅馆”。",
+   "lens": "consistency"
+  }
+ ],
+ "C-2": [
+  {
+   "file": "C-2",
+   "code": "C.8",
+   "topic": "技工等行业从业者的注意标准（官方提纲 II.A.2.b Professionals and tradespersons 的后一半）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "官方提纲的条目是「Professionals and tradespersons」。C.8 的规则框、开头一句和图只列医生、牙医、护士、律师、会计师、工程师、建筑师等专业人员，全节没有提到技工、工匠等行业从业者；C.5「知识、技能与经验」只说高于常人的技能必须用上、初学者不降低标准，也没有讲行业标准。应在 C.8「合格从业者的通常水平」之后补一小段，并把规则框和开头一句的主体扩为「专业人员和技工等行业从业者」，图中加一个节点：\n(1) Restatement (Second) of Torts § 299A 的规则适用于 profession or trade：以某种专业或需要专门技能的行业对外提供服务的人，须具备并运用该行业合格从业者在类似社区通常具备的知识和技能，不按没有受过训练的普通人衡量。评注举的例子有飞行员、精密机械工、电工、木匠、铁匠、水管工；汽车修理工、焊工、电梯维修工同理。\n(2) 自称技能更高的，按所自称的水平衡量；实际技能高于同行的，须用上；学徒、新手对外承揽这类工作的，标准不降低（与 C.5 一致）。\n(3) 证明：行业标准超出陪审团常识的（如电路负荷的计算）需要专家证言；常识可以判断的（修完刹车没有拧紧螺栓）不需要。\n(4) 与医疗过失的区别：对医生，本行业公认的做法通常就是注意标准；对一般行业，通行做法仍只是合理注意的证据，整个行业的做法也可能被认定不合理（The T.J. Hooper，见 C.5）。这一点补写时措辞宜留余地。\n(5) 例题：持证电工给住宅更换配电箱，接线方式不符合合格电工的通常做法，引起火灾。按合格电工的标准衡量，「已经尽了最大努力」「业主自己接也会这样」都不是理由。",
+   "evidence": "读 C-2.md 第 152–200 行（C.8 规则框、开头、图、「合格从业者的通常水平」）；C-1.md、C-2.md 中 grep「tradesperson|技工|工匠|水管工|电工|木匠|修理工|行业从业|trade」，只有 C-2 第 186 行引用 § 299A 时出现「本行业」，没有任何关于行业从业者的内容；读 C-1.md 第 972–983 行（C.5 知识、技能与经验）。",
+   "lens": "scope"
+  }
+ ],
+ "C-1": [
+  {
+   "file": "C-1",
+   "code": "C.6",
+   "topic": "寄托人的义务（官方提纲 II.A.2.e Bailor-bailee 中寄托人一侧）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "受寄人一侧（三档注意标准、现代趋势、违反寄托条件的严格责任）讲得充分；寄托人一侧只有一句：「寄托人也负有义务。无偿出借的，寄托人须告知自己已经知道的危险缺陷；有偿出租的，寄托人须告知自己知道或者经合理检查应当知道的缺陷。」没有例题，没有说明对谁负责。应扩成一个小段并配例题：\n(1) 无偿寄托（仅受寄人受益的出借）：寄托人只须告知自己实际知道的危险缺陷，没有检查义务（Restatement (Second) of Torts § 405，准用 § 388）。\n(2) 有偿寄托（出租等）：寄托人须在交付前作合理检查，对知道或者经合理检查应当发现的缺陷，修好或者告知（§ 408）。\n(3) 保护对象不限于受寄人本人，还包括寄托人应当预见会使用该物或因其使用而受危及的人。\n(4) 寄托人的其他责任来源用一句交叉引用带过：把物交给明知不能安全使用的人，是过失委托（C.4）；寄托人一般不为受寄人的过失负替代责任，车主责任法等除外（F.3）；以出租为业的商业出租人还可能承担严格产品责任（J.1）。\n(5) 受寄人一侧补一条证明规则：寄托人证明交付时物品完好、返还时损坏或者没有返还的，多数法院推定或允许推论受寄人有过失，由受寄人提出证据说明原因，说服责任通常仍在寄托人。\n(6) 例题：甲把自家的梯子无偿借给邻居，不知道横档有裂纹，邻居摔伤，甲不负责；五金店出租同样的梯子，稍加检查就能发现裂纹，五金店负责。\n(7) 加州框可加一句：加州以成文法规定了三档标准，无偿保管人尽轻微注意（Civ. Code § 1846），有偿保管人尽通常注意（§ 1852），借用人尽高度注意（§ 1886），承租人尽通常注意（§ 1928）；出借人对自己明知而隐瞒的缺陷造成的损害负赔偿责任（§ 1893）。条文号补写时请再核对一遍。",
+   "evidence": "读 C-1.md 第 1049–1205 行（C.6 全文），寄托人义务只在第 1184 行一句；全科 grep「受寄人|寄托|bailee|bailment|bailor」，C.6 之外只有 A-2 第 438 行（受寄人可起诉第三人）和 D-1 第 664 行（受寄人的过失不归于寄托人）；A.7 侵占的方式里已有「交付给无权受领的人」。",
+   "lens": "scope"
+  },
+  {
+   "file": "C-1",
+   "code": "C.3",
+   "topic": "加州：经营者、房东防范第三人犯罪的义务范围（官方提纲 II.A.5.c Duty to prevent harm from third persons）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "一般规则在 C.3（特殊关系）、C.4（控制第三人）、C.13（房东，Kline）、C.18(a)（犯罪是否切断近因）讲得充分。但加州对这项义务有一套不同的分析，全科没有出现：C.18(a) 按多数规则写「可预见性由陪审团判断」，而在加州，义务的有无和范围是法院在注意义务层面决定的法律问题。建议在 C.3 现有加州框（Brown v. USA Taekwondo 一段之后）加一段，并在 C.18(a)「可预见性由陪审团判断」处加一句交叉引用：\n土地占有人对顾客、租户防范第三人犯罪的义务，由法院把损害的可预见性与所要求措施的负担相权衡来确定。要求雇用保安这类负担重的措施，须有高度的可预见性，通常要证明该场所此前发生过同类暴力犯罪（Ann M. v. Pacific Plaza Shopping Center, 1993；Sharon P. v. Arman, Ltd., 1999）。负担很轻的措施，例如员工或保安发现冲突一触即发时出面劝阻、报警，只需要一般的可预见性（Delgado v. Trax Bar & Grill, 2005；Morris v. De La Torre, 2005）。房东没有义务仅因租户可能是帮派成员就拒租或驱逐（Castaneda v. Olsher, 2007）。",
+   "evidence": "读 C-1.md 第 485–555 行（特殊关系）和第 655–668 行（易错点与加州框）；C-4.md 第 349–460 行（C.18(a)）；C-3.md 第 338–374 行（C.13 第三人的犯罪行为）；全科 grep「Ann M\\.|Delgado|Castaneda|Sharon P」无命中。",
+   "lens": "scope"
+  }
+ ],
+ "B-1": [
+  {
+   "file": "B-1",
+   "code": "B.4",
+   "topic": "公职人员个人的豁免（官方提纲 X.B Governmental employee immunities）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "现状：B.4「公职人员个人」只有一段（裁量性职权没有恶意则不负责；事务性职能不豁免；法官、立法者绝对豁免；联邦雇员只能诉联邦政府），一个例题，表格一行；加州框只有一句 § 820.2；C.24 也只有一个项目符号。基本规则有了，但主要的例外和加州规则不全。应补：\n(1) 普通法层次分清两档。绝对豁免：法官的司法行为（即使出于恶意，除非明显完全没有管辖权）、立法者的立法行为、检察官的起诉和出庭行为（Imbler v. Pachtman 现在只在 A.3 提到，应在这里列出）。有条件豁免：其他行政官员的裁量行为，以善意、没有恶意为条件。事务性行为不豁免。裁量与事务的区分和联邦侵权索赔法的裁量性职能例外思路相同：涉及政策判断的是裁量，按既定规则执行的是事务。\n(2) 联邦雇员：§ 2679(b)(1) 已有，补一句例外，宪法性侵权和违反联邦成文法的请求不在其内（§ 2679(b)(2)），那类请求另有一套有条件豁免（qualified immunity）规则，不属于侵权法的考查范围。\n(3) 加州框展开：公职人员原则上与私人负同样的责任，成文法另有规定的除外（Gov. Code § 820(a)）；裁量豁免，即行为出于法律赋予的裁量权的，不论裁量是否被滥用，都不负责（§ 820.2），这比普通法宽，不以没有恶意为条件，但只保护基本政策决定，不保护执行层面的过失（Johnson v. State of California, 1968：决定把有暴力倾向的少年假释安置到寄养家庭是政策决定，安置时没有把已知的危险告诉寄养父母是执行层面的过失，不豁免）；尽到应有注意地执行或实施法律的不负责，但非法逮捕、非法拘禁除外（§ 820.4）；在职务范围内发动或追行司法、行政程序的，即使出于恶意并且没有相当理由也不负责（§ 821.6）；对他人的行为不负责（§ 820.8）；没有提供或没有提供足够的警察保护，机构和雇员都不负责（§ 845，相当于公共义务规则的成文化）；雇员享有豁免的，公共机构也不负责（§ 815.2(b)，已有）；雇员因职务范围内的行为被诉的，公共机构须应其请求提供辩护并支付判决或和解款（§ 995、§ 825）；公共机构本身不承担惩罚性赔偿（§ 818）。\n(4) 顺带可把同一加州框中公共机构一侧补全：违反成文法规定的强制性义务的责任（§ 815.6）；公共财产危险状况（§ 835）的要件，即财产处于危险状况、损害由该状况造成、该状况产生这类损害的可预见风险，并且该状况由雇员在职务范围内的过失造成，或者机构已实际知道或应当知道并有足够时间采取措施（§ 835.2）。",
+   "evidence": "读 B-1.md 第 1355–1400 行（州与市政机构、「公职人员个人」一段、例题、表格、加州框）和第 1422–1462 行；C-4.md 第 1301–1307 行；B-1、C-4 中 grep「820.4|821.6|§ 820\\b|§ 825|§ 818|Westfall|qualified immunity|有条件豁免」无命中，「Imbler」只在 A-1 第 811 行。",
+   "lens": "scope"
+  },
+  {
+   "file": "B-1",
+   "code": "B.4",
+   "topic": "联邦侵权索赔法：执法人员但书的范围与 Martin v. United States（2025）",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "现状：B.4「联邦政府」一段写执法人员实施殴击等六种侵权的「仍然可以起诉联邦政府」，表「联邦政府对雇员故意侵权的责任」标「✓ 可以起诉联邦政府」，trap「联邦政府与故意侵权」教「分两步判断」（先看是否在清单内，再看行为人是不是执法人员）。没有反映联邦最高法院 Martin v. United States, No. 24-362（2025 年 6 月 12 日判决，Gorsuch 执笔，全体一致；Sotomayor 协同意见，Jackson 加入）。\n\n应补的规则：\n1. 但书只管本款。28 U.S.C. § 2680(h) 的执法人员但书只推翻同一款里的故意侵权例外，不推翻 § 2680(a) 的裁量性职能例外，也不推翻 § 2680 的其他例外。理由：但书与故意侵权例外写在同一款、同一句里；“调查或执法人员”的定义句明文限于“本款”（this subsection）；§ 2680 的 13 项例外各自是独立的规定。因此，执法人员的殴击、威吓、非法拘禁、非法逮捕、滥用程序、恶意控告请求过了 (h) 这一关以后，还要单独检验是否落入裁量性职能例外（按 Berkovitz、Gaubert 的两步）或其他例外。判决否定了第十一巡回法院独有的做法（但书一旦适用，请求就自动进入实体审理）。\n2. 最高条款不是抗辩。联邦侵权索赔法以行为地的州法为责任标准，美国与“同样情形下的私人”负同样的责任（§ 1346(b)、§ 2674）；联邦法与州法在这里通常没有冲突，最高条款（Supremacy Clause）不给美国提供抗辩。政府可以主张的是州法上的抗辩和 § 2674 所列的抗辩（雇员本可主张的司法豁免或立法豁免，以及美国有权主张的其他抗辩）。判决否定了第十一巡回法院在 Denson v. United States 中承认的抗辩（行为与推行联邦政策有联系并且合乎联邦法即免责）；In re Neagle 处理的是联邦官员免受州刑事追诉，不适用于此。\n3. 没有回答的问题。裁量性职能例外在误闯民宅这类案件里究竟能否排除请求，最高法院没有表态，发回第十一巡回法院在“但书不适用于 (a) 项”的前提下重新判断，再按行为地（佐治亚州）的法律判断私人在同样情形下是否负责。\n\n可作例题的案情：联邦调查局的特警队持令执行搜捕时找错了房子，破门闯入无辜住户的家并控制屋内的人；住户以过失和殴击、威吓、非法拘禁等为由依联邦侵权索赔法起诉美国。\n\n修改建议：(a) 把 trap 的两步改为三步：①请求是否出自 (h) 列举的侵权；②行为人是联邦调查或执法人员、侵权属于六种之一的，(h) 不再阻却；③再看是否落入裁量性职能等其他例外，并依行为地州法判断私人是否要负责。(b) 表中「✓ 可以起诉联邦政府」加注“仍受裁量性职能等其他例外限制”。(c) 例题「联邦探员与邮局柜员」的结论不变，分析里加一句：无故殴打已被铐住的人不含以公共政策考量为基础的判断，裁量性职能例外也不适用。",
+   "evidence": "读了 B-1.md 第 1324–1346 行（联邦政府一段、表和程序要点）、第 1348–1352 行（例题）、第 1463–1465 行（trap）；全科 17 个文件 grep「Martin v. United」「最高条款|Supremacy」「但书.{0,120}裁量」「误闯|wrong.house」均无命中（Martin 只命中 C-3 的 Martin v. Herzog 等无关判例）。判旨在 Cornell LII /supremecourt/text/24-362 的判决提要中逐句核对；§ 2680、§ 2674 条文在 LII /uscode/text/28/2680、/28/2674 核对。",
+   "lens": "mbe"
+  }
+ ],
+ "A-2": [
+  {
+   "file": "A-2",
+   "code": "A.9",
+   "topic": "年龄规则：A.9 与 C.7 表述不一致，B.4 没有指向（官方提纲 X.C Based on age-related inability to reason）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "实体规则在 A.9（故意侵权没有最低年龄，只问能否形成故意）和 C.7（合理儿童标准、5 岁界线、七岁规则、成人活动例外）讲清楚了，但有三处需要统一：\n(1) A.9「与过失标准的对照」下的补充第一点写「一些州沿用旧规则，推定未满 7 岁的儿童没有过失能力」；C.7 写的是「未满 7 岁的儿童绝对没有过失能力，7 岁至 14 岁推定没有过失能力、但可以用证据推翻，14 岁以上推定有过失能力」。A.9 的「推定」容易读成可反驳的推定，应改为与 C.7 一致（未满 7 岁一律认定没有过失能力）。\n(2) 同处第二点把「持枪打猎」与开汽车、驾驶摩托艇并列为成年人活动例外的例子；C.7 则写「使用枪支打猎是否属于成人活动，各法院看法不一」。应删去 A.9 里的「持枪打猎」，或者注明有分歧（Restatement (Third) of Torts § 10 的评注倾向于把使用枪支视为成人活动，判例不一，Purtle v. Shelton 对持枪打猎的少年适用儿童标准）。\n(3) 官方提纲把这一条放在「豁免」之下，B.4 全节没有提到年龄，也没有指向 A.9、C.7 的交叉引用。应在 B.4 加一句：未成年和精神障碍本身不产生豁免，故意侵权的规则见 A.9，过失能力的年龄界线见 C.7。\n另可在 A.9 加一个加州框：未成年人对自己的不法行为负民事责任，但除非行为时能够认识到行为不法，否则不承担惩罚性赔偿（Cal. Fam. Code § 6600）；精神不健全的人同样负民事责任，惩罚性赔偿的限制相同（Cal. Civ. Code § 41）。",
+   "evidence": "A-2.md 第 1027、1028 行；C-2.md 第 57、96 行；B-1.md 第 1290 行起的 B.4 全节 grep「年龄|未成年|儿童|精神障碍|A.9|C.7」，只在家庭成员间豁免一段出现「未成年子女」；全科 grep「6600|Civ. Code § 41」无命中。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-2",
+   "code": "A.9",
+   "topic": "七岁规则的表述与 C.7 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "A.9「与过失标准的对照」的第一点写“一些州沿用旧规则，推定未满 7 岁的儿童没有过失能力”。C-2 的 C.7 写的是“少数州沿用七岁规则，未满 7 岁的儿童绝对没有过失能力，7 岁至 14 岁推定没有过失能力、但可以用证据推翻，14 岁以上推定有过失能力”。七岁规则下未满 7 岁是不可反驳的，A.9 用“推定”一词会被读成可以用证据推翻，与 C.7 的说法和规则本身都不一致。建议把 A.9 这一句改为：“少数州沿用七岁规则，未满 7 岁的儿童一律没有过失能力（7 岁至 14 岁推定没有、可以反驳，见 [[C.7]]）。”",
+   "evidence": "对照 A-2.md 第 1027 行与 C-2.md 第 57 行原文；全科 grep「七岁规则|rule of sevens|7 岁」确认只有这两处陈述这一规则（C-2 第 25 行的图只写“少数州适用七岁规则”）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "A-2",
+   "code": "A.11",
+   "topic": "侵权的返还性救济与衡平救济（restitution、replevin、ejectment、constructive trust、equitable lien），以及禁令的论述题框架",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "现状：A.10 只讲补偿性、名义、惩罚性三种赔偿和永久禁令（eBay 四项条件）。replevin 只在 A.7 有一句，ejectment 只在 A.6 有一句，H.5 有一句“撤销合同并请求返还”。以被告得利计算的返还、推定信托、衡平留置权、追踪，以及禁令的可执行性和衡平法抗辩，侵权法一科完全没有；全书七科也没有把推定信托和衡平留置权作为救济来讲。加州论述题常把侵权与救济合考（问 “What remedies may P seek?”），侵占、侵入土地、欺诈、妨害几类题目都要写出法律上的返还、衡平上的返还和禁令的完整框架；本书没有单独的 Remedies 科目，读者无处可查。\n\n需要在 A-2 章末新增一节 A.11「侵权的返还性救济与衡平救济 | Restitutionary and Equitable Remedies in Tort」，内容如下。\n\n1. 规则框。中文：侵权使被告获利的，原告可以不请求以自己的损失计算的赔偿，改为请求返还被告的得利。特定财产可以通过返还原物之诉或收回不动产之诉取回。被告因不法行为取得特定财产的产权，或者持有可以追踪到该财产的替代物的，法院可以设立推定信托或衡平留置权；衡平救济以法律救济不足为前提，不得对抗善意有偿买受人。\n> Where a tort unjustly enriches the defendant, the plaintiff may elect restitution measured by the defendant's gain instead of damages measured by the plaintiff's loss. Specific property may be recovered by replevin (chattels) or ejectment (land). If the defendant holds title to specific property acquired through the wrong, or to property traceable to it, a court may impose a constructive trust or an equitable lien when the legal remedy is inadequate; neither is available against a bona fide purchaser.\n\n2. 法律上的返还：\n- 返还得利的金钱判决（quasi-contract，旧称 waiver of tort and suit in assumpsit）：按被告因侵权取得的利益计算，如侵占物的转售价款、无权使用他人土地或动产的合理租金。被告的得利高于原告的损失时对原告有利。例：甲侵占乙市价 5,000 美元的画，以 8,000 美元卖出；乙按侵占只能得 5,000 美元，按返还可以得 8,000 美元。原告须在赔偿与返还之间选择，同一损失不得两次受偿。\n- Replevin：原告对动产有立即占有的权利、被告不法扣留的，判令返还原物，并赔偿扣留期间丧失使用的损失。判决前先行取回的，须提供担保，原则上要先给对方通知和听审机会（Fuentes v. Shevin）。\n- Ejectment：土地被无权占有人占据的，有权占有的人请求恢复占有，并请求占有期间的合理租金（mesne profits）。\n\n3. 衡平上的返还：\n- 推定信托。> A constructive trust is imposed on specific property, or its traceable product, to which the defendant holds title as a result of wrongdoing, and compels the defendant to convey it to the plaintiff. 条件：被告有不法行为（侵占、欺诈、违反信义义务等）；被告对特定的、可以辨认的财产享有产权；该财产可以追踪到原告的财产，换得的财产也可以追踪；法律救济不足（被告无力清偿，或财产独一无二）。效果：原告取得财产本身及其增值，优先于被告的无担保债权人；不得对抗善意有偿买受人。\n- 衡平留置权。在被告的财产上设定担保，法院可以下令变卖受偿；不足的部分另判金钱给付（deficiency judgment），这一部分不享有优先。不法取得的资金被用来改良被告原有的财产时，追踪不到产权，只能用衡平留置权。选择规则：财产升值的选推定信托，贬值的选衡平留置权。\n- 混同资金的追踪：推定被告先花自己的钱；账户余额一度低于原告款项的，原告的权利以最低中间余额为限（lowest intermediate balance rule）。\n\n4. 禁令的论述题框架（写在本节，或补进 A.10「禁令」）。按五步写，并用一张表说明它与 eBay 四项条件的对应关系：\n① 法律救济不足（inadequate legal remedy）：赔偿难以计算、须反复起诉、被告无力清偿、土地等独一无二的财产；\n② 受保护的权益：传统上衡平法只保护财产权，现代法院不再这样限制；\n③ 执行的可行性（feasibility）：禁止性禁令容易执行；强制性禁令需要法院持续监督，或者须在法院辖区之外实施行为的，法院较为谨慎；\n④ 双方困难权衡：故意侵权的被告不享受权衡，并兼顾公共利益（A.10 已有善意越界和 Boomer）；\n⑤ 抗辩：懈怠（laches，原告知道或应当知道侵害后不合理地拖延，使被告受到损害）；不洁之手（unclean hands，原告在同一事项上行为不正当）；对言论的禁令受事前限制规则约束（见 H.1）。\n> A permanent injunction requires an inadequate legal remedy, a protectable interest, feasibility of enforcement, and a balance of hardships favoring the plaintiff, and it is subject to equitable defenses such as laches and unclean hands.\n临时限制令和初步禁令引用 [[civpro:F.1]]、[[civpro:F.2]]。\n\n5. 各侵权的救济清单（一张表）：侵占（公平市价赔偿；replevin；返还转售所得；对换得物的推定信托或衡平留置权）；侵入土地（名义、补偿、惩罚性赔偿；合理租金的返还；ejectment；禁令）；欺诈（交易利益或实际支出赔偿；撤销并返还；推定信托）；妨害（赔偿；禁令；自力排除）；诽谤与隐私（赔偿；禁令受事前限制规则约束）。",
+   "evidence": "Grep 于 /home/user/mbe/bar-study-notes/content/torts/*.md：“restitution|不当得利|constructive trust|推定信托|equitable lien|衡平留置|quasi-contract|assumpsit|mesne|laches|unclean hands|feasib” 均无命中；replevin 仅 A-2.md:657 一句，ejectment 仅 A-2.md:355 一句，“撤销合同并请求返还”仅 H-2.md:1283。A-2.md 第 1199–1226 行（A.10 禁令全文）只有 eBay 四项条件、善意越界、Boomer 和对 civpro F.1–F.3 的引用。全书 Grep “constructive trust|推定信托” 只有 property/I-2 和 conlaw/O-3 两处无关用法；laches、unclean hands 只在 civpro/F-1.md:634、contracts/H-2.md:634–635、property/D-1、property/H-2 出现。book.json 只有七科，没有 Remedies。已在 law.cornell.edu 核对 Fuentes v. Shevin（407 U.S. 67）和 Wex 的 constructive trust、equitable lien、replevin 条目。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-2",
+   "code": "A.9",
+   "topic": "父母为未成年子女的侵权负责的依据：A.9 说只有两种，C.4 和 F.3 说三种",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "A.9「父母的责任」小节写“受害人要让父母负责，有两条途径”（父母自己的过失；成文法的规定），图前一句写“父母只在上述两种情形下另行负责”，关系图的边注写“自己的过失或成文法”，trap 写“父母负责的依据只有两种：父母自己的过失，或者成文法的规定”，中国法对照 note 的末句写“父母或监护人只就自己的过失或者依成文法负责”。C.4（C-1）写“父母要负责，只有下图中的三种依据”，F.3（F-1）写“父母负责须有下列依据之一”并列三项；两处都多一项“子女是父母的代理人”。同一条规则，两处都用了“只有”，数目却不同。应把 A.9 改成三种依据，与 C.4、F.3 一致：正文改为“有三种依据”，增列一项“子女作为父母的代理人行事：子女受父母指派办事（例如替家里采购、替父母开车办事），在办事过程中侵权的，父母作为委托人负替代责任（见 [[F.3]]）”；图前一句、关系图边注、trap 和 note 里的“两种”“只有两种”“只就自己的过失或者依成文法”同步改为三种（父母自己的过失；子女是父母的代理人；成文法）。依据：亲子关系本身不产生替代责任，但不排除父母与子女之间另外成立委托人与代理人的关系，成立时按代理法的一般规则负责，C.4 和 F.3 已经这样写。",
+   "evidence": "07:17 UTC 按原文复核（各章正在被同时审校，行号会变）：A-2 A.9「父母的责任」小节的正文、图前一句、关系图、trap、note 共五处，本轮审校改写该小节之后仍是两种依据；C-1 C.4「父母的责任：直接责任与替代责任」正文和三项列表（含“子女是父母的代理人……父母作为委托人负替代责任”）；F-1 F.3 关系表“父母 | 无 | 子女作为代理人；自己的监督过失（直接责任）；成文法上的限额责任”和其后的三项列表；C-2 C.7「父母的责任」只作指引，没有作穷尽列举。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-2",
+   "code": "A.5",
+   "topic": "有限目的公众人物的界定：A.5 把“被卷入”公共争议的人也算作公众人物，H.1(b) 说仅仅卷入不够",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "A.5「公职人员与公众人物」小节的列表第二项写“主动投身某一公共争议或者被卷入其中的人，只在与该争议有关的范围内是公众人物”，并说“两个概念与诽谤法中的含义相同，见 [[H.1(b)]]”。H.1(b)（H-1）的定义是“自愿投入某一公共争议（public controversy）、试图影响其结果的人”，并写明“非自愿的公众人物极其罕见”，“只是卷入了一场受关注的诉讼”（Time, Inc. v. Firestone）、曾被定罪并被媒体报道（Wolston v. Reader's Digest Ass'n）、因为被告的指控才受到公众注意（Hutchinson v. Proxmire）都不足以使私人变成公众人物。A.5 声称含义相同，写法却相反，读者照 A.5 会把被动卷入争议的私人当作公众人物。应把这一项改为：“自愿投入某一公共争议、试图影响其结果的人，只在与该争议有关的范围内是公众人物；仅仅被卷入受关注的事件或诉讼不够，非自愿的公众人物极其罕见（见 [[H.1(b)]]）”。依据：Gertz v. Robert Welch, Inc. 的判词里虽有“或被卷入”（is drawn into）一语，同一判决又说真正非自愿的公众人物极其罕见，其后的 Firestone、Wolston、Hutchinson 三案都以原告没有自愿投入争议为由否定公众人物身份。",
+   "evidence": "A-2 A.5「公职人员与公众人物」列表第二项及其后一句；H-1 H.1(b)「公众人物」小节的定义和“下列情形都不足以使私人变成公众人物”的列表。07:17 UTC 复核，两处原文都在。",
+   "lens": "consistency"
+  },
+  {
+   "file": "A-2",
+   "code": "A.5",
+   "topic": "reckless disregard 的译名：A.5 作“罔顾其真假”，H 章作“对真假轻率漠视”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "A.5 规则框写“被告有实际恶意，即明知陈述虚假，或者罔顾其真假”；「虚假的事实陈述与实际恶意」小节写“明知陈述虚假，或者罔顾其真假。罔顾真假是主观标准”。H.1(b)（H-1）把同一概念定为加粗术语“**对真假轻率漠视**（reckless disregard of the truth）”，H-1、H-2 通篇用“轻率漠视”，宪法科术语表也作“对真假的轻率漠视”。A.5 自己说这一标准“来自诽谤法”，同一概念不应有两个译名。应把 A.5 的三处改为：“即明知陈述虚假，或者对其真假轻率漠视”；“指被告发布时明知陈述虚假，或者对其真假轻率漠视。轻率漠视是主观标准：……”。",
+   "evidence": "全科“罔顾”只有 3 处，都在 A-2 的 A.5（规则框 1 处，「虚假的事实陈述与实际恶意」2 处）；“轻率漠视”全科 49 处，都在 H-1、H-2，定义见 H-1 H.1(b)「实际恶意」和 H-2 H.2「过错」；content/glossary/conlaw.tsv 有“Reckless Disregard for the Truth 对真假的轻率漠视”，torts.tsv 没有这一词条。",
+   "lens": "consistency"
+  }
+ ],
+ "C-4": [
+  {
+   "file": "C-4",
+   "code": "C.22",
+   "topic": "加州对非经济损害和平行来源规则的成文法限制（官方提纲 II.D.2 Special and general damages）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "C.22 的一般规则（特别损害与一般损害、现值折算、减损义务、平行来源规则、惩罚性赔偿）讲清楚了，但加州在这一条上结果不同的几项成文法和判例全科没有出现，正文只有一句「许多州以成文法限制或修改了这一规则，医疗过失案件尤其如此」，C.22 的加州框只讲 J'Aire。建议在 C.22 增加一个加州框：\n(1) MICRA（Cal. Civ. Code § 3333.2）：针对医疗服务提供者专业过失的诉讼，非经济损害有法定上限。原为 25 万美元；AB 35 修改后，自 2023 年 1 月 1 日起，非死亡案件上限 35 万美元，每年 1 月 1 日增加 4 万美元，到 2033 年为 75 万美元；不法致死案件上限 50 万美元，每年增加 5 万美元，到 2033 年为 100 万美元；2034 年起每年按 2% 调整（2027 年为 51 万美元和 70 万美元）。上限按被告类别（医疗服务提供者、医疗机构、与前两者无关联的其他提供者或机构）分别适用，最多叠加三个。经济损害不设上限。\n(2) MICRA 案件中的平行来源：被告可以出示原告已从保险等来源获得给付的证据，原告可以出示为此支付的保费，该来源不得再代位求偿（§ 3333.1）。其他案件加州仍适用普通法的平行来源规则（Helfend v. Southern California Rapid Transit District, 1970）。\n(3) 已发生医疗费的数额：原告可以请求的，以本人或其保险人实际支付或仍须支付的数额为限，不能按医院的账面收费请求（Howell v. Hamilton Meats & Provisions, Inc., 2011）。\n(4) 第 213 号提案（§ 3333.4）：因使用机动车发生的事故中，原告是没有依法投保的车主或驾驶人，或者因事发时酒后驾驶被定罪的，不得请求非经济损害；未投保的车主被事后定罪的醉驾者撞伤的除外。因实施重罪或逃离现场而受伤并被定罪的人，不得以过失为由请求任何赔偿（§ 3333.3）。\n(5) 与 G.1 加州框（§ 1431.2，非经济损害按份负责）互相引用。",
+   "evidence": "读 C-4.md 第 869–1040 行（C.22 全文，减损义务与平行来源规则在第 931 行起，加州框在第 1032 行）；全科 grep「MICRA|3333|Howell|Helfend|Proposition 213」无命中。",
+   "lens": "scope"
+  },
+  {
+   "file": "C-4",
+   "code": "C.24",
+   "topic": "联邦侵权索赔法：裁量性职能例外同样适用于执法人员的故意侵权请求（Martin v. United States）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "C.24「以雇员的过失为依据的请求」一段写“列举的故意侵权……原则上也不能起诉，联邦执法人员实施的殴击等六种除外”，本节的图也只标“豁免；执法人员有例外”。读者会以为执法人员的这六种请求一律可以起诉。应在这句之后或者在「裁量性职能与执行中的过失」小节补一句：执法人员但书只排除 § 2680(h) 的故意侵权例外，不排除 § 2680(a) 的裁量性职能例外；原告对执法人员的过失请求和故意侵权请求都要再过裁量性职能这一关（Martin v. United States，2025 年）。同一判决还认定，最高条款不是美国在联邦侵权索赔法诉讼中的抗辩，责任按行为地州法和 § 2674 所列的抗辩判断。完整的说明放在 [[B.4]]，这里交叉引用即可。",
+   "evidence": "读了 C-4.md 第 1157–1300 行（C.24 全节），相关表述在第 1179 行（图）和第 1213 行；C-4 内 grep「Martin」「但书」「最高条款」无命中。判旨来源同上（LII /supremecourt/text/24-362）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "C-4",
+   "code": "C.22",
+   "topic": "父母与子女之间的陪伴权、劳务损失请求（大纲“其他无形损害”）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "C.22 只有一句讲配偶的配偶权损失（loss of consortium）及其依附性；D.2 的派生请求提到“父母就子女的医疗费提出的请求”，E.1(b) 的注释也只提配偶。父母与子女之间的同类请求没有规则。这是 NCBE 大纲“其他无形损害”之下、备考提纲通常列为“干扰家庭关系”的内容，应在 C.22 配偶权损失那一段之后补一小段：\n\n1. 父母的请求。未成年子女因他人的侵权受伤的，父母可以用自己的名义请求失去的子女劳务（loss of services）和为子女支出的医疗费（`Restatement (Second) of Torts § 703`）。能否再请求失去子女的陪伴（filial consortium），各州不一。\n2. 子女的请求。父母受伤（没有死亡）的，子女主张失去父母的陪伴和照顾（parental consortium），多数州不承认（`Restatement (Second) of Torts § 707A`），少数州承认。父母死亡的，子女的损失通过不法致死之诉救济（见 [[C.23]]）。\n3. 派生性。这些请求与配偶权损失一样依附于直接受害人的请求：被告对直接受害人不负责的，请求不成立；直接受害人自己的过失按所在法域的规则减少或阻却这些请求（见 [[D.2]]）。\n4. 旧诉因。离间夫妻感情（alienation of affections）、通奸（criminal conversation）等以干扰婚姻关系为内容的旧诉因，绝大多数州已经以成文法或判例废除，只有北卡罗来纳等少数几个州保留。\n\n可加一个 :::ca 方框：加州承认配偶的配偶权损失请求（Rodriguez v. Bethlehem Steel Corp.），登记的家庭伴侣相同；不承认子女因父母受伤提出的请求（Borer v. American Airlines, Inc.），也不承认父母因子女受伤提出的陪伴损失请求（Baxter v. Superior Court）；离间感情、通奸、诱奸和违反婚约的诉因已由 `Cal. Civ. Code § 43.5` 废除。",
+   "evidence": "读了 C-4.md 第 902–935 行（C.22 补偿性赔偿，配偶权损失在第 927 行）、D-1.md 第 727–742 行（派生请求）、E-1.md 第 494 行。全科 grep「consortium|配偶权|陪伴权|陪伴损失」只命中配偶和不法致死；grep「loss of services|filial|parental consortium|alienation|离间|criminal conversation|heart balm|劳务」无相关命中（“劳务”只命中 F-1 的中国法对照，“通奸”只命中 H-1 的口头诽谤类别）；grep「父母.{0,40}(子女|孩子).{0,12}受伤」无命中。",
+   "lens": "mbe"
+  },
+  {
+   "file": "C-4",
+   "code": "C.18",
+   "topic": "受害人伤后自杀是否切断近因",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "C.18 讲了救治过失、救助者、避险反应、后续疾病和事故、第三人的过失与犯罪、自然力，以及“原告自己的异常行为”（明知膝伤仍去蹦极），没有讲受害人伤后自杀这一种介入原因。自杀只在 C.8(a)（治疗师对家属不负义务）和 E.1(c) 出现，都不涉及近因。应在「对被告所造成处境的正常反应」末尾或「独立的介入力量」中补一小段：\n\n1. 传统规则。受害人因被告的过失受伤后自杀的，自杀是受害人自己有意的行为，通常构成替代原因，被告不对死亡负责。\n2. 例外一：伤害造成精神错乱。被告的过失使受害人陷入谵妄或精神错乱，以致他不能认识自己行为的性质和后果，或者无法抗拒由此产生的冲动、失去按理性支配自己行为的能力的，自杀不切断近因，被告对死亡负责（`Restatement (Second) of Torts § 455`）。\n3. 例外二：义务就在于防范自杀。被告对受害人负有看管或照护义务，并且知道或应当知道自杀的危险的，例如监狱、看守所、精神病院和收治有自杀倾向病人的医院，自杀正是这项义务所要防范的风险，不是替代原因（与 [[C.18(a)]]“义务在于防范犯罪的情形”同理）。\n4. 现代趋势。不少法院不再机械区分，直接按可预见性判断：自杀是不是被告造成的伤害（严重脑损伤、长期剧痛、由此引起的抑郁）的可预见后果。\n\n可配一个例题：行人被撞后脑部受损、出现精神错乱，三个月后在发作中自杀，遗属提起不法致死之诉；对照：伤者神志清楚，因不愿面对残疾而在深思之后自杀。并交叉引用 [[C.8(a)]]、[[E.1(c)]] 和 [[C.23]]。",
+   "evidence": "读了 C-4.md 第 133–345 行（C.18 全节）和第 349–430 行（C.18(a)）；全科 grep「自杀|自尽|轻生|自残|自伤|suicide|§ 455|结束.{0,4}生命|无法控制的冲动|uncontrollable」只命中 C-2 第 352、418、423 行（Tarasoff 义务不及于自杀）、E-1 第 460 行（事后得知儿子自杀的父亲）和 B-1 第 812 行（拉住要跳楼的人，属保护他人的特权），没有一处讲自杀与近因。",
+   "lens": "mbe"
+  },
+  {
+   "file": "C-4",
+   "code": "C.22",
+   "topic": "配偶权损失（loss of consortium）只有一句中文，没有规则表述",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "现状：C.22 只有一句话交代配偶权损失的内容和依附性，D.2 说明了受害配偶的过失计入派生请求。没有英文表述，也没有说明谁可以请求。配偶的请求在加州人身伤害论述题里常作为附带争点出现，需要一句可以直接写出的规则。\n\n建议在 C.22 该段补成一条规则。中文：被告的侵权行为使已婚者受伤的，其配偶可以就配偶权损失单独请求赔偿，内容是失去的陪伴和情感支持、家务上的协助以及夫妻生活。这一请求是派生的：以被告对受伤配偶成立责任为前提；被告对受伤配偶可以主张的抗辩，如比较过失、自甘风险、有效的免责协议，同样减少或阻却配偶的请求（见 [[D.2]]）。\n> When a tortfeasor injures a married person, the victim's spouse has a separate claim for loss of consortium, that is, the loss of the injured spouse's society, services, and sexual relations. The claim is derivative: it requires that the defendant be liable to the injured spouse, and any defense available against the injured spouse, such as comparative negligence, also reduces or bars the consortium claim.\n\n请求权人的范围：各州都承认夫妻双方的请求；多数州不承认子女就父母受伤提出的请求；父母就子女受伤，传统上只能请求医疗费和劳务损失，是否包括陪伴的损失各州不一。受害人死亡的，由不法致死之诉处理（见 [[C.23]]）。\n\n加州框可加一句：夫妻任何一方都可以请求（Rodriguez v. Bethlehem Steel Corp.，1974）；子女不能就父母受伤请求（Borer v. American Airlines, Inc.，1977），父母不能就子女受伤请求（Baxter v. Superior Court，1977）；未婚同居者不能请求（Elden v. Sheldon，E.1(b) 加州框已引用），登记的家庭伴侣与配偶相同。",
+   "evidence": "/home/user/mbe/bar-study-notes/content/torts/C-4.md:927（唯一的正文说明）；另见 C-4.md:122、1086、1108，D-1.md:729–734，E-1.md:494，G-1.md:359，都只是顺带提到。Grep “consortium” 于 110 个 :::rule 框 0 次命中。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-4",
+   "code": "C.22",
+   "topic": "损害赔偿的确定性要求（certainty）没有写",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "现状：C.22 讲了特别损害与一般损害、现值折算、减损义务和平行来源规则，A.10 只说“损失必须得到证明”。两处都没有确定性要求。加州论述题问救济时，答卷通常把侵权赔偿的限制写成四项：因果关系、可预见性、确定性、可避免的后果。\n\n建议在 C.22「补偿性赔偿的范围」补一段。中文：赔偿的数额须以合理的确定性证明，不能出于臆测。已经发生的经济损失凭账单和收入记录证明。将来的损失，如将来的医疗费和收入能力的减损，须证明更可能发生，并提供合理的计算依据，通常是专家证言；将来的损失在判决时一次判给，其中经济损失折算为现值（后半句教材已有）。疼痛和精神痛苦等非经济损害无法精确计量，由陪审团酌定，不因数额难以确定而拒绝赔偿。\n> Damages must be proved with reasonable certainty and may not be speculative. Future losses are recoverable if the plaintiff shows that they are more likely than not to occur; they are awarded in a single lump sum, and future economic losses are discounted to present value. Noneconomic damages such as pain and suffering need not be proved with mathematical precision.\n\n再加一句可以直接写进答卷的总括：\n> Compensatory damages are limited by causation, foreseeability, certainty, and the plaintiff's duty to mitigate (avoidable consequences).\n并在 A.10「补偿性赔偿」加一句指向这里的引用。",
+   "evidence": "Grep “合理确定|确定性|reasonable certainty|certainty|臆测|speculative” 于 /home/user/mbe/bar-study-notes/content/torts/A-2.md 和 C-4.md 均无命中；通读 C.22 全文（C-4.md 第 869–1034 行）和 A.10 补偿性赔偿一段（A-2.md 第 1098–1104 行）确认没有这一规则。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-4",
+   "code": "C.19",
+   "topic": "同一位法官两种写法：C.19 作“卡多佐法官”，C.2、D.3 作“Cardozo 法官”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "C.19「救助原则」写：“*Wagner v. International Railway Co.* 中，卡多佐法官写道：‘危险招致救助’”。C.2（C-1）的 Palsgraf 对照表写“多数说（Cardozo 法官）”“少数说（Andrews 法官）”，D.3（D-1）写“Cardozo 法官认为”，Learned Hand、Posner 等其他法官也都保留英文。同一人两种写法，读者不容易看出 C.19 的卡多佐就是 C.2 的 Cardozo。应改为“Cardozo 法官写道”。",
+   "evidence": "全科“卡多佐”2 处（C-4 C.19、J-2 J.3）；“Cardozo 法官”2 处（C-1 C.2、D-1 D.3）；C-1 C.5“Learned Hand 法官”，I-1 I.2 的 Indiana Harbor Belt 一段。",
+   "lens": "consistency"
+  }
+ ],
+ "J-1": [
+  {
+   "file": "J-1",
+   "code": "J.1(b)",
+   "topic": "联邦法优先适用：农药标签与警示缺陷请求（Monsanto Co. v. Durnell，2026）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "J.1(b)「政府安全标准」之后列举联邦法优先适用的判例（Riegel、Geier、Bruesewitz、Cipollone、Wyeth v. Levine、PLIVA v. Mensing），没有联邦最高法院 2026 年 6 月 25 日的 Monsanto Co. v. Durnell, No. 24-1068（Kavanaugh 执笔，7 比 2；Thomas 协同意见；Jackson 异议，Gorsuch 加入）。这是警示缺陷请求被联邦法明示排除的最新判例，应当加进清单。\n\n应补的内容：\n- 农药。《联邦杀虫剂、杀菌剂和灭鼠剂法》（FIFRA）规定，各州不得就农药的标签或包装提出“超出或不同于”联邦要求的要求（7 U.S.C. § 136v(b)）。农药登记时标签须经联邦环保署批准，在环保署批准或要求修改之前，制造商必须使用经批准的标签。原告主张除草剂的标签本应加上致癌警示的州法警示缺陷请求，等于要求制造商使用与环保署批准的标签不同的标签，被该条明示排除。\n- 推理要点：州侵权法上的义务属于该条所说的“要求”（Bates v. Dow Agrosciences LLC，2005 年）；FIFRA 的排除条款与医疗器械立法的排除条款几乎相同，结论与 Riegel 一致；登记本身不妨碍环保署日后执法或改变要求，这一点不影响结论。\n- 与 Wyeth v. Levine 的对照：处方药立法没有明示排除条款，品牌药的制造商可以自行加强警示，所以警示不足的请求不被排除；农药立法有明示排除条款，制造商又无权自行修改标签。现有的“多数情形下没有这种排除”“品牌药的标签虽经联邦机关批准，警示不足的州法请求仍然可以提出”两句之后，应当点明结论取决于两点：具体立法有没有明示排除条款，制造商能否自行修改标签。\n- 范围：§ 136v(b) 的文字只针对标签和包装方面的要求，判决处理的是要求改变标签的警示缺陷请求。",
+   "evidence": "读了 J-1.md 第 755–787 行（政府安全标准、联邦法优先适用清单）和 J-2.md 第 254 行；J-1、J-2 内 grep「FIFRA|农药|除草剂|EPA|环保署|Durnell|Monsanto|Bates」无命中。判决提要和多数意见开头在 Cornell LII /supremecourt/text/24-1068 核对（判决日期、表决、§ 136v(b) 的解释、对 Bates 和 Riegel 的援引）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "J-1",
+   "code": "J.1",
+   "topic": "政府承包商抗辩的限度（Hencely v. Fluor Corp.，2026）",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "J.1「按他人的图纸生产」一段和 J-2 的 J.2 注释「时效与政府承包商抗辩」都只写了 Boyle v. United Technologies Corp. 的三个条件，没有反映联邦最高法院 2026 年 4 月 22 日的 Hencely v. Fluor Corp., No. 24-924（Thomas 执笔，6 比 3；Alito 异议，Roberts、Kavanaugh 加入）对这一抗辩范围的界定。\n\n应补一两句：\n- Boyle 排除州法，以州法上的义务与可识别的联邦政策或利益之间存在“重大冲突”为前提。它只在政府指示承包商去做的正是诉讼所质疑的那件事时才保护承包商；承包商能够同时遵守合同义务和州法义务的，州法请求一般不被排除。\n- 承包商的行为没有得到军方授权、甚至违反军方指示的，州法上的过失请求不被联邦法排除，即使事情发生在战时的海外基地。联邦侵权索赔法的作战活动例外（28 U.S.C. § 2680(j)）保护的是政府自己的作战决定，不及于承包商（United States v. Orleans）。承包商不因为替政府提供服务就当然分享政府的豁免；Yearsley v. W. A. Ross Construction Co. 的保护也只及于承包商正是因为完成政府所要求的事而被诉的情形。\n- 案情可以一句话带过：军事承包商违反军方关于监管当地雇员的指示，该雇员在基地实施自杀式爆炸，受伤的士兵以过失监督、过失留用起诉承包商；最高法院撤销了第四巡回法院“战时与作战活动有关的州法请求一概被排除”的判决。\n\n现有“这一抗辩……不适用于按私人客户的图纸生产的情形”一句保留。",
+   "evidence": "读了 J-1.md 第 217–227 行和 J-2.md 第 277–281 行；全科 grep「Hencely|Yearsley」无命中，「Boyle|政府承包商」只命中上述两处。判决提要和多数意见开头在 Cornell LII /supremecourt/text/24-924 核对（判决日期、表决、对 Boyle 和 Yearsley 的界定）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "J-1",
+   "code": "J",
+   "topic": "J 章导语对 J.5 的概括用“重要事实”“不实陈述”“合理信赖”，与 J.5、H.5 的术语不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J 章导语「五种责任理论」列表最后一项写“商业卖方就产品的重要事实向公众作了不实陈述，购买者合理信赖，产品因此造成人身或财产损害”；其后“四种主要责任理论的比较”表“是否要求合同相对性”一行，虚假陈述一栏写“购买者合理信赖即可”。J.5（J-2）把信赖要件定为“**正当信赖**（justifiable reliance）”，术语表 Justifiable Reliance 作“正当信赖”；H.5 把 material fact 定为“重大事实”，misrepresentation 全科作“虚假陈述”。应改为：“商业卖方就产品的重大事实向公众作了虚假陈述，购买者正当信赖，产品因此造成人身或财产损害”；表中改为“购买者正当信赖即可”。",
+   "evidence": "J-1 章首「五种责任理论」列表和比较表；J-2 J.5「正当信赖」小节；H-2 H.5 规则框（“对重大事实作出虚假陈述，致使他人正当信赖”）；content/glossary/torts.tsv 的 Justifiable Reliance、Misrepresentation 两条。J-1 其余的“合理信赖”在 J.1(c)，讲的是别的问题，不在此列。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-1",
+   "code": "J.1(b)",
+   "topic": "“举证责任转给被告”：burden of proof 全科作“证明责任”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J.1(b) 加州部分“风险效用检验”一项写：“举证责任转给被告，是加州与多数州最大的不同”。应改为“证明责任转给被告”。依据同上：C.1 的加粗术语是“证明责任（burden of proof）”，G.4、C.15 讲证明责任转移时也都用“证明责任”。",
+   "evidence": "J-1 J.1(b) 该句（本轮审校后仍在）；C-1 C.1；G-1 G.4“证明责任不转移”等用法。",
+   "lens": "consistency"
+  }
+ ],
+ "C-3": [
+  {
+   "file": "C-3",
+   "code": "C.13",
+   "topic": "房东责任规则框：中文说“例外有六种”，英文只编号列了五项",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.13 的 :::rule 框，中文写“例外有六种：出租时没有披露已知的潜在缺陷；公共区域；房东保留控制、为安全使用租赁部分所必需的部分；有过失的修缮；违反修缮的约定；为接纳公众而出租”，正文和对比表也按六种展开。英文把第二、第三种合并成一项，只有 (1) 至 (5)。读者按英文背诵会与“六种例外”对不上。\n\n建议把英文改成六项，与中文一一对应（对应 Restatement (Second) of Torts §§ 358、360、361、362、357、359）：\n> The lessor remains liable for (1) undisclosed latent dangers of which the lessor knows or has reason to know, (2) common areas retained in the lessor's control, (3) other parts retained in the lessor's control that are necessary to the safe use of the leased premises, (4) negligent repairs, (5) breach of a covenant to repair, and (6) dangerous conditions on premises leased for admission of the public.",
+   "evidence": "/home/user/mbe/bar-study-notes/content/torts/C-3.md:209（中文“例外有六种”）与 C-3.md:211（英文 (1)–(5)）；正文第 214 行“只在下图所列的六种情形下负责”、第 318–330 行“六种例外的比较”。用脚本核对了全部 110 个规则框的中文数目与英文编号，只有这一处不一致。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-3",
+   "code": "C.12",
+   "topic": "私人妨害的定义用语：“使用和享受”“重大而不合理”与 H.6 不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "C.12「土地上的活动」写：“对邻地的使用和享受造成重大而不合理的干扰的，还可能构成私人妨害（见 [[H.6(b)]]）”。所指向的 H.6 规则框和 H.6(b) 的定义是“对他人使用和享用土地的实质而且不合理的干扰”；substantial 在 H-3 通篇作“实质”，A.6（A-2）和 C.22（C-4）也作“使用和享用”。应改为：“对邻地的使用和享用造成实质而且不合理的干扰的，还可能构成私人妨害（见 [[H.6(b)]]）”。",
+   "evidence": "全科“使用和享受”“重大而不合理”各 2 处，分别在 C-3 C.12 和 I-1 I.2；“使用和享用”全科 14 处（H-3、A-2、C-4）；H-3 H.6 规则框和 H.6(b) 首段。",
+   "lens": "consistency"
+  }
+ ],
+ "H-2": [
+  {
+   "file": "H-2",
+   "code": "H.5",
+   "topic": "对 J.5 的概括把损害限于人身伤害，J.5 写的是人身伤害或财产损害",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "H.5「与合同法的关系」小节前“有两处例外”一句写：“商业卖方向公众就产品的品质作虚假陈述并造成人身伤害的，承担严格责任（见 [[J.5]]）”。J.5（J-2）规则框写“产品因此造成人身伤害或财产损害的，卖方承担责任”，「物理损害与因果关系」小节写“可以请求的是物理损害：人身伤害，以及产品以外的财产所受的损害”；J 章导语（J-1）也写“造成人身或财产损害”。应改为：“商业卖方向公众就产品的品质作虚假陈述，消费者正当信赖而受到人身伤害或者产品以外的财产损害的，承担严格责任（见 [[J.5]]）”。依据：Restatement (Second) of Torts § 402B 的用语是 physical harm，按该重述的定义包括人身和有体财产的损害；Restatement (Third) of Torts: Products Liability § 9 作 harm to persons or property。",
+   "evidence": "H-2 H.5 该句；J-2 J.5 规则框和「物理损害与因果关系」小节；J-1 章首「五种责任理论」列表最后一项和“四种主要责任理论的比较”表“可赔损害”一行（“人身伤害和其他财产损害”）。07:17 UTC 复核。",
+   "lens": "consistency"
+  }
+ ],
+ "J-2": [
+  {
+   "file": "J-2",
+   "code": "J.5",
+   "topic": "J.5 的要件用语与 H.5、术语表不一致：material fact 作“重要事实”，misrepresentation 作“不实陈述”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J.5 规则框写“向公众作出关于重要事实的不实陈述”；要件图两格写“向公众的不实陈述”“重要事实”；小节标题是“#### 重要事实”，正文定义“**重要事实**（material fact）”；例题分析写“不是关于重要事实的陈述”。H.5（H-2）对同一英文术语的定义是“**重大事实**（material fact）”，规则框写“对重大事实作出虚假陈述”；合同法和民诉术语表里 material 一律作“重大”。J.5 的节名和侵权术语表（Commercial Seller's Misrepresentation 商业卖方对产品的虚假陈述；Misrepresentation 虚假陈述）用的是“虚假陈述”。应统一为：规则框“就产品的性质或质量向公众作出关于重大事实的虚假陈述”；要件图“向公众的虚假陈述”“重大事实”；小节标题“#### 重大事实”，定义“陈述的内容须是**重大事实**（material fact）”；例题“不是关于重大事实的陈述”。「与明示担保、欺诈的区别」里“卖方没有尽到合理注意而作出不实陈述的”一句可以一并改为“虚假陈述”。",
+   "evidence": "J-2 J.5 “重要事实”5 处、“不实陈述”3 处；H-2 H.5 规则框和 H.5(a)「虚假陈述」小节的加粗术语；content/glossary/torts.tsv 的 Commercial Seller's Misrepresentation、Misrepresentation 两条；J-2 同节的“**正当信赖**（justifiable reliance）”已与 H.5 一致。本轮审校改写 J.5 之后这些用语仍在（07:17 UTC 复核）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.5",
+   "topic": "欺诈主观要件的写法：J.5 对照表作“鲁莽地不顾其真假”“明知或鲁莽”，H.5 作“对其真假轻率漠视”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J.5「与明示担保、欺诈的区别」对照表“主观要求”一行，欺诈一栏写“明知陈述不实或鲁莽地不顾其真假，并意图使人信赖”；其后的图里写“欺诈：须证明明知或鲁莽”。H.5（H-2）规则框对欺诈的表述是“明知陈述虚假或者对其真假轻率漠视”，H.2、H.3(b)、H.1(b) 对 reckless disregard 一律作“轻率漠视”；术语表里“鲁莽”对应的是 Recklessness，是另一个概念的译名。应改为：“明知陈述虚假或者对其真假轻率漠视，并意图使人信赖”；图里改为“欺诈：须证明明知或轻率漠视”。",
+   "evidence": "J-2 J.5 对照表和其后的图；H-2 H.5 规则框、H.2「过错」小节加粗术语“**对真假轻率漠视**（reckless disregard of the truth）”；H-1 H.1(b)。全科“鲁莽地不顾”只此 1 处。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.3",
+   "topic": "“实际差别是举证责任”：burden of proof 全科作“证明责任”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J.3「抗辩」之后讲加州论述题的一段写：“两者在设计问题上的实际差别是举证责任：依 *Barker v. Lull Engineering Co.* 的风险效用检验……”。应改为“实际差别是证明责任”。依据同上。",
+   "evidence": "J-2 J.3 该句；C-1 C.1 加粗术语“证明责任（burden of proof）”；全科“证明责任”28 处、“举证责任”4 处。",
+   "lens": "consistency"
+  },
+  {
+   "file": "J-2",
+   "code": "J.3",
+   "topic": "同一位法官两种写法：J.3 作“卡多佐法官”，C.2、D.3 作“Cardozo 法官”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "J.3「合同相对性的废除」写：“*MacPherson v. Buick Motor Co.*（1916 年）终结了这一要求。……卡多佐法官认定：……”。C.2（C-1）和 D.3（D-1）写作“Cardozo 法官”，其他法官的名字也都保留英文。应改为“Cardozo 法官认定”。",
+   "evidence": "J-2 J.3 该句；C-1 C.2「Palsgraf 案与两种观点」对照表；D-1 D.3「主要自甘风险」的 Murphy v. Steeplechase 一项。",
+   "lens": "consistency"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H.1(c)",
+   "topic": "联邦侵权索赔法一句的用语：“职务范围”“合众国”与 B.4、C.24、F.1 不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H.1(c)「绝对特权」写：“联邦雇员在职务范围内的陈述实际上很难追究诽谤责任。**联邦侵权索赔法**……规定这类诉讼由合众国取代雇员作被告”。同一规则在 B.4（“雇员在受雇范围内的侵权只能以联邦政府为被告，不能起诉雇员个人”）、C.24（“对雇员在受雇范围内的行为，只能以美国为被告”）、F.1（“联邦雇员在受雇范围内侵权的……只能以美国为被告”）都用“受雇范围”（术语表 Scope of Employment 受雇范围）和“美国”或“联邦政府”。应改为：“联邦雇员在受雇范围内的陈述实际上很难追究诽谤责任。联邦侵权索赔法规定，雇员在受雇范围内的侵权只能以美国为被告，不能起诉雇员个人（`28 U.S.C. § 2679(b)(1)`），而该法又把书面诽谤和口头诽谤排除在可以起诉的范围之外（`§ 2680(h)`），见 [[C.24]]”。同节列表里“下级行政官员在职务范围内所作的陈述”说的是行政官员特权的范围，不是受雇范围，不必改。",
+   "evidence": "全科“职务范围”只有 H-1 这 2 处，“合众国”只有这 1 处；“受雇范围”全科 135 处；B-1 B.4、C-4 C.24、F-1 F.1 的对应句子；content/glossary/torts.tsv 的 Scope of Employment 一条。07:17 UTC 复核，H-1 本轮审校后该句仍是原用语。",
+   "lens": "consistency"
+  }
+ ],
+ "I-1": [
+  {
+   "file": "I-1",
+   "code": "I.2",
+   "topic": "私人妨害的定义用语：“使用和享受”“重大而不合理”与 H.6 不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "I.2「可以获赔的损害」写：“活动对土地的使用和享受造成重大而不合理的干扰的，店主可以另行主张私人妨害（见 [[H.6(b)]]）”。H.6 和 H.6(b) 的定义是“使用和享用……实质而且不合理的干扰”。应改为：“活动对土地的使用和享用造成实质而且不合理的干扰的，店主可以另行主张私人妨害（见 [[H.6(b)]]）”。",
+   "evidence": "I-1 I.2 该句，本轮审校改写 I-1 之后仍在；H-3 H.6 规则框、H.6(b) 首段；另一处同样的写法在 C-3 C.12（另条报告）。",
+   "lens": "consistency"
+  }
+ ],
+ "G-1": [
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "G.1 的列表项名称“协同行动（acting in concert）”与本小节标题、G.5 和术语表的“协同侵权”不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G.1「协同侵权与替代责任」小节的列表第一项以“协同行动（acting in concert）。”为名，第二项是“**替代责任**（vicarious liability）”。小节标题、G.5（“协同侵权（concert of action，也说 acting in concert）”）、F 章和术语表（Concert of Action 协同侵权）用的都是“协同侵权”。作为规则的名称应统一，改为：“**协同侵权**（concert of action）。几名被告按共同的计划实施侵权行为的，……（见 [[G.5]]）”。正文里作动词用的“协同行动”“没有协同行动（did not act in concert）”是描述，不必改。",
+   "evidence": "G-1 G.1 该列表项；G-1 G.5「协同侵权的两种形态」首句；G-1 G.1 小节标题“协同侵权与替代责任 | Concerted Action and Vicarious Liability”；content/glossary/torts.tsv 的 Concert of Action 一条。",
+   "lens": "consistency"
+  }
+ ],
+ "D-1": [
+  {
+   "file": "D-1",
+   "code": "D",
+   "topic": "D 章导语的小节标题“举证责任与事实问题”：burden of proof 全科作“证明责任”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "D 章导语有小节标题“#### 举证责任与事实问题”，其下正文第一句写的却是“由被告在答辩状中提出并承担证明责任”。C.1（C-1）把术语定为“**证明责任**（burden of proof）”，C-3、G-1 通篇用“证明责任”，民诉、证据、刑法三科的术语表也作“证明责任”。标题应改为“#### 证明责任与事实问题”。",
+   "evidence": "全科“证明责任”28 处，“举证责任”4 处（D-1 章首标题 1 处，J-1 J.1(b) 1 处，J-2 J.3 1 处，另条报告）；C-1 C.1「四个要件的含义」的加粗术语；content/glossary/civpro.tsv、evidence.tsv、criminal.tsv 的 Burden of Proof 条；torts.tsv 没有这一词条。",
+   "lens": "consistency"
+  },
+  {
+   "file": "D-1",
+   "code": "D.1(b)",
+   "topic": "简易判决标准的用语：“真正的重要事实争议”与民诉 L.3 的“重大事实的真实争议”不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "D.1(b)「门槛问题与简易判决」例题分析写：“简易判决只在不存在真正的重要事实争议时才能作出（见 [[civpro:L.3]]）”。所指向的民诉 L.3 把这一标准定为加粗术语“**重大事实的真实争议**（genuine dispute of material fact）”，民诉术语表相同；侵权科 H.5(a) 也把 material fact 定为“重大事实”。应改为：“简易判决只在不存在重大事实的真实争议时才能作出（见 [[civpro:L.3]]）”。",
+   "evidence": "D-1 D.1(b) 该句；content/civpro/L-1.md 的 L.3 节“法院要找的是**重大事实的真实争议**（genuine dispute of material fact）”；content/glossary/civpro.tsv 的 Genuine Dispute of Material Fact 一条；H-2 H.5(a)“**重大事实**（material fact）”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "D-1",
+   "code": "D.3",
+   "topic": "innkeeper 的译名：D.3 作“旅店”，C.3 等处作“旅馆”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "D.3「明示自甘风险」的图注写“雇主；公共承运人与旅店；公共服务；谈判地位悬殊”，正文写“被告是公共承运人或旅店”。C.3（C-1）、C.18(a)（C-4）等处对同一类主体用“旅馆”。应把这两处“旅店”改为“旅馆”。",
+   "evidence": "D-1 D.3 的图注和“公共政策”一项；C-1 C.3“旅馆与住客”；全科“旅馆”28 处、“旅店”13 处。",
+   "lens": "consistency"
+  }
+ ],
+ "F-1": [
+  {
+   "file": "F-1",
+   "code": "F.1(b)",
+   "topic": "innkeeper 的译名：F 章作“旅店”，所指向的 C.3 等处作“旅馆”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "F.1(b)「追究雇主的其他途径」的列表两项和流程图两处，以及 F.2「不可委托的义务」「特殊关系下的保护义务」两个小节，都写“旅店”（“医院、承运人、旅店、学校”“公共承运人和旅店”“承运人、旅店不问过失”等，共 6 行）。这些句子指向的 C.3（C-1）把同一种特殊关系写作“旅馆与住客”，讲同一条不可委托义务规则的句子写“承运人和旅馆仍然要负责（`Restatement (Second) of Agency § 214`，见 [[F.2]]）”；C.4、C.6、C.13、C.18(a) 和 J 章也都用“旅馆”。应把 F-1 这 6 行里的“旅店”统一改为“旅馆”。",
+   "evidence": "全科“旅馆”28 处（C-1、C-3、C-4、J-2），“旅店”13 处（F-1 6 行、D-1 2 行、A-1 1 行、H-3 1 行）；C-1 C.3「特殊关系」列表和“第三条路径是传统规则”一段；content/glossary/torts.tsv 没有 innkeeper 词条，以定义这一关系的 C.3 和多数用法为准。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-1",
+   "code": "F.1(b)",
+   "topic": "F.1(b) 的“四条途径”与它所指向的 F.2 的“四条依据”内容不同",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.1(b)「追究雇主的其他途径」写“原告还有四条途径可以追究雇主……详见 [[F.2]]”，列的是：雇主自己的过失；特殊关系下的保护义务；不可委托的保护义务；表见授权。F.2 规则框写委托人“仍在四种情形下负责”，树图标题是“雇主责任之外的四条依据”，正文说“这四条依据出自 `Restatement (Second) of Agency § 219(2)`”，列的是：委托人意图该行为或其后果（包括事后追认）；选任、留用、监督上的过失；不可委托的义务；表见授权。特殊关系下的保护义务在 F.2 是四条之外另设的小节。两处都说四条，成员却不同：F.1(b) 缺“雇主授权或事后追认”，多“特殊关系”，读者对照时对不上。应把 F.1(b) 的引导句改为“原告还可以循下列途径追究雇主”，并在列表里补一项“雇主授权了该行为，或者事后追认：雇主意图该行为或其后果的，为自己的故意负直接责任”；特殊关系一项注明它是 F.2 四条依据之外、来自 [[C.3]] 的独立义务。",
+   "evidence": "F-1 F.1(b)「追究雇主的其他途径」列表（本轮审校由“三条途径”改成“四条途径”，加了不可委托的保护义务，仍没有授权与追认）；F-1 F.2 规则框、树图“雇主责任之外的四条依据”、“这四条依据出自 § 219(2)”一句、「特殊关系下的保护义务」小节。07:17 UTC 复核。",
+   "lens": "consistency"
+  }
+ ],
+ "H-3": [
+  {
+   "file": "H-3",
+   "code": "H.6(b)",
+   "topic": "innkeeper 的译名：H.6(b) 作“旅店的住客”，C.3 等处作“旅馆”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H.6(b)「原告的资格」写：“在公共场所受到烦扰的人、临时的访客、旅店的住客和雇员，对受干扰的土地没有占有利益，不能以私人妨害起诉”。C.3（C-1）等处用“旅馆与住客”。应改为“旅馆的住客和雇员”。",
+   "evidence": "H-3 H.6(b) 该句（全文唯一一处“旅店”）；C-1 C.3“旅馆与住客”；全科“旅馆”28 处。",
+   "lens": "consistency"
+  }
+ ]
+}

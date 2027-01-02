@@ -44,6 +44,8 @@ for (const subject of skeleton.subjects) {
     const parts = (groups.get(info.key) || []).sort((a, b) => a.part - b.part);
     groups.delete(info.key);
     if (!parts.length) {
+      // The appendix of time limits is optional: a subject without one simply has no such chapter.
+      if (info.kind === 'appendix') continue;
       if (strict) { failed = true; problems.push(`${subject.key}: 第 ${info.code} 章（${info.title}）没有源文件`); }
       chapters.push({ info, missing: true });
       continue;
@@ -51,7 +53,7 @@ for (const subject of skeleton.subjects) {
     parts.forEach((p, k) => { if (p.part !== k + 1) { failed = true; problems.push(`${p.file}: part 编号应从 1 起连续（这里应为 ${k + 1}）`); } });
     const blocks = parts.flatMap((p) => p.r.parsed.blocks);
     const head = blocks.find((b) => b.t === 'h' && b.level === 1);
-    const ch = { key: info.key, code: info.code, figPrefix: info.figPrefix || info.code, title: head?.title || info.title, en: head?.en || info.en, blocks };
+    const ch = { key: info.key, code: info.code, kind: info.kind || '', figPrefix: info.figPrefix || info.code, title: head?.title || info.title, en: head?.en || info.en, blocks };
     const have = new Set(parts.flatMap((p) => p.r.codes));
     const all = parts.flatMap((p) => p.r.codes);
     for (const c of new Set(all.filter((c, k) => all.indexOf(c) !== k))) { failed = true; problems.push(`${subject.key} 第 ${info.code} 章：编号 ${c} 在多个文件中重复`); }
@@ -80,12 +82,15 @@ for (const { subject, chapters } of built.values()) {
     for (const s of c.info.sections) if (!titles.has(`${subject.key}:${s.code}`)) titles.set(`${subject.key}:${s.code}`, { id: sectionId(subject.key, s.code), label: `${s.code} ${s.title}` });
   }
 }
-const resolve = (html, subject, where) => html.replace(/<a class="xref" data-ref="([^"]*)"><\/a>/g, (_, ref) => {
+// Inside the tables of the appendix a reference shows the section number only; the title is its tooltip.
+const shortRefs = (html) => html.replace(/<table>[\s\S]*?<\/table>/g, (t) => t.replace(/<a class="xref" data-ref=/g, '<a class="xref short" data-ref='));
+const resolve = (html, subject, where) => html.replace(/<a class="xref( short)?" data-ref="([^"]*)"><\/a>/g, (_, short, ref) => {
   const raw = ref.replace(/&amp;/g, '&');
   const [a, b] = raw.includes(':') ? raw.split(':') : [subject.key, raw];
   const hit = titles.get(`${a}:${b}`);
   if (!hit) { failed = true; problems.push(`${where}: 交叉引用 [[${raw}]] 找不到对应的章节`); return esc(raw); }
   const other = a !== subject.key ? skeleton.subjects.find((x) => x.key === a)?.short + ' ' : '';
+  if (short) return `<a class="xref" href="#${hit.id}" title="${esc(other + hit.label)}">${esc(other + hit.label.split(' ')[0])}</a>`;
   return `<a class="xref" href="#${hit.id}">${esc(other + hit.label)}</a>`;
 });
 
@@ -110,7 +115,7 @@ for (const { subject, chapters } of built.values()) {
       }
       continue;
     }
-    html += resolve(c.rendered.html, subject, `${subject.key} 第 ${c.info.code} 章`);
+    html += resolve(c.info.kind === 'appendix' ? shortRefs(c.rendered.html) : c.rendered.html, subject, `${subject.key} 第 ${c.info.code} 章`);
     toc.push(c.rendered.toc);
     search.push(...c.rendered.search);
     for (const [k, v] of Object.entries(c.stats)) totals[k] = (totals[k] || 0) + v;
@@ -162,9 +167,11 @@ for (const { subject, chapters } of built.values()) {
   }
   manifest.subjects.push({
     key: subject.key, name: subject.name, en: subject.en, short: subject.short, v: hash,
-    chapters: chapters.filter((c) => c.info.key !== '0').length, done: done.filter((c) => c.info.key !== '0').length,
+    chapters: chapters.filter((c) => c.info.key !== '0' && c.info.kind !== 'appendix').length, done: done.filter((c) => c.info.key !== '0' && c.info.kind !== 'appendix').length,
     sections: totals.sections || 0, figures: totals.diagrams || 0, tables: totals.tables || 0, examples: totals.examples || 0, chars: totals.chars || 0,
     english: (totals.enRules || 0) + (totals.enLines || 0), terms, termsLinked,
+    // The appendix of time limits and numbers, when the subject has one; the cover links to it.
+    ...(done.some((c) => c.info.kind === 'appendix') ? { appendix: chapterId(subject.key, done.find((c) => c.info.kind === 'appendix').info.key) } : {}),
   });
 }
 writeFileSync(join(ROOT, 'book.json'), JSON.stringify(manifest, null, 1) + '\n');

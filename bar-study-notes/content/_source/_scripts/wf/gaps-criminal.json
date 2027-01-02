@@ -1,0 +1,528 @@
+{
+ "A-2": [
+  {
+   "file": "A-2",
+   "code": "A.8",
+   "topic": "刑罚的目的（Theories of punishment，官方提纲刑法 I.B）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "现状：提纲 I.B 在全科只有 A-1 章引言“宪法限制、从宽解释与刑罚的根据”小节末尾的一句（第 67 行），只列出报应、威慑（一般/特别）、剥夺犯罪能力、矫正四个名称，没有定义、根据和局限，也没有说明答题时怎么用。A.1–A.7 各节都放不进这个主题，需要在章末新增 A.8（建议标题“刑法的渊源与刑罚的目的 | Sources of Criminal Law and Theories of Punishment”，与另一条“刑法的渊源”合为一节），章引言保留这一句并加 [[A.8]]。\n\n应写入：\n(1) 两大类。报应论向后看，问行为人应得什么；功利论（预防论）向前看，问刑罚能减少多少将来的犯罪，威慑、剥夺犯罪能力、矫正都属于后者。\n(2) 报应（retribution）：行为人自由选择实施不法行为，应受谴责；刑罚轻重与罪责和损害相称（just deserts）。推论：没有罪责的人不罚（精神失常、未成年等宽恕事由的根据），罚当其罪。批评：不问刑罚有无实际效益。\n(3) 一般威慑（general deterrence）：处罚犯罪人，使社会上其他人不敢犯同样的罪；特别威慑（specific deterrence）：使受罚者本人不敢再犯。前提是行为人会权衡利害，一般认为受罚的确定性比严厉程度更起作用；对冲动犯罪、精神病人和不知道自己违法的人作用有限。\n(4) 剥夺犯罪能力（incapacitation）：以监禁、死刑或监管使犯罪人在一段时间内无法再犯，是累犯加重（三振出局法）的主要根据；批评是它以对将来危险性的预测为基础，可能重于罪责。\n(5) 矫正（rehabilitation）：以教育、治疗、职业训练使犯罪人回归社会，是少年司法、缓刑、假释和不定期刑的根据。\n(6) 有的教材另列教育/谴责（denunciation，宣示行为之恶）和恢复、赔偿（restitution / restorative justice）。\n(7) 成文法。联邦量刑须考虑公正惩罚、威慑、保护公众和矫治四项需要（18 U.S.C. § 3553(a)(2)），但不得为了矫正而判处或延长监禁（18 U.S.C. § 3582(a)；Tapia v. United States）。加州 Cal. Penal Code § 1170(a)(1)：量刑的目的是通过惩罚、矫正和恢复性司法实现公共安全。\n(8) 用法一，第八修正案。宪法不要求采用某一种刑罚理论（Harmelin v. Michigan 的 Kennedy 协同意见；Ewing v. California 以剥夺犯罪能力和威慑维持三振出局法下 25 年至终身的刑期）。作范畴限制时，法院逐一检查各项目的能否支持该刑罚：Atkins v. Virginia、Roper v. Simmons（报应和威慑对智力障碍者、未成年人都不充分），Graham v. Florida（四项目的都不足以支持对非杀人罪的未成年人判终身监禁不得假释），Enmund/Tison（重罪谋杀共犯的死刑）。指向 [[L.7]]。\n(9) 用法二，解释实体规则。宽恕事由：行为人不应受谴责，也无法被威慑。严格责任：靠威慑和管制效率支持，报应论上受批评，故多限于轻刑的公共福利犯罪（[[A.4(a)]]）。重罪谋杀：威慑危险重罪，批评是刑罚超过行为人对死亡的罪责（[[B.2]]）。未遂：普通法轻于既遂（损害小），MPC 原则上与既遂同级（行为人的危险性相同，MPC § 5.05(1)）；MPC 的放弃抗辩意在鼓励中止（[[D.1(a)]]）。事实不能不是抗辩，因为行为人的危险性与得逞者相同（[[D.2]]）。\n(10) 用法三，论述题问“处罚被告能实现哪些刑罚目的”时，四种理论逐一套用事实，各给结论。\n\n例题建议两则：海难中杀人求生（Dudley and Stephens 式）或者妄想支配下杀人的被告，逐项分析四种目的；三振出局刑期的比例审查（对应 Ewing）。易错点：把一般威慑与特别威慑说反；把剥夺犯罪能力当作矫正；以为宪法要求刑罚合乎报应论的比例（非死刑案件只禁止严重不成比例）。",
+   "evidence": "A-1 第 61–67 行（章引言）只有第 67 行一句。Grep “报应|威慑|矫正|剥夺犯罪能力|retribut|deterren|rehabilitat|incapacitat|刑罚的目的|刑罚目的|功利主义” 遍查 content/criminal：除该句外只有 L-1 第 1792、1933 行（L.7 判例说理中顺带提到）和 G-1:1033、K-1:56/131（讲排除规则的威慑，与刑罚理论无关）。Grep “§ 3553|Tapia|§ 1170(a)” 无命中。A-2 现有 A.5–A.7 三节，没有 A.8。A-1、A-2 在核对期间仍被其他编辑修改，以 06:53 UTC 读到的内容为准。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-2",
+   "code": "A.8",
+   "topic": "刑法的渊源（Sources of criminal law，官方提纲刑法 I.A）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "现状：提纲 I.A 只有 A-1 章引言“刑法的渊源与犯罪的分类”一段（第 53–59 行）：普通法、成文法、MPC 三个来源，加重罪与轻罪的划分。从宽解释和公平警告已在第 65 行写明，宪法限制已指向 conlaw:M.5、conlaw:O.15 和 L.7，这两部分不必再补。还缺下面几点，建议写进章末新增的 A.8（与“刑罚的目的”合为一节；也可以直接扩写章引言该小节）：\n(1) 普通法犯罪的现状。联邦没有普通法犯罪，联邦罪名一律出自国会立法（United States v. Hudson and Goodwin，1812）。多数州以成文法废除了普通法犯罪，少数州在成文法没有规定时仍保留。加州属于前者：Cal. Penal Code § 6 规定，除法典、法律和条例规定的以外，任何作为或不作为都不构成犯罪；法院不得自行创设罪名，也不得以解释把条文扩大到立法没有包括的行为（Keeler v. Superior Court：谋杀罪条文中的“人”不包括胎儿，立法机关随后修改了 § 187）。在这些法域，普通法仍用来解释成文法沿用的术语，许多抗辩也仍出自判例。\n(2) 宪法。宪法本身只定义了叛国罪一个罪名（U.S. Const. art. III, § 3），其余条款是对刑事立法和刑事程序的限制。各州有一般的治安权，绝大多数犯罪是州罪；国会只能依列举的权力（州际贸易、征税、邮政等）设立联邦罪；同一行为可以同时触犯联邦法和州法（见 [[M.1(b)]]）。\n(3) 行政法规和地方条例。立法机关可以授权行政机关制定规则，并规定违反规则构成犯罪（United States v. Grimaud；Touby v. United States）；但哪些规则附有刑罚、刑罚多重，须由立法机关决定，是否有罪须由法院裁判，这两项不得授出。市、县条例可以规定轻微罪行。\n(4) 加州的两点。加州没有采用 MPC，1872 年刑法典沿用普通法概念。Cal. Penal Code § 4 规定法典不适用“刑法从严解释”的普通法规则，各条按用语的通常含义解释；从宽解释只在两种合理解释大致相当时适用（People v. Avery）。加州把犯罪分为重罪、轻罪和违警行为（infraction）三类：重罪是可判死刑、州监狱监禁或者依 § 1170(h) 在县监狱服刑的犯罪（Cal. Penal Code § 17(a)），可以按重罪也可以按轻罪处理的罪名称为 wobbler（§ 17(b)）；违警行为不得判处监禁（§ 19.6，L.1 的加州提示已提到）。\n(5) 自然犯（malum in se）与法定犯（malum prohibitum）的区分，现在只在 B-1 第 1087 行和 F-2 第 711 行顺带出现，可在这里给出定义，并指向轻罪致死规则（[[B.3(a)]]）和法律认识错误的例外（[[F.7]]）。",
+   "evidence": "A-1 第 53–59 行只有一段。Grep “Hudson|Penal Code § 6\\b|Keeler|Grimaud|Touby|联邦普通法|普通法犯罪|行政法规|administrative regulation” 在 content/criminal 无相关命中（Hudson 的命中都是第四修正案等无关判例）；“叛国”只在 B-1:522、E-1:599 作为罪名出现；malum in se / malum prohibitum 只在 B-1:1087、F-2:711。跨州犯罪的属地管辖已在 C-3 的 C.9 讲到，不必重复。",
+   "lens": "scope"
+  }
+ ],
+ "C-1": [
+  {
+   "file": "C-1",
+   "code": "C.2",
+   "topic": "加州盗窃分级：汽车不论价值都是重盗窃的说法已经过时",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "C.2 的加州提示（“加州的盗窃罪”，C-1 第 993 行）写：“财物价值超过 950 美元的，或者对象是汽车、枪支的，是重盗窃（Cal. Penal Code § 487）”。就汽车而言，这一说法在 2014 年第 47 号提案之后已不准确。该提案增设的 Cal. Penal Code § 490.2(a) 规定，尽管有 § 487 或者其他界定重盗窃的规定，所盗财物价值不超过 950 美元的一律按轻盗窃（轻罪）处理；加州最高法院在 People v. Page (2017) 3 Cal.5th 1175 中认定，这一条同样适用于盗窃价值不超过 950 美元的汽车。枪支是例外：2016 年第 63 号提案在 § 490.2(c) 规定该条不适用于盗窃枪支，所以盗窃枪支不论价值仍是重盗窃。\n建议改为：财物价值超过 950 美元的，是重盗窃（§ 487(a)）；枪支不论价值都是重盗窃（§ 487(d)(2)、§ 490.2(c)）；汽车和从他人身上取得的财物，§ 487 原本不论价值都列为重盗窃，第 47 号提案之后，价值不超过 950 美元的按轻盗窃处理（§ 490.2(a)；People v. Page），有特定严重暴力前科或者须登记的性犯罪前科的人除外；其余是轻盗窃（§ 488）。可与 C.5 加州提示里已写的第 47 号提案商店行窃（§ 459.5）相呼应。",
+   "evidence": "C-1 第 990–994 行的加州提示。Grep “490\\.2|People v\\. Page” 在 content/criminal 无命中。C-2 的 C.5 加州提示已经写了第 47 号提案的 § 459.5 和 2024 年第 36 号提案的 § 666.1，唯独盗窃分级没有跟上。",
+   "lens": "scope"
+  }
+ ],
+ "F-2": [
+  {
+   "file": "F-2",
+   "code": "F.6",
+   "topic": "diminished capacity 的译名前后不一（官方提纲刑法 V.M）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "同一概念用了两个译名：F.3（F-1 第 649、666 行）译作“责任能力减弱”，F.6 的加州提示（F-2 第 323 行）译作“减轻责任能力”。读者按其中一个词检索，找不到另一处。建议统一为 F.3 的“责任能力减弱”，在 F-2 第 323 行加上“见 [[F.3]]”；两处引用的条文也统一写作 Cal. Penal Code §§ 25(a), 28。内容本身没有问题：F.3 已讲清多数规则（只能否定特定故意）、MPC § 4.02(1)、Clark v. Arizona 和加州的废除，不需要另行扩写。",
+   "evidence": "Grep “diminished capacity|责任能力减弱|减轻责任能力|限制责任能力|diminished responsibility” 遍查 content：只有 F-1:649、F-1:666（责任能力减弱）和 F-2:323（减轻责任能力）三处。",
+   "lens": "scope"
+  },
+  {
+   "file": "F-2",
+   "code": "F.6",
+   "topic": "diminished capacity 的译名与 F.3 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.6 加州框写「加州已经废除减轻责任能力（diminished capacity）抗辩（Cal. Penal Code § 25、§ 28）」。F.3（F-1）把同一术语定为「**责任能力减弱**（diminished capacity）」，其加州框也写「加州已经废除责任能力减弱抗辩（Cal. Penal Code §§ 25(a), 28）」。F-2 应改为「责任能力减弱」。两处对加州法的内容描述一致。",
+   "evidence": "grep 'diminished capacity|责任能力减弱|减轻责任能力'：F-1 [F.3] 2 处、F-2 [F.6] 1 处；术语表未收。",
+   "lens": "consistency"
+  }
+ ],
+ "I-1": [
+  {
+   "file": "I-1",
+   "code": "I.2",
+   "topic": "Villarreal v. Texas（2026）：被告作证中途休庭时，法院对被告与律师商谈的限制以谈话内容划界，不只看休庭长短",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "I-1.md 第 592 行只按休庭长短区分两案：隔夜休庭不得禁止被告与律师商量（Geders v. United States），十五分钟的休庭可以禁止（Perry v. Leeke）。最高法院 2026 年 2 月 25 日的 Villarreal v. Texas（No. 24-557，Jackson 大法官主笔）对这条线作了重新说明，应当补进同一段，并可配一道例题：\n（1）Geders 与 Perry 的分界是实质性的，看谈话的内容，不只是时间。被告宣誓作证之后、证言结束之前，为证言本身而与律师讨论证言（排练接下来的回答、复盘已经作出的证言、由律师“管理”正在进行的证言）不受第六修正案保护；审判策略和战术、其他证人能否到庭、是否以及为什么考虑认罪或辩诉交易、当天庭审的意义等事项始终受保护。\n（2）因此，被告作证被隔夜休庭打断的，法院仍不得全面禁止他与律师交谈（Geders 仍然有效）；但法院可以发出有限制的禁止商谈令（qualified conferral order），只禁止为证言本身而讨论证言，其余一概允许，这不违反第六修正案。Villarreal 案中，被告在谋杀案审判中作证，被 24 小时的隔夜休庭打断，法官指示律师不得“管理他的证言”，同时明确被告可以与律师交谈；最高法院维持定罪。\n（3）界限：为受保护的话题而附带谈到证言的，仍受保护。法院不得禁止被告就是否、为什么应当考虑认罪听取律师意见，即使“为什么”涉及已作证言对审判前景的影响。\n（4）短暂的日间休庭仍可全面禁止（Perry），理由是这种休庭中的谈话几乎必然只涉及正在进行的证言。\n（5）律师在被告上证人席之前帮他准备证言、在他作证完毕之后复盘，不受限制。\n做题提示：选项说“隔夜休庭期间对律师与被告谈话的任何限制都违宪”是错的；说“法院可以在隔夜休庭期间完全隔离被告与律师”也是错的。",
+   "evidence": "Grep “Villarreal” 在 /home/user/mbe/bar-study-notes/content/criminal 下 0 命中；Grep “Geders|隔夜|一夜|十五分钟|休庭” 确认 I-1.md 第 592 行是全科唯一讲这一规则的地方，只写“长达一夜的休庭”和“休庭只有十五分钟”。在 Cornell LII /supremecourt/text/24-557 读了提要和正文：2025 年 10 月 6 日辩论，2026 年 2 月 25 日判决；Held: “A qualified conferral order that prohibits only discussion of the defendant's testimony for its own sake during a midtestimony overnight recess ... does not violate the Constitution”；提要 (b) 段写明 “The line between Geders and Perry is substantive, not merely temporal”。",
+   "lens": "mbe"
+  },
+  {
+   "file": "I-1",
+   "code": "I.1",
+   "topic": "indictment 的译法与 H.4、J.1(c) 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "I.1 列举 *Kirby v. Illinois* 的启动方式时写「正式指控、预审听证（preliminary hearing）、大陪审团起诉（indictment）、检察官起诉书（information）和传讯（arraignment）」。H.4 和 J.1(c) 对同一清单写的是「大陪审团起诉书（indictment）」，与「检察官起诉书（information）」并列。I.1 应改为「大陪审团起诉书（indictment）」。",
+   "evidence": "grep 'indictment|大陪审团起诉'：I-1 [I.1]「大陪审团起诉（indictment）」；H-1 [H.4]、J-1 [J.1(c)]「大陪审团起诉书」。",
+   "lens": "consistency"
+  }
+ ],
+ "L-1": [
+  {
+   "file": "L-1",
+   "code": "L.4",
+   "topic": "对质条款与法庭科学报告：检验人员必须出庭，替代证人不够（Melendez-Diaz、Bullcoming），以及“通知并要求”程序",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "L.4“对质条款的一般规则”对法庭科学证据只有两处零散的提及：图里把“为审判制作的法庭科学鉴定报告”列为证言性陈述；第 957 行在“不为证明真实”一项下提到 Smith v. Arizona（2024）。正文没有写出 MBE 在刑诉和证据两科都常考的一组规则，应在“下列情形不违反对质条款”之前补一小段并配例题：\n（1）为刑事追诉而制作的鉴定、化验报告或证明书，例如认定查获的粉末是可卡因及其重量的化验证明、酒驾案的血液酒精浓度报告，是证言性陈述。检方不传唤制作报告的检验人员出庭而只提交报告的，违反对质条款，除非该检验人员不能出庭并且被告此前有机会对他交叉询问（Melendez-Diaz v. Massachusetts，2009）。报告属于业务记录或公共记录、检验方法中立可靠、被告自己可以传唤检验人员，都不能代替对质。\n（2）替代证人不够。检方不得让没有参与、也没有观察该项检验的另一名检验人员出庭，转述或宣读原检验人员的报告（Bullcoming v. New Mexico，2011）。\n（3）也不得让专家以“说明自己意见的依据”为名转述未出庭检验人员的陈述：这些陈述只有内容为真才能支持专家的意见，仍是为证明内容真实而提出（Smith v. Arizona，2024；Williams v. Illinois（2012）中相对多数意见的相反思路已被否定）。第 957 行的现有句子可以并入这里。\n（4）程序。对质异议须由被告及时提出。州可以采用“通知并要求”（notice-and-demand）规则：检方事先通知将使用报告，被告须在规定期限内要求检验人员出庭，逾期不要求即视为放弃。这类规则只规定提出异议的时间，合宪（Melendez-Diaz）。\n（5）对比：不是为追诉而制作的记录，例如医院为治疗所作的检验记录，不具有证言性，只受传闻规则约束。\n例题可设两问：毒品案检方提交化验证明书而不传唤化验员；原化验员已离职，检方改由同一实验室的同事出庭宣读报告。两种情形均违反对质条款，定罪是否撤销再按无害错误规则判断。",
+   "evidence": "Grep “Melendez|Bullcoming|notice-and-demand|surrogate|Ohio v\\. Clark” 在 content/criminal 下 0 命中（evidence 科的练习材料里有，本科正文没有）。Grep “化验|检验人员|鉴定报告|实验室|证明书” 在 L-1.md 只命中第 957 行、图中一行和 Rule 16 开示表。通读了 L-1.md 第 901 至 1008 行确认。在 Cornell LII 核对：/supremecourt/text/07-591（Melendez-Diaz 提要，Held: admission of the certificates violated the Sixth Amendment；“power to subpoena the analysts is no substitute for the right of confrontation”）；/supremecourt/text/22-899（Smith v. Arizona 正文复述 Bullcoming：不得通过没有参与检验的 surrogate analyst 提出原检验人员的陈述）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-1",
+   "code": "L.4",
+   "topic": "Hemphill v. New York（2022）：被告“打开了门”不是对质条款的例外",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "“下列情形不违反对质条款”的清单（第 954 至 959 行）和其后的流程图都没有交代一条近年确立的限制，应在清单之后补一段：\n被告提出某项证据或辩护主张，使检方手中未经对质的证言性陈述变得相关，甚至为纠正误导性印象所合理必需的，法院也不得据此采纳该陈述（Hemphill v. New York，2022 年 1 月 20 日，8 比 1）。该案被告主张开枪的是第三人，并引出证言说警方在第三人住处查到了涉案口径的子弹；初审法院按州法的“打开了门”规则，准许检方提出该第三人（未出庭）在认罪听证中的陈述来反驳。最高法院认定这违反第六修正案：证言性传闻是否可靠、是否为纠正误导所必需，不由法官判断，只能经交叉询问检验；被告并不因为使某项证据与自己的辩护理论相关而丧失对质权。\n与之区别的三点：一，因不法行为而失权（Giles），要求被告有阻止证人作证的目的；二，被告没有依程序规则及时提出异议的，视为放弃对质权；三，完整性规则（被告自己提出某陈述的一部分后，检方能否提出同一陈述的其余部分）是否适用于证言性传闻，Hemphill 明确没有决定。\n做题提示：“辩方打开了门，所以可以采纳未出庭者的证言性陈述”是错误选项。检方的对策是传唤该陈述人出庭，或者请求法官依证据规则限制、排除辩方有误导性的证据。",
+   "evidence": "Grep “Hemphill|打开.*门|opening the door” 在 content/criminal 下 0 命中；L-1.md 第 954 至 959 行的清单只列陈述人出庭、不为证明真实、因不法行为失权、被告本人的陈述四项。在 Cornell LII /supremecourt/text/20-637 核对：2021 年 10 月 5 日辩论，2022 年 1 月 20 日判决，Sotomayor 主笔，Thomas 反对；正文 “Hemphill did not forfeit his confrontation right merely by making the plea allocution arguably relevant to his theory of defense”；并写明 “the Court does not decide today the validity of the common-law rule of completeness as applied to testimonial hearsay”。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-1",
+   "code": "L.4",
+   "topic": "证人出庭但记不起来：对质条款只保障交叉询问的机会（United States v. Owens）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "第 956 行只写“陈述人出庭作证并接受交叉询问。此时他先前的陈述不论是否具有证言性，都不产生对质问题”，没有交代常考的一种变化：证人出庭了，但说自己记不清。应补一两句并配一个小例：\n对质条款保障的是有效交叉询问的机会，不保证交叉询问取得辩方想要的效果。证人出庭、宣誓并愿意回答提问的，即使已经记不起先前陈述的内容或依据，被告仍有充分机会向陪审团揭示他的记忆缺陷，采纳他先前的陈述（包括庭外辨认）不违反对质条款（United States v. Owens，1988；Delaware v. Fensterer，1985）。Owens 案中，被害人头部受重伤后在医院向探员指认了被告，出庭时只记得自己作过指认，说不出指认的依据；最高法院认定对质条款和 FRE 801(d)(1)(C) 的“就该陈述接受交叉询问”都已满足。\n相对照的情形：证人到庭却拒绝回答，或者援引不自证其罪特权不作答的，被告没有得到交叉询问的机会，该证人的证言性陈述不得采纳（Douglas v. Alabama）。\nJ-1.md 第 140 行讲 FRE 801(d)(1)(C) 的说明处可以加一个指向这里的交叉引用。",
+   "evidence": "Grep “Owens|Fensterer|Douglas v\\. Alabama|拒绝回答” 在 content/criminal 下 0 命中；Grep “记不清|记不起|失忆|想不起” 在 L-1.md 只命中第 723 行（受审能力）和第 1937 行（Madison v. Alabama），与对质无关；J-1.md 第 138 至 142 行的说明也没有提证人失忆。在 Cornell LII /supremecourt/text/484/554 核对了 Owens 的 Held：“Neither the Confrontation Clause nor Rule 802 is violated by admission of a prior, out-of-court identification statement of a witness who is unable, because of memory loss, to explain the basis for the identification”。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-1",
+   "code": "L.7",
+   "topic": "因贫困交不起罚金而被监禁或撤销缓刑的限制（Williams v. Illinois、Tate v. Short、Bearden v. Georgia）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "L.7“过度罚金与过度保释金”只讲了过度罚金条款（Timbs、Austin、Bajakajian），全科没有因交不起罚金而被监禁的规则。这组规则的依据是第十四修正案的平等保护和正当程序，不是第八修正案，但考点出在罚金和缓刑的题目里，宜在该小节末尾补一段：\n（1）被告因贫困交不起罚金或诉讼费用的，州不得因此让他服刑超过该罪的法定最高刑期（Williams v. Illinois，1970：盗窃罪判处最高刑一年并处罚金 500 美元，判决规定刑满时未缴清的按每天 5 美元折抵继续关押，违反平等保护）。\n（2）法律对某罪只规定罚金的，不得仅仅因为被告无力立即缴清就把罚金折换成监禁（Tate v. Short，1971：交通违章罚金共 425 美元，按每天 5 美元折成 85 天监禁，违宪）。\n（3）因未缴罚金或赔偿金而撤销缓刑之前，法院必须查明不缴的原因。有能力而故意不缴，或者没有真诚努力筹款、找工作的，可以撤销缓刑并监禁。已尽真诚努力仍无力缴纳的，法院必须先考虑监禁以外的办法，例如延期或分期缴纳、减少数额、改服社区劳动；只有这些办法不足以实现州的惩罚和威慑利益时，才可以监禁（Bearden v. Georgia，1983）。\n做题提示：“被告没有按期缴纳罚金，所以法院可以当然撤销缓刑”是错误选项，先问不缴是否出于故意。",
+   "evidence": "Grep “Bearden|Tate v\\. Short|Williams v\\. Illinois” 在 content/criminal 下 0 命中；Grep “无力缴纳|交不起|缴不起|付不起|无力支付|因贫” 只命中 F-1.md 第 412 行（紧急避险），与此无关；逐一看了 L-1.md 中“罚金”的全部出现处（第 65、154、167、237、261、298、1756 至 1781、2055 至 2060 行），都不涉及。在 Cornell LII 核对了 /supremecourt/text/461/660（Bearden 的 Held）、/supremecourt/text/401/395（Tate 的 Held）、/supremecourt/text/399/235（Williams）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-1",
+   "code": "L.7",
+   "topic": "死刑量刑程序的两条规则：以统计数据主张种族歧视（McCleskey v. Kemp）和被害人影响证据（Payne v. Tennessee）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "L.7 的死刑程序要求列了四项（Furman/Gregg 限制任意性、Woodson 不得一律强制判处死刑、Lockett 须允许考虑任何减轻情节、加重情节由陪审团认定），缺两条常见规则，可在该清单下各补一行：\n（1）以统计数据主张死刑适用中的种族歧视。被告仅凭统计研究（Baldus 研究显示杀害白人被害人的被告更可能被判死刑）不能推翻自己的死刑判决。平等保护的主张要求证明本案的决策者怀有歧视目的，或者立法机关是为了歧视效果而制定或保留该法；统计上的差异也不足以证明死刑制度任意而违反第八修正案（McCleskey v. Kemp，1987）。conlaw 的 K-1.md 表中已有此案，可加交叉引用。\n（2）被害人影响证据。第八修正案不当然禁止死刑量刑阶段的陪审团考虑被害人的个人情况以及犯罪给被害人家属造成的影响，检察官也可以就此发表意见（Payne v. Tennessee，1991，推翻 Booth v. Maryland 和 South Carolina v. Gathers 的相应部分）。这类证据过分偏颇、使量刑程序根本不公正的，由正当程序条款提供救济。被害人家属对罪行、被告和应判刑罚的评价和意见仍然不得提出（Booth 的这一部分未被推翻，Bosse v. Oklahoma，2016）。",
+   "evidence": "Grep “McCleskey|Payne v\\. Tennessee|被害人影响|受害人影响|victim impact” 在 content/criminal 下 0 命中（“Payne” 只匹配到 G-1.md、K-1.md 中的 United States v. Payner）；在 L-1.md 第 1756 至 2110 行（L.7）内检索“统计”“种族”“歧视”均无命中，死刑程序清单在该节只有 Furman、Gregg、Woodson、Lockett 四项；conlaw/K-1.md 第 244 行有 McCleskey。在 Cornell LII /supremecourt/text/481/279、/supremecourt/text/501/808 核对了两案的 Held。",
+   "lens": "mbe"
+  },
+  {
+   "file": "L-1",
+   "code": "L.8",
+   "topic": "迅速审判权与公开审判权（Speedy and Public Trial）：只在章首，没有规则框、英文规则表述和加州规则",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "官方提纲在第六修正案下单列 Right to public trial，迅速审判也是程序论述题会碰到的争点。教材只在 L 章章首『#### 其他审判保障』用一张表加几段列表讲这两项权利。中文内容准确、齐全（Marion 起算、Barker 四因素、Doggett、Brillon、Strunk、Betterman、联邦《迅速审判法》30/70/30 天；Waller 四条件、Presley、Weaver），但章首没有规则框，全科没有一句可以直接写进答卷的英文规则，也没有加州规则。建议在 L-1 章末新增『## L.8 迅速审判权与公开审判权 | Speedy Trial and Public Trial』，把章首这部分正文和例题移入（章首保留表格和指引）；如不新增一节，至少在章首相应段落后补英文规则句和加州框。应补内容：（1）规则框中文：第六修正案的迅速审判权自被告被逮捕或被正式起诉时产生，以先发生者为准；是否受到侵害，综合迟延的长短、迟延的原因、被告是否主张过权利、被告受到的损害四项因素判断；唯一的救济是撤销指控并禁止再诉。公开审判权及于排除证据的听证和陪审员遴选；不顾被告反对而不公开审理，须同时满足四项条件：申请方提出一项可能受损的压倒性利益，不公开的范围不超过保护该利益所必需，法院考虑过合理的替代办法，法院作出足以支持不公开的认定；被告当庭异议并在直接上诉中主张的，属于结构性错误。英文：> The Sixth Amendment right to a speedy trial attaches when the defendant is arrested or formally charged, whichever occurs first. Whether it has been violated is determined by balancing four factors: (1) the length of the delay, (2) the reason for the delay, (3) the defendant's assertion of the right, and (4) prejudice to the defendant (*Barker v. Wingo*). The only remedy is dismissal of the charges with prejudice. > The Sixth Amendment also guarantees the accused a public trial, including suppression hearings and jury selection. A courtroom may be closed over the defendant's objection only if (1) the party seeking closure advances an overriding interest that is likely to be prejudiced, (2) the closure is no broader than necessary to protect that interest, (3) the court considers reasonable alternatives to closure, and (4) the court makes findings adequate to support the closure (*Waller v. Georgia*). A violation that the defendant preserved by objection is structural error. （2）起诉前迟延的英文句：> Delay before arrest or formal charge is not governed by the Speedy Trial Clause; it violates due process only if the defendant shows actual prejudice and that the government delayed for an improper reason, such as to gain a tactical advantage (*United States v. Lovasco*). （3）作答顺序：迅速审判——权利是否已经产生（逮捕或正式起诉）→ 迟延是否长到足以启动审查（接近一年）→ 逐项写 Barker 四因素 → 救济；公开审判——哪一程序被封闭 → 被告有无异议 → 逐项写 Waller 四条件 → 结构性错误，未异议而事后主张律师无效帮助的须证明 Strickland 损害（Weaver）。（4）加州框（以下凭记忆写出，写入前请核对条文）：Cal. Const. art. I, § 15 和 Cal. Penal Code § 686(1) 保障迅速而公开的审判。Cal. Penal Code § 1382 规定固定期限，无正当理由（good cause）超过的，法院应当驳回起诉：被告被裁定交付审判后 15 天内检方没有提出 information；重罪案件自就 indictment 或 information 提审（arraignment）起 60 天内没有开庭；轻罪案件，被告提审或答辩时在押的 30 天内、其他情形 45 天内没有开庭。驳回后能否再诉受 § 1387 限制（见 M.1(a) 的加州框）。州宪法上的迅速审判权自提出重罪控告书（felony complaint）时即产生，早于联邦权利；但州宪法上不推定损害，被告须证明实际损害，再与迟延的理由相权衡（People v. Martinez (2000) 22 Cal.4th 750）。起诉前的迟延按州正当程序审查，出于疏忽的迟延造成实际损害的也可能构成违反（People v. Nelson (2008) 43 Cal.4th 1242），比联邦标准宽。英文：> Unlike the federal rule, California sets statutory deadlines: absent good cause, a felony charge must be dismissed if trial does not begin within 60 days of arraignment on the indictment or information (Cal. Penal Code § 1382), and the state constitutional right attaches when a felony complaint is filed. （5）术语表 criminal.tsv 没有 speedy trial、public trial 两条，一并补上。",
+   "evidence": "Grep『speedy trial|迅速审判|公开审判|Barker v. Wingo』：刑法科只有 L-1 章首第 90–121 行（表格加列表加一个例题）；L-1 全部 10 行英文（第 127、386、682、856、858、1235、1448、1450、1758、1760 行）都不涉及这两项权利，07:13 UTC 复查『^> .*(speedy|public trial)』为 0；Grep『1382|Humphrey』在 content/criminal 为 0；conlaw/P-1 只从第一修正案旁听权角度提到公开审判。Waller 四条件、Barker 四因素和『only possible remedy』、Marion 起算点的英文措辞已在 www.law.cornell.edu 的判决原文（467 U.S. 39；407 U.S. 514；404 U.S. 307）核对。加州部分凭记忆，无法联网核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-1",
+   "code": "L.4",
+   "topic": "对质条款下的法庭科学鉴定报告（Reports of forensic analyses）：刑法科只有一个图条目和一句 Smith v. Arizona",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲在对质权下单列『Reports of forensic analyses』。L.4 对此只有两处：『证言性陈述与非证言性陈述』图里的条目『为审判制作的法庭科学鉴定报告』，以及『下列情形不违反对质条款』列表中关于 Smith v. Arizona 的一句。谁必须出庭、能否用证明书或同事代替，这条规则本身在刑法科没有写，只能靠 [[evidence:G.4]] 的交叉引用（证据法科 G.4(b) 讲得很细）。建议在『#### 对质条款的一般规则』的图后面补一段，并把交叉引用具体到 [[evidence:G.4(b)]]。中文：为刑事追诉制作的鉴定报告（毒品成分、血液酒精浓度、DNA 比对等）是证言性陈述。检方不能只提交鉴定证明书（*Melendez-Diaz v. Massachusetts*），也不能让没有参与、没有观察检验的同事或主管代替出具报告的分析员作证（*Bullcoming v. New Mexico*）；必须传唤分析员本人出庭，除非他不能出庭而被告此前有机会对他交叉询问。被告自己有权传唤分析员，不能代替检方的这一责任。各州可以设通知与要求出庭（notice-and-demand）程序：检方事先通知将使用报告，被告不在期限内要求分析员出庭的，视为放弃对质。为治疗制作的病历、为日常管理制作的仪器校验记录不是为追诉制作的，通常不具有证言性。英文：> A forensic report prepared for use in a criminal prosecution is testimonial. The prosecution may not prove its contents by a certificate (*Melendez-Diaz v. Massachusetts*) or through a surrogate analyst who did not perform or observe the test (*Bullcoming v. New Mexico*); the analyst who made the report must testify, unless he is unavailable and the defendant had a prior opportunity to cross-examine him. The defendant's power to subpoena the analyst does not cure the violation, but a State may require the defendant to demand the analyst's presence in advance. 加州可加一句交叉引用：People v. Sanchez (2016) 63 Cal.4th 665 对专家转述本案特有的庭外陈述作了与 Smith v. Arizona 相同的处理（证据法科 F-2、G-1 已有说明）。",
+   "evidence": "Grep『Melendez|Bullcoming』在 content/criminal 为 0；Grep『鉴定|forensic|Smith v. Arizona』在 L-1 只命中第 926 行（图条目）和第 957 行；通读 L.4 第 861–1008 行确认没有其他说明。证据法科有详细内容：evidence/G-6.md（G.4(a)/(b)，第 84–88、205、217、279、500 行）、G-3.md 第 979 行、G-4.md 第 820 行、C-1.md 第 314–319 行；outline/evidence.txt 确认 G.4(b)『证言性陈述』存在。Melendez-Diaz 的判旨（证明书是证言性陈述、被告的传唤权不能代替对质）已在 www.law.cornell.edu/supremecourt/text/07-591 核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-1",
+   "code": "L.7",
+   "topic": "过度保释金与过度罚金：规则框未涵盖、没有英文规则表述；加州框没有保释规则",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲把 excessive bail、excessive fines 与残酷和异常的刑罚并列为第八修正案的三项内容。L.7『#### 过度罚金与过度保释金』的中文说明准确（Timbs、Austin、Browning-Ferris、Bajakajian；Stack v. Boyle、Salerno、18 U.S.C. § 3142），但 L.7 的规则框（中英文）只讲残酷和异常的刑罚，这两项没有可以直接写进答卷的英文规则；『加州的刑罚限制』框也没有保释规则。建议：（1）在该小标题下补英文（或并入规则框）：> The Excessive Bail Clause does not guarantee a right to bail; it requires only that bail, when set, not be excessive. Bail set higher than an amount reasonably calculated to assure the defendant's appearance at trial is excessive (*Stack v. Boyle*). Pretrial detention without bail is permissible if, after an adversary hearing, the court finds by clear and convincing evidence that no release conditions will reasonably assure the safety of any other person and the community (*United States v. Salerno*). > The Excessive Fines Clause, which applies to the states (*Timbs v. Indiana*), limits the government's power to extract payments, in cash or in kind, as punishment for an offense. A fine or punitive forfeiture is excessive if it is grossly disproportional to the gravity of the offense (*United States v. Bajakajian*). （2）加州框补保释（凭记忆，请核对）：Cal. Const. art. I, § 12 规定被告有权凭充分的担保获得保释，例外是：可判死刑的犯罪且事实明显；暴力重罪或重罪性侵害，法院以清楚且令人信服的证据认定释放极可能导致他人受到严重身体伤害；被告曾威胁他人并极可能付诸实施的重罪。同条禁止过度保释金；art. I, § 28(f)(3) 规定确定保释时以公众和被害人的安全为首要考虑。In re Humphrey (2021) 11 Cal.5th 135 认定，仅仅因为被捕人付不起保释金而羁押他违反正当程序和平等保护：法院定保释金必须考虑被捕人的支付能力和非金钱的释放条件；只有以清楚且令人信服的证据认定没有任何较轻的措施足以保护公众、被害人或保证到庭的，才可以羁押。英文：> Unlike the federal Constitution, the California Constitution grants a right to release on bail except in specified cases (Cal. Const. art. I, § 12), and a court setting money bail must consider the arrestee's ability to pay and less restrictive alternatives (*In re Humphrey*). 术语表只有 Excessive Fines Clause，没有 excessive bail，一并补上。",
+   "evidence": "读 L-1 第 2055–2062 行（小标题全文）和第 2064 行起的『加州的刑罚限制』框：只有中文，框内是 art. I § 17、三振出局、死刑、未成年人四项；L.7 规则框英文（第 1758、1760 行）不含 bail 或 fines；07:13 UTC 复查『^> .*(bail|fines)』为 0；Grep『Humphrey』为 0。Stack v. Boyle、Salerno、Bajakajian 的英文措辞已在 www.law.cornell.edu（342 U.S. 1；481 U.S. 739；524 U.S. 321）核对。加州部分凭记忆。",
+   "lens": "essay"
+  },
+  {
+   "file": "L-1",
+   "code": "L.6",
+   "topic": "ineffective assistance、prejudice、plea offer 的译名与 I.2、O.1、O.2 及术语表不一致（涉及章首、L.5、L.6）",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "L-1 对 Strickland 的三个核心术语另用了一套译名。(1) ineffective assistance of counsel 写作「律师无效帮助」，共 6 处：章首公开审判段「以律师无效帮助为由主张的」，L.5「与律师无效帮助中的损害标准相同（见 [[I.2]]）」，L.6 图注、正文「律师无效帮助是最常见的理由」、表题「表：认罪阶段的律师无效帮助」、易错点。(2) prejudice 写作「损害」：章首「仍须证明 *Strickland* 意义上的损害」，L.5 同上句，L.6「损害的内容因情形而异」、表头「被告须证明的损害」、表后「前两种情形的损害是“本来不会认罪”……」。(3) plea offer 写作「条件」：L.6 表中「没有转告检方的条件」「检方正式提出的有利条件过期失效」「错误建议拒绝条件而受审」。这些句子所引的 I.2，以及 O.1、O.2 和术语表，用的是「无效的律师帮助」「不利影响」「认罪要约（plea offer）」。L-1 应统一改为这三个译名：表题改为「表：认罪阶段无效的律师帮助」，表头改为「被告须证明的不利影响」，「条件」改为「要约」。章首迅速审判一行（*Barker v. Wingo* 四因素之「被告受到的损害」）也是 prejudice，建议同改为「不利影响」。实体内容（Hill、Padilla／Lee、Frye、Lafler 各自的证明内容）与 I.2 核对一致。",
+   "evidence": "grep：「不利影响」I-1 50 处、O-1 8 处、L-1 0 处；「律师无效帮助」仅 L-1 6 处，「无效的律师帮助」I-1 1 处（加粗定义）、O-1 6 处；「要约」I-1 32 处、L-1 0 处；glossary 第 183 行（Ineffective Assistance of Counsel 无效的律师帮助）、第 278 行（Prejudice 不利影响）。逐行对照了 L-1 [L.6] 表与 I-1 [I.2] 认罪阶段各段。",
+   "lens": "consistency"
+  },
+  {
+   "file": "L-1",
+   "code": "L.6",
+   "topic": "miscarriage of justice 的译法与 O.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "L.6 上诉权放弃条款处写「执行条款会造成司法不公（miscarriage of justice）的，联邦上诉法院不予执行」，示例分析也说「不会造成司法不公」。O.1 加州框把同一英文术语加粗定为「**审判不公**（miscarriage of justice）」（Cal. Const. art. VI, § 13；*People v. Watson*）。两处应统一，建议 L.6 随 O.1 的加粗术语改为「审判不公」。",
+   "evidence": "grep 'miscarriage|司法不公|审判不公'：L-1 [L.6] 2 处「司法不公」；O-1 [O.1] 加粗「审判不公」1 处，另有一处叙述用法。",
+   "lens": "consistency"
+  },
+  {
+   "file": "L-1",
+   "code": "L.7",
+   "topic": "principal 误写为「主犯」",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "L.7「送同伙到银行门口的司机」示例分析写「共犯此前只是口头鼓励的，向主犯明确表示撤回即可退出」。全科把 principal 译为「正犯」（术语表 Principal → 正犯；E 章 144 处），E.2 的中国法对照还专门说明美国法的分类不同于中国刑法按作用区分的主犯、从犯。此处应改为「向正犯明确表示撤回即可退出」。该示例的结论（可定重罪谋杀，依 *Enmund* 不得判死刑；已提供实质帮助的须消除帮助或及时报警）与 B.2、E.1(a)、E.2 一致。",
+   "evidence": "grep「主犯」：E-1 2 处均指中国刑法的主犯，L-1 [L.7] 1 处指美国法的 principal；glossary 第 282 行。用 casectx 对照了 Enmund、Tison 在 B-1、E-1、L-1 的描述。",
+   "lens": "consistency"
+  }
+ ],
+ "D-1": [
+  {
+   "file": "D-1",
+   "code": "D.3",
+   "topic": "共谋的退出与单边说/双边说：规则框和正文都没有英文规则表述；加州框未写退出的证明责任",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "共谋是加州论述题最常考的罪名之一，退出（官方提纲 I.J『Withdrawal and abandonment』）和单边说（III.B.5『Unilateral conspiracy』）是常见的得分点。D.3 在『#### 双边说与单边说』『#### 退出』下的中文说明准确、完整，但 D.3 的规则框（中英文）只讲协议、两个故意、外显行为、不合并和 Pinkerton 责任，这两条没有任何英文规则表述（D-1 全文只有 4 行英文，都在规则框里）。未遂的放弃（D.1(a)）、共犯的退出（E.1(a)）、教唆的放弃（D.5(a)）都有独立的规则框，唯独共谋的退出没有。建议在这两个小标题下各补一条英文规则句（或把要点并入 D.3 规则框）。退出：> Withdrawal is not a defense to the crime of conspiracy itself, which is complete upon the agreement or, where one is required, the first overt act. A conspirator who withdraws is not liable for crimes his co-conspirators commit afterward, and the statute of limitations begins to run in his favor. To withdraw, he must take an affirmative act inconsistent with the conspiracy and communicate it to all co-conspirators in time for them to abandon the plan, or timely inform the police; the defendant bears the burden of proving withdrawal (*Smith v. United States*). > Under the MPC, renunciation is an affirmative defense to conspiracy itself if the defendant thwarts the success of the conspiracy under circumstances manifesting a complete and voluntary renunciation of his criminal purpose (`MPC § 5.03(6)`). 单边说：> At common law, conspiracy is bilateral: at least two persons must actually agree and intend the crime, so a defendant whose only co-conspirator is an undercover officer feigning agreement is not guilty of conspiracy. Under the MPC's unilateral approach, a defendant who agrees with another person to commit a crime is guilty even if the other person only feigns agreement or cannot be convicted. 另外，『加州的共谋』框只写了退出的效果，没有写要求和证明责任，读者会照正文（Smith v. United States：由被告证明）理解加州。建议补一句（凭记忆，请核对 CALCRIM No. 420）：在加州，退出须真实而积极地拒绝共谋，并以言词或行为通知他所知道的其他成员；被告提出退出的，由检方排除合理怀疑地证明他没有退出，这与联邦规则不同，与 E.1(a) 加州框所写的共犯退出规则（CALCRIM No. 401）一致。",
+   "evidence": "列出 D-1 全部『## / ### / >』行：英文只有第 95、296、440、629 行四条规则框；Grep『^> .*(withdraw|unilateral|bilateral|feign)』为 0（D-1 当时仍在被其他编辑改写，以 07:00 UTC 版本为准，07:13 UTC 复查结果相同）。通读 D.3 第 624–904 行：『#### 双边说与单边说』第 683 行起、『#### 退出』第 825 行起均只有中文；『加州的共谋』框（第 904 行）没有提证明责任。E-1 第 562 行『加州的退出规则』框写明检方负证明责任。",
+   "lens": "essay"
+  },
+  {
+   "file": "D-1",
+   "code": "D.1",
+   "topic": "proximity test 的译名与术语表不一致",
+   "kind": "wrong",
+   "severity": "medium",
+   "detail": "D.1 把 proximity test 定为「**接近标准**（proximity test）」，规则框（「MPC 和多数州采实质步骤标准，普通法采接近标准」）、章首流程图和对照表、正文、各示例都用「接近标准／危险接近标准／实质步骤标准」，D-1 共 14 处「接近标准」。术语表是 Proximity Test → 接近检验；全科其余 test 一律译「检验」（若无检验、实质因素检验、M'Naghten 检验、MPC 检验、Blockburger 检验、物理侵入检验、Strickland 检验）。D-1 应统一为「接近检验」「危险接近检验」，并列的「实质步骤标准」相应改为「实质步骤检验」。如果决定保留「标准」，就必须同步修改术语表，两种译法不能并存。规则内容（普通法和少数州采接近检验，MPC 和多数州采实质步骤）在 D.1、D.5、C.4、E.1 各处一致，不需要改。",
+   "evidence": "grep：「接近检验」全科 0 处；「接近标准」D-1 14 处（其中「危险接近标准」6 处）、D-2 2 处；glossary 第 293 行（Proximity Test 接近检验）、第 341 行（Substantial Step 实质步骤）。用计数脚本核对了其余 test 类术语在各文件的写法。",
+   "lens": "consistency"
+  }
+ ],
+ "C-2": [
+  {
+   "file": "C-2",
+   "code": "C.4",
+   "topic": "敲诈勒索（Extortion）：只有抢劫罪一节里的一段话，没有英文规则表述、权利主张规则和加州条文",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲把 Extortion 列为独立的财产犯罪。教材只在 C.4 抢劫罪『#### 与敲诈勒索、诈骗取财的区别』里用一段话和一张比较表讲它（定义、常见威胁内容、所揭发的事情属实不是抗辩、既遂时点的分歧、MPC § 223.4），没有英文规则表述，没有加州条文，也没有说明『索取的是自己应得的钱』是不是抗辩。建议在该段后补：（1）英文：> Under modern statutes, extortion (blackmail) is obtaining property from another by means of a threat to inflict future harm on a person or property, to accuse someone of a crime, or to expose a secret or disgrace. The truth of the threatened disclosure is no defense. In some states the crime is complete when the threat is made with intent to obtain property; in others the property must actually be obtained. > At common law, extortion was the corrupt collection of an unlawful fee by a public officer under color of office. > Unlike robbery, extortion does not require a threat of immediate physical harm or a taking from the victim's person or presence. （2）权利主张：多数州认为，即使行为人相信对方确实欠他这笔钱，以告发犯罪或揭发隐私相威胁来索取的，仍成立敲诈勒索；MPC § 223.4 设有积极抗辩：以告发、揭发、起诉或其他官方行为相威胁而取得的财物，是行为人真诚地作为与该事项有关的损害的赔偿或补偿，或者作为财产、合法劳务的对价来索取的。（3）加州框（凭记忆，请核对条文）：Cal. Penal Code § 518 把敲诈勒索定义为不法使用暴力或恐惧，或者假借公职名义（under color of official right），使他人『同意』交出财物或其他对价；§ 519 列举可以构成恐惧的威胁：不法伤害被威胁者或第三人的人身或财产，告发被威胁者或其亲属、家庭成员犯罪，揭发或归咎于其残疾、丑事或犯罪，揭发其隐私，举报其移民身份；以威胁信勒索的，信件发出即按既遂处罚（§ 523），其余未取得财物的按敲诈勒索未遂处罚（§ 524）。与抢劫的界限在加州的表述是：抢劫违背被害人的意愿，以暴力或对当场伤害的恐惧取财（§ 211）；敲诈勒索是被害人因恐惧而『同意』交付。因为 § 212 的恐惧包括对财产的伤害，以毁坏财物相威胁而当场取财的在加州是抢劫（现有『加州的抢劫罪』框已写），威胁将来伤害或揭发隐私而取财的才是敲诈勒索。即使确有债权，以告发犯罪相威胁讨债仍构成敲诈勒索（People v. Beggs (1918) 178 Cal. 79；Flatley v. Mauro (2006) 39 Cal.4th 299）。英文：> In California, extortion is obtaining property or other consideration from another, with his consent, induced by a wrongful use of force or fear, or under color of official right (Cal. Penal Code § 518); robbery, by contrast, is a taking against the victim's will.",
+   "evidence": "Grep『xtortion|blackmail|敲诈|勒索|§ 518|§ 519|§ 524』遍查 content/criminal：定义只在 C-2 第 283 行一段和第 287–295 行的比较表；其余命中是 C-1 第 854–873 行合并盗窃罪的列举、C-3 绑架赎金、D-2 被害人不是共犯、J-1 例题。C-2 的 5 行英文（第 12、354、681、856、1042 行）都不涉及敲诈勒索，07:13 UTC 复查『^> .*extort』为 0；『加州的抢劫罪』框（第 331 行）没有 § 518。加州条文凭记忆，无法联网核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "C-2",
+   "code": "C.4",
+   "topic": "以暴力讨债能否援用权利主张：多数规则的归属与 F.7 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "C.4 写「以暴力讨要欠款能否援用这种权利主张（claim of right），各州做法不一，不少法院已不允许」。F.7（F-2）写「债权人用暴力从债务人身上拿钱抵债则不同。普通法传统上同样认为他没有抢劫的故意；现代多数州为了遏制暴力的私力救济，不再允许以此否定抢劫罪（见 [[C.4]]）」，并把 C.4 当作出处。被引用的 C.4 既没有说普通法传统上允许，也没有说现代多数州不允许，两处归属强弱不同。C.4 应改成与 F.7 相同的表述：「取回行为人真诚地相信属于自己的特定财物的，权利主张否定抢劫的故意；为抵债而以暴力强取他人钱物的，普通法传统上同样允许这一主张，现代多数州已不允许」。C.4 加州框（*People v. Tufunga*：只适用于取回特定财物，不适用于讨债）与 F.7 加州框一致，不必改。",
+   "evidence": "读了 C-2 [C.4] 规则说明段和加州框、F-2 [F.7]「权利主张」段和加州框、C-1 [C.1] 权利主张段、B-1 [B.1(a)]、[B.2] 关于权利主张否定基础重罪的两处。",
+   "lens": "consistency"
+  }
+ ],
+ "F-1": [
+  {
+   "file": "F-1",
+   "code": "F 章首",
+   "topic": "未成年（Infancy）：只在章首有普通法三档年龄，没有英文规则表述和加州规则",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲在 Criminal Responsibility 下单列 Infancy。教材只在 F 章章首『#### 未成年』写了普通法的三档年龄和一句『现代各州大多以成文法另定年龄界线，并把未成年人的案件交给少年法院处理』：没有英文规则表述，没有加州规则；章首『本章涉及的加州规则』框和 F-2 各节也没有提到。建议在该小标题下补英文规则句，并在章首加州框里补加州规则（如要给它规则框，可在 F-2 章末新增 F.10『未成年 | Infancy』）。英文：> At common law, a child under seven is conclusively presumed incapable of committing a crime; a child between seven and fourteen is rebuttably presumed incapable, and the prosecution may rebut the presumption by proving that the child understood the nature and wrongfulness of the act; a child of fourteen or older is treated as an adult. Most states now set the age of criminal responsibility by statute and send minors' cases to juvenile court. 加州（凭记忆，请核对条文）：加州没有 7 岁这一档。Cal. Penal Code § 26 第一项规定，未满 14 岁的儿童不具有犯罪能力，除非有清楚的证据（clear proof）证明他在行为时知道其不法性；这一证明须达到清楚且令人信服的程度，不要求排除合理怀疑（In re Manuel L. (1994) 7 Cal.4th 229），法院考虑儿童的年龄、经历、理解力和行为前后的表现（例如藏匿、说谎），年龄越接近 14 岁越容易认定。这一规定同样适用于少年法院的程序（In re Gladys R. (1970) 1 Cal.3d 855）。少年法院对 12 岁至 17 岁的人的犯罪行为有管辖权；未满 12 岁的，只有被控谋杀或以暴力实施的特定性犯罪时才受少年法院管辖（Cal. Welf. & Inst. Code § 602，2019 年起）。移送成人刑事法院须经少年法院的移送听证，原则上限于行为时已满 16 岁的人（§ 707；2016 年第 57 号提案和 2018 年 SB 1391，O.G. v. Superior Court (2021) 11 Cal.5th 82 维持）。英文：> Unlike the common law, California has no conclusive presumption for children under seven: a child under 14 is incapable of committing a crime absent clear proof that at the time of the act the child knew its wrongfulness (Cal. Penal Code § 26).",
+   "evidence": "Grep『未成年|infancy|§ 26|Manuel|Gladys|§ 602|少年法院』于 F-1、F-2、A-1、A-2：未成年抗辩只在 F-1 第 123–131 行；§ 26 在全科只用于无意识（A-1 第 449 行）、胁迫（F-1 第 351 行）和事实认识错误（F-2 第 751 行）。F-1 的 8 行英文都不涉及未成年，07:13 UTC 复查『^> .*(infan|under seven)』为 0；F-1 第 184 行章首加州框只列精神失常、胁迫、醉态三项。加州部分凭记忆，无法联网核对。",
+   "lens": "essay"
+  },
+  {
+   "file": "F-1",
+   "code": "F.3",
+   "topic": "不可抗拒冲动检验与责任能力减弱（diminished capacity）没有英文规则表述；diminished capacity 的译名在 F-1 与 F-2 不一致",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "（1）官方提纲在精神失常下列出四种检验。F.3 的规则框（中英文）只写了 M'Naghten 和 MPC，F.3(a) 的规则框写了 Durham；不可抗拒冲动检验只有『#### 四种检验』下的一段中文，没有英文规则表述。建议补：> Under the irresistible impulse test, a defendant is not guilty by reason of insanity if, because of a mental disease or defect, he was unable to control his conduct or to conform it to the law, even though he knew the act was wrong. The impulse need not be sudden; jurisdictions that use the test apply it as a supplement to M'Naghten. （2）官方提纲在 Exculpation 下列有 Diminished capacity or responsibility。教材在『#### 精神疾病证据的其他用途』有准确的中文说明（一般只否定特定故意、MPC § 4.02(1)、Clark v. Arizona、加州已废除），但没有英文规则句。建议补：> In jurisdictions that recognize diminished capacity, evidence of a mental disease or defect short of insanity is admissible to show that the defendant did not form the mental state required for the offense, usually only a specific intent, so that, for example, first-degree murder is reduced to second-degree murder. A state may confine such evidence to the insanity defense (*Clark v. Arizona*). 加州框的英文：> California has abolished the defense of diminished capacity; evidence of mental disease or defect is admissible only on whether the defendant actually formed a required specific intent, premeditated, deliberated, or harbored malice (Cal. Penal Code §§ 25(a), 28(a)). （3）译名不一致：F-1 正文和『加州的精神失常检验』框把 diminished capacity 译作『责任能力减弱』，F-2 的 F.6 加州框（『加州：实际形成的故意与默示恶意』）译作『减轻责任能力』，术语表 criminal.tsv 没有这一条。请统一为一个译名并收入术语表。",
+   "evidence": "Grep『irresistible|不可抗拒|diminished|责任能力减弱|减轻责任能力』遍查 content/criminal：F-1 第 595 行（不可抗拒冲动，仅中文）、第 649 行和第 666 行（责任能力减弱），F-2 第 323 行（减轻责任能力）；F.3 规则框英文第 508 行、F.3(a) 第 674 行均不含 irresistible impulse 或 diminished capacity；07:13 UTC 复查 F-1『^> .*(irresistible|diminished)』为 0；Grep glossary/criminal.tsv『capacity』为 0，只有 Irresistible Impulse Test 一条。",
+   "lens": "essay"
+  },
+  {
+   "file": "F-1",
+   "code": "F.5",
+   "topic": "防卫住宅（Defense of dwelling）：何时可以使用致命武力没有英文规则表述，规则框只有『不得为保护财产使用致命武力』",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲把 Defense of dwelling 与 Defense of property 并列。F.5『#### 住宅』的中文说明准确（现代规则的两种情形、MPC § 3.06(3)(d)、深夜破门而入的例题），但 F.5 规则框的英文只有『never deadly force solely to protect property』，防卫住宅何时可以使用致命武力没有英文规则表述，读者只背规则框的话，会把住宅案件也写成一律不得使用致命武力。建议在『#### 住宅』第一段后补（或并入规则框）：> A person may use reasonable nondeadly force to prevent or end an unlawful entry into his dwelling. Deadly force is justified only if the entry is violent or tumultuous and the occupant reasonably believes deadly force is necessary to prevent a personal attack on himself or another in the dwelling, or if he reasonably believes it is necessary to prevent the intruder from committing a felony in the dwelling. 同时在此处加一句指向 F.4(b)『加州的自卫规则』框的交叉引用（该框已写 Cal. Penal Code § 198.5 的推定）。术语表没有 defense of habitation，一并补上。",
+   "evidence": "读 F-1 第 1225–1284 行：规则框英文（第 1230 行）只有防卫财产、防止犯罪、执法武力三句；『#### 住宅』第 1272–1282 行只有中文；07:13 UTC 复查『^> .*(dwelling|habitation)』为 0；Grep glossary/criminal.tsv『habitation』为 0（只有 Dwelling 住宅）。",
+   "lens": "essay"
+  },
+  {
+   "file": "F-1",
+   "code": "F.5",
+   "topic": "以武力抵抗不合法的逮捕：规则归属与 F.7 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.5「抵抗逮捕」把「明知对方是警察的，即使逮捕不合法也不得以武力抵抗」归为「MPC 与许多州」（对照图的栏目标题、第二条要点、示例分析「按 MPC 和许多州的规则」），没有说明哪一种是多数规则，只说「题目通常会指明适用哪一种规则」。F.7（F-2）却写「普通法允许用非致命武力抗拒非法逮捕，现代多数州已不允许（见 [[F.5]]）」。F.5 应与之一致：把「MPC 与许多州」改为「MPC 与现代多数州」，并补一句「题目没有指明的，按多数规则：明知对方是正在执行逮捕的警察的，不得以武力抵抗不合法的逮捕，警察使用过度武力时仍可自卫」。传统普通法一栏（可用合理的非致命武力抵抗）两处一致。",
+   "evidence": "读了 F-1 [F.5]「以武力抵抗不合法的逮捕」图、三条要点、两个示例和加州框（*People v. Curtis*），以及 F-2 [F.7] 示例分析末句；B-1 [B.3(a)]「遭到非法逮捕（部分州）」和 A-1 [A.3] 的挑衅清单与此无冲突。",
+   "lens": "consistency"
+  }
+ ],
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A 章首",
+   "topic": "刑罚的根据（Theories of punishment）与宪法限制：只有一句中文列举，没有英文术语和各自的含义",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲 General principles 下列有 Theories of punishment 和 Constitutional limitations。教材只在 A 章章首『#### 宪法限制、从宽解释与刑罚的根据』用一句话列出四种刑罚根据（『报应、威慑、剥夺犯罪能力和矫正』，并区分一般威慑与特别威慑），没有英文术语，也没有各自的含义；同一小标题下的宪法限制（禁止溯及既往、模糊无效、残酷和异常的刑罚）也只有中文加交叉引用。建议补：（1）中文各一句定义并附英文术语：报应（retribution），犯罪人应当受到与其罪责相称的惩罚，着眼于已经发生的行为；威慑（deterrence），其中一般威慑（general deterrence）是以刑罚警戒社会上的其他人，特别威慑（specific deterrence）是使犯罪人本人不敢再犯；剥夺犯罪能力（incapacitation），以监禁等方式使犯罪人在一段时间内无法再危害社会；矫正（rehabilitation），通过教育和治疗改造犯罪人。后三种是着眼于将来的功利主义根据。（2）英文：> The traditional justifications for punishment are retribution (the offender deserves punishment in proportion to his culpability), deterrence (general deterrence discourages others from offending; specific deterrence discourages the offender from offending again), incapacitation (confinement prevents the offender from committing further crimes), and rehabilitation (treatment and training reform the offender). > The legislature's power to define crimes is limited by the Constitution: neither Congress nor a state may pass an ex post facto law or a bill of attainder; a statute that fails to give a person of ordinary intelligence fair notice of what is prohibited, or that invites arbitrary enforcement, is void for vagueness under the Due Process Clause; and punishment may not be cruel and unusual. （3）点明这四种根据在第八修正案比例审查中的用处（*Graham v. Florida* 以四种刑罚目的都不足以支持对非杀人罪的未成年人判处终身监禁不得假释为理由），并与 L.7 交叉引用。术语表没有这四个词，一并补上。",
+   "evidence": "读 A-1 第 53–68 行（A-1 当时仍在被其他编辑改写，以 07:03 UTC 版本为准）：第 67 行只有一句中文列举；Grep『retribut|deterren|incapacitat|rehabilitat|ex post facto|vague|attainder』于 A-1、A-2 为 0（07:13 UTC 复查相同）；Grep glossary/criminal.tsv『retribution|deterrence』为 0。outline/conlaw.txt 确认交叉引用的 M.5、O.15 存在。",
+   "lens": "essay"
+  }
+ ],
+ "E-1": [
+  {
+   "file": "E-1",
+   "code": "E.1",
+   "topic": "『加州的帮助犯』框：自然而可能的后果规则只写了不再适用于谋杀，没有写谋杀未遂，与 D.3 加州框不一致",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "E.1 的『加州的帮助犯』框写：『加州保留自然而可能的后果规则，但它不再适用于谋杀：2019 年生效的 § 188(a)(3) 规定，不得仅因被告参与了某一犯罪就把恶意归于他』。D.3 的『加州的共谋』框（刚改过）已经写明『依 2022 年生效的 Senate Bill 775，谋杀未遂也是如此』，两个框不一致，E-1 这一框没有跟上。建议在 E-1 补一句：依 2022 年生效的 Senate Bill 775，自然而可能的后果规则也不再适用于谋杀未遂（Cal. Penal Code § 1172.6(a) 把依该规则被判谋杀未遂的人列入可以申请撤销定罪的范围；People v. Sanchez (2022) 75 Cal.App.5th 191）；帮助犯要对正犯的杀人或杀人未遂负谋杀、谋杀未遂的责任，须本人具有恶意（直接帮助犯须有杀人的故意），或者符合 § 189(e) 的重罪谋杀条件。这一规则对其他犯罪仍然适用。可顺带说明沿革：People v. Chiu (2014) 59 Cal.4th 155 先排除了一级预谋谋杀，SB 1437 和 People v. Gentile (2020) 10 Cal.5th 830 再排除全部谋杀。英文：> In California, the natural and probable consequences doctrine no longer supports a conviction of murder or attempted murder; an aider and abettor must personally act with malice (Cal. Penal Code § 188(a)(3)). 判例出处凭记忆，写入前请核对。",
+   "evidence": "提取 E-1 全部 :::ca 框：第 457 行『加州的帮助犯』框第二段只提谋杀；Grep『775|谋杀未遂也』于 E-1 为 0。D-1 第 904 行『加州的共谋』框第三段已有『依 2022 年生效的 Senate Bill 775，谋杀未遂也是如此』；B-1 第 801 行框也只提谋杀。",
+   "lens": "essay"
+  },
+  {
+   "file": "E-1",
+   "code": "E.3",
+   "topic": "misprision of felony 的译名与 D.5 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "E.3 对照表写「明知重罪发生而积极隐瞒 | 隐瞒重罪罪（misprision of felony） | 联邦法和少数州保留；单纯不报告不构成」。D.5（D-2）「雇卧底杀害前妻」示例把同一罪名写作「隐瞒重罪（misprision of felony）」，分析中也用「隐瞒重罪」。两处应统一，建议 E.3 改为「隐瞒重罪」；如果保留「隐瞒重罪罪」，D-2 要同步。两处对该罪内容的描述（明知他人已实施重罪而积极隐瞒）一致。",
+   "evidence": "grep 'misprision'：全科仅 D-2 [D.5] 和 E-1 [E.3] 两处；术语表未收。",
+   "lens": "consistency"
+  }
+ ],
+ "B-1": [
+  {
+   "file": "B-1",
+   "code": "B.2",
+   "topic": "『加州对重罪谋杀的限制』框：引 People v. Chun 的合并规则，没有说明二级重罪谋杀在 SB 1437 之后已不存在",
+   "kind": "outdated",
+   "severity": "low",
+   "detail": "B.2 的『加州对重罪谋杀的限制』框末段写：『合并限制方面，People v. Chun 认定攻击性质的重罪一律与杀人合并；§ 189 列举的重罪则不适用合并限制』。Chun 的合并规则针对的是加州判例上的二级重罪谋杀（以法条没有列举、抽象地看具有固有危险的重罪为基础）。SB 1437 之后，§ 188(a)(3) 规定除 § 189(e) 的情形外，定谋杀罪必须有恶意，而 § 189(e) 只适用于 § 189(a) 列举的重罪；上诉法院据此认为二级重罪谋杀已被废除（In re White (2019) 34 Cal.App.5th 933, 937 注 2；People v. Frandsen (2019) 33 Cal.App.5th 1126, 1142 注 3），CALCRIM 的二级重罪谋杀指示（No. 541A–541C）也已撤销。现在的写法会让读者以为加州仍有以未列举重罪为基础的重罪谋杀、合并限制仍有现实作用。建议补一句：2019 年以后，加州的重罪谋杀只剩 § 189(a) 列举重罪中的一级重罪谋杀；在未列举的固有危险重罪中致人死亡的，只能按默示恶意的二级谋杀或非故意杀人追究，Chun 的合并规则只剩历史意义。以上出处凭记忆写出，未能联网核对，写入前请核实两则判例的注脚和 CALCRIM 的现状；核实不了的，至少把『合并限制方面』一句改成过去时并注明它针对的是二级重罪谋杀。",
+   "evidence": "提取 B-1 全部 :::ca 框，读第 801 行框全文；Grep『二级重罪谋杀|second-degree felony|In re White|Frandsen|in the abstract』于 B-1 为 0，正文第 607 行只在一般规则下提到判断固有危险的两种方法。框内其余内容（§ 189(e) 三种人、§ 189(f)、§ 188(a)(3)、挑衅行为谋杀、Farley 推翻 Wilson）核对无误。本条凭记忆，置信度中等。",
+   "lens": "essay"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1(b)",
+   "topic": "initial aggressor 的译名与 F.4(a)、术语表不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "B.1(b) 有三处把 initial aggressor 写作「最初侵害人」：示例分析「甲是为了制造杀人的借口而挑起冲突的**最初侵害人**（initial aggressor）」；过渡句「最初侵害人杀死对方后能否主张自卫、构成什么罪……详见 [[F.4(a)]]」；表题「表：最初侵害人杀死对方后的罪名」。F.4(a) 的加粗定义和全部正文、C.8、术语表（Initial Aggressor → 最初的挑衅者）都用「最初的挑衅者」。B-1 这三处应统一改为「最初的挑衅者」（表题改为「表：最初的挑衅者杀死对方后的罪名」）。实体规则两处一致（为制造借口挑衅、先用致命武力、先用非致命武力而对方升级三种情形），只需改译名。",
+   "evidence": "全科 grep：「最初侵害人」只在 B-1 出现 3 处，均在 B.1(b)；「最初的挑衅者」F-1 15 处、C-2 2 处；glossary/criminal.tsv 第 187 行。另逐行对照了 B.1(b) 的表与 F.4(a)「退出并告知／对方突然升级」两条途径，内容无矛盾。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "B.1(b)",
+   "topic": "节标题与大纲不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "文件中的标题是「### B.1(b) 一级谋杀与 MPC 的谋杀 | First-Degree Murder and Murder Under the MPC」，大纲 content/outline/criminal.txt 为「B.1(b) 一级谋杀与MPC谋杀」。中文标题多一个「的」，应改为与大纲一致的「一级谋杀与 MPC 谋杀」。英文部分一致。",
+   "evidence": "用脚本把 21 个文件里的 105 个 ##/### 节标题与大纲逐条比对（忽略空格），只有 B.1(b) 和 G.2 两处中文标题不同；各章 # 标题与大纲一致。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "B.3(a)",
+   "topic": "malum in se / malum prohibitum 的译法与 F.7 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.3(a) 轻罪致死规则处写「轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum）……」，只有描述没有译名。F.7（F-2，Lambert 一段）把同一对术语定为「**自然犯**（malum in se）」和「**法定犯**（malum prohibitum）」。B.3(a) 应改用同一译名，例如「轻罪须是殴击之类的自然犯（malum in se，行为本身具有不法性）；仅因法律禁止而违法的法定犯（malum prohibitum）致人死亡的，多数法院不适用这一规则」。",
+   "evidence": "grep 'malum'：全科仅 B-1 [B.3(a)] 和 F-2 [F.7] 两处；术语表未收这两个词。",
+   "lens": "consistency"
+  }
+ ],
+ "N-1": [
+  {
+   "file": "N-1",
+   "code": "N.1(a)",
+   "topic": "无罪推定（Presumption of innocence）：规则框未涵盖，没有英文规则表述",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "官方提纲在第十四修正案下单列 Presumption of innocence。N.1(a)『#### 无罪推定』的中文说明准确（两层含义、Taylor v. Kentucky、Kentucky v. Whorton、Estelle v. Williams、Deck v. Missouri），但 N.1 和 N.1(a) 的规则框（中英文）都只讲证明责任，无罪推定没有英文规则表述；术语表也没有这一条。建议在该小标题下补：> The presumption of innocence, a basic component of a fair trial under the Due Process Clause, places the burden of proof on the prosecution and forbids the jury to infer guilt from the defendant's arrest, indictment, or custody. The State may not compel a defendant to stand trial before a jury in identifiable prison clothing (*Estelle v. Williams*) or in visible shackles, absent an essential state interest specific to that defendant, such as courtroom security (*Deck v. Missouri*). L 章章首『其他审判保障』表里也有囚服和戒具一行，两处互加交叉引用。加州框（『加州：合理怀疑的定义与抗辩的分配』）已写 Cal. Penal Code § 1096 规定无罪推定，无须再补。",
+   "evidence": "读 N-1 第 141–172 行：『#### 无罪推定』第 153–159 行只有中文；N-1 的 4 行英文（第 58、113、355、523 行）都不含 presumption of innocence，07:13 UTC 复查『^> .*presumption of innocence』为 0；Grep glossary/criminal.tsv『presumption of innocence』为 0；L-1 章首表格第 101 行有囚服、戒具一行。",
+   "lens": "essay"
+  },
+  {
+   "file": "N-1",
+   "code": "N.1(a)",
+   "topic": "attendant circumstances 写作「附随情状」，与 A.1、术语表的「附随情况」不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "两处需要修改。N.1 之前的章首分析步骤第 1 步写「把行为、结果、附随情状和犯意逐项列出（见 [[A.1]]）」；N.1(a) 写「“每一项要件”包括行为、结果、因果关系、附随情状和犯意（见 [[A.1]]）」。这两句所引的 A.1，以及 A.5、D.1 和术语表（Attendant Circumstances → 附随情况），都作「附随情况」。两处应改为「附随情况」。",
+   "evidence": "grep：「附随情况」A-1 10 处、A-2 8 处、D-1 3 处；「附随情状」仅 N-1 2 处；glossary 第 34 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "N-1",
+   "code": "N.1(b)",
+   "topic": "permissive 在同一节内有「允许性」「许可性」两种译法",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "N.1(b) 的定义和对照表用「允许性推论（permissive inference）」，本节「允许性」共 11 处，A.1 也用「允许性」。同节另有三处写「许可性」：「推论是许可性的，并不当然合宪」（*Leary* 之后）、「别处又没有说明它只是许可性的，就是强制性推定」、「只有明确说明该推定仅是许可性的才可以（*Francis v. Franklin*）」。这三处应统一为「允许性」。",
+   "evidence": "grep：「允许性」A-1 1 处、N-1 11 处；「许可性」N-1 3 处，均在 N.1(b)。Sandstrom、Francis v. Franklin、Rose v. Clark、Carella 在 A-1、N-1、O-1 的描述核对一致。",
+   "lens": "consistency"
+  },
+  {
+   "file": "N-1",
+   "code": "N.1",
+   "topic": "Apprendi 规则的例外写作「前科」，与 L.1、术语表的「先前定罪」不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "N.1 证明标准处写「但是，除前科以外，凡提高法定最高刑或者法定最低刑的事实，不论法条把它叫作要件还是量刑因素，都要交陪审团排除合理怀疑地认定（*Apprendi v. New Jersey*、*Alleyne v. United States*，见 [[L.1]]）」。这句所引的 L.1 在规则框和正文里把该例外定为「**先前定罪**（prior conviction）」「除先前定罪这一事实以外」，术语表同（Prior Conviction → 先前定罪）。此处应改为「除先前定罪这一事实以外」。规则内容（最高刑依 Apprendi、最低刑依 Alleyne）两处一致。",
+   "evidence": "grep「除前科|前科以外」：N-1 [N.1] 1 处；「先前定罪」L-1 10 处；glossary 第 285 行。",
+   "lens": "consistency"
+  }
+ ],
+ "D-2": [
+  {
+   "file": "D-2",
+   "code": "D.5",
+   "topic": "proximity test 的译名与术语表不一致（随 D.1 一并修改）",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "D.5「雇卧底杀害前妻」示例写「某州对未遂采普通法的接近标准，对共谋采双边说」，其后的总结句写「普通法的接近标准要求行为危险地接近既遂，MPC 的实质步骤标准要求有力印证犯意的步骤（见 [[D.1]]）」。这两处应随 D.1 改为术语表的「接近检验」和「实质步骤检验」。",
+   "evidence": "grep「接近标准」：D-2 仅这 2 处，均在 D.5；glossary 第 293 行。",
+   "lens": "consistency"
+  }
+ ],
+ "G-1": [
+  {
+   "file": "G-1",
+   "code": "G.2",
+   "topic": "节标题与大纲不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "文件中的标题是「## G.2 搜查的认定：物理侵入与合理隐私期待 | What Counts as a Search: Physical Intrusion and Reasonable Expectation of Privacy」，大纲为「G.2 什么构成搜查：物理侵入与合理隐私期待」。中文标题应改回大纲的「什么构成搜查：物理侵入与合理隐私期待」。英文部分一致。",
+   "evidence": "同 B.1(b) 一项：脚本比对 105 个节标题，只有这两处不同。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "章首《令状例外一览》表：一目了然原则的要件用语与 G.7、术语表不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G.1 之前的章首导言里，《令状例外一览》表 [[G.7]] 一行写「物品的犯罪性质一望即知，即当场已有相当理由」。G.7（G-2）的规则框、小标题「涉罪性质立即显而易见 | Immediately Apparent」、加粗定义，以及 G.4 的触摸即知原则，都用术语表的「立即显而易见（immediately apparent）」。表中应改为「物品的涉罪性质立即显而易见，即当场已有相当理由」。表内其余各行（逮捕附带搜查、汽车例外、同意、紧急情况、拦截拍身、清点、特殊需要）与 G-2 相应各节核对无出入。",
+   "evidence": "grep：「立即显而易见」G-1 [G.4] 1 处、G-2 [G.7] 4 处；「一望即知」G-1 章首表 1 处（G-2 另有 3 处在示例分析的叙述中）；glossary 第 171 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "G.1",
+   "topic": "abandoned property 的译法与 C.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.1 写「被告对自己遗弃的财物（abandoned property）不再有合理隐私期待」，G.3 的示例也说「房屋也没有被遗弃……遗弃的财物则不同」。C.1（C-1）把同一英文术语定为「**抛弃物**（abandoned property）」。同一术语在两章用字不同，建议 G.1、G.3 改为「抛弃的财物（abandoned property）」「房屋也没有被抛弃」，与 C.1 一致。",
+   "evidence": "grep 'abandoned property'：C-1 [C.1]、G-1 [G.1] 两处；grep「遗弃」：G-1 [G.1]、[G.3]；术语表未收此词。",
+   "lens": "consistency"
+  }
+ ],
+ "G-2": [
+  {
+   "file": "G-2",
+   "code": "G.6",
+   "topic": "证据求真条款、派生证据、敲门并通报规则三处译名不统一",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "(1) G.6 加州框写「加州宪法的“证据真实”条款（Cal. Const. art. I, § 28(f)(2)）使加州法院只在联邦宪法要求排除时才排除证据」，应为「证据求真条款」（术语表 Truth-in-Evidence → 证据求真条款；G.1、G.2、G.3、G.4、G.5、H.2(f)、J.1(c)、K.1、K.1(b)、L.4 都这样译）。(2) Franks 规则末句「三点都成立的，令状无效，搜出的证据及其衍生证据排除」，应为「派生证据」。(3) 小标题「执行的时间与敲门通报 | Timing and Knock-and-Announce」、易错点标题「违反敲门通报规则的后果」等处的「敲门通报（规则）」，应为术语表和本节加粗定义所用的「敲门并通报规则」。",
+   "evidence": "grep：「证据求真」G-1 7、H-1 1、J-1 1、K-1 4、L-1 1，「证据真实」仅 G-2 1 处；「派生证据」G-1 1、H-1 13、K-1 9，「衍生证据」仅 G-2 1 处；「敲门并通报」G-2 3、K-1 5，「敲门通报」G-2 5、K-1 1；glossary 第 212、359 行。各处对条款内容的描述（1982 年第 8 号提案、两院三分之二、In re Lance W.）一致。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "G.7",
+   "topic": "reasonable expectation of privacy 的加粗译名与术语表不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G.7 示例分析的加粗注释写「女住户对他的口袋没有**合理的隐私期待**（reasonable expectation of privacy）」。术语表和 G.1、K.1 的加粗定义都是「合理隐私期待」，G.2 的节标题也是「合理隐私期待」。这处加粗术语应改为「**合理隐私期待**（reasonable expectation of privacy）」。",
+   "evidence": "grep：加粗的「**合理隐私期待**」见 G-1 [G.1]、K-1 [K.1]；加粗的「**合理的隐私期待**」仅 G-2 [G.7] 1 处；glossary 第 298 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "G.11",
+   "topic": "使用及派生使用豁免、错付信任两处译名不统一",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "(1) G.11 示例分析写「政府事先并不知道有这些文件的，强迫提交须给予使用及衍生使用豁免（*United States v. Hubbell*，见 [[H.3]]）」，应为「使用及派生使用豁免」（术语表；H.3 的加粗定义）。(2) 卧底进入一条写「第四修正案不保护这种**错付的信任**（misplaced trust）（*Lewis v. United States*）」，应为「**错付信任**」（术语表；G.2 的小标题和加粗定义；H.2(b)）。",
+   "evidence": "grep：「派生使用」H-1 8 处，「衍生使用」仅 G-2 1 处；「错付信任」G-1 3 处、H-1 1 处，「错付的信任」仅 G-2 1 处；glossary 第 237、367 行。",
+   "lens": "consistency"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H.4",
+   "topic": "adversary judicial proceedings 和 infraction 的译法与 J.1(c)、I.1、L.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) H.4 把 adversary judicial proceedings 加粗定为「**正式对抗性司法程序**」，本节共 5 处。J.1(c) 的加粗定义是「**对抗性司法程序**（adversary judicial proceedings）」，I.1 也用「对抗性司法程序」，英文原文没有 formal。H.4 应删去「正式」，统一为「对抗性司法程序」。(2) H.4 加州框写「只被控违规行为（infraction）的人一般没有这一权利」，L.1 加州框写「只有不能判处监禁的轻微违法行为（infraction）没有陪审权」。同一英文词两种译法，建议 H.4 改为「轻微违法行为（infraction）」。附着时点的清单（正式指控、预审听证、大陪审团起诉书、检察官起诉书、传讯，以及 Rothgery）在 H.4、I.1、J.1(c) 三处内容一致。",
+   "evidence": "grep：「正式对抗性司法程序」仅 H-1 5 处；不带「正式」的「对抗性司法程序」H-1 1、I-1 3、J-1 14；grep 'infraction'：H-1 [H.4]、L-1 [L.1] 各 1 处中文注释。用 casectx 对照了 Kirby、Rothgery、Coleman、Ash、Scott、Shelton 在三章中的描述。",
+   "lens": "consistency"
+  }
+ ],
+ "M-1": [
+  {
+   "file": "M-1",
+   "code": "M.1(a)",
+   "topic": "预审听证的审查标准写作「合理根据」，与全科「相当理由」不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "M.1(a) 讲危险附着之前的程序时，时间线图和正文共四处把预审听证的标准写作「合理根据」：「治安法官审查有无合理根据」（图）、「预审听证（preliminary hearing）。治安法官只审查有无合理根据，不认定罪责」、「治安法官认为没有合理根据，驳回指控」、「认为证据不足以证明合理根据」。预审听证审查的是 probable cause，全科统一译「相当理由」（术语表 Probable Cause → 相当理由；G.3 的 Gerstein 审查写「法官审查相当理由」；K.1 写「大陪审团只判断有没有相当理由提起指控」）。G.2 还专门用「合理根据」指《存储通信法》调取令的标准，并说明它「低于相当理由」。M-1 这四处应改为「相当理由」，否则读者会以为预审听证适用低于相当理由的标准。",
+   "evidence": "grep「合理根据」：G-1 [G.2] 2 处（调取令的较低标准）、G-2 [G.14] 1 处（T.L.O. 的 reasonable grounds）、M-1 [M.1(a)] 4 处；grep「预审听证」全科 35 处，其余各处没有另立标准；glossary 第 288 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "M-1",
+   "code": "M.1(a)",
+   "topic": "「对抗式司法程序」「证据的分量」两处译名与 J.1(c)、N.1(c) 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) M.1(a) 末尾易错点写「第六修正案律师权自正式起诉等对抗式司法程序开始时附着（见 [[H.4]]）」，应为「对抗性司法程序」（J.1(c) 的加粗定义；I.1）。(2)「表：撤销定罪的理由与能否再审」有一行「裁决违背证据的分量 | ✓ | 法官作为“第十三名陪审员”……（*Tibbs v. Florida*）」。N.1(c) 把 weight of the evidence 加粗定为「**证明力**」，O.3 也写「违背证据的证明力而撤销定罪的，也可以再审（*Tibbs v. Florida*）」。此行应改为「裁决违背证据的证明力」。实体规则（Burks 不得再审；Tibbs、Lockhart 可以再审）在 M.1(a)、N.1(c)、O 章导言、O.3 四处一致。",
+   "evidence": "grep「对抗式」：M-1 [M.1(a)] 1 处（L-1 另 1 处是「对抗式的听证」，属另一含义）；grep「证据的分量」M-1 1 处，「证明力」N-1 6 处、O-1 1 处，'weight of the evidence' N-1 2 处。用 casectx 对照了 Burks、Tibbs、Lockhart v. Nelson、Hudson v. Louisiana、Evans、Fong Foo、Martin Linen、Scott、Wilson 在 M-1、N-1、O-1 的描述。",
+   "lens": "consistency"
+  }
+ ],
+ "O-1": [
+  {
+   "file": "O-1",
+   "code": "O.1",
+   "topic": "Brady 的 materiality 写作「重要性」，与 L.5、术语表的「实质性」不一致",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "O.1 写「检方违反披露义务的，被告要证明未披露的证据具有重要性，标准与此相同（见 [[L.5]]）」。这句所引的 L.5 把 Brady 的这一要件定为「实质性」（「对定罪或者量刑具有实质性的证据」「证据可以对定罪具有实质性」），术语表同（Materiality → 实质性）。O.1 应改为「被告要证明未披露的证据具有实质性」。「标准与无效的律师帮助中的不利影响相同」这一点两处一致。",
+   "evidence": "grep「重要性」：O-1 5 处，其中 [O.1] 1 处指 Brady；L-1「实质性」21 处；glossary 第 229 行。读了 L-1 [L.5] Brady 三项要件和与 I.2 标准的比较句。",
+   "lens": "consistency"
+  },
+  {
+   "file": "O-1",
+   "code": "O.2",
+   "topic": "示例中虚假陈述罪的 materiality 要件写作「重要性」，与术语表「实质性」不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "O.2「遗漏一项要件」的示例（*Neder v. United States* 的事实）写「依法，虚假陈述必须具有重要性才构成犯罪。法官认为重要性由法官判断，没有把这项要件交给陪审团」，分析写「重要性是犯罪要件」。materiality 全科译「实质性」（术语表；L.5；C 章诈骗取财的要件表述）。这三处应改为「实质性」。O.2 另一处「不能从一项权利的重要性推出……」是一般用语，不用改。",
+   "evidence": "grep「重要性」O-1 [O.2] 共 4 处，其中示例的 3 处对应 materiality；glossary 第 229 行；C-1、C-2、C-3、L-1、N-1 都用「实质性」。",
+   "lens": "consistency"
+  }
+ ]
+}
