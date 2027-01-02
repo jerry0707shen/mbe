@@ -148,6 +148,7 @@ a { color: var(--accent); }
 .pref-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .pref-row + .pref-row { margin-top: 12px; }
 .pref-row > span { color: var(--muted); flex: none; }
+.pref-hint { margin: 10px 0 0; font-size: .78rem; line-height: 1.5; color: var(--muted); }
 .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
 .seg button { border: 0; background: none; padding: 5px 11px; cursor: pointer; white-space: nowrap; }
 .seg button + button { border-left: 1px solid var(--line-strong); }
@@ -281,7 +282,10 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .box.ex .box-tag { color: var(--muted); }
 .box.ex .ana { color: var(--text); }
 .ana-tag { display: inline-block; margin-right: .6em; padding: 0 .45em; border-radius: 4px; background: var(--accent-soft); color: var(--accent); font: 700 .78em/1.7 var(--sans); vertical-align: .08em; }
-:root[data-examples="off"] .box.ex { display: none; }
+:root[data-examples="off"] .box.ex, :root[data-examples="core"] .box.ex { display: none; }
+/* "只看要点": rules, figures, tables, pitfalls and California boxes under their headings. */
+:root[data-examples="core"] :is(.chapter, .sec, .sub) > :is(p, ul, ol), :root[data-examples="core"] .box.note { display: none; }
+:root[data-examples="core"] .topic { margin: .7rem 0 .4rem; font-size: 1rem; }
 
 .fig, .tbl { margin: 1.3rem 0 1.5rem; }
 .fig figcaption, .tbl figcaption { font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }

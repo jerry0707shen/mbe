@@ -22,11 +22,11 @@
     if (prefs.size >= 13 && prefs.size <= 24) root.style.setProperty("--font-size", prefs.size + "px");
     if (prefs.font === "song" || prefs.font === "kai") root.setAttribute("data-font", prefs.font);
     if (prefs.width === "narrow" || prefs.width === "wide" || prefs.width === "full") root.setAttribute("data-width", prefs.width);
-    if (prefs.examples === "off") root.setAttribute("data-examples", "off");
+    if (prefs.examples === "off" || prefs.examples === "core") root.setAttribute("data-examples", prefs.examples);
     if (prefs.toc === "off") root.classList.add("toc-off");
   })();
 </script>
-<link rel="stylesheet" href="reader.css?v=9f6d23fb1d">
+<link rel="stylesheet" href="reader.css?v=4aa4ec456a">
 </head>
 <body>
 <header class="topbar">
@@ -81,11 +81,12 @@
       <button type="button" data-value="narrow">窄</button><button type="button" data-value="standard">标准</button><button type="button" data-value="wide">宽</button><button type="button" data-value="full">铺满</button>
     </div>
   </div>
-  <div class="pref-row"><span>例题</span>
+  <div class="pref-row"><span>内容</span>
     <div class="seg" data-pref="examples">
-      <button type="button" data-value="on">显示</button><button type="button" data-value="off">隐藏</button>
+      <button type="button" data-value="on">全文</button><button type="button" data-value="off">不看例题</button><button type="button" data-value="core">只看要点</button>
     </div>
   </div>
+  <p class="pref-hint">“只看要点”保留规则、图表、易错点和加州规定，适合复习时快速过一遍。</p>
 </div>
 
 <dialog class="search" id="searchDlg" aria-label="搜索笔记">
