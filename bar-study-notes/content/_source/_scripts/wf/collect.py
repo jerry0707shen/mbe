@@ -42,7 +42,7 @@ def stage(label):
     m = re.match(r'^(write|law|cover|fix|verify|polish|final|fill|recheck) ([a-z]+)/(\S+)$', label)
     if m and m.group(2) == s:
         return m.group(1), m.group(3)
-    m = re.match(r'^(enrich|law|integrity|figure|fix|verify|inventory|condense|ccheck):([a-z]+)/(\S+)$', label)
+    m = re.match(r'^(enrich|law|integrity|figure|fix|verify|inventory|condense|ccheck|ccheck2|ccheck3|ccheck4):([a-z]+)/(\S+)$', label)
     if m and m.group(2) == s:
         return {'law': 'law-en', 'fix': 'fix-en', 'verify': 'verify-en'}.get(m.group(1), m.group(1)), m.group(3)
     m = re.match(r'^(apply|confirm) ([a-z]+)/(\S+)$', label)
@@ -68,12 +68,18 @@ for run, rname in runs:
             if st and name in data and o.get('result') is not None:
                 data[name][st] = o['result']          # later runs overwrite earlier ones
 
+CK = ['ccheck', 'ccheck2', 'ccheck3', 'ccheck4']
+def found(c): return len(c.get('restored') or []) + len(c.get('altered') or []) + len(c.get('restoredFigures') or [])
 ORDER = ['write', 'law', 'cover', 'fix', 'verify', 'polish', 'final', 'fill', 'recheck', 'overview', 'overview-review', 'overview-fix',
-         'inventory', 'condense', 'ccheck', 'enrich', 'law-en', 'integrity', 'figure', 'fix-en', 'verify-en', 'unify-apply', 'unify-confirm']
+         'inventory', 'condense', 'ccheck', 'ccheck2', 'ccheck3', 'ccheck4', 'enrich', 'law-en', 'integrity', 'figure', 'fix-en', 'verify-en', 'unify-apply', 'unify-confirm']
 res = {}
 for n in names:
     d = data[n]
     zh_last = d.get('final') or d.get('fix') or {}
+    rounds = [d[k] for k in CK if isinstance(d.get(k), dict)]
+    later = [k for k in CK[1:] if isinstance(d.get(k), dict)]
+    # dry: the last further round found fewer than three things and was satisfied
+    dry = bool(later) and found(d[later[-1]]) < 3 and d[later[-1]].get('verdict') == 'ok'
     r = {
         'stages': [k for k in ORDER if k in d],
         'open_zh': (zh_last.get('open_questions') or []) if isinstance(zh_last, dict) else [],
@@ -90,11 +96,13 @@ for n in names:
         'en_lines': (d.get('enrich') or {}).get('enLines'),
         'cond_unsure': (d.get('condense') or {}).get('unsure') or [],
         'cond_notes': ((d.get('inventory') or {}).get('notes') or []) + ((d.get('condense') or {}).get('notes') or []),
-        'cond_open': (d.get('ccheck') or {}).get('open') or [],
-        'cond_altered': (d.get('ccheck') or {}).get('altered') or [],
-        'cond_restored': len((d.get('ccheck') or {}).get('restored') or []),
-        'cond_verdict': (d.get('ccheck') or {}).get('verdict'),
-        'cond_size': [(d.get('condense') or {}).get('before'), (d.get('ccheck') or {}).get('after') or (d.get('condense') or {}).get('after')],
+        'cond_open': [x for c in rounds for x in (c.get('open') or [])],
+        'cond_altered': [x for c in rounds for x in (c.get('altered') or [])],
+        'cond_restored': sum(len(c.get('restored') or []) for c in rounds),
+        'cond_verdict': rounds[-1].get('verdict') if rounds else None,
+        'cond_rounds': [[k, found(d[k]), d[k].get('verdict')] for k in CK if isinstance(d.get(k), dict)],
+        'cond_dry': dry,
+        'cond_size': [(d.get('condense') or {}).get('before'), (rounds[-1].get('after') if rounds else None) or (d.get('condense') or {}).get('after')],
         'overview_open': ((d.get('overview') or {}).get('open_questions') or []) + ((d.get('overview-fix') or {}).get('open_questions') or []) if isinstance(d.get('overview'), dict) else [],
     }
     res[n] = r

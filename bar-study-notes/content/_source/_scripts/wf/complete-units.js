@@ -7,7 +7,7 @@ export const meta = {
     { title: 'Overview', detail: 'write, review and finalize the subject overview' },
     { title: 'Inventory', detail: 'list every rule, exception and number that must survive the condensation' },
     { title: 'Condense', detail: 'cut repetition and secondary examples down to the target length' },
-    { title: 'Check', detail: 'independent check against the inventory; restore anything lost' },
+    { title: 'Check', detail: 'independent check against the inventory, then new reviewers recount from the backup until a round finds almost nothing' },
     { title: 'Enrich', detail: 'one editor per unit adds English rule sentences, glosses and labels' },
     { title: 'Review', detail: 'independent checks: accuracy of the English; nothing lost and coverage; every figure as rendered' },
     { title: 'Fix', detail: 'one editor per unit applies the findings' },
@@ -24,6 +24,9 @@ const detail = false
 const EN2 = !!cfg.en2 // English sentences only in rule boxes (content/ENGLISH2.md)
 const CONDENSE = !!cfg.condense // run the condensation stages
 const CONDENSE_ONLY = !!cfg.condenseOnly // … and stop after them (units that already have their English)
+const RECHECK_ONLY = !!cfg.recheckOnly // only the further check rounds: units condensed and checked once by an earlier workflow (u.prior = that check's result)
+const MAX_ROUNDS = 4 // condensation checks per unit: the first against the inventory, then new reviewers who recount from the backup, until a round finds fewer than three things
+const LOSTSCAN = 'python3 /tmp/claude-0/s/947319725202/scratchpad/wf/lostscan.py'
 const CDIR = '/tmp/claude-0/s/947319725202/scratchpad/condense'
 const HANZI = 'python3 /tmp/claude-0/s/947319725202/scratchpad/wf/hanzi.py'
 const ENDOC = EN2 ? 'content/ENGLISH2.md' : 'content/ENGLISH.md'
@@ -485,6 +488,42 @@ const cchkPrompt = (u, inv, cond) => {
 ${cond ? `编辑的报告（他没有把握的地方要重点核对）：\n${JSON.stringify(cond, null, 1)}\n\n` : ''}按要求的结构回复：清单条目总数；补回的条目（编号或位置，加内容）；含义被改变而由你改正的句子（位置、压缩后的写法、改正后的写法）；恢复的图表或例题；最终字数；图表在压缩前后的数量；检查是否通过；仍然无法确定的问题；结论（ok：可以进入下一步；needs-work：还有没解决的问题，写明是什么）。`
 }
 
+const cchk2Prompt = (u, round, priors) => {
+  const h = chead(u)
+  const done = priors.filter(Boolean)
+  const restored = done.flatMap((p) => p.restored || [])
+  const altered = done.flatMap((p) => p.altered || [])
+  const list = (xs, f) => xs.slice(0, 80).map((x, k) => `${k + 1}. ${f(x)}`).join('\n') + (xs.length > 80 ? `\n……另有 ${xs.length - 80} 条` : '')
+  return `${CINTRO}${h.note}
+
+你是一位严格的美国法审稿人，做压缩之后的第 ${round} 轮核对。${h.file}（${h.what}）已由一位编辑从约 ${u.cur} 字压缩到 ${u.target} 字左右；压缩前的版本保存在 ${h.backup}。${done.length ? `前面已有 ${done.length} 位审稿人对照过两个版本，补回了 ${restored.length} 条被删掉的内容，改正了 ${altered.length} 处含义被改变的句子（列在本说明最后）。` : '前一轮核对没有留下报告。'}经验是：一轮核对查不干净，漏网的往往是清单本身没有列到的内容、只在图表或例题里出现过的规则，以及被改写得似是而非的句子。假定现在的文件里仍然有丢失的规则和含义变了的句子，你的任务是把它们找出来并直接改正。${u.laterEdits ? `
+
+注意：压缩之后，这份文件又补过英文并经过几轮审校：#### 小标题加了英文名，规则框加了一行英文，个别中文句子被审稿人更正过。所以现稿与备份的差别不全是压缩造成的。审校时有意作的更正（一般更准确，带着条文或判例依据）不要改回去；拿不准是更正还是误改的，查原始资料确认。` : ''}
+
+你的做法要和前面的审稿人不同。他们主要是拿“必须保留的内容清单”（${h.inv}）去对现稿；你不靠那份清单，直接以备份为准，自己重新清点。
+
+先读 content/AUTHORING.md 和现稿全文。然后：
+
+1. 机械比对。运行：${LOSTSCAN} ${h.backup} ${h.file}
+   它列出备份里有、现稿里找不到的数字和期限、条文号、案名、英文术语、加粗的术语、小标题、表格的行、图里的文字，以及各类框的数量变化。逐条判断：这个数字、条文或案名所在的那条规则，现稿里还在不在（可能换了说法，也可能只是删掉了重复的一处）。规则还在、标记也还在别处的不用管；规则不在了，或者规则还在但这个数字、期限、条文号、案名没有了的，补回。被删例题里的事实数字（价款、日期之类）和例题里的英文短语不算丢失。标题找不到的易错点和加州框要逐个看：它讲的陷阱或加州规则在现稿里还有没有。
+   图和表全部保留是读者明确提出的要求。整张被删的表，除非现稿里（本文件，或者本文件用 [[编号]] 引到的那一节）有一张表达完全相同内容的表，一律按备份恢复，格子里的文字可以压短；表里被删掉的行和列同样恢复。只有与中国法对照的表、内容已经完整地写在紧邻的列表里的表，可以不恢复，并在报告里逐张写明理由。图被删、图的节点被删的，同样处理。
+2. 逐节重新清点。按 ##、### 的顺序一节一节做（章首也算一节）：先只读备份的这一节，把里面的规则性内容自己逐条记下来（记在你自己新建的目录里：mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad；不要看那份清单，也先不要看现稿）。要记的是：规则、要件、例外、例外的例外、判断标准、数字和期限、证明责任和证明标准、效果和救济、最高法院判例及其结论、多数规则与少数规则的分歧、联邦规则与加州规则的差别、定义、真正的陷阱（考生常选的错误选项和它错在哪里）。图的节点、表格的每一格、例题的分析、易错点和加州框里出现的规则都要记，不只是正文。然后到现稿的同一节里逐条找。找不到的，先看它是不是移到了本文件别的节（移了位置而内容完整的不算丢），再看是不是只留了一句结论、规则本身靠别的文件（见第 4 项）。都不是的，就是丢了。
+3. 改写过的句子。现稿里与备份对应、但不是原样保留的句子，逐句对照原文：限定词（多数州、少数州、通常、原则上、可以、必须、除非、仅在……时、推定）、主体（谁负担、谁可以主张）、时间点（之前、之后、当时）、证明标准、并列的条件是“并且”还是“或者”，有没有变；例外有没有被并进规则里；两条规则有没有被压成一条。含义变了的改回准确的说法。
+4. 靠别的文件保留的内容。现稿只留一句结论加 [[编号]]、规则本身在别的文件里的：打开对方文件的现稿，确认那条规则在对方那里是完整的（条件、例外、数字、条文号都在）；被删的图表，确认对方那里确实有一张表达同样内容的。对方没有或者不完整的，在本文件按备份补全。再运行 grep -rn -F -e "${h.depkeys.split('、').join('" -e "')}" ${h.deps}/ 2>/dev/null ：别的文件登记了依赖本文件某一节的内容，本文件必须完整保留。
+5. 最后拿你自己清点的结果和那份清单（${h.inv}）对一遍：清单里列为必须保留、而你没有记到的条目，也到现稿里找一遍。
+6. 核对中觉得可疑的规则表述，查原始资料确认。${NET}
+
+发现的问题直接在 ${h.file} 里改正：丢了的内容从备份里取回，压到必要的长度（一条规则通常一两句），放回原来的位置，与上下文衔接好；含义变了的改回准确的说法。不要借机扩写，不要恢复只是重复讲解的内容、次要的例题和背景材料，也不要改动没有问题的地方。补回的规则带着第一次出现的术语时，术语后面用括号注英文；规则框以外不写 “> ” 开头的英文行；列表项开头的名称按本文件现有的写法用一对双下划线标出（“__名称__。”）。
+
+改完以后：
+1. 运行：${h.check}　必须没有错误。
+2. 运行：${h.count}　记下最终字数。补回内容后超出上限（${u.hi}）没有关系，不要为了字数删规则。
+
+只修改 ${h.file} 这一个文件。不要运行 tools/build.mjs，不要提交。
+
+${restored.length ? `前面几轮已经补回的内容（不必重复检查；它们说明压缩时丢的是哪一类东西）：\n${list(restored, (x) => String(x))}\n\n` : ''}${altered.length ? `前面几轮已经改正的句子：\n${list(altered, (x) => `${x.where || ''}${x.now ? `：现为“${x.now}”` : ''}`)}\n\n` : ''}按要求的结构回复，只报告你这一轮自己做的：你清点出的条目总数；你补回的内容（位置，加内容；没有就留空）；含义被改变而由你改正的句子（位置、改正前的写法、改正后的写法）；恢复的图表或例题；最终字数；图表在压缩前后的数量；检查是否通过；仍然无法确定的问题；结论（ok：你认为已经没有丢失的规则；needs-work：还有没解决的问题，写明是什么）。`
+}
+
 const INV_SCHEMA = {
   type: 'object',
   properties: {
@@ -529,22 +568,52 @@ const CCHK_SCHEMA = {
   required: ['restored', 'altered', 'after', 'checkPassed', 'verdict'],
 }
 
+const found = (r) => (r ? (r.restored || []).length + (r.altered || []).length + (r.restoredFigures || []).length : 0)
 const condenseStage = async (prev, u) => {
   if (cfg.fillOnly || !CONDENSE || u.overview) return prev
-  const inv = await agent(invPrompt(u), { label: `inventory:${id(u)}`, phase: 'Inventory', schema: INV_SCHEMA })
-  if (!inv) log(`${id(u)}：清单没有返回结果，压缩时由编辑自己列`)
-  const cond = await agent(condPrompt(u, inv), { label: `condense:${id(u)}`, phase: 'Condense', schema: COND_SCHEMA })
-  if (!cond) log(`${id(u)}：压缩没有返回结果，由核对的人接手`)
-  const cchk = await agent(cchkPrompt(u, inv, cond), { label: `ccheck:${id(u)}`, phase: 'Check', schema: CCHK_SCHEMA })
-  if (!cchk) log(`${id(u)}：压缩后的核对没有返回结果`)
-  if (!cond && !cchk) throw new Error(`condense failed: ${id(u)}`)
+  let inv = null
+  let cond = null
+  let cchk = null
+  if (RECHECK_ONLY) {
+    cchk = u.prior || null
+  } else {
+    inv = await agent(invPrompt(u), { label: `inventory:${id(u)}`, phase: 'Inventory', schema: INV_SCHEMA })
+    if (!inv) log(`${id(u)}：清单没有返回结果，压缩时由编辑自己列`)
+    cond = await agent(condPrompt(u, inv), { label: `condense:${id(u)}`, phase: 'Condense', schema: COND_SCHEMA })
+    if (!cond) log(`${id(u)}：压缩没有返回结果，由核对的人接手`)
+    cchk = await agent(cchkPrompt(u, inv, cond), { label: `ccheck:${id(u)}`, phase: 'Check', schema: CCHK_SCHEMA })
+    if (!cchk) log(`${id(u)}：压缩后的核对没有返回结果`)
+    if (!cond && !cchk) throw new Error(`condense failed: ${id(u)}`)
+  }
+  // Further rounds. Each is a new reviewer who recounts the backup section by section instead of using the inventory,
+  // and starts from a mechanical list of numbers, citations, case names and table rows that are no longer in the file.
+  // Round 2 always runs; later rounds run while the round before still found three or more things (or did not report).
+  const rounds = [cchk]
+  for (let r = 2; r <= MAX_ROUNDS; r++) {
+    const last = rounds[rounds.length - 1]
+    if (r > 2 && last && found(last) < 3 && last.verdict === 'ok') break
+    const next = await agent(cchk2Prompt(u, r, rounds), { label: `ccheck${r}:${id(u)}`, phase: 'Check', schema: CCHK_SCHEMA })
+    if (!next) log(`${id(u)}：第 ${r} 轮核对没有返回结果`)
+    else log(`${id(u)}：第 ${r} 轮核对补回 ${(next.restored || []).length} 条，改正 ${(next.altered || []).length} 处，结论 ${next.verdict}`)
+    rounds.push(next)
+  }
+  const all = rounds.filter(Boolean)
+  const extra = rounds.slice(1).filter(Boolean)
+  const final = all[all.length - 1] || null
+  const lastRound = rounds[rounds.length - 1]
+  // dry: the last round that ran reported, found fewer than three things and was satisfied
+  const dry = extra.length > 0 && !!lastRound && found(lastRound) < 3 && lastRound.verdict === 'ok'
+  const verdict = !final ? 'unchecked' : dry ? 'ok' : extra.length === 0 ? 'unchecked' : final.verdict === 'ok' ? 'needs-work' : final.verdict
+  if (final && !dry) log(`${id(u)}：${rounds.length} 轮核对之后仍未查干净（最后一轮补回和改正 ${found(lastRound)} 处）`)
   return {
     ...prev,
     condense: {
-      target: u.target, before: cond?.before ?? u.cur, after: cchk?.after ?? cond?.after ?? null, items: cchk?.items ?? inv?.items ?? null,
-      restored: cchk?.restored || [], altered: cchk?.altered || [], removedExamples: (cond?.removedExamples || []).length, removedFigures: cond?.removedFigures || [], restoredFigures: cchk?.restoredFigures || [],
-      figs: cchk ? [cchk.figuresBefore ?? null, cchk.figuresAfter ?? null] : null, checkPassed: cchk?.checkPassed ?? cond?.checkPassed ?? false,
-      verdict: cchk?.verdict || 'unchecked', open: cchk?.open || [], minimum: inv?.minimum ?? null, steps: { inventory: !!inv, condense: !!cond, check: !!cchk },
+      target: u.target, before: cond?.before ?? u.cur, after: final?.after ?? cond?.after ?? null, items: cchk?.items ?? inv?.items ?? null,
+      restored: all.flatMap((c) => c.restored || []), altered: all.flatMap((c) => c.altered || []), removedExamples: (cond?.removedExamples || []).length, removedFigures: cond?.removedFigures || [], restoredFigures: all.flatMap((c) => c.restoredFigures || []),
+      figs: final ? [final.figuresBefore ?? null, final.figuresAfter ?? null] : null, checkPassed: final?.checkPassed ?? cond?.checkPassed ?? false,
+      verdict, open: all.flatMap((c) => c.open || []), minimum: inv?.minimum ?? null,
+      rounds: rounds.map((c, k) => (c ? { round: k + 1, restored: (c.restored || []).length, altered: (c.altered || []).length, figures: (c.restoredFigures || []).length, after: c.after ?? null, verdict: c.verdict } : { round: k + 1, missing: true })),
+      steps: { inventory: !!inv, condense: !!cond, check: !!cchk, rechecks: extra.length },
     },
   }
 }
@@ -720,6 +789,6 @@ return {
   completed: done.length,
   failed,
   needsWork: done.filter((r) => (r.condense && (r.condense.verdict !== 'ok' || !r.condense.checkPassed)) || (!r.fillOnly && !r.condenseOnly && (!r.verify || r.verify.verdict !== 'ok' || !r.verify.checkPassed))).map((r) => r.unit),
-  condensed: done.filter((r) => r.condense).map((r) => ({ unit: r.unit, before: r.condense.before, after: r.condense.after, target: r.condense.target, verdict: r.condense.verdict, restored: r.condense.restored.length, altered: r.condense.altered.length })),
+  condensed: done.filter((r) => r.condense).map((r) => ({ unit: r.unit, before: r.condense.before, after: r.condense.after, target: r.condense.target, verdict: r.condense.verdict, restored: r.condense.restored.length, altered: r.condense.altered.length, rounds: r.condense.rounds })),
   results: done,
 }

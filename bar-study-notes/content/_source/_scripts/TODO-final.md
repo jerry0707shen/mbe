@@ -98,3 +98,25 @@ collect.py 现在也收 unify（apply/confirm）阶段的 open_questions；recor
   2. 每科全部压缩完之后、统稿之前跑 `python3 wf/mkxref.py <s>` → `xref-<s>-x1.js`（每个文件一位编辑追查依赖并补回，另一位核对）。先做检查点提交（核对一步看 git diff）。结果里的 targetNotes 并入统稿的 notes。
   3. 七科都做完后，跨科的 [[科目:编号]] 引用再看一遍（build --strict 查编号是否存在；内容是否讲全由终审通读把关）。
 - 每科收尾顺序（更新）：检查点提交 → xref → 提交 → syncoutline → digest → 附录结果 → 统稿 mkunify（notes：附录 chapterProblems、xref targetNotes、TODO 里的术语项、marklead 候选）→ 核对记录 mkrecord → 终审 mkaccept → numbers --check → build → 提交推送。
+
+## 12:02 加州核对轮要看的新线索（来自各章编辑的检索摘要，均未读到原文）
+- criminal E-1 / B-1：People v. Morris（Cal. 2026-05-04，S284751）：§ 189(e)(2) 要求非杀人者帮助的是杀人行为本身；E.1 加州框已加一句，B.2 加州框未提 → 两处同步。SB 775、§ 1172.6、People v. Sanchez (2022)。
+- contracts C-2：SB 342（Stats. 2026, ch. 967，2027-01-01 施行，修订 Bus. & Prof. Code § 7031）已写入 C.7 加州框，细节（适用项目范围、§ 7031(e)、是否溯及）未核。AB 692/AB 1697（§ 16608、Lab. Code § 926）、SB 82（Civ. Code § 1670.15）是否补入。
+- evidence F-1 / D-1 / A-1：AB 2556（Stats. 2026, ch. 50，2027-01-01 生效，修改 Evid. Code §§ 782、1103）→ D.2 各节的加州框。Evid. Code §§ 765(b)、767(b) 还适用于有重大认知障碍的受扶养人 → F.2 加州框补一句。§ 774 与“asked and answered”。
+- torts J-2：Cal. Civ. Code §§ 1792、1792.4、1793；Ault v. International Harvester（§ 1151 不适用于严格产品责任）。
+
+## 12:03
+- tools/terms.mjs：带义项标注的术语表词条（Merger (Easements) 等）现在也接受不带标注的写法（仓库里已改，11 行）。工具沙盒 toolsdev 里的 terms.mjs 还是旧的：从沙盒拷回时逐个文件 diff，只拷沙盒改过的文件，不要覆盖 terms.mjs。
+- 新增译名决定 9 条（term-decisions.json 共 106 条）：Unruh→昂鲁、hearing→听证、material fact→重大事实、misrepresentation→虚假陈述、case-in-chief→主诉举证、believing death to be imminent→相信死亡迫近、competency→作证资格、probate→遗嘱认证、plat→分块平面图；probable cause 的 find 加“合理根据”。
+- 统稿意见汇总：python3 wf/mknotes.py <s> → wf/notes-<s>.json（附录发现的正文问题、xref 的 targetNotes、wf/notes-manual.json、未标的行首小标题候选）→ mkunify.py <s> --notes wf/notes-<s>.json。
+
+## 12:30 精简后的多轮复查（新增，任务 #18）
+- 原因：第一轮核对在每章都补回 2–12 条、改正 1–10 处含义（contracts B-1 4000 字就补回 12、改正 10），一轮查不净；另外发现表格被整张删或删行（criminal M-1 12→9 张表），违反“图表全部保留”。
+- 模板 complete-units.js：condenseStage 在第一轮核对之后加第 2 轮（必做）和第 3、4 轮（上一轮补回+改正 ≥3 或结论不是 ok 时继续）。第 2 轮起的审稿人不靠清单，以备份为准逐节重新清点，先跑 wf/lostscan.py（机械列出备份里有、现稿找不到的数字、条文号、案名、英文术语、小标题、表格行列、图中文字、各类框数量）。标签 ccheck2/3/4。结果里 condense.rounds 记每轮数字；verdict=ok 仅当最后一轮找到不足 3 处且结论 ok。
+- 12:27 以后用 after.py 生成的 condense-* 自带多轮（脚本里有 cchk2Prompt）。之前启动的 condense-* / finish-*（不带多轮）结束后：
+    cd S && python3 wf/mkrecheck.py <流程名>   → 启动 recheck-<科>-<tag>.js → python3 wf/rec.py <runId> recheck-<科>-<tag> <taskId>
+  finish-* 的单元要等整个 finish 流程结束（补英文、审校都完）再复查；mkrecheck 会给这些单元加 laterEdits 说明。
+  四轮仍未查净（needsWork）：python3 wf/mkrecheck.py recheck-<科>-<tag>（生成 …x，带上之前各轮结果）。
+- status.py 新增“复查查净”；“全部完成”以查净为准。collect.py 新增 cond_rounds / cond_dry。
+- 每科收尾前我自己再跑一遍 lostscan 作验收：for u in …; python3 wf/lostscan.py condense/<s>/<U>.before.md content/<s>/<U>.md --max 0 | grep '^## 图\|^## 表'  —— 图的张数必须相同；表减少的逐张确认理由（与中国法对照的表、内容完全重复的表才可以少）。
+- 已启动的复查：recheck-contracts-r1（P2-1、B-1）、recheck-evidence-p（G-4）。
