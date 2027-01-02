@@ -176,6 +176,7 @@ ${h.file}（${h.what}）补完英文以后，由两位审稿人分别作了独�
 - missing / missing-english：按 ENGLISH.md 补上英文，质量要求与别处相同。
 - zh-error：确认之后中英文一起改。
 - 同一个问题在文件里别处也存在的，一并改掉。
+- term：术语表（content/glossary/${u.subject}.tsv）里的英文本身不通行或者有误的，正文改用通行的说法，全文统一，并把应当修改的术语表条目写进报告的 glossary 一栏。不要自己修改术语表文件，它由统稿人统一修改。
 - 只加不减的原则不变：不要删改其他中文内容。只修改 ${h.file} 这一个文件，不要运行 tools/build.mjs。
 
 改完以后：
@@ -188,7 +189,7 @@ ${JSON.stringify({ unsure: enrich?.unsure || [], corrections: enrich?.correction
 审稿意见：
 ${JSON.stringify(findings, null, 1)}
 
-最后按要求的结构回复：每条意见的处理结果（采纳 / 部分采纳 / 不采纳及理由）；另外改正的问题；仍然拿不准的地方。`
+最后按要求的结构回复：每条意见的处理结果（采纳 / 部分采纳 / 不采纳及理由）；另外改正的问题；应当修改的术语表条目；仍然拿不准的地方。`
 }
 
 const verifyPrompt = (u, findings, fix, reviewMissing) => {
@@ -204,6 +205,7 @@ const verifyPrompt = (u, findings, fix, reviewMissing) => {
 4. 运行：${h.check}　必须没有错误。
 5. 运行：${h.diff}　列出的每一处都必须是图表说明的精简或者对错误的改正；其他的按备份恢复原文。
 6. 你发现的问题直接在 ${h.file} 里改正（只改这一个文件，不运行 tools/build.mjs）。中文内容只加不减。确实无法判断的法律问题，列入未决问题，不要猜。
+7. 正文的英文术语与术语表（content/glossary/${u.subject}.tsv）不一致的：术语表对，就把正文改成术语表的说法；术语表的英文不通行或者有误，正文保留通行的说法，并把应当修改的术语表条目写进报告的 glossary 一栏。不要自己修改术语表文件。
 
 此前的审稿意见（high 和 medium）：
 ${JSON.stringify(high, null, 1)}
@@ -211,7 +213,7 @@ ${JSON.stringify(high, null, 1)}
 修改者的处理报告：
 ${JSON.stringify(fix || { note: '审稿人没有提出意见，文件未经修改' }, null, 1)}
 
-最后按要求的结构回复：你改正的问题（逐条写明行号、原文、改后、理由）；未决问题；两个检查命令的最终结果；结论（ok：可以定稿；needs-work：还有你没能解决的问题，写明是什么）。`
+最后按要求的结构回复：你改正的问题（逐条写明行号、原文、改后、理由）；应当修改的术语表条目；未决问题；两个检查命令的最终结果；结论（ok：可以定稿；needs-work：还有你没能解决的问题，写明是什么）。`
 }
 
 const ENRICH_SCHEMA = {
@@ -256,6 +258,7 @@ const FIX_SCHEMA = {
     handled: { type: 'array', items: { type: 'object', properties: { line: { type: 'number' }, result: { type: 'string', enum: ['采纳', '部分采纳', '不采纳'] }, note: { type: 'string' } }, required: ['line', 'result'] } },
     extra: { type: 'array', items: { type: 'string' }, description: '另外改正的问题' },
     unsure: { type: 'array', items: { type: 'string' } },
+    glossary: { type: 'array', description: '应当修改的术语表条目', items: { type: 'object', properties: { zh: { type: 'string', description: '术语表里的中文' }, old: { type: 'string', description: '术语表现在的英文' }, en: { type: 'string', description: '应当改成的英文' }, reason: { type: 'string' } }, required: ['zh', 'en', 'reason'] } },
     checkPassed: { type: 'boolean' },
   },
   required: ['handled', 'checkPassed'],
@@ -265,6 +268,7 @@ const VERIFY_SCHEMA = {
   properties: {
     fixed: { type: 'array', items: { type: 'object', properties: { line: { type: 'number' }, before: { type: 'string' }, after: { type: 'string' }, reason: { type: 'string' } }, required: ['before', 'after', 'reason'] } },
     openQuestions: { type: 'array', items: { type: 'string' } },
+    glossary: { type: 'array', description: '应当修改的术语表条目', items: { type: 'object', properties: { zh: { type: 'string', description: '术语表里的中文' }, old: { type: 'string', description: '术语表现在的英文' }, en: { type: 'string', description: '应当改成的英文' }, reason: { type: 'string' } }, required: ['zh', 'en', 'reason'] } },
     checkPassed: { type: 'boolean' },
     diffClean: { type: 'boolean', description: 'zhdiff 列出的每一处是否都是有意的改动' },
     verdict: { type: 'string', enum: ['ok', 'needs-work'] },
@@ -407,6 +411,7 @@ ${JSON.stringify(r.applied)}
       lost: prev.findings.filter((f) => f.kind === 'lost' || f.kind === 'altered').length,
       reviewMissing: prev.reviewMissing,
       fixRejected: (prev.fix?.handled || []).filter((x) => x.result === '不采纳'),
+      glossary: [...(prev.fix?.glossary || []), ...(verify?.glossary || [])],
       verify: verify ? { verdict: verify.verdict, checkPassed: verify.checkPassed, diffClean: verify.diffClean, fixed: verify.fixed.length, openQuestions: verify.openQuestions, notes: verify.notes } : null,
     }
     if (detail) { out.allFindings = prev.findings; out.fix = prev.fix; out.verifyFixed = verify?.fixed }
