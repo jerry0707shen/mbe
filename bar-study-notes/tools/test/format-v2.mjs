@@ -3,10 +3,14 @@
 //
 //   node tools/test/format-v2.mjs                 exit code 0 when every check passes
 //   node tools/test/format-v2.mjs --old <dir>     also run the tools of another copy of the book (the tools as
-//                                                 they were before format v2) on the same text and compare
+//                                                 they were before format v2) on the same text and compare;
+//                                                 with --print, show what they say, in the form OLD holds it
 //
 // The source under test is tools/test/format-v2.md. What each of its lines must produce is listed here; a line
 // is found by a piece of text that occurs on it only.
+//
+// The pages the tools write rely on the reader's stylesheet and script (reader.css, reader.js). What is missing
+// there is listed at the end as a note; it does not change the exit code.
 
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -15,7 +19,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { parseFile, inline, plain } from '../lib/parse.mjs';
 import { lintFile } from '../lib/lint.mjs';
-import { renderChapter, EN_OUTSIDE_RULES } from '../lib/render.mjs';
+import { renderChapter, renderGlossary, EN_OUTSIDE_RULES } from '../lib/render.mjs';
 import { checkFile, loadSkeleton } from '../lib/book.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -25,7 +29,7 @@ const src = readFileSync(join(ROOT, FILE), 'utf8');
 const lines = src.split('\n');
 
 let passed = 0;
-const failed = [];
+const failed = [], notes = [];
 const check = (name, cond, detail = '') => { if (cond) passed++; else failed.push(detail ? `${name}\n      ${detail}` : name); };
 const same = (name, got, want) => check(name, JSON.stringify(got) === JSON.stringify(want), `得到 ${JSON.stringify(got)}\n      应为 ${JSON.stringify(want)}`);
 const group = (title, run) => { const before = passed + failed.length; run(); console.log(`  ${title}：${passed + failed.length - before} 项`); };
@@ -53,7 +57,8 @@ const records = page.search.map((r) => `${r.k}|${r.t}`);
 // ---------------------------------------------------------------- 1. run-in heads that are right
 const VALID = ['__用途__：', '__规则__：', '__车主__。', '__驾照申请的签署人__。', '__**善意买受人**__（bona fide purchaser）。', '__`FRE 403` 的权衡__：',
   '__==21 天==的答辩期__：', '__res ipsa loquitur and its elements__：', '__在未成年人的驾照申请上签字的父母或监护人__：', '__第一步__：', '__第二步__（step two）：',
-  '__雇员__。', '__独立承揽人__。', '__举证责任__：', '__适用范围__（scope）：', '__多数规则__。', '__少数规则__。', 'snake__case'];
+  '__雇员__。', '__独立承揽人__。', '__举证责任__：', '__适用范围__（scope）：', '__多数规则__。', '__少数规则__。', 'snake__case',
+  '__`two__marks` 的引注__：', '__**`FRE 404`**__。', '__`FRE 801(d)(2)`__：', '__Rule 12(b)(6)__：', '__间接（旁系）禁反言__：', '__a plaintiff’s case under § 1983__：', '__并段甲__：'];
 group('小标题的正确写法', () => {
   for (const mark of VALID) {
     const n = at(mark);
@@ -65,6 +70,12 @@ group('小标题的正确写法', () => {
   has('引注', '<li><span class="lead"><span class="cite">FRE 403</span> 的权衡</span>：证明价值');
   has('数字', '<li><span class="lead"><mark class="num">21 天</mark>的答辩期</span>：从送达');
   has('纯英文', '<li><span class="lead">res ipsa loquitur and its elements</span>：');
+  has('引注里有一对下划线：小标题到引注后面的那一对为止', '<li><span class="lead"><span class="cite">two__marks</span> 的引注</span>：引注里的下划线不算标记，');
+  has('整个加粗的小标题里只有一个引注', '<li><span class="lead"><strong><span class="cite">FRE 404</span></strong></span>。整个加粗的小标题里可以只有一个引注。</li>');
+  has('引注以括号结尾', '<li><span class="lead"><span class="cite">FRE 801(d)(2)</span></span>：引注以括号结尾，不算括号注释。</li>');
+  has('条文号末尾的括号', '<li><span class="lead">Rule 12(b)(6)</span>：条文号末尾的括号不是括号注释。</li>');
+  has('括号在小标题中间', '<li><span class="lead">间接（旁系）禁反言</span>：括号在小标题的中间，不在末尾。</li>');
+  has('带撇号和分节号的纯英文', '<li><span class="lead">a plaintiff’s case under § 1983</span>：');
   has('段落', '<p><span class="lead">举证责任</span>：由主张适用例外的一方承担。</p>');
   has('有序列表和子列表', '<ol><li><span class="lead">第一步</span>：先看行为人本人是否构成侵权。</li><li><span class="lead">第二步</span>（step two）：再看行为人与被告的关系。'
     + '<ul><li><span class="lead">雇员</span>。看行为是否在受雇范围内。</li><li><span class="lead">独立承揽人</span>。看是否落入例外。</li></ul></li></ol>');
@@ -79,6 +90,8 @@ group('小标题的正确写法', () => {
   index('引注', '|FRE 403 的权衡：证明价值被不公平偏见的危险明显超过时，法院可以排除证据。');
   index('数字', '|21 天的答辩期：从送达传票和起诉状之日起算。');
   index('提示框里的段落', '注|适用范围（scope）：提示框里的段落和列表项也可以用小标题开头。');
+  index('引注里有一对下划线', '|two__marks 的引注：引注里的下划线不算标记，小标题到引注后面的那一对下划线为止。');
+  index('整个加粗的引注', '|FRE 404。整个加粗的小标题里可以只有一个引注。');
   same('plain() 只留文字', plain('__**善意买受人**__（bona fide purchaser）。支付了对价。'), '善意买受人（bona fide purchaser）。支付了对价。');
   same('inline() 只在段落和列表项里认小标题', [inline('__车主__。负责。', { lead: true }), inline('__车主__。负责。')], ['<span class="lead">车主</span>。负责。', '__车主__。负责。']);
 });
@@ -87,6 +100,12 @@ group('小标题的正确写法', () => {
 const ELSEWHERE = /^“__”只用来标出列表项或段落开头的小标题，不能出现在别的位置/;
 const UNPAIRED = /^开头的小标题少了配对的“__”/;
 const FOLLOWER = /^开头的小标题后面要紧跟句号“。”或冒号“：”/;
+const EMPTY = /^开头的小标题是空的/;
+const EXTRA = /^开头的小标题的标记是两个下划线“__”，这里多写了下划线/;
+const NO_GLOSS = /^开头的小标题后面的括号注释是空的/;
+const SPACES = /^开头的小标题两端不能有空格，“__”要紧贴文字/;
+const GLOSS_INSIDE = /^开头的小标题里不写括号注释，括号要放在“__”的外面/;
+const GLUED = /^开头的小标题（__…__）要另起一段：这一行接在上一段的后面/;
 const INVALID = [
   // in another position
   ['任何人经__车主甲__', 0, ELSEWHERE, '段落中间'],
@@ -102,7 +121,10 @@ const INVALID = [
   // not a pair
   ['__车主乙。', 0, UNPAIRED, '只有开头的一对'],
   ['__签署人乙_。', 0, UNPAIRED, '结尾少一个下划线'],
-  ['- ____。', 0, UNPAIRED, '两对之间是空的'],
+  ['- ____。', 0, EMPTY, '两对之间是空的（不说成“少了配对”）'],
+  ['___车主壬___', 0, EXTRA, '两边各多一个下划线'],
+  ['___车主癸__', 0, EXTRA, '开头多一个下划线'],
+  ['__车主子___', 0, EXTRA, '结尾多一个下划线'],
   // not followed by 。 or ：
   ['__车主丙__，', 0, FOLLOWER, '后面是逗号'],
   ['__车主丁__后面', 0, FOLLOWER, '后面没有标点'],
@@ -111,6 +133,8 @@ const INVALID = [
   ['__车主己__:', 0, FOLLOWER, '半角冒号'],
   ['__车主庚__（owner）（bailor）：', 0, FOLLOWER, '两个括号注释'],
   ['__车主辛__(owner)。', 0, FOLLOWER, '半角括号'],
+  ['__车主寅__（）。', 0, NO_GLOSS, '括号注释是空的'],
+  ['__车主卯__（', 0, NO_GLOSS, '括号注释里只有空格'],
   // what the head holds
   ['__车主。签署人__：', 0, /^开头的小标题里不能有句号和分号/, '句号'],
   ['__车主；签署人__：', 0, /^开头的小标题里不能有句号和分号/, '分号'],
@@ -119,9 +143,20 @@ const INVALID = [
   ['__*Erie* 规则__：', 0, /^开头的小标题里只能有普通文字、整个加粗/, '斜体'],
   ['父母或者监护人__：', 0, /^开头的小标题太长（21 个字符/, '有中文的超过 20 个字符'],
   ['__the doctrine of res ipsa', 0, /^开头的小标题太长（50 个字符/, '纯英文的超过 40 个字符'],
-  ['- __ __：', 0, /^开头的小标题是空的/, '只有空格'],
+  ['- __ __：', 0, EMPTY, '只有空格'],
+  ['__ 车主辰 __：', 0, SPACES, '两端有空格'],
+  ['__ 举证责任丙__：', 0, SPACES, '开头有空格'],
+  ['__车主巳 __：', 0, SPACES, '结尾有空格'],
+  ['__** 车主午 **__：', 0, SPACES, '加粗里面的两端有空格'],
+  ['__车主（owner）__。', 0, GLOSS_INSIDE, '括号注释写在标记里面'],
+  ['__善意买受人（BFP）__：', 0, GLOSS_INSIDE, '缩写的括号注释写在标记里面'],
+  ['__车主(lessor)__。', 0, GLOSS_INSIDE, '半角括号的注释写在标记里面'],
+  ['__**车主（bailor）**__。', 0, GLOSS_INSIDE, '加粗里面的括号注释'],
+  ['ＸＹＺ__：', 0, /^开头的小标题太长（26 个字符/, '全角字母不算英文'],
+  ['なにぬねの__：', 0, /^开头的小标题太长（25 个字符/, '假名不算英文'],
   ['- __跨行的', 0, /^开头的小标题（__…__）要写在同一行里/, '列表项的小标题里换行'],
   ['段落小标题__：', -1, /^开头的小标题（__…__）要写在同一行里/, '段落的小标题里换行'],
+  ['__并段乙__：', 0, GLUED, '两个以小标题开头的段落之间没有空行（报在第二行）'],
 ];
 group('小标题的错误写法', () => {
   for (const [mark, offset, re, name] of INVALID) {
@@ -138,8 +173,47 @@ group('小标题的错误写法', () => {
   literal('单元格', '<th scope="row">__单元格甲__。</th>');
   literal('后面是逗号', '<p>__车主丙__，后面是逗号。</p>');
   literal('没有配对', '<p>__车主乙。只有开头的一对下划线。</p>');
-  // 17 right ones, and 16 that are well formed but break a rule on their content or sit in a mixed list.
-  same('页面里 .lead 的个数', page.html.split('<span class="lead">').length - 1, 33);
+  literal('括号注释是空的', '<li>__车主寅__（）。括号注释是空的。</li>');
+  literal('两边各多一个下划线', '<li>___车主壬___。两边各多了一个下划线。</li>');
+  check('接在上一段后面的那一行另成一段，两段各有小标题', page.html.includes('<p><span class="lead">并段甲</span>：这一段的后面没有空行。</p><p><span class="lead">并段乙</span>：这一行以小标题开头，却接在上一段的后面。</p>'));
+  // The 23 right ones of A.1. In A.2, 并段甲, which is right, and 28 that have both marks and the right follower:
+  // 18 that break a rule on their content, the two broken across lines, the six in the lists on mixing, the one
+  // with an underscore too many at its start, and the one that follows a paragraph without an empty line.
+  same('页面里 .lead 的个数', page.html.split('<span class="lead">').length - 1, 52);
+});
+
+// A few more, each on a text of its own under a section heading: the first line of `text` is line 1 here.
+const under = (text) => `## A.1 测试 | Test\n\n${text}`;
+const headErrors = (text) => lint(under(text)).errors.filter((e) => isLead(e.msg)).map((e) => [e.line - 2, e.msg]);
+group('小标题：测试文件以外的几种写法', () => {
+  const one = (name, text, re, line = 1) => { const got = headErrors(text); check(`${name}：报一处错`, got.length === 1 && got[0][0] === line && re.test(got[0][1]), `得到 ${JSON.stringify(got)}`); };
+  const none = (name, text) => same(`${name}：没有错误`, headErrors(text), []);
+  const shows = (name, text, piece) => check(`渲染：${name}`, render(parseFile(under(text), FILE).blocks).html.includes(piece), `页面里没有 ${piece}`);
+  one('普通段落的下一行以小标题开头（报在第二行）', '前一段的第一行。\n__乙__：这一行以小标题开头。\n', GLUED, 2);
+  shows('这一行另成一段', '前一段的第一行。\n__乙__：这一行以小标题开头。\n', '<p>前一段的第一行。</p><p><span class="lead">乙</span>：这一行以小标题开头。</p>');
+  none('以小标题开头的段落接着写第二行', '__甲__：第一行。\n第二行接着写。\n');
+  shows('两行还是同一段', '__甲__：第一行。\n第二行接着写。\n', '<p><span class="lead">甲</span>：第一行。第二行接着写。</p>');
+  same('连着三行都以小标题开头：第二、第三行各报一处', headErrors('__甲__：一。\n__乙__：二。\n__丙__：三。\n').map(([n, m]) => [n, GLUED.test(m)]), [[2, true], [3, true]]);
+  one('提示框里的段落也一样', ':::note 标题\n__甲__：一。\n__乙__：二。\n:::\n', GLUED, 3);
+  one('列表项的续行以小标题开头：算“别的位置”', '- __甲__：第一行。\n  __乙__：续行。\n', ELSEWHERE);
+  one('韩文不算英文', '- __가나다라마바사아자차카타파하가나다라마바사아자차카타__：韩文。\n', /^开头的小标题太长（26 个字符/);
+  one('开头是全角空格', '- __\u3000车主__：全角空格。\n', SPACES);
+  none('整个加粗的条文引注', '- __**`Rule 12(b)(6)`**__：整个加粗的引注。\n');
+  one('加粗里面是空的', '- __****__：空的加粗。\n', EMPTY);
+  one('分成两段的加粗', '- __**甲****乙**__：两段加粗。\n', /^开头的小标题里只能有普通文字、整个加粗/);
+  one('五个下划线', '- _____。五个下划线。\n', EMPTY);
+  one('结尾多写了两个下划线（只报多写，不再报“别的位置”）', '- __车主____。结尾是四个下划线。\n', EXTRA);
+  one('开头写了四个下划线（不说成“是空的”）', '- ____车主__。开头是四个下划线。\n', EXTRA);
+  one('开头三个下划线，结尾没有标记', '- ___车主。结尾没有标记。\n', EXTRA);
+  one('只有下划线，后面是括号注释', '- ____（owner）。两对下划线之间是空的。\n', EMPTY);
+  one('中文的括号注释写在标记里面', '- __间接禁反言（旁系）__：括号注释在末尾。\n', GLOSS_INSIDE);
+  one('英文后面的半角括号注释', '- __owner(lessor)__：半角括号的注释。\n', GLOSS_INSIDE);
+  one('中文后面的半角括号缩写', '- __善意买受人(BFP)__：半角括号的缩写。\n', GLOSS_INSIDE);
+  none('条文号末尾的括号：§ 2-207(1)', '- __§ 2-207(1)__：条文号。\n');
+  none('条文号末尾的括号：FRE 803(18)', '- __FRE 803(18)__：条文号。\n');
+  none('纯英文刚好 40 个字符', '- __the doctrine of res ipsa loquitur in use__：40 个字符。\n');
+  one('纯英文 41 个字符', '- __the doctrine of res ipsa loquitur in uses__：41 个字符。\n', /^开头的小标题太长（41 个字符/);
+  none('带重音字母、分节号和弯引号的仍算纯英文', '- __voir dire é and naïve § 1983 “quoted”__：37 个字符。\n');
 });
 
 const MIXED = '同一个列表里，有的项有开头的小标题、有的没有：要么每项都写，要么都不写';
@@ -240,31 +314,49 @@ group('检查：--en2', () => {
   check('附录里英文字母的比例：不带选项不查', !appendix({}).errors.some((e) => /英文偏少/.test(e.msg)));
 });
 
-// ---------------------------------------------------------------- 5. the old options say what they said before
+// ---------------------------------------------------------------- 5. the glossary
+// The glossary links a term to the place in the pages where its English stands. A term whose English stood only in an
+// English sentence outside the rule boxes has no link now; `build.mjs --terms` lists such terms (`unlinked`).
+const TERMS = [{ en: 'bona fide purchaser', zh: '善意买受人' }, { en: 'step two', zh: '第二步' }, { en: 'nowhere else', zh: '别无他处' }, { en: 'trap box', zh: '易错点框' }, { en: 'California box', zh: '加州框' }];
+const ONLY_OUTSIDE = ['California box 加州框', 'trap box 易错点框'];
+group('术语表的链接', () => {
+  const g = renderGlossary(SUBJECT, TERMS, page.search);
+  const entry = (en, zh, ref) => `<dt lang="en">${en}</dt><dd>${zh}${ref ? `<a class="gl-ref" href="#torts-${ref.toLowerCase().replace('.', '')}">${ref}</a>` : ''}</dd>`;
+  check('小标题后面括号里的英文：链接到那一节', g.html.includes(entry('bona fide purchaser', '善意买受人', 'A.1')) && g.html.includes(entry('step two', '第二步', 'A.1')));
+  check('规则框的英文句里的英文：链接到那一节', g.html.includes(entry('nowhere else', '别无他处', 'A.3')));
+  for (const word of ['trap box', 'California box']) {
+    const found = lines.filter((l) => l.toLowerCase().includes(word.toLowerCase()));
+    check(`“${word}” 在源文件里只出现在框外的英文句里`, found.length > 0 && found.every((l) => l.startsWith('> ')) && !page.html.includes(word));
+  }
+  check('英文只在框外英文句里的术语：没有链接', g.html.includes(entry('California box', '加州框')) && g.html.includes(entry('trap box', '易错点框')));
+  same('这样的术语列在 unlinked 里（build.mjs --terms 打印的就是它）', [g.linked, g.unlinked], [3, ONLY_OUTSIDE]);
+});
+
+// ---------------------------------------------------------------- 6. the old options say what they said before
 // The same text without the marks is a file in the old format. OLD holds what the tools said about it before
 // format v2 (recorded with `--old <that copy>`): `--english`, and no option.
 const stripped = src.replaceAll('__', '');
 const report = (r) => [...r.errors.map((e) => `E ${e.line} ${e.msg}`), ...r.warnings.map((w) => `W ${w.line} ${w.msg}`), `S ${JSON.stringify(r.stats)}`];
 const OLD = {
   english: [
-    'E 151 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
-    'E 217 小标题要带英文名，写成 “#### 没有英文名的小标题 | English Name”',
-    'E 233 :::ca 里要有一行 “> ” 开头的英文，写出加州规则的英文表述（没有英文句的加州框）',
-    'E 259 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
-    'E 261 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
-    'E 274 A.3(a) 小节标题后面第一项要有 :::rule 规则框（中文规则加一行英文）',
-    'E 280 A.3(b) 的规则框里要有一行 “> 英文规则表述”',
-    'E 289 英文规则句要是一个完整的句子：“Too short.”',
-    'E 297 英文规则句里不夹中文和中文标点：“The English rule must be written in Englis…”',
+    'E 160 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
+    'E 247 小标题要带英文名，写成 “#### 没有英文名的小标题 | English Name”',
+    'E 263 :::ca 里要有一行 “> ” 开头的英文，写出加州规则的英文表述（没有英文句的加州框）',
+    'E 289 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
+    'E 291 正文里的英文规则句紧跟在它对应的中文段落或列表后面，一处只写一条',
+    'E 304 A.3(a) 小节标题后面第一项要有 :::rule 规则框（中文规则加一行英文）',
+    'E 310 A.3(b) 的规则框里要有一行 “> 英文规则表述”',
+    'E 319 英文规则句要是一个完整的句子：“Too short.”',
+    'E 327 英文规则句里不夹中文和中文标点：“The English rule must be written in Englis…”',
     'E 1 英文规则句不足：本文件有 18 个小标题，规则框之外至少需要 18 条 “> ” 开头的英文规则句（现在 8 条）',
-    'W 229 这个易错点里没有英文：写出选择题里常见的英文说法或相关术语的英文（没有英文的易错点）',
-    'W 265 这张表里没有英文：给表头或行名里的法律概念补上英文术语（“没有英文的表”）',
-    'W 269 这张图里没有英文：给表示法律概念的节点补上英文术语（“没有英文的图”）',
-    'W 1 这些小标题下面没有英文规则句，确认是否应当补上：13 行“章首的第一个知识点”、17 行“章首的第二个知识点”、34 行“列表项”、49 行“段落和提示框”、66 行“不算标记的下划线”、83 行“小节的第一个知识点”、87 行“小节的第二个知识点”、104 行“又是第一个”、116 行“位置不对”、147 行“标题甲里的标记”、153 行“没有配对”、160 行“后面的标点不对”、171 行“内容不合规定”、182 行“换行”、190 行“同一个列表里有的有、有的没有”',
-    'S {"chars":1986,"bold":7,"sections":3,"subs":6,"topics":18,"diagrams":5,"tables":2,"examples":3,"traps":2,"ca":2,"notes":3,"kinds":{"elements":5},"enRules":7,"enLines":8,"latin":1106,"cjk":1582,"enShare":0.411,"boldRatio":0.004}',
+    'W 259 这个易错点里没有英文：写出选择题里常见的英文说法或相关术语的英文（没有英文的易错点）',
+    'W 295 这张表里没有英文：给表头或行名里的法律概念补上英文术语（“没有英文的表”）',
+    'W 299 这张图里没有英文：给表示法律概念的节点补上英文术语（“没有英文的图”）',
+    'W 1 这些小标题下面没有英文规则句，确认是否应当补上：13 行“章首的第一个知识点”、17 行“章首的第二个知识点”、34 行“列表项”、58 行“段落和提示框”、75 行“不算标记的下划线”、92 行“小节的第一个知识点”、96 行“小节的第二个知识点”、113 行“又是第一个”、125 行“位置不对”、156 行“标题甲里的标记”、162 行“没有配对”、172 行“后面的标点不对”、185 行“内容不合规定”、209 行“换行”、220 行“同一个列表里有的有、有的没有”',
+    'S {"chars":2574,"bold":31,"sections":3,"subs":6,"topics":18,"diagrams":5,"tables":2,"examples":3,"traps":2,"ca":2,"notes":3,"kinds":{"elements":5},"enRules":7,"enLines":8,"latin":1166,"cjk":1939,"enShare":0.376,"boldRatio":0.012}',
   ],
   plain: [
-    'S {"chars":1986,"bold":7,"sections":3,"subs":6,"topics":18,"diagrams":5,"tables":2,"examples":3,"traps":2,"ca":2,"notes":3,"kinds":{"elements":5},"enRules":7,"enLines":8,"latin":1106,"cjk":1582,"enShare":0.411,"boldRatio":0.004}',
+    'S {"chars":2574,"bold":31,"sections":3,"subs":6,"topics":18,"diagrams":5,"tables":2,"examples":3,"traps":2,"ca":2,"notes":3,"kinds":{"elements":5},"enRules":7,"enLines":8,"latin":1166,"cjk":1939,"enShare":0.376,"boldRatio":0.012}',
   ],
 };
 const oldAt = process.argv.indexOf('--old');
@@ -292,18 +384,27 @@ if (oldAt > 0) {
     same('记录下来的 --english 输出确实出自那份工具', OLD.english, then({ english: true }));
     same('记录下来的不带选项的输出确实出自那份工具', OLD.plain, then({}));
   });
+  // Tools that still print the English sentences outside the rule boxes find the two terms there.
+  const render0 = await import(pathToFileURL(join(lib, 'render.mjs')));
+  if (render0.EN_OUTSIDE_RULES === undefined) {
+    group('术语表的链接（那份工具还输出框外的英文句）', () => {
+      const blocks = old.parse.parseFile(stripped, FILE).blocks, head = blocks.find((b) => b.t === 'h' && b.level === 1);
+      const before = render0.renderChapter({ key: 'A', code: 'A', kind: '', figPrefix: 'A', title: head?.title, en: head?.en, blocks }, SUBJECT);
+      same('改动前这两条术语有链接，改动后没有', render0.renderGlossary(SUBJECT, TERMS, before.search).unlinked, []);
+    });
+  }
 }
 
-// ---------------------------------------------------------------- 6. the command line and the other scripts
+// ---------------------------------------------------------------- 7. the command line and the other scripts
 const TMP = mkdtempSync(join(tmpdir(), 'format-v2-'));
 try {
   const node = (script, ...args) => spawnSync(process.execPath, [script, ...args], { cwd: ROOT, encoding: 'utf8' });
   group('命令行：check.mjs', () => {
     const plainRun = node('tools/check.mjs', FILE), en2 = node('tools/check.mjs', FILE, '--en2'), english = node('tools/check.mjs', FILE, '--english'), both = node('tools/check.mjs', FILE, '--en2', '--english');
     const stat = (out) => out.stdout.split('\n').find((l) => l.includes('英文：')) || '';
-    same('不带选项：统计行照旧', stat(plainRun), '  英文：规则框 7 句 · 正文和提示框 8 句（小标题 18 个）· 英文字母占 41%');
+    same('不带选项：统计行照旧', stat(plainRun), '  英文：规则框 7 句 · 正文和提示框 8 句（小标题 18 个）· 英文字母占 38%');
     same('--english：统计行照旧', stat(english), stat(plainRun));
-    same('--en2：统计行写明框外英文的句数', stat(en2), '  英文：规则框 7 句 · 框外英文 8 句（小标题 18 个）· 英文字母占 41%');
+    same('--en2：统计行写明框外英文的句数', stat(en2), '  英文：规则框 7 句 · 框外英文 8 句（小标题 18 个）· 英文字母占 38%');
     same('有错误时退出码是 1', [plainRun.status, en2.status, english.status], [1, 1, 1]);
     same('--en2 报的错误条数与库函数一致', (/错误 (\d+) 处/.exec(en2.stdout) || [])[1], String(modes.en2.errors.length));
     check('--en2 的输出里有新的错误', en2.stdout.includes(`${FILE}:${at('An English sentence in the text')}  ${EN2_ERROR}`));
@@ -345,5 +446,39 @@ try {
   rmSync(TMP, { recursive: true, force: true });
 }
 
+// ---------------------------------------------------------------- 8. names in lint.mjs
+// A helper of lintFile and a variable of one of its blocks with the same name: inside that block the helper is out
+// of reach, and a call to it there fails only when the line runs.
+group('lint.mjs：辅助函数不和别的声明重名', () => {
+  const code = readFileSync(join(TOOLS, 'lib', 'lint.mjs'), 'utf8');
+  const helpers = [...code.matchAll(/\b(?:const|let)\s+([A-Za-z_]\w*)\s*=\s*(?:\([^)]*\)|[A-Za-z_]\w*)\s*=>|\bfunction\s+([A-Za-z_]\w*)/g)].map((m) => m[1] || m[2]);
+  const declared = (name) => (code.match(new RegExp(`\\b(?:const|let|var|function)\\s+${name}\\b`, 'g')) || []).length;
+  check('找得到辅助函数', helpers.includes('err') && helpers.includes('leadFault'), helpers.join(' '));
+  same('声明了不止一次的名字', [...new Set(helpers)].filter((name) => declared(name) > 1), []);
+});
+
+// ---------------------------------------------------------------- 9. the reader's side
+// reader.css and reader.js are not the tools', but the pages the tools write count on them. These are notes.
+{
+  const read = (name) => { try { return readFileSync(join(ROOT, name), 'utf8'); } catch { return null; } };
+  const css = read('reader.css'), js = read('reader.js'), page = read('index.html');
+  if (css !== null) {
+    const rules = [...css.replace(/\/\*[^]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => [m[1].trim(), m[2]]);
+    const has = (selector, body = /\S/) => rules.some(([sel, decl]) => selector.test(sel) && body.test(decl));
+    if (!has(/\.lead(?![\w-])/, /text-decoration|font-weight|font-style|background|color/)) notes.push('reader.css 里没有 .lead 的样式：开头的小标题会显示成普通文字');
+    if (!has(/\.tno(?![\w-])/)) notes.push('reader.css 里没有 .tno 的样式：知识点的序号会和标题一样大、一样黑');
+    if (!has(/\.tno\s*\+\s*\.ttl/, /max-width/)) notes.push('reader.css 里没有找到 “.tno + .ttl” 的 max-width 规则：序号和标题并排时，比一行长的标题（手机宽度）会整个掉到下一行，序号单独留在上面');
+    else if (!has(/\.ttl(?![\w-])/, /text-wrap\s*:\s*(?:balance|pretty)/)) notes.push('reader.css 里知识点的标题（.ttl）没有 text-wrap: balance：折成两行的标题（手机宽度），第二行可能只剩一个字');
+  }
+  if (js !== null) {
+    const flash = /function flash\([^]*?\n  \}\n/.exec(js);
+    if (flash && !/\.tno/.test(flash[0])) notes.push('reader.js 的 flash() 没有跳过 .tno：搜索词是数字时（如“3 年”），点搜索结果后闪烁的可能是知识点的序号所在的标题，而不是命中的那一段');
+    if (/class: 'enl'/.test(js)) notes.push('reader.js 首页“体例”里还有正文英文句（.enl）的示例；页面里已经不输出这种段落');
+  }
+  // “要点” hides the paragraphs and the lists of a topic. The English sentences used to stay; now nothing does.
+  if (page !== null && !EN_OUTSIDE_RULES && /英文规则句/.test(page)) notes.push('index.html 的提示语还说“要点”留下“英文规则句”；规则框以外已经没有英文句，只有段落和列表的知识点在“要点”里只剩标题');
+}
+
 console.log(failed.length ? `\n未通过 ${failed.length} 项（通过 ${passed} 项）：\n${failed.map((f) => '  - ' + f).join('\n')}` : `\n全部通过（${passed} 项）。`);
+if (notes.length) console.log(`\n阅读器那一边有 ${notes.length} 处要留意（不算未通过）：\n${notes.map((n) => '  - ' + n).join('\n')}`);
 process.exit(failed.length ? 1 : 0);

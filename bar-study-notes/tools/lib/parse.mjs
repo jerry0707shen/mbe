@@ -12,8 +12,10 @@ const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>'
 // LEAD_PAIR matches the pair of marks alone (a citation may hold underscores); lint.mjs uses it to tell
 // a missing mark from a wrong follower.
 export const LEAD_PAIR = /^__((?:`[^`\n]+`|[^`_]|_(?!_))+)__/;
-const LEAD_TAIL = /^(?:（[^（）]*）)?[。：]/;
+// The gloss, when there is one, has something in it.
+const LEAD_TAIL = /^(?:（(?!\s*）)[^（）]*）)?[。：]/;
 const LEAD_BREAK = '开头的小标题（__…__）要写在同一行里，中间不能换行';
+const LEAD_GLUED = '开头的小标题（__…__）要另起一段：这一行接在上一段的后面，两段之间要空一行';
 export function splitLead(src) {
   const m = LEAD_PAIR.exec(src);
   if (!m || !LEAD_TAIL.test(src.slice(m[0].length))) return null;
@@ -271,6 +273,8 @@ export function parseFile(src, file = '') {
         if (!l || RE.boxOpen.test(l) || RE.boxClose.test(l) || RE.fence.test(l) || RE.heading.test(lines[i]) ||
             (RE.listItem.test(lines[i]) && /^\s{0,1}\S/.test(lines[i])) || RE.quote.test(l) ||
             (RE.tableRow.test(lines[i]) && body.length)) break;
+        // A line that opens with a run-in head is a paragraph of its own; the blank line before it was left out.
+        if (body.length && LEAD_PAIR.test(l)) { err(i + 1, LEAD_GLUED); break; }
         body.push(lines[i]);
         i++;
       }

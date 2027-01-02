@@ -38,7 +38,7 @@ export function lintFile(parsed, opts = {}) {
   const strict = !!opts.english && !en2;
   const named = strict || en2;
   const must = (line, msg) => { if (strict) err(line, msg); };
-  const need = (line, msg) => { if (named) err(line, msg); };
+  const mustNamed = (line, msg) => { if (named) err(line, msg); };
 
   // --- run-in heads: `__…__` may only open a paragraph or a list item ---
   // The messages quote the source as written, so that the marks can be seen.
@@ -46,9 +46,19 @@ export function lintFile(parsed, opts = {}) {
     let rest = src;
     if (src.startsWith('__') && (where === 'p' || where === 'li')) {
       const pair = LEAD_PAIR.exec(src);
-      if (!pair) { err(line, `开头的小标题少了配对的“__”（写法如“__车主__。”）：“${clip(src)}”`); return; }
+      if (!pair) {
+        // Underscores and nothing else before the stop: both marks, with nothing between them. Three or more before
+        // the words: one too many. Otherwise the closing mark is missing.
+        const what = /^_{4,}\s*(?:[。：（]|$)/.test(src) ? '开头的小标题是空的' : src.startsWith('___') ? LEAD_EXTRA : '开头的小标题少了配对的“__”（写法如“__车主__。”）';
+        err(line, `${what}：“${clip(src)}”`);
+        return;
+      }
       rest = src.slice(pair[0].length);
-      if (!splitLead(src)) err(line, `开头的小标题后面要紧跟句号“。”或冒号“：”，中间可以有一个括号注释（如“__车主__。”“__善意买受人__（bona fide purchaser）：”）：“${clip(src)}”`);
+      if (pair[1].startsWith('_') || rest.startsWith('_')) {
+        err(line, `${LEAD_EXTRA}：“${clip(src)}”`);
+        rest = rest.replace(/^_+/, '');
+      } else if (/^（\s*）/.test(rest)) err(line, `开头的小标题后面的括号注释是空的：“${clip(src)}”`);
+      else if (!splitLead(src)) err(line, `开头的小标题后面要紧跟句号“。”或冒号“：”，中间可以有一个括号注释（如“__车主__。”“__善意买受人__（bona fide purchaser）：”）：“${clip(src)}”`);
       const fault = leadFault(pair[1]);
       if (fault) err(line, `${fault}：“${clip(pair[1])}”`);
     }
@@ -137,9 +147,9 @@ export function lintFile(parsed, opts = {}) {
         const bare = plain(b.src);
         const letters = (bare.match(/[A-Za-z]/g) || []).length;
         if (letters < bare.length * 0.6) err(b.line, '“> ” 开头的行是英文的规则表述，应当全部用英文');
-        else if (CJK.test(bare) || /[，。；：、（）“”‘’《》]/.test(bare.replace(/[“”‘’]/g, ''))) need(b.line, `英文规则句里不夹中文和中文标点：“${clip(bare)}”`);
+        else if (CJK.test(bare) || /[，。；：、（）“”‘’《》]/.test(bare.replace(/[“”‘’]/g, ''))) mustNamed(b.line, `英文规则句里不夹中文和中文标点：“${clip(bare)}”`);
         if (bare.length > 520) warn(b.line, '英文规则表述过长，保留最核心的一两句');
-        if (bare.length < 24) need(b.line, `英文规则句要是一个完整的句子：“${bare}”`);
+        if (bare.length < 24) mustNamed(b.line, `英文规则句要是一个完整的句子：“${bare}”`);
         break;
       }
       case 'list': list(b, 1); break;
@@ -235,7 +245,7 @@ export function lintFile(parsed, opts = {}) {
         stats.topics++;
         topic = { h: b, en: 0 };
         topicList.push(topic);
-        if (!b.en) need(b.line, `小标题要带英文名，写成 “#### ${b.title} | English Name”`);
+        if (!b.en) mustNamed(b.line, `小标题要带英文名，写成 “#### ${b.title} | English Name”`);
       }
       return;
     }
@@ -294,20 +304,29 @@ export function lintFile(parsed, opts = {}) {
 const escapeRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const CJK = /[\u3400-\u9fff]/;
 const CJK_G = /[\u3400-\u9fff]/g;
+// English throughout: letters, digits and marks of Latin text only, the narrow characters of width() in diagram.mjs.
+// Full-width letters, kana and the like are as wide as Chinese characters and count as such.
+const LATIN = /^[\u0020-\u00ff\u2010-\u2027]+$/;
 // Run-in heads. The mark counts wherever it stands, except inside a citation or a cross reference.
 const LEAD_ONLY = '“__”只用来标出列表项或段落开头的小标题，不能出现在别的位置';
+const LEAD_EXTRA = '开头的小标题的标记是两个下划线“__”，这里多写了下划线';
 const hasLeadMark = (s) => s.replace(/`[^`\n]+`/g, '').replace(/\[\[[^\]\n]+\]\]/g, '').includes('__');
 // What is wrong inside a run-in head, or ''. It holds plain words, bold around the whole of it, citations and
-// ==numbers==; 20 characters at most, 40 when there is no Chinese in it.
+// ==numbers==; 20 characters at most, 40 when it is English throughout. The marks touch the words, and a gloss
+// in brackets comes after the closing mark.
 function leadFault(head) {
   const bare = head.replace(/`[^`\n]+`/g, '');
-  const words = plain(head).trim();
+  const whole = plain(head), words = whole.trim();
   if (!words) return '开头的小标题是空的';
+  if (whole !== words) return '开头的小标题两端不能有空格，“__”要紧贴文字';
   if (/\[\[/.test(bare)) return '开头的小标题里不能有交叉引用';
   if (/[。；;]/.test(bare)) return '开头的小标题里不能有句号和分号';
-  const inner = bare.trim().replace(/^\*\*([^*]+)\*\*$/, '$1').replace(/==[^=\n]+?==/g, '');
+  // A bracket that closes the number of a rule, as in “Rule 12(b)(6)”, is not a gloss.
+  const end = bare.replace(/(?:\*\*|==)+$/, '');
+  if (/）$/.test(end) || (/\)$/.test(end) && !/[A-Za-z0-9)]\([A-Za-z0-9]{1,4}\)$/.test(end))) return '开头的小标题里不写括号注释，括号要放在“__”的外面（如“__车主__（owner）。”）';
+  const inner = bare.trim().replace(/^\*\*([^*]*)\*\*$/, '$1').replace(/==[^=\n]+?==/g, '');
   if (/\*|==|<br\s*\/?>/i.test(inner)) return '开头的小标题里只能有普通文字、整个加粗（**…**）、反引号引注和 ==数字==';
-  const max = CJK.test(words) ? 20 : 40;
+  const max = LATIN.test(words) ? 40 : 20;
   const n = [...words].length;
   if (n > max) return `开头的小标题太长（${n} 个字符；最多 20 个，纯英文最多 40 个）`;
   return '';

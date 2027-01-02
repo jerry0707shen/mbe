@@ -317,7 +317,7 @@
     const sample = (cls, tag, text) => el('div', { class: `box ${cls}` }, el('div', { class: 'box-head' }, el('span', { class: 'box-tag', text: tag })), el('div', { class: 'box-body' }, el('p', { text })));
     guide.append(
       sample('rule', '规则', '每一节开头是规则框：先用中文概括规则，再给出英文的规则表述，可直接用于论述题。'),
-      el('p', { class: 'enl', text: '正文里每讲完一个要件、例外或判断标准，下面跟一行这样的英文规则句。术语在每一节第一次出现时附英文，每科末尾有英汉术语表。' }),
+      el('p', { text: '术语在每一节第一次出现时附英文，每科末尾有英汉术语表。' }),
       sample('ex', '例', '例题紧跟在它说明的规则后面，先写事实，再写分析。可在“阅读设置”里暂时隐藏例题，只看规则。'),
       sample('trap', '易错点', '选择题里常见的错误选项和容易混淆的相邻规则。'),
       sample('ca', '加州', '加州法与联邦规则或多数规则不同的地方，论述题要求按加州法作答时使用。'),
@@ -568,6 +568,7 @@
     const needle = term.toLowerCase();
     for (let n = walker.nextNode(); n; n = walker.nextNode()) {
       if (!n.data.toLowerCase().includes(needle)) continue;
+      if (n.parentElement.closest('.tno')) continue;
       const block = n.parentElement.closest('p, li, td, th, h2, h3, h4, figcaption, .fl-box, .tr-node, .col, .eq-item, .ld-text, .ns-label, .bal-side, .tl-body, svg') || n.parentElement;
       if (block.closest('[hidden]') || !block.getClientRects().length) continue;
       const top = block.getBoundingClientRect().top;

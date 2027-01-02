@@ -244,6 +244,11 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .topic .en { font-size: .9em; font-weight: 400; color: var(--muted); }
 /* The number of a topic within its section. The heading's gap is .6em; the number stands .4em before the title. */
 .topic .tno { margin-right: -.235em; font-size: .85em; color: var(--muted); font-variant-numeric: tabular-nums; }
+/* A title too long for the rest of the line wraps inside its own box, beside the number, not onto a line below it:
+   it may take the line less the .4em and the room of a two-digit number (whose digits are .85 the size of the title's),
+   and its lines are evened out, so that no single character is left on the last one.
+   :where() leaves the rule without specificity: a stylesheet layered on this one that sizes the title wins. */
+:where(.topic .tno + .ttl) { max-width: calc(100% - 1.8ch - .4em); text-wrap: balance; }
 /* The English statement of the rule just explained, ready to be used in an essay answer. */
 .enl { margin: .45em 0 .95em !important; padding-left: .85em; border-left: 2px solid var(--accent-line); color: var(--strong); font-size: .98em; line-height: 1.6; }
 .hit { animation: hit 2.6s ease-out; border-radius: 4px; }
