@@ -4,7 +4,7 @@
 // saves N evenly spaced figures per subject (phone and desktop) for a visual check.
 const { chromium } = require('playwright');
 const fs = require('fs');
-const BASE = 'http://127.0.0.1:8765/bar-study-notes/';
+const BASE = process.env.READER_BASE || 'http://127.0.0.1:8765/bar-study-notes/';
 const ALL = ['civpro', 'conlaw', 'contracts', 'criminal', 'evidence', 'property', 'torts'];
 (async () => {
   const argv = process.argv.slice(2);
@@ -67,7 +67,7 @@ const ALL = ['civpro', 'conlaw', 'contracts', 'criminal', 'evidence', 'property'
       bad += problems.length;
       console.log(`${key} @${width}: 图 ${r.figs} 表 ${r.tbls}（需横向滚动：表 ${r.scrollTbls}，关系图 ${r.scrollRel}，树 ${r.scrollTree}） ${problems.length ? 'PROBLEMS\n   ' + problems.join('\n   ') : 'ok'}`);
       if (shots && (width === 390 || width === 1280)) {
-        const dir = `/tmp/claude-0/s/947319725202/scratchpad/shots/qa/${key}`;
+        const dir = `${process.env.READER_SHOTS || '/tmp/claude-0/s/947319725202/scratchpad/shots'}/qa/${key}`;
         fs.mkdirSync(dir, { recursive: true });
         const figs = await page.$$('#book figure.fig');
         const step = Math.max(1, Math.floor(figs.length / shots));

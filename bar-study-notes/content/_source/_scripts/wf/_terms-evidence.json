@@ -1,6 +1,29 @@
 {
  "byFile": {
   "evidence": {
+   "C-1": [
+    {
+     "line": 374,
+     "en": "Expert Witness",
+     "found": "笔迹专家",
+     "glossary": "专家证人",
+     "text": "- 专家比对。笔迹专家（expert witness）把有争议的笔迹与已鉴真的样本（authenticated specimen）比对（`FRE 901(b)(3)`）。专家可以专为本案受聘。"
+    },
+    {
+     "line": 528,
+     "en": "Custodian",
+     "found": "也没有保管人",
+     "glossary": "记录保管人",
+     "text": "原告主张一块土地登记在自己名下，提交了县登记处产权登记簿某一页的复印件。复印件上没有印章，没有官员签名，也没有保管人（custodian）出具的证明（not certified as correct）。"
+    },
+    {
+     "line": 883,
+     "en": "Deposition",
+     "found": "法程序包括在其他法域录取证言",
+     "glossary": "证言录取",
+     "text": "司法程序无法取得（not obtainable by judicial process）。原件无法通过任何可用的司法程序取得。典型的情形是原件在第三人手中，而该第三人不受法院**传唤令**（subpoena）的约束，例如身在境外；持有人经合理努力仍然下落不明、无从送达的，也可以归入这种情形。可用的司法程序包括在其他法域"
+    }
+   ],
    "G-4": [
     {
      "line": 56,
@@ -10,7 +33,14 @@
      "text": "本条处理的是直接说出心理状态的话，例如“我恨他”。这句话用来证明陈述人确实恨对方，属于**传闻**（hearsay），依本条采纳。另一类话只是间接显示心理状态（circumstantial evidence of state of mind），例如用“我是拿破仑”证明陈述人精神失常，并不是要证明内容为真（not off"
     },
     {
-     "line": 527,
+     "line": 1010,
+     "en": "Hearsay Within Hearsay",
+     "found": "转述的案外人的话是另一层传闻",
+     "glossary": "多重传闻",
+     "text": "本条只解决公务人员自己的观察和机关的认定这一层传闻。记录里转述的案外人的话是另一层传闻（hearsay within hearsay），必须另有例外或者属于非传闻，才能用来证明其内容为真（见 [[G.1(b)]]）。路人（bystander）没有向警察报告的职责（duty to report），他的话不因为被写进公共记"
+    },
+    {
+     "line": 529,
      "en": "beyond a reasonable doubt",
      "found": "也不要求排除合理怀疑",
      "glossary": null,
@@ -55,7 +85,7 @@
      "text": "- **心理状态**（state of mind）：动机（motive）、意图（intent）、计划（plan）。"
     },
     {
-     "line": 281,
+     "line": 283,
      "en": "believing death to be imminent",
      "found": "话时必须相信自己马上就要死去",
      "glossary": null,
@@ -97,11 +127,22 @@
       "正当防卫"
      ],
      "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
+    },
+    {
+     "line": 998,
+     "en": "analyst",
+     "found": "检方必须传唤鉴定人",
+     "glossary": null,
+     "variants": [
+      "须传唤鉴定人",
+      "报告的分析员"
+     ],
+     "text": "即使记录符合传闻例外，刑事案件中还有对质条款的限制。为追诉而制作的鉴定报告（forensic laboratory report）是证言性陈述，检方必须传唤鉴定人（analyst）出庭（*Melendez-Diaz v. Massachusetts*，见 [[G.4(b)]]）。"
     }
    ],
    "F-3": [
     {
-     "line": 741,
+     "line": 758,
      "en": "beyond a reasonable doubt",
      "found": "检方必须排除合理怀疑地",
      "glossary": null,
@@ -112,18 +153,7 @@
      "text": "盗窃案审判中，检方准备提出被告在警局所作的供述。辩方主张警察没有告知 *Miranda* 权利，请求法官先行审查，并让陪审团退席。法官说：“这只是个程序问题，陪审团留下听听也无妨。”辩方还主张，检方必须排除合理怀疑地（beyond a reasonable doubt）证明被告有效放弃了权利。"
     },
     {
-     "line": 316,
-     "en": "substance",
-     "found": "举证说明至少要说明证据的实质",
-     "glossary": null,
-     "variants": [
-      "明证据的实质",
-      "明陈述的内容"
-     ],
-     "text": "举证说明至少要说明证据的实质（substance），即证人将说什么、文件记载了什么。证明目的或者可采的依据从上下文看不出来的，还须一并说明：提出方在上诉中一般不能改用初审时没有主张过的证明目的或可采理论（theory of admissibility）。一并提出的内容有一部分不可采的，法院整体排除不构成错误，所以可采的"
-    },
-    {
-     "line": 565,
+     "line": 618,
      "en": "believing death to be imminent",
      "found": "被害人说话时是否相信死亡迫近",
      "glossary": null,
@@ -131,7 +161,7 @@
       "相信死亡迫近",
       "马上就要死去"
      ],
-     "text": "分析：法官可以考虑这份宣誓书。被害人说话时是否相信死亡迫近（believing death to be imminent），是临终陈述可采的前提事实，由法官依 `FRE 104(a)` 按优势证据认定，法官不受传闻规则约束。宣誓书不能交给陪审团。临终陈述的其他条件本案也具备：本案是杀人案的刑事追诉，在联邦规则允许使用临"
+     "text": "分析：法官可以考虑这份宣誓书。被害人说话时是否相信死亡迫近（believing death to be imminent），是临终陈述可采的前提事实，由法官依 `FRE 104(a)` 按优势证据认定，法官不受传闻规则约束。宣誓书不能交给陪审团。临终陈述的其他条件本案也具备（见 [[G.3(f)]]）。联邦规则只在杀人"
     }
    ],
    "G-6": [
@@ -167,6 +197,17 @@
       "正当防卫"
      ],
      "text": "乙与女友甲长期争吵。某日甲报警，向出警的警察陈述乙曾掐住她的脖子并持刀威胁。三周后两人再次争吵，乙开枪打死甲。乙因谋杀受审，主张**正当防卫**（self-defense）；检方申请提出甲三周前对警察所作的陈述，理由是乙杀死了甲，造成她不能出庭。"
+    },
+    {
+     "line": 555,
+     "en": "analyst",
+     "found": "出具报告的分析员",
+     "glossary": null,
+     "variants": [
+      "须传唤鉴定人",
+      "报告的分析员"
+     ],
+     "text": "为刑事追诉制作的鉴定报告是证言性陈述，出具报告的分析员（analyst）是对质条款所说的证人。三个判例确立了这方面的规则："
     }
    ],
    "P1-1": [
@@ -207,7 +248,7 @@
      "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行交叉询问。"
     },
     {
-     "line": 546,
+     "line": 545,
      "en": "redaction",
      "found": "法院把这一部分从文件中删去",
      "glossary": null,
@@ -220,7 +261,7 @@
    ],
    "G-5": [
     {
-     "line": 304,
+     "line": 307,
      "en": "memory",
      "found": "不记得",
      "glossary": null,
@@ -230,22 +271,11 @@
       "不记得"
      ],
      "text": "- 不记得（memory）：作证称不记得有关事项。"
-    },
-    {
-     "line": 1239,
-     "en": "substance",
-     "found": "通知要写明陈述的内容",
-     "glossary": null,
-     "variants": [
-      "明证据的实质",
-      "明陈述的内容"
-     ],
-     "text": "提出方必须给对方**合理通知**（reasonable notice），使对方有公平的机会应对。通知要写明陈述的内容（substance）和陈述人的姓名，在审判或听证之前以书面作出，电子方式也可以。有正当理由（good cause）的，例如提出方在开庭后才得知这一陈述，法院可以免除事先通知，通知改在审判或听证中以任何形"
     }
    ],
    "D-1": [
     {
-     "line": 630,
+     "line": 644,
      "en": "first aggressor",
      "found": "先动手的一方",
      "glossary": null,
@@ -271,7 +301,7 @@
    ],
    "G-3": [
     {
-     "line": 1059,
+     "line": 1093,
      "en": "general cause",
      "found": "一般原因",
      "glossary": null,

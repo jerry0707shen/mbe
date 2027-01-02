@@ -1,0 +1,237 @@
+{
+ "byFile": {
+  "criminal": {
+   "A-1": [
+    {
+     "line": 274,
+     "en": "Possession",
+     "found": "持有",
+     "glossary": "占有",
+     "text": "**持有**（possession）在两种情形下构成行为：行为人有意识地取得或接受了该物品；或者行为人知道自己控制着该物品，并且有足够的时间结束这种控制（`MPC § 2.01(4)`）。别人刚把违禁品塞到手里、警察随即赶到的，行为人来不及摆脱，不构成持有。持有的形态和明知的内容见 [[C.11]]。"
+    }
+   ],
+   "C-3": [
+    {
+     "line": 581,
+     "en": "Possession",
+     "found": "持有",
+     "glossary": "占有",
+     "text": "**持有**（possession）是对物品的支配和控制（dominion and control）。它不要求所有权，也不要求物品是买来的，替人保管、受赠、捡到都可以构成持有。持有按控制的方式分为实际持有和推定持有，两者都可以由一人单独持有，或由数人共同持有。"
+    }
+   ],
+   "B-1": [
+    {
+     "line": 364,
+     "en": "Arson",
+     "found": "放火",
+     "glossary": "放火罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+    },
+    {
+     "line": 364,
+     "en": "Rape",
+     "found": "强奸",
+     "glossary": "强奸罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+    },
+    {
+     "line": 364,
+     "en": "Robbery",
+     "found": "抢劫",
+     "glossary": "抢劫罪",
+     "text": "第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程中致人死亡的，即使死亡纯属意外，也构成谋杀，实施重罪的故意代替了对死亡的恶意。传统上列举的是入室盗窃（burglary）、放火（arson）"
+    },
+    {
+     "line": 1118,
+     "en": "malum in se",
+     "found": "殴击之类本身具有不法性的行为",
+     "glossary": null,
+     "variants": [
+      "不法性的行为",
+      "自然犯"
+     ],
+     "text": "- **轻罪致死规则**（misdemeanor manslaughter rule）：被告在实施轻罪的过程中非故意致人死亡的，构成非故意杀人。多数法院加以限制：轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum），例如无证驾驶，只有在死亡是该违法"
+    },
+    {
+     "line": 1118,
+     "en": "malum prohibitum",
+     "found": "仅因法律禁止而违法的行为",
+     "glossary": null,
+     "variants": [
+      "而违法的行为",
+      "法定犯"
+     ],
+     "text": "- **轻罪致死规则**（misdemeanor manslaughter rule）：被告在实施轻罪的过程中非故意致人死亡的，构成非故意杀人。多数法院加以限制：轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum），例如无证驾驶，只有在死亡是该违法"
+    }
+   ],
+   "C-1": [
+    {
+     "line": 122,
+     "en": "Custody",
+     "found": "看管",
+     "glossary": "羁押",
+     "text": "对财物的权利由弱到强分为三层：**看管**（custody）、**占有**（possession）和**所有权**（title）。"
+    },
+    {
+     "line": 283,
+     "en": "Constructive Possession",
+     "found": "推定占有",
+     "glossary": "推定持有",
+     "text": "分离与运走之间有明显间隔的，结论相反。分离下来的物已经成为动产，并处于土地所有人的**推定占有**（constructive possession）之下，行为人再回来把它运走，是对动产的盗窃。现代成文法和 MPC 已经废除这一区分，不法取得土地附着物一律是盗窃。"
+    },
+    {
+     "line": 1067,
+     "en": "Theft",
+     "found": "占和诈骗取财合并为一个盗窃罪",
+     "glossary": "合并盗窃罪",
+     "text": "加州把盗窃、侵占和诈骗取财合并为一个盗窃罪（theft）：`Cal. Penal Code § 484` 在同一条文里列举了这几种取得方式，`Cal. Penal Code § 490a` 规定其他法律中的 larceny、embezzlement 和 stealing 一律读作 theft。"
+    },
+    {
+     "line": 304,
+     "en": "abandoned property",
+     "found": "抛弃物",
+     "glossary": null,
+     "variants": [
+      "抛弃物",
+      "遗弃的财物"
+     ],
+     "text": "- **抛弃物**（abandoned property）不属于任何人，例如扔在路边垃圾桶旁的旧家具，拿走它不是盗窃。行为人真诚地相信财物已被抛弃的，即使事实并非如此，也没有盗窃的故意（*Morissette v. United States*）。"
+    }
+   ],
+   "G-2": [
+    {
+     "line": 513,
+     "en": "Totality of the Circumstances",
+     "found": "法院按警察行动当时的全部情况",
+     "glossary": "综合全部情况",
+     "text": "**紧急情况**（exigent circumstances）例外的理由是：等令状签发下来，人已经受伤，嫌疑人已经逃走，或者证据已经不在了。法院按警察行动当时的全部情况（totality of the circumstances）客观地判断是否真有这样的紧迫性，不问警察内心的动机；证明责任在控方。"
+    }
+   ],
+   "I-1": [
+    {
+     "line": 183,
+     "en": "indictment",
+     "found": "大陪审团起诉",
+     "glossary": null,
+     "variants": [
+      "大陪审团起诉",
+      "陪审团起诉书"
+     ],
+     "text": "**第六修正案律师权**（Sixth Amendment right to counsel）在对抗性司法程序启动时**附着**（attachment）。*Kirby v. Illinois* 列举的启动方式有正式指控、预审听证（preliminary hearing）、大陪审团起诉（indictment）、检察官起诉书"
+    }
+   ],
+   "J-1": [
+    {
+     "line": 607,
+     "en": "indictment",
+     "found": "大陪审团起诉书",
+     "glossary": null,
+     "variants": [
+      "大陪审团起诉",
+      "陪审团起诉书"
+     ],
+     "text": "第六修正案律师权在**对抗性司法程序**（adversary judicial proceedings）启动时**附着**（attachment）。*Kirby v. Illinois* 列举了启动的方式：正式指控（formal charge）、预审听证（preliminary hearing）、大陪审团起诉书（ind"
+    },
+    {
+     "line": 714,
+     "en": "Muniz",
+     "found": "这类问题",
+     "glossary": null,
+     "variants": [
+      "这类问题",
+      "成的口齿不清"
+     ],
+     "text": "\"回答“六岁生日是哪一天”这类问题（Muniz）\","
+    },
+    {
+     "line": 730,
+     "en": "Muniz",
+     "found": "醉酒造成的口齿不清",
+     "glossary": null,
+     "variants": [
+      "这类问题",
+      "成的口齿不清"
+     ],
+     "text": "\"醉酒造成的口齿不清（Muniz）\""
+    }
+   ],
+   "M-1": [
+    {
+     "line": 465,
+     "en": "indictment",
+     "found": "在期间之内提出大陪审团起诉书",
+     "glossary": null,
+     "variants": [
+      "大陪审团起诉",
+      "陪审团起诉书"
+     ],
+     "text": "- 以起诉为准。检方在期间之内提出大陪审团起诉书（indictment）或检察官起诉书（information），时效即得到遵守。审判在期间届满之后才开始，不影响追诉。"
+    }
+   ],
+   "F-2": [
+    {
+     "line": 699,
+     "en": "malum in se",
+     "found": "自然犯",
+     "glossary": null,
+     "variants": [
+      "不法性的行为",
+      "自然犯"
+     ],
+     "text": "这一例外多见于单纯违反行政管制的**法定犯**（malum prohibitum）。杀人、抢劫这类**自然犯**（malum in se）的禁令人所共知，被告实际上无从主张。行政管制只是常见的背景，不是例外的要件；信赖官方陈述的例外也是如此。"
+    },
+    {
+     "line": 699,
+     "en": "malum prohibitum",
+     "found": "法定犯",
+     "glossary": null,
+     "variants": [
+      "而违法的行为",
+      "法定犯"
+     ],
+     "text": "这一例外多见于单纯违反行政管制的**法定犯**（malum prohibitum）。杀人、抢劫这类**自然犯**（malum in se）的禁令人所共知，被告实际上无从主张。行政管制只是常见的背景，不是例外的要件；信赖官方陈述的例外也是如此。"
+    }
+   ],
+   "G-1": [
+    {
+     "line": 403,
+     "en": "abandoned property",
+     "found": "遗弃的财物",
+     "glossary": null,
+     "variants": [
+      "抛弃物",
+      "遗弃的财物"
+     ],
+     "text": "被告对自己**遗弃的财物**（abandoned property）不再有合理隐私期待，也就没有资格挑战对它的搜查。哪些情形属于遗弃、遗弃有什么限制，见 [[G.2]]。"
+    }
+   ],
+   "D-2": [
+    {
+     "line": 493,
+     "en": "misprision of felony",
+     "found": "教唆谋杀和隐瞒重罪",
+     "glossary": null,
+     "variants": [
+      "杀和隐瞒重罪",
+      "隐瞒重罪罪"
+     ],
+     "text": "某州对未遂采普通法的接近标准，对共谋采双边说。甲向乙出价 5,000 美元，请乙杀死甲的前妻。乙是卧底警察，假装答应。第二天甲带着现金去约定的地点，还没把钱交给乙就被捕。检方要在谋杀未遂、共谋谋杀、教唆谋杀和隐瞒重罪（misprision of felony）中确定能够成立的最重罪名，四个罪名在该州的法定刑依次递减。"
+    }
+   ],
+   "E-1": [
+    {
+     "line": 924,
+     "en": "misprision of felony",
+     "found": "隐瞒重罪罪",
+     "glossary": null,
+     "variants": [
+      "杀和隐瞒重罪",
+      "隐瞒重罪罪"
+     ],
+     "text": "| 明知重罪发生而积极隐瞒 | **隐瞒重罪罪**（misprision of felony） | 联邦法和少数州保留；单纯不报告不构成 |"
+    }
+   ]
+  }
+ },
+ "cross": []
+}

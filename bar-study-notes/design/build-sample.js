@@ -6,11 +6,12 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
+const BASE = process.env.READER_BASE || 'http://127.0.0.1:8765/bar-study-notes/';   // READER_BASE: another copy of the site
 const ROOT = path.join(__dirname, '..');
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
-  await p.goto('http://127.0.0.1:8765/bar-study-notes/index.html#torts-ch-f');
+  await p.goto(BASE + 'index.html#torts-ch-f');
   await p.waitForSelector('#torts-ch-f:not([hidden]) .sec', { timeout: 20000 });
   await p.waitForTimeout(500);
   const html = await p.evaluate(() => {

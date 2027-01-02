@@ -18,6 +18,7 @@ const flag = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : nul
 const id = args.find((a, k) => !a.startsWith('--') && !(k > 0 && args[k - 1].startsWith('--')));
 if (!id) { console.error('用法：node design/shots.js <方案名> [--out 目录] [--only desk|phone] [--mode core|off|figs] [--scheme sepia|dark]'); process.exit(2); }
 const OUT = path.join(flag('--out') || '/tmp/claude-0/s/947319725202/scratchpad/design/out', id + (flag('--mode') ? '-' + flag('--mode') : '') + (flag('--scheme') ? '-' + flag('--scheme') : ''));
+const BASE = process.env.READER_BASE || 'http://127.0.0.1:8765/bar-study-notes/';   // READER_BASE: another copy of the site
 const THEMES = path.join(__dirname, 'themes');
 const css = id === 'current' ? '' : fs.readFileSync(path.join(THEMES, id + '.css'), 'utf8');
 const hookPath = path.join(THEMES, id + '.js');
@@ -44,7 +45,7 @@ const STOPS = [
   const metrics = { id, profiles: {} };
   for (const prof of PROFILES) {
     const page = await browser.newPage({ viewport: { width: prof.width, height: prof.height }, deviceScaleFactor: prof.scale });
-    await page.goto('http://127.0.0.1:8765/bar-study-notes/design/sample.html');
+    await page.goto(BASE + 'design/sample.html');
     await page.evaluate(({ css, hook, id, mode, scheme }) => {
       document.documentElement.dataset.design = id;
       if (mode) document.documentElement.dataset.examples = mode;
@@ -75,7 +76,7 @@ const STOPS = [
     const total = await page.evaluate(() => document.documentElement.scrollHeight);
     const stripH = Math.min(total, prof.key === 'desk' ? 5200 : 6400);
     const strip = await browser.newPage({ viewport: { width: prof.width, height: stripH }, deviceScaleFactor: prof.key === 'desk' ? 0.5 : 0.6 });
-    await strip.goto('http://127.0.0.1:8765/bar-study-notes/design/sample.html');
+    await strip.goto(BASE + 'design/sample.html');
     await strip.evaluate(({ css, hook, id, mode, scheme }) => {
       document.documentElement.dataset.design = id;
       if (mode) document.documentElement.dataset.examples = mode;
@@ -102,7 +103,7 @@ const STOPS = [
       for (const el of book.querySelectorAll('.box, .box-head, .box-body, .box-tag, .enl, .topic, .sec-h, .sub-h, .ch-toc, .ch-intro, .ch-code, .freq, .ana-tag, .chapter > p, .sec > p, .sub > p, li')) {
         const bg = cs(el).backgroundColor;
         if (bg === 'rgba(0, 0, 0, 0)' || bg === 'transparent' || bg === pageBg) continue;
-        const key = (el.className || el.tagName).toString().split(' ').slice(0, 2).join('.') + ' ' + bg;
+        const key = (el.getAttribute('class') || el.tagName).toString().split(' ').slice(0, 2).join('.') + ' ' + bg;
         fills[key] = (fills[key] || 0) + 1;
       }
       // Distinct text colours used in the running text (figures aside).
@@ -115,7 +116,7 @@ const STOPS = [
         if (!el || !el.getClientRects().length) continue;
         const s = cs(el);
         const size = parseFloat(s.fontSize);
-        if (size < minFont) { minFont = size; minWhere = (el.className || el.tagName) + ': ' + node.nodeValue.trim().slice(0, 16); }
+        if (size < minFont) { minFont = size; minWhere = (el.getAttribute('class') || el.tagName) + ': ' + node.nodeValue.trim().slice(0, 16); }
         if (el.closest('.dg, .tbl')) continue;
         colors[s.color] = (colors[s.color] || 0) + node.nodeValue.trim().length;
       }
@@ -125,7 +126,7 @@ const STOPS = [
       for (const el of book.querySelectorAll('*')) {
         if (el.closest('.tbl-scroll, .rl-wrap, .tree')) continue;
         const r = el.getBoundingClientRect();
-        if (r.width && (r.right > vw + 1 || r.left < -1)) out.push((el.className || el.tagName).toString().slice(0, 40));
+        if (r.width && (r.right > vw + 1 || r.left < -1)) out.push((el.getAttribute('class') || el.tagName).toString().slice(0, 40));
       }
       const col = book.getBoundingClientRect();
       const para = book.querySelector('.sec > p:not(.enl)');

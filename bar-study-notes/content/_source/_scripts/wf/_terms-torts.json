@@ -10,16 +10,79 @@
      "text": "刑法上的攻击罪（assault）有两种形态：使人预期即将被接触，或者殴击未遂。后一种不要求被害人察觉，所以室友持冰锥潜入、从背后挥拳打空，都可能构成犯罪（见 [[criminal:C.8]]）。侵权法上的威吓没有“未遂”这一形态，原告没有察觉就不成立。"
     }
    ],
+   "E-1": [
+    {
+     "line": 131,
+     "en": "Breach of Duty",
+     "found": "被告是否违反注意义务",
+     "glossary": "违反义务",
+     "text": "5. 过失之诉的其余要件和抗辩：被告是否违反注意义务（breach of duty），因果关系（causation），原告自己的过失（the plaintiff's own negligence）。"
+    },
+    {
+     "line": 166,
+     "en": "Breach of Duty",
+     "found": "仍然要证明被告违反了注意义务",
+     "glossary": "违反义务",
+     "text": "原告落入三类之一以后，仍然要证明被告违反了注意义务（breach of duty），并且过失是精神痛苦的事实原因（actual cause）和近因（proximate cause）；比较过失（comparative negligence）等抗辩照常适用（见 [[D.1]]）。被告没有过失就没有责任，即使在处理遗体这样的"
+    },
+    {
+     "line": 10,
+     "en": "contemporaneous perception",
+     "found": "受到伤害时原告在场并同时目睹",
+     "glossary": null,
+     "variants": [
+      "场并同时目睹",
+      "了伤害的发生",
+      "同时目睹"
+     ],
+     "text": "**过失造成精神痛苦**（negligent infliction of emotional distress，简称 NIED）只涉及一种情形：原告没有因被告的过失受到身体伤害（bodily harm），单独就精神痛苦请求赔偿。普通法原则上不予赔偿，例外只有三类：原告本人险些受害（near miss）；近亲属（imme"
+    },
+    {
+     "line": 175,
+     "en": "contemporaneous perception",
+     "found": "并且同时目睹了伤害的发生",
+     "glossary": null,
+     "variants": [
+      "场并同时目睹",
+      "了伤害的发生",
+      "同时目睹"
+     ],
+     "text": "- **旁观者请求**（bystander claim）：被告的过失伤到的是别人，原告是受害人的近亲属（immediate family），并且同时目睹了伤害的发生（contemporaneous perception），见 [[E.1(b)]]。"
+    },
+    {
+     "line": 560,
+     "en": "contemporaneous perception",
+     "found": "同时目睹",
+     "glossary": null,
+     "variants": [
+      "场并同时目睹",
+      "了伤害的发生",
+      "同时目睹"
+     ],
+     "text": "**同时目睹**（contemporaneous perception）要求原告在伤害发生时就在现场，并且通过自己的感官当场感知到伤害正在发生。通常是亲眼看到，亲耳听到也算：母亲在厨房里听到院子里的撞击声和孩子的惨叫，知道孩子正在院子里玩，就属于同时目睹。"
+    },
+    {
+     "line": 254,
+     "en": "property damage",
+     "found": "财产受损",
+     "glossary": null,
+     "variants": [
+      "财产受损",
+      "和财产损害"
+     ],
+     "text": "- 财产受损（property damage）带来的难过。汽车被撞坏、宠物因他人的过失死亡，多数法院只赔财产损失。"
+    }
+   ],
    "F-1": [
     {
-     "line": 525,
+     "line": 516,
      "en": "Nondelegable Duty",
      "found": "不可委托的保护义务",
      "glossary": "不可委托的义务",
      "text": "- 不可委托的保护义务（nondelegable duty）：按传统规则，公共承运人和旅店的责任更重，雇员侵害乘客、住客的，不问受雇范围，也不问承运人、旅店自己有无过失。"
     },
     {
-     "line": 325,
+     "line": 313,
      "en": "workers' compensation",
      "found": "工伤赔偿法",
      "glossary": null,
@@ -31,7 +94,7 @@
      "text": "- 受害人是同一雇主的另一名雇员的，工伤赔偿法（workers' compensation）通常是他对雇主的唯一救济，不适用本节的规则。"
     },
     {
-     "line": 1487,
+     "line": 1475,
      "en": "workers' compensation",
      "found": "承揽人的雇员已经受工伤赔偿",
      "glossary": null,
@@ -43,9 +106,18 @@
      "text": "受害人是承揽人自己的雇员时，多数法院不适用固有危险活动和不可委托的义务这两种例外：承揽人的雇员已经受工伤赔偿（workers' compensation）制度的保护，保费实际上已经计入承包价款，让委托人再承担替代责任并不公平。委托人自己有过失的，例如保留了对现场安全的控制而行使不当，仍要对承揽人的雇员负责。"
     }
    ],
+   "G-1": [
+    {
+     "line": 1208,
+     "en": "Fungible",
+     "found": "同质",
+     "glossary": "可互相替代",
+     "text": "市场份额责任（market share liability）是为一类特殊的产品案件创设的：产品按通用的配方生产，各家的产品**同质**（fungible），成分相同，可以互相替代；损害的潜伏期又极长，等到损害显现，已经无从追查产品出自哪一家。"
+    }
+   ],
    "J-1": [
     {
-     "line": 724,
+     "line": 705,
      "en": "workers' compensation",
      "found": "原因在工伤赔偿制度",
      "glossary": null,
@@ -55,6 +127,19 @@
       "工伤赔偿制度"
      ],
      "text": "这类案件的被告通常是设备制造商，原因在工伤赔偿制度（workers' compensation）：工人在工作中受伤，一般只能向雇主领取法定的工伤赔偿，不能再以过失起诉雇主，能够起诉的是雇主以外的第三人。"
+    }
+   ],
+   "H-3": [
+    {
+     "line": 108,
+     "en": "property damage",
+     "found": "和财产损害",
+     "glossary": null,
+     "variants": [
+      "财产受损",
+      "和财产损害"
+     ],
+     "text": "过失之诉和严格责任赔偿的是人身伤害（personal injury）和财产损害（property damage）。没有这类损害相伴的**纯经济损失**（pure economic loss），在过失之诉中原则上不赔，这就是**纯经济损失规则**（economic loss rule，见 [[C.22]]）。严格责任只赔"
     }
    ]
   }

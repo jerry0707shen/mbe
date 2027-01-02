@@ -1,23 +1,26 @@
 // Build design/preview.html: the sample page with every candidate visual system built in and a switch
 // at the bottom of the screen, so that the same content can be compared in the current design and in
 // each candidate. Self-contained: no network, no other files.
-//   node design/build-preview.js
+//   node design/build-preview.js [--themes <dir>] [--out <file>]
 const fs = require('fs');
 const path = require('path');
 const DIR = __dirname;
+const argv = process.argv.slice(2);
+const THEMES = argv.includes('--themes') ? argv[argv.indexOf('--themes') + 1] : path.join(DIR, 'themes');
+const OUTFILE = argv.includes('--out') ? argv[argv.indexOf('--out') + 1] : path.join(DIR, 'preview.html');
 const LIST = [
   ['current', '现在'],
   ['a', 'A 大纲式'],
   ['b', 'B 栏标式'],
   ['c', 'C 素卡式'],
   ['d', 'D 对照式'],
-].filter(([id]) => id === 'current' || fs.existsSync(path.join(DIR, 'themes', id + '.css')));
+].filter(([id]) => id === 'current' || fs.existsSync(path.join(THEMES, id + '.css')));
 
 let page = fs.readFileSync(path.join(DIR, 'sample.html'), 'utf8');
 const safe = (s) => s.replace(/<\/(script|style)/gi, '<\\/$1');
 const stores = LIST.filter(([id]) => id !== 'current').map(([id]) => {
-  const css = fs.readFileSync(path.join(DIR, 'themes', id + '.css'), 'utf8');
-  const hookPath = path.join(DIR, 'themes', id + '.js');
+  const css = fs.readFileSync(path.join(THEMES, id + '.css'), 'utf8');
+  const hookPath = path.join(THEMES, id + '.js');
   const hook = fs.existsSync(hookPath) ? fs.readFileSync(hookPath, 'utf8') : '';
   // A theme's DOM hook is an ordinary inline script (no eval, so that it also runs under a strict content security policy).
   return `<script type="text/plain" data-theme-css="${id}">${safe(css)}</script>` + (hook ? `\n<script>window.VS_HOOKS = window.VS_HOOKS || {}; window.VS_HOOKS[${JSON.stringify(id)}] = function (document) {\n${safe(hook)}\n};</script>` : '');
@@ -101,5 +104,5 @@ ${stores}
 </script>
 `;
 page = page.replace('<title>版式样章 · 侵权法 F 章</title>', '<title>四套视觉方案对比 · 七科合订本笔记</title>\n<meta name="claude:search" content="A comparison page for the visual design of a Chinese-language set of study notes. It shows one sample chapter of the notes and a switch at the bottom of the screen that re-styles the same content in the current layout and in four candidate layouts (outline, gutter labels, quiet cards, bilingual columns), in light, sepia and dark colours. Also called a design preview, theme switcher or style comparison.">').replace('</body>', ui + '</body>');
-fs.writeFileSync(path.join(DIR, 'preview.html'), page);
-console.log('design/preview.html', (page.length / 1024).toFixed(0) + ' KB', LIST.map(([id]) => id).join(' '));
+fs.writeFileSync(OUTFILE, page);
+console.log(OUTFILE, (page.length / 1024).toFixed(0) + ' KB', LIST.map(([id]) => id).join(' '));

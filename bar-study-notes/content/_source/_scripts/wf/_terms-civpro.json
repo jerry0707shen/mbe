@@ -3,42 +3,42 @@
   "civpro": {
    "A-2": [
     {
-     "line": 379,
+     "line": 376,
      "en": "Stipulation",
      "found": "时在起诉状里附上一份书面约定",
      "glossary": "当事人约定",
      "text": "具名代表人有时在起诉状里附上一份书面约定（stipulation），承诺集团请求的赔偿总额不超过 500 万美元，以此阻止被告移送。这种约定不起作用。集团认证之前，具名代表人无权处分缺席集团成员的请求，他的约定对其他成员没有拘束力；法院判断金额时不考虑它，而是把全体成员请求的实际价值相加（*Standard Fire "
     },
     {
-     "line": 1051,
+     "line": 1054,
      "en": "Dismissal Without Prejudice",
-     "found": "法院不妨碍再诉地驳回",
+     "found": "这种驳回不妨碍再诉",
      "glossary": "不妨碍再诉的驳回",
-     "text": "拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院不妨碍再诉地驳回（dismissal without prejudice）州法请求，原告可以到州法院另行起诉。移送来的案件，法院可以把州法请求发回原来的州法院（*Carnegie-Mellon University v. Cohill*）；这种发回不是因为欠缺"
+     "text": "拒绝的方式因案件的来源而不同。直接在联邦法院起诉的案件，法院驳回州法请求，这种驳回不妨碍再诉（dismissal without prejudice），原告可以到州法院另行起诉。移送来的案件，法院可以把州法请求发回原来的州法院（*Carnegie-Mellon University v. Cohill*）；这种发回不是"
     },
     {
-     "line": 1448,
+     "line": 1454,
      "en": "Antitrust",
      "found": "即使是联邦反垄断法",
      "glossary": "反垄断",
      "text": "- 联邦问题管辖（federal question jurisdiction）看起诉状本身有没有依联邦法产生的请求（见 [[A.2]]）。被告的联邦法抗辩不算，联邦法优先适用（preemption）的抗辩也不算；被告依联邦法提出的反诉同样不算（*Holmes Group, Inc. v. Vornado Air Cir"
     },
     {
-     "line": 1566,
+     "line": 1572,
      "en": "Patent",
      "found": "何一方提出的请求依联邦专利法",
      "glossary": "专利",
      "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
     },
     {
-     "line": 1566,
+     "line": 1572,
      "en": "Copyright",
      "found": "或版权法",
      "glossary": "版权",
      "text": "特别规定还可能把移送权交给被告以外的人。最主要的一处是 `28 U.S.C. § 1454`：案件中任何一方提出的请求依联邦专利法（patent）、植物品种保护法（plant variety protection）或版权法（copyright）产生的，任何一方当事人都可以移送，请求以反诉的形式提出也可以（见 [[A.2"
     },
     {
-     "line": 1591,
+     "line": 1597,
      "en": "Rule of Unanimity",
      "found": "移送有程序性缺陷",
      "glossary": "一致同意规则",
@@ -67,7 +67,7 @@
      "glossary": null,
      "variants": [
       "网站交互分级",
-      "滑动标准"
+      "滑动标尺"
      ],
      "text": "被告通过网站与法院所在州的居民发生联系时，下级法院广泛采用**网站交互分级**（sliding scale）的方法。它出自联邦地区法院的 *Zippo Manufacturing Co. v. Zippo Dot Com, Inc.*，按网站的交互程度和商业性质分为三档。"
     }
@@ -90,7 +90,7 @@
      "text": "一条有效的联邦规则已经回答了争议的问题，州法上相反的规定即被取代。这是 **Erie 原则**（Erie doctrine）之下两步分析的第一步，不必再问州法是实体法还是程序法（*Hanna v. Plumer*，见 [[E.1(a)]]）。"
     },
     {
-     "line": 1427,
+     "line": 1394,
      "en": "lack of personal jurisdiction",
      "found": "对人管辖欠缺",
      "glossary": null,
@@ -103,7 +103,7 @@
    ],
    "J-1": [
     {
-     "line": 715,
+     "line": 762,
      "en": "Officer",
      "found": "主持人员",
      "glossary": "高级职员",
@@ -134,18 +134,18 @@
     {
      "line": 234,
      "en": "sliding scale",
-     "found": "滑动标准",
+     "found": "滑动标尺",
      "glossary": null,
      "variants": [
       "网站交互分级",
-      "滑动标准"
+      "滑动标尺"
      ],
-     "text": "第二、第九等巡回上诉法院保留了一种**滑动标准**（sliding scale）。按这一标准，申请人在实体上只提出了严重的问题（serious questions going to the merits）、未必很可能胜诉的，法院仍然可以签发，但要满足两个条件：双方困难权衡明显偏向申请人；其余两项条件照常满足。第四巡回上"
+     "text": "第二、第九等巡回上诉法院保留了一种**滑动标尺**（sliding scale）。按这一标尺，申请人在实体上只提出了严重的问题（serious questions going to the merits）、未必很可能胜诉的，法院仍然可以签发，但要满足两个条件：双方困难权衡明显偏向申请人；其余两项条件照常满足。第四巡回上"
     }
    ],
    "L-1": [
     {
-     "line": 433,
+     "line": 427,
      "en": "lack of personal jurisdiction",
      "found": "欠缺对人管辖",
      "glossary": null,
@@ -184,7 +184,7 @@
    ],
    "I-2": [
     {
-     "line": 366,
+     "line": 386,
      "en": "impracticable",
      "found": "成员逐一合并为当事人不切实际",
      "glossary": null,
@@ -197,7 +197,7 @@
    ],
    "J-3": [
     {
-     "line": 965,
+     "line": 987,
      "en": "impracticable",
      "found": "它实际上无法",
      "glossary": null,

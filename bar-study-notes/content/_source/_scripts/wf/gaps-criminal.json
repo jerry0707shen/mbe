@@ -31,6 +31,15 @@
    "detail": "C.2 的加州提示（“加州的盗窃罪”，C-1 第 993 行）写：“财物价值超过 950 美元的，或者对象是汽车、枪支的，是重盗窃（Cal. Penal Code § 487）”。就汽车而言，这一说法在 2014 年第 47 号提案之后已不准确。该提案增设的 Cal. Penal Code § 490.2(a) 规定，尽管有 § 487 或者其他界定重盗窃的规定，所盗财物价值不超过 950 美元的一律按轻盗窃（轻罪）处理；加州最高法院在 People v. Page (2017) 3 Cal.5th 1175 中认定，这一条同样适用于盗窃价值不超过 950 美元的汽车。枪支是例外：2016 年第 63 号提案在 § 490.2(c) 规定该条不适用于盗窃枪支，所以盗窃枪支不论价值仍是重盗窃。\n建议改为：财物价值超过 950 美元的，是重盗窃（§ 487(a)）；枪支不论价值都是重盗窃（§ 487(d)(2)、§ 490.2(c)）；汽车和从他人身上取得的财物，§ 487 原本不论价值都列为重盗窃，第 47 号提案之后，价值不超过 950 美元的按轻盗窃处理（§ 490.2(a)；People v. Page），有特定严重暴力前科或者须登记的性犯罪前科的人除外；其余是轻盗窃（§ 488）。可与 C.5 加州提示里已写的第 47 号提案商店行窃（§ 459.5）相呼应。",
    "evidence": "C-1 第 990–994 行的加州提示。Grep “490\\.2|People v\\. Page” 在 content/criminal 无命中。C-2 的 C.5 加州提示已经写了第 47 号提案的 § 459.5 和 2024 年第 36 号提案的 § 666.1，唯独盗窃分级没有跟上。",
    "lens": "scope"
+  },
+  {
+   "file": "C-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 122 行：“…看管（Custody）”，术语表作“羁押”。原文：对财物的权利由弱到强分为三层：**看管**（custody）、**占有**（possession）和**所有权**（title）。\n- 第 283 行：“…推定占有（Constructive Possession）”，术语表作“推定持有”。原文：分离与运走之间有明显间隔的，结论相反。分离下来的物已经成为动产，并处于土地所有人的**推定占有**（constructive possession）之下，行为人再回来把它运走，是对\n- 第 1067 行：“…合并为一个盗窃罪（Theft）”，术语表作“合并盗窃罪”。原文：加州把盗窃、侵占和诈骗取财合并为一个盗窃罪（theft）：`Cal. Penal Code § 484` 在同一条文里列举了这几种取得方式，`Cal. Penal Code § 4\n- abandoned property：全科有几种译法（…抛弃物 / …遗弃的财物），本文件第 304 行作“…抛弃物”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "F-2": [
@@ -53,6 +62,15 @@
    "detail": "F.6 加州框写「加州已经废除减轻责任能力（diminished capacity）抗辩（Cal. Penal Code § 25、§ 28）」。F.3（F-1）把同一术语定为「**责任能力减弱**（diminished capacity）」，其加州框也写「加州已经废除责任能力减弱抗辩（Cal. Penal Code §§ 25(a), 28）」。F-2 应改为「责任能力减弱」。两处对加州法的内容描述一致。",
    "evidence": "grep 'diminished capacity|责任能力减弱|减轻责任能力'：F-1 [F.3] 2 处、F-2 [F.6] 1 处；术语表未收。",
    "lens": "consistency"
+  },
+  {
+   "file": "F-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- malum in se：全科有几种译法（…不法性的行为 / …自然犯），本文件第 699 行作“…自然犯”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- malum prohibitum：全科有几种译法（…而违法的行为 / …法定犯），本文件第 699 行作“…法定犯”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "I-1": [
@@ -75,6 +93,15 @@
    "detail": "I.1 列举 *Kirby v. Illinois* 的启动方式时写「正式指控、预审听证（preliminary hearing）、大陪审团起诉（indictment）、检察官起诉书（information）和传讯（arraignment）」。H.4 和 J.1(c) 对同一清单写的是「大陪审团起诉书（indictment）」，与「检察官起诉书（information）」并列。I.1 应改为「大陪审团起诉书（indictment）」。",
    "evidence": "grep 'indictment|大陪审团起诉'：I-1 [I.1]「大陪审团起诉（indictment）」；H-1 [H.4]、J-1 [J.1(c)]「大陪审团起诉书」。",
    "lens": "consistency"
+  },
+  {
+   "file": "I-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- indictment：全科有几种译法（…大陪审团起诉 / …陪审团起诉书），本文件第 183 行作“…大陪审团起诉”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "L-1": [
@@ -285,6 +312,15 @@
    "detail": "官方提纲 General principles 下列有 Theories of punishment 和 Constitutional limitations。教材只在 A 章章首『#### 宪法限制、从宽解释与刑罚的根据』用一句话列出四种刑罚根据（『报应、威慑、剥夺犯罪能力和矫正』，并区分一般威慑与特别威慑），没有英文术语，也没有各自的含义；同一小标题下的宪法限制（禁止溯及既往、模糊无效、残酷和异常的刑罚）也只有中文加交叉引用。建议补：（1）中文各一句定义并附英文术语：报应（retribution），犯罪人应当受到与其罪责相称的惩罚，着眼于已经发生的行为；威慑（deterrence），其中一般威慑（general deterrence）是以刑罚警戒社会上的其他人，特别威慑（specific deterrence）是使犯罪人本人不敢再犯；剥夺犯罪能力（incapacitation），以监禁等方式使犯罪人在一段时间内无法再危害社会；矫正（rehabilitation），通过教育和治疗改造犯罪人。后三种是着眼于将来的功利主义根据。（2）英文：> The traditional justifications for punishment are retribution (the offender deserves punishment in proportion to his culpability), deterrence (general deterrence discourages others from offending; specific deterrence discourages the offender from offending again), incapacitation (confinement prevents the offender from committing further crimes), and rehabilitation (treatment and training reform the offender). > The legislature's power to define crimes is limited by the Constitution: neither Congress nor a state may pass an ex post facto law or a bill of attainder; a statute that fails to give a person of ordinary intelligence fair notice of what is prohibited, or that invites arbitrary enforcement, is void for vagueness under the Due Process Clause; and punishment may not be cruel and unusual. （3）点明这四种根据在第八修正案比例审查中的用处（*Graham v. Florida* 以四种刑罚目的都不足以支持对非杀人罪的未成年人判处终身监禁不得假释为理由），并与 L.7 交叉引用。术语表没有这四个词，一并补上。",
    "evidence": "读 A-1 第 53–68 行（A-1 当时仍在被其他编辑改写，以 07:03 UTC 版本为准）：第 67 行只有一句中文列举；Grep『retribut|deterren|incapacitat|rehabilitat|ex post facto|vague|attainder』于 A-1、A-2 为 0（07:13 UTC 复查相同）；Grep glossary/criminal.tsv『retribution|deterrence』为 0。outline/conlaw.txt 确认交叉引用的 M.5、O.15 存在。",
    "lens": "essay"
+  },
+  {
+   "file": "A-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 274 行：“…持有（Possession）”，术语表作“占有”。原文：**持有**（possession）在两种情形下构成行为：行为人有意识地取得或接受了该物品；或者行为人知道自己控制着该物品，并且有足够的时间结束这种控制（`MPC § 2.01(4"
   }
  ],
  "E-1": [
@@ -307,6 +343,15 @@
    "detail": "E.3 对照表写「明知重罪发生而积极隐瞒 | 隐瞒重罪罪（misprision of felony） | 联邦法和少数州保留；单纯不报告不构成」。D.5（D-2）「雇卧底杀害前妻」示例把同一罪名写作「隐瞒重罪（misprision of felony）」，分析中也用「隐瞒重罪」。两处应统一，建议 E.3 改为「隐瞒重罪」；如果保留「隐瞒重罪罪」，D-2 要同步。两处对该罪内容的描述（明知他人已实施重罪而积极隐瞒）一致。",
    "evidence": "grep 'misprision'：全科仅 D-2 [D.5] 和 E-1 [E.3] 两处；术语表未收。",
    "lens": "consistency"
+  },
+  {
+   "file": "E-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- misprision of felony：全科有几种译法（…杀和隐瞒重罪 / …隐瞒重罪罪），本文件第 924 行作“…隐瞒重罪罪”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "B-1": [
@@ -349,6 +394,15 @@
    "detail": "B.3(a) 轻罪致死规则处写「轻罪须是殴击之类本身具有不法性的行为（malum in se）；仅因法律禁止而违法的行为（malum prohibitum）……」，只有描述没有译名。F.7（F-2，Lambert 一段）把同一对术语定为「**自然犯**（malum in se）」和「**法定犯**（malum prohibitum）」。B.3(a) 应改用同一译名，例如「轻罪须是殴击之类的自然犯（malum in se，行为本身具有不法性）；仅因法律禁止而违法的法定犯（malum prohibitum）致人死亡的，多数法院不适用这一规则」。",
    "evidence": "grep 'malum'：全科仅 B-1 [B.3(a)] 和 F-2 [F.7] 两处；术语表未收这两个词。",
    "lens": "consistency"
+  },
+  {
+   "file": "B-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 364 行：“…放火（Arson）”，术语表作“放火罪”。原文：第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程\n- 第 364 行：“…强奸（Rape）”，术语表作“强奸罪”。原文：第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程\n- 第 364 行：“…抢劫（Robbery）”，术语表作“抢劫罪”。原文：第四种恶意来自**重罪谋杀规则**（felony murder rule）：被告在实施或企图实施**固有危险重罪**（inherently dangerous felony）的过程\n- malum in se：全科有几种译法（…不法性的行为 / …自然犯），本文件第 1118 行作“…具有不法性的行为”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- malum prohibitum：全科有几种译法（…而违法的行为 / …法定犯），本文件第 1118 行作“…禁止而违法的行为”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "N-1": [
@@ -403,6 +457,15 @@
    "detail": "D.5「雇卧底杀害前妻」示例写「某州对未遂采普通法的接近标准，对共谋采双边说」，其后的总结句写「普通法的接近标准要求行为危险地接近既遂，MPC 的实质步骤标准要求有力印证犯意的步骤（见 [[D.1]]）」。这两处应随 D.1 改为术语表的「接近检验」和「实质步骤检验」。",
    "evidence": "grep「接近标准」：D-2 仅这 2 处，均在 D.5；glossary 第 293 行。",
    "lens": "consistency"
+  },
+  {
+   "file": "D-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- misprision of felony：全科有几种译法（…杀和隐瞒重罪 / …隐瞒重罪罪），本文件第 493 行作“…唆谋杀和隐瞒重罪”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-1": [
@@ -435,6 +498,15 @@
    "detail": "G.1 写「被告对自己遗弃的财物（abandoned property）不再有合理隐私期待」，G.3 的示例也说「房屋也没有被遗弃……遗弃的财物则不同」。C.1（C-1）把同一英文术语定为「**抛弃物**（abandoned property）」。同一术语在两章用字不同，建议 G.1、G.3 改为「抛弃的财物（abandoned property）」「房屋也没有被抛弃」，与 C.1 一致。",
    "evidence": "grep 'abandoned property'：C-1 [C.1]、G-1 [G.1] 两处；grep「遗弃」：G-1 [G.1]、[G.3]；术语表未收此词。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- abandoned property：全科有几种译法（…抛弃物 / …遗弃的财物），本文件第 403 行作“…遗弃的财物”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "G-2": [
@@ -467,6 +539,15 @@
    "detail": "(1) G.11 示例分析写「政府事先并不知道有这些文件的，强迫提交须给予使用及衍生使用豁免（*United States v. Hubbell*，见 [[H.3]]）」，应为「使用及派生使用豁免」（术语表；H.3 的加粗定义）。(2) 卧底进入一条写「第四修正案不保护这种**错付的信任**（misplaced trust）（*Lewis v. United States*）」，应为「**错付信任**」（术语表；G.2 的小标题和加粗定义；H.2(b)）。",
    "evidence": "grep：「派生使用」H-1 8 处，「衍生使用」仅 G-2 1 处；「错付信任」G-1 3 处、H-1 1 处，「错付的信任」仅 G-2 1 处；glossary 第 237、367 行。",
    "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 513 行：“…动当时的全部情况（Totality of the Circumstances）”，术语表作“综合全部情况”。原文：**紧急情况**（exigent circumstances）例外的理由是：等令状签发下来，人已经受伤，嫌疑人已经逃走，或者证据已经不在了。法院按警察行动当时的全部情况（total"
   }
  ],
  "H-1": [
@@ -501,6 +582,15 @@
    "detail": "(1) M.1(a) 末尾易错点写「第六修正案律师权自正式起诉等对抗式司法程序开始时附着（见 [[H.4]]）」，应为「对抗性司法程序」（J.1(c) 的加粗定义；I.1）。(2)「表：撤销定罪的理由与能否再审」有一行「裁决违背证据的分量 | ✓ | 法官作为“第十三名陪审员”……（*Tibbs v. Florida*）」。N.1(c) 把 weight of the evidence 加粗定为「**证明力**」，O.3 也写「违背证据的证明力而撤销定罪的，也可以再审（*Tibbs v. Florida*）」。此行应改为「裁决违背证据的证明力」。实体规则（Burks 不得再审；Tibbs、Lockhart 可以再审）在 M.1(a)、N.1(c)、O 章导言、O.3 四处一致。",
    "evidence": "grep「对抗式」：M-1 [M.1(a)] 1 处（L-1 另 1 处是「对抗式的听证」，属另一含义）；grep「证据的分量」M-1 1 处，「证明力」N-1 6 处、O-1 1 处，'weight of the evidence' N-1 2 处。用 casectx 对照了 Burks、Tibbs、Lockhart v. Nelson、Hudson v. Louisiana、Evans、Fong Foo、Martin Linen、Scott、Wilson 在 M-1、N-1、O-1 的描述。",
    "lens": "consistency"
+  },
+  {
+   "file": "M-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- indictment：全科有几种译法（…大陪审团起诉 / …陪审团起诉书），本文件第 465 行作“…出大陪审团起诉书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ],
  "O-1": [
@@ -523,6 +613,28 @@
    "detail": "O.2「遗漏一项要件」的示例（*Neder v. United States* 的事实）写「依法，虚假陈述必须具有重要性才构成犯罪。法官认为重要性由法官判断，没有把这项要件交给陪审团」，分析写「重要性是犯罪要件」。materiality 全科译「实质性」（术语表；L.5；C 章诈骗取财的要件表述）。这三处应改为「实质性」。O.2 另一处「不能从一项权利的重要性推出……」是一般用语，不用改。",
    "evidence": "grep「重要性」O-1 [O.2] 共 4 处，其中示例的 3 处对应 materiality；glossary 第 229 行；C-1、C-2、C-3、L-1、N-1 都用「实质性」。",
    "lens": "consistency"
+  }
+ ],
+ "C-3": [
+  {
+   "file": "C-3",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- 第 581 行：“…持有（Possession）”，术语表作“占有”。原文：**持有**（possession）是对物品的支配和控制（dominion and control）。它不要求所有权，也不要求物品是买来的，替人保管、受赠、捡到都可以构成持有。持有"
+  }
+ ],
+ "J-1": [
+  {
+   "file": "J-1",
+   "code": "",
+   "topic": "术语与术语表不一致（检查工具发现）",
+   "kind": "contradiction",
+   "severity": "low",
+   "lens": "terms",
+   "detail": "检查工具发现本文件里下列“中文（English）”的中文与术语表或全科其他地方不一致。逐条判断：确实是同一概念的两种译法，就改成术语表的译名；只是句子里碰巧出现在括号前面的别的词，或者有意换一种说法解释这个术语，就不改，写明理由。\n- indictment：全科有几种译法（…大陪审团起诉 / …陪审团起诉书），本文件第 607 行作“…大陪审团起诉书”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。\n- Muniz：全科有几种译法（…这类问题 / …成的口齿不清），本文件第 714 行作“…这类问题”。请用 Grep 看全科的用法，定一个并在本文件统一；别的文件要改的写进 other_files。"
   }
  ]
 }

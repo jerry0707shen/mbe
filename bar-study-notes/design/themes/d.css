@@ -1,0 +1,216 @@
+/* 方案 D「对照式」 Parallel text.
+   Wide page: Chinese on the left, the English statement of the same rule on the right, first lines level,
+   like a bilingual statute. Narrow page (phone, upright tablet): one column, the English indented under its Chinese.
+   Every English paragraph follows its Chinese block in the source, so in a two-column grid it lands in the
+   right-hand cell of the same row. d.js only wraps a passage of several blocks (lead-in, list, closing
+   paragraph) in div.zh-run, so that its English stands level with the first line of the passage.
+   1. Tokens   2. Page frame   3. Headings   4. Text and English   5. Rule, example, pitfall, California, note
+   6. Tables   7. Figures   8. Other   9. Two columns   10. Small screens */
+
+/* ---------- 1. Tokens 变量（浅色、护眼、夜间） ---------- */
+:root {
+  --font-size: 15px;
+  --content-w: 68rem;
+  --en-w: 36cqw;            /* width of the English column, as a share of the page */
+  --col-gap: 1.4rem;
+  --fig-w: 56rem;           /* figures are drawn for a column of this width at most */
+  --lh: 1.5;                /* line height of Chinese text */
+
+  --bg: #ffffff; --side-bg: #f5f7f7;
+  --text: #1d2329; --strong: #1d2329;
+  --soft: #3f4851;          /* English rule sentences: lighter than the Chinese beside them */
+  --muted: #5c6670; --faint: #88919b;
+  --line: #e2e6e9; --line-strong: #c6cdd3;
+  --accent: #0f6a5c; --accent-soft: #e8f3f0; --accent-line: #a9d1c8;
+  --num: #b3261e; --hit: #ffe9a8;
+
+  --rule-bg: transparent;
+  --trap: #96580a; --trap-bg: #fbf3e4;
+  --ca: #6a45a6; --ca-bg: #f4effa;
+  --note: #5c6670; --note-bg: #f3f5f6;
+  --ex-line: #c6cdd3;
+
+  --ok: #3f7a1a; --ok-bg: #edf5e3;
+  --bad: #b3271f; --bad-bg: #fbeeed;
+  --warn: #a6640b; --warn-bg: #fcf3e2;
+  --fig-bg: #ffffff; --node-bg: #ffffff; --dg-line: #97a2ae;
+  --ink-bg: #1d2329; --ink-fg: #ffffff;
+}
+[data-theme="sepia"] {
+  --bg: #f7f1e3; --side-bg: #f0e9d8;
+  --text: #33291c; --strong: #33291c; --soft: #4f4434; --muted: #6f634e; --faint: #96896f;
+  --line: #e2d8c2; --line-strong: #cdbfa3;
+  --accent: #1d6455; --accent-soft: #e2ead9; --accent-line: #b3cbb7;
+  --num: #9c2f23; --hit: #f3d98a;
+  --rule-bg: transparent; --trap: #8a560c; --trap-bg: #f3e6c4; --ca: #6d4693; --ca-bg: #ece2e6; --note: #6f634e; --note-bg: #eee6d3;
+  --ex-line: #cdbfa3; --ok: #46701c; --ok-bg: #e6ecd0; --bad: #a33223; --bad-bg: #f1dfd2; --warn: #8d5a0d; --warn-bg: #f1e3bf;
+  --fig-bg: #f7f1e3; --node-bg: #fbf6ea; --dg-line: #a3957a; --ink-bg: #3a3226; --ink-fg: #f7f1e3;
+}
+[data-theme="dark"] {
+  --bg: #000000; --side-bg: #0b0c0e;
+  --text: #d9dde2; --strong: #d9dde2; --soft: #b5bdc5; --muted: #949da7; --faint: #737c86;
+  --line: #24282d; --line-strong: #3a4047;
+  --accent: #5cc4b0; --accent-soft: #0b211d; --accent-line: #1d4a41;
+  --num: #ff9c94; --hit: #5a4a12;
+  --rule-bg: transparent; --trap: #e0a347; --trap-bg: #1f1707; --ca: #c3a0ee; --ca-bg: #1a1226; --note: #949da7; --note-bg: #111316;
+  --ex-line: #3a4047; --ok: #9ccc65; --ok-bg: #131f0a; --bad: #ff8f86; --bad-bg: #260f0d; --warn: #e8ae52; --warn-bg: #221807;
+  --fig-bg: #000000; --node-bg: #121417; --dg-line: #5b6570; --ink-bg: #2c333c; --ink-fg: #f4f6f8;
+}
+/* "窄" gives one column on any screen; "宽" and "铺满" widen both columns. */
+:root[data-width="narrow"] { --content-w: 46rem; }
+:root[data-width="wide"] { --content-w: 78rem; }
+:root[data-width="full"] { --content-w: 200rem; }
+
+/* ---------- 2. Page frame 页面框架 ---------- */
+body { line-height: var(--lh); }
+.main { padding-inline: clamp(14px, 2.4vw, 30px); }
+.book { container: book / inline-size; }
+
+/* ---------- 3. Headings 标题 ---------- */
+/* Chapter: heavy ink line under the title. Section: ink line above. Sub-section: thin line above. Topic: a bold line.
+   Codes (F, F.3, F.4(a)) are in the accent colour; the English of each heading is small, serif and grey. */
+.book h1, .book h2, .book h3, .book h4 { line-height: 1.3; }
+.chapter { padding-top: 1.1rem; }
+.book-head { padding: .8rem 0 .3rem; }
+.book .book-kicker { margin: 0 0 .2rem; font-size: .78rem; }
+.book-head h1 { font-size: 1.9rem; }
+.ch-head { gap: .55rem; align-items: baseline; padding-bottom: .4rem; border-bottom: 3px solid var(--strong); }
+.ch-code { display: block; min-width: 0; height: auto; padding: 0; border-radius: 0; background: none; color: var(--accent); font: 800 1.55rem/1.3 var(--sans); }
+.ch-head h1 { flex: 1; min-width: 0; padding-top: 0; font-size: 1.55rem; }
+.book-head h1 .en, .ch-head h1 .en { margin-top: .1em; font-size: .9rem; letter-spacing: 0; }
+
+.sec { margin-top: 1.8rem; }
+.sec-h { gap: 0 .5em; padding: .45rem 0 0; margin-bottom: .5rem; border-bottom: 0; border-top: 2px solid var(--strong); font-size: 1.3rem; }
+.sub { margin-top: 1.3rem; }
+.sub-h { gap: 0 .5em; padding: .4rem 0 0; margin-bottom: .35rem; border-top: 1px solid var(--line-strong); font-size: 1.13rem; }
+.sec-h .en, .sub-h .en { font-size: .9rem; }
+.freq { font-size: .75rem; padding: .25em .5em; border-radius: 3px; }
+.topic { gap: 0 .55em; margin: .95rem 0 0 !important; padding-left: 0; font-size: 1.03rem; }
+.topic::before { content: none; }
+.topic .en { font-size: .9rem; }
+
+/* ---------- 4. Text and English 正文与英文 ---------- */
+/* Space sits above each block only, so the single column and the grid of the wide page space alike. */
+.book p { margin: .45rem 0 0; }
+.book ol, .book ul { margin: .3rem 0 0; padding-left: 1.5em; }
+.book li { margin: .15rem 0 0; }
+.book li > ol, .book li > ul { margin: .1rem 0 0; }
+.book .topic + :is(p, ul, ol) { margin-top: .2rem; }
+.ch-intro { margin: .65rem 0 0; font-size: 1rem; }
+.ch-intro > p:first-child { margin-top: 0; }
+.cite { color: inherit; }
+/* English rule sentence, one column: indented under its Chinese, hairline on the left, a small EN in front. */
+.enl { margin: .3rem 0 0 .15rem !important; padding-left: .7rem; border-left: 1px solid var(--line-strong); color: var(--soft); font-size: .9rem; line-height: 1.45; }
+.enl::before, .box-body > p.en::before { content: "EN"; margin-right: .55em; font: 700 .74rem/1 var(--sans); letter-spacing: .05em; color: var(--muted); }
+
+/* ---------- 5. Rule, example, pitfall, California, note 附属内容 ---------- */
+/* One structure for all five: a line on the left, a small bold label at the start of the first line, then the text.
+   Rule: 2px accent line, heavier Chinese. Pitfall and California: their own colour on the label and the line.
+   Example and note: grey, smaller type. No fills. */
+.box { --c: var(--line-strong); --tc: var(--muted); margin: .6rem 0 0; padding: 0 0 0 .75rem; border-left: 1px solid var(--c); border-radius: 0; background: none; }
+.box-head { display: block; margin: 0; }
+.box-tag { margin-right: .5em; font-size: .8rem; letter-spacing: .04em; color: var(--tc); }
+.box-title { font-size: .96rem; }
+.box-body > :first-child { margin-top: 0; }
+.box.rule { --c: var(--accent); --tc: var(--accent); --tag-w: 2.07rem; padding-left: calc(.75rem - 1px); border-left-width: 2px; }
+.box.trap { --c: var(--trap); --tc: var(--trap); --tag-w: 2.9rem; }
+.box.ca { --c: var(--ca); --tc: var(--ca); --tag-w: 2.07rem; }
+.box.note { --c: var(--line-strong); --tc: var(--muted); --tag-w: 1.24rem; }
+.box.ex { --c: var(--line-strong); --tc: var(--muted); --tag-w: 1.24rem; padding: 0 0 0 .75rem; }
+.box.ex .box-tag { color: var(--tc); }
+.box.ex, .box.note { font-size: .94rem; }
+.box.ex .box-body > p, .box.note .box-body > p { margin-top: .3rem; }
+/* Example and note: label, title and text run on in one line. */
+.box.ex > .box-head, .box.note > .box-head, .box.ex > .box-body, .box.note > .box-body, .box.ex > .box-body > p:first-child, .box.note > .box-body > p:first-child { display: inline; }
+.box.ex .box-title, .box.note .box-title { margin-right: .7em; font-size: 1em; font-weight: 600; }
+.ana-tag { display: inline; margin-right: .5em; padding: 0; border-radius: 0; background: none; color: var(--muted); font: 700 .8rem var(--sans); letter-spacing: .04em; vertical-align: baseline; }
+.box .en, .box.rule .en { margin-top: .3rem; font-size: .9rem; line-height: 1.45; color: var(--soft); }
+/* A box without a title (every rule): the label sits in the first line of the text. Both share one grid cell,
+   level on the baseline, and the text is indented by the width of the label. */
+.box:not(:has(.box-title)) { display: grid; grid-template-columns: minmax(0, 1fr); align-items: baseline; }
+.box:not(:has(.box-title)) > .box-head { grid-area: 1 / 1; justify-self: start; }
+.box:not(:has(.box-title)) > .box-body { display: contents; }
+.box:not(:has(.box-title)) > .box-body > * { min-width: 0; }
+.box:not(:has(.box-title)) > .box-body > p:first-child { grid-area: 1 / 1; text-indent: var(--tag-w); }
+
+/* ---------- 6. Tables 表 ---------- */
+.fig, .tbl { margin: .75rem 0 0; padding-bottom: .25rem; }
+.fig figcaption, .tbl figcaption { margin-bottom: .3rem; font-size: .85rem; line-height: 1.4; }
+.fig-no { margin-right: .6em; }
+.fig-note { margin: .3rem 0 0 !important; font-size: .85rem; line-height: 1.45; }
+.tbl-scroll { border-radius: 6px; }
+.tbl table { font-size: .9rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.tbl th, .tbl td { padding: .3em .7em; }
+.tbl thead th { background: none; border-bottom: 1px solid var(--line-strong); }
+.tbl tbody th { background: none; }
+.box .tbl { margin: .45rem 0 .2rem; }
+
+/* ---------- 7. Figures 图 ---------- */
+/* The drawing inside is untouched; only the frame is lighter and tighter. */
+.dg { padding: .7rem .8rem; border-radius: 6px; }
+
+/* ---------- 8. Other 其他 ---------- */
+.ch-toc { margin: .7rem 0 0; padding: .3rem 0; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: none; font-size: .9rem; line-height: 1.5; }
+.ch-toc ol { margin: 0; padding: 0; columns: 1; }
+.ch-toc li, .home-grid li, .sub-toc li { margin: 0; }
+.ch-toc a { padding: .1em 0; gap: .5em; }
+.ch-toc .code { min-width: 2.4em; }
+.ch-nav { margin-top: 2rem; gap: .6rem; }
+.ch-nav a { padding: .5rem .8rem; border-radius: 6px; }
+
+/* The wrapper that d.js puts round a run of text blocks holds text only: hidden wherever the text is hidden. */
+:root[data-examples="core"] .zh-run, :root[data-examples="figs"] .zh-run { display: none; }
+:root[data-examples="core"] .chapter.appendix > .zh-run { display: block; }
+
+/* ---------- 9. Two columns 分栏（版心不小于 54rem） ---------- */
+@container book (min-width: 54rem) {
+  /* Every chapter, section and sub-section is a grid of two columns. Text and boxes go left, English right,
+     headings, figures and tables across both. An English sentence follows its Chinese block in the source,
+     so it is placed in the same row; the two are level on the baseline of their first lines. */
+  .chapter, .sec, .sub, .topic, .ch-head h1, .box:has(.box-title):has(p.en) > .box-body, .box:not(:has(.box-title)):has(p.en) { display: grid; grid-template-columns: minmax(0, 1fr) var(--en-w); column-gap: var(--col-gap); align-items: baseline; }
+  :is(.chapter, .sec, .sub) > * { grid-column: 1 / -1; min-width: 0; }
+  :is(.chapter, .sec, .sub) > :is(p, ul, ol, .zh-run, .ch-intro, .box) { grid-column: 1; }
+  :is(.chapter, .sec, .sub) > .box:has(p.en) { grid-column: 1 / -1; }
+  :is(.chapter, .sec, .sub) > .enl { grid-column: 2; }
+  /* English that is longer than its Chinese runs on beside the next block, unless that block has English of its own. */
+  :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)) { grid-row: span 2; }
+  :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)):not(:has(+ * + * + .enl)) { grid-row: span 3; }
+  .enl { margin: .45rem 0 0 !important; padding-left: 0; border-left: 0; }
+  .enl::before, .box-body > p.en::before { content: none; }
+
+  /* Headings: Chinese over the left column, its English at the head of the right column. */
+  .ch-head h1 > .en, .topic > .en { grid-column: 2; margin: 0; }
+  .ch-head h1 > .en { font-size: 1.05rem; }
+  .sec-h, .sub-h { display: grid; grid-template-columns: auto minmax(0, auto) minmax(0, 1fr) calc(var(--en-w) + var(--col-gap)); column-gap: 0; align-items: baseline; }
+  .sec-h > .code, .sub-h > .code { margin-right: .5em; }
+  .sec-h > .en, .sub-h > .en { grid-column: 4; padding-left: var(--col-gap); }
+  .sec-h > .freq { grid-column: 3; grid-row: 1; justify-self: start; align-self: center; margin-left: .7em; }
+  .sec-h > .en { font-size: 1.05rem; }
+  .sub-h > .en { font-size: .96rem; }
+
+  /* A box with English: label and title over the left column; in the text, Chinese left and English right.
+     A single English paragraph at the end stands beside the whole text, from its first line. */
+  .box:has(p.en) > .box-head { margin-right: calc(var(--en-w) + var(--col-gap)); }
+  .box:not(:has(.box-title)) > .box-head { margin-right: 0; }
+  .box-body > * { grid-column: 1; min-width: 0; }
+  .box-body > .tbl { grid-column: 1 / -1; }
+  .box-body > p.en { grid-column: 2; margin-top: 0; }
+  .box-body > p.en:last-child:not(p.en ~ p.en) { grid-row: 1 / span 40; }
+  .box-body > :has(+ p.en + p.en) { grid-row: span 30; }
+  .box:not(:has(.box-title)) > .box-body > p:first-child:has(+ p.en + p.en) { grid-row: 1 / span 30; }
+
+  /* Figures keep the width they were drawn for; tables may use the whole page. */
+  .fig { max-width: var(--fig-w); }
+
+  /* The list of sections: code and Chinese title left, English title right. */
+  .ch-toc a { display: grid; grid-template-columns: 2.6em minmax(0, 1fr) var(--en-w); column-gap: 0; }
+  .ch-toc .tt { display: contents; }
+  .ch-toc .en { margin-left: 0; padding-left: var(--col-gap); }
+}
+
+/* ---------- 10. Small screens 手机 ---------- */
+@container book (max-width: 36rem) {
+  .dg { padding: .6rem .5rem; }
+  .tbl table { font-size: .84rem; line-height: 1.4; }
+  .tbl th, .tbl td { padding: .28em .45em; }
+}
