@@ -1,0 +1,123 @@
+/* 方案 C「素卡式」
+   保留卡片，但全书只有一种中性的浅灰底色（易错点、加州、注三种卡片和表头）；规则不铺底，靠一条主色竖线和加重的字；
+   例题不是卡片，缩进一格，只有一条细竖线。带左边线的块，文字都从同一条线（--inset）起排，类型只看标签。
+   顺序：变量、页面框架、标题、正文与英文、附属内容、表、图、其他、小屏幕。 */
+
+/* ---------- 变量（三种配色） ---------- */
+:root {
+  --font-size: 15px;
+  --content-w: 60rem;
+  --lh: 1.5;                 /* 中文正文的行高 */
+  --inset: .85rem;           /* 带左边线的块：文字离版心左边的距离 */
+  --fill: #f5f6f8;           /* 唯一的浅底色 */
+  --card-line: #bcc4cd;      /* 卡片左边的中性竖线 */
+  --ex-line: #cbd2da;        /* 例题左边的细竖线 */
+  --trap: #a35f06;           /* 只用在“易错点”三个字上 */
+  --ca: #7546ad;             /* 只用在“加州”两个字上 */
+}
+:root[data-theme="sepia"] {
+  --fill: #eee7d4; --card-line: #c2b28f; --ex-line: #cdbfa3; --trap: #8a560a; --ca: #6d4693;
+}
+:root[data-theme="dark"] {
+  --fill: #15181c; --card-line: #454c55; --ex-line: #3a4047; --trap: #e3a646; --ca: #c3a0ee;
+}
+:root[data-width="narrow"] { --content-w: 47rem; }
+:root[data-width="wide"] { --content-w: 68rem; }
+
+/* ---------- 页面框架 ---------- */
+body { line-height: var(--lh); }
+.chapter { padding-top: 1.2rem; }
+
+/* ---------- 标题：章 1.7rem 加色块和粗线，节 1.35rem 加细线，小节 1.15rem，小标题 1rem 加短竖条 ---------- */
+.book h1, .book h2, .book h3, .book h4 { line-height: 1.3; }
+.ch-head { gap: .7rem; padding-bottom: .5rem; border-bottom-width: 2px; }
+.ch-code { min-width: 2.2rem; height: 2.2rem; padding: 0 .4rem; border-radius: 5px; font-size: 1.15rem; }
+.ch-head h1 { font-size: 1.7rem; padding-top: 0; }
+.ch-head h1 .en, .book-head h1 .en { font-size: .55em; margin-top: .1em; }
+.ch-intro { margin: .6rem 0 0; font-size: 1rem; }
+.ch-toc { margin: .6rem 0 0; padding: .35rem .85rem; border-radius: 6px; background: none; font-size: .9rem; line-height: 1.5; }
+.ch-toc ol { margin: 0; padding: 0; column-gap: 1.8rem; }
+.ch-toc li { margin: 0; }
+.ch-toc a { gap: .5em; padding: .1em 0; }
+.ch-toc .code { min-width: 2.3em; }
+.ch-toc .en { margin-left: .5em; font-size: .92em; }
+
+.sec { margin-top: 1.8rem; }
+.sec-h { gap: 0 .55em; font-size: 1.35rem; padding-bottom: .3rem; margin-bottom: .55rem; }
+.sec-h .en { font-size: .66em; }
+.sub { margin-top: 1.2rem; }
+.sub-h { gap: 0 .5em; font-size: 1.15rem; margin-bottom: .4rem; }
+.sub-h .en { font-size: .76em; }
+:is(.sec-h, .sub-h) + * { margin-top: 0; }
+.freq { font-size: .75rem; padding: .25em .5em; border-radius: 3px; }
+.topic { gap: 0 .55em; font-size: 1rem; margin: .8rem 0 0 !important; padding-left: calc(3px + .5em); }
+.topic::before { top: .16em; width: 3px; height: .98em; border-radius: 1.5px; }
+.topic .en { font-size: .9em; }
+.topic + :is(p, ul, ol) { margin-top: .2rem; }
+.topic + :is(.fig, .tbl, .box) { margin-top: .35rem; }
+
+/* ---------- 正文与英文：段落只留上边距，英文紧贴它对应的中文 ---------- */
+.book p { margin: .4em 0 0; }
+.book ol, .book ul { margin: .3em 0 0; padding-left: 1.45em; }
+.book li { margin: .1em 0; }
+.book li > ol, .book li > ul { margin: .1em 0; }
+.cite { color: inherit; }
+.enl { margin: .15rem 0 .4rem !important; padding-left: calc(var(--inset) - 2px); border-left: 2px solid var(--accent-line); color: var(--text); font-size: .935rem; line-height: 1.4; }
+
+/* ---------- 附属内容：左边线 + 标签 + 正文，五种同一套结构 ---------- */
+.box { --c: var(--muted); margin: .45rem 0; padding: 0 0 0 calc(var(--inset) - 3px); border-left: 3px solid var(--card-line); border-radius: 0; background: none; }
+.box-head { gap: .5em; margin: 0; }
+.box-tag { font-size: .8rem; letter-spacing: .05em; }
+.box-title { font-size: 1em; }
+.box-body > :first-child { margin-top: 0; }
+.box-body p { margin-top: .25em; }
+.box-body :is(ul, ol) { margin-top: .2em; }
+.box .en { margin-top: .25em; font-size: .935rem; line-height: 1.4; color: var(--text); }
+/* 规则和例题不是卡片：标签（和标题）后面直接接正文 */
+:is(.box.rule, .box.ex) :is(.box-head, .box-body, .box-body > p:first-child) { display: inline; }
+:is(.box.rule, .box.ex) .box-tag { margin-right: .55em; }
+:is(.box.rule, .box.ex) .box-title { margin-right: .9em; }
+/* 规则：不铺底，主色竖线，字加重 */
+.box.rule { --c: var(--accent); border-left-color: var(--accent); margin-bottom: .6rem; }
+/* 易错点、加州、注：同一种浅灰卡片，左边线一律中性，只有标签带颜色 */
+.box.trap, .box.ca, .box.note { padding: .4rem .75rem .45rem calc(var(--inset) - 3px); border-radius: 0 5px 5px 0; background: var(--fill); }
+.box.trap { --c: var(--trap); }
+.box.ca { --c: var(--ca); }
+.box.note { --c: var(--muted); font-size: .935rem; }
+/* 例题：缩进一格，一条细竖线，字略小 */
+.box.ex { --c: var(--muted); margin-left: var(--inset); padding: 0 0 0 calc(var(--inset) - 2px); border-left: 2px solid var(--ex-line); font-size: .935rem; }
+.ana-tag { display: inline; margin-right: .55em; padding: 0; border-radius: 0; background: none; color: var(--muted); font: 800 .8rem/1 var(--sans); letter-spacing: .05em; vertical-align: baseline; }
+
+/* ---------- 表：外框和小圆角，行距收紧，表头用那一种浅灰 ---------- */
+.fig, .tbl { margin: .6rem 0 .65rem; }
+.fig figcaption, .tbl figcaption { font-size: .87rem; line-height: 1.4; margin-bottom: .2rem; }
+.fig-no { margin-right: .6em; }
+.tbl-scroll { border-radius: 6px; }
+.tbl table { font-size: .9rem; line-height: 1.42; font-variant-numeric: tabular-nums; }
+.tbl th, .tbl td { padding: .27em .65em; }
+.tbl thead th { background: var(--fill); border-bottom-width: 1px; }
+.tbl tbody th { background: none; }
+.box .tbl { margin: .4rem 0 .2rem; }
+
+/* ---------- 图：图框和图里的画法不动，只收紧内外边距，图题缩小 ---------- */
+.dg { padding: .5rem .8rem; }
+.fig-note { font-size: .87rem; margin: .25rem 0 0 !important; }
+:root[data-examples="figs"] :is(.fig, .tbl) { margin: .8rem 0 1.1rem; }
+
+/* ---------- 其他：章末链接、术语表、封面，线条和圆角与上面一致 ---------- */
+.ch-nav { gap: .6rem; margin-top: 1.8rem; }
+.ch-nav a { padding: .4rem .8rem; border-radius: 6px; }
+.home-grid li, .sub-toc li { margin: 0; }
+
+/* ---------- 小屏幕 ---------- */
+@media (max-width: 560px) {
+  :root { --inset: .7rem; }
+  .main { padding-inline: 12px; }
+  .ch-head h1 { font-size: 1.5rem; }
+  .ch-code { min-width: 2rem; height: 2rem; font-size: 1.05rem; }
+  .sec-h { font-size: 1.3rem; }
+  .box.trap, .box.ca, .box.note { padding-right: .6rem; }
+  .dg { padding: .5rem .5rem; }
+  .tbl table { font-size: .86rem; line-height: 1.4; }
+  .tbl th, .tbl td { padding: .26em .45em; }
+}

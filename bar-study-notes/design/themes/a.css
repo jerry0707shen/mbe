@@ -1,0 +1,156 @@
+/* 方案 A「大纲式」
+   像一本排得很密的法律大纲：整页没有框，层级靠编号、字重和横线的粗细建立；
+   附属内容（规则、例题、易错点、加州、注）一律是“左侧一条竖线 + 行首的小标签 + 正文”；
+   颜色只有墨色、两级灰和藏青，要记的数字是全页唯一醒目的红色。
+   加载在 reader.css 之后，只覆盖它。 */
+
+/* ---------- 1. 变量（浅色、护眼、夜间） ---------- */
+:root {
+  --font-size: 15px;
+  --content-w: 54rem;
+
+  --bg: #ffffff; --side-bg: #f6f7f8;
+  --text: #181c21; --strong: #181c21;      /* 正文和标题同一种墨色，靠字重区分 */
+  --sub: #454c55;                           /* 附属内容（例题、注、英文规则句）的字色，比墨色浅一级 */
+  --muted: #5d6773; --faint: #8b949f;
+  --line: #e2e6ea; --line-strong: #c9d0d8;
+  --rule: #181c21;                          /* 标题上方的横线和规则的竖线 */
+  --tbl-rule: #737c87;                      /* 三线表的线，比标题的线浅，免得表的上沿像一节的开头 */
+  --accent: #1e3a6e; --accent-soft: #eff2f6; --accent-line: #b4c0d4;   /* 藏青：编号、链接、“规则”标签 */
+  --num: #c4261d;
+  --trap: #96590a; --ca: #7546ad; --note: #5d6773;
+  --ex-line: #c3cad2;
+  --fig-bg: #ffffff;
+  /* 图里的色调保持原样：图框内部仍用原来的蓝 */
+  --dg-accent: #1c4f93; --dg-accent-soft: #eef3fa;
+}
+[data-theme="sepia"] {
+  --bg: #f7f1e3; --side-bg: #f0e9d8;
+  --text: #2a2318; --strong: #2a2318; --sub: #574c3a; --muted: #71654f; --faint: #96896f;
+  --line: #e2d8c2; --line-strong: #cdbfa3; --rule: #2a2318; --tbl-rule: #8a7c62;
+  --accent: #2b446f; --accent-soft: #ece5d5; --accent-line: #b9bcc6;
+  --num: #ad2a1c;
+  --trap: #885409; --ca: #6d4693; --note: #71654f;
+  --ex-line: #c9bb9f;
+  --fig-bg: #f7f1e3;
+  --dg-accent: #7a4a1c; --dg-accent-soft: #efe5cf;
+}
+[data-theme="dark"] {
+  --bg: #000000; --side-bg: #0b0c0e;
+  --text: #dfe3e7; --strong: #dfe3e7; --sub: #b3bac2; --muted: #9aa3ad; --faint: #737c86;
+  --line: #24282d; --line-strong: #3a4047; --rule: #c9ced4; --tbl-rule: #7b848e;
+  --accent: #8ab6f0; --accent-soft: #11202f; --accent-line: #2c4a6d;
+  --num: #ff8f86;
+  --trap: #e3a646; --ca: #c3a0ee; --note: #9aa3ad;
+  --ex-line: #454c54;
+  --fig-bg: #000000;
+  --dg-accent: #8ab6f0; --dg-accent-soft: #11202f;
+}
+
+/* ---------- 2. 页面框架 ---------- */
+body { line-height: 1.6; }
+.toc a { border-radius: 3px; }
+.toc-tw { border-radius: 3px; }
+
+/* ---------- 3. 标题：章 3px、节 2px、小节 1px 的横线在标题上方，小标题只有一个小方块 ---------- */
+.chapter { padding-top: 1.1rem; }
+.ch-head { align-items: baseline; gap: .6rem; padding: .4rem 0 0; border-bottom: 0; border-top: 3px solid var(--rule); }
+.ch-code { display: block; min-width: 0; height: auto; padding: 0; border-radius: 0; background: none; color: var(--accent); font: 800 1.6rem/1.3 var(--sans); }
+.ch-head h1 { font-size: 1.6rem; line-height: 1.3; padding-top: 0; }
+.ch-head h1 .en { display: inline-block; margin: 0 0 0 .6em; font-size: .56em; letter-spacing: 0; }
+.book-head { padding: .5rem 0 .3rem; border-top: 3px solid var(--rule); }
+.book-head h1 { font-size: 1.9rem; }
+
+.sec { margin-top: 1.5rem; }
+.sub { margin-top: 1.2rem; }
+/* 编号独占一栏，标题和英文排在它右边；英文折行时仍与标题左对齐 */
+.sec-h, .sub-h { display: grid; grid-auto-flow: column; grid-template-columns: max-content fit-content(66%) minmax(0, 1fr); grid-auto-columns: max-content; align-items: baseline; gap: 0 .6em; border-bottom: 0; }
+.sec-h { font-size: 1.3rem; padding: .4rem 0 0; margin-bottom: .4rem; border-top: 2px solid var(--rule); }
+.sub-h { font-size: 1.13rem; padding: .35rem 0 0; margin-bottom: .35rem; border-top: 1px solid var(--rule); }
+.sec-h .en { font-size: .68em; }
+.sub-h .en { font-size: .76em; }
+.freq { align-self: baseline; margin-left: 0; padding: 0; border: 0; border-radius: 0; font-size: .75rem; color: var(--muted); }
+.freq-h { color: var(--strong); }
+.freq-l { font-weight: 400; }
+
+.topic { font-size: 1rem; line-height: 1.4; margin: .95rem 0 .2rem !important; padding-left: .95em; gap: 0 .55em; }
+.topic::before { top: .5em; width: .4em; height: .4em; border-radius: 0; background: var(--strong); }
+.topic .en { font-size: .88em; }
+
+/* ---------- 4. 正文与英文 ---------- */
+.book p { margin: 0 0 .4em; }
+.book ol, .book ul { margin: 0 0 .4em; padding-left: 1.45em; }
+.book li { margin: 0 0 .15em; }
+.book li > ol, .book li > ul { margin: .15em 0 0; }
+.ch-intro { margin: .45rem 0 .5rem; font-size: 1rem; }
+/* 英文规则句紧跟在它对应的中文下面：衬线体，小一号，浅一级，左侧一条细线 */
+.enl { margin: -.28em 0 .6em !important; padding-left: .8rem; border-left: 1px solid var(--line-strong); color: var(--sub); font-size: .93rem; line-height: 1.45; }
+
+/* 本章各节：不要框，上下各一条细线，两栏紧排 */
+.ch-toc { margin: .5rem 0 .8rem; padding: .3rem 0; border: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); border-radius: 0; background: none; font-size: .87rem; line-height: 1.5; }
+.ch-toc a { padding: .06em 0; }
+.ch-toc .code { min-width: 2.4em; }
+.ch-toc .en { font-size: .94em; }
+
+/* ---------- 5. 附属内容：同一套结构，竖线 + 行首标签 + 正文 ---------- */
+.box { --bw: 1px; margin: .45rem 0; padding: 0 0 0 calc(.8rem - var(--bw)); border-radius: 0; border-left: var(--bw) solid var(--c, var(--ex-line)); background: none; }
+.box-head { display: inline; margin: 0; }
+.box-tag { margin-right: .55em; font-size: .8rem; font-weight: 700; letter-spacing: .05em; }
+.box-title { margin-right: .7em; font-size: 1em; }
+.box-body { display: contents; }
+.book .box-body > p { margin: .2em 0 0; }
+.book .box-body > p:first-child { display: inline; margin: 0; }
+.book .box-body > :is(ul, ol) { margin: .2em 0 0; }
+.box .en { margin-top: .15em; font-size: .93rem; line-height: 1.45; color: var(--sub); }
+
+/* 规则：2px 墨色线，中文加重 */
+.box.rule { --bw: 2px; --c: var(--rule); margin: .4rem 0 .6rem; }
+.box.rule .box-tag { color: var(--accent); }
+.box.rule .en { color: var(--text); }
+/* 易错点、加州：标签和细线各用一个语义色 */
+/* 例题、注：灰色细线，字小一号、浅一级 */
+.box.note { --c: var(--ex-line); }
+.box.note .box-tag { color: var(--muted); }
+.box.ex, .box.note { font-size: .94rem; color: var(--sub); }
+.box.ex { padding: 0 0 0 calc(.8rem - var(--bw)); }
+.box.ex .ana { color: inherit; }
+.ana-tag { display: inline; margin-right: .55em; padding: 0; border-radius: 0; background: none; color: var(--strong); font: 700 1em/inherit var(--sans); vertical-align: baseline; }
+
+/* ---------- 6. 表：三线表 ---------- */
+.fig, .tbl { margin: .7rem 0 .85rem; }
+.fig figcaption, .tbl figcaption { margin-bottom: .25rem; font-size: .82rem; line-height: 1.4; }
+.fig-no { margin-right: .6em; }
+.tbl-scroll { border: 0; border-radius: 0; border-top: 1.5px solid var(--tbl-rule); border-bottom: 1.5px solid var(--tbl-rule); }
+.tbl table { font-size: .9rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.tbl th, .tbl td { padding: .28em 1.1em .28em 0; }
+.tbl tr > :last-child { padding-right: 0; }
+.tbl th + th, .tbl th + td, .tbl td + td { border-left: 0; }
+.tbl thead th { background: none; border-bottom: 1px solid var(--tbl-rule); }
+.tbl tbody th { background: none; }
+.box .tbl { margin: .4rem 0 .2rem; }
+.box .tbl-scroll { background: none; }
+
+/* ---------- 7. 图：图框留细线，不铺底；图里的画法和色调不动 ---------- */
+.dg { --accent: var(--dg-accent); --accent-soft: var(--dg-accent-soft); padding: .75rem .8rem; border-radius: 2px; font-size: .98rem; }
+.fig-note { margin: .25rem 0 0 !important; font-size: .82rem; }
+:root[data-examples="figs"] :is(.fig, .tbl) { margin: .8rem 0 1rem; }
+
+/* ---------- 8. 其他：章末链接、封面、术语表，只把线条和圆角改成同一套 ---------- */
+.ch-nav { margin-top: 1.8rem; padding-top: .5rem; border-top: 2px solid var(--rule); }
+.ch-nav a { padding: 0; border: 0; border-radius: 0; }
+.home-resume, .home-grid a, .home-quick a, .gl-az a { border-radius: 2px; }
+.home-grid .n { border-radius: 2px; }
+
+/* ---------- 9. 手机 ---------- */
+@media (max-width: 560px) {
+  .ch-code, .ch-head h1 { font-size: 1.45rem; }
+  .ch-code { min-width: 0; height: auto; }
+  /* 英文排到第二行，与标题左对齐 */
+  .sec-h, .sub-h { grid-auto-flow: row; grid-template-columns: max-content minmax(0, 1fr) max-content; }
+  .sec-h .ttl, .sub-h .ttl { grid-column: 2; grid-row: 1; }
+  .sec-h .en, .sub-h .en { grid-column: 2 / -1; grid-row: 2; }
+  .sec-h .freq, .sub-h .freq { grid-column: 3; grid-row: 1; }
+  .dg { padding: .55rem .5rem; }
+  .tbl table { font-size: .86rem; line-height: 1.45; }
+  .tbl th, .tbl td { padding: .28em .8em .28em 0; }
+}

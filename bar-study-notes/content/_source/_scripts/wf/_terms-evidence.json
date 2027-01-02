@@ -1,171 +1,213 @@
 {
  "byFile": {
   "evidence": {
-   "F-3": [
+   "G-4": [
     {
-     "line": 339,
-     "en": "Negligent Hiring",
-     "found": "以雇用司机有过失",
-     "glossary": "过失雇用",
-     "text": "原告被一名货车司机撞伤，以雇用司机有过失（negligent hiring）为由起诉其雇主，打算提出该司机此前的两次酒后驾驶定罪，证明雇主知道或者应当知道他不适合开车。雇主在开庭前动议排除，法官驳回。庭审中原告提出这两次定罪时，雇主再次异议，法官改变了看法，裁定排除。陪审团退席后，原告律师在记录上说明了两份定罪记录的内"
+     "line": 56,
+     "en": "Circumstantial Evidence of State of Mind",
+     "found": "另一类话只是间接显示心理状态",
+     "glossary": "心理状态的间接证据",
+     "text": "本条处理的是直接说出心理状态的话，例如“我恨他”。这句话用来证明陈述人确实恨对方，属于**传闻**（hearsay），依本条采纳。另一类话只是间接显示心理状态（circumstantial evidence of state of mind），例如用“我是拿破仑”证明陈述人精神失常，并不是要证明内容为真（not off"
     },
     {
-     "line": 486,
-     "en": "in camera review",
-     "found": "不公开审查",
+     "line": 527,
+     "en": "beyond a reasonable doubt",
+     "found": "也不要求排除合理怀疑",
      "glossary": null,
      "variants": [
-      "法官私下审阅",
-      "不公开审查"
+      "除合理怀疑地",
+      "排除合理怀疑"
      ],
-     "text": "特权规则在前提问题的认定中照样适用。法官不能为了认定某个前提事实而强迫证人披露受特权保护的交流。特权本身是否成立有争议时，主张**犯罪欺诈例外**（crime-fraud exception）的一方可以请求法官对该交流进行**不公开审查**（in camera review），条件是先提出事实依据，足以使一个合理的人善"
+     "text": "- 不法行为、由此造成的不能出庭和阻止作证的意图，都由法官按**优势证据**认定。即使是重罪（felony）审判，也不要求排除合理怀疑（beyond a reasonable doubt）或者清楚且令人信服的证据（clear and convincing evidence）。"
     },
     {
-     "line": 370,
-     "en": "bench trial",
-     "found": "法官审判",
-     "glossary": null,
-     "variants": [
-      "法官审理",
-      "法官审判"
-     ],
-     "text": "法官审判（bench trial）中，错误采纳证据更难导致撤销：法律推定法官只依据可采的证据作出认定，会把不可采的内容置之不理（*Harris v. Rivera*）。"
-    },
-    {
-     "line": 271,
-     "en": "substance",
-     "found": "举证说明的内容是证据的实质",
-     "glossary": null,
-     "variants": [
-      "是证据的实质",
-      "明陈述的内容"
-     ],
-     "text": "举证说明的内容是证据的实质（substance）。稳妥的做法是同时说明证据要证明什么、依据哪一条规则可采，这样法官才可能改变裁定。举证说明应当在陪审团听不到的情况下进行，通常在法官席旁或者陪审团退席之后。"
-    },
-    {
-     "line": 831,
-     "en": "probation revocation hearing",
-     "found": "在撤销缓刑的听证",
-     "glossary": null,
-     "variants": [
-      "销缓刑的听证",
-      "或者撤销缓刑"
-     ],
-     "text": "被告在缓刑期间被指违反了不得接触毒品的条件。在撤销缓刑的听证（probation revocation hearing）中，缓刑官作证说，一名线人告诉他，上周亲眼看见被告在公园出售毒品。线人没有出庭。辩方以传闻为由反对，要求排除这段证言。"
-    },
-    {
-     "line": 843,
-     "en": "probation revocation hearing",
-     "found": "预审或者撤销缓刑",
-     "glossary": null,
-     "variants": [
-      "销缓刑的听证",
-      "或者撤销缓刑"
-     ],
-     "text": "题干写明程序是大陪审团（before a grand jury）、量刑（at sentencing）、保释听证（bail hearing）、签发令状（warrant application）、预审或者撤销缓刑（probation revocation hearing）时，先确定证据规则是否适用。这些程序中，以“传闻”“"
-    }
-   ],
-   "F-1": [
-    {
-     "line": 323,
-     "en": "in camera review",
-     "found": "法官私下审阅",
-     "glossary": null,
-     "variants": [
-      "法官私下审阅",
-      "不公开审查"
-     ],
-     "text": "应当出示材料的一方主张其中有与证言无关的内容的，材料必须先经**法官私下审阅**（in camera review）：法院删去无关的部分，命令把其余部分交给对方；经异议而删去的部分要保存在案卷里，供上诉审查（`FRE 612(b)`）。"
-    },
-    {
-     "line": 849,
-     "en": "bench trial",
-     "found": "法官审理",
-     "glossary": null,
-     "variants": [
-      "法官审理",
-      "法官审判"
-     ],
-     "text": "司法认知可以在上诉阶段第一次作出。民事案件没有特别的障碍。刑事案件要看一审是否由陪审团审理：一审陪审团本来有权不接受被认知的事实，上诉法院第一次认知一项对被告不利的事实，等于越过陪审团替检方补上了证明，因此一般不允许（*United States v. Jones*）。一审是**法官审理**（bench trial）的"
-    }
-   ],
-   "H-1": [
-    {
-     "line": 216,
-     "en": "in camera review",
-     "found": "法官私下审阅",
-     "glossary": null,
-     "variants": [
-      "法官私下审阅",
-      "不公开审查"
-     ],
-     "text": "特权是否成立，由法官作为**前提问题**（preliminary question）裁定（`FRE 104(a)`，见 [[F.8]]）。法官裁定时不受证据规则约束，但特权规则除外。主张特权的一方负责证明特权的各项要件；主张有例外的一方，负责提出例外成立的依据。有必要时，联邦法院可以由**法官私下审阅**（in cam"
-    }
-   ],
-   "H-2": [
-    {
-     "line": 961,
-     "en": "in camera review",
-     "found": "可以先由法官私下审阅",
-     "glossary": null,
-     "variants": [
-      "法官私下审阅",
-      "不公开审查"
-     ],
-     "text": "法院认定应当披露而政府坚持保密的，政府可以选择不披露，代价是法院驳回起诉（*Roviaro*）。政府不能一面隐瞒对辩护有帮助的线人，一面继续追诉。法院在作决定之前，可以先由法官私下审阅（in camera review）有关线人的材料。"
-    }
-   ],
-   "A-1": [
-    {
-     "line": 450,
-     "en": "bench trial",
-     "found": "法官审理",
-     "glossary": null,
-     "variants": [
-      "法官审理",
-      "法官审判"
-     ],
-     "text": "不公平偏见、混淆争点和误导陪审团这三种危险，主要是针对陪审团而言的。**法官审理**（bench trial）的案件中，以不公平偏见为由排除证据基本没有意义：法官要先了解证据才能裁定，法律推定他能够不受不当推论的影响。浪费时间和重复举证两项在法官审理中仍然适用。"
-    }
-   ],
-   "G-5": [
-    {
-     "line": 1163,
-     "en": "substance",
-     "found": "通知要写明陈述的内容",
-     "glossary": null,
-     "variants": [
-      "是证据的实质",
-      "明陈述的内容"
-     ],
-     "text": "提出方必须给对方**合理通知**（reasonable notice），使对方有公平的机会应对。通知要写明陈述的内容（substance）和陈述人的姓名，在审判或听证之前以书面作出，电子方式也可以。有正当理由（good cause）的，例如提出方在开庭后才得知这一陈述，法院可以免除事先通知，通知改在审判或听证中以任何形"
-    },
-    {
-     "line": 300,
+     "line": 16,
      "en": "memory",
-     "found": "不记得",
+     "found": "说出来时不必依靠记忆",
      "glossary": null,
      "variants": [
       "记忆",
+      "不必依靠记忆",
       "不记得"
      ],
-     "text": "- 不记得（memory）：作证称不记得有关事项。"
+     "text": "这一例外规定在 `FRE 803(3)`。人对自己此刻的感受和打算最清楚，说出来时不必依靠记忆（memory），也不存在观察（perception）有误的问题，所以这类陈述被认为足够可靠。例外的边界由时间划定：陈述所说的是说话当时的状态，可采（admissible）；由当时的意图推论**陈述人**（declarant）"
+    },
+    {
+     "line": 199,
+     "en": "first aggressor",
+     "found": "告提出任何证据说被害人先动手",
+     "glossary": null,
+     "variants": [
+      "先动手的一方",
+      "被害人先动手"
+     ],
+     "text": "检方如果要证明被害人一贯性情平和（peacefulness），就进入品格证据的范围。杀人案件中，只要被告提出任何证据说被害人先动手（first aggressor），包括被告自己关于自卫的证言，检方就可以提出被害人性情平和的证据（见 [[D.2(c)]]）。其他案件中，检方只有在被告先提出被害人的品格证据之后才能反驳（"
+    },
+    {
+     "line": 36,
+     "en": "intent",
+     "found": "意图",
+     "glossary": null,
+     "variants": [
+      "故意",
+      "意图"
+     ],
+     "text": "- **心理状态**（state of mind）：动机（motive）、意图（intent）、计划（plan）。"
+    },
+    {
+     "line": 281,
+     "en": "believing death to be imminent",
+     "found": "话时必须相信自己马上就要死去",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "马上就要死去"
+     ],
+     "text": "陈述人说话时必须相信自己马上就要死去（believing death to be imminent），这称为**死亡迫近的认识**（sense of impending death）。按照 *Shepard v. United States* 的表述，陈述人必须已经不抱康复的希望（without hope of rec"
+    },
+    {
+     "line": 16,
+     "en": "perception",
+     "found": "也不存在观察",
+     "glossary": null,
+     "variants": [
+      "感知",
+      "也不存在观察"
+     ],
+     "text": "这一例外规定在 `FRE 803(3)`。人对自己此刻的感受和打算最清楚，说出来时不必依靠记忆（memory），也不存在观察（perception）有误的问题，所以这类陈述被认为足够可靠。例外的边界由时间划定：陈述所说的是说话当时的状态，可采（admissible）；由当时的意图推论**陈述人**（declarant）"
+    },
+    {
+     "line": 79,
+     "en": "general cause",
+     "found": "的症状和与诊疗合理相关的起因",
+     "glossary": null,
+     "variants": [
+      "一般原因",
+      "理相关的起因"
+     ],
+     "text": "分析：两句话都可采，依据不同。对朋友说的话是当时身体状况的陈述，依 `FRE 803(3)` 采纳，只能证明甲说话时脖子疼。对医生说的话讲的是过去一周的症状和受伤的起因，不是当时的状态，但它是为诊疗目的而说，依 `FRE 803(4)` 采纳，可以证明过去的症状和与诊疗合理相关的起因（general cause）。如果"
+    },
+    {
+     "line": 166,
+     "en": "self-defense",
+     "found": "例如被告主张自卫",
+     "glossary": null,
+     "variants": [
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "前半句也不当然可采。杀人案（homicide case）中，被害人的恐惧只有在其心理状态与争点有关时才能提出，例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）。"
+    }
+   ],
+   "F-3": [
+    {
+     "line": 741,
+     "en": "beyond a reasonable doubt",
+     "found": "检方必须排除合理怀疑地",
+     "glossary": null,
+     "variants": [
+      "除合理怀疑地",
+      "排除合理怀疑"
+     ],
+     "text": "盗窃案审判中，检方准备提出被告在警局所作的供述。辩方主张警察没有告知 *Miranda* 权利，请求法官先行审查，并让陪审团退席。法官说：“这只是个程序问题，陪审团留下听听也无妨。”辩方还主张，检方必须排除合理怀疑地（beyond a reasonable doubt）证明被告有效放弃了权利。"
+    },
+    {
+     "line": 316,
+     "en": "substance",
+     "found": "举证说明至少要说明证据的实质",
+     "glossary": null,
+     "variants": [
+      "明证据的实质",
+      "明陈述的内容"
+     ],
+     "text": "举证说明至少要说明证据的实质（substance），即证人将说什么、文件记载了什么。证明目的或者可采的依据从上下文看不出来的，还须一并说明：提出方在上诉中一般不能改用初审时没有主张过的证明目的或可采理论（theory of admissibility）。一并提出的内容有一部分不可采的，法院整体排除不构成错误，所以可采的"
+    },
+    {
+     "line": 565,
+     "en": "believing death to be imminent",
+     "found": "被害人说话时是否相信死亡迫近",
+     "glossary": null,
+     "variants": [
+      "相信死亡迫近",
+      "马上就要死去"
+     ],
+     "text": "分析：法官可以考虑这份宣誓书。被害人说话时是否相信死亡迫近（believing death to be imminent），是临终陈述可采的前提事实，由法官依 `FRE 104(a)` 按优势证据认定，法官不受传闻规则约束。宣誓书不能交给陪审团。临终陈述的其他条件本案也具备：本案是杀人案的刑事追诉，在联邦规则允许使用临"
+    }
+   ],
+   "G-6": [
+    {
+     "line": 312,
+     "en": "beyond a reasonable doubt",
+     "found": "排除合理怀疑",
+     "glossary": null,
+     "variants": [
+      "除合理怀疑地",
+      "排除合理怀疑"
+     ],
+     "text": "失权的事实由法官认定。联邦法院适用 `FRE 804(b)(6)` 时采用**优势证据**（preponderance of the evidence）标准，州法院大多照此办理；最高法院在 *Davis v. Washington* 中提到这一做法，但没有就宪法上的证明标准表态。即使被告受审的罪名正是杀害该证人，法官裁"
+    },
+    {
+     "line": 366,
+     "en": "redaction",
+     "found": "删改",
+     "glossary": null,
+     "variants": [
+      "从文件中删去",
+      "删改"
+     ],
+     "text": "检方可以选择的办法是不使用这份供述、申请**分开审理**（severance），或者对供述加以**删改**（redaction）并配合限制性指示。删改到什么程度才够，由三个判例划定。"
+    },
+    {
+     "line": 307,
+     "en": "self-defense",
+     "found": "正当防卫",
+     "glossary": null,
+     "variants": [
+      "被告主张自卫",
+      "正当防卫"
+     ],
+     "text": "乙与女友甲长期争吵。某日甲报警，向出警的警察陈述乙曾掐住她的脖子并持刀威胁。三周后两人再次争吵，乙开枪打死甲。乙因谋杀受审，主张**正当防卫**（self-defense）；检方申请提出甲三周前对警察所作的陈述，理由是乙杀死了甲，造成她不能出庭。"
+    }
+   ],
+   "P1-1": [
+    {
+     "line": 241,
+     "en": "beyond a reasonable doubt",
+     "found": "排除合理怀疑",
+     "glossary": null,
+     "variants": [
+      "除合理怀疑地",
+      "排除合理怀疑"
+     ],
+     "text": "证明标准有三种，见下图。民事案件一般适用**优势证据**（preponderance of the evidence）标准：主张的事实成立的可能性大于不成立。少数民事事项要求**清楚且令人信服的证据**（clear and convincing evidence），例如终止亲权（*Santosky v. Kramer*"
     }
    ],
    "G-1": [
     {
-     "line": 230,
+     "line": 221,
      "en": "memory",
      "found": "记忆",
      "glossary": null,
      "variants": [
       "记忆",
+      "不必依靠记忆",
       "不记得"
      ],
-     "text": "证言的价值取决于证人的四种能力：**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity）。证人可能没有看清，可能记错，可能说得含糊，也可能说谎。审判用三种手段检验这些风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行**交叉"
+     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行交叉询问。"
     },
     {
-     "line": 548,
+     "line": 221,
+     "en": "perception",
+     "found": "感知",
+     "glossary": null,
+     "variants": [
+      "感知",
+      "也不存在观察"
+     ],
+     "text": "证言是否可信，取决于证人的**感知**（perception）、**记忆**（memory）、**表达**（narration）和**诚实**（sincerity），每一环都可能出错。审判用三种手段检验这四种风险：证人宣誓后作证；事实认定者当面观察证人的举止；对方当场进行交叉询问。"
+    },
+    {
+     "line": 546,
      "en": "redaction",
      "found": "法院把这一部分从文件中删去",
      "glossary": null,
@@ -176,17 +218,68 @@
      "text": "结果有三种。每一层都有依据的，证据可以用来证明最内层陈述的内容。外层没有依据的，内层再可靠也进不了法庭，因为法庭无从确认内层那句话确实有人说过。外层有依据而内层没有的，外层的记录本身可以采纳，但内层那句话不得用来证明其内容；能够分割的，法院把这一部分从文件中删去（redaction），采纳其余部分。"
     }
    ],
-   "G-6": [
+   "G-5": [
     {
-     "line": 345,
-     "en": "redaction",
-     "found": "删改",
+     "line": 304,
+     "en": "memory",
+     "found": "不记得",
      "glossary": null,
      "variants": [
-      "从文件中删去",
-      "删改"
+      "记忆",
+      "不必依靠记忆",
+      "不记得"
      ],
-     "text": "检方可以选择的办法是不使用这份供述、申请**分开审理**（severance），或者对供述加以**删改**（redaction）并配合限制性指示。删改到什么程度才够，由三个判例划定。"
+     "text": "- 不记得（memory）：作证称不记得有关事项。"
+    },
+    {
+     "line": 1239,
+     "en": "substance",
+     "found": "通知要写明陈述的内容",
+     "glossary": null,
+     "variants": [
+      "明证据的实质",
+      "明陈述的内容"
+     ],
+     "text": "提出方必须给对方**合理通知**（reasonable notice），使对方有公平的机会应对。通知要写明陈述的内容（substance）和陈述人的姓名，在审判或听证之前以书面作出，电子方式也可以。有正当理由（good cause）的，例如提出方在开庭后才得知这一陈述，法院可以免除事先通知，通知改在审判或听证中以任何形"
+    }
+   ],
+   "D-1": [
+    {
+     "line": 630,
+     "en": "first aggressor",
+     "found": "先动手的一方",
+     "glossary": null,
+     "variants": [
+      "先动手的一方",
+      "被害人先动手"
+     ],
+     "text": "条件之一是案件为杀人案件，即被害人已经死亡的案件，谋杀和非预谋杀人都包括在内。条件之二是被告提出了证据，证明被害人是**先动手的一方**（first aggressor）。对第二个条件要注意两点："
+    }
+   ],
+   "D-2": [
+    {
+     "line": 317,
+     "en": "intent",
+     "found": "故意",
+     "glossary": null,
+     "variants": [
+      "故意",
+      "意图"
+     ],
+     "text": "| 故意（intent） | 被告抱有所要求的心理状态 | 被告承认持有毒品而否认意在贩卖，他此前多次贩卖同种毒品 |"
+    }
+   ],
+   "G-3": [
+    {
+     "line": 1059,
+     "en": "general cause",
+     "found": "一般原因",
+     "glossary": null,
+     "variants": [
+      "一般原因",
+      "理相关的起因"
+     ],
+     "text": "- 症状或伤情的**一般原因**（general cause），例如被车撞、从梯子上摔下、被铁棍击中、吃了某种食物。"
     }
    ]
   }

@@ -22,24 +22,11 @@
   （“之后只用中文”“#### 不带编号和英文”“### 后面可以有 :::rule，也可以没有”）
 - build --strict 加上对英文的全书检查；删除 content/_source（含 _trial、*.pre-en.md）
 
-## 流程（2027-01-02 05:20 UTC 更新）
-- 各科 rewrite 流程在“全部初稿写完”时停掉（TaskStop），改用 wf/mkpost.py 生成 post-<科>-<k>.js（3 组并行，复用已有结果）跑审查/修改/复核。
-  `python3 wf/postcheck.py` 看哪一科 READY；`wf/waitready.sh` 等第一个 READY。
-- 同时跑全科审查：`node content/_source/_scripts/digest.mjs <科>`；`python3 wf/mkcomplete.py audit <科>` → audit-<科>.js（四个角度，只报告）。
-- post 和 audit 都完成后：把 audit 结果里的 byFile 存成 gaps-<科>.json，`python3 wf/mkcomplete.py complete <科> gaps-<科>.json 3`
-  → complete-<科>-<k>.js（补缺 → 复核 → 补英文 → 英文法律审查 ‖ 完整性审查 → 修改 → 终审；第 1 组含科目导读 0-1）。
-- 每个脚本先用 _run5.mjs（post）/ _run6.mjs（audit、complete）空跑。
-- 完成后：`node tools/build.mjs <科> --english`，提交推送。
-
-## 阅读器（已做）
-- 一次只显示一章（其余 hidden），科目首页有“本科目各章”；打印时全部显示。qa-pages.js 检查时会先全部展开。
-- 关系图在手机上按原大小横向滚动，图题右侧提示“可左右滑动”。
-- 长引注（`…` 超过 12 个汉字宽）允许换行。
-
-## 英文试跑的结论（05:59 UTC）
-- enrich 约 45 分钟/单元；torts-E-1 52 句、evidence-D-1 74 句，严格检查通过，中文无丢失。
-- law 审查：torts-E-1 16 条（medium 5、low 11，无 high），意见具体可用。流程不用改。
-- 待办：术语表与正文英文不一致的地方（如 contemporaneous witness → contemporaneous perception）。
-  全书英文补完后，每科跑一次“术语表对齐”：以正文通行用法为准修订 glossary/<科>.tsv，再 build --terms。
-- 加州法条原文仍无法联网核对（leginfo 等站点拒绝访问；不要用伪装浏览器的办法绕过）。最后在总结里说明；
-  如需核对，请用户放行一个提供加州法典原文的网站。
+## 2027-01-02 追加（期限表、视觉体系）
+- 期限与数字对照表：content/APPENDIX.md 并入最终的 AUTHORING.md（作为“七、期限与数字对照表”，原“七、检查”改为八；“目录和工具”里加 tools/numbers.mjs、T-1.md；检查步骤里加 numbers.mjs --check），然后删除 APPENDIX.md。
+- 各科正文定稿后（补漏、统稿之后）重新运行 node tools/numbers.mjs <科目> --check，同步附录（appendix-sync）。
+- appendix 各流程返回的 chapterProblems 汇入统稿清单（mkunify.py 的 other 类）。
+- 科目导读里加一句指向附录 [[T]] 的话（有附录的科目）。
+- 视觉体系：用户选定后把 design/themes/<id>.css 合入 reader.css（不是叠加），含封面、目录、搜索、设置面板、术语表、附录页；D 方案还要改 tools/lib/render.mjs 输出配对结构。之后：全书 figshots 重新量图；test-reader.js、qa-pages.js；AUTHORING.md 里涉及外观的描述同步；design/ 目录保留 BRIEF 与选定方案的说明，其余清理。
+- 小标题自动编号（CSS counter）可作为“层级更严格”的附加选项向用户提出。
+- complete-evidence-p 的 open question：AUTHORING.md 第 198 行 ladder 示例和 exemplar-en.md 第 148 行的“清楚而有说服力”按术语决定统一。

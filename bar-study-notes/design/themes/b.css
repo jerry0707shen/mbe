@@ -1,0 +1,148 @@
+/* 方案 B「栏标式」
+   版心左边留一条窄栏。章号、节号、小节号、各种标签（规则、例 3、易错点、加州、注、EN）、图号表号都放在栏里，右对齐；
+   标题和正文的文字沿同一条竖线左对齐。五种附属内容是同一套结构：栏里一个标签，栏与正文之间一条竖线，正文不铺底色。
+   手机上左栏收起：标签嵌到行首，竖线和小标题的标记退到页边，文字仍然沿同一条竖线对齐。 */
+
+/* ---------- 变量（三种配色） ---------- */
+:root {
+  --font-size: 15px;
+  --lab: 3.8rem;                           /* 左栏的宽度 */
+  --gap: .9rem;                            /* 左栏与正文栏之间的空，竖线画在它的正中 */
+  --gut: calc(var(--lab) + var(--gap));    /* 正文栏左缘到版心左缘的距离 */
+  --content-w: calc(56rem + var(--gut));   /* 正文栏 56rem */
+  --lh: 1.55;                              /* 正文行高 */
+
+  --accent: #b23a2a; --accent-soft: #fbf0ed; --accent-line: #e6c3bc;
+  --num: #b23a2a;
+  --trap: #8f6200; --ca: #6a4ca3;
+  --fig-accent: #1c4f93; --fig-accent-soft: #eef3fa;   /* 图里的提问节点等保持原来的蓝色 */
+}
+[data-theme="sepia"] {
+  --accent: #a4361f; --accent-soft: #f1e2cf; --accent-line: #dcbfa6;
+  --num: #a4361f;
+  --trap: #84580a; --ca: #6a4592;
+  --fig-accent: #7a4a1c; --fig-accent-soft: #efe5cf;
+}
+[data-theme="dark"] {
+  --accent: #f0836f; --accent-soft: #2a1511; --accent-line: #5e2c22;
+  --num: #f0836f;
+  --trap: #e3a646; --ca: #c3a0ee;
+  --fig-accent: #8ab6f0; --fig-accent-soft: #11202f;
+}
+:root[data-width="narrow"] { --content-w: calc(46rem + var(--gut)); }
+:root[data-width="wide"] { --content-w: calc(68rem + var(--gut)); }
+
+/* ---------- 页面框架 ---------- */
+body { line-height: var(--lh); }
+.chapter { padding: 1.2rem 0 0 var(--gut); }
+
+/* ---------- 标题 ---------- */
+.book h1, .book h2, .book h3, .book h4 { line-height: 1.3; }
+
+/* 章：章号在左栏，下面一条横贯左栏和正文的粗线 */
+.ch-head { align-items: baseline; gap: 0; margin-left: calc(-1 * var(--gut)); padding-bottom: .4rem; border-bottom: 2px solid var(--strong); }
+.ch-code { display: flex; justify-content: flex-end; width: var(--lab); min-width: 0; height: auto; margin-right: var(--gap); padding: 0; border-radius: 0; background: none; color: var(--accent); font: 800 2.1rem/1.15 var(--sans); }
+.ch-head h1 { font-size: 1.8rem; padding-top: 0; }
+.ch-head h1 .en { display: inline; margin: 0 0 0 .75em; font-size: .52em; }
+.ch-intro { margin: .6rem 0 .3rem; font-size: 1rem; }
+.ch-toc { position: relative; margin: .55rem 0 1rem; padding: .4rem 0 .45rem; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; background: none; font-size: .8667rem; line-height: 1.5; }
+.ch-toc ol { margin: 0; padding: 0; column-gap: 2rem; }
+.ch-toc li { margin: 0; }
+.ch-toc a { padding: .08em 0; }
+.ch-toc .en { font-size: .92em; }
+
+/* 节：一条横贯左栏和正文的细线，节号在左栏 */
+.sec { position: relative; margin-top: 1.6rem; padding-top: .7rem; }
+.sec::before { content: ""; position: absolute; top: 0; right: 0; left: calc(-1 * var(--gut)); border-top: 1px solid var(--strong); }
+.sec-h { gap: 0; font-size: 1.4667rem; padding-bottom: 0; margin-bottom: .4rem; border-bottom: 0; }
+.sec-h .code, .sub-h .code { flex: none; display: flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); white-space: nowrap; }
+.sec-h .en, .sub-h .en { margin-left: .75em; }
+.sec-h .en { font-size: .6em; }
+.freq { align-self: baseline; padding: 0 0 0 1em; border: 0; border-radius: 0; font-size: .7333rem; letter-spacing: .08em; }
+
+/* 小节：只在正文栏上方画一条浅线，小节号在左栏 */
+.sub { margin-top: 1.3rem; padding-top: .6rem; border-top: 1px solid var(--line-strong); }
+.sub-h { gap: 0; font-size: 1.2rem; margin-bottom: .3rem; }
+.sub-h .code { font-size: .78em; }
+.sub-h .en { font-size: .72em; }
+
+/* 小标题：在正文栏里加粗，左栏里一个小方块 */
+.topic { font-size: 1.0667rem; margin: .95rem 0 .15rem !important; padding-left: 0; gap: 0 .65em; }
+.topic::before { left: calc(-1 * var(--gap) - .4em); top: .45em; width: .4em; height: .4em; border-radius: 0; background: var(--strong); }
+.topic .en { font-size: .82em; }
+
+/* ---------- 正文与英文 ---------- */
+.book p { margin: .4em 0; }
+.book ol, .book ul { margin: .3em 0 .4em; padding-left: 1.55em; }
+.book li { margin: .1em 0; }
+.book li > ol, .book li > ul { margin: .1em 0 .15em; }
+.cite { color: inherit; }
+a.xref { color: inherit; border-bottom-color: var(--line-strong); }
+a.xref:hover { color: var(--accent); }
+
+/* 英文规则句：左栏里一个 EN，正文栏里衬线体，略小，紧贴它对应的中文 */
+.book p.en { font-size: .9333rem; line-height: 1.45; color: var(--text); }
+.book :is(p, ul, ol):has(+ .enl) { margin-bottom: 0; }
+.enl { margin: .1em 0 .55em !important; padding-left: 0; border-left: 0; }
+.enl::before, .box-body > .en::before { content: "EN"; display: inline-flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); font: 700 .7333rem/1 var(--sans); letter-spacing: .05em; color: var(--muted); }
+
+/* ---------- 附属内容：规则、例题、易错点、加州、注 ---------- */
+/* 同一套结构：标签在左栏，标题接排在正文第一行的行首，栏与正文之间一条竖线标出这一块的起止。 */
+.box, .box.ex { position: relative; margin: .55rem 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.box::before { content: ""; position: absolute; top: .3em; bottom: .3em; left: calc(var(--gap) / -2); border-left: 1px solid var(--line-strong); }
+.box-head { display: inline; margin: 0; }
+.box-tag { display: inline-flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); font: 700 .8rem/1 var(--sans); letter-spacing: 0; white-space: nowrap; color: var(--muted); }
+.box-title { margin-right: .8em; font-size: inherit; }
+.box-body { display: inline; }
+.box-body > p:first-child { display: inline; }
+.box-body > p { margin: .25em 0 0; }
+.box .en { font-size: .9333rem; line-height: 1.45; margin-top: .15em; }
+.box.rule { margin: .5rem 0 .75rem; }
+.box.rule::before { border-left: 2px solid var(--accent); margin-left: -.5px; }
+.box.rule .box-tag { color: var(--accent); }
+.box.trap .box-tag { color: var(--trap); }
+.box.ca .box-tag { color: var(--ca); }
+.box.rule .en { color: var(--text); }
+.box.ex, .box.note { font-size: .9333rem; line-height: 1.55; }
+.ana-tag { display: inline; margin-right: .6em; padding: 0; border-radius: 0; background: none; color: var(--strong); font-size: 1em; line-height: inherit; vertical-align: baseline; }
+
+/* ---------- 表 ---------- */
+.fig, .tbl { margin: .8rem 0 .95rem; }
+.fig figcaption, .tbl figcaption { font-size: .8667rem; font-weight: 400; line-height: 1.4; margin-bottom: .3rem; }
+.fig-no { display: inline-flex; justify-content: flex-end; width: var(--lab); margin: 0 var(--gap) 0 calc(-1 * var(--gut)); font-size: .8rem; font-weight: 700; white-space: nowrap; color: var(--muted); }
+.tbl-scroll { border: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); border-radius: 0; }
+.tbl table { font-size: .9rem; line-height: 1.45; }
+.tbl th, .tbl td { padding: .32em .8em .36em; }
+.tbl th + th, .tbl th + td, .tbl td + td { border-left: 0; }
+.tbl tr > :first-child { padding-left: 0; }
+.tbl thead th { background: none; border-bottom: 1.5px solid var(--strong); }
+.tbl tbody th { background: none; }
+
+/* ---------- 图 ---------- */
+.dg { --accent: var(--fig-accent); --accent-soft: var(--fig-accent-soft); padding: .7rem .75rem; border-color: var(--line-strong); border-radius: 6px; font-size: .9333rem; }
+.fig-note { font-size: .8667rem; margin: .3rem 0 0 !important; }
+
+/* ---------- 其他 ---------- */
+.ch-nav { margin-top: 2rem; }
+.ch-nav a { border-radius: 6px; padding: .5rem .8rem; }
+
+/* ---------- 手机：左栏收起，标签嵌到行首 ---------- */
+@media (max-width: 560px) {
+  :root { --lab: 0rem; --gap: 0rem; }
+  .main { padding-left: 16px; padding-right: 12px; }
+  .ch-code { width: auto; margin-right: .6rem; font-size: 1.7rem; }
+  .ch-head h1 { font-size: 1.6rem; }
+  .ch-head h1 .en { display: block; margin: .1em 0 0; }
+  .sec-h { font-size: 1.3333rem; }
+  .sub-h { font-size: 1.1667rem; }
+  .topic { font-size: 1.0333rem; }
+  .sec-h .code, .sub-h .code { width: auto; margin-right: .45em; }
+  .sec-h .en, .sub-h .en { margin-left: 0; }
+  .sub-h .code { font-size: 1em; }
+  .topic::before { left: -11px; width: 5px; height: 5px; top: .5em; }
+  .box-tag, .fig-no, .enl::before, .box-body > .en::before { display: inline; width: auto; margin: 0 .55em 0 0; }
+  .box::before { left: -9px; }
+  .tbl table { font-size: .85rem; }
+  .tbl th, .tbl td { padding: .3em .45em .32em; }
+  .dg { padding: .6rem .5rem; }
+}
