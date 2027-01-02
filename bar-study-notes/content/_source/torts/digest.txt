@@ -83,7 +83,7 @@
       [易错点] 把压力当作拘禁：“不说清楚就扣工资”“今天走了明天开除你”“传出去对你名声不好”，都没有使原告在此刻无法离开。构成拘禁的威胁必须是马上对原告、其家人或财产使用暴力。
       [易错点] 原告不知道的出口与危险的出口：题目交代“房间另有一扇没上锁的门”时，还要看原告是否知道这扇门，以及从这里出去是否安全、体面。原告不知道的出口、要从二楼窗户跳下去的出口，都不算合理的脱离途径。反过来，原告明知旁边有一扇安全的侧门可以走，就没有被拘禁。
       [易错点] 事后才得知的拘禁：原告在拘禁期间毫无察觉，事后听说才感到愤怒的，不满足“当时知情”；除非拘禁造成了实际损害，否则不成立。这与威吓要求原告当时察觉相同，与殴击不要求原告当时知情相反。
-      [加州] 不要求原告当时知情：加州的判例不把原告当时知情作为非法拘禁的要件：原告在拘禁期间没有察觉、也没有其他损害的，仍然可以起诉并请求名义赔偿（Scofield v. Critical Air Medicine, Inc.）。加州把非法拘禁定义为未经同意、没有合法特权而故意拘禁他人达一段可以察觉的时间，不论多短；拘禁的手段除武
+      [加州] 不要求原告当时知情：加州的判例不把原告当时知情作为非法拘禁的要件：原告在拘禁期间没有察觉、也没有其他损害的，仍然可以起诉并请求名义赔偿（Scofield v. Critical Air Medicine, Inc.）。加州把非法拘禁定义为未经同意、没有合法特权而故意拘禁他人一段时间，不论多短；拘禁的手段除武力和威胁外，
       [加州] 恶意控告的加州规则：加州的恶意控告同样适用于民事诉讼，判例确立了三点。有无相当理由是由法院判断的法律问题，标准是客观的：任何一名合理的律师是否会认为这一请求站得住脚（Sheldon Appel Co. v. Albert & Oliker）。有利终结必须反映案件的实体结果，因诉讼时效等程序理由而终结的不算（Lackne
 ## A.4 故意造成精神痛苦 | Intentional Infliction of Emotional Distress
       规则：被告以极端恶劣的行为，故意或鲁莽地使原告遭受严重的精神痛苦，即构成故意造成精神痛苦。不要求原告受到身体伤害，但严重的精神痛苦必须得到证明，原告不能只请求名义赔偿。 / One who by extreme and outrageous conduct intentionally or recklessly causes severe emotional distress to another is subject to liability for such emotional distress, and if bodily harm to the other results from it, for such bodily harm.
@@ -1180,9 +1180,653 @@
       [易错点] 传播与公开：诽谤所要求的传播，把陈述告知原告以外的一个人就够了。公开私人事实和虚假形象所要求的公开，是向公众或相当多的人传播，只告诉雇主一人不够。误报病情的题目中，选项以诊所把结果告诉了雇主为由主张侵害隐私的，混淆了这两个概念。
       [加州] 加州的直接受害人：加州把被告对原告本人负有注意义务的案件称为直接受害人案件。义务有三种来源：被告自己承担的义务，法律规定的义务，以及双方之间的关系所产生的义务（Marlene F. v. Affiliated Psychiatric Medical Clinic）。被告违反义务造成严重精神痛苦的，原告不必受到身体伤害
 
+===== F-1.md =====
+# F 对他人行为的责任 | Liability for the Conduct of Others
+      导语：本章回答一个问题：侵权行为是别人实施的，被告在什么情况下也要负责。依据只有两类。一类是替代责任（vicarious liability）：被告本人没有过错，只因为与行为人之间存在雇佣、合伙之类的关系而承担行为人的责任。另一类是直接责任（direct liability）：被告自己在选任、指示、监督或保护上有过失，或者自己就意图造成损害，为自己的过错负责。本章先讲最重要的替代责任，即雇主责任（respondeat superior）和它的核心问题受雇范围（scope of employment）；再讲雇佣关系以外的委托人（principal）责任，以及合伙人、车主和父母的责任；最后讲雇员（employee）与独立承揽人（independent contractor）的区分，以及委托人对独立承揽人侵权的责任。多名责任人对外怎样承担、对内怎样分摊，详见 G。
+      [图 tree] 为他人的侵权负责的两类依据
+    #### 替代责任与直接责任 | Vicarious and Direct Liability
+      [表] 替代责任与直接责任（6 行：责任的来源、被告本人的过错、与受雇范围的关系、认真选任和监督、典型情形、赔偿之后）
+    #### 分析顺序 | Order of Analysis
+      [图 flow] 为他人行为负责的分析顺序 Order of Analysis
+    #### 对外承担与对内分摊 | Liability to the Plaintiff and Allocation Among Defendants
+      [例] 送货司机与另一名司机
+      [图 relation] 对外连带，对内分担与补偿
+      [加州] 加州：非经济损害按份与善意和解：加州保留了连带责任，但 Cal. Civ. Code § 1431.2（第 51 号提案）把它限于经济损害（医疗费、收入损失等）；疼痛和精神痛苦等非经济损害（non-economic damages）实行按份责任（several liability），每名被告只按自己的过错比例负担。替代责任人不因此
+## F.1 雇主责任 | Employer Liability
+      规则：雇员（employee）在受雇范围（scope of employment）内实施侵权的，雇主承担替代责任（vicarious liability），不问雇主本人有无过错。雇员本人仍然负责，原告可以起诉其中一人，也可以同时起诉两人。 / Under the doctrine of respondeat superior, an employer is vicariously liable for a tort committed by an employee acting within the scope of employment, whether or not the employer was at fault. The employee remains personally liable, and the plaintiff may sue either or both.
+      [图 elements] 雇主责任的三个前提 Respondeat Superior
+    #### 替代责任的理由 | Rationale for Respondeat Superior
+    #### 雇佣关系 | The Employment Relationship
+      [例] 快递员送件闯红灯
+      [例] 门口取件的顾客撞人
+      [例] 机上醉酒乘客打人
+      [图 relation] 机上打人案：两项诉因的不同结果
+    #### 雇员本人构成侵权 | The Employee's Underlying Tort
+    #### 受雇范围 | Scope of Employment
+      [图 flow] 雇主责任的判断步骤
+    #### 不必证明雇主有过失 | No Need to Prove the Employer's Negligence
+      [例] 药剂师照方配错药
+      [图 columns] 提供服务与销售产品
+    #### 雇员本人的责任与雇主的追偿 | The Employee's Liability and Indemnity
+      [图 relation] 原告、雇主与雇员
+      [易错点] 故意侵权并不当然排除雇主责任：选项说“雇主不为雇员的故意侵权负责”（an employer is not liable for an employee's intentional torts），这一说法过于绝对。雇员在受雇范围内实施故意侵权的，雇主同样承担替代责任，例如门卫在维持秩序时用力过度。判断的依据始终是行为与工作的联系，
+      [易错点] 把雇主的过失当成雇主责任的要件：两种说法都不对。一种是“雇主在雇用和培训上已经尽到合理注意（the employer used reasonable care in hiring and training），所以不负责”：替代责任不问雇主有无过错。另一种是“行为人是被告的雇员，所以被告负责”：还要看雇员本人是否构成侵权，行为是否在
+      [补充] 与中国法的对照
+  ### F.1(a) 时间、地点、目的检验 | Time, Place, and Purpose Test
+      规则：判断受雇范围的传统方法要求三项同时具备：行为属于雇员受雇从事的那一类工作；基本上发生在授权的时间和空间范围之内；至少部分出于为雇主服务的目的。雇员故意对他人使用武力的，还要求这种武力并非雇主不能预料。 / Under the traditional test, conduct is within the scope of employment if it is of the kind the employee is employed to perform, occurs substantially within the authorized time and space limits, and is actuated, at least in part, by a purpose to serve the employer. If the employee intentionally uses force, the use of force must not be unexpectable by the employer.
+      [图 elements] 时间、地点、目的检验
+    #### 工作的种类 | Kind of Work
+      [例] 违反禁令开叉车赶着上货
+      [例] 搬运工干活时抽烟
+    #### 时间和空间 | Time and Space Limits
+    #### 服务雇主的目的 | Purpose to Serve the Employer
+      [例] 顺路捎人的混合动机
+      [例] 下班后开叉车带朋友兜风
+      [表] 两起叉车事故的对比（4 行：工作的种类kind of work、时间和空间time and space、目的purpose、结论）
+    #### 故意使用武力 | Intentional Use of Force
+      [易错点] “雇员违反了公司规定”：选项说雇员“违反了公司的规章”（violated company policy）、“雇主明令禁止这样做”（the employer had expressly forbidden the act）或者“没有得到授权”（was not authorized），因此雇主不负责。这是错的。如果贴一张“禁止
+  ### F.1(b) 雇员的故意侵权 | Intentional Torts by Employees
+      规则：雇员的故意侵权通常不在受雇范围内。但有下列情形之一的，雇主仍负替代责任：雇主授权雇员使用武力；雇员至少部分出于为雇主服务的目的；侵权由工作本身引起的摩擦发展而来。纯粹出于个人动机的侵权，雇主不负替代责任。 / An employee's intentional tort is ordinarily outside the scope of employment. The employer is nevertheless vicariously liable if the employee was authorized to use force, acted at least in part to further the employer's business, or the tort grew out of friction generated by the employment. The employer is not liable when the employee acted from purely personal motives.
+      [图 columns] 雇员故意侵权：两类典型事实
+    #### 三类情形 | Three Recurring Situations
+      [例] 酒吧门卫摔断客人的胳膊
+      [例] 职业投手砸向起哄的观众
+    #### 纯粹的个人动机 | Purely Personal Motives
+      [例] 下班后在停车场讨私债
+    #### 欺诈与诽谤 | Fraud and Defamation
+    #### 陪审团与法律上判决 | The Jury's Role and Judgment as a Matter of Law
+      [图 flow] 雇员故意侵权时怎样追究雇主
+    #### 替代责任不成立时 | When Vicarious Liability Fails
+    #### 少数规则：企业风险 | Minority Rule: Risks of the Enterprise
+      [加州] 加州：由雇佣产生的风险：加州不要求雇员有为雇主服务的目的。标准是侵权是否由雇佣“产生”：风险是否为这类企业所固有或者由它造成；结合业务的性质，雇员的行为是否反常到让雇主负担损失显得不公平。陪审团指示的表述是：行为与雇员受雇从事的那类工作合理相关，或者结合雇主的业务和雇员的职责可以合理预见（reasonably forese
+      [易错点] 用地点和时间代替联系：选项说“殴打发生在雇主的营业场所和工作时间内（on the employer's premises during working hours），所以雇主负责”，或者“雇员的行为是犯罪（a criminal act），所以雇主不负责”，都用错了标准。地点和时间只是线索；决定性的是侵权与工作的联系，即雇
+  ### F.1(c) 受雇范围之外的行为 | Conduct Outside the Scope of Employment
+      规则：雇员的行为属于一个独立的行为过程，雇员无意借此为雇主的任何目的服务的，不在受雇范围内。工作途中的轻微偏离仍在受雇范围内；为了私事重大偏离的，偏离期间不在受雇范围内；上下班通勤一般也不在受雇范围内。 / An employee's act is outside the scope of employment when it occurs within an independent course of conduct not intended to serve any purpose of the employer. A minor deviation from the employer's business, called a detour, remains within the scope of employment; a substantial departure for personal reasons, called a frolic, does not. Ordinary commuting is generally outside the scope of employment.
+      [图 timeline] 家具店司机的一天
+    #### 独立的行为过程 | Independent Course of Conduct
+    #### 轻微偏离与重大偏离 | Detour and Frolic
+      [表] 轻微偏离与重大偏离（2 行：轻微偏离detour、重大偏离frolic）
+      [例] 送货回程买水时倒车撞人
+      [例] 开店里的货车去钓鱼
+    #### 重新进入受雇范围 | Re-entry into the Scope of Employment
+      [例] 钓完鱼回到送货路线
+    #### 通勤规则 | The Going and Coming Rule
+      [图 columns] 上下班途中的事故
+      [例] 公司只付仓库到工地的路费
+      [例] 下班路上替公司送合同
+      [易错点] “开的是公司的车”：选项以“雇员当时开的是雇主的货车”（was driving the employer's truck）作为雇主负责的理由。车是谁的不决定受雇范围；雇员开着公司的车去办私事，照样是重大偏离。车辆的所有权只在另外两处有意义：题目给出车主责任法（owner liability statute）的，雇主可能
+      [加州] 加州：通勤规则的例外：加州承认通勤规则，但例外较宽，理由是雇主从这样的通勤安排中受益。雇主明示或默示要求雇员开自己的车上班、以便工作中使用的，往返途中在受雇范围内（required-vehicle exception，Huntsinger v. Glass Containers Corp.）。雇主支付路途时间和交通费用的
+## F.2 雇主责任以外的委托人责任 | Principal Liability Outside the Employment Relationship
+      规则：行为人不是雇员，或者雇员的行为不在受雇范围（scope of employment）内时，委托人（principal）仍在四种情形下负责：委托人意图该行为或其后果，包括事后追认；委托人在选任、培训、留用、监督或控制上有过失或鲁莽；该行为违反了委托人不可委托的义务；代理人凭借表见授权实施侵权。 / A principal is not liable for an agent's tort committed outside the scope of employment unless the principal intended the conduct or its consequences, the principal was negligent or reckless, the conduct violated a nondelegable duty of the principal, or the agent acted with apparent authority on which the plaintiff relied.
+      [图 tree] 雇主责任之外的四条依据
+      [表] 四条依据的比较（4 行：意图该行为或后果intended conduct、选任、培训、监督上的过失negligence or recklessness、不可委托的义务nondelegable duty、表见授权apparent authority）
+    #### 授权与追认 | Authorization and Ratification
+      [例] 房东让管理员扔掉房客的家具
+      [例] 车行老板事后认可扣车
+    #### 选任、留用与监督上的过失 | Negligent Hiring, Retention, and Supervision
+      [图 elements] 过失雇用的要件 Negligent Hiring
+      [例] 不核查驾照又送货撞人
+      [例] 周末开自己的车出游撞人
+      [例] 明知有暴力前科仍派他单独上门
+      [表] 雇主责任与过失雇用的比较（6 行：责任的性质、雇主自己的过失、受雇范围、行为人是独立承揽人、雇员的故意犯罪、普通的上下班通勤）
+      [加州] 加州：雇主承认替代责任之后：雇员驾车造成事故，雇主在诉讼中承认雇员当时在受雇范围内、自己愿意承担替代责任的，原告不能再以过失雇用、过失留用或过失委托为由另行追究雇主（Diaz v. Carcamo）。理由是雇主的责任已经与雇员的责任完全重合，再审查雇员过去的事故记录只会造成偏见。雇主负担的份额等于陪审团分给雇员的份额。 / I
+    #### 不可委托的义务 | Nondelegable Duties
+    #### 表见授权 | Apparent Authority
+      [图 elements] 表见授权的三个要件 Apparent Authority
+      [例] 银行信贷员借头衔诈骗
+    #### 特殊关系下的保护义务 | Duty to Protect Based on a Special Relationship
+      [例] 养老院的夜班护工
+      [易错点] 过失雇用不能绕开与工作的联系：选项说“如果公司核查了驾照，就不会雇用他，事故也就不会发生”（but for the negligent hiring, the accident would not have happened），以此让公司为雇员周末开自己的车造成的事故负责。这种“若非”关系太宽。过失雇用要求损害产生于使雇用成为过
+      [易错点] 表见授权的外观须来自委托人：选项强调代理人自称“有公司的授权”（the agent said he was authorized）。表见授权不能靠代理人的一面之词建立，必须追溯到委托人自己的表示，例如委托人给的职位、头衔、办公场所或者长期默许的做法。原告也必须是合理地信赖了这一外观；明知对方越权的人不受保护。 / Appare
+## F.3 其他替代责任关系 | Other Vicarious Liability Relationships
+      规则：合伙人在合伙的通常业务范围内侵权的，合伙和其他合伙人承担替代责任（vicarious liability）。普通法上，汽车所有人不因出借车辆而为驾驶人的过失负责，父母也不因亲子关系而为子女的侵权负责；两者只在存在代理关系、自己有过失或者成文法另有规定时负责。 / A partnership and its partners are vicariously liable for a tort committed by a partner in the ordinary course of the partnership's business. At common law, neither an automobile owner nor a parent is vicariously liable for the tort of a driver or a child merely because of ownership or parenthood; liability requires an agency relationship, the defendant's own negligence, or a statute.
+      [表] 四种关系下的替代责任（4 行：合伙人partners、共同事业的成员joint enterprise、汽车所有人automobile owner、父母parent）
+    #### 合伙人与共同事业 | Partners and Joint Enterprises
+      [例] 合伙人量房时砸坏客户的车
+    #### 汽车所有人 | Automobile Owners
+      [图 flow] 车主是否为驾驶人的过失负责
+      [例] 把车借给成年的邻居
+    #### 父母 | Parents
+      [例] 明知儿子常朝汽车扔砖头
+      [例] 一向温顺的孩子第一次伤人
+    #### 与直接责任的界限 | Direct Liability Distinguished
+      [易错点] 酒馆和社交主人的责任不是替代责任：有的题目把酒馆责任和社交主人的责任列在替代责任的选项里（vicariously liable for the drunk driver's negligence）。这是错的。供酒者不是替饮酒者承担责任，而是为自己向明显醉酒的人或者未成年人供酒负直接责任；普通法上连这种直接责任也不承认，要靠成文法或判
+      [加州] 加州：车主与父母的法定责任：加州以成文法扩大了车主和父母的责任，但都有限额： / 限额只针对这些法定的替代责任。车主自己的过失委托、父母自己的监督过失属于直接责任，不受限额约束。 / In California, a vehicle owner is liable by statute, up to a fixed limit
+      [补充] 与中国法的对照
+## F.4 雇员与独立承揽人的区分 | Employees Versus Independent Contractors
+      规则：区分的标准是委托人是否有权控制工作的方式和方法。委托人有权决定具体怎样做的，行为人是雇员（employee）；委托人只关心工作成果，由行为人自行决定怎样完成的，行为人是独立承揽人（independent contractor）。 / An employee is an agent whose principal controls or has the right to control the manner and means of the agent's performance of work. An independent contractor undertakes to achieve a result and is not subject to the principal's control over how the work is done.
+      [图 columns] 雇员与独立承揽人的典型特征
+    #### 控制权标准 | The Right-to-Control Test
+      [例] 商场把铺地工程整体外包
+      [例] 商场的维修工按经理安排铺砖
+    #### 区分的意义 | Why the Classification Matters
+    #### 无偿帮忙的人 | Unpaid Workers
+    #### 借用的雇员 | Borrowed Employees
+      [易错点] 实际上没有管不等于无权管：选项说“雇主从不干预他的日常工作（did not supervise his daily work），所以他是独立承揽人”。这是把实际控制当成了标准。放手不管的雇主仍然有权指挥，雇员的身份不变。相反的错误是“发包人规定了完工日期并且验收了工程，所以承揽人是雇员”：控制结果不等于控制方法。 / Wha
+  ### F.4(a) 区分雇员与承揽人的因素 | Factors Distinguishing Employees from Independent Contractors
+      规则：判断委托人有没有控制权，要综合多项因素：委托人对工作细节的控制程度、行为人是否从事独立的行业、这类工作通常是否在监督下完成、所需的技能、工具和场所由谁提供、受雇时间的长短、按时间还是按项目计酬、工作是否属于委托人的日常业务、双方对关系的认识、委托人是否从事营业。任何一项都不单独起决定作用。 / In deciding whether an agent is an employee, courts weigh the principal's control over the details of the work, whether the agent has a distinct occupation or business, the supervision customary for such work, the skill required, who supplies the tools and workplace, the length of the engagement, the method of payment, whether the work is part of the principal's regular business, the parties' understanding, and whether the principal is in business. No single factor is determinative.
+      [表] 区分雇员与独立承揽人的十一项因素（11 行：对工作细节的控制权control over details、实际监督的程度supervision exercised、独立的行业或营业distinct occupation、工作的类型kind of occupation、所需的技能skil）
+      [图 columns] 十一项因素的三个方面
+    #### 合同的称呼 | The Label in the Contract
+      [例] “承揽合同”下的三年坐班
+      [图 balance] “承揽合同”案：称呼与事实
+    #### 营业目的 | Whether the Principal Is in Business
+      [例] 同时为多家公司建站的开发者
+      [易错点] 凭一项因素定性：选项抓住一项事实下结论：“合同明确约定他是独立承揽人”（the contract designated him an independent contractor）、“他用的是自己的工具”“他按小时领工资”。任何一项都不单独起决定作用；合同的称呼尤其不能压倒实际的做法。答题时把指向两边的事实都列出来
+      [加州] 加州：ABC 检验与普通法标准：加州在工资工时和失业保险等劳动法问题上适用 ABC 检验（Dynamex Operations West, Inc. v. Superior Court；Cal. Lab. Code § 2775）：用工方须证明三点，才能把劳动者当作独立承揽人，即劳动者不受用工方的控制和指挥，所做的工作不属于用工方
+## F.5 对独立承揽人侵权的责任 | Liability for Torts of Independent Contractors
+      规则：委托人对独立承揽人（independent contractor）的侵权原则上不负替代责任（vicarious liability）。例外有三种：工作属于固有危险活动；委托人负有不可委托的义务；委托人使第三人合理相信承揽人是自己的雇员或代理人。此外，委托人在选任、指示或者行使保留的控制权时有过失的，为自己的过失负直接责任（direct liability）。 / One who hires an independent contractor is generally not vicariously liable for the contractor's torts. The hirer is vicariously liable, however, if the work is inherently dangerous, the hirer owes a nondelegable duty, or the hirer has held the contractor out as its employee or agent. The hirer is also directly liable for its own negligence in selecting, instructing, or supervising the contractor.
+      [图 flow] 委托人对独立承揽人侵权的责任
+    #### 原则及其理由 | The General Rule and Its Rationale
+      [例] 油漆工买漆路上撞人
+    #### 固有危险活动 | Inherently Dangerous Activities
+      [图 ladder] 工作的危险程度与委托人的责任
+      [例] 住宅区旁外包的爆破
+      [图 relation] 外包爆破：两层责任
+    #### 不可委托的义务 | Nondelegable Duties
+      [图 columns] 不可委托的义务与可以委托的事项
+      [例] 酒店翻修泳池未设围挡
+      [图 relation] 酒店泳池案：对外责任与对内补偿
+      [例] 临街修屋顶掉下木料
+      [例] 超市把自动扶梯的维保外包
+      [例] 摩托车赛的驻场急救
+      [图 relation] 急救过失案：谁为急救员负责
+    #### 附带过失 | Collateral Negligence
+    #### 表见代理 | Apparent Agency
+      [图 elements] 表见代理的要件 Apparent Agency
+      [图 columns] 追究特许人或品牌方的三条途径
+      [例] 连锁招牌下的加盟店
+      [例] 印着厂家标志的安装商
+      [图 relation] 厂家标志下的安装商
+    #### 委托人自己的过失 | The Hirer's Own Negligence
+      [例] 撬松后留在原处的露台木板
+      [图 relation] 露台木板案：两个人各自的过失
+      [易错点] 认真挑选承揽人：选项说“委托人已经认真挑选了信誉最好的承揽人”（exercised reasonable care in selecting a reputable contractor），所以不负责。选任上尽到合理注意，只能排除过失选任这一项直接责任，排除不了不可委托的义务和异常危险活动下的替代责任。反过来，案件
+      [易错点] 把补偿条款当作原告胜诉的理由：酒店与承揽人的合同里有补偿条款，选项说“因为承揽人同意补偿酒店（because the contractor agreed to indemnify the hotel），所以住客可以向酒店请求”，或者“因为有补偿条款，所以酒店不必向住客赔偿”。两种说法都错。住客能够向酒店请求，依据是酒店不可委托的
+      [加州] 加州：特别危险原则与 Privette 规则：加州把固有危险活动的例外称为特别危险原则（peculiar risk doctrine）：工作带有特别的危险的，委托人要为承揽人的过失对第三人负替代责任。但受害人是承揽人自己的雇员时，Privette v. Superior Court 确立了相反的推定：雇员只能获得工伤赔偿，原则上不能再向委托人请
+      [补充] 与中国法的对照
+
+===== G-1.md =====
+# G 多名被告的责任 | Liability of Multiple Defendants
+      导语：同一项损害常常有不止一名责任人。本章先讲原告可以向每一名被告请求多少，即连带责任（joint and several liability）与按份责任（several liability）的区别；再讲被告赔偿之后怎样在内部结算，即全部转移的补偿（indemnity）和按份额调整的分担（contribution）；最后讲三类特别规则，它们使被告为并非自己亲手造成、或者无法证明由自己造成的损害负责：选择责任（alternative liability）、共同事业（joint enterprise）与协同侵权（concert of action）、市场份额责任（market share liability）。因他人行为而负责的各种关系见 F，原告自己有过失时的扣减见 D.1。
+      [图 tree] 多名被告责任的三个问题
+    #### 默认适用的规则 | Default Rules on the MBE
+    #### 对外责任与内部结算 | Liability to the Plaintiff and Allocation Among Defendants
+    #### 分析顺序 | Order of Analysis
+## G.1 连带责任 | Joint and Several Liability
+      规则：两名以上被告的侵权行为各自都是同一项不可分割损害的原因时，各被告对全部损害负连带责任：原告可以向其中任何一人请求全部赔偿，但总共只能受偿一次。损害可以分割的，各被告只对自己造成的部分负责；被告协同行动的，不论损害能否分割，都对全部损害连带负责。 / When the tortious conduct of each of two or more defendants is a legal cause of a single, indivisible harm, each defendant is jointly and severally liable for the entire harm; the plaintiff may recover the full amount from any one of them but is entitled to only one satisfaction. When the harm is divisible, each defendant is liable only for the part he caused, unless the defendants acted in concert.
+      [图 flow] 多名被告的责任形式 Joint or Several Liability
+    #### 连带责任的含义 | Meaning of Joint and Several Liability
+      [例] 路口的先后两次碰撞
+      [图 relation] 路口碰撞案：对外连带，对内分担
+    #### 不可分割的损害 | Indivisible Harm
+      [例] 混合污染的水井
+      [图 relation] 混合污染的水井 Indivisible Harm
+    #### 可以分割的损害 | Divisible Harm and Apportionment
+      [例] 左臂与右腿
+      [例] 车祸之后的误诊
+      [图 columns] 损害能否分割 Divisible or Indivisible Harm
+    #### 协同行动与替代责任 | Concerted Action and Vicarious Liability
+    #### 与比较过失的结合 | Interaction with Comparative Negligence
+      [表] 连带责任与按份责任的计算（5 行：原告可以向甲请求、原告可以向乙请求、原告总共可以受偿、一名被告无力支付insolvent defendant、何时适用）
+      [例] 四岁幼童与三名被告
+    #### 按份责任与各州的改革 | Several Liability and Statutory Reform
+      [图 columns] 各州对连带责任的三类立法
+      [易错点] 可以追回的数额与最终负担的数额：题目可能问原告可以向某一名被告追回多少（the most the plaintiff can recover from that defendant），也可能问这名被告最终负担多少（the defendant's ultimate share）。在连带责任下，前者是扣除原告过错之后的全部数额，后者才
+      [易错点] 扣减的只是原告自己的过错：计算时容易漏掉第一步，直接让原告向被告请求全额。损害为 10 万美元、原告自己的过错为 10% 的，可以请求的是 9 万美元，不是 10 万美元。相反的错误是多扣：把父母、配偶或者同车司机的过错也从原告的赔偿里扣掉。这些人的过失不归于原告，他们的过错比例只影响被告之间的分担。 / The plain
+      [易错点] 以没有合谋或份额不明为抗辩：被告主张双方没有协同行动（did not act in concert），或者原告证明不了各人造成了多少损害（cannot show how much each defendant contributed），都不能免除连带责任。连带责任的依据是损害不可分割；份额查不清，正是不可分割的表现。只有被告自
+      [加州] 非经济损害按份负责：加州采用纯粹比较过失（Li v. Yellow Cab Co.，1975 年），并在 American Motorcycle Ass'n v. Superior Court（1978 年）中保留了连带责任。1986 年选民通过的第 51 号提案（Proposition 51）缩小了连带责任的范围，现
+      [补充] 与中国法的对照
+## G.2 补偿 | Indemnity
+      规则：补偿把一名责任人向原告承担的赔偿全部转给另一名责任人。请求补偿的依据主要有三种：对方以合同承诺补偿；请求人只是依替代责任为对方的侵权行为负责；请求人只是作为销售者对对方供应的缺陷产品负责，本人没有独立过错。 / Indemnity shifts the entire loss from one who has been required to pay it to another who should bear it. A person who has discharged the liability is entitled to indemnity if the indemnitor agreed by contract to indemnify him, or if he was liable only vicariously for the indemnitor's tort or only as the seller of a product supplied by the indemnitor and was not independently culpable.
+      [图 tree] 补偿请求权的依据 Bases of Indemnity
+    #### 补偿的含义 | Nature of Indemnity
+    #### 替代责任 | Vicarious Liability
+      [例] 快递公司与闯红灯的司机
+    #### 产品分销链 | Chain of Distribution
+      [例] 五金店与断裂的电锯
+      [例] 接到投诉后继续销售
+      [例] 有缺陷的飞机引擎
+      [图 relation] 引擎坠毁案：先赔偿，后补偿
+      [图 columns] 补偿还是分担：有无独立过错
+    #### 合同约定的补偿 | Contractual Indemnity
+      [例] 商场与扶梯维修公司
+    #### 其他情形 | Other Grounds for Indemnity
+      [例] 受指示砍树的伐木人
+    #### 主动过失与被动过失 | Active and Passive Negligence
+      [易错点] 有独立过错的销售者：没有过错的零售商向制造商请求的是全部补偿（full indemnity），不是按比例分担（contribution in proportion to fault），也不是各担一半。零售商对原告负严格责任，不等于它有过错。反过来，零售商自己有过失的，例如接到投诉仍然出售、没有做合理的检查、安装时损坏了
+      [易错点] 用内部约定对抗原告：委托人或者发包人主张合同已经约定由承揽人负责（the contractor agreed to assume all liability），所以自己不负责，这一抗辩不成立。补偿条款和法定的补偿请求权都只调整被告之间的关系。原告可以照常向依法应当负责的一方请求全部赔偿，这一方赔偿之后再向对方追偿；对方
+      [补充] 与中国法的对照
+## G.3 分担 | Contribution
+      规则：两名以上的人对同一损害都向原告负责，其中一人支付的数额超过自己应当负担的份额的，可以就超出的部分向其他责任人请求分担。多数法域按过错比例确定各人的份额，少数法域按人数平均。 / When two or more persons are liable to the same plaintiff for the same harm, one who has paid more than his share of the common liability is entitled to contribution from the others, limited to the amount paid in excess of his own share. Most jurisdictions determine the shares by comparative fault; a minority divides the liability equally among the tortfeasors.
+      [图 elements] 分担请求权的要件 Elements of Contribution
+    #### 分担的含义 | Nature of Contribution
+    #### 要件与限制 | Requirements and Limits
+    #### 份额的确定 | Determining the Shares
+      [例] 两家工厂与养殖场
+      [图 columns] 确定份额的两种方法
+      [图 flow] 分担数额的计算步骤
+      [例] 邻居与十七岁的司机
+    #### 和解与免除 | Settlement and Release
+      [表] 一名被告先行和解的三种处理（3 行：按和解金额扣减，保留分担pro tanto credit with contribution、按和解金额扣减，善意和解阻断分担pro tanto credit without contribution、按和解方的过错份额扣减proporti）
+      [例] 先行和解的被告
+    #### 补偿与分担的区别 | Indemnity and Contribution Compared
+      [表] 补偿与分担（4 行：转移的数额amount shifted、请求人的地位claimant's position、典型情形typical cases、对原告的效力effect on the plaintiff）
+      [易错点] 把分担当作对原告的抗辩：常见的错误选项让原告只能向过错 30% 的被告请求 30% 的损害，理由是这名被告的过错较小（because he was only 30 percent at fault），或者另一名被告才是主要的过错方。在连带责任下，这些都不是对原告的抗辩。被告先向原告付清可以获赔的全部数额，再依分担向其他责任
+      [加州] 比较补偿与善意和解：加州的成文法原本只规定共同判决债务人之间按人数平均分担（CCP § 875、§ 876）。加州最高法院在 American Motorcycle Ass'n v. Superior Court（1978 年）中另外创设了比较衡平补偿（comparative equitable indemnity）：
+## G.4 选择责任 | Alternative Liability
+      规则：两名以上被告的行为都构成侵权，原告的损害确由其中一人造成，却无法查明是哪一人的，因果关系的证明责任转移给各被告：每名被告须证明损害不是自己造成的，不能证明的被告对全部损害负连带责任。 / When the conduct of two or more defendants is tortious, and the plaintiff proves that the harm was caused by only one of them but cannot show which one, the burden shifts to each defendant to prove that he did not cause the harm. Defendants who fail to carry that burden are jointly and severally liable.
+      [图 elements] 选择责任的适用条件 Alternative Liability
+    #### 举证规则的例外 | Exception to the Plaintiff's Burden on Causation
+    #### 适用条件 | Requirements
+      [例] 屋顶上的两名工人
+      [例] 扔木板的人与扫地的人
+    #### 效果与理由 | Effect and Rationale
+    #### 不适用的情形 | When the Burden Does Not Shift
+      [例] 三位家长的义卖饼干
+      [例] 酒店窗口飞出的椅子
+      [图 flow] 致害人不明时的判断顺序
+    #### 与相邻规则的区别 | Related Doctrines Distinguished
+      [表] 原因竞合或致害人不明时的五种规则（5 行：实质因素检验substantial factor test、选择责任alternative liability、协同侵权concert of action、事实自证res ipsa loquitur、市场份额责任market share l）
+      [易错点] 每一名被告与其中一人：题干写明每一名被告都有过失（each of the defendants was negligent）的，才适用选择责任。题干只说其中有人有过失（someone was negligent 或者 one of them was negligent）的，证明责任不转移，原告败诉。飞出椅子的酒店、分头烤
+      [易错点] 一人致害与数人共同致害：选择责任只用于损害出自其中一人之手、却查不清是谁的案件。两名被告的过失都实际参与造成了同一项不可分割的损害的，例如两车先后撞上原告造成一处骨折，每个人都是事实原因，直接负连带责任（见 G.1），不需要转移证明责任，被告也不能用各自的份额查不清来脱身。两个原因各自足以造成全部损害的，用实质因素检验（s
+      [补充] 与中国法的对照
+## G.5 共同事业 | Joint Enterprise
+      规则：共同事业的成员在事业范围内有过失的，其他成员对由此造成的损害负替代责任。共同事业须同时具备四项要件：成员之间有明示或默示的协议，有共同的目的，对该目的有共同的金钱利益，各成员对事业的进行有平等的控制权。与此不同，按共同的计划实施侵权行为或者明知而帮助他人侵权的，构成协同侵权，全体对全部损害负连带责任。 / Each member of a joint enterprise is vicariously liable for the negligence of another member acting within its scope; a joint enterprise requires (1) an agreement, express or implied, (2) a common purpose, (3) a community of pecuniary interest in that purpose, and (4) an equal right of control. Persons who act in concert, by common plan or by knowingly giving substantial assistance or encouragement, are jointly and severally liable for the resulting harm.
+      [图 elements] 共同事业的四项要件 Joint Enterprise
+    #### 四项要件 | Elements of a Joint Enterprise
+      [例] 邻居拼车看球赛
+      [例] 合伙进货途中的车祸
+      [图 relation] 合伙进货案：过失的归责
+    #### 法律效果 | Effect of a Joint Enterprise
+      [例] 受伤的合伙人
+    #### 协同侵权 | Concert of Action
+      [图 columns] 协同侵权的两种形态 Concert of Action
+      [例] 公路上的飙车
+      [例] 分头烤制与事先约定
+      [例] 互不相识的两名司机
+    #### 共同事业与协同侵权的区别 | Joint Enterprise and Concert of Action Compared
+      [表] 共同事业与协同侵权（4 行：约定的内容subject of the agreement、成立的条件requirements、责任的依据basis of liability、典型事实typical facts）
+      [易错点] 合法事业与侵权计划：共同事业中，成员约定的是一项合法的事业，归责的是事业进行中发生的过失。成员约定去做的事情本身就是侵权的，例如约定飙车、合伙殴打他人，应当按协同侵权分析，不需要金钱利益和平等的控制权。把飙车的两人说成共同事业（joint enterprise），或者因为两个合伙人没有共同的侵权计划就否定归责，都混淆了
+      [易错点] 同乘一车不等于共同事业：朋友结伴出游、邻居拼车、家人同行，即使轮流开车、平摊油费（shared the cost of gas），也不是共同事业，因为没有共同的金钱利益。乘客不为司机的过失负责，司机的过失也不归于乘客；乘客向第三人请求赔偿时，赔偿不因司机的过失而扣减。 / Companions on a social tr
+      [补充] 与中国法的对照
+## G.6 市场份额责任 | Market Share Liability
+      规则：原告因同质产品受害，并非由于自己的过错而无法确定产品出自哪一家生产者的，少数法域允许原告起诉在相关市场上占相当份额的生产者。每名被告按自己的市场份额对原告的损害负按份责任；能证明自己不可能生产致害产品的，不负责任。 / When a plaintiff is injured by a fungible product and, through no fault of her own, cannot identify the manufacturer of the unit that caused the harm, a minority of jurisdictions permit her to sue the manufacturers of a substantial share of the market. Each defendant is severally liable for the portion of the damages equal to its market share, unless it proves that it could not have made the product that injured her.
+    #### 产生的背景 | Origin in the DES Cases
+      [图 timeline] DES 案件的经过
+    #### 适用条件 | Requirements
+      [图 elements] 市场份额责任的适用条件
+    #### 责任的范围 | Extent of Liability
+      [例] 占八成市场的五家药厂
+      [例] 尚未投产的药厂
+      [例] 配方不同或留有药瓶
+    #### 各州的分歧 | Division Among the States
+      [图 columns] 选择责任与市场份额责任
+      [易错点] 把市场份额责任当作连带责任：市场份额责任下，占 20% 市场的被告只赔 20%。说每名被告都要对全部损害负责（liable for the plaintiff's entire damages）、或者被告之间负连带责任（jointly and severally liable）的选项是错的，那是选择责任的效果。说原告必须把全部
+      [加州] 市场份额责任在加州：市场份额责任由加州最高法院在 Sindell v. Abbott Laboratories（1980 年）中创设。多数州仍然要求原告证明致害产品出自具体的被告，不承认这一理论。加州适用时，各被告只按自己的市场份额分别负责，不为其余生产者的份额负连带责任；在案的被告没有占满全部市场的，差额由原告承担（
+
+===== H-1.md =====
+# H 经济侵权与其他侵权 | Economic and Other Torts
+      导语：本章的六类侵权保护的不是身体和有形财产，而是名誉、隐私、商业关系、交易中的信赖以及土地的使用与享用。先讲诽谤（defamation）和与它相邻的有害虚假陈述（injurious falsehood），再讲侵害隐私（invasion of privacy）的四种形态，然后是故意干扰商业关系（intentional interference with business relations）、故意与过失虚假陈述（misrepresentation），最后是妨害（nuisance）。这些利益受损时对应的诉因各不相同，要求的传播范围、主观过错和损害证明也不同。诽谤和隐私侵权以言论为责任依据，还受第一修正案（First Amendment）限制，宪法层面的规则见 conlaw:P.1。
+      [图 tree] 第 H 章的结构：受保护的利益与对应的侵权
+    #### 六类侵权的比较 | The Six Torts Compared
+      [表] 六类侵权的比较（6 行：诽谤defamation、有害虚假陈述injurious falsehood、侵害隐私invasion of privacy、故意干扰商业关系interference with business relations、虚假陈述misrepre）
+    #### 分析顺序 | Order of Analysis
+## H.1 诽谤 | Defamation
+      规则：被告向原告以外的第三人传播（publication）关于原告的、虚假的诽谤性事实陈述，对此具有法律要求的过错，并且陈述本身可诉或者造成了特别损害（special damages）的，构成诽谤（defamation）。原告是公职人员（public official）或公众人物（public figure）的，还须以清楚且令人信服的证据（clear and convincing evidence）证明被告有实际恶意（actual malice）。 / To establish defamation, the plaintiff must prove (1) a false and defamatory statement of fact of and concerning the plaintiff, (2) an unprivileged publication of that statement to a third person, (3) fault amounting at least to negligence on the part of the publisher, and (4) either a statement actionable without proof of special harm or special harm caused by the publication. A public official or public figure must also prove actual malice by clear and convincing evidence.
+      [图 elements] 诽谤的初步证明 Elements of Defamation
+      [例] 只对本人说与发给同事
+    #### 诽谤性 | Defamatory Meaning
+      [例] 男高音被说成男低音
+      [例] 离婚后脾气变坏
+    #### 事实陈述与意见 | Statements of Fact and Opinion
+      [图 columns] 事实陈述与意见 Fact and Opinion
+      [例] 抗议标语上的“杀人犯”
+      [例] 美食博主的两种写法
+    #### 虚假 | Falsity
+    #### 关于原告 | Of and Concerning the Plaintiff
+      [表] 针对群体的陈述能否指向个人（7 行：“所有律师都骗人”、“这家厂的工人都偷东西”、“这家店的 5 名收银员全是贼”、“这 5 名收银员里有 1 个是贼”、“他们两人里有一个偷了钱”、“这 100 人里有几个偷钱”、“法官都是骗子”）
+      [例] 小镇唯一的法官
+      [例] 主厨去世后的谣言
+      [图 timeline] 主厨案：发表时间决定有无诽谤之诉
+    #### 传播 | Publication
+      [例] 薄隔板后的指责
+      [图 flow] 判断传播是否成立 Publication
+      [例] 隔音会议室与方言
+      [例] 没有人相信的纵火指控
+    #### 转述者与二次发行者 | Republishers and Distributors
+      [表] 传播链上各主体的责任（5 行：原始发表者original publisher、转述者republisher、二次发行者secondary publisher, distributor、传输通道conduit、网络平台interactive computer servic）
+      [例] 家长群发的婚外情传闻
+      [图 relation] 转述链上的独立责任 Republication
+      [易错点] 原诽谤者与报社各自的传播：员工对记者说了诽谤老板的话，报纸随后刊登。员工把话告诉记者时，他的传播已经完成；报纸刊登是报社另外实施的转述，报社要为自己的传播负责。选项说报社“只是如实转述了员工的原话”（merely reported accurately what the employee said），这不是免责理由：转述规则
+    #### 过错与损害概览 | Fault and Damages in Outline
+    #### 救济与减轻赔偿 | Remedies and Mitigation
+    #### 与相邻侵权的区别 | Related Torts Distinguished
+      [表] 诽谤与相邻侵权的区别（5 行：诽谤defamation、有害虚假陈述injurious falsehood（H.2）、虚假形象false light（H.3(b)）、公开私人事实public disclosure of private facts（H.3(d)）、故意造）
+      [表] 四种隐私侵权的要点（4 行：盗用姓名或肖像appropriation、虚假形象false light、侵扰独处intrusion upon seclusion、公开私人事实public disclosure of private facts）
+      [易错点] 意见的标签：选项说陈述以“我认为”（in my opinion）开头、登在社论版或者文末注明“纯属个人看法”，所以不构成诽谤，是错的。标签不起作用，要看陈述是否暗示了可以证明真假的事实。反过来，选项说抗议标语上的“杀人犯”指控了犯罪、所以当然成立诽谤，也是错的：合理的读者把它理解为修辞夸张（rhetorical
+      [易错点] 在场与听懂：有第三人在场不等于传播。选项说“当时房间里还有别人，所以传播成立”（because other people were present），要先看那些人有没有听到并且听懂。“被告是私下说的”（spoke in private）也不当然排除传播：隔墙有人、高声喧哗而可以预见被第三人听见的，是过失传播。听
+      [易错点] 注明来源的转述：“我只是转述听来的话”（I am only repeating what I heard）、“据说”（allegedly）、“我不知道是真是假”在诽谤法上没有免责效力。转述者要证明的真实是被转述的内容属实，不是确实有人这样说过。例外只有公正报道特权（对官方程序和公开会议的公正、准确报道）和极少数州的
+      [加州] 加州：成文法定义、时效与存续：加州把诽谤规定在民法典里，规则与多数州大体一致，下面几处要单独掌握。 / In California, libel and slander are defined by statute (Cal. Civ. Code §§ 45-46), the limitations period is one 
+      [补充] 证据法上的两处衔接
+      [补充] 与中国法的对照
+  ### H.1(a) 口头诽谤与书面诽谤 | Slander and Libel
+      规则：书面诽谤（libel）是以文字、印刷、图像等有固定形态的方式传播的诽谤，普通法推定损害，原告不必证明具体损失。口头诽谤（slander）是以言语、手势等转瞬即逝的形式传播的诽谤，原告必须证明特别损害；陈述属于四类本身可诉的口头诽谤（slander per se）的，同样推定损害。 / Libel is defamation published in written, printed, or other relatively permanent form and is actionable without proof of special harm. Slander is defamation published by spoken words or transitory gestures and is actionable only on proof of special damages, unless it is slander per se: a statement imputing a serious crime, a loathsome disease, a matter incompatible with the plaintiff's business, trade, profession, or office, or serious sexual misconduct.
+      [图 tree] 诽谤的形式与损害证明 Libel and Slander
+    #### 书面与口头的区分 | Distinguishing Libel from Slander
+      [表] 四种情形的损害证明（4 行：口头诽谤slander、本身可诉的口头诽谤slander per se、书面诽谤libel、须借助外部事实的书面诽谤libel per quod）
+      [例] 聚会上的话与群发的邮件
+    #### 特别损害 | Special Damages
+      [例] 气得失眠
+    #### 本身可诉的口头诽谤 | Slander Per Se
+      [图 elements] 四类本身可诉的口头诽谤 Slander Per Se
+      [例] 晚宴上指责医生
+    #### 须借助外部事实的书面诽谤 | Libel Per Quod
+      [例] 双胞胎的喜讯
+      [易错点] 没有外部事实的题目：libel per quod 规则各州采纳不一。题目没有给出“要结合外部事实才看得出贬义”的情节时，直接按书面诽谤推定损害作答，不要因为原告没有金钱损失就认定他败诉。选项说“原告没有证明特别损害，所以败诉”（because the plaintiff proved no special damage
+    #### 赔偿的种类 | Types of Damages
+      [表] 诽谤案件中的赔偿（4 行：一般损害general damages、特别损害special damages、名义赔偿nominal damages、惩罚性赔偿punitive damages）
+    #### 推定损害的限度 | Limits of Presumed Damages
+      [例] 不影响录用的邮件
+      [例] 候选人与诚实相信的编辑
+      [易错点] 推定损害不等于胜诉：陈述落入本身可诉的类别或者属于书面诽谤，只说明原告不必证明特别损害。选项说“这是本身可诉的诽谤，所以原告胜诉”（because the statement was slander per se），漏掉了虚假、传播和过错。原告是公职人员、候选人或公众人物的，仍须证明实际恶意；原告是私人的，仍须证明被告
+      [加州] 加州：字面没有贬义的书面陈述：Cal. Civ. Code § 45a 区分字面诽谤（libel on its face）与要借助外部事实的书面诽谤。陈述不借助解释性的外部事实就具有诽谤性的，是字面诽谤，推定损害；字面没有贬义的，原告必须主张并证明特别损害，即财产、营业、职业上的损失。多数规则对书面诽谤一律不要求特别损害，加州在
+      [加州] 加州：广播与更正要求：加州在两点上与通行规则不同。第一，Cal. Civ. Code § 46 把通过广播口头发表的诽谤归为口头诽谤，多数法院则按书面诽谤处理；§ 46 列举的本身可诉的类别与普通法的四类大体相同。第二，依 Cal. Civ. Code § 48a，原告起诉报纸等新闻出版物或广播电台的，应当在得知发表后 
+  ### H.1(b) 原告身份与过错的宪法要求 | Constitutional Requirements for Plaintiff Status and Fault
+      规则：原告是公职人员（public official）或公众人物（public figure）的，必须以清楚且令人信服的证据证明被告有实际恶意（actual malice），即明知陈述虚假，或者对其真假轻率漠视。原告是私人、陈述涉及公共关切事项（matter of public concern）的，须证明陈述虚假和被告至少有过失；只证明过失的，限于就实际损害获赔，证明实际恶意才能获得推定损害和惩罚性赔偿。原告是私人、陈述只涉及私人事项的，不证明实际恶意也可以获得推定损害和惩罚性赔偿。 / A public official or public figure must prove by clear and convincing evidence that the defendant acted with actual malice: knowledge that the statement was false or reckless disregard of whether it was false. A private figure suing on a matter of public concern must prove falsity and at least negligence, and may recover presumed or punitive damages only on proof of actual malice; on a purely private matter, actual malice is not required for those damages.
+      [图 flow] 原告身份与言论性质 Plaintiff Status
+      [表] 原告身份、言论性质与宪法要求（3 行：公职人员、公众人物public official, public figure、私人原告，公共关切事项private figure, public concern、私人原告，纯粹私人事项private figure, private con）
+      [图 timeline] 第一修正案诽谤规则的形成
+    #### 公职人员 | Public Officials
+    #### 公众人物 | Public Figures
+    #### 实际恶意 | Actual Malice
+      [图 columns] 实际恶意的证明 Actual Malice
+      [例] 匿名电话与市议员
+      [例] 查过档案仍然照登
+      [易错点] 没有核实不等于实际恶意：题目写记者“只凭一个消息来源、没有核实就发稿”（unreasonably failed to investigate），或者说一个谨慎的记者本来会去核实，描述的都是过失，不是实际恶意。题目写被告“诚实相信属实”（honestly believed it was true）的，被告没有实际恶意，公职人
+      [易错点] 实际恶意与敌意：实际恶意只问被告对真假的认识，不问动机。选项说“被告一向憎恨原告，所以有实际恶意”（acted out of hatred or ill will），混淆了实际恶意与普通法上的恶意。反过来，被告没有任何敌意、只是为了赶新闻，但明知内容是假的，照样有实际恶意。 / Actual malice conc
+    #### 私人原告与公共关切事项 | Private Plaintiffs and Matters of Public Concern
+      [表] 实际损害与特别损害的区别（4 行：来源、作用、范围、精神痛苦）
+      [例] 同一篇报道里的两个原告
+      [例] 湖边的水管
+    #### 私人原告与私人事项 | Private Plaintiffs and Matters of Private Concern
+      [图 ladder] 过错的四个层次 Levels of Fault
+    #### 公共关切事项的判断 | Identifying a Matter of Public Concern
+    #### 媒体被告与非媒体被告 | Media and Nonmedia Defendants
+      [加州] 加州：私人原告的过错标准：加州对私人原告采用过失标准，陈述涉及公共利益时也是如此；加州最高法院拒绝让媒体在报道公共事务时享有一般性的有条件特权（Brown v. Kelly Broadcasting Co.）。加州也不为转述针对私人的指控承认中立报道特权（Khawar v. Globe International, Inc.
+  ### H.1(c) 诽谤的抗辩与绝对特权 | Defamation Defenses and Absolute Privilege
+      规则：真实（truth）、原告的同意（consent）和绝对特权（absolute privilege）都是诽谤的完全抗辩（complete defense）。绝对特权保护特定场合和身份下的陈述，即使被告明知虚假或者出于恶意，也不负诽谤责任；它适用于司法程序、立法程序、行政官员的职务陈述、配偶之间的交流以及法律要求作出的发表。 / Truth is a complete defense to defamation, as is the plaintiff's consent to the publication. An absolute privilege bars liability even if the defendant knew the statement was false or acted with ill will; it covers statements made in judicial and legislative proceedings, statements by executive officers in the performance of their official duties, communications between spouses, and publications required by law.
+      [图 tree] 诽谤的抗辩 Defenses to Defamation
+    #### 真实 | Truth
+      [表] 主旨真实与实质虚假（5 行：“他大二第二学期统计课不及格”、“他偷了 1,000 美元”、“他贪污了 10 万”、“他持枪抢过银行”、“他是个酒鬼”）
+      [例] 酒鬼与吸毒
+      [例] 挂科的学期
+      [图 relation] 转述与主旨真实 Substantial Truth
+    #### 同意 | Consent
+      [例] 替教授询问的组织
+      [图 relation] 应原告一方的询问作答 Consent
+    #### 绝对特权 | Absolute Privilege
+      [例] 法庭上的证词与次日的群发
+      [图 timeline] 同一句话，两个场合
+      [易错点] 立法听证中的证人：按重述，证人在立法程序中作证，陈述与程序有某种关联的，享有绝对特权。少数法院认为市议会一类的听证没有宣誓、传唤和司法监督，只给有条件特权。题目没有给出额外信息时，按重述的绝对特权作答。选项说“证人明知陈述虚假，所以特权丧失”（because the witness knew the statemen
+      [易错点] 特权附着于场合：绝对特权附着于场合，不附着于说话的人。法官、律师、议员、证人离开了程序，在庭外、会外重复同样的话（repeated the statement to a reporter），就没有绝对特权；能否免责要另看有条件特权、公正报道特权或真实抗辩。反过来，在程序之内，说话人怀有多大的恶意都不影响特权。 / 
+      [加州] 加州：诉讼特权：Cal. Civ. Code § 47(b) 规定的诉讼特权（litigation privilege）保护在立法程序、司法程序和其他法定的官方程序中所作的发表。按 Silberg v. Anderson 的表述，它适用于诉讼当事人或其他依法参与程序的人，在司法或准司法程序中，为实现诉讼目的而作的、
+  ### H.1(d) 有条件特权 | Qualified Privilege
+      规则：被告合理地相信陈述关系到自己、听者、第三人或公众的重要利益，并且向适当的对象作出的，享有有条件特权（qualified privilege）。特权因滥用而丧失：被告明知陈述虚假或者对真假轻率漠视，传播超出必要的范围，或者为了与特权目的无关的目的发表。 / A qualified privilege protects a defamatory statement made on an occasion where the publisher reasonably believes that the statement affects a sufficiently important interest of the publisher, the recipient, a third person, or the public, and that the recipient is a proper person to receive it. The privilege is lost if it is abused: by knowledge or reckless disregard of falsity, by excessive publication, or by publication for an improper purpose.
+      [图 flow] 有条件特权的分析顺序 Qualified Privilege
+    #### 成立条件 | Requirements
+    #### 受保护的场合 | Privileged Occasions
+      [例] 背景调查中的报销款
+      [例] 面试官的追问
+      [例] 向警察指认嫌疑人
+    #### 公正报道特权 | Fair Report Privilege
+    #### 特权的丧失 | Abuse of the Privilege
+      [表] 滥用有条件特权的情形（4 行：明知虚假或轻率漠视knowledge or reckless disregard of falsity、过度传播excessive publication、不当目的improper purpose、不必要的内容unnecessary mat）
+      [例] 明知审计结论
+      [例] 群发给同行
+    #### 举证顺序 | Burden of Proof
+    #### 同意与两种特权的比较 | Consent and the Privileges Compared
+      [图 columns] 应询问作答的三种情形
+      [表] 绝对特权与有条件特权的比较（5 行：依据、典型场合、明知虚假、其他丧失事由、举证）
+      [易错点] 把恶意理解为敌意：使有条件特权丧失的恶意，是指被告明知陈述虚假或者对真假轻率漠视，不是指他讨厌原告。选项说“被告没有作合理的调查，所以特权丧失”（because the defendant failed to make a reasonable investigation），按重述的标准是错的，过失不足以构成滥用。选
+      [易错点] 特权成立不等于陈述真实：背景调查中的陈述事后被证明不实（later proved to be false），并不使特权丧失；特权保护的正是善意说出的不实之词。分析时先确认被告有有条件特权，再看有没有明知虚假、严重怀疑或过度传播使它丧失。陈述属实的，直接适用真实抗辩，不必讨论特权。 / A statement made on
+      [加州] 加州：共同利益特权与公正报道：Cal. Civ. Code § 47(c) 规定了共同利益特权（common-interest privilege）：没有恶意地向有利害关系的人所作的沟通受保护。条文明确包括现任或前任雇主应潜在雇主的请求，依据可信的证据、没有恶意地说明求职者的工作表现和任职资格。与重述不同，这里的恶意既指出于仇恨
+
+===== H-2.md =====
+## H.2 有害虚假陈述：商业诋毁与所有权诋毁 | Injurious Falsehood: Trade Libel and Slander of Title
+      规则：被告向第三人传播关于原告的财产权属或者产品、服务质量的虚假陈述，明知陈述虚假或者对其真假轻率漠视，并且意图使原告的经济利益受损，或者应当认识到可能造成这种损害的，对原告因此遭受的金钱损失承担责任。损害不予推定，原告必须证明实际的金钱损失。 / One who publishes a false statement harmful to the interests of another is subject to liability for pecuniary loss resulting to the other if (a) he intends the publication to harm the other's pecuniary interests, or either recognizes or should recognize that it is likely to do so, and (b) he knows that the statement is false or acts in reckless disregard of its truth or falsity. Damages are never presumed; the plaintiff must prove special damages.
+      [图 relation] 有害虚假陈述中的三方关系
+      [图 tree] 有害虚假陈述的形态
+      [图 elements] 有害虚假陈述的四个要件
+    #### 所有权诋毁
+      [例] 对邻居土地的虚假主张
+    #### 商业诋毁
+      [例] 滤芯“含铅超标”的帖子
+      [例] 说不出具体损失的原告
+    #### 与诽谤的区别
+      [表] 诽谤与有害虚假陈述的比较（6 行：受保护的利益、陈述的内容、口头与书面之分、损害、过错、原告死亡）
+      [例] 骂老板是骗子的帖子
+    #### 虚假的事实陈述
+    #### 传播
+    #### 过错
+      [例] 未经复核的自测视频
+    #### 金钱损失
+      [图 columns] 金钱损失的证明
+    #### 特权与抗辩
+    #### 相邻诉因的选择
+      [例] 伪造的手术死亡率
+      [表] 伪造死亡率一例中的各个诉因（4 行：商业诋毁、所有权诋毁、故意虚假陈述（见 H.5(a)）、干扰合同关系（见 H.4））
+      [易错点] 以推定损害支持商业诋毁：选择题中常见的错误选项是“陈述是书面的，所以原告不必证明损失”。这是书面诽谤的规则。商业诋毁和所有权诋毁不区分口头与书面，也从不推定损害；原告说不出具体的金钱损失，请求就不成立。
+      [易错点] 受骗的人是谁：欺诈要求原告本人信赖了被告的虚假陈述并因此受损。有害虚假陈述正好相反：听信陈述的是第三人，原告因为第三人不再与他交易而受损。被告向买方、客户或者审批机构说假话，使原告丢掉生意的，应当考虑有害虚假陈述或者干扰商业关系，不是欺诈。
+      [易错点] 只证明被告没有核实：被告未经核实就发布了不实的评价，只说明过失。诽谤之诉中，私人原告证明过失即可；有害虚假陈述一律要求明知虚假或者对真假轻率漠视。
+      [补充] 联邦法上的并行请求
+      [补充] 与中国法的对照
+## H.3 侵害隐私 | Invasion of Privacy
+      规则：侵害隐私包括四种各自独立的侵权：盗用姓名或肖像、虚假形象、侵扰独处和公开私人事实。四者保护的利益和要件各不相同，原告都不必证明金钱损失。 / The right of privacy is invaded by (a) appropriation of another's name or likeness, (b) publicity that unreasonably places another in a false light before the public, (c) unreasonable intrusion upon the seclusion of another, or (d) unreasonable publicity given to another's private life. Each is a distinct tort with its own elements, and the plaintiff need not plead or prove special damages.
+      [图 tree] 按被告的行为区分四种隐私侵权
+      [表] 四种隐私侵权的比较（4 行：盗用姓名或肖像、虚假形象、侵扰独处、公开私人事实）
+    #### 传播范围
+      [图 ladder] 各侵权对传播范围的要求
+      [例] 债主的信与橱窗告示
+    #### 内容的真假
+      [图 columns] 内容真实在各侵权中的作用
+    #### 原告的范围
+    #### 原告死亡后的请求
+      [表] 原告死亡对名誉和隐私请求的影响（4 行：死后发表的诽谤性陈述、死后发生的侵扰独处、虚假形象、公开私人事实、死后盗用姓名或肖像、生前已经发生的侵害）
+      [例] 去世作家的三项请求
+    #### 损害赔偿
+    #### 同意
+    #### 诽谤法特权的适用
+      [图 columns] 适用于隐私侵权的诽谤法特权
+      [例] 公开校董会上的报销请求
+    #### 第一修正案的限制
+      [表] 第一修正案对四种隐私侵权的限制（4 行：盗用姓名或肖像、虚假形象、侵扰独处、公开私人事实）
+      [易错点] 传播与公开：诽谤只要求向一名第三人传播，虚假形象和公开私人事实要求向公众公开。被告只把内容告诉了原告的雇主或者两三个同事的，这两种隐私侵权都不成立，但内容虚假并且有损名誉时，诽谤可以成立。反过来，侵扰独处不要求任何传播，“被告没有告诉任何人”不是抗辩。
+      [易错点] 真实和新闻价值的适用范围：真实和新闻价值都不是通用的抗辩。内容真实只能否定虚假形象；新闻价值只能否定公开私人事实和盗用姓名或肖像；对侵扰独处，两者都不起作用。题目强调“报道全部属实并且涉及公共利益”时，应当转而检查材料是怎样取得的。
+      [易错点] 家属代为起诉：选择题中常见的错误选项是，死者的配偶或子女以死者的名誉或隐私受侵害为由起诉。名誉和隐私专属本人，家属只有在自己的名誉或隐私受到侵害时才有请求。例外只有一个：死后对姓名或肖像的商业利用。
+      [补充] 与中国法的对照
+  ### H.3(a) 盗用姓名或肖像 | Appropriation of Name or Likeness
+      规则：未经同意，把他人的姓名、肖像或者其他足以识别其身份的特征用于自己的使用或利益的，构成盗用姓名或肖像。最常见的情形是用于广告或商品推销。 / One who appropriates to his own use or benefit the name or likeness of another is subject to liability to the other for invasion of his privacy. The plaintiff must show that the defendant used the plaintiff's identity, without consent, for the defendant's own advantage, commercial or otherwise.
+      [图 elements] 盗用姓名或肖像的要件
+    #### 原告的身份
+    #### 为被告自己的利益
+    #### 同意及其范围
+      [图 relation] 照片的授权链条
+      [例] 夜店里的一张照片
+    #### 新闻报道与评论中的使用
+      [图 columns] 身份的使用方式与盗用
+      [例] 网球明星喝水的照片
+      [例] 香烟广告与封面报道
+    #### 整场表演
+      [例] 十五秒的炮弹飞人
+    #### 原告死亡后的保护
+      [易错点] 用真实和名气为广告辩护：选择题中常见的两个错误选项是“照片反映的是真实情况”和“原告是公众人物，不享有隐私”。盗用不要求内容虚假，也不要求损害名誉，广告把原告拍得再光鲜也一样成立。公众人物的形象恰好最有商业价值。
+      [易错点] 媒体营利不等于商业使用：报纸、杂志、电视台都以营利为目的，但它们在报道和评论中使用他人的姓名和照片不构成盗用。判断的依据是使用的方式：是在传递关于原告的信息，还是在借原告的身份推销商品。
+      [加州] 加州的公开权：加州同时承认普通法和成文法上的请求，原告可以一并主张。
+  ### H.3(b) 虚假形象 | False Light
+      规则：被告向公众公开关于原告的内容，使原告以虚假的形象出现在公众面前，这一虚假形象会使合理的人高度反感，并且被告明知内容虚假或者对其真假轻率漠视的，构成虚假形象侵权。 / One who gives publicity to a matter concerning another that places the other before the public in a false light is subject to liability if (a) the false light would be highly offensive to a reasonable person, and (b) the actor had knowledge of or acted in reckless disregard as to the falsity of the publicized matter and the false light in which the other would be placed.
+      [图 elements] 虚假形象的四个要件
+    #### 向公众公开
+      [例] 茶水间里的谣言
+    #### 虚假的形象
+    #### 合理人高度反感
+      [例] 被写成狩猎爱好者的素食者
+    #### 过错
+      [例] 逃税专题里的画面
+      [例] 没有核实的节目组
+    #### 与诽谤的关系
+      [表] 虚假形象与诽谤的比较（5 行：保护的利益、对内容的要求、传播范围、过错、内容真实）
+      [例] 体育杂志的失实报道
+      [表] 体育杂志一例中的四个诉因（4 行：侵扰独处、公开私人事实、虚假形象、口头诽谤）
+    #### 承认这一侵权的法域
+      [易错点] 以未损害名誉否定虚假形象：选择题中常见的错误选项是“报道没有降低原告的名誉，所以原告败诉”。名誉受损是诽谤的要件，不是虚假形象的要件。虚假形象只问这一形象是否虚假，合理的人是否会高度反感。
+      [易错点] 把失实报道归入公开私人事实：虚假形象针对假的内容，公开私人事实针对真的内容。原告主张报道失实的，不能以公开私人事实起诉；原告承认内容属实的，不能以虚假形象起诉。
+  ### H.3(c) 侵扰独处 | Intrusion upon Seclusion
+      规则：被告故意侵入他人的独处空间或私人事务，无论采用物理方式还是其他方式，只要这种侵入会使合理的人高度反感，即构成侵扰独处。侵入行为完成，责任即成立，不要求公开或使用所获得的信息。 / One who intentionally intrudes, physically or otherwise, upon the solitude or seclusion of another or his private affairs or concerns, is subject to liability to the other for invasion of his privacy, if the intrusion would be highly offensive to a reasonable person. The tort is complete upon the intrusion; no publication or use of the information obtained is required.
+      [图 elements] 侵扰独处的三个要件
+    #### 侵入的方式
+      [例] 冒名套取的通话记录
+    #### 合理隐私期待
+      [图 columns] 合理隐私期待的有无
+      [例] 长焦镜头下的卧室
+      [例] 人行道上的拍摄
+    #### 合理人高度反感
+      [例] 催债电话
+    #### 与公开、真实和新闻价值的关系
+      [图 relation] 取得材料的人与发布材料的人
+      [例] 盗用密码的助手
+    #### 与侵入土地的关系
+    #### 公共场所的言论
+      [易错点] 以真实或新闻价值为侵入辩护：题目写明“发表的内容全部真实，并且涉及公共利益”，这句话排除的是虚假形象和公开私人事实，排除不了侵扰独处。此时应当看材料是怎样取得的：盗用密码、窃听、偷拍，都是侵入。
+      [易错点] 以没有公开否定侵扰：“照片从未给任何人看过”“录音没有播出”不是抗辩。侵扰独处是四种隐私侵权中唯一完全不要求传播的一种。
+  ### H.3(d) 公开私人事实 | Public Disclosure of Private Facts
+      规则：被告向公众公开他人私生活中的事实，这种公开会使合理的人高度反感，并且所公开的事项不属于公众正当关切的，构成公开私人事实。被公开的事实是真实的，真实因此不是抗辩。 / One who gives publicity to a matter concerning the private life of another is subject to liability to the other for invasion of his privacy, if the matter publicized is of a kind that (a) would be highly offensive to a reasonable person, and (b) is not of legitimate concern to the public. Because the tort rests on the disclosure of true facts, truth is not a defense.
+      [图 elements] 公开私人事实的四个要件
+    #### 真实的私密事实
+    #### 公众的正当关切
+      [图 columns] 公众正当关切的范围
+      [例] 社区义工二十年前的治疗
+      [例] “滴酒不沾”的县长候选人
+    #### 宪法对处罚真实信息的限制
+      [图 timeline] 发布真实信息的宪法判例
+      [例] 起诉书上的被害人姓名
+    #### 公共场所的新闻画面
+      [例] 街头痛哭的母亲
+      [表] 街头新闻画面在四种隐私侵权下的结论（4 行：盗用姓名或肖像、虚假形象、侵扰独处、公开私人事实）
+      [易错点] 新闻价值与实际恶意：“新闻价值是抗辩，除非被告有实际恶意”是错误的说法，它把诽谤法的概念接到了不相干的地方。实际恶意说的是被告对内容虚假的明知或轻率漠视，与公开真实信息无关。事项属于公众正当关切的，公开私人事实之诉就不成立，没有例外。
+      [易错点] 以内容真实作抗辩：真实在诽谤和虚假形象中使请求不成立，在公开私人事实中却是请求成立的前提。选择题中常见的错误选项是“报道完全属实，所以被告不承担责任”。
+## H.4 故意干扰商业关系 | Intentional Interference with Business Relations
+      规则：被告明知原告与第三人之间存在合同或商业期待，故意并且不正当地诱使或者以其他方式促使第三人违约或终止关系的，对原告因此遭受的金钱损失承担责任。被告必须是这一关系之外的人。 / One who intentionally and improperly interferes with the performance of a contract between another and a third person, by inducing or otherwise causing the third person not to perform it, or who intentionally and improperly interferes with another's prospective contractual relation, is subject to liability to the other for the resulting pecuniary loss. The defendant must know of the relationship and must be a stranger to it.
+      [图 relation] 干扰商业关系的三方结构
+      [图 elements] 干扰商业关系的五个要件
+    #### 三方结构
+      [图 relation] 合同链条上的被告
+      [例] 被迫解约的配送公司
+    #### 有效的合同或商业期待
+    #### 被告知情
+    #### 故意
+      [例] 撞伤歌手的司机
+    #### 不正当的干扰
+      [图 balance] 干扰是否不正当的衡量
+    #### 违约或关系终止
+    #### 损害赔偿
+    #### 干扰合同关系与干扰预期经济利益的区别
+      [表] 干扰合同关系与干扰预期经济利益的比较（4 行：前提关系、对手段的审查、正当竞争、独立不法行为）
+      [例] 固定价格的钢材合同
+      [例] 更低的报价
+      [易错点] 被告是合同当事人：选择题中常见的设计是，原告起诉的正是终止合同的相对人。合同当事人不履行合同，只产生合同法上的后果，不构成干扰合同。干扰之诉的被告只能是合同之外的人。
+      [易错点] 对两类关系适用同一标准：既有的定期合同与可随意解除的合同、预期交易受保护的程度不同。对前者，明知而诱使违约通常就是不正当的；对后者，原告还须指出被告的手段不正当，例如欺诈、威胁、诽谤、商业诋毁，或者纯粹出于恶意的报复。题目写明合同“可随意解除”时，按后一标准分析。
+      [加州] 加州的独立不法要求：加州对两类关系适用不同的规则。 / 与一般规则不同，加州在当事人之间有特殊关系时，还承认过失干扰预期经济利益的请求（J'Aire Corp. v. Gregory）。
+      [补充] 政治性抵制
+      [补充] 与中国法的对照
+  ### H.4(a) 干扰商业关系的抗辩 | Defenses to Interference with Business Relations
+      规则：被告有正当利益并且手段正当的，干扰不属于不正当。竞争者不使用不法手段，争取原告的预期客户或者可随意解除合同的相对人的，不承担责任；如实提供信息，或者应请求诚实地提供建议的，也不承担责任。竞争不能成为诱使他人违反不可随意解除的既有合同的理由。 / Interference is not improper when the actor gives the third person truthful information or honest advice within the scope of a request for it, or when a competitor, without employing wrongful means, causes a third person not to enter into a prospective relation with the plaintiff or not to continue a contract terminable at will. Competition does not justify inducing the breach of an existing contract that is not terminable at will.
+      [图 tree] 干扰商业关系的正当理由
+    #### 正当竞争
+      [图 flow] 竞争者的干扰是否正当
+      [例] 返现与虚假的法律说法
+    #### 提供真实信息
+      [例] 如实公布的检测结果
+    #### 应请求的诚实建议
+      [例] 律师的建议
+    #### 保护自己的财务利益
+      [例] 母公司的劝阻
+      [例] 编造的质量问题
+    #### 其他正当理由
+      [易错点] 以竞争为诱使违约辩护：选择题中常见的错误选项是“被告是原告的竞争对手，有权争取客户”。这句话只在被干扰的是预期交易或可随意解除的合同时成立。第三人与原告订有定期合同的，竞争者以利诱促使其毁约，仍然是不正当的干扰。
+      [易错点] 掺入谎言的竞争：每一项抗辩都以手段正当为条件。降价、返现、如实比较产品受保护；一旦加入明知虚假的陈述、对法律的歪曲、威胁或诽谤，抗辩即丧失，其余要件具备的，责任成立。
+## H.5 故意与过失虚假陈述 | Intentional and Negligent Misrepresentation
+      规则：对重大事实作出虚假陈述，致使他人正当信赖而遭受金钱损失的，陈述人在两种情形下承担责任：明知陈述虚假或者对其真假轻率漠视的，构成欺诈；在营业或职业活动中提供信息而没有尽到合理注意的，构成过失虚假陈述。单纯的沉默只有在负有披露义务时才产生责任。 / A person who misrepresents a material fact is subject to liability for the pecuniary loss caused by another's justifiable reliance on the misrepresentation if it was fraudulent, that is, made with knowledge of its falsity or with reckless disregard of its truth, or, in a business or professional setting, if it was made without reasonable care. Mere silence is actionable only where there is a duty to disclose.
+      [图 ladder] 被告对陈述真假的认识与责任
+      [表] 故意虚假陈述与过失虚假陈述的比较（6 行：主观状态、适用场合、受保护的原告、原告自己的过失、赔偿范围、惩罚性赔偿）
+    #### 与合同法的关系
+    #### 与有害虚假陈述的区别
+      [补充] 与中国法的对照
+  ### H.5(a) 故意虚假陈述 | Intentional Misrepresentation
+      规则：被告明知虚假或者对真假轻率漠视，就事实、意见、意图或法律作出虚假陈述，意在诱使他人据此作为或不作为的，对他人因正当信赖这一陈述而遭受的金钱损失承担责任。 / One who fraudulently makes a misrepresentation of fact, opinion, intention or law for the purpose of inducing another to act or to refrain from action in reliance upon it, is subject to liability to the other in deceit for pecuniary loss caused to him by his justifiable reliance upon the misrepresentation.
+      [图 elements] 欺诈的五个要件
+    #### 虚假陈述
+    #### 事实、意见与吹嘘
+      [图 columns] 事实陈述与意见、吹嘘
+    #### 明知
+      [例] 不查车史的二手车商
+    #### 诱使信赖的意图与受保护的人
+    #### 实际信赖与正当信赖
+      [图 flow] 信赖要件的判断
+      [例] 交车前的检测报告
+      [例] 谎称有权征收的开发商
+    #### 金钱损失与赔偿
+      [图 columns] 欺诈损害的两种计算方法
+    #### 承诺型欺诈
+      [图 columns] 单纯违约与承诺型欺诈
+      [例] 签约时已决定撤出的租户
+    #### 私人之间的买卖
+      [例] 撞坏后修补的游艇
+      [易错点] 识破谎言的原告：原告看穿了被告的谎言，没有上当，只是受了惊吓或者感到气愤的，欺诈不成立：既没有实际信赖，也没有金钱损失。选择题中常见的错误选项是“被告明知而说谎，所以承担欺诈责任”，它只满足了五个要件中的前三个。
+      [易错点] 要求原告自行调查：“原告只要稍加调查就能发现真相”不是欺诈的抗辩。原告没有调查义务，比较过失也不适用于故意欺诈。能够否定正当信赖的是另外两种情形：陈述明显虚假，或者原告已经掌握反证却视而不见。
+      [易错点] 由违约推断欺诈：被告没有履行承诺，不等于他作出承诺时就不打算履行。承诺型欺诈要求原告证明，被告在签约的那一刻已经没有履行的意思；签约之后才改变主意的，只是违约。
+      [加州] 加州的欺诈：加州的要件与通行规则相同：原告须证明虚假陈述、被告对虚假的明知、诱使信赖的意图、实际并且正当的信赖以及由此造成的损害，陈述不实本身不足以成立欺诈（Lazar v. Superior Court）。成文法把欺骗分为四种：明知不实而当作事实陈述；没有合理依据而断言为事实；负有披露义务而隐瞒事实；作出承诺
+  ### H.5(b) 过失虚假陈述 | Negligent Misrepresentation
+      规则：在营业、职业或者其他有金钱利益的交易中，为指导他人的商业交易而提供虚假信息，并且在取得或传达信息时没有尽到合理注意的，对他人因正当信赖该信息而遭受的金钱损失承担责任。责任只及于提供者意在指导的人，或者提供者知道信息将被转交给的特定的人或有限范围的人。 / One who, in the course of his business, profession or employment, or in any other transaction in which he has a pecuniary interest, supplies false information for the guidance of others in their business transactions is subject to liability for pecuniary loss caused by their justifiable reliance on it if he fails to exercise reasonable care or competence in obtaining or communicating the information. Liability runs only to the person or limited group he intends, or knows the recipient intends, to guide.
+      [图 elements] 过失虚假陈述的六个要件
+    #### 提供信息的场合
+      [例] 聚会上的闲聊
+      [例] 走廊里的实习生
+    #### 受保护的原告
+      [图 ladder] 信息提供者对第三人的责任范围
+      [图 relation] 评估报告的使用人
+      [例] 没有实地勘查的评估师
+      [例] 审计报告与陌生的贷款人
+    #### 过失
+    #### 正当信赖
+    #### 可以赔偿的损害
+      [图 columns] 过失虚假陈述的两种赔偿情形
+      [例] 电工的一句“已经断电”
+      [例] 只有精神痛苦的求职者
+      [易错点] 以真诚相信为抗辩：“被告真诚地相信陈述属实”可以否定欺诈中的明知，也可以否定诽谤中的实际恶意，却不是过失虚假陈述的抗辩。过失虚假陈述问的是被告客观上是否尽到了合理注意。被告只是随口发表外行意见的，正确的理由是原告的信赖不正当。
+      [易错点] 卖方明知时的诉因：被告明知陈述虚假的，准确的诉因是欺诈，不是过失虚假陈述。欺诈不限于营业场合，受保护的原告范围更宽，可以请求惩罚性赔偿，原告的过失也不减少赔偿。
+      [加州] 加州的审计师责任：加州在 Bily v. Arthur Young & Co. 中分三层处理审计师对第三人的责任：一般过失责任只对委托人承担；过失虚假陈述的责任采用重述 § 552 的范围，及于审计师意在影响的特定的人或有限群体；故意欺诈的责任及于可以合理预见会信赖的人。加州成文法把“没有合理依据而断言为事实”列为欺
+  ### H.5(c) 隐瞒与披露义务 | Concealment and the Duty to Disclose
+      规则：交易一方以隐瞒或其他行为故意阻止对方得知重大事实的，视同陈述该事实不存在。单纯不披露原则上不产生责任；只有在负有披露义务时，沉默才等同于虚假陈述。 / A party to a transaction who by concealment or other action intentionally prevents the other from acquiring material information is subject to the same liability as though he had stated the nonexistence of the matter concealed. One who merely fails to disclose a fact is liable only if he is under a duty to the other to exercise reasonable care to disclose it.
+      [图 columns] 隐瞒、半真半假与沉默
+    #### 积极隐瞒
+      [例] 刷漆铺毯的地下室
+    #### 单纯沉默的一般规则
+      [图 flow] 沉默是否构成虚假陈述
+    #### 披露义务产生的情形
+      [图 timeline] 先前的陈述变得不真实
+      [例] 被吊销的合格证
+    #### 房屋卖方的披露义务
+    #### 价值上的信息优势
+      [例] 跳蚤市场的存钱罐
+      [例] 沉默的风险投资人
+      [易错点] 把房屋卖方的规则推广到动产：房屋卖方对明知的隐蔽重大缺陷负有披露义务，这是多数州为房屋买卖设立的专门规则。一般的动产买卖中，卖方不说假话、不作掩盖的，单纯沉默不构成欺诈。
+      [易错点] 由价差推出披露义务：选择题中常见的错误选项是“买方明知标的的真实价值远高于价款，却没有告诉卖方，因此构成欺诈”。知道对方低估了标的的价值，不产生披露义务。需要检查的是：有没有虚假陈述或掩盖行为，有没有信义关系，有没有需要更正或补全的先前陈述，以及按交易惯例对方能否合理期待披露。
+      [加州] 加州的不披露：加州把“负有披露义务而隐瞒事实”列为欺骗的一种（Cal. Civ. Code § 1710）。判例归纳了四种不披露构成欺诈的情形：双方有信义关系；被告独占地掌握着原告不知道的重大事实；被告积极隐瞒重大事实；被告作了部分陈述而隐去其他重大事实（LiMandri v. Judkins）。在住宅买卖中，卖
+
 ===== H-3.md =====
 ## H.6 妨害 | Nuisance
-      规则：妨害描述的是原告受侵害的利益，不是被告行为的种类。公共妨害是对公众共有权利的不合理干扰；私人妨害是对他人使用和享用土地的实质而且不合理的干扰，不以有形物进入土地为条件。被告只在两种情形下负责：干扰出于故意并且不合理；或者干扰并非故意，但出于过失、鲁莽或异常危险活动。 / A public nuisance is an unreasonable interference with a right common to the general public. A private nuisance is a nontrespassory invasion of another's interest in the private use and enjoyment of land. A defendant is liable only if the invasion is intentional and unreasonable, or unintentional and otherwise actionable under the rules governing negligent, reckless, or abnormally dangerous conduct.
+      规则：公共妨害是对公众共有权利的不合理干扰；私人妨害是对他人使用和享用土地的实质而且不合理的干扰，不以有形物进入土地为条件。妨害指的是损害的类型，不是行为的类型：被告的干扰须出于故意，或者出于过失、鲁莽或异常危险活动，才产生责任。 / A public nuisance is an unreasonable interference with a right common to the general public; a private nuisance is a substantial and unreasonable nontrespassory interference with another's use and enjoyment of land. Nuisance describes the harm, not the conduct: the defendant is liable only if the interference was intentional, or resulted from negligent, reckless, or abnormally dangerous conduct.
       [图 tree] 妨害的两种类型
     #### 受保护的利益
     #### 责任基础
@@ -1192,9 +1836,9 @@
       [表] 无形干扰造成营业损失时的四种诉因（4 行：私人妨害、侵入土地、异常危险活动、过失）
       [例] 酒店旁的碎石机
       [易错点] 从设备的危险性推出严格责任：事实把被告的设备描述为“具有不可避免的危险”（unavoidably dangerous），并不意味着应当选择异常危险活动的严格责任。先看损害的形态：没有人受伤，没有财物损坏，原告只是失去了顾客，严格责任和过失都不成立，应当考虑私人妨害。
-      [易错点] 吸引性妨害不属于妨害：吸引性妨害（attractive nuisance）是土地占有人对儿童侵入者的注意义务规则，属于过失法（见 C.11(a)），与本节的两种妨害没有关系，名称只是历史的遗留。三个概念保护的对象各不相同：公共妨害保护公共权利，原告不必有土地；私人妨害保护土地的使用和享用，原告必须有占有利益；吸引性妨害保
+      [易错点] 吸引性妨害不属于妨害：吸引性妨害（attractive nuisance）是土地占有人对儿童侵入者的注意义务规则，属于过失法（见 C.11(a)），与本节的两种妨害没有关系，名称只是历史的遗留。受害人没有进入被告的土地时，吸引性妨害根本不适用。三个名称里都有 nuisance 的概念，区别如下。
   ### H.6(a) 公共妨害 | Public Nuisance
-      规则：公共妨害是对公众共有权利的不合理干扰，例如危害公共健康、安全、安宁、舒适或便利。政府可以起诉请求制止，不必证明特殊损害；私人只有遭受了与一般公众种类不同的损害，才能请求赔偿，受害程度更重是不够的。 / A public nuisance is an unreasonable interference with a right common to the general public, such as the public health, safety, peace, comfort, or convenience. Public officials may sue to abate it. A private plaintiff may recover damages only if he has suffered harm different in kind, not merely in degree, from that suffered by other members of the public.
+      规则：公共妨害是对公众共有权利的不合理干扰，例如危害公共健康、安全、安宁、舒适或便利。政府可以起诉请求制止，不必证明特殊损害；私人只有遭受了与一般公众种类不同的损害，才能请求赔偿，受害程度更重是不够的。 / A public nuisance is an unreasonable interference with a right common to the general public, such as the public health, safety, peace, comfort, or convenience. Public officials may sue to abate it without proof of special harm, but a private plaintiff may recover damages only if he has suffered harm different in kind, not merely in degree, from that suffered by other members of the public.
       [图 flow] 公共妨害的判断步骤
     #### 公众共有的权利
     #### 公共妨害中的不合理性
@@ -1242,7 +1886,7 @@
       [图 flow] 私人妨害：从责任到救济
       [例] 水泥厂与永久性损害赔偿
     #### 自力排除
-      [例] 彻夜鸣响的警报器
+      [例] 窗下的垃圾堆
     #### 抗辩
       [表] 私人妨害中常见的抗辩（7 行：自找妨害、遵守法规、取得许可、符合分区、立法的明确授权、原告的过失、自甘风险、他人也在造成干扰、时效取得）
       [例] 校园旁的兄弟会会所
@@ -1255,7 +1899,7 @@
       [易错点] 自找妨害与自甘风险：自找妨害是妨害法上的概念，通说只把它当作一个因素。自甘风险是一般侵权法上的抗辩，在传统规则下可以完全排除赔偿（见 D.3）。选项用“原告明知工厂存在而自愿搬来，所以自甘风险”来否定妨害的，混淆了两者：原告买下附近的土地，不等于同意承受一切干扰。
       [易错点] 责任与禁令是两个问题：被告的活动有很高的社会效用、雇用了大量工人，并不使妨害不成立。损害严重的，原告通常可以获得赔偿；这些因素主要影响的是法院是否责令停产。反过来，妨害成立也不意味着一定有禁令。题目问原告能否胜诉与问法院是否应当下令关闭，答案可以不同。
       [易错点] 规则表述不完整的选项：私人妨害的正确表述同时包含三个要素：以正常敏感度的人（a person of normal sensibilities）为标准，干扰实质（substantial），并且不合理（unreasonable）。只说“干扰使原告无法忍受”的选项缺少客观标准；只说“被告的行为不合理”或者“被告有过失”的选项，
-      [加州] 自然状况与政府许可：加州在两个问题上与传统规则不同。 / 邻居修剪越界的枝根也须合理行事，不得不必要地损害树木（Booska v. Patel）。在依法划定、明确允许工商业用途的区域内，对获准用途的合理而必要的经营，法院不得以禁令制止，除非有证据表明被告采用了不必要而且有害的经营方法（Cal. Code Civ. Pr
+      [加州] 自然状况与政府许可：加州在两个问题上与传统规则不同。 / 邻居修剪越界的枝根也须合理行事，不能给树木造成不必要的损害（Booska v. Patel）。在依法划定、明确允许工商业用途的区域内，对获准用途的合理而必要的经营，法院不得以禁令制止，除非有证据表明被告采用了不必要而且有害的经营方法；以人民名义提起的排除公共妨害
       [加州] 加州关于私人妨害的其他规定：
       [补充] 与中国法的对照
 
@@ -1268,7 +1912,7 @@
     #### 适用范围
     #### 与过失等请求的关系
     #### 分析顺序
-      [易错点] 对联邦政府主张严格责任：联邦侵权索赔法只就联邦雇员的“过失或不法的作为或不作为”放弃主权豁免。联邦最高法院在 Dalehite v. United States 和 Laird v. Nelms 中认定，原告不能以严格责任为依据起诉美国，即使行为地的州法对私人从事同样的活动适用严格责任。联邦机构的爆破、军用飞机的音爆造成损
+      [易错点] 对联邦政府主张严格责任：联邦侵权索赔法（Federal Tort Claims Act）只就联邦雇员的“过失或不法的作为或不作为”放弃主权豁免（28 U.S.C. § 1346(b)(1)）。联邦最高法院在 Dalehite v. United States（1953 年）和 Laird v. Nelms（1972 年）中
       [补充] 与中国法的对照
 ## I.1 动物致害的严格责任 | Strict Liability for Harm Caused by Animals
       规则：动物的所有人或占有人在三种情形下承担严格责任：饲养的是野生动物；饲养的是家养动物，而他知道或有理由知道该动物具有同类动物通常没有的危险倾向；牲畜或其他动物（狗和猫除外）侵入了他人的土地。三种情形下，责任都只及于使该动物危险的那种特性或者该次侵入所造成的损害。 / An owner or possessor of an animal is subject to strict liability for physical harm caused by (1) a wild animal, (2) a domestic animal that the owner knows or has reason to know has dangerous tendencies abnormal for its category, or (3) livestock or other animals, except dogs and cats, that intrude upon the land of another. In each case liability is limited to harm that results from the dangerous propensity, or the intrusion, that justifies strict liability.
@@ -1286,9 +1930,9 @@
       [图 elements] 家养动物严格责任的要件
     #### 家养动物的范围
     #### 恶性倾向
-    #### 知道或有理由知道
+    #### 饲养人的知情
       [图 columns] 饲养人是否知情
-    #### 损害出自已知的倾向
+    #### 责任的范围
       [例] 咬断铁链的牧羊犬
       [例] 狂奔撞倒访客
       [例] 把老人扑倒的大狗
@@ -1331,10 +1975,10 @@
       [图 elements] 异常危险活动的两项要件
     #### 六项因素
       [图 balance] 第二次重述的六项因素
-    #### 由法院认定
+    #### 法院的认定
     #### 典型的活动
       [图 columns] 异常危险活动的常见例子
-    #### 已尽最高注意不是抗辩
+    #### 被告的注意程度
       [例] 一公里外的爆破
       [例] 熏蒸的毒气渗入邻楼
     #### 事实原因
@@ -1366,9 +2010,9 @@
       [表] 原告的行为对严格责任的影响（4 行：没有发现或防备危险、明知具体风险仍自愿面对、事先签订有效的免责协议、为获取利益而接触动物或参与活动）
       [图 flow] 传统规则下原告行为的效果
     #### 不构成抗辩的事由
-    #### 没有发现或防备危险
+    #### 单纯的与有过失
       [例] 院子里晾衣服的邻居
-    #### 明知危险仍自愿面对
+    #### 自甘风险
       [例] 读懂警示后翻越围栏
       [例] 只写“禁止入内”的牌子
       [例] 捡球的球手与救人的路人
@@ -1384,4 +2028,286 @@
       [图 columns] 被告的各种主张在严格责任中的效果
       [易错点] 没有注意到危险与明知危险：传统规则下，这两种情形的结果截然相反。原告没有看到警示牌、没有留意爆破时间表，是单纯的与有过失，不影响严格责任，原告获得全额赔偿。原告读懂了警示仍然进入，是自甘风险，得不到任何赔偿。选项说“原告没有尽到合理注意，所以不能获赔”的，在传统规则下是错误的；正确的理由只能是原告实际知道风险并自愿面对。
       [易错点] 用被告的注意程度回答抗辩问题：题目问被告最有力的抗辩时，“被告架设了围栏并张贴了警示”“被告选择了偏远的地点”“被告达到了最高的安全标准”都不是答案，它们只能对抗过失请求。警示牌的意义不在于说明被告尽了注意，而在于它可以证明原告知道风险。
-      [加州] 比较过失与兽医规则：加州采纯粹比较过失，比较过失的原则也适用于严格责任：原告的过失按比例减少赔偿，不再是全有或全无（Daly v. General Motors Corp.，1978 年，针对严格产品责任，见 J.2）。默示自甘风险依 Knight v. Jewett 分为两类：次要自甘风险并入比较过失；主要自甘风险否
+      [加州] 比较过失与兽医规则：加州采纯粹比较过失，比较过失的原则也适用于严格责任：原告的过失按比例减少赔偿，不再是全有或全无（Daly v. General Motors Corp.，1978 年，针对严格产品责任，见 J.2）。默示自甘风险依 Knight v. Jewett（1992 年）分为两类：次要自甘风险并入比较过失；
+
+===== J-1.md =====
+# J 产品责任 | Products Liability
+      导语：产品造成损害以后，受害人可以依几种并列的理论请求赔偿：严格产品责任（strict products liability）、过失、违反担保，以及商业卖方对产品的虚假陈述。各种理论对被告的身份、过错、合同关系和损害种类的要求不同，同一组事实往往要逐一检验。本章先讲严格产品责任，包括三类缺陷、被告的范围和可赔损害，再依次讲抗辩、过失、担保和虚假陈述。动物和异常危险活动引起的严格责任见 I，多名被告之间的补偿与分担见 G，担保在合同法上的规则见 contracts:F。
+      [图 tree] 产品责任的理论与本章的结构
+    #### 五种责任理论
+      [表] 四种主要责任理论的比较（5 行：可以起诉的被告、产品是否须有缺陷、是否须证明过错、是否要求合同相对性、可赔损害）
+    #### 分析顺序
+      [易错点] 题目限定的诉因：选择题常常只问一种诉因能否成立。题目写明原告以严格产品责任起诉的，被告尽到了多少注意都不是理由。题目写明原告以过失起诉的，“原告胜诉，因为被告对缺陷产品负严格责任”这一选项即使规则本身没有错，也不是正确答案。题目问哪一种理论对原告最有利的，通常比较三点：被告是不是商业供应者，原告能否证明过错，损害是
+      [补充] 与中国法的对照
+## J.1 严格产品责任 | Strict Products Liability
+      规则：以出售或以其他方式分销某类产品为业的人，售出或分销的产品有缺陷的，对缺陷造成的人身伤害和财产损害承担责任。被告在制造和销售中已经尽到一切可能的注意，或者原告与被告之间没有合同关系，都不影响责任成立。 / One engaged in the business of selling or otherwise distributing products who sells or distributes a defective product is subject to liability for harm to persons or property caused by the defect. Liability attaches even though the seller has exercised all possible care in the preparation and sale of the product and the plaintiff has no contractual relation with the seller.
+      [图 elements] 严格产品责任的四个要件
+    #### 责任的来源与性质
+    #### 产品的范围
+    #### 三类缺陷
+      [表] 三类缺陷的比较（4 行：要问的问题、受影响的范围、判断标准、单靠警示能否消除缺陷）
+      [例] 漏水的电热水壶
+    #### 缺陷存在的时点与产品分销链
+      [图 relation] 分销链上的责任与追偿
+      [例] 出厂即有缺陷的大灯开关
+      [例] 电池组起火烧伤骑车人和路人
+      [例] 组装时接错线路
+    #### 按他人的图纸生产
+      [例] 按总承包商图纸生产的窗户
+    #### 零部件与原材料供应者
+      [图 flow] 零部件、原材料供应者是否负责
+      [例] 散装砂石与倒塌的立柱
+    #### 实质性改动
+      [图 timeline] 除雪机案：离手之后的实质性改动
+      [例] 修理工改动除雪机的开关
+      [例] 违背醒目警示加装大功率电机
+    #### 预期使用与可预见的使用
+      [图 flow] 误用能否否定责任
+      [例] 放在台面边缘的微波炉
+      [例] 超重使用的门框单杠
+      [图 timeline] 打火机爆炸案：误用按哪一刻判断
+      [例] 纵火者裤袋里的打火机
+    #### 受保护的原告
+      [图 relation] 救助者对零售商的请求
+      [例] 登山锁扣与急救员
+      [易错点] 零售商在两种诉因下的不同结果：同一个零售商，出售的是原厂密封的产品，缺陷藏在包装里无从发现。原告以严格产品责任起诉的，零售商负责，赔偿后向制造商追偿。原告以过失起诉的，零售商通常不负责：对原厂密封的产品，零售商一般没有拆封检验的义务，除非包装外观明显破损，或者另有理由怀疑产品有问题（见 J.3）。 / 因此，把“零售商无法发现缺
+    #### 因果关系
+    #### 抗辩概览
+      [易错点] 把被告的注意程度当作抗辩：“被告的质量检验已经达到行业的最高水平”“缺陷无法通过合理的检查发现”“被告不知道产品有缺陷”，都是针对过失之诉的辩解，在严格产品责任中不起作用。 / 反过来，严格责任也不意味着原告受了伤就能获赔。产品没有缺陷，缺陷与损害之间没有因果关系，或者损害只是纯经济损失的，请求都不成立。
+      [加州] 加州的严格产品责任：严格产品责任出自加州的判例 Greenman v. Yuba Power Products, Inc.。加州的规则与通行规则大体一致，判例明确了四点：
+  ### J.1(a) 制造缺陷 | Manufacturing Defects
+      规则：产品偏离了制造商自己的预定设计，并因此比按设计正确制成的产品更危险的，有制造缺陷（manufacturing defect）。制造商在生产和检验中已经尽到一切可能的注意，也不能免责。 / A product contains a manufacturing defect when the product departs from its intended design even though all possible care was exercised in the preparation and marketing of the product.
+      [图 elements] 制造缺陷的两个要件
+    #### 判断标准
+      [例] 受潮失灵的温控器
+      [例] 全型号都没有干烧断电装置
+      [例] 折叠椅的三种问题
+    #### 责任的严格程度
+    #### 食品中的异物
+      [图 columns] 食品是否有缺陷的两种检验
+      [例] 密封汽水瓶里的蜗牛
+      [加州] 食物中的天然物质：加州对餐馆供应的食物采用的规则介于两种检验之间（Mexicali Rose v. Superior Court，1992 年）。造成伤害的物质对这道食物而言是天然的，例如鸡肉卷饼里的鸡骨，顾客不能主张严格产品责任或默示担保，但可以证明餐馆在加工中没有尽到合理注意，依过失请求赔偿。造成伤害的是外来物的
+    #### 缺陷推论
+      [图 flow] 缺陷推论的条件与效果
+      [例] 新搅拌机的玻璃杯炸裂
+      [例] 充电时爆裂的电动牙刷
+      [例] 用了四年并换过电池的牙刷
+      [表] 缺陷推论与事实自证（5 行：适用的诉因、推论的内容、如何排除其他原因、不能适用的典型情形、程序上的效果）
+      [易错点] 把缺陷推论当作胜诉的依据：选项说“原告胜诉，因为新产品在正常使用中爆裂，足以证明有缺陷”，或者“法院应当为原告作出指示裁决”，都把允许性推论当成了强制性的结论。正确的说法是：证据足以支持陪审团认定产品有缺陷，被告的动议应当驳回，案件由陪审团裁断。 / 另一类错误选项说“原告败诉，因为他不能证明缺陷是制造缺陷还是设计缺陷”。缺
+  ### J.1(b) 设计缺陷 | Design Defects
+      规则：产品的可预见风险本可以通过采用合理的替代设计而降低或避免，没有采用这一设计使产品不具备合理安全性的，有设计缺陷（design defect）。部分法域采用消费者期待检验：产品的危险超出普通消费者预期的，设计有缺陷。 / A product is defective in design when the foreseeable risks of harm posed by the product could have been reduced or avoided by the adoption of a reasonable alternative design, and the omission of the alternative design renders the product not reasonably safe. Under the consumer expectations test, a design is defective if the product is dangerous to an extent beyond that contemplated by the ordinary consumer.
+      [图 columns] 设计缺陷的两种检验
+    #### 风险效用检验与合理替代设计
+      [图 balance] 风险效用检验
+      [例] 松手即停的割草机
+      [例] 无刀片的激光割草方案
+      [例] 被用来制造爆炸物的化学实验箱
+    #### 消费者期待检验
+    #### 明显的危险
+    #### 警示不能代替更安全的设计
+      [例] 只作选配的冲床安全装置
+      [图 columns] 安全装置缺失的三种情形
+    #### 最新技术水平与行业的习惯做法
+      [例] 售出六年后才问世的保护芯片
+    #### 政府安全标准
+      [例] 没有达到阻燃标准的儿童睡衣
+      [表] 设计缺陷和警示缺陷案件中各种事实的效力（5 行：不符合政府安全标准、符合政府安全标准、达到售出时的最新技术水平、符合行业的习惯做法、联邦法优先适用）
+    #### 事故中的保护与处方药
+      [例] 追尾后起火的油箱
+      [易错点] 用警示或合规为设计缺陷开脱：三类说法常被用作错误选项的理由。“制造商已经在说明书里警告过这一危险”：有合理替代设计时，警示不能代替设计上的改进。“产品符合政府的安全标准”：合规只是证据；反过来，不合规则直接使产品就相应的风险有缺陷。“买方自己选择了不带安全装置的型号”：这种选择可以预见，不是替代原因。
+      [加州] 加州的两种检验与举证责任：加州在 Barker v. Lull Engineering Co.（1978 年）中确立了两种并列的检验，原告满足其一即可；两种检验在案件中都有事实依据的，分别分析。
+      [补充] 事后改进设计的证据
+  ### J.1(c) 警示缺陷 | Warning Defects
+      规则：产品的可预见风险本可以通过合理的说明或警示而降低或避免，供应者没有提供，使产品不具备合理安全性的，有警示缺陷（warning defect）。风险对普通使用者一望即知的，不需要警示。 / A product is defective because of inadequate instructions or warnings when the foreseeable risks of harm posed by the product could have been reduced or avoided by the provision of reasonable instructions or warnings, and the omission of the instructions or warnings renders the product not reasonably safe. A seller need not warn of risks that are obvious to, or generally known by, foreseeable users.
+      [图 elements] 警示缺陷的要件
+    #### 需要警示的风险
+      [例] 没有印警告的菜刀
+      [例] 跑车的轮胎与最高车速
+    #### 警示是否充分
+      [图 columns] 判断警示是否充分的三个方面
+      [例] 管道疏通剂与漂白剂
+      [例] 读过醒目警告仍然混用
+    #### 警示的对象
+      [图 tree] 警示应当向谁作出
+      [例] 只告知了医生的处方药副作用
+    #### 因果关系
+      [图 flow] 警示缺陷中的因果关系与原告的过失
+      [例] 开香槟的调酒师
+    #### 义务的限度
+      [易错点] 只看有没有警示，不看因果关系：警示缺陷的题目有两步。第一步看警示是否缺失或不足，第二步看充分的警示能否避免这次损害。原告是深知这一风险的内行，或者证据表明他无论如何都会照旧行事的，第二步不成立，原告得不到任何赔偿。把这种情形答成“按原告的过错比例减少赔偿”是常见的错误：比较过失只在因果关系成立之后才适用。
+      [易错点] 专业中间人规则的范围：专业中间人规则只适用于处方药和凭处方使用的医疗器械。题目中的产品是非处方药的，制造商不能以“已经警示了医生或药剂师”为由免责，必须直接警示消费者。
+      [加州] 科学上尚不可知的风险：加州的警示缺陷严格责任，限于产品售出时已经知道、或者按当时公认的科学和医学知识可以知道的风险（Anderson v. Owens-Corning Fiberglas Corp.，1991 年）；处方药适用同一标准（Carlin v. Superior Court，1996 年）。不能用事后的技术进步
+  ### J.1(d) 商业供应者 | Commercial Suppliers
+      规则：严格产品责任只适用于商业供应者（commercial supplier），即在日常经营中出售或以其他方式分销这一类产品的人，包括制造商、批发商、分销商、零售商和商业出租人。偶然卖方和在提供服务时使用产品的人不负严格产品责任，但仍可能因过失等原因负责。 / Strict products liability applies only to one engaged in the business of selling or otherwise distributing the type of product that harmed the plaintiff, such as a manufacturer, wholesaler, distributor, retailer, or commercial lessor. A casual seller, or one who merely uses a product in the course of providing a service, is not strictly liable but may be liable in negligence.
+      [图 flow] 被告是否负严格产品责任
+    #### 通常业务
+      [例] 退休销售代表在网上卖电钻
+      [例] 跳蚤市场上的旧电锯
+      [例] 五金店出售的同款电锯
+    #### 出售以外的分销方式
+    #### 服务提供者
+      [图 columns] 兼有商品与服务的交易
+      [表] 四类主体与严格产品责任（4 行：分销链上的商业卖方、商业出租人、服务提供者、偶然卖方）
+      [例] 弹力带与注射针头
+      [例] 签过免责协议的健身房会员
+      [例] 带走使用的出租滑雪板
+      [例] 翻修屋顶时走火的钉枪
+    #### 其他责任途径
+      [例] 已尽注意的牙医
+      [易错点] 先查被告的身份：严格产品责任的题目，第一步是看被告是不是商业供应者。被告只是在服务中使用了别人制造的工具，或者只是偶尔出售自己的物品的，不论产品的缺陷多么明确，严格产品责任都不成立。这时常见的错误选项有两类：一类说“被告胜诉，因为原告签过免责协议”或“因为被告已尽合理注意”，结论对而理由错；另一类说“原告胜诉，因为
+      [加州] 加州的被告范围：加州的规则与通行规则一致，并有几项明确的判例。商业出租人负严格产品责任（Price v. Shell Oil Co.，1970 年）。药剂师按处方配药是提供服务，对药品的缺陷不负严格产品责任（Murphy v. E. R. Squibb & Sons, Inc.，1985 年）。Cal. Healt
+  ### J.1(e) 可赔损害与纯经济损失 | Recoverable Damages and Pure Economic Loss
+      规则：严格产品责任赔偿人身伤害和缺陷产品以外的其他财产所受的损害，以及由这些损害引起的经济损失。没有伴随人身伤害或其他财产损害的纯经济损失（pure economic loss），包括缺陷产品自身的毁损，不能依严格产品责任或过失请求，只能依合同和担保请求。 / A plaintiff may recover in strict products liability for harm to the plaintiff's person and to property other than the defective product itself, together with economic loss caused by such harm. Pure economic loss, including damage to the defective product itself, is not recoverable in tort; the remedy lies in contract and warranty law.
+      [图 columns] 侵权法上可赔与不可赔的损害
+    #### 可以请求的损害
+    #### 纯经济损失
+      [例] 只烧毁自身的放映机
+      [例] 只能插电使用的手机
+      [例] 商用冰柜起火烧及厨房
+      [例] 停摆的挤奶机
+      [例] 还没有搬进行李的新房车
+    #### 产品本身与其他财产
+      [图 columns] 产品本身与其他财产
+      [图 flow] 逐项判断损失能否依侵权法请求
+    #### 侵权法与担保法的分工
+      [图 columns] 侵权法与担保法的分工
+      [易错点] 产品在事故中毁掉自己：题目写明机器“起火”“爆炸”“整台烧毁”，又写明没有人受伤、没有烧到别的东西的，问题出在损害的种类上。事故再剧烈，只要受损的只有产品本身，严格产品责任和过失都不成立；缺陷推论成立、被告明知缺陷，都改变不了这一点。分析时先找有没有人身伤害，再找有没有产品以外的财产受损。
+      [加州] 损坏成品其他部分的缺陷部件：纯经济损失规则出自加州的 Seely v. White Motor Co.（1965 年），加州的原则与通行规则相同：产品只损坏了自己的，维修费、贬值和利润损失依合同或担保请求，不能依严格产品责任请求。 / 不同之处在“其他财产”的认定。有缺陷的独立部件损坏了它所装入的成品的其他部分，而这些部分可以
+
+===== J-2.md =====
+## J.2 产品责任的抗辩 | Defenses to Products Liability
+      规则：被告可以从两个方向对抗严格产品责任。其一，否定责任的构成要件：产品离开其控制时没有缺陷，此后经过实质性改动，或者原告的用法既非预期、也不可合理预见。其二，主张原告自己有过错：在比较过失法域，原告的过失按其过错比例减少赔偿；在传统的与有过失法域，原告只是没有发现缺陷或没有防备缺陷的，不是抗辩，明知缺陷的危险仍然自愿而不合理地使用的，完全阻却请求。 / A seller is not strictly liable if the product was not defective when it left the seller's control, was substantially altered afterward, or was misused in a way neither intended nor reasonably foreseeable. Under comparative fault, the plaintiff's negligence reduces recovery in proportion to fault. Where contributory negligence still applies, a mere failure to discover or guard against the defect is no defense, but voluntarily and unreasonably encountering a known danger bars recovery.
+      [图 tree] 被告在严格产品责任中的主张
+    #### 否定构成要件的主张
+    #### 误用
+      [例] 雨天骑行的电动独轮车
+      [例] 用木工电钻钻钢板
+    #### 实质性改动
+      [例] 被拆掉倒车警报器的叉车
+    #### 原告的行为
+      [表] 原告的行为能否对抗严格产品责任（3 行：一般的过失、自甘风险、不可预见的误用造成损害）
+      [图 flow] 原告的行为如何影响赔偿
+      [例] 停在两层之间的电梯
+      [图 timeline] 电梯案：哪一步是原告的过错
+      [例] 读过召回通知仍然骑行
+    #### 包装上的警告
+      [图 columns] 一条警告在三个问题上的作用
+      [例] 婴儿弹跳椅的塑料夹
+      [易错点] 严格责任成立不等于全额赔偿：题目问原告能否就全部损害获赔时，要检查的是原告自己的行为。缺陷和因果关系都成立，只说明被告应当负责；题目没有另外说明的，适用纯粹比较过失，原告有过失就要按比例减少赔偿。“被告负的是严格责任，所以原告的过失不相干”这一说法，只在传统与有过失法域才对，而且只适用于一般的过失。
+      [易错点] 传统与有过失法域中不起作用的主张：题目写明适用传统的与有过失规则、原告以严格产品责任起诉制造商的，下面三项主张都不能使被告胜诉：被告的质量检验无可挑剔；原告与被告没有合同关系；原告使用时不够小心。能够使被告完全免责的，只有不可预见的误用和自甘风险。同一个原告改以过失起诉，情形正好相反：原告的与有过失哪怕只占很小的比例，也完全阻却请求
+    #### 最新技术水平与政府标准
+    #### 免责协议与担保排除条款
+      [例] 滑雪板合同中的弃权条款
+      [加州] 加州的比较过失与误用抗辩：加州采用纯粹比较过失，与考试的默认规则一致，有三点可以留意。
+      [补充] 时效与政府承包商抗辩
+      [补充] 与中国法的对照
+## J.3 过失产品责任 | Negligence in Products Liability
+      规则：产品的供应者在设计、制造、检验或警示中没有尽到合理注意，由此造成可预见的原告人身伤害或财产损害的，依过失承担责任。过失之诉不要求合同相对性；但原告须证明被告有过错，产品有缺陷本身不足以证明过失。 / A supplier of a product is liable in negligence if it fails to exercise reasonable care in designing, manufacturing, inspecting, or warning about the product and that failure is the actual and proximate cause of physical harm to a foreseeable plaintiff. Privity of contract is not required, but the plaintiff must prove fault; the existence of a defect does not by itself establish negligence.
+      [图 elements] 过失产品责任的四个要件
+    #### 合同相对性的废除
+      [图 timeline] 从合同相对性到严格产品责任
+    #### 过失之诉的用处
+      [表] 过失与严格产品责任的比较（7 行：原告须证明的事项、考察的对象、可以起诉的被告、被告已尽合理注意、传统与有过失法域中原告的一般过失、合同相对性、纯经济损失）
+      [例] 业余木匠转卖的摇椅
+      [例] 只诉过失的罐头买主
+      [例] 操作不慎的电锯使用者
+      [易错点] 用严格责任的理由回答过失之诉：题目写明原告提起的是过失之诉（negligence action）时，正确选项的理由必须落在被告的行为上：没有做合理的检验，发现异常仍然放行，没有就已知的危险作出警示。“因为产品有缺陷”“因为被告出售了这件产品”“因为被告负严格责任”，都不是过失成立的理由。反过来，题目限定严格产品责任时，“因为被告
+    #### 可以请求的损害
+      [例] 隐瞒电池问题的手机厂
+      [表] 损害的种类与可以主张的请求（4 行：人身伤害、产品以外的财产损害、产品自身的损坏、价值的减少、修理或更换的费用、利润损失等间接的经济损失）
+    #### 抗辩
+      [加州] 加州的过失之诉：加州的论述题通常要求对同一件产品分别分析过失和严格产品责任。两者在设计问题上的实际差别是举证责任：依 Barker v. Lull Engineering Co. 的风险效用检验，原告证明设计造成了损害以后，由被告证明设计的利益大于风险（见 J.1(b)）；过失之诉则始终由原告证明被告没有尽到合理注
+  ### J.3(a) 注意义务与违反 | Duty of Care and Breach
+      规则：供应者对一切可预见的使用者、消费者和旁观者负有注意义务。注意的标准是处在相同位置的合理谨慎的供应者：制造商须合理地设计、制造和检验产品，并就不明显的危险作出警示；经销商不知道、也没有理由知道产品有危险的，一般没有拆封检验的义务。原告须证明被告没有达到这一标准。 / A supplier of a product owes a duty of reasonable care to all foreseeable users, consumers, and bystanders. A manufacturer must exercise the care of a reasonably prudent manufacturer in designing, making, inspecting, and testing the product and in warning of dangers that are not obvious. A dealer who neither knows nor has reason to know that a product is dangerous ordinarily has no duty to inspect it. The plaintiff must prove that the defendant fell below this standard.
+    #### 义务的对象
+      [图 relation] 玩具烤箱案的当事人
+      [例] 邻居孩子与玩具烤箱
+    #### 不同供应者的注意标准
+      [图 columns] 分销链上各方的合理注意
+      [例] 车行组装的自行车
+    #### 违反义务的证明
+      [例] 抽检异常仍然放行的电暖器
+      [例] 开了 8 年的轿车
+    #### 因果关系与介入行为
+      [图 columns] 介入行为是否切断制造商的责任
+      [例] 视窗过小的演出头套
+      [易错点] 零售商没有检查不是替代原因：过失产品责任的题目，常常在制造商之后安排一个同样没有检查的零售商，再给出“零售商的过失是替代原因”这样的选项。下游经销商的一般疏忽在制造商的预见之内，不切断因果关系，也不减轻制造商对原告的责任。对原厂密封的产品，零售商往往根本没有检查的义务；即使法院认定它也有过失，结果只是两者对原告负连带责任。
+## J.4 违反担保的责任 | Liability for Breach of Warranty
+      规则：货物买卖中，货物不符合卖方的明示担保或默示担保的，卖方不问过错，对由此造成的损失承担责任。可以请求的损失包括货物的价值差额、附带损害和间接的经济损失，以及违反担保造成的人身伤害和财产损害。担保之诉受担保排除和救济限制条款、合同相对性、通知义务和 4 年时效的限制。 / In a sale of goods, a seller is liable without fault if the goods fail to conform to an express or implied warranty and the breach causes loss. Recoverable damages include the difference in value of the goods, incidental and consequential economic loss, and injury to person or property proximately resulting from the breach. A warranty claim is subject to valid disclaimers and limitations of remedy, privity requirements, the buyer's duty to give notice of breach, and a four-year statute of limitations.
+      [图 tree] 货物买卖中的品质担保
+    #### 担保之诉的性质
+      [图 flow] 担保之诉的分析顺序
+    #### 可以请求的损害
+    #### 担保排除与救济限制
+      [图 columns] 担保排除与救济限制
+      [例] 按现状出售的洗碗机
+      [例] 起火烧伤买方的洗碗机
+      [易错点] 排除担保不等于排除侵权责任：“默示担保已被有效排除，所以买方不能就人身伤害获赔”是常见的错误选项。排除条款消灭的只是担保这一种请求，买方受伤的，仍然可以依严格产品责任或过失起诉。反过来，损失只是产品本身时，默示担保一旦被有效排除，又没有明示担保或欺诈可以依据，买方就得不到赔偿，因为侵权法不赔偿纯经济损失。
+    #### 合同相对性
+      [图 relation] 合同相对性的两个方向
+      [表] UCC § 2-318 的三种文本（3 行：A、B、C）
+      [例] 被新车撞毁的路边自行车
+      [易错点] 买方以外的人主张担保：原告不是买方时，先查合同相对性。题目指明多数规则或者没有另外说明的，按文本 A：受保护的只有买方的家人、同住的人和家中的客人，而且只赔人身伤害。路人和邻居不在其列，财产损害和纯经济损失也不在其列。这些原告要改走严格产品责任，它保护一切可预见的使用者和旁观者，也赔偿产品以外的财产损害，只是同样不赔纯经
+    #### 通知、时效与原告的行为
+      [图 timeline] 交付 5 年后的事故：两种请求的时效
+      [补充] 从担保到严格责任
+      [加州] 加州的担保规则：
+      [补充] 与中国法的对照
+  ### J.4(a) 适销性默示担保 | Implied Warranty of Merchantability
+      规则：卖方是经营这类货物的商人的，买卖合同默示担保货物具有适销性，其最低要求是适合这类货物的通常用途。这一担保依法自动产生，不需要卖方作任何表示，也不问卖方有无过错。餐馆有偿供应食物和饮料，视为买卖。 / Unless excluded or modified, a warranty that the goods shall be merchantable is implied in a contract for their sale if the seller is a merchant with respect to goods of that kind. To be merchantable, goods must at least be fit for the ordinary purposes for which such goods are used. The serving for value of food or drink, to be consumed on the premises or elsewhere, is a sale.
+      [图 flow] 适销性默示担保的判断
+    #### 卖方须是经营这类货物的商人
+      [图 columns] 谁负有适销性默示担保
+      [例] 律师事务所的旧办公桌
+    #### 适销性的内容
+      [例] 一撑就断的折叠伞
+      [例] 被台风吹坏的雨伞
+    #### 与其他请求的关系
+      [易错点] 适销性担保中的两个错误理由：“卖方不知道货物有问题”“卖方已经尽到合理注意”，都不能使卖方免于违反担保的责任，担保不问过错。另一方面，“卖方是商人”还不够，卖方必须是经营这一类货物的商人。企业处理自用的旧设备、个人转让闲置物品，即使货物确有问题，也不产生适销性默示担保，买方要另找明示担保、过失或者欺诈的依据。
+  ### J.4(b) 特定用途适合性默示担保 | Implied Warranty of Fitness for a Particular Purpose
+      规则：订约时，卖方有理由知道买方购买货物的特定用途，并且有理由知道买方信赖卖方的技能或判断来挑选或提供合适的货物的，买卖合同默示担保货物适合该用途。卖方不必是商人，也不问卖方有无过错。 / Where the seller at the time of contracting has reason to know any particular purpose for which the goods are required and that the buyer is relying on the seller's skill or judgment to select or furnish suitable goods, there is, unless excluded or modified, an implied warranty that the goods shall be fit for such purpose. The seller need not be a merchant.
+      [图 elements] 特定用途适合性默示担保的成立
+    #### 特定用途
+      [图 columns] 通常用途与特定用途
+    #### 卖方的知情
+      [例] 没有说明用途的裁缝
+    #### 买方的信赖
+    #### 卖方的范围、排除与赔偿
+      [例] 请店员挑选高原用的睡袋
+      [例] 自己从货架上取走的睡袋
+      [易错点] 知情与信赖缺一不可：适合性担保的题目通常只缺一项条件。买方信赖了店员的推荐，但从未说明特殊的用途：卖方不知情，担保不成立。买方说明了用途，却自己指定了型号：没有信赖，担保也不成立。还要分清店员的话属于哪一种。知道用途以后替买方挑选，产生的是适合性默示担保；就货物的性能作出具体的陈述，产生的是明示担保；泛泛的称赞什么担保
+  ### J.4(c) 明示担保 | Express Warranties
+      规则：卖方就货物向买方作出的事实陈述或允诺、对货物的描述，以及样品或模型，成为交易基础的一部分的，即产生明示担保：货物应当与之相符。不要求卖方使用“担保”“保证”等字眼，也不要求卖方有作出担保的意图。仅仅对货物价值的肯定，或者卖方的意见和称赞，不产生担保。 / Any affirmation of fact or promise made by the seller to the buyer which relates to the goods, any description of the goods, and any sample or model, if made part of the basis of the bargain, creates an express warranty that the goods shall conform to it. The seller need not use formal words such as "warrant" or "guarantee" or intend to make a warranty, but an affirmation merely of the value of the goods, or a statement of the seller's opinion or commendation, does not create a warranty.
+      [图 elements] 明示担保的成立
+    #### 创设的方式
+    #### 交易基础
+    #### 事实陈述与商业吹嘘
+      [图 columns] 商业吹嘘与事实陈述
+      [例] 车架被焊接过的二手车
+      [例] 只说物超所值的销售员
+      [例] 标明承重的梯子
+    #### 卖方的范围与排除
+    #### 与商业卖方虚假陈述的关系
+      [表] 三种担保的比较（4 行：卖方的资格、产生的条件、担保的内容、排除的要求）
+## J.5 商业卖方对产品的虚假陈述 | Commercial Sellers' Misrepresentations About Products
+      规则：以出售产品为业的人，通过广告、标签或其他方式，就产品的性质或质量向公众作出关于重要事实的不实陈述，消费者正当信赖该陈述，产品因此造成人身伤害或财产损害的，卖方承担责任。陈述不是出于欺诈或过失，受害人没有向该卖方购买产品、与其没有合同关系，都不影响责任成立。 / One engaged in the business of selling products who, by advertising, labels, or otherwise, makes to the public a misrepresentation of a material fact concerning the character or quality of a product is subject to liability for physical harm to persons or property caused by justifiable reliance on the misrepresentation, even though the misrepresentation was not made fraudulently or negligently and the injured person did not buy the product from, or contract with, the seller.
+      [图 elements] 商业卖方虚假陈述的四个要件
+    #### 商业卖方向公众作出的陈述
+    #### 重要事实
+    #### 正当信赖
+    #### 物理损害与因果关系
+      [例] 毁掉古董柜漆面的除漆剂
+    #### 不以产品有缺陷为前提
+      [图 relation] 加湿器案：信赖由购买者满足
+      [例] 号称防溢的加湿器
+      [例] 号称抵御 10 级大风的帐篷
+      [例] 只写品质卓越的页面
+    #### 与明示担保、欺诈的区别
+      [表] 商业卖方的虚假陈述、明示担保与欺诈（6 行：性质、被告、主观要求、合同相对性、可赔损害、合同条款的影响）
+      [图 flow] 宣传不实时可以主张的请求
+      [易错点] 没有更安全的替代设计：题目先交代“当时不存在更安全的替代设计”或者“产品本身没有缺陷”，又给出一段说明书或广告上的具体承诺，考的是虚假陈述，不是设计缺陷。这时常见的错误选项有四个：被告胜诉，因为产品没有缺陷；因为没有更安全的替代设计；因为被告不知道陈述不实；因为原告与被告没有合同关系。四个理由都不是抗辩。
+      [易错点] 原告本人没有读过广告：受伤的是孩子、家人或者一起使用产品的朋友，他们从未看过广告或说明书，这不妨碍请求。只要购买者正当信赖了陈述，信赖的要件就已满足。相反的情形才使请求落空：购买者根本不知道有这句宣传，或者知道却并不在意。
+    #### 各种请求的比较
+      [表] 产品致害案件中各种请求的要件（6 行：严格产品责任、过失、适销性默示担保、特定用途适合性默示担保、明示担保、商业卖方的虚假陈述）
+      [加州] 加州的“绝对安全”练习器案：Hauter v. Zogarts（1975 年）是加州最高法院处理这类宣传的代表性判例。高尔夫练习器的包装上印着“绝对安全，球不会击中使用者”，一名 13 岁的少年按说明练习时，被弹回的球击中头部。法院认定这句话是事实陈述，不是商业吹嘘，制造商同时负虚假陈述、明示担保、适销性默示担保和严格产品责任
+      [补充] 与中国法的对照
