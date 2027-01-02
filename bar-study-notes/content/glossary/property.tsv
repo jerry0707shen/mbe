@@ -1,519 +1,445 @@
-# 英文术语	旧笔记最常用的译名	出现次数	其他译法
-MBE	通行规则	26	多州选择题考试
-Adverse Possession	时效取得	6	占有人要靠时效取得
-Merger	混同	6	合并；交割过户；合并原则
-BFP	善意有偿买受人	5	无通知；如受赠人；先查是不是善意有偿买方
-Fee Tail	限嗣继承地产	5	废除限嗣继承；加州特例限嗣继承地产
-Tenancy by the Entirety	夫妻共有	5	承认夫妻整体共有
-Tenancy in Common	按份共有	5	
-Cy Pres	近似原则	4	改写
-Equitable Servitude	衡平地役	4	按衡平地役
-Joint Tenancy	联合共有	4	文书须明示联合共有
-Possibility of Reverter	复归可能权	4	
-Reversion	复归权	4	法律推定
-Rule Against Perpetuities	反永久权规则	4	
-Shelter Rule	庇护规则	4	再看庇护规则
-Subject To	附按揭	4	附按揭受让
-Sublease	转租	4	
-Abandonment	抛弃	3	放弃
-Actual	实际使用	3	实际；实际通知
-Assignment	租赁类型与转让	3	转让；租约转让
-Continuous	持续	3	连续
-Easement	地役权	3	
-Estoppel	禁反言	3	
-Exclusive	排他	3	排他的
-Fee Simple Determinable	自动终止的可废止地产	3	普通法上的自动终止地产
-Fixtures	附着物	3	
-License	许可	3	
-Nonconforming Use	不符用途	3	也可能有权保留原有的不符用途
-Notice	通知	3	善意型；三种通知
-Ouster	驱逐	3	共有人间须先驱逐
-Prescription	时效消灭	3	时效
-Right of Re-entry	重新进入权	3	
-Severance	切断	3	何时切断；分离
-Special Exception	特别例外	3	
-Statute of Frauds	反欺诈法	3	
-Tacking	接续	3	期间合并
-TTIP	四统一	3	
-Variance	变通许可	3	业主可依具体情况申请变通许可
-Zoning	分区	3	政府分区规划
-Abatement	减价	2	遗赠削减
-Acceptance	接受	2	
-Amortization	摊销期	2	
-Assume	明示承担	2	承担按揭
-Assumption	承担按揭债务	2	承担按揭
-Chain of Title	登记产权链	2	产权链
-Changed Conditions	情势变更	2	情势变更原则
-Concurrent Ownership	共有	2	
-Condemnation	政府征收	2	征收
-Conditional Zoning	附条件分区	2	
-Conflict of Laws	冲突法	2	
-Contract Zoning	合同分区	2	
-Covenant Against Encumbrances	无负担担保	2	
-Cumulative Zoning	累积分区	2	
-Deed of Trust	信托契据	2	常用信托契据
-Deficiency	差额判决	2	不足额
-Delivery	交付	2	
-Equitable Vendor's Lien	卖方衡平留置权	2	
-Estoppel by Deed	契据禁反言	2	
-Executory Interest	执行权益	2	
-Fair Housing and Housing Discrimination	公平住房与住房歧视	2	
-Fee Simple Absolute	绝对的非限嗣继承地产	2	
-Fee Simple Subject to a Condition Subsequent	附解除条件的可废止地产	2	
-Fertile Octogenarian	高龄仍可生育	2	
-Fixture	附着物	2	
-Foreclosure	止赎	2	按揭法拍
-Grantee	受让人	2	
-Grantor	授予人	2	出让人
-Hostile	敌意	2	
-Implied Warranty of Habitability	居住适宜默示担保	2	
-Judgment Lien	判决留置权	2	
-Land Sale Contracts	土地买卖	2	
-Landlord and Tenant	出租人与承租人	2	
-Lien Theory	留置权理论	2	采用留置权理论
-Life Estate	终身地产	2	
-Life in Being	在世之人	2	设立时某在世之人
-Marketable Title	适销产权	2	
-Mortgages and Other Security Devices	按揭与其他担保方式	2	
-Necessity	必要	2	必要消失
-Negative Easement	消极地役权	2	
-Open and Notorious	公开而显著	2	
-Overburden	过度负担	2	过度使用
-Power of Termination	终止权	2	
-Present Estates and Future Interests	现有地产与将来权益	2	
-Privity	承继关系	2	须有承继关系
-Profit	收益权	2	
-Quitclaim Deed	放弃契据	2	
-Race	竞先型	2	种族
-Race-Notice	善意竞先	2	采用善意竞先型
-Real Covenant	不动产契约	2	
-Real Covenants and Equitable Servitudes	不动产契约与衡平地役	2	
-Regulatory Takings	管制性征收	2	
-Remainder	剩余地产权	2	
-Right of Entry	进入权	2	重新进入权
-SOF	年须书面	2	出让人签字
-Specific Performance	强制实际履行	2	
-The Mortgage Follows the Note	按揭随本票	2	
-Title Insurance	产权保险	2	
-Title Theory	产权理论	2	产权理论州
-Tolling	时效中止	2	无行为能力中止
-Unborn Widow	未出生的遗孀	2	未出生遗孀
-Vest	归属	2	何谓归属
-Vested Right	既得权利	2	或按已经取得的权利
-Void	无效	2	自始无效
-Wild Deed	链外契据	2	
-Abandon	放弃	1	
-Absolute Deed as Security	以绝对契据作担保	1	
-Acceleration Clause	加速到期条款	1	
-Accession	附合	1	
-Accounting	账目清算	1	
-Actual Notice	实际通知	1	
-Ademption	遗赠因标的灭失或已给付而消灭	1	
-Ademption by Extinction	因标的灭失而消灭	1	
-Ademption by Satisfaction	因已给付而消灭	1	
-Administrative Contingency	行政性条件	1	
-Adverse possession	时效取得	1	
-Affirmative Easement	积极地役权	1	
-Affirmative Waste / Voluntary Waste	积极毁损	1	
-After-Acquired Title	嗣后取得的产权规则	1	
-Alienable	可生前自由转让	1	
-All-or-Nothing Rule	全有或全无规则	1	
-Ameliorative Waste	改良性毁损	1	
-Anti-Deficiency Statute	反差额法	1	
-Anti-Lapse Statute	反失效法	1	
-Apportionment	分拆	1	
-Area Variance	面积与尺度变通许可	1	
-As Is	按现状	1	
-Assignee	受让人	1	
-Assignment of Leases	租约转让	1	
-Assume vs Subject To	清偿顺位与买方承债	1	
-At Will	任意租赁	1	
-Board of Zoning Appeals	分区上诉委员会	1	
-Bona Fide Purchaser	善意有偿买受人	1	
-Builder's Implied Warranties	建造人默示担保	1	
-Building Permit	建筑许可	1	
-C.9	违反交付占有义务	1	
-Caveat Emptor	买者自慎	1	
-Charity-to-Charity	慈善转慈善	1	
-Choice of Law in Real Property Cases	不动产案件的法律选择	1	
-Class Gift	类别赠与	1	
-Clogging the Equity of Redemption	阻碍赎回	1	
-Closing	到了交割日	1	
-Closing / Merger	交割过户	1	
-COAH	五要件	1	
-Collateral Issues	附带问题	1	
-Color	肤色	1	
-Color of Title	权利外观	1	
-Commission	佣金	1	
-Common Scheme Doctrine	共同计划原则	1	
-Comprehensive Plan	综合规划	1	
-Condemnation of Leased Property	租赁物被征收	1	
-Condition Precedent	先决条件	1	
-Conditional Delivery	附条件交付	1	
-Conditional Language	条件用语	1	
-Conditional Use	附条件用途	1	
-Consideration	对价	1	
-Constructive Adverse Possession	推定时效占有	1	
-Constructive Eviction	推定驱逐	1	
-Constructive Notice	登记推定通知	1	
-Contingent	或然剩余	1	
-Contingent Remainder	或然剩余地产权	1	
-Continuous and Apparent	持续且明显	1	
-Contract	签订买卖合同	1	
-Covenant of Further Assurances	进一步保证	1	
-Covenant of Marketable Title	适销产权担保	1	
-Covenant of Quiet Enjoyment	安宁享用担保	1	
-Covenant of Right to Convey	转让权担保	1	
-Covenant of Seisin	所有权担保	1	
-Covenant of Warranty	担保条款	1	
-Covenants of Title	产权担保	1	
-Creation of Joint Tenancy	联合共有的设立	1	
-Credit Bid	信用出价	1	
-Damages	要金钱赔偿	1	
-Death Escrow	死亡托管	1	
-Deed	契据	1	
-Deed in Lieu of Foreclosure	代替止赎的契据	1	
-Deeds in Lieu of Foreclosure and Merger	代替止赎的契据与混同	1	
-Deeds of Trust	信托契据	1	
-Deeds Out from a Common Grantor	共同出让人的契据	1	
-Defeasance Clause	解除条款	1	
-Defeasible Fee	可废止地产	1	
-Defeasible fee	可废止地产	1	
-Defeasible Life Estate	可提前终止的终身地产	1	
-Deficiency Judgment	差额判决	1	
-Deficiency Judgments	差额判决	1	
-Demonstrative Devise	指定来源遗赠	1	
-Descendible	可法定继承	1	
-Destructibility of Contingent Remainders	或然剩余地产权可毁灭规则	1	
-Destruction	非自愿毁灭	1	
-Devisable	可遗嘱遗赠	1	
-Dimensional Restrictions	尺度限制	1	
-Direct Restraint	直接限制	1	
-Disability / Handicap	残障	1	
-Disabling Restraint	失能型限制	1	
-Disentail	解除限嗣	1	
-Disparate Impact	差别影响之诉	1	
-Doctrine of Ancient Lights	古光原则	1	
-Doctrine of Equitable Conversion	衡平转换	1	
-Doctrine of Part Performance	部分履行原则	1	
-Doctrine of Worthier Title	授予人继承人规则	1	
-Dominant Estate	需役地	1	
-Due-on-Encumbrance Clause	再设负担即到期条款	1	
-Due-on-Sale and Acceleration Clauses	转让即到期条款与加速到期条款	1	
-Due-on-Sale Clause	转让即到期条款	1	
-Duty to Deliver Possession	交付占有的义务	1	
-Dwelling	住宅	1	
-Earnest Money	定金	1	
-Easement Appurtenant	从属地役权	1	
-Easement by Estoppel	禁反言地役权	1	
-Easement by Grant	明示授予地役权	1	
-Easement by Implication	依既存使用默示的地役权	1	
-Easement by Necessity	必要地役权	1	
-Easement by Prescription	时效地役权	1	
-Easement by Reservation	明示保留地役权	1	
-Easement Implied by Plat	依分块平面图默示	1	
-Easement in Gross	在人役权	1	
-Easements	地役权	1	
-Easements by Express Grant	明示授予的地役权	1	
-Easements by Necessity	必要地役权	1	
-Easements Implied from Prior Use	依既存使用默示的地役权	1	
-Enabling Act	授权法	1	
-Encumbrances	负担	1	
-END CRAMP	大方式	1	
-Equitable Conversion and Risk of Loss	衡平转换与风险负担	1	
-Equitable Mortgage	衡平按揭	1	
-Equitable servitude	衡平地役	1	
-Equitable Servitudes	衡平地役	1	
-Equitable Title	衡平产权	1	
-Equity of Redemption	衡平赎回权	1	
-Escrow	托管	1	
-Essential Nexus	必要关联	1	
-Exactions	开发附带条件	1	
-Exclusive Agency	独家代理	1	
-Exclusive Right to Sell	独家出售权	1	
-Executory Period	待履行期间	1	
-Existing Nonconforming Uses	既存的不符用途	1	
-Exoneration	负担免除	1	
-Express Assumption	明示承担	1	
-Fair Housing Act	《公平住房法》	1	
-Familial Status	家庭状况	1	
-Familial status	家庭状况	1	
-Fee Simple Subject to an Executory Limitation	受执行权益约束的可废止地产	1	
-Fiduciary Duty	信义义务	1	
-Financing Contingency	融资条件	1	
-First in Time, First in Right	先到先得	1	
-Fitness	适格性	1	
-For Years	定期租赁	1	
-Foreclosure and Priority of Payment	止赎与受偿顺序	1	
-Forfeiture	没收条款	1	
-Forfeiture Restraint	丧失型限制	1	
-Forum	法院地	1	
-Four Unities	四个统一	1	
-FSA	完整产权	1	
-FSD	自动终止地产	1	
-FSSCS	附解除条件	1	
-FSSEL	受执行权益约束	1	
-Future Advance Mortgages	未来垫款按揭	1	
-Future Covenants	未来担保	1	
-Future Interest	将来权益	1	
-Future Interests	与将来权益	1	
-Future-Advance Mortgage	未来垫款按揭	1	
-Garn-St Germain Act	加恩-圣日耳曼法	1	
-General Devise	一般遗赠	1	
-General Warranty Deed	一般担保契据	1	
-General Warranty Deeds	一般担保契据	1	
-Gift Causa Mortis	死因赠与	1	
-Grandfathered	依旧例保留	1	
-Grant	明示	1	
-Grantee-Grantor Index	受让人索引	1	
-Grantor-Grantee Index	出让人索引	1	
-Grossly Inadequate	严重不足	1	
-Hardship	困难	1	
-Heir Apparent	推定继承人	1	
-Holder in Due Course	正当持票人	1	
-Holdover	容忍租赁	1	
-Holdover Tenants	逾期占有的承租人	1	
-Home Builder’s Implied Warranty	建造人默示担保	1	
-Hostile and Under a Claim of Right	敌意并以权利人自居	1	
-Implication	默示	1	
-Implied Grant	默示授予	1	
-Implied Reservation	默示保留	1	
-Indefeasibly Vested	不可剥夺的既得	1	
-Indirect Restraint	间接限制	1	
-Injunction	要禁令救济	1	
-Inquiry	查询通知	1	
-Inquiry Notice	查询通知	1	
-Installment Land Contract	分期付款土地买卖合同	1	
-Intent	随土地移转意图	1	
-Interest Analysis	政府利益分析	1	
-Irrevocable License	不可撤销的许可	1	
-Issue	直系后裔	1	
-Judgment Creditor	判决债权人	1	
-Judgment Liens	判决留置权	1	
-Judicial Foreclosure	司法止赎	1	
-Junior	后顺位权益	1	
-Junior Interests	后顺位权益	1	
-Just Compensation	公正补偿	1	
-Landlocked	无路可达公路的围困地块	1	
-Landlord Consent to Assignment	转让须经出租人同意	1	
-Landlord's Duties to Repair and Disclose	出租人的修缮与告知义务	1	
-Landlord's Duty to Mitigate Damages	出租人的减损义务	1	
-Landlord's Transfer of the Reversion	出租人转让复归权	1	
-Lapse	遗赠失效	1	
-Latent Defect	潜在瑕疵	1	
-Lateral and Subjacent Support	侧面支撑与地下支撑	1	
-Lateral Support	侧面支撑	1	
-Leases and the Statute of Frauds	租约与反欺诈法	1	
-Legal Title	法定产权	1	
-Lender's Policy	贷款人保单	1	
-License Coupled with an Interest	与权益结合的许可	1	
-Licenses	许可	1	
-Lien vs Title Theory	出售何时切断共有	1	
-Life Estate Pur Autre Vie	以他人生命为期的终身地产	1	
-Life Estates	终身地产	1	
-Life Tenant	终身地产人	1	
-Liquidated Damages	约定违约金	1	
-Listing Agreement	挂牌协议	1	
-Marketable title	适销产权	1	
-Marshalling	排序清偿	1	
-Materially Prejudicial	实质损害	1	
-Measuring Life	衡量生命	1	
-Merger Doctrine	合并原则	1	
-Metes and Bounds	界址描述	1	
-Modern Reforms to the Rule Against Perpetuities	反永久权规则的现代改革	1	
-Modification	变更先顺位按揭	1	
-Mortgage	按揭	1	
-Mortgage Theories and Possession Before Foreclosure	按揭理论与止赎前的占有	1	
-Mortgagee	按揭权人	1	
-Mortgagee in Possession	占有中的按揭权人	1	
-Mortgagor	按揭人	1	
-National Origin	原国籍	1	
-Necessary Party	必要当事人	1	
-Negative Easements and Rights to Light	消极地役权与光线权	1	
-Negotiable Note	可流通本票	1	
-Non-exclusive	非排他的	1	
-Nonconforming use	既存不符用途	1	
-Nonjudicial Foreclosure	非司法止赎	1	
-Nonrecourse Mortgage	无追索权按揭	1	
-Novation	债务更新	1	
-Objective Intent	客观意思	1	
-Obligatory Advance	义务性垫款	1	
-One-Action Rule	受一诉规则	1	
-One-Stock Rule	一股规则	1	
-Open	公开	1	
-Open & Notorious	公开显著	1	
-Open Listing	开放式挂牌	1	
-Optional Advance	任意性垫款	1	
-Ordinary Expenses and Taxes	经常性费用和税款	1	
-Overview	科目导读	1	
-Owner's Policy	业主保单	1	
-Partition	分割	1	
-Partition and Accounting	分割与账目清算	1	
-Partition by Sale	变卖分割	1	
-Partition in Kind	实物分割	1	
-Penalty	罚金	1	
-Penn Central	宾州中央铁路案	1	
-Perfect Tender in Time	按期清偿规则	1	
-Periodic	周期性	1	
-Periodic Tenancy	周期性租赁	1	
-Permissive Waste	消极毁损	1	
-Personal Property	动产	1	
-Personal Representative	遗产代理人	1	
-Physical Taking	物理占用型征收	1	
-PING	大途径	1	
-Planned Uses and Vested Rights	计划用途与既得权利	1	
-Police Power	警察权	1	
-PoR	复归可能权	1	
-Power of Appointment	指定权	1	
-Power of Sale	出售权	1	
-Prematurely Recorded Deed	提前登记的契据	1	
-Prendre	收益权	1	
-Prepayment	提前还款	1	
-Prescriptive Easements	时效地役权	1	
-Present Covenants	现时担保	1	
-Present Estate	现有地产	1	
-Present Estates	现有地产	1	
-Primarily and Personally Liable	主要个人责任	1	
-Prior Appropriation Doctrine	先占原则	1	
-Priority of Future Advances	未来垫款的顺位	1	
-Promissory Note	本票	1	
-Promissory Restraint	允诺型限制	1	
-Proper Party	适当当事人	1	
-Purchase-Money Mortgages	购置款按揭	1	
-Purchaser	买受人	1	
-Qualified Mortgage	合格按揭	1	
-Quality	质量	1	
-Quasi-Easement	准地役权	1	
-Quiet Title Action	确权之诉	1	
-Quitclaim Deeds	放弃契据	1	
-Race / Notice / Race-Notice	三大登记法	1	
-Race-notice	竞先登记兼通知制	1	
-Real Covenants	不动产契约	1	
-Real Estate Broker	不动产经纪人	1	
-Real Estate Brokers and Commissions	不动产经纪人与佣金	1	
-Reasonably Necessary	合理必要	1	
-Receiver	接管人	1	
-Reconvey	回转	1	
-Record	登记推定通知	1	
-Record Notice	登记通知	1	
-Recording Act	登记法	1	
-Recording Statutes	登记法	1	
-Reduction of Age Contingencies	年龄条件缩减	1	
-Reformation	改写	1	
-Reinstatement	恢复按揭	1	
-Release	书面放弃	1	
-Religion	宗教	1	
-Remainderman	剩余地产权人	1	
-Remaindermen After a Life Estate	终身地产之后的剩余地产权人	1	
-Remote Grantee	远手受让人	1	
-Rent and Contribution Among Cotenants	共有人的租金与费用补偿	1	
-Requirements for a Valid Deed	契据的要件	1	
-Requirements for a Valid Mortgage	按揭的有效要件	1	
-Rescission and Restitution	解除合同并请求返还	1	
-Residuary Devise	剩余遗赠	1	
-Restraint on Alienation	转让限制	1	
-Restraints on Alienation	转让限制	1	
-Restrictive Covenant	限制性契约	1	
-Retaliatory Eviction	报复性驱逐	1	
-Rezoning	重新分区	1	
-Right of Survivorship	生存者取得权	1	
-Right of survivorship	生存者取得权	1	
-Right-of-Way	通行权	1	
-Riparian Doctrine	沿岸权原则	1	
-Risk of Loss	风险负担	1	
-Rough Proportionality	大致相称	1	
-Rule in Shelley’s Case	谢利案规则	1	
-Rule of Convenience	便利规则	1	
-Sale-Leaseback	售后回租	1	
-Scope of the Rule Against Perpetuities	反永久权规则的适用范围	1	
-Security Deposits	押金	1	
-Senior	先顺位权益	1	
-Senior Interests	先顺位权益	1	
-Servient Estate	供役地	1	
-Severance of Joint Tenancy	联合共有的切断	1	
-Sex	性别	1	
-Shelley’s Case	谢利案规则	1	
-Shifting	截受让人	1	
-Shifting Executory Interest	转移型执行权益	1	
-Silent Consent Clause	未设标准的同意条款	1	
-Situs	土地所在地	1	
-Situs Rule	所在地规则	1	
-Special Cases of Adverse Possession	时效取得的特殊情形	1	
-Special Warranty Deed	特别担保契据	1	
-Special Warranty Deeds	特别担保契据	1	
-Special-Use Permit	特别用途许可	1	
-Specific Devise	特定遗赠	1	
-Spite Fence	泄愤围墙	1	
-Spot Zoning	点状分区	1	
-Springing	截授予人	1	
-Springing Executory Interest	跳跃型执行权益	1	
-Statute of Limitations for Recovering Possession	收回占有之诉的时效	1	
-Statutory Redemption	法定赎回权	1	
-Straw Man	中间人	1	
-Strict Foreclosure	严格止赎	1	
-Strict Necessity	严格必要	1	
-Subjacent Support	地下支撑	1	
-Subleases	转租	1	
-Subordination	劣后约定	1	
-Subrogation	代位	1	
-Substantial Defect	重大瑕疵	1	
-Suitability	适宜性	1	
-Surety	保证人	1	
-Surrender of a Lease	交还租约	1	
-T&C	关涉土地	1	
-Taking	征收	1	
-Taking Subject to a Mortgage	附按揭受让	1	
-Tax Lien	税收留置权	1	
-Tenancy at Will	任意租赁	1	
-Tenancy by Entirety	夫妻共有	1	
-Tenant's Duty to Pay Rent	承租人的付租义务	1	
-Termination of Covenants and Equitable Servitudes	契约与衡平地役的终止	1	
-Termination of Easements	地役权的终止	1	
-The Fair Housing Act and Housing Discrimination	与住房歧视	1	
-Three Types of Deeds	三类契据	1	
-Three Types of Defeasible Fees	可废止地产的三种	1	
-Three Types of Recording Statutes and Notice	三类登记法与通知	1	
-Time for Performance	履行期限	1	
-Time Is of the Essence	时间是合同要素	1	
-Title Acquired	所得产权	1	
-Touch & Concern	关涉土地	1	
-Trade Fixture	营业附着物	1	
-Transfer of Real Property by Will	以遗嘱移转不动产	1	
-Transfer of the Mortgage Note	按揭本票的转让	1	
-Trustee	受托人	1	
-Two-Funds Rule	两项资金规则	1	
-Types of Tenancies	租赁的类型	1	
-Unclean Hands	不洁之手	1	
-Undivided Interest	不分割的份额	1	
-Unenforceable	不可强制执行	1	
-Uniform Vendor and Purchaser Risk Act	统一买卖双方风险法	1	
-Unity of Interest	权益的统一	1	
-Unity of Possession	占有的统一	1	
-Unity of Time	时间的统一	1	
-Unity of Title	权源的统一	1	
-Unmarketable Title and the Buyer's Options	不适销的情形与买方的选择	1	
-Unnecessary Hardship	不必要的困难	1	
-Use Restrictions	用途限制	1	
-Use Variance	用途变通许可	1	
-USRAP	统一法定反永久权规则	1	
-Validity of Zoning Ordinances	分区条例的效力	1	
-Variances	变通许可	1	
-Vendor PMM	卖方购置款按揭	1	
-Vested	既得剩余	1	
-Vested and Contingent Remainders	既得与或然剩余地产权	1	
-Vested Remainder	既得剩余地产权	1	
-Vested Subject to Complete Divestment	可被完全剥夺的既得	1	
-Vested Subject to Open	可增员的既得	1	
-Voidable	可撤销	1	
-Wait and See Approach	等待观察规则	1	
-Warranty of Marketable Title	适销产权担保	1	
-Waste	毁损	1	
-Water Rights	水权	1	
-Words of Duration	期限用语	1	
-Words of Limitation	限定词	1	
-Words of Purchase	指定受让人用语	1	
-Workmanlike Construction	合乎工艺建造	1	
-Worthier Title	授予人继承人规则	1	
-Written Release	书面放弃	1	
-Zoning and Private Restrictions	分区与私人限制的关系	1	
-Zoning Ordinance	地方政府通过分区条例	1	
+# English	中文
+Abandonment	抛弃
+Abandonment (by Tenant)	弃租
+Abatement (Devises)	遗赠削减
+Abatement (Purchase Price)	减价
+Absolute Deed as Security	以绝对契据作担保
+Acceleration Clause	加速到期条款
+Acceptance	接受
+Accession	附合
+Accounting	账目清算
+Actual	实际
+Actual Eviction	实际驱逐
+Actual Notice	实际通知
+Ademption	遗赠消灭
+Ademption by Extinction	遗赠因标的灭失而消灭
+Ademption by Satisfaction	遗赠因已给付而消灭
+Administrative Contingency	行政性条件
+Adverse Possession	时效取得
+Affirmative Easement	积极地役权
+Affirmative Waste	积极毁损
+After-Acquired Title	嗣后取得的产权
+Alienable	可生前自由转让
+All-or-Nothing Rule	全有或全无规则
+Ameliorative Waste	改良性毁损
+Amortization	摊销期
+Anti-Deficiency Statute	反差额法
+Anti-Lapse Statute	反失效法
+Apportionment	分拆
+Area Variance	面积与尺度变通许可
+As Is Clause	“as is”条款
+Assignee	受让人
+Assignment	转让
+Assumption	承担按揭
+BFP	善意有偿买受人
+Board of Zoning Appeals	分区上诉委员会
+Bona Fide Purchaser	善意有偿买受人
+Builder's Implied Warranty	建造人默示担保
+Building Permit	建筑许可
+Caveat Emptor	买者自慎
+Chain of Title	产权链
+Changed Conditions	情势变更
+Charity-to-Charity	慈善转慈善
+Choice of Law	法律选择
+Civil Rights Act of 1866	一八六六年《民权法》
+Class Gift	类别赠与
+Clogging the Equity of Redemption	阻碍赎回
+Closing	交割
+Collateral Issue	附带问题
+Color of Title	权利外观
+Commission	佣金
+Common Scheme Doctrine	共同计划原则
+Comprehensive Plan	综合规划
+Concurrent Ownership	共有
+Condemnation	征收
+Condition Precedent	先决条件
+Condition Subsequent	解除条件
+Conditional Delivery	附条件交付
+Conditional Language	条件用语
+Conditional Use	特别例外
+Conditional Zoning	附条件分区
+Condominium	公寓
+Conflict of Laws	冲突法
+Consideration	对价
+Constructive Adverse Possession	推定占有
+Constructive Eviction	推定驱逐
+Constructive Notice	推定通知
+Constructive Possession	推定占有
+Contingent	或然
+Contingent Remainder	或然剩余地产权
+Continuous	持续
+Continuous and Apparent	持续且明显
+Contract Zoning	合同分区
+Contribution	费用补偿
+Cooperative	合作公寓
+Cotenant	共有人
+Covenant Against Encumbrances	无负担担保
+Covenant of Further Assurances	进一步保证
+Covenant of Marketable Title	适销产权担保
+Covenant of Quiet Enjoyment	安宁享用担保
+Covenant of Right to Convey	转让权担保
+Covenant of Seisin	所有权担保
+Covenant of Title	产权担保
+Covenant of Warranty	担保条款
+Credit Bid	信用出价
+Cumulative Zoning	累积分区
+Cy Pres	近似原则
+Damages	损害赔偿
+Death Escrow	死亡托管
+Deed	契据
+Deed in Lieu of Foreclosure	代替止赎的契据
+Deed of Trust	信托契据
+Deeds Out from a Common Grantor	同一授予人出具的契据
+Defeasance Clause	解除条款
+Defeasible Fee	可废止地产
+Defeasible Life Estate	可废止的终身地产
+Deficiency	差额
+Deficiency Judgment	差额判决
+Delivery	交付
+Demonstrative Devise	指定来源遗赠
+Descendible	可法定继承
+Destructibility of Contingent Remainders	可毁灭规则
+Devisable	可遗赠
+Devise	遗赠
+Dimensional Restriction	尺度限制
+Direct Restraint	直接限制
+Disability	残障
+Disabling Restraint	禁止型限制
+Disentail	解除限嗣
+Disparate Impact	差别影响
+Doctrine of Ancient Lights	古老光线权原则
+Doctrine of Worthier Title	Worthier Title 原则
+Dominant Estate	需役地
+Due-on-Encumbrance Clause	再设负担即到期条款
+Due-on-Sale Clause	转让即到期条款
+Duty to Deliver Possession	交付占有的义务
+Duty to Mitigate	减损义务
+Dwelling	住宅
+Earnest Money	定金
+Easement	地役权
+Easement Appurtenant	从属地役权
+Easement by Estoppel	禁反言地役权
+Easement by Express Grant	明示授予的地役权
+Easement by Implication	依既存使用默示的地役权
+Easement by Necessity	必要地役权
+Easement by Prescription	时效地役权
+Easement by Reservation	明示保留的地役权
+Easement Implied by Plat	依分块平面图默示的地役权
+Easement Implied from Prior Use	依既存使用默示的地役权
+Easement in Gross	在人役权
+Eminent Domain	征收权
+Enabling Act	授权法
+Encumbrance	负担
+Equitable Conversion	衡平转换
+Equitable Mortgage	衡平按揭
+Equitable Redemption	衡平赎回权
+Equitable Servitude	衡平地役
+Equitable Title	衡平产权
+Equitable Vendor's Lien	卖方衡平留置权
+Equity of Redemption	衡平赎回权
+Escrow	托管
+Essential Nexus	必要关联
+Estoppel	禁反言
+Estoppel by Deed	契据禁反言
+Eviction	驱逐
+Exaction	开发许可的附加条件
+Exclusive	排他
+Exclusive Agency	独家代理
+Exclusive Right to Sell	独家出售权
+Executory Interest	执行权益
+Executory Period	待履行期间
+Exoneration	负担免除
+Express Assumption	明示承担
+Fair Housing Act	《公平住房法》
+Familial Status	家庭状况
+Fee Simple	非限嗣继承地产
+Fee Simple Absolute	绝对的非限嗣继承地产
+Fee Simple Determinable	自动终止的可废止地产
+Fee Simple Subject to a Condition Subsequent	附解除条件的可废止地产
+Fee Simple Subject to an Executory Limitation	受执行权益约束的可废止地产
+Fee Tail	限嗣继承地产
+Fertile Octogenarian	高龄仍可生育
+Fiduciary Duty	信义义务
+Financing Contingency	融资条件
+First in Time, First in Right	先到先得
+Fixture	附着物
+Foreclosure	止赎
+Forfeiture	没收
+Forfeiture Restraint	丧失型限制
+Forum	法院地
+Four Unities	四个统一
+FSA	绝对的非限嗣继承地产
+FSD	自动终止的可废止地产
+FSSCS	附解除条件的可废止地产
+FSSEL	受执行权益约束的可废止地产
+Future Advance Mortgage	未来垫款按揭
+Future Covenant	未来担保
+Future Interest	将来权益
+Garn-St Germain Act	《加恩-圣杰曼法》
+General Devise	一般遗赠
+General Warranty Deed	一般担保契据
+Gift Causa Mortis	死因赠与
+Grandfathered	依旧例保留
+Grant	授予
+Grantee	受让人
+Grantee-Grantor Index	受让人索引
+Grantor	授予人
+Grantor-Grantee Index	授予人索引
+Grossly Inadequate	严重不足
+Handicap	残障
+Hardship	困难
+Heir Apparent	推定继承人
+Holder in Due Course	正当持票人
+Holdover Tenant	逾期占有的承租人
+Homeowners Association	业主协会
+Horizontal Privity	横向相对性
+Hostile	敌意
+Hostile and Under a Claim of Right	敌意并以权利人自居
+Housing Discrimination	住房歧视
+Implied Grant	默示授予
+Implied Reciprocal Negative Servitude	默示互惠消极地役
+Implied Reservation	默示保留
+Implied Warranty of Habitability	居住适宜默示担保
+Indefeasibly Vested	不可剥夺的既得
+Indirect Restraint	间接限制
+Injunction	禁令
+Inquiry Notice	查询通知
+Installment Land Contract	分期付款土地买卖合同
+Intent	意思
+Interest Analysis	政府利益分析
+Intermediate Theory	中间理论
+Irrevocable License	不可撤销的许可
+Issue	直系后裔
+Joint Tenancy	联合共有
+Judgment Creditor	判决债权人
+Judgment Lien	判决留置权
+Judicial Foreclosure	司法止赎
+Junior Interest	后顺位权益
+Just Compensation	公正补偿
+Land Sale Contract	土地买卖合同
+Landlocked Parcel	围困地块
+Landlord	出租人
+Lapse	遗赠失效
+Latent Defect	潜在瑕疵
+Lateral Support	侧面支撑
+Lease	租约
+Legal Title	法定产权
+Lender's Policy	贷款人保单
+License	许可
+License Coupled with an Interest	与权益结合的许可
+Lien	留置权
+Lien Theory	留置权理论
+Life Estate	终身地产
+Life Estate Pur Autre Vie	以他人生命为期的终身地产
+Life in Being	在世之人
+Life Tenant	终身地产人
+Liquidated Damages	约定违约金
+Listing Agreement	挂牌协议
+Marketable Title	适销产权
+Marshalling	排序清偿
+Materially Prejudicial	实质损害
+Measuring Life	衡量生命
+Merger (Easements)	混同
+Merger (Estates)	合并
+Merger (Mortgages)	混同
+Merger Doctrine	合并原则
+Metes and Bounds	界址描述
+Modification	变更
+Mortgage	按揭
+Mortgage Follows the Note	按揭随本票
+Mortgagee	按揭权人
+Mortgagee in Possession	占有中的按揭权人
+Mortgagor	按揭人
+National Origin	原国籍
+Necessary Party	必要当事人
+Negative Easement	消极地役权
+Negotiable Note	可流通本票
+Non-Exclusive	非排他
+Nonconforming Use	不符用途
+Nonjudicial Foreclosure	非司法止赎
+Nonrecourse Mortgage	无追索权按揭
+Notice	通知
+Notice Statute	善意型登记法
+Novation	合同更替
+Objective Intent	客观意思
+Obligatory Advance	义务性垫款
+One-Action Rule	一诉规则
+One-Stock Rule	一股规则
+Open and Notorious	公开而显著
+Open Listing	开放式挂牌
+Optional Advance	任意性垫款
+Ouster	剥夺占有
+Overburden	过度负担
+Owner's Policy	业主保单
+Part Performance	部分履行
+Partition	分割
+Partition by Sale	变卖分割
+Partition in Kind	实物分割
+Penalty	罚金
+Perfect Tender in Time	按期清偿规则
+Periodic Tenancy	周期性租赁
+Permissive Waste	消极毁损
+Personal Property	动产
+Personal Representative	遗产代理人
+Physical Taking	物理占有征收
+PMM	购置款按揭
+Police Power	警察权
+PoR	复归可能权
+Possibility of Reverter	复归可能权
+Power of Appointment	指定权
+Power of Sale	出售权
+Power of Termination	重新进入权
+Prematurely Recorded Deed	提前登记的契据
+Prepayment	提前还款
+Prescription	时效
+Prescriptive Easement	时效地役权
+Present Covenant	现时担保
+Present Estate	现有地产
+Prior Appropriation Doctrine	先占原则
+Priority	顺位
+Privity	相对性
+Privity (Tacking)	承继关系
+Privity of Contract	合同相对性
+Privity of Estate	财产相对性
+Profit	收益权
+Profit à Prendre	收益权
+Promissory Note	本票
+Promissory Restraint	允诺型限制
+Proper Party	适当当事人
+Purchase Option	购买选择权
+Purchase-Money Mortgage	购置款按揭
+Purchaser	买受人
+Qualified Mortgage	合格按揭
+Quasi-Easement	准地役权
+Quiet Title Action	确权之诉
+Quitclaim Deed	放弃契据
+Race Statute	竞先型登记法
+Race-Notice Statute	善意竞先型登记法
+RAP	反永久权规则
+Real Covenant	不动产契约
+Real Estate Broker	不动产经纪人
+Reasonably Necessary	合理必要
+Receiver	接管人
+Reconvey	回转
+Record Notice	登记通知
+Recording Act	登记法
+Recording Statute	登记法
+Redemption	赎回
+Reduction of Age Contingencies	年龄条件缩减
+Reformation	更正
+Regulatory Taking	规制性征收
+Reinstatement	恢复按揭
+Release	书面放弃
+Remainder	剩余地产权
+Remainderman	剩余地产权人
+Remote Grantee	后手受让人
+Rescission	解除合同
+Residuary Devise	剩余遗赠
+Restitution	返还
+Restraint on Alienation	转让限制
+Restrictive Covenant	限制性契约
+Retaliatory Eviction	报复性驱逐
+Reversion	复归权
+Rezoning	重新分区
+Right of Entry	重新进入权
+Right of First Refusal	优先购买权
+Right of Re-entry	重新进入权
+Right of Survivorship	生存者取得权
+Right to Light	光线权
+Right-of-Way	通行权
+Riparian Doctrine	沿岸权原则
+Risk of Loss	风险负担
+Rough Proportionality	大致相称
+Rule Against Perpetuities	反永久权规则
+Rule in Shelley's Case	Shelley’s Case 规则
+Rule of Convenience	便利规则
+Run with the Land	随土地移转
+Sale-Leaseback	售后回租
+Security Deposit	押金
+Senior Interest	先顺位权益
+Servient Estate	供役地
+Severance (Implied Easements)	分离
+Severance (Joint Tenancy)	切断
+Shelter Rule	庇护规则
+Shifting Executory Interest	转移型执行权益
+Silent Consent Clause	未设标准的同意条款
+Situs	土地所在地
+Situs Rule	所在地规则
+SOF	反欺诈法
+Special Exception	特别例外
+Special Warranty Deed	特别担保契据
+Special-Use Permit	特别例外
+Specific Devise	特定遗赠
+Specific Performance	强制实际履行
+Spite Fence	泄愤围墙
+Spot Zoning	点状分区
+Springing Executory Interest	跳跃型执行权益
+Statute of Frauds	反欺诈法
+Statutory Redemption	法定赎回权
+Straw Man	中间人
+Strict Foreclosure	严格止赎
+Strict Necessity	严格必要
+Subjacent Support	地下支撑
+Sublease	转租
+Subordination	劣后约定
+Subrogation	代位
+Substantial Defect	重大瑕疵
+Surety	保证人
+Surrender	交还租约
+T&C	关涉土地
+Tacking	期间合并
+Taking	征收
+Taking Subject to a Mortgage	附按揭受让
+Tax Lien	税收留置权
+Tenancy at Sufferance	容忍租赁
+Tenancy at Will	任意租赁
+Tenancy by the Entirety	夫妻共有
+Tenancy for Years	定期租赁
+Tenancy in Common	按份共有
+Tenant	承租人
+Time Is of the Essence	时间是合同要素
+Title	产权
+Title Insurance	产权保险
+Title Theory	产权理论
+Tolling	时效中止
+Touch and Concern	关涉土地
+Trade Fixture	营业附着物
+Trustee	受托人
+Two-Funds Rule	两项资金规则
+Unborn Widow	未出生的遗孀
+Unclean Hands	不洁之手
+Undivided Interest	不分割的份额
+Unenforceable	不能强制执行
+Uniform Statutory Rule Against Perpetuities	《统一法定反永久权规则》
+Uniform Vendor and Purchaser Risk Act	《统一买卖双方风险法》
+Unity of Interest	权益的统一
+Unity of Possession	占有的统一
+Unity of Time	时间的统一
+Unity of Title	权源的统一
+Unnecessary Hardship	不必要的困难
+Use Restriction	用途限制
+Use Variance	用途变通许可
+USRAP	《统一法定反永久权规则》
+Variance	变通许可
+Vendor PMM	卖方购置款按揭
+Vertical Privity	纵向相对性
+Vest	归属
+Vested	既得
+Vested Remainder	既得剩余地产权
+Vested Right	既得权利
+Vested Subject to Complete Divestment	可被完全剥夺的既得
+Vested Subject to Open	可增员的既得
+Void	无效
+Voidable	可撤销
+Voluntary Waste	积极毁损
+Wait and See Approach	等待观察规则
+Warranty of Marketable Title	适销产权担保
+Waste	毁损
+Water Rights	水权
+Wild Deed	链外契据
+Words of Duration	期限用语
+Words of Limitation	限定用语
+Words of Purchase	指定受让人用语
+Workmanlike Construction	合乎工艺标准的建造
+Zoning	分区
+Zoning Ordinance	分区条例

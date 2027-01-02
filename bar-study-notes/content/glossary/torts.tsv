@@ -1,422 +1,336 @@
-# 英文术语	旧笔记最常用的译名	出现次数	其他译法
-MBE	通行规则	37	多州选择题考试
-Battery	殴击	8	甲改以殴击
-Negligence	过失	8	过失侵权
-Res Ipsa Loquitur	事实自证	8	加州特例事实自证
-Contribution	分担	7	共同分摊；之间的过错比例只决定事后内部分担
-Negligence Per Se	过失本身	6	法定过失；传统过失本身规则
-Assault	威吓	5	
-Assumption of Risk	自甘风险	5	
-Consent	同意	5	
-Defamation	诽谤	5	
-Intent	故意	5	
-Actual Cause	事实原因	4	事实因果
-Conversion	侵占	4	
-Damages	损害	4	
-Detour	轻微偏离	4	送货回程买水倒车撞人
-Duty	注意义务	4	含土地三类访客
-Indemnity	全额补偿	4	全额追偿；补偿
-Intentional Torts	故意侵权	4	七大故意侵权
-Joint Enterprise	共同事业	4	以及共同事业
-NIED	过失精神损害	4	过失造成精神痛苦；加州特例过失造成精神损害；过失造成精神损害
-Pure Comparative Negligence	纯粹比较过失	4	加州采纯粹比较过失
-Transferred Intent	转移故意	4	与犯意转移；犯意转移
-Trespass to Chattels	侵害动产	4	
-Trespass to Land	侵入土地	4	
-Causation	因果关系	3	因果
-Contributory Negligence	与有过失	3	
-False Imprisonment	非法拘禁	3	
-False Light	虚假形象	3	
-Frolic	重大偏离	3	另起私事；开店里货车跑五十公里去钓鱼
-FTCA	联邦侵权请求法	3	联邦侵权索赔法；联邦侵权求偿法
-Imputation	他人过失归责	3	归责
-Independent Contractor	独立承揽人	3	指向独立承揽人
-Joint and Several Liability	连带责任	3	
-Negligent Infliction of Emotional Distress	过失造成精神痛苦	3	
-Private Nuisance	私人妨害	3	
-Privilege	特权	3	
-Reckless	鲁莽	3	也能对抗被告的鲁莽；恣意
-Strict Products Liability	严格产品责任	3	
-Substantial Certainty	实质上确定	3	明知实质确定发生；甲明知同事几乎必然摔倒
-Vicarious Liability	替代责任	3	
-Abnormally Dangerous Activities	异常危险活动	2	
-Actual Malice	实际恶意	2	
-Alternative Liability	选择责任	2	
-Attractive Nuisance	吸引性妨害	2	
-Breach	违反义务	2	
-Breach of Warranty	违反担保	2	
-Bystander	旁观者请求	2	旁观者
-Bystander Claim	旁观者请求	2	
-Chain of Distribution	产品分销链	2	分销链
-Commercial Seller's Misrepresentation	商业卖方对产品的虚假陈述	2	
-Commercial Supplier	商业供应者	2	
-Common-Law Strict Liability	普通法上的严格责任	2	
-Concert of Action	协同侵权	2	
-Defenses to Intentional Torts	故意侵权的抗辩	2	
-Defenses to Negligence	过失侵权的抗辩	2	
-Economic and Other Torts	经济侵权与其他侵权	2	
-Employee	雇员	2	指向雇员
-Express Assumption of Risk	明示自甘风险	2	
-Failure to Warn	警示缺陷	2	
-FEAR	极端恶劣	2	行为
-Firefighter's Rule	消防员规则	2	
-Fraud	欺诈	2	
-Guest Statute	搭乘者法	2	若题目给出搭乘者法
-IIED	故意精神打击	2	故意造成精神痛苦
-Immunity	豁免	2	
-Implied Warranty of Merchantability	适销性默示担保	2	
-Imputed Negligence	他人过失的归责	2	过失归责
-Indemnification	补偿	2	
-Informed Consent	知情同意	2	
-Intentional Interference with Business Relations	故意干扰商业关系	2	
-Intentional Misrepresentation	故意虚假陈述	2	
-Invasion of Privacy	四大隐私侵权	2	侵害隐私
-Invitee	受邀人	2	而非受邀人
-Land Possessor	土地占有人	2	
-Last Clear Chance	最后明显机会规则	2	最后明显机会
-Liability for the Conduct of Others	对他人行为的责任	2	
-Liability of Multiple Defendants	多名被告的责任	2	
-Libel Per Quod	转义书面诽谤	2	后一类属于转义书面诽谤
-Licensee	被许可人	2	
-Livestock Intrusion	牲畜侵入	2	
-Loss of Chance Doctrine	失去机会原则	2	
-Loss of Consortium	配偶伴侣权损失	2	伴侣权损失
-Market Share Liability	市场份额责任	2	
-Matter of Public Concern	公共关切事项	2	
-Ministerial	事务性职务	2	开车属事务性职务
-Modified Comparative Negligence	修正比较过失	2	
-Necessity	紧急避险	2	
-Negligent Entrustment	过失委托	2	
-Negligent Misrepresentation	过失虚假陈述	2	
-Nominal Damages	名义赔偿	2	
-Nondelegable Duty	不可委托的义务	2	
-Nuisance	妨害	2	
-Primary Assumption of Risk	基本自甘风险	2	
-Privilege to Arrest	私人逮捕特权	2	
-Privity	合同相对性	2	
-Pro Rata	按人数平均	2	按人数平均分担
-Products Liability	产品责任	2	
-Proprietary Function	经营性职能	2	收费泳馆属经营性职能
-Public Disclosure of Private Facts	公开私人事实	2	
-Public Nuisance	公共妨害	2	
-Publication	公开	2	传播
-Puffery	推销话术	2	
-Pure Economic Loss	纯经济损失	2	
-Purpose	目的	2	
-Qualified Privilege	有条件特权	2	
-Recklessness	鲁莽	2	
-Secondary Assumption of Risk	次级自甘风险	2	有些法域把次级自甘风险
-Social Host	社交主人	2	和社交主人
-Substantial	实质	2	
-Substantially True	主旨真实	2	
-Superseding Cause	替代原因	2	
-Unreasonable	不合理	2	
-Wild Animal	野生动物	2	
-Zone of Danger	危险区域理论	2	危险区域
-Abnormally Dangerous Activity	异常危险活动	1	
-Absolute Privilege	绝对特权	1	
-Abusing Authority	滥用权力或地位	1	
-Act of God	异常自然事件	1	
-Actual	事实原因	1	
-Actual Cause and Proximate Cause	事实原因与近因	1	
-Adult Activity	成人活动	1	
-Affirmative Duties to Act	积极作为义务	1	
-Agency	代理	1	
-Apparent Agency	表见代理	1	
-Apparent Authority	表见授权	1	
-Apparent Consent	表见同意	1	
-Apparent Consent and Consent Implied by Law	表见同意与法律推定同意	1	
-Apprehension	忧惧	1	
-Appropriation of Name or Likeness	盗用姓名或肖像	1	
-As Is	按现状出售	1	
-At-Will	扰预期经济利益或可随意解除的合同	1	
-Average Member	按本行业合格普通成员	1	
-Bailee	受寄人	1	
-Bailment	寄托	1	
-Basis of the Bargain	交易基础	1	
-Breach of Duty	违反义务	1	
-Breach of the Peace	破坏治安的行为	1	
-Business Expectancy	业务期待	1	
-Business Partners	合伙人	1	
-But-For	若无检验	1	
-But-For Test	若无检验	1	
-Bystander Claims	旁观者请求	1	
-Casual Seller	偶然出售者	1	
-Charitable Immunity	慈善机构豁免	1	
-Clear and Convincing Evidence	清楚且令人信服的证据	1	
-Coming to the Nuisance	来到妨害	1	
-Commercial Sellers' Misrepresentations About Products	商业卖方对产品的虚假陈述	1	
-Commercial Suppliers	商业供应者	1	
-Common Carrier	公共承运人	1	
-Comparative and Contributory Negligence	比较过失与与有过失	1	
-Comparative negligence	比较过失	1	
-Comparative Negligence	比较过失	1	
-Complete Defense	完全抗辩	1	
-Concealment	隐瞒	1	
-Concealment and the Duty to Disclose	隐瞒与披露义务	1	
-Conduct Directed at a Third Person	针对第三人的行为	1	
-Conduct Outside the Scope of Employment	受雇范围之外的行为	1	
-Consequential Damages	间接损害赔偿	1	
-Constitutional Requirements for Plaintiff Status and Fault	原告身份与过错的宪法要求	1	
-Constructive Notice	推定知道	1	
-Consumer Expectations Test	消费者期待检验	1	
-Contemporaneous Witness	同时目睹	1	
-Continuing Trespass	持续侵入	1	
-Contributory	传统与有过失	1	
-Contributory / Comparative Negligence	与有过失	1	
-Criminal Acts of Third Parties	第三人的犯罪行为	1	
-Customary Practice	习惯做法	1	
-Danger Invites Rescue	危险招致救助	1	
-Deadly Force	致命武力	1	
-Deceit	欺骗	1	
-Defamation Defenses and Absolute Privilege	诽谤的抗辩与绝对特权	1	
-Defamatory	诽谤性	1	
-Defense of Others	保护他人	1	
-Defense of Property	保护财产	1	
-Defenses to Interference with Business Relations	干扰商业关系的抗辩	1	
-Defenses to Products Liability	产品责任的抗辩	1	
-Defenses to Strict Liability	严格责任的抗辩	1	
-Dependent Intervening Cause	依附性介入原因	1	
-Design	设计缺陷	1	
-Design Defect	设计缺陷	1	
-Design Defects	设计缺陷	1	
-Different in Degree	受害程度更重	1	
-Different in Kind	不同种类	1	
-Direct Liability	直接责任	1	
-Directed Verdict	指示裁决	1	
-Disclaimer	担保排除	1	
-Dispossession	剥夺占有	1	
-Domestic Animal	家养动物	1	
-Domestic Animals	家养动物	1	
-Dominion or Control	支配或控制	1	
-Dram Shop	部分题目会把酒馆	1	
-Dram Shop Statute	酒馆责任法	1	
-Dual Intent	双重故意说	1	
-Duress	胁迫	1	
-Duties Land Possessors Owe to Entrants	土地占有人对进入者的义务	1	
-Duty of Care and Breach	注意义务与违反	1	
-Duty to Disclose	披露义务	1	
-Economic Loss Rule	纯经济损失规则	1	
-Eggshell Plaintiff Rule	蛋壳原告规则	1	
-Egregious	恶劣	1	
-Elements of Negligence	过失的构成要件	1	
-Emergency Doctrine	紧急情况规则	1	
-Employees Versus Independent Contractors	雇员与独立承揽人的区分	1	
-Employer Liability	雇主责任	1	
-Estoppel	禁反言	1	
-Exclusive Control	排他控制	1	
-Exculpatory Agreement	免责协议	1	
-Exploiting Known Special Vulnerability	利用对方已知的特殊脆弱性	1	
-Express Consent	明示同意	1	
-Express Warranties	明示担保	1	
-Express Warranty	明示担保	1	
-Extreme and Outrageous	极端恶劣的行为	1	
-Factors Distinguishing Employees from Independent Contractors	区分雇员与承揽人的因素	1	
-Factual cause	事实原因	1	
-Failure to Object	没有表示反对	1	
-Fair Market Value	公平市价	1	
-Fair Report Privilege	公正报道特权	1	
-False Imp	非法拘禁	1	
-False Statement of Fact	虚假的事实陈述	1	
-Family Purpose Doctrine	家庭用车原则	1	
-Fear	害怕	1	
-Felony	重罪	1	
-Fiduciary Relationship	信义关系	1	
-Fixed Boundaries	一定范围	1	
-Flagrant Indecency	公然有伤风化	1	
-Franchise	特许经营	1	
-Fungible	可互相替代	1	
-General Damages	一般损害赔偿	1	
-Going and Coming Rule	通勤规则	1	
-Good Samaritan Statute	好撒玛利亚人法	1	
-Governmental Tort Immunity	政府侵权豁免	1	
-Gross Negligence	重大过失	1	
-Harm Within the Risk	风险范围内的损害	1	
-Harmful or Offensive Contact	有害或冒犯性的接触	1	
-Helpless Plaintiff	无法自救的原告	1	
-Horizontal Privity	横向相对性	1	
-Immediate Family	近亲属	1	
-Imminent	即时	1	
-Impact Rule	冲击规则	1	
-Implied Assumption of Risk	默示自甘风险	1	
-Implied by Law Consent	法律推定同意	1	
-Implied Consent	默示同意	1	
-Incomplete Privilege	不完全特权	1	
-Independent Culpability	独立过错	1	
-Indivisible Harm	不可分割的损害	1	
-Inference of Defect	缺陷推定	1	
-Inherently Dangerous Activities	固有危险活动	1	
-Initial Aggressor	最初的挑衅者	1	
-Injurious Falsehood	有害虚假陈述	1	
-Intentional and Negligent Misrepresentation	故意与过失虚假陈述	1	
-Intentional Infliction of Emotional Distress	故意造成精神痛苦	1	
-Intentional Torts by Employees	雇员的故意侵权	1	
-Interference with Prospective Economic Advantage	干扰预期经济利益	1	
-Intermeddling	触碰摆弄	1	
-Intervening Cause	介入原因	1	
-Intervening Causes	介入原因	1	
-Intra-Family Immunity	家庭成员间豁免	1	
-Intrafamily Immunity	家庭成员间豁免	1	
-Intrusion	侵扰独处	1	
-Intrusion Upon Seclusion	侵扰独处	1	
-Intrusion upon Seclusion	侵扰独处	1	
-Judgment as a Matter of Law	法律判决	1	
-Justifiable Reliance	合理信赖	1	
-Landlord's Duties to Tenants	房东对租户的义务	1	
-Latent Defects	潜在缺陷	1	
-LCC	最后明显机会	1	
-Legitimate Competitive Activity	正当竞争	1	
-Liability for Breach of Warranty	违反担保的责任	1	
-Liability for Torts of Independent Contractors	对独立承揽人侵权的责任	1	
-Liability of Alcohol Providers	酒类供应者的责任	1	
-Libel	书面诽谤	1	
-Limitation of Remedies	救济限制	1	
-Locality Rule	地方标准规则	1	
-Malice	恶意	1	
-Manner and Method	方式和方法	1	
-Manufacturing	制造缺陷	1	
-Manufacturing Defect	制造缺陷	1	
-Manufacturing defect	制造缺陷	1	
-Manufacturing Defects	制造缺陷	1	
-Mechanical Device	机械装置	1	
-Medical Malpractice	医疗过失	1	
-Merchantability	适销性	1	
-Misappropriation of Name or Likeness	盗用姓名或肖像	1	
-Misdemeanor	轻罪	1	
-Misfeasance	积极的不当行为	1	
-Misuse	误用	1	
-Motion for Directed Verdict	指示裁决动议	1	
-National Standard	全国标准	1	
-Near Miss Case	险些受害	1	
-Near Misses and the Zone of Danger	险些受害	1	
-Negligence in Products Liability	过失产品责任	1	
-Negligent Hiring	过失雇用	1	
-Negligent infliction of emotional distress	过失造成精神痛苦	1	
-Negligent or Reckless Entry	过失或鲁莽的进入	1	
-Negligent Selection	过失选任	1	
-Negligent Supervision	过失监督	1	
-Newsworthiness	新闻价值	1	
-Nonfeasance	不作为	1	
-Not Dispositive	不具有决定性	1	
-Not of Common Usage	在社区中非通常使用	1	
-Not of Legitimate Concern to the Public	不属于公众的正当关切	1	
-Of and Concerning the Plaintiff	关于原告	1	
-On the Premises	在场所内	1	
-Ordinary Purposes	通常用途	1	
-Other Vicarious Liability Relationships	其他替代责任关系	1	
-Overview	科目导读	1	
-Owner Liability Statute	车主责任法	1	
-Parental Discipline	管教特权	1	
-Particular Purpose	特定用途	1	
-Permissible Inference	允许的推断	1	
-Personal Representative	死者遗产代理人	1	
-Physical Symptoms	身体症状	1	
-Plaintiff's Consent	原告的同意	1	
-Possessory Interest	占有利益	1	
-Pre-existing Relationship	既有关系与特殊情形	1	
-Preexisting Relationships and Special Circumstances	既有关系与特殊情形	1	
-Prevention of Crime	制止犯罪	1	
-Prima Facie Unconscionable	初步推定显失公平	1	
-Principal	委托人	1	
-Principal Liability Outside the Employment Relationship	雇主责任以外的委托人责任	1	
-Private	私人紧急避险	1	
-Private Necessity	私人紧急避险	1	
-Privileges in Intentional Tort Cases	故意侵权的特权	1	
-Professional Standards of Care	专业人员的注意标准	1	
-Prompt Action	迅速行动	1	
-Proximate	近因	1	
-Proximate Cause	近因	1	
-Psychotherapist's Duty to Protect	心理治疗师的保护义务	1	
-PTSD	创伤后应激障碍	1	
-Public	公共紧急避险	1	
-Public Duty Rule	公共义务规则	1	
-Public Figure	公众人物	1	
-Public Figures' IIED Claims and Constitutional Limits	请求与宪法限制	1	
-Public Necessity	公共紧急避险	1	
-Public Official	公职人员	1	
-Pure Comparative Fault	纯粹比较过失	1	
-Ratify	追认	1	
-Reasonable Alternative Design	合理替代设计	1	
-Reasonable Apprehension	合理的忧惧	1	
-Reasonable Person	合理人	1	
-Reasonable Person Standard	合理人标准	1	
-Reasonable Prudent Person	合理谨慎的人	1	
-Reasonably Prudent Supplier	合理谨慎供应者	1	
-Recapture of Chattels	取回动产	1	
-Recoverable Damages and Pure Economic Loss	可赔损害与纯经济损失	1	
-Recoverable Damages in Negligence	过失之诉可获赔偿的损害	1	
-Reliance	信赖	1	
-Repeated Harassment	反复骚扰	1	
-Republication	转述	1	
-Rescue Doctrine	救助原则	1	
-Rescue Doctrine and Firefighter's Rule	救助原则与消防员规则	1	
-Rescuer	救助者	1	
-Respondeat Superior	雇主责任	1	
-Respondeat superior	雇主替代责任	1	
-Restatement Second	第二次重述	1	
-Retreat	退避义务	1	
-Right to Control	有权控制	1	
-Risk-Utility Test	风险效用检验	1	
-Scienter	明知	1	
-Scope of Consent	不能超出同意的范围	1	
-Scope of Employment	受雇范围	1	
-Secondary	次级自甘风险	1	
-Secondary Publisher	二次发行者	1	
-Self-Defense	自卫	1	
-Service Provider	服务提供者	1	
-Several Liability	按份责任	1	
-Severe Emotional Distress	严重的精神痛苦	1	
-Shopkeeper's Privilege	店主特权	1	
-Shopkeeper's Privilege to Detain for Investigation	店主的调查性扣留	1	
-Single Intent	单一故意说	1	
-Slander	口头诽谤	1	
-Slander and Libel	口头诽谤与书面诽谤	1	
-Slander of Title	所有权诋毁	1	
-Slander Per Se	本身可诉的口头诽谤	1	
-Slight Negligence	轻微过失	1	
-Sovereign Immunity	政府主权豁免	1	
-Special Damages	特别损害	1	
-Special Injury	特殊损害	1	
-Special Relationship	特殊关系	1	
-Special Situations	特殊情形	1	
-Stand Your Ground	不退让规则	1	
-Standard of Care for Children	儿童的注意标准	1	
-State of the Art	最新技术水平	1	
-Statutory Compliance	遵守法规	1	
-Strict liability	严格责任	1	
-Strict Liability	普通法严格责任	1	
-Strict Liability for Harm Caused by Animals	动物致害的严格责任	1	
-Substantial Alteration	实质性改动	1	
-Substantial Factor Test	实质因素检验	1	
-Substantial Mistake	重大误解	1	
-Substantial Share	只需把占该产品市场相当份额	1	
-Survival Action	生存之诉	1	
-Survival and Wrongful Death Actions	生存之诉与不法致死之诉	1	
-Survival Statute	生存之诉成文法	1	
-Take the Plaintiff as You Find Him	接受原告本来的样子	1	
-Therapeutic Privilege	治疗特权	1	
-Tort Damages and Injunctions	侵权的赔偿种类与禁令	1	
-Trade Libel	商业诋毁	1	
-Traditional Contributory Negligence Rule	传统与有过失规则	1	
-Trespass to Chattels and Conversion	侵害动产与侵占	1	
-Truth	真实	1	
-UCC	统一商法典	1	
-UCC Article 2	统一商法典第二编	1	
-Under the Circumstances	在当时情况下	1	
-Unforeseeable Plaintiffs	不可预见的原告	1	
-Unforeseeable Plaintiffs and Unborn Children	不可预见的原告与未出生的孩子	1	
-Use	使用	1	
-Vertical Privity	纵向相对性	1	
-Viability	生存能力	1	
-Viable Fetus	具生存能力的胎儿	1	
-Vicious Propensities	恶性倾向	1	
-Wanton	恣意	1	
-Warning Defects	警示缺陷	1	
-Warranty Privity	担保合同相对性	1	
-Watchdog	看门狗	1	
-Wild Animals	野生动物	1	
-Wild Animals and Trespassing Livestock	野生动物与牲畜侵入	1	
-With All Faults	不保证任何瑕疵	1	
-Wrongful Death Action	不法致死之诉	1	
-Wrongfully Taken	不法取走	1	
-Zone of Foreseeable Harm	可预见危险范围	1	
+# English	中文
+Abnormally Dangerous Activity	异常危险活动
+Absolute Privilege	绝对特权
+Act of God	天灾
+Actual Cause	事实原因
+Actual Harm	实际损害
+Actual Malice	实际恶意
+Adult Activity	成人活动
+Affirmative Duty to Act	积极作为义务
+Agency	代理
+Alternative Liability	选择责任
+Apparent Agency	表见代理
+Apparent Authority	表见授权
+Apparent Consent	表见同意
+Apprehension	预期
+Appropriation of Name or Likeness	盗用姓名或肖像
+As Is	按现状出售
+Assault	威吓
+Assumption of Risk	自甘风险
+At-Will	可随意解除
+Attractive Nuisance	吸引性妨害
+Bailee	受寄人
+Bailment	寄托
+Basis of the Bargain	交易基础
+Battery	殴击
+Black-letter rule	规则表述
+Breach	违反
+Breach of Duty	违反义务
+Breach of the Peace	破坏治安的行为
+Breach of Warranty	违反担保
+Business Expectancy	商业期待
+But-For Test	若无检验
+Bystander	旁观者
+Bystander Claim	旁观者请求
+Casual Seller	偶然卖方
+Causation	因果关系
+Cause in Fact	事实原因
+Chain of Distribution	产品分销链
+Charitable Immunity	慈善机构豁免
+Clear and Convincing Evidence	清楚且令人信服的证据
+Coming to the Nuisance	自找妨害
+Commercial Seller's Misrepresentation	商业卖方对产品的虚假陈述
+Commercial Supplier	商业供应者
+Common Carrier	公共承运人
+Common-Law Strict Liability	普通法上的严格责任
+Comparative Negligence	比较过失
+Compensatory Damages	补偿性赔偿
+Complete Defense	完全抗辩
+Concealment	隐瞒
+Concert of Action	协同侵权
+Consent	同意
+Consent Implied by Law	法律推定同意
+Consequential Damages	间接损害
+Constructive Notice	推定知道
+Consumer Expectations Test	消费者期待检验
+Contemporaneous Witness	同时目睹
+Continuing Trespass	持续侵入
+Contribution	分担
+Contributory Negligence	与有过失
+Conversion	侵占
+Customary Practice	习惯做法
+Damages	损害赔偿
+Danger Invites Rescue	危险招致救助
+Deadly Force	致命武力
+Deceit	欺骗
+Defamation	诽谤
+Defamatory	诽谤性
+Defense of Others	保护他人
+Defense of Property	保护财产
+Dependent Intervening Cause	依附性介入原因
+Design Defect	设计缺陷
+Detour	轻微偏离
+Direct Liability	直接责任
+Directed Verdict	指示裁决
+Disclaimer	担保排除
+Discretionary Function	裁量性职能
+Dispossession	剥夺占有
+Domestic Animal	家养动物
+Dominion or Control	支配或控制
+Dram Shop Statute	酒馆责任法
+Dual Intent	双重故意说
+Duress	胁迫
+Duty	注意义务
+Duty of Care	注意义务
+Duty to Disclose	披露义务
+Duty to Retreat	退避义务
+Economic Loss Rule	纯经济损失规则
+Eggshell Plaintiff Rule	蛋壳原告规则
+Emergency Doctrine	紧急情况原则
+Emotional Distress	精神痛苦
+Employee	雇员
+Employer Liability	雇主责任
+Entrant	进入者
+Estoppel	禁反言
+Exclusive Control	排他控制
+Exculpatory Agreement	免责协议
+Express Assumption of Risk	明示自甘风险
+Express Consent	明示同意
+Express Warranty	明示担保
+Extreme and Outrageous Conduct	极端恶劣的行为
+Factual Cause	事实原因
+Failure to Warn	警示缺陷
+Fair Market Value	公平市价
+Fair Report Privilege	公正报道特权
+False Imprisonment	非法拘禁
+False Light	虚假形象
+False Statement of Fact	虚假的事实陈述
+Family Purpose Doctrine	家庭用车原则
+Fear	害怕
+Federal Tort Claims Act	联邦侵权索赔法
+Felony	重罪
+Fiduciary Relationship	信义关系
+Firefighter's Rule	消防员规则
+Foreseeability	可预见性
+Franchise	特许经营
+Fraud	欺诈
+Frolic	重大偏离
+FTCA	联邦侵权索赔法
+Fungible	可互相替代
+General Damages	一般损害
+Going and Coming Rule	通勤规则
+Good Samaritan Statute	好撒玛利亚人法
+Governmental Tort Immunity	政府侵权豁免
+Gross Negligence	重大过失
+Guest Statute	搭乘者法
+Harm Within the Risk	风险范围内的损害
+Harmful or Offensive Contact	有害或冒犯性接触
+Helpless Plaintiff	无法自救的原告
+Horizontal Privity	横向相对性
+IIED	故意造成精神痛苦
+Immediate Family	近亲属
+Imminent	即将发生
+Immunity	豁免
+Impact Rule	冲击规则
+Implied Assumption of Risk	默示自甘风险
+Implied Consent	默示同意
+Implied Warranty of Fitness for a Particular Purpose	特定用途适合性默示担保
+Implied Warranty of Merchantability	适销性默示担保
+Imputation	他人过失的归责
+Imputed Negligence	他人过失的归责
+Incomplete Privilege	不完全特权
+Indemnification	补偿
+Indemnity	补偿
+Independent Contractor	独立承揽人
+Indivisible Harm	不可分割的损害
+Inference of Defect	缺陷推论
+Informed Consent	知情同意
+Inherently Dangerous Activity	固有危险活动
+Initial Aggressor	最初的挑衅者
+Injunction	禁令
+Injurious Falsehood	有害虚假陈述
+Intent	故意
+Intentional Infliction of Emotional Distress	故意造成精神痛苦
+Intentional Interference with Business Relations	故意干扰商业关系
+Intentional Misrepresentation	故意虚假陈述
+Intentional Tort	故意侵权
+Interference with Contractual Relations	干扰合同关系
+Interference with Prospective Economic Advantage	干扰预期经济利益
+Intermeddling	触碰摆弄
+Intervening Cause	介入原因
+Intrafamily Immunity	家庭成员间豁免
+Intrusion upon Seclusion	侵扰独处
+Invasion of Privacy	侵害隐私
+Invitee	受邀人
+Joint and Several Liability	连带责任
+Joint Enterprise	共同事业
+Joint Tortfeasor	共同侵权人
+Judgment as a Matter of Law	法律上判决
+Justifiable Reliance	正当信赖
+Land Possessor	土地占有人
+Last Clear Chance	最后明显机会规则
+Latent Defect	潜在缺陷
+LCC	最后明显机会规则
+Legitimate Competitive Activity	正当竞争
+Libel	书面诽谤
+Libel Per Quod	须借助外部事实的书面诽谤
+Licensee	被许可人
+Limitation of Remedies	救济限制
+Locality Rule	地方标准规则
+Loss of Chance Doctrine	失去机会原则
+Loss of Consortium	配偶权损失
+Malice	恶意
+Manufacturing Defect	制造缺陷
+Market Share Liability	市场份额责任
+Matter of Public Concern	公共关切事项
+Medical Malpractice	医疗过失
+Merchantability	适销性
+Ministerial Function	事务性职能
+Misappropriation of Name or Likeness	盗用姓名或肖像
+Misdemeanor	轻罪
+Misfeasance	积极的不当行为
+Misrepresentation	虚假陈述
+Misuse	误用
+Modified Comparative Negligence	修正比较过失
+Motion for Directed Verdict	指示裁决动议
+National Standard	全国标准
+Near Miss	险些受害
+Necessity	紧急避险
+Negligence	过失
+Negligence in Products Liability	过失产品责任
+Negligence Per Se	过失本身
+Negligent Entrustment	过失委托
+Negligent Hiring	过失雇用
+Negligent Infliction of Emotional Distress	过失造成精神痛苦
+Negligent Misrepresentation	过失虚假陈述
+Negligent Selection	过失选任
+Negligent Supervision	过失监督
+Newsworthiness	新闻价值
+NIED	过失造成精神痛苦
+Nominal Damages	名义赔偿
+Nondelegable Duty	不可委托的义务
+Nonfeasance	不作为
+Not of Common Usage	非通常使用
+Nuisance	妨害
+Of and Concerning the Plaintiff	关于原告
+Ordinary Purposes	通常用途
+Owner Liability Statute	车主责任法
+Parental Discipline	管教特权
+Particular Purpose	特定用途
+Permissible Inference	允许性推论
+Personal Representative	遗产代理人
+Physical Symptoms	身体症状
+Possessory Interest	占有利益
+Preexisting Relationship	既有关系
+Prevention of Crime	制止犯罪
+Prima Facie Unconscionable	初步推定显失公平
+Primary Assumption of Risk	主要自甘风险
+Principal	委托人
+Private Necessity	私人紧急避险
+Private Nuisance	私人妨害
+Privilege	特权
+Privilege to Arrest	逮捕特权
+Privity	合同相对性
+Pro Rata	按人数平均
+Products Liability	产品责任
+Professional Standard of Care	专业人员的注意标准
+Proprietary Function	经营性职能
+Proximate Cause	近因
+Psychotherapist's Duty to Protect	心理治疗师的保护义务
+Public Disclosure of Private Facts	公开私人事实
+Public Duty Rule	公共义务规则
+Public Figure	公众人物
+Public Necessity	公共紧急避险
+Public Nuisance	公共妨害
+Public Official	公职人员
+Publication	传播
+Puffery	商业吹嘘
+Punitive Damages	惩罚性赔偿
+Pure Comparative Fault	纯粹比较过失
+Pure Comparative Negligence	纯粹比较过失
+Pure Economic Loss	纯经济损失
+Purpose	目的
+Qualified Privilege	有条件特权
+Ratify	追认
+Reasonable Alternative Design	合理替代设计
+Reasonable Apprehension	合理预期
+Reasonable Care	合理注意
+Reasonable Person	合理人
+Reasonable Person Standard	合理人标准
+Reasonable Prudent Person	合理谨慎的人
+Recapture of Chattels	取回动产
+Recklessness	鲁莽
+Reliance	信赖
+Republication	转述
+Res Ipsa Loquitur	事实自证
+Rescue Doctrine	救助原则
+Rescuer	救助者
+Respondeat Superior	雇主责任
+Restatement Second	第二次重述
+Right to Control	控制权
+Risk-Utility Test	风险效用检验
+Scienter	明知
+Scope of Consent	同意的范围
+Scope of Employment	受雇范围
+Secondary Assumption of Risk	次要自甘风险
+Secondary Publisher	二次发行者
+Self-Defense	自卫
+Service Provider	服务提供者
+Several Liability	按份责任
+Severe Emotional Distress	严重的精神痛苦
+Shopkeeper's Privilege	店主特权
+Single Intent	单一故意说
+Slander	口头诽谤
+Slander of Title	所有权诋毁
+Slander Per Se	本身可诉的口头诽谤
+Slight Negligence	轻微过失
+Social Host	社交主人
+Sovereign Immunity	主权豁免
+Special Damages	特别损害
+Special Injury	特殊损害
+Special Relationship	特殊关系
+Stand Your Ground	不退让规则
+Standard of Care	注意标准
+Standard of Care for Children	儿童的注意标准
+State of the Art	最新技术水平
+Statutory Compliance	遵守法规
+Strict Liability	严格责任
+Strict Products Liability	严格产品责任
+Substantial Alteration	实质性改动
+Substantial Certainty	实质上确定
+Substantial Factor Test	实质因素检验
+Substantial Mistake	重大误解
+Substantial Share	相当份额
+Substantially True	主旨真实
+Superseding Cause	替代原因
+Survival Action	生存之诉
+Survival Statute	生存之诉法
+Take the Plaintiff as You Find Him	接受原告本来的样子
+Therapeutic Privilege	治疗特权
+Time, Place, and Purpose Test	时间、地点、目的检验
+Trade Libel	商业诋毁
+Transferred Intent	转移故意
+Trespass to Chattels	侵害动产
+Trespass to Land	侵入土地
+Trespasser	侵入者
+Trespassing Livestock	牲畜侵入
+Truth	真实
+UCC	统一商法典
+UCC Article 2	统一商法典第二编
+Unforeseeable Plaintiff	不可预见的原告
+Vertical Privity	纵向相对性
+Viability	生存能力
+Viable Fetus	具生存能力的胎儿
+Vicarious Liability	替代责任
+Vicious Propensities	恶性倾向
+Wanton	恣意
+Warning Defect	警示缺陷
+Warranty	担保
+Wild Animal	野生动物
+With All Faults	连同一切瑕疵
+Wrongful Birth	不当出生
+Wrongful Death Action	不法致死之诉
+Wrongful Life	不当生命
+Wrongful Pregnancy	不当怀孕
+Zone of Danger	危险区域
+Zone of Foreseeable Harm	可预见危险范围

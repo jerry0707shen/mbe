@@ -35,16 +35,19 @@ export function renderChapter(ch, subject) {
   };
 
   const table = (b, numbered) => {
+    // A leading ✓ / ✗ / △ becomes a coloured mark; the wording keeps the text colour.
     const mark = (src) => {
       const m = /^([✓✗✕✔✖△])\s*/.exec(src);
       if (!m) return ['', src];
       const cls = m[1] === '✓' || m[1] === '✔' ? 'yes' : m[1] === '△' ? 'part' : 'no';
-      return [` class="${cls}"`, src];
+      const glyph = cls === 'yes' ? '✓' : cls === 'part' ? '△' : '✕';
+      return [`<span class="mk ${cls}" aria-hidden="true">${glyph}</span>`, src.slice(m[0].length)];
     };
     const head = `<thead><tr>${b.head.map((c) => `<th>${inline(c, cell)}</th>`).join('')}</tr></thead>`;
     const body = '<tbody>' + b.rows.map((r) => '<tr>' + r.map((c, k) => {
-      const [cls, src] = mark(c);
-      return k === 0 ? `<th scope="row"${cls}>${inline(src, cell)}</th>` : `<td${cls}>${inline(src, cell)}</td>`;
+      const [mk, src] = mark(c);
+      const word = mk && !src.trim() ? '' : inline(src, cell);
+      return k === 0 ? `<th scope="row">${mk}${word}</th>` : `<td>${mk}${word}</td>`;
     }).join('') + '</tr>').join('') + '</tbody>';
     const text = [b.caption, ...b.head, ...b.rows.flat()].map(plain).join(' ｜ ');
     rec('表', text);

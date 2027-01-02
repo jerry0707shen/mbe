@@ -103,8 +103,8 @@ part: 1
 - **把刷题要点并入正文**。`*.drills.txt` 是旧笔记附在每一节后面的做题要点（“判断点”和“对比”）。逐条读，把其中的规则、区别和典型事实写进正文、易错点或例题；原来没有例题的要点，可以据此写一个新例题。不出现题号。里面的“原图”可以作为画图的素材。
 - **补足**。旧笔记在本节范围内漏掉的重要规则（多数规则与少数规则、主要例外、现行法条的修订、主导判例），应当补上，但只写有把握的内容。
 - **准确**。拿不准的规则、数字、法条编号，查原始资料再写：
-  - Cornell LII：`https://www.law.cornell.edu/rules/fre/rule_803`、`https://www.law.cornell.edu/rules/frcp/rule_12`、`https://www.law.cornell.edu/uscode/text/28/1332`、`https://www.law.cornell.edu/ucc/2/2-207`、`https://www.law.cornell.edu/constitution-conan/`。
-  - 加州：`https://www.courts.ca.gov/`（CACI 陪审团指示、Rules of Court）、`https://law.justia.com/codes/california/`。
+  - 联网只能访问 Cornell LII（`www.law.cornell.edu`）：联邦规则 `/rules/fre/rule_803`、`/rules/frcp/rule_12`，法典 `/uscode/text/28/1332`，UCC `/ucc/2/2-207`，宪法注释 `/constitution-conan/`，最高法院判决 `/supremecourt/text/304/64`（卷号/页码），术语条目 `/wex/hearsay`。其他网站在这个环境里打不开，不要尝试。
+  - 加州法条（`CCP`、`CEC`、`Civ. Code`）查不到原文，按可靠的通说写，并在报告里列为需要复核。
   - 查不到的，按通说写，并在报告里列出来。
   - 写现行法。联邦规则近年的修订（例如 `FRE 702` 2023 年修订、`FRE 106` 与 `FRE 615` 2023 年修订、`FRE 107` 2024 年生效）要反映出来。
 - **区分多数规则与少数规则**，写明 MBE 按哪一种作答。Restatement、UCC、普通法的分歧要点明。

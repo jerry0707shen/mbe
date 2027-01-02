@@ -295,7 +295,8 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .tbl tbody th { font-weight: 700; color: var(--strong); background: color-mix(in srgb, var(--side-bg) 55%, transparent); min-width: 6.5em; }
 .tbl tbody tr:last-child > * { border-bottom: 0; }
 .tbl td { min-width: 8em; }
-.tbl .yes { color: var(--ok); } .tbl .no { color: var(--bad); } .tbl .part { color: var(--warn); }
+.tbl .mk { font-family: var(--sans); font-weight: 700; margin-right: .3em; }
+.tbl .mk.yes { color: var(--ok); } .tbl .mk.no { color: var(--bad); } .tbl .mk.part { color: var(--warn); }
 .tbl.cols-5 table, .tbl.cols-6 table { min-width: 44rem; }
 .box .tbl { margin: .6rem 0 .3rem; }
 .box .tbl-scroll { background: var(--bg); }
@@ -534,6 +535,13 @@ svg.rl { width: 100%; height: auto; font-family: var(--sans); }
   .ch-toc ol { columns: 1; }
   .dg { padding: .8rem .6rem; }
   .box { padding-inline: .8rem; }
+  /* Tables of up to four columns fit the screen; wider ones scroll sideways. */
+  .tbl table { font-size: .86rem; line-height: 1.5; }
+  .tbl th, .tbl td { padding: .42em .5em; }
+  .tbl thead th { white-space: normal; }
+  .tbl td { min-width: 4.6em; }
+  .tbl tbody th { min-width: 3.6em; }
+  .tbl.cols-5 table, .tbl.cols-6 table { min-width: 36rem; }
 }
 @media print {
   .topbar, .side, .scrim, .panel, .ch-nav { display: none !important; }

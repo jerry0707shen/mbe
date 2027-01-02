@@ -11,11 +11,17 @@ if '--subject' in args:
     subs=args[args.index('--subject')+1].split(',')
     sel=[u for u in units if u['subject'] in subs and u['chapter']!='0']
 else:
-    want=[a for a in args if not a.startswith('--')]
+    want=[a for k,a in enumerate(args) if not a.startswith('--') and (k==0 or args[k-1] not in ('--exclude','--only','--subject'))]
     by={f"{u['subject']}/{u['name']}":u for u in units}
     sel=[by[w] for w in want]
 if skip:
     sel=[u for u in sel if not os.path.exists(f"{ROOT}{u['subject']}/{u['name']}.md")]
+if '--exclude' in args:
+    ex=set(args[args.index('--exclude')+1].split(','))
+    sel=[u for u in sel if f"{u['subject']}/{u['name']}" not in ex]
+if '--only' in args:
+    on=set(args[args.index('--only')+1].split(','))
+    sel=[u for u in sel if f"{u['subject']}/{u['name']}" in on]
 out=[]
 for u in sel:
     out.append({"subject":u['subject'],"subjectName":NAMES[u['subject']],"name":u['name'],"chapter":u['chapter'],"code":u['code'],"title":u['title'],"en":u['en'],
