@@ -131,7 +131,7 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
 .fig-no { margin-right: .6em; font-weight: 700; }
 .tbl-scroll { border: 0; border-radius: 0; border-top: 1.5px solid var(--tbl-rule); border-bottom: 1.5px solid var(--tbl-rule); }
 .tbl table { font-size: .9rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
-.tbl th, .tbl td { padding: .22em 1.1em .22em 0; }
+.tbl th, .tbl td { padding: .2em 1.1em .2em 0; }
 .tbl tr > :last-child { padding-right: 0; }
 .tbl th + th, .tbl th + td, .tbl td + td { border-left: 0; }
 .tbl thead th { background: none; border-bottom: 1px solid var(--tbl-rule); }
@@ -140,7 +140,8 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
 .box .tbl-scroll { background: none; }
 
 /* ---------- 7. 图：图框留细线，不铺底；图里的画法和色调不动 ---------- */
-.dg { --accent: var(--dg-accent); --accent-soft: var(--dg-accent-soft); padding: .55rem .7rem; border-radius: 2px; }
+/* 图里的字 14.1px，不再往下收：时间线里 6em 宽的框再小就不足 84px，tools/figshots.mjs 会把它算作“框过窄” */
+.dg { --accent: var(--dg-accent); --accent-soft: var(--dg-accent-soft); padding: .5rem .7rem; border-radius: 2px; font-size: .94rem; }
 .fig-note { margin: .25rem 0 0 !important; font-size: .87rem; }
 :root[data-examples="figs"] :is(.fig, .tbl) { margin: .8rem 0 1rem; }
 
@@ -169,5 +170,5 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
   .sec-h .freq, .sub-h .freq { grid-column: 3; grid-row: 1; }
   .dg { padding: .5rem .45rem; }
   .tbl table { font-size: .86rem; line-height: 1.4; }
-  .tbl th, .tbl td { padding: .22em .8em .22em 0; }
+  .tbl th, .tbl td { padding: .2em .8em .2em 0; }
 }

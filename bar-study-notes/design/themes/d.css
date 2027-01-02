@@ -2,8 +2,9 @@
    Wide page: Chinese on the left, the English statement of the same rule on the right, first lines level,
    like a bilingual statute. Narrow page (phone, upright tablet): one column, the English indented under its Chinese.
    Every English paragraph follows its Chinese block in the source, so in a two-column grid it lands in the
-   right-hand cell of the same row. d.js only wraps a passage of several blocks (lead-in, list, closing
-   paragraph) in div.zh-run, so that its English stands level with the first line of the passage.
+   right-hand cell of the same row. d.js only adds two wrappers: div.zh-run round a passage of several blocks
+   (lead-in, list, closing paragraph), so that its English stands level with the first line of the passage,
+   and div.en-run round English paragraphs that follow one another in a box.
    1. Tokens   2. Page frame   3. Headings   4. Text and English   5. Rule, example, pitfall, California, note
    6. Tables   7. Figures   8. Other   9. Two columns   10. Small screens */
 
@@ -78,11 +79,12 @@ body { line-height: var(--lh); }
 .ch-code { display: block; min-width: 0; height: auto; padding: 0; border-radius: 0; background: none; color: var(--accent); font: 800 1.55rem/1.3 var(--sans); }
 .ch-head h1 { flex: 1; min-width: 0; padding-top: 0; font-size: 1.55rem; }
 .book-head h1 .en, .ch-head h1 .en { margin-top: .1em; font-size: .9rem; letter-spacing: 0; }
+.ch-head h1 .en, .sec-h .en, .sub-h .en, .topic .en { font-style: italic; }
 
 .sec { margin-top: 1.8rem; }
-.sec-h { gap: 0 .5em; padding: .45rem 0 0; margin-bottom: .5rem; border-bottom: 0; border-top: 2px solid var(--strong); font-size: 1.3rem; }
+.sec-h { gap: 0 .5em; padding: .45rem 0 0; margin-bottom: .5rem; border-bottom: 0; border-top: 2px solid var(--strong); font-size: 1.33rem; }
 .sub { margin-top: 1.3rem; }
-.sub-h { gap: 0 .5em; padding: .4rem 0 0; margin-bottom: .35rem; border-top: 1px solid var(--line-strong); font-size: 1.13rem; }
+.sub-h { gap: 0 .5em; padding: .4rem 0 0; margin-bottom: .35rem; border-top: 1px solid var(--line-strong); font-size: 1.17rem; }
 .sec-h .en, .sub-h .en { font-size: .9rem; }
 .freq { font-size: .75rem; padding: .25em .5em; border-radius: 3px; }
 .topic { gap: 0 .55em; margin: .95rem 0 0 !important; padding-left: 0; font-size: 1.03rem; }
@@ -95,13 +97,13 @@ body { line-height: var(--lh); }
 .book ol, .book ul { margin: .3rem 0 0; padding-left: 1.5em; }
 .book li { margin: .15rem 0 0; }
 .book li > ol, .book li > ul { margin: .1rem 0 0; }
-.book .topic + :is(p, ul, ol) { margin-top: .2rem; }
+.book .topic + :is(p, ul, ol), .book .topic + .zh-run > :first-child { margin-top: .2rem; }
 .ch-intro { margin: .65rem 0 0; font-size: 1rem; }
 .ch-intro > p:first-child { margin-top: 0; }
 .cite { color: inherit; }
 /* English rule sentence, one column: indented under its Chinese, hairline on the left, a small EN in front. */
-.enl { margin: .3rem 0 0 .15rem !important; padding-left: .7rem; border-left: 1px solid var(--line-strong); color: var(--soft); font-size: .9rem; line-height: 1.45; }
-.enl::before, .box-body > p.en::before { content: "EN"; margin-right: .55em; font: 700 .74rem/1 var(--sans); letter-spacing: .05em; color: var(--muted); }
+.enl { margin: .3rem 0 0 !important; padding-left: .75rem; border-left: 1px solid var(--line-strong); color: var(--soft); font-size: .9rem; line-height: 1.45; }
+.enl::before, .box-body > p.en::before, .en-run > p.en::before { content: "EN"; margin-right: .55em; font: 700 .74rem/1 var(--sans); letter-spacing: .05em; color: var(--muted); }
 
 /* ---------- 5. Rule, example, pitfall, California, note 附属内容 ---------- */
 /* One structure for all five: a line on the left, a small bold label at the start of the first line, then the text.
@@ -131,7 +133,9 @@ body { line-height: var(--lh); }
 .box:not(:has(.box-title)) > .box-head { grid-area: 1 / 1; justify-self: start; }
 .box:not(:has(.box-title)) > .box-body { display: contents; }
 .box:not(:has(.box-title)) > .box-body > * { min-width: 0; }
-.box:not(:has(.box-title)) > .box-body > p:first-child { grid-area: 1 / 1; text-indent: var(--tag-w); }
+.box:not(:has(.box-title)) > .box-body > :is(p, .zh-run):first-child { grid-area: 1 / 1; }
+.box:not(:has(.box-title)) > .box-body > p:first-child, .box:not(:has(.box-title)) > .box-body > .zh-run:first-child > p:first-child { text-indent: var(--tag-w); }
+.box-body > .zh-run:first-child > :first-child { margin-top: 0; }
 
 /* ---------- 6. Tables 表 ---------- */
 .fig, .tbl { margin: .75rem 0 0; padding-bottom: .25rem; }
@@ -155,11 +159,18 @@ body { line-height: var(--lh); }
 .ch-toc li, .home-grid li, .sub-toc li { margin: 0; }
 .ch-toc a { padding: .1em 0; gap: .5em; }
 .ch-toc .code { min-width: 2.4em; }
+.ch-toc .en { font-size: 1em; }
 .ch-nav { margin-top: 2rem; gap: .6rem; }
 .ch-nav a { padding: .5rem .8rem; border-radius: 6px; }
+/* Cover, list of chapters, glossary: the same lines as the text (a rule above a heading, hairline frames). */
+.home-guide h2 { padding: .45rem 0 0; margin-bottom: .6rem; border-bottom: 0; border-top: 2px solid var(--strong); }
+.home-grid a, .home-resume { border-radius: 6px; }
+.home-resume { border-width: 1px; }
+.home-grid .n, .gl-az a { border-radius: 4px; }
+.gl-letter { margin: 1.3rem 0 .2rem !important; padding: .35rem 0 0; border-bottom: 0; border-top: 1px solid var(--line-strong); }
 
 /* The wrapper that d.js puts round a run of text blocks holds text only: hidden wherever the text is hidden. */
-:root[data-examples="core"] .zh-run, :root[data-examples="figs"] .zh-run { display: none; }
+:root[data-examples="core"] :is(.chapter, .sec, .sub) > .zh-run, :root[data-examples="figs"] :is(.chapter, .sec, .sub) > .zh-run { display: none; }
 :root[data-examples="core"] .chapter.appendix > .zh-run { display: block; }
 
 /* ---------- 9. Two columns 分栏（版心不小于 54rem） ---------- */
@@ -175,8 +186,9 @@ body { line-height: var(--lh); }
   /* English that is longer than its Chinese runs on beside the next block, unless that block has English of its own. */
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)) { grid-row: span 2; }
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)):not(:has(+ * + * + .enl)) { grid-row: span 3; }
-  .enl { margin: .45rem 0 0 !important; padding-left: 0; border-left: 0; }
-  .enl::before, .box-body > p.en::before { content: none; }
+  .enl { margin: 0 !important; padding-left: 0; border-left: 0; }
+  :not(p, ul, ol, .zh-run) + .enl { margin-top: .45rem !important; }
+  .enl::before, .box-body > p.en::before, .en-run > p.en::before { content: none; }
 
   /* Headings: Chinese over the left column, its English at the head of the right column. */
   .ch-head h1 > .en, .topic > .en { grid-column: 2; margin: 0; }
@@ -184,20 +196,20 @@ body { line-height: var(--lh); }
   .sec-h, .sub-h { display: grid; grid-template-columns: auto minmax(0, auto) minmax(0, 1fr) calc(var(--en-w) + var(--col-gap)); column-gap: 0; align-items: baseline; }
   .sec-h > .code, .sub-h > .code { margin-right: .5em; }
   .sec-h > .en, .sub-h > .en { grid-column: 4; padding-left: var(--col-gap); }
-  .sec-h > .freq { grid-column: 3; grid-row: 1; justify-self: start; align-self: center; margin-left: .7em; }
+  .sec-h > .freq, .sub-h > .freq { grid-column: 3; grid-row: 1; justify-self: start; align-self: center; margin-left: .7em; }
   .sec-h > .en { font-size: 1.05rem; }
   .sub-h > .en { font-size: .96rem; }
 
   /* A box with English: label and title over the left column; in the text, Chinese left and English right.
-     A single English paragraph at the end stands beside the whole text, from its first line. */
+     English at the end of the box (one paragraph, or several that d.js has put in div.en-run) stands beside
+     the whole text, from its first line. English in the middle stands beside the block before it. */
   .box:has(p.en) > .box-head { margin-right: calc(var(--en-w) + var(--col-gap)); }
   .box:not(:has(.box-title)) > .box-head { margin-right: 0; }
   .box-body > * { grid-column: 1; min-width: 0; }
   .box-body > .tbl { grid-column: 1 / -1; }
-  .box-body > p.en { grid-column: 2; margin-top: 0; }
-  .box-body > p.en:last-child:not(p.en ~ p.en) { grid-row: 1 / span 40; }
-  .box-body > :has(+ p.en + p.en) { grid-row: span 30; }
-  .box:not(:has(.box-title)) > .box-body > p:first-child:has(+ p.en + p.en) { grid-row: 1 / span 30; }
+  .box-body > :is(p.en, .en-run) { grid-column: 2; margin-top: 0; }
+  .en-run > p.en:first-child { margin-top: 0; }
+  .box-body > :is(p.en, .en-run):last-child:not(:is(p.en, .en-run) ~ *) { grid-row: 1 / span 40; }
 
   /* Figures keep the width they were drawn for; tables may use the whole page. */
   .fig { max-width: var(--fig-w); }
@@ -205,7 +217,7 @@ body { line-height: var(--lh); }
   /* The list of sections: code and Chinese title left, English title right. */
   .ch-toc a { display: grid; grid-template-columns: 2.6em minmax(0, 1fr) var(--en-w); column-gap: 0; }
   .ch-toc .tt { display: contents; }
-  .ch-toc .en { margin-left: 0; padding-left: var(--col-gap); }
+  .ch-toc .en { margin-left: 0; }
 }
 
 /* ---------- 10. Small screens 手机 ---------- */

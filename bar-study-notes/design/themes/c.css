@@ -1,6 +1,7 @@
 /* 方案 C「素卡式」
    保留卡片，但全书只有一种中性的浅灰底色（易错点、加州、注三种卡片和表头）；规则不铺底，靠一条主色竖线和加重的字；
    例题不是卡片，缩进一格，只有一条细竖线。带左边线的块，文字都从同一条线（--inset）起排，类型只看标签。
+   版心仍是 52rem：默认 15px 时一行 52 个字。相邻两块之间最少留 .3rem。
    顺序：变量、页面框架、标题、正文与英文、附属内容、表、图、其他、小屏幕。 */
 
 /* ---------- 变量（三种配色） ---------- */
@@ -10,16 +11,10 @@
   --inset: .85rem;           /* 带左边线的块：文字离版心左边的距离 */
   --fill: #f5f6f8;           /* 唯一的浅底色 */
   --card-line: #bcc4cd;      /* 卡片左边的中性竖线 */
-  --ex-line: #cbd2da;        /* 例题左边的细竖线 */
-  --trap: #a35f06;           /* 只用在“易错点”三个字上 */
-  --ca: #7546ad;             /* 只用在“加州”两个字上 */
+  --trap: #a35f06;           /* 只用在“易错点”三个字上，比原来深一点，在浅灰底上看得清 */
 }
-:root[data-theme="sepia"] {
-  --fill: #eee7d4; --card-line: #c2b28f; --ex-line: #cdbfa3; --trap: #8a560a; --ca: #6d4693;
-}
-:root[data-theme="dark"] {
-  --fill: #15181c; --card-line: #454c55; --ex-line: #3a4047; --trap: #e3a646; --ca: #c3a0ee;
-}
+:root[data-theme="sepia"] { --fill: #eee7d4; --card-line: #c2b28f; --trap: #8a560a; }
+:root[data-theme="dark"] { --fill: #15181c; --card-line: #454c55; --trap: #e3a646; }
 
 /* ---------- 页面框架 ---------- */
 body { line-height: var(--lh); }
@@ -78,8 +73,9 @@ body { line-height: var(--lh); }
 .box.trap { --c: var(--trap); }
 .box.ca { --c: var(--ca); }
 .box.note { --c: var(--muted); font-size: .935rem; }
-/* 例题：缩进一格，一条细竖线，字略小；“例 N”和“分析”两个标签等宽，后面的字对齐 */
-.box.ex { --c: var(--muted); margin-left: var(--inset); padding: 0 0 0 calc(var(--inset) - 2px); border-left: 2px solid var(--ex-line); font-size: .935rem; }
+.box.note .box-body { max-width: 52em; }
+/* 例题：缩进一格，一条细竖线，字略小（和注一样限宽，一行不超过 52 个字）；“例 N”和“分析”两个标签等宽，后面的字对齐 */
+.box.ex { --c: var(--muted); max-width: calc(52em + var(--inset)); margin-left: var(--inset); padding: 0 0 0 calc(var(--inset) - 2px); border-left: 2px solid var(--ex-line); font-size: .935rem; }
 .box.ex .box-tag, .ana-tag { display: inline-block; min-width: 2.75em; margin-right: .25em; }
 .ana-tag { padding: 0; border-radius: 0; background: none; color: var(--muted); font: 800 .8rem/1 var(--sans); letter-spacing: .05em; vertical-align: baseline; }
 
