@@ -1,0 +1,1387 @@
+
+===== A-1.md =====
+# A 故意侵权 | Intentional Torts
+      导语：故意侵权（intentional torts）共七种：殴击、威吓和非法拘禁保护人身，故意造成精神痛苦保护精神安宁，侵入土地、侵害动产和侵占保护对土地和动产的占有。它们的共同前提是被告主观上有故意（intent）：要么以造成某种结果为目的，要么明知该结果实质上确定会发生。本章先逐一说明七种侵权的构成要件，再讲转移故意、未成年人和精神障碍者的责任，最后是赔偿种类与禁令。同意、自卫等抗辩和特权放在 B。
+      [图 tree] 本章的结构
+    #### 故意的含义
+    #### 分析顺序
+    #### 转移故意
+    #### 七种侵权的比较
+      [表] 七种故意侵权的要点（7 行：殴击、威吓、非法拘禁、故意造成精神痛苦、侵入土地、侵害动产、侵占）
+    #### 救济
+      [加州] 惩罚性赔偿的证明标准：加州以成文法规定惩罚性赔偿：原告须以清楚且令人信服的证据（clear and convincing evidence）证明被告有压迫、欺诈或恶意（oppression, fraud, or malice），见 Cal. Civ. Code § 3294。普通过失达不到这一标准。
+      [补充] 与中国法的对照
+## A.1 殴击 | Battery
+      规则：被告故意造成对原告身体的有害或冒犯性接触，或者故意使原告预期这种接触即将发生，并因此直接或间接造成了这种接触，即构成殴击。原告不必受伤，也不必在接触发生时知情。 / A defendant is liable for battery if he acts intending to cause a harmful or offensive contact with the plaintiff's person, or an imminent apprehension of such a contact, and a harmful or offensive contact with the plaintiff's person directly or indirectly results. Actual damages are not required.
+      [图 elements] 殴击的三个要件
+    #### 故意
+      [例] 抽走椅子
+      [例] 万分之一的故障率
+      [例] 幻觉中把人看成树
+      [例] 认错了人
+      [图 flow] 判断被告有没有殴击的故意
+    #### 单一故意说与双重故意说
+      [表] 单一故意说与双重故意说（4 行：故意的内容、以为对方不介意而拍肩、因年幼或精神障碍不能认识到接触有害或冒犯、明知对方会摔倒而抽走椅子）
+    #### 有害或冒犯性接触
+    #### 原告的身体及相连物品
+      [图 columns] 算作原告身体的物品
+      [例] 打翻手里的咖啡杯
+    #### 赔偿范围
+      [例] 课堂上踢同学的小腿
+    #### 故意、鲁莽与过失
+      [图 ladder] 三种过错程度与殴击
+      [例] 挥手碰翻杯子
+      [例] 猎人误伤徒步者
+      [易错点] 用过失的措辞支持殴击：选项说被告“本应注意到原告在场”“行为在当时情形下不合理”（unreasonable under the circumstances）或者“违反了比赛规则”，至多说明被告有过失，不能代替故意。殴击不问行为是否合理，也不问损害是否可以预见。“合理”一词在殴击中只出现在两处：判断接触是否冒犯时看合理人的
+      [易错点] 体育比赛中的犯规：运动员的犯规动作或鲁莽动作不等于殴击。犯规可以作为违反注意义务的证据，但只有当他以造成超出比赛通常范围的接触为目的，或明知这种接触实质上确定发生时，才有殴击的故意。此时被告通常主张的抗辩是同意（见 B.1），不是自甘风险，自甘风险不能对抗故意侵权。许多州允许竞技体育的参与者就对方的鲁莽行为请求赔偿（
+## A.2 威吓 | Assault
+      规则：被告故意造成有害或冒犯性接触，或者故意使原告预期这种接触即将发生，原告因此合理地预期接触即将发生，即构成威吓。不要求发生接触，不要求原告感到害怕，也不要求实际损害。 / A defendant is liable for assault if he acts intending to cause a harmful or offensive contact with the plaintiff's person, or an imminent apprehension of such a contact, and the plaintiff is thereby placed in reasonable apprehension of an imminent harmful or offensive contact.
+      [图 flow] 判断威吓是否成立
+    #### 故意
+      [例] 骑车冲向同学
+    #### 对即将发生的接触的合理预期
+      [例] 空枪指人
+      [补充] 异常胆小的原告
+    #### 即时性
+      [例] 十分钟后赶人
+    #### 言词与动作
+      [图 tree] 言词在威吓中的作用
+      [例] 抡着扳手逼近
+      [例] 捶打校车车门
+      [例] 按着刀柄说的话
+    #### 赔偿范围
+    #### 殴击与威吓的关系
+      [表] 殴击与威吓的区别（4 行：保护的利益、是否要求发生接触、是否要求原告当时知情、是否要求实际损害）
+      [例] 棍打原告所骑的马
+      [图 columns] 棍打骑手的马：三个诉因
+      [易错点] 睡梦中的威胁：室友半夜拿着冰锥走到原告床边，准备刺下去。电话铃响，原告被吵醒，室友把冰锥扔到床下后离开。原告没有看到冰锥，也不知道发生过什么，第二天听朋友说起才知道，从此失眠。这不成立威吓：行为发生时原告没有察觉，事后的恐惧不是对即将发生的接触的预期。假如冰锥碰到了熟睡的原告，则成立殴击，因为殴击不要求原告当时知
+      [图 timeline] 冰锥案：原告何时知情
+      [易错点] 侵权法的威吓与刑法的攻击罪：刑法上的攻击罪（assault）有两种形态：使人预期即将被接触，或者殴击未遂。后一种不要求被害人察觉，所以室友持冰锥潜入、从背后挥拳打空，都可能构成犯罪（见 criminal:C.8）。侵权法上的威吓没有“未遂”这一形态，原告没有察觉就不成立。
+      [易错点] 与故意造成精神痛苦混淆：威吓不要求被告的行为“极端恶劣”，也不要求原告遭受严重的精神痛苦，这两项是故意造成精神痛苦的要件（见 A.4）。反过来，针对将来的威胁或单纯的言语羞辱不构成威吓，但在足够极端时可能构成故意造成精神痛苦。
+## A.3 非法拘禁 | False Imprisonment
+      规则：被告故意把原告限制在一定范围内，使原告没有其所知道的合理脱离途径，并且原告当时知道自己被拘禁，或者因拘禁受到实际损害，即构成非法拘禁。拘禁没有最短时间的要求。 / A defendant is liable for false imprisonment if he acts intending to confine the plaintiff within boundaries fixed by the defendant, his act directly or indirectly results in such a confinement, and the plaintiff is conscious of the confinement or is harmed by it. The confinement must be complete, with no reasonable means of escape known to the plaintiff.
+      [图 flow] 判断非法拘禁是否成立
+    #### 拘禁的故意
+      [例] 图书管理员锁门回家
+    #### 一定范围与合理的脱离途径
+      [例] 只拦住一个方向
+      [图 columns] 合理的脱离途径
+      [例] 不知道的后门
+    #### 拘禁的手段
+      [图 tree] 限制行动自由的方式
+      [例] 冒充警察
+      [例] 到港后不让上岸
+      [例] 敞开的门与扣工资
+      [例] 为证明清白而留下
+    #### 原告知情或者受到实际损害
+      [例] 锁在车里的婴儿
+      [例] 熟睡时被锁又被放
+    #### 赔偿范围与常见抗辩
+    #### 恶意控告与滥用程序
+      [表] 非法拘禁、恶意控告与滥用程序（3 行：非法拘禁、恶意控告、滥用程序）
+      [易错点] 用过失的措辞支持非法拘禁：选项说被告“本应先检查一遍”“没有尽到合理的注意”，说明的是过失，不能代替拘禁的故意。判断时先确认被告是否知道有人在里面。不知道的，不成立非法拘禁；原告又没有实际损害的，过失之诉也不成立，原告得不到任何赔偿。
+      [易错点] 把压力当作拘禁：“不说清楚就扣工资”“今天走了明天开除你”“传出去对你名声不好”，都没有使原告在此刻无法离开。构成拘禁的威胁必须是马上对原告、其家人或财产使用暴力。
+      [易错点] 原告不知道的出口与危险的出口：题目交代“房间另有一扇没上锁的门”时，还要看原告是否知道这扇门，以及从这里出去是否安全、体面。原告不知道的出口、要从二楼窗户跳下去的出口，都不算合理的脱离途径。反过来，原告明知旁边有一扇安全的侧门可以走，就没有被拘禁。
+      [易错点] 事后才得知的拘禁：原告在拘禁期间毫无察觉，事后听说才感到愤怒的，不满足“当时知情”；除非拘禁造成了实际损害，否则不成立。这与威吓要求原告当时察觉相同，与殴击不要求原告当时知情相反。
+      [加州] 不要求原告当时知情：加州的判例不把原告当时知情作为非法拘禁的要件：原告在拘禁期间没有察觉、也没有其他损害的，仍然可以起诉并请求名义赔偿（Scofield v. Critical Air Medicine, Inc.）。加州把非法拘禁定义为未经同意、没有合法特权而故意拘禁他人达一段可以察觉的时间，不论多短；拘禁的手段除武
+      [加州] 恶意控告的加州规则：加州的恶意控告同样适用于民事诉讼，判例确立了三点。有无相当理由是由法院判断的法律问题，标准是客观的：任何一名合理的律师是否会认为这一请求站得住脚（Sheldon Appel Co. v. Albert & Oliker）。有利终结必须反映案件的实体结果，因诉讼时效等程序理由而终结的不算（Lackne
+## A.4 故意造成精神痛苦 | Intentional Infliction of Emotional Distress
+      规则：被告以极端恶劣的行为，故意或鲁莽地使原告遭受严重的精神痛苦，即构成故意造成精神痛苦。不要求原告受到身体伤害，但严重的精神痛苦必须得到证明，原告不能只请求名义赔偿。 / One who by extreme and outrageous conduct intentionally or recklessly causes severe emotional distress to another is subject to liability for such emotional distress, and if bodily harm to the other results from it, for such bodily harm.
+      [图 elements] 故意造成精神痛苦的四个要件
+    #### 故意或鲁莽
+      [例] 威胁报警的收债人
+    #### 极端恶劣的行为
+      [例] 争吵中的一句辱骂
+      [例] 逼走刚做完手术的租客
+      [图 columns] 催收债务：正当与越界
+      [例] 向不欠债的老人催收
+    #### 严重的精神痛苦
+      [图 columns] 严重与不够严重的精神痛苦
+      [例] 谎称可以征收祖宅
+    #### 因果关系与赔偿
+      [例] 当面打死宠物猫
+      [表] 当面打死宠物猫的四个诉因（4 行：殴击、侵占、侵害动产、故意造成精神痛苦）
+    #### 与相邻规则的界限
+      [表] 故意造成精神痛苦与过失造成精神痛苦（5 行：被告的过错、对行为的要求、可以请求的原告、原告是否须身处危险区域、是否要求身体症状）
+      [易错点] 以债务真实为由的辩解：催收人常见的辩解是“欠债还钱，天经地义”。债务真实、有效、已经逾期，只说明债权人有权催收，不能使极端的催收手段变得正当。判断的对象是催收的手段，不是债务的真假。
+      [易错点] 只看行为，忽略痛苦的程度：被告的行为再恶劣，原告只是“受到惊吓、十分愤怒”（frightened and outraged）或“心里难受”（upset）的，严重的精神痛苦这一要件不满足，请求不成立。判断时除了看被告的行为，还要核对题目对原告痛苦的强度和持续时间的交代。
+      [易错点] 以言论为依据的请求与宪法限制：公职人员或公众人物以被告的言论、出版物为由请求时，还须证明其中含有虚假的事实陈述，并且被告有实际恶意（Hustler Magazine, Inc. v. Falwell）。原告是普通人的，也不是一律按一般要件判断：被告在公共场所就公共关切事项和平发表的言论，即使极端令人反感并使原告严重痛苦，也不能据
+      [补充] 与中国法的对照
+  ### A.4(a) 针对第三人的行为 | Conduct Directed at a Third Person
+      规则：极端恶劣的行为针对第三人时，在场的近亲属可以就严重的精神痛苦获赔，不要求身体伤害；其他在场者只有在精神痛苦导致身体伤害时才能获赔；法院一般还要求被告知道原告在场。被告伤害第三人的目的就是使原告痛苦的，原告按一般要件请求，不受在场和亲属关系的限制。 / Where extreme and outrageous conduct is directed at a third person, the actor is liable for severe emotional distress that he intentionally or recklessly causes (a) to a member of that person's immediate family who is present, whether or not bodily harm results, or (b) to any other person present, if the distress results in bodily harm. Courts generally require that the actor know of the plaintiff's presence. These limits do not apply where the actor's purpose is to cause the plaintiff severe emotional distress.
+      [图 flow] 第三人受害时原告能否获赔
+    #### 在场的近亲属与其他在场者
+      [例] 在场的妻子
+      [例] 被告不知道在场的妻子
+      [例] 在场的路人
+      [例] 从新闻里得知的母亲
+    #### 以原告为目的的行为
+      [例] 借伤害孩子折磨老人
+      [图 relation] 借伤害孩子折磨老人：三方关系
+      [例] 离开诊室的母亲
+      [易错点] 对近亲属要求身体伤害：身体伤害只是“其他在场者”的要求。在场的近亲属只要有严重的精神痛苦就可以获赔，选项以“原告没有身体症状”为由否定近亲属的请求，是错误的。
+      [易错点] 事后得知的近亲属：父母事后得知孩子受害、以自己的名义起诉的，被告以折磨父母为目的时适用目的例外，父母不在场也可以获赔；没有这一目的时只能适用旁观者规则，父母没有同时目睹就不能获赔。
+      [易错点] 与过失案件的旁观者请求混淆：过失造成精神痛苦的旁观者请求同样要求近亲属关系和同时目睹（见 E.1(b)），但过失案件中不存在“以使原告痛苦为目的”，所以没有目的例外。反过来，故意案件中“其他在场者”这一类，在过失案件中没有对应的规则。
+      [加州] 加州的表述：加州最高法院在 Christensen v. Superior Court 中指出，行为出于故意而且极端恶劣还不够，它必须针对原告，或者发生在被告知道其在场的原告面前。Taylor v. Vallelunga 中，女儿目睹父亲被打，但诉状没有主张被告知道她在场，也没有主张被告意在使她痛苦，请求被驳回
+      [补充] 第三次重述的立场
+
+===== A-2.md =====
+## A.5 公众人物的IIED请求与宪法限制 | Public Figures' IIED Claims and Constitutional Limits
+      规则：公职人员或公众人物以被告的言论、出版物为由，请求故意造成精神痛苦的赔偿时，除一般要件外，还必须证明其中含有虚假的事实陈述，并且被告有实际恶意，即明知陈述虚假，或者罔顾其真假。在公共场所就公共关切事项发表言论的，即使内容极端令人反感，发言者也不承担这一责任，原告是不是公众人物在所不问。 / Public figures and public officials may not recover for intentional infliction of emotional distress by reason of a publication without showing in addition that the publication contains a false statement of fact which was made with actual malice, that is, with knowledge that the statement was false or with reckless disregard as to whether or not it was true. Speech in a public place on a matter of public concern is likewise protected, however offensive, even against a private plaintiff.
+      [图 flow] 第一修正案是否限制原告的请求
+    #### 受限制的请求
+    #### 虚假的事实陈述与实际恶意
+      [图 elements] 公众人物就言论起诉须证明的事项
+      [例] 恶搞州长的动画
+      [例] 游行标语上的“杀人犯”
+      [例] 伪装成新闻的受贿报道
+    #### 公共关切事项上的言论
+      [图 columns] 两个判例的分工
+      [例] 针对私人恩怨的传单
+    #### 言论与行为
+      [例] 演讲台旁的鞭炮
+      [易错点] 把实际恶意理解为敌意：实际恶意只关心被告对陈述真假的认识，与动机无关。选项说“被告存心羞辱原告，所以原告胜诉”，混淆了两个概念。反过来，“被告没有核实消息来源”只说明过失，也不足以证明实际恶意。
+      [易错点] 以极端恶劣代替宪法条件：公众人物就讽刺作品起诉时，错误选项常说“作品极端恶劣，原告痛苦严重，所以胜诉”。这只满足了一般要件。缺少虚假的事实陈述或者实际恶意，请求在宪法上不能成立；Hustler 案的陪审团正是认定了极端恶劣，判决仍被撤销。
+      [易错点] 只看原告的身份：宪法限制以言论为前提。公众人物因被告的行为受害的，例如被人故意用鞭炮惊吓，按一般要件判断，不要求实际恶意。另一个方向的错误是认为普通人起诉就一定不受限制：在公共场所就公共关切事项发表的言论，即使原告是普通人，发言者同样受保护。
+## A.6 侵入土地 | Trespass to Land
+      规则：被告故意进入他人占有的土地，或者使人、物进入该土地，或者无权停留而不离开，或者不移走自己有义务移走的物，即构成侵入土地。故意只要求被告有意进入这块土地，不要求他知道土地属于他人；也不要求造成损害。因过失或鲁莽进入的，造成实际损害才承担责任。 / One is subject to liability to another for trespass, irrespective of whether he thereby causes harm, if he intentionally (a) enters land in the possession of the other, or causes a thing or a third person to do so, (b) remains on the land, or (c) fails to remove from the land a thing which he is under a duty to remove. A mistaken belief, however reasonable, that he owns the land or is entitled to enter is no defense. A reckless or negligent entry is actionable only if it causes harm.
+      [图 elements] 侵入土地的要件
+    #### 进入的方式
+      [图 tree] 构成侵入的四种行为
+      [例] 被人推进院子
+    #### 故意的对象
+      [例] 抄近路穿过林地
+    #### 土地的范围
+      [图 columns] 土地的三个层面
+      [例] 伸入邻地地下的锚杆
+    #### 有形的进入与私人妨害
+      [表] 侵入土地与私人妨害（5 行：保护的利益、侵害的方式、是否要求损害、是否衡量合理性、被告的过错）
+    #### 原告的资格
+      [例] 擅自进屋的房东
+    #### 持续侵入
+      [例] 越界的花坛
+      [图 timeline] 越界的花坛：责任随时间的变化
+    #### 进入时的主观状态
+      [表] 进入时的主观状态与责任（4 行：故意：目的或实质上确定、过失或鲁莽、异常危险活动、没有过错的意外）
+      [例] 打瞌睡滑进院子
+    #### 赔偿与救济
+      [例] 闯入者留下的炉火
+      [易错点] 合理的误认：错误选项常以“被告合理地相信那是自己的土地”“被告不知道那是私人土地”“测量错误不是被告的过失”为由否定侵入。这些都与故意无关：故意只问被告是否有意进入这块土地。同样，“被告后来不再进入”也不能否定已经完成的侵入。
+      [易错点] 用合理性的分析代替侵入：故意侵入不问被告的行为是否合理。施工方案符合行业惯例、没有更便宜的替代办法、进入没有妨碍原告的任何使用，都不是抗辩；这些因素只在私人妨害和过失的分析中有意义。反过来，题目给出的只是过失或鲁莽的进入时，不能因为“侵入土地不要求损害”就认定原告胜诉，没有实际损害的过失进入不产生责任。
+      [易错点] 土地与动产的不同要求：未经许可踏上他人的土地而没有造成任何损害，成立侵入土地，原告可以获得名义赔偿。未经许可碰一下他人的动产而没有造成任何损害，不成立侵害动产（见 A.7）。同样是有意、无权、无损害，结论相反。
+      [补充] 与中国法的对照
+## A.7 侵害动产与侵占 | Trespass to Chattels and Conversion
+      规则：被告故意剥夺他人对动产的占有，或者使用、触碰摆弄他人占有的动产，构成侵害动产；后一种方式须造成实际损害。被告故意对动产行使支配或控制，严重干涉他人的控制权，以至于理应照全价买下该动产的，构成侵占，赔偿侵占当时当地的公平市价。两者都不以被告知道动产属于他人为条件。 / A trespass to a chattel may be committed by intentionally dispossessing another of the chattel, or by using or intermeddling with a chattel in the possession of another; absent dispossession, liability requires actual harm. Conversion is an intentional exercise of dominion or control over a chattel which so seriously interferes with the right of another to control it that the actor may justly be required to pay the other the full value of the chattel.
+      [图 flow] 对动产的干涉构成哪一种侵权
+    #### 受保护的利益与原告
+      [例] 没有接住的全垒打球
+    #### 故意与误认
+      [例] 开错的升降机
+    #### 侵害动产的两种方式
+      [图 columns] 侵害动产的两种方式
+      [例] 拿错又放回的电脑
+      [例] 拉狗耳朵的孩子
+      [例] 带回宿舍用了一个周末
+    #### 侵占
+      [图 columns] 衡量侵占的六项因素
+      [图 ladder] 图书馆的电脑：干涉程度的三个层次
+      [例] 用了一个月并摔坏屏幕
+      [例] 借车买药却开往外地
+      [图 timeline] 借车远行：侵占成立的时点
+      [例] 擅自借用邻居的电锯
+      [例] 银行拒绝返还股票凭证
+      [图 timeline] 股票凭证：侵占的时点与赔偿额
+      [例] 砍错的树
+      [图 relation] 砍错的树：三方的责任
+    #### 赔偿
+    #### 两种侵权的区别
+      [表] 侵害动产与侵占的区别（6 行：干涉的程度、典型的方式、故意、对损害的要求、赔偿、是否适用转移故意）
+      [易错点] 侵占按修理费计算：侵占成立后，赔偿是全部公平市价。选项给出修理费、价值的减损或者返还时的市价，都是侵害动产的算法。先判断干涉是否已经严重到构成侵占，再选择数额；构成侵占的，事后的事故由谁造成、动产能否修复、被告是否愿意归还，都不改变数额。
+      [易错点] 善意与好意：“被告合理地以为那是自己的东西”“被告是为了帮原告”“被告买的时候不知道是赃物”，在侵害动产和侵占中都不是抗辩。善意只在衡量干涉是否严重到构成侵占时起作用，并且可以排除惩罚性赔偿。
+      [易错点] 受指示行事的人：受他人指示处分第三人动产的人，常被误认为不负责任，错误选项往往只让指示人负责。伐木人、搬运工善意地按指示行事，仍然是有意对该动产行使支配的人，与指示人一并对所有人负责。两人之间由谁最终承担，是补偿的问题，不影响对外的责任。
+      [易错点] 对触碰摆弄请求名义赔偿：动产仍在原告手里、被告只是触碰或短暂使用的，没有实际损害就没有责任。原告感到恼怒、不愿意别人碰自己的东西，不构成损害。判断时先看是不是剥夺占有：是，则不必证明动产受损；不是，则逐项核对三种实际损害。
+      [加州] 向他人的计算机发送邮件：通行规则下，单纯接触动产不够，必须有剥夺占有、动产受损、占有人相当时间不能使用，或者其他法律认可的实际损害。电子信号可以构成对计算机系统的触碰摆弄，海量的垃圾邮件占用服务器的存储和处理能力、拖慢系统的，成立侵害动产（CompuServe Inc. v. Cyber Promotions, Inc.）
+      [补充] 价格波动的动产
+      [补充] 与中国法的对照
+## A.8 转移故意 | Transferred Intent
+      规则：被告有意对某人实施殴击、威吓、非法拘禁、侵入土地或侵害动产，实际造成的却是这五种侵权中的另一种，或者受害的是另一个人，原来的故意转移到实际发生的侵权上，满足它的故意要件。转移的只有故意，实际发生的侵权的其余要件仍须具备。故意造成精神痛苦和侵占不适用这一规则。 / If a defendant acts with the intent to commit battery, assault, false imprisonment, trespass to land, or trespass to chattels against one person, and the act instead results in a different one of these five torts or harms a different person, the intent transfers and satisfies the intent element of the tort that actually results. Transferred intent supplies only intent; every other element of the resulting tort must still be proved. It does not apply to intentional infliction of emotional distress or conversion.
+      [图 flow] 适用转移故意的步骤
+    #### 三种组合
+      [图 columns] 转移故意的三种组合
+      [例] 酒吧里扔出的酒瓶
+      [图 relation] 酒吧里的酒瓶：一个行为，两种侵权
+    #### 适用的侵权
+      [图 columns] 转移故意的适用范围
+    #### 实际侵权的其余要件
+      [例] 发错地址的垃圾邮件
+    #### 特权的适用
+    #### 可供转移的故意
+      [例] 扔向垃圾桶的酒瓶
+    #### 对实际受害人的预见
+      [例] 劝架的母亲
+      [图 relation] 劝架的母亲：两个方向的转移
+      [例] 穿过护网的快球
+      [易错点] 把转移故意用于精神痛苦和侵占：原告目睹他人被打而精神痛苦，选项以“被告的故意转移到原告”支持故意造成精神痛苦的请求，是错误的；应当检查在场、近亲属和身体伤害等要求。同样，被告没有对某件动产行使支配的故意的，不能借转移故意成立侵占。
+      [易错点] 以不可预见否定故意侵权：“被告没有看见原告”“被告无法预见会伤到原告”，是过失分析中的理由。被告对另一个人有五种侵权之一的故意的，这些理由都不妨碍对原告成立故意侵权。另一类错误选项以“被告明知接触原告实质上确定会发生”支持原告：被告没有看见原告时，这一说法与事实不符，正确的理由是转移故意。
+      [易错点] 忽略其余要件：故意转移之后，还要核对实际发生的侵权的其余要件。想吓唬甲，石头从背后掠过乙而乙毫无察觉的，对乙不成立威吓；想瘫痪甲的系统，邮件误发给乙而乙的系统没有受损的，对乙不成立侵害动产。
+## A.9 未成年人与精神障碍者的故意侵权责任 | Intentional Tort Liability of Minors and Persons with Mental Disabilities
+      规则：未成年和精神障碍本身都不是故意侵权的抗辩，也不产生豁免。它们只影响一个事实问题：被告当时能否形成、是否形成了该侵权所要求的故意。形成了故意的，与健全的成年人承担同样的责任；没有形成的，因缺少故意要件而不负责。 / Infancy and mental deficiency are not defenses to an intentional tort. One who is an infant, or who has deficient mental capacity, is not immune from tort liability solely for that reason; such a defendant is liable if he was capable of forming, and in fact formed, the intent required for the tort, even though he did not understand that the act was wrongful or appreciate its consequences.
+      [图 flow] 未成年人或精神障碍者有没有故意
+    #### 规则的理由
+    #### 未成年人
+      [例] 扑倒邻居的六岁孩子
+      [例] 走廊里伸出的脚
+      [例] 沙坑里挥铲的幼儿
+    #### 精神障碍者
+      [例] 把路人看成树
+      [表] 精神障碍者的四种辩解（4 行：因幻觉不知道打的是人、知道在打人，但不知道这是错的、妄想对方要袭击自己、知道在用石头砸人，但不想伤人）
+    #### 与过失标准的对照
+      [表] 故意侵权与过失中的标准（2 行：未成年人、精神障碍者）
+    #### 父母的责任
+      [例] 屡次撞人的孩子
+      [易错点] 套用刑法的精神失常抗辩：“被告因精神疾病不知道自己的行为是错误的”“被告无法控制自己的行为”，在刑法中可能成立精神失常抗辩，在故意侵权中都不是抗辩。有效的只有否定故意本身的事实，即被告不知道自己接触的是一个人。
+      [易错点] 套用儿童的过失标准：以“同年龄的孩子都会这样做”“孩子太小，不懂事”为由否定殴击，是把过失的标准搬到了故意侵权上。以“孩子从事的是成年人的活动”为由加重其故意侵权的责任，同样没有意义。故意侵权中唯一的问题是故意是否存在。
+      [易错点] 父母当然负责：选项说“父母应当为未成年子女的侵权负责”，在普通法下是错的。父母负责的依据只有两种：父母自己的过失，或者成文法的规定。
+      [补充] 与中国法的对照
+## A.10 侵权的赔偿种类与禁令 | Tort Damages and Injunctions
+      规则：侵权成立后，原告可以请求的救济有四种。补偿性赔偿弥补实际损失，任何侵权都可以请求。名义赔偿确认权利受到侵害，只适用于不以实际损害为要件的侵权。惩罚性赔偿惩罚并遏制恶劣的行为，要求被告出于恶意，或者鲁莽地漠视他人的权利，单纯的过失不够。禁令用于持续或反复发生的侵害，以金钱赔偿不足以救济为条件。 / Compensatory damages compensate the plaintiff for harm actually sustained. Nominal damages are a trivial sum awarded to a plaintiff who has established a cause of action but has not proved compensable harm. Punitive damages may be awarded for conduct that is outrageous because of the defendant's evil motive or reckless indifference to the rights of others. An injunction may issue against a continuing or repeated tort when the remedy at law is inadequate.
+      [图 tree] 侵权的四种救济
+    #### 补偿性赔偿
+    #### 名义赔偿
+      [例] 下班时锁上的门
+      [例] 把同事锁在办公室
+    #### 惩罚性赔偿
+      [图 ladder] 过错程度与惩罚性赔偿
+      [图 columns] 审查惩罚性赔偿数额的三项指标
+      [例] 车斗里的朋友
+    #### 禁令
+      [图 elements] 永久禁令的四项条件
+      [例] 逼走承租人的房东
+      [表] 承租人可以请求的救济（4 行：名义赔偿、补偿性赔偿、惩罚性赔偿、禁令）
+      [易错点] 过失之诉的两项限制：单纯的过失既没有名义赔偿，也没有惩罚性赔偿。原告没有实际损害的，过失之诉不成立；有损害的，也只能得到补偿性赔偿。选项在过失案件中给出名义赔偿或者惩罚性赔偿，通常是错的，除非事实显示被告达到了鲁莽。
+      [易错点] 故意侵权当然有惩罚性赔偿：故意侵权只要求对接触、进入等结果有故意，不要求恶意。善意越界的邻居、拿错电脑的同学都是故意侵权人，却谈不上惩罚。判断惩罚性赔偿，要在侵权成立之外另找恶意、报复、欺诈或者有意漠视他人权利的事实。
+      [易错点] 诉因决定救济：同一事实可以支持几种诉因，能够得到的救济随诉因而不同。被关了一小时而没有损失的人，证明被告有拘禁的故意，可以获得名义赔偿，还可能获得惩罚性赔偿；只能证明过失的，什么也得不到。先确定诉因及其过错，再看请求的是哪一种救济。
+      [加州] 惩罚性赔偿：可否请求惩罚性赔偿由各州的法律决定，联邦宪法只限制严重失衡的数额。加州的规定见 Cal. Civ. Code § 3294。 / 雇主是公司的，上述认识、漠视、授权、追认或行为，必须出自公司的高级职员、董事或管理代理人（officer, director, or managing agent）。该条
+      [补充] 与中国法的对照
+
+===== B-1.md =====
+# B 故意侵权的抗辩 | Defenses to Intentional Torts
+      导语：原告证明了某种故意侵权的全部要件之后，被告仍然可以主张抗辩而不负责任。抗辩有三类：原告的同意（consent），法律赋予被告的特权（privilege），以及基于被告身份或当事人关系的豁免（immunity）。本章先讲同意及其效力的限制，再讲紧急避险、自卫、保护他人、保护财产、取回动产和店主特权，然后是逮捕、制止犯罪和管教，最后是政府、家庭成员和慈善机构的豁免。与有过失、比较过失和自甘风险是过失侵权的抗辩，放在 D。
+      [图 tree] 本章的结构
+    #### 三类抗辩的依据
+    #### 分析顺序
+    #### 合理的错误
+      [表] 各项抗辩对合理错误的态度（11 行：表见同意、法律推定同意、紧急避险、自卫、保护他人、保护财产、取回动产、店主特权、私人逮捕重罪嫌疑人、私人逮捕重罪嫌疑人、警察逮捕重罪嫌疑人）
+    #### 不适用于故意侵权的抗辩
+      [例] 放进包里的围巾
+      [易错点] 警示牌不等于同意：屋主在车道入口立牌“私人车道，擅入者后果自负”，并在车道下埋设炸药。进入者被炸伤后，屋主主张对方自甘风险。自甘风险不适用于故意侵权；牌子也不构成同意，看见牌子仍然进入，不表示愿意被炸伤。屋主能否免责要看保护财产的特权，而这一特权不允许使用致命装置（见 B.2(a)）。
+      [补充] 与中国法的对照
+## B.1 原告的同意 | Plaintiff's Consent
+      规则：原告有效地同意了被告的行为，就不能再就该行为及其造成的损害请求赔偿。同意必须由有同意能力的人作出，只覆盖所同意的行为或与之实质相同的行为。出于胁迫的同意，以及出于被告明知或造成的重大误解的同意，不生效力。 / One who effectively consents to conduct of another intended to invade his interests cannot recover in tort for the conduct or for harm resulting from it. To be effective, consent must be given by one who has the capacity to consent, must extend to the particular conduct or to substantially the same conduct, and must not be procured by duress or by a substantial mistake that the defendant knows of or induces.
+      [图 flow] 判断同意抗辩是否成立
+    #### 同意的形式
+      [图 columns] 同意的三种形态
+    #### 同意的范围
+      [例] 练习赛中的重拳
+      [例] 铃响之后的一拳
+    #### 同意能力
+    #### 撤回
+      [例] 喊停之后
+    #### 误解、欺诈与胁迫
+      [图 tree] 误解对同意效力的影响
+      [例] 永久染发剂
+      [例] 假钞与吹嘘
+    #### 对犯罪行为的同意
+      [图 columns] 对犯罪行为的同意：两种规则
+      [例] 约好的斗殴
+    #### 医疗行为中的同意
+      [表] 医疗纠纷中的殴击与过失（5 行：典型事实、侵权的性质、是否须证明医生的做法不合注意标准、是否须证明实际损害、决定上的因果关系）
+      [图 relation] 更换主刀医生：同意不能转授
+      [例] 麻醉后更换主刀医生
+      [易错点] 手术成功与漏说风险：殴击不要求实际损害。选项以“手术很成功”“医生没有过失”为由否定殴击，是错误的。反过来，患者同意了手术，医生漏说了某项风险，但手术顺利、风险没有发生的，患者没有实际损害，过失之诉不成立；此时也不能改称殴击，因为患者对这一接触本身是同意的。
+  ### B.1(a) 表见同意与法律推定同意 | Apparent Consent and Consent Implied by Law
+      规则：原告的言词或举动被合理地理解为同意的，构成表见同意，效力与实际同意相同。紧急情况下，为防止原告受到伤害必须在取得同意之前行动，而被告没有理由认为原告会拒绝的，法律推定原告同意。 / If words or conduct are reasonably understood by another to be intended as consent, they constitute apparent consent and are as effective as consent in fact. Consent is implied by law when an emergency makes it necessary or apparently necessary, in order to prevent harm to the plaintiff, to act before there is an opportunity to obtain consent, and the actor has no reason to believe that the plaintiff would decline.
+    #### 表见同意
+      [例] 拍肩提醒忘拿的包
+      [易错点] 表见同意与蛋壳原告规则：蛋壳原告规则解决的是侵权成立之后赔多少：被告对原告因特殊体质而加重的全部损害负责（见 C.21）。它不能用来证明侵权成立。拍肩提醒受表见同意保护，殴击根本不成立，伤得再重也不赔。课堂上无端踢同学的小腿则不同：这种接触没有同意，也不为社交习惯所容许，殴击成立，被告对意外的严重后果全额负责（Vosbur
+      [图 columns] 比赛中的接触与同意的范围
+      [例] 终场之后的推搡
+      [例] 多年穿行的邻居
+    #### 法律推定同意
+      [图 elements] 法律推定同意的四个条件
+      [例] 山路上的止血带
+      [例] 清醒者的拒绝
+      [图 columns] 推开行人：对危险的判断是否合理
+      [例] 把行人推离车道
+      [易错点] “默示同意”一词的用法：选择题常用“默示同意”笼统地指基于举动或习惯的表见同意，有时也指法律推定同意。判断选项时看它给出的实质理由：同意的范围是否写对，紧急情况的四个条件是否齐备，不必拘泥于用词。涉及体育比赛时，正确的选项带有范围限定，如“该项目惯常的接触”；“参加比赛即同意比赛中的一切接触”过宽。
+      [补充] 第三次重述的分类
+## B.2 故意侵权的特权 | Privileges in Intentional Tort Cases
+      规则：特权是法律基于行为当时的情境，允许被告实施本来构成故意侵权的行为；特权只在其目的和限度之内有效。紧急避险是针对财产的特权：为避免迫近的、更严重的损害而进入他人土地或干涉他人动产的，不构成侵权。为公众利益的是完全特权；为私人利益的是不完全特权，须赔偿造成的实际损害。 / A privilege permits conduct that would otherwise be an intentional tort, so long as the actor stays within the purpose and limits of the privilege. Under the privilege of necessity, one may enter another's land or interfere with another's chattels when it is or reasonably appears necessary to avert an imminent and more serious harm. Public necessity is a complete defense; private necessity is an incomplete privilege, and the actor must compensate the possessor for any actual damage caused.
+      [图 flow] 紧急避险的判断
+    #### 成立条件
+    #### 公共紧急避险
+      [例] 炸屋阻火
+    #### 私人紧急避险
+      [例] 暴雨中开上邻居的车道
+      [例] 替邻居关水阀
+      [表] 公共紧急避险与私人紧急避险（4 行：保护的利益、占有人能否驱逐、名义赔偿和惩罚性赔偿、实际损害）
+    #### 占有人的容忍义务
+      [图 columns] 风暴中系船：双方各自的责任
+      [例] 解开缆绳
+      [例] 迫降的飞行员
+      [例] 把避洪的汽车推回路肩
+      [图 timeline] 暴雨中的停车避险
+      [易错点] 有权进入与不必赔偿：私人紧急避险回答两个问题，结论不同。能否进入和停留：能，占有人不得驱逐。造成的损害要不要赔：要，除非进入是为了占有人自己的利益。选项说“被告享有特权，所以不负任何责任”，混淆了这两个问题；连实际损害一并免除的只有公共紧急避险。
+      [易错点] 用紧急避险对抗人身侵权：紧急避险只使对财产的干涉正当。被告为了自己脱险而把别人推开、关住或者打伤，不能主张紧急避险；此时可能适用的是自卫、保护他人等针对人身的特权，各有自己的条件。
+  ### B.2(a) 自卫、保护他人与保护财产 | Self-Defense, Defense of Others, and Defense of Property
+      规则：被告合理地相信自己或第三人即将受到有害或冒犯性的接触时，可以使用必要而且相称的武力加以制止；只有合理地相信面临死亡或严重身体伤害，才可以使用致命武力。土地或动产的占有人可以用合理的非致命武力阻止或终止侵入，通常须先要求对方停止；单纯为保护财产不得使用致命武力。 / One may use reasonable force to defend oneself or a third person against a harmful or offensive contact that one reasonably believes is about to be inflicted. Deadly force is privileged only if the actor reasonably believes it necessary to prevent death or serious bodily harm. A possessor may use reasonable, nondeadly force to prevent or terminate an intrusion upon land or chattels, ordinarily after first requesting the intruder to desist; deadly force may never be used solely to protect property.
+    #### 自卫
+      [图 flow] 判断自卫是否成立
+      [例] 推倒挥拳的邻居
+      [例] 追打转身离开的人
+      [例] 牧场上的枪击
+    #### 误伤旁观者
+      [图 columns] 误伤旁观者的三种情形
+      [例] 银行警卫的流弹
+    #### 保护他人
+      [图 relation] 酒吧里的保护他人：三方关系
+      [例] 酒吧里的碎酒瓶
+      [例] 拉住要跳楼的人
+    #### 保护财产
+      [图 flow] 保护财产时能否动武
+      [例] 站在院子里不肯走的邻居
+      [例] 空屋里的孩子
+      [例] 被推倒的推销员
+    #### 机械装置与看门狗
+      [图 columns] 保护财产的装置
+      [例] 车道下的炸药
+      [例] 防偷猎的铁丝网围栏
+      [表] 自卫、保护他人与保护财产的比较（5 行：前提、非致命武力、致命武力、是否须先提出要求、合理的错误）
+      [易错点] 真诚相信与合理相信：自卫要求的是“合理地相信”，不是“确实相信”。题目写明被告“确实认为对方带着枪，但举不出任何合理的根据”，就是在说明他的相信不合理，自卫不成立。选项以“被告真诚地相信自己有危险”为由支持被告，是错误的；以“对方先动的手”为由支持被告事后的追打，同样错误。
+      [易错点] 含有“绝不”的选项：“为保护财产绝不可以使用致命武力”是对的，“在财产纠纷中绝不可以使用致命武力”是错的。争执因地界而起，对方却突然拔枪相向时，被告面对的是对人身的致命威胁，适用的是自卫。反过来，被告身在自家的土地上，不等于可以适用城堡原则：它只免除住宅之内的退避义务，前提仍然是存在致命威胁。
+  ### B.2(b) 取回动产 | Recapture of Chattels
+      规则：动产被他人不法取走的，原占有人可以在当场或紧追之中，以合理的非致命武力从取走者手中取回，通常须先要求返还。被告对自己有权占有、对方系不法取走的判断错了，即使错得合理，也不受保护。 / One whose chattel has been tortiously taken may use reasonable, nondeadly force to retake it from the wrongdoer if he acts promptly, in fresh pursuit, and first demands its return unless a demand would be futile or dangerous. The privilege does not protect a mistake, however reasonable, as to the actor's right to possession or the identity of the taker.
+      [图 timeline] 从侵入到取回：三个阶段
+    #### 成立条件
+      [图 flow] 能否以武力取回动产
+      [例] 咖啡馆里的手机
+      [例] 三天后的街头
+      [例] 穿同款外套的路人
+    #### 占有起初合法的情形
+    #### 进入他人土地取回动产
+      [表] 进入他人土地取回动产（3 行：被土地占有人不法取走、因风、水等原因或第三人的行为落到无辜者的土地上、因所有人自己的过错，如疏于看管牲畜）
+    #### 与保护财产、店主特权的区别
+      [表] 保护财产、取回动产与店主特权（4 行：适用的时间、前提、弄错了事实、允许的手段）
+  ### B.2(c) 店主的调查性扣留 | Shopkeeper's Privilege to Detain for Investigation
+      规则：店主合理地相信某人偷了店里的东西或者没有付款的，可以不经逮捕，在店内把他留下，时间以合理调查事实所必需为限，方式须合理。 / One who reasonably believes that another has tortiously taken a chattel upon his premises, or has failed to make due cash payment for a chattel purchased or services rendered there, is privileged, without arresting the other, to detain him on the premises for the time necessary for a reasonable investigation of the facts.
+      [图 elements] 店主特权的条件
+    #### 成立条件
+      [图 timeline] 书店门口的核查
+      [例] 门口的三分钟
+      [例] 轻拉胳膊带回柜台
+      [例] 看过收据之后
+      [易错点] 扣留时间短不是理由：商店抓错了人、被诉非法拘禁时，“扣留时间很短，所以不构成拘禁”是错误的理由：非法拘禁没有最短时间的要求（见 A.3）。商店免责的正确理由是店主特权，即有合理的怀疑，并且只作了短暂、合理的核查。
+      [易错点] 从调查到逮捕：店主特权只覆盖为调查而作的短暂扣留。店主要把人一直扣到警察到场，或者要实施逮捕的，按《第二次重述》须满足逮捕特权的条件（见 B.3），不少州的成文法对此另有规定。两者对错误的容忍程度不同：店主只要怀疑合理，抓错了无辜的顾客也免责；私人逮捕重罪嫌疑人时，重罪根本没有发生的，相信得再合理也要负责。
+      [加州] 加州的商家扣留特权：加州以成文法规定了这项特权：商家有相当理由（probable cause）相信某人正在或已经非法拿走店内商品的，可以为调查在合理的时间内、以合理的方式扣留此人，必要时可以使用合理的非致命武力；在因扣留引起的民事诉讼中，商家有相当理由并且行为合理的，构成抗辩（Cal. Penal Code § 490
+## B.3 逮捕、制止犯罪与管教特权 | Privileges to Arrest, Prevent Crime, and Discipline
+      规则：私人无逮捕令逮捕重罪嫌疑人的，须重罪确已发生，并且合理怀疑原告是行为人；逮捕轻罪行为人的，仅限于在其面前实施的破坏治安的行为。警察合理相信重罪已经发生即可。任何人可以用合理的武力制止犯罪。父母和代行父母职责的人可以为管教孩子使用合理的武力或拘束。 / A private person may arrest without a warrant for a felony only if the felony has in fact been committed and he reasonably suspects the person arrested, and for a misdemeanor only if it is a breach of the peace committed in his presence. A police officer need only reasonably believe that a felony has been committed. A parent, or one standing in the place of a parent, may use such reasonable force or confinement as is reasonably believed necessary for the child's control, training, or education.
+      [表] 普通法上无逮捕令逮捕的特权（4 行：重罪、重罪确已发生，但认错了人、重罪根本没有发生、轻罪）
+    #### 私人逮捕
+      [图 flow] 私人逮捕是否受特权保护
+      [例] 劫案后奔跑的路人
+      [例] 通缉通报与外地游客
+      [例] 店员谎报的劫案
+      [例] 事后追上摔花盆的人
+    #### 警察的逮捕
+    #### 武力的限度
+    #### 制止犯罪
+      [例] 撬车门的人
+      [图 ladder] 各项特权允许的最大武力
+    #### 管教特权
+      [例] 禁足与皮带
+      [易错点] 店主特权与私人逮捕：商店把没有偷东西的顾客扣下时，不能用私人逮捕来为商店辩护：店内行窃通常只是轻罪，又不是破坏治安的行为；即使当地把它定为重罪，重罪也没有发生。能够保护商店的只有店主特权，它只要求合理的怀疑和短暂、合理的核查（见 B.2(c)）。
+      [加州] 加州的私人逮捕：加州以成文法放宽了普通法的规则。私人可以在三种情形下逮捕他人：对方当着他的面实施或企图实施任何犯罪，轻罪也包括在内；对方实施了重罪，即使不是当面实施；重罪确已发生，并且他有合理的理由相信对方是行为人（Cal. Penal Code § 837）。当面实施的轻罪不限于破坏治安的行为，这是与普通法不同的
+## B.4 政府、家庭成员间与慈善机构的豁免 | Governmental, Intrafamily, and Charitable Immunities
+      规则：豁免是基于被告的身份或者与原告的关系而免除责任，与行为是否正当无关。联邦政府依《联邦侵权索赔法》就其雇员在受雇范围内的过失或不法行为与私人同样负责，但裁量性职能和多数故意侵权除外。配偶之间、父母子女之间和慈善机构的豁免，在多数州已经废除或大幅限制。 / An immunity protects a defendant from tort liability because of the defendant's status or relationship to the plaintiff, not because the conduct is lawful. Under the Federal Tort Claims Act, the United States is liable for the negligent or wrongful acts of its employees acting within the scope of employment to the same extent as a private person, except for discretionary functions and most intentional torts. Interspousal, parent-child, and charitable immunities have been abolished or sharply limited in most states.
+      [图 columns] 三类传统豁免的现状
+    #### 联邦政府
+      [表] 联邦政府对雇员故意侵权的责任（4 行：殴击、威吓、非法拘禁、非法逮捕、恶意控告、滥用程序、书面诽谤、口头诽谤、虚假陈述、欺骗、干扰合同权利、清单之外的侵权，如侵入土地、侵占）
+      [例] 联邦探员与邮局柜员
+    #### 州政府与市政机构
+      [例] 收费游泳馆
+      [例] 唯一的消防车
+    #### 公职人员个人
+      [例] 因公驾车的市政官员
+      [表] 政府及其人员的侵权责任（4 行：联邦政府、州政府、市政机构、公职人员个人）
+      [加州] 加州的政府索赔法：加州公共机构的侵权责任适用《政府索赔法》（Government Claims Act）：
+      [图 columns] 起诉政府之前的行政索赔：联邦与加州
+    #### 家庭成员间豁免
+      [例] 开车看手机的母亲
+      [图 relation] 豁免与归责：儿子的两项请求
+    #### 慈善机构豁免
+      [加州] 加州已经废除的豁免：加州已经废除配偶之间（Self v. Self、Klein v. Klein）、父母子女之间（Gibson v. Gibson）和慈善机构（Malloy v. Fong）的一般豁免。子女以过失起诉父母时，标准是通常合理而谨慎的父母在同样情形下会怎样做。
+      [易错点] 把豁免当作行为正当：豁免不说明行为合法，只是原告不能向这一个被告求偿。选项以“被告享有豁免，所以原告的损害无人赔偿”作结论时，要检查还有没有其他被告：父母享有豁免的，有过失的第三人照常负责；政府享有豁免的，事务性工作中有过失的公职人员个人可能负责。
+      [易错点] 联邦政府与故意侵权：对联邦政府提出殴击、非法拘禁之类的请求时，分两步判断。先看这种侵权是否在列举的清单之内，在清单之内的原则上不能起诉。再看行为人是不是联邦调查或执法人员，是的，殴击、威吓、非法拘禁、非法逮捕、滥用程序和恶意控告六种仍然可以起诉；诽谤、虚假陈述、欺骗和干扰合同权利不在但书之内，任何联邦雇员实施的都不能起
+
+===== C-1.md =====
+# C 过失 | Negligence
+      导语：过失（negligence）是指被告没有尽到法律要求的注意，因而给原告造成实际损害；它是侵权诉讼中适用最广的责任依据。原告须证明四个要件：注意义务、违反义务、因果关系和实际损害。本章按这个顺序展开：先讲被告对谁负有义务、按什么标准行事，再讲怎样证明违反义务，然后是因果关系和可以获赔的损害，最后是政府侵权豁免。比较过失、自甘风险等抗辩放在 D；精神损害的赔偿、替代责任和多名被告之间的分担，分别见 E、F 和 G。
+      [图 tree] 本章的结构
+    #### 分析顺序
+    #### 土地占有人的义务概览
+      [图 ladder] 土地占有人对进入者的义务：传统的四档
+    #### 题目没有说明时的默认规则
+      [加州] 加州法在本章的主要不同：
+      [补充] 与中国法的对照
+## C.1 过失的构成要件 | Elements of Negligence
+      规则：过失之诉有四个要件：被告对原告负有注意义务；被告违反了这一义务；违反义务的行为是原告损害的事实原因和近因；原告受到了实际损害。四个要件都由原告以优势证据证明，缺少任何一个，请求都不成立；原告不能只请求名义赔偿。 / To establish a prima facie case of negligence, the plaintiff must prove by a preponderance of the evidence that (1) the defendant owed the plaintiff a duty of care, (2) the defendant breached that duty, (3) the breach was the actual and proximate cause of the plaintiff's injury, and (4) the plaintiff suffered actual harm to person or property. Nominal damages are not available in negligence.
+      [图 elements] 过失的四个要件
+    #### 四个要件的含义
+    #### 实际损害不可缺少
+      [例] 滑了一下被人扶住
+      [例] 闯红灯擦身而过
+    #### 法官与陪审团的分工
+      [图 columns] 法官与陪审团的分工
+      [例] 地面只湿了几分钟
+    #### 可预见性在各要件中的作用
+      [表] 可预见性与四个要件（4 行：注意义务与违反义务、事实原因、近因、损害的程度）
+      [例] 租来的车里的炸弹
+      [易错点] 指示裁决动议的实质：选择题问“法官应否准许被告的指示裁决动议”，问的是原告对四个实体要件是否都有足够的证据，不是程序规则。逐一检查四个要件：有一个没有证据支持的，准许；都有证据的，驳回。
+      [易错点] 题目写明被告已尽合理注意：事实里如果写明被告或其雇员“已尽到合理的注意”，违反义务这一要件就不成立，分析到此为止。其余关于纯粹比较过失、警示牌、原告是否侵入他人土地的情节，都不改变结论。负有注意义务不等于违反了义务，C.3 中托儿所的例子就是这种情形。
+      [加州] 一般注意义务与 Rowland 因素：Cal. Civ. Code § 1714(a) 规定，每个人不仅对故意行为的后果负责，也对自己在管理财产或人身时欠缺通常的注意给他人造成的损害负责。因此在加州，负有注意义务是原则，免除义务是例外。法院决定是否承认例外时，权衡 Rowland v. Christian 列举的因素： / 这些因素针对
+## C.2 不可预见的原告与未出生的孩子 | Unforeseeable Plaintiffs and Unborn Children
+      规则：被告只对可预见的原告负有注意义务，即处在其行为造成的可预见危险范围之内的人；对这一范围以外的人，即使行为对别人有过失，也不负义务。这是多数说，题目没有另外说明时按它作答。救助者属于可预见的原告。被告对孕妇负有注意义务的，对她腹中的胎儿同样负有义务，孩子活着出生后可以就出生前受到的伤害起诉。 / A duty of care is owed only to foreseeable plaintiffs, that is, persons within the zone of foreseeable harm created by the defendant's conduct (the Cardozo view in Palsgraf). Under the minority Andrews view, a duty is owed to anyone harmed, and liability is limited by proximate cause. A rescuer is a foreseeable plaintiff. One who tortiously causes harm to an unborn child is subject to liability to the child for the harm if the child is born alive.
+      [图 relation] Palsgraf 案的三方
+    #### Palsgraf 案与两种观点
+      [表] 关于不可预见的原告的两种观点（4 行：义务的对象、原告不可预见时在哪个要件处理、被告对他人的过失能否为原告所用、考试中的适用）
+      [例] 站台另一头的广告牌
+    #### 可预见的原告的几种情形
+    #### 未出生的孩子
+      [图 flow] 胎儿在出生前受伤后的请求
+      [例] 怀孕两个月时的追尾
+    #### 母亲的过失不归于孩子
+      [例] 停车场里被撞的孕妇
+      [图 relation] 停车场案：义务及于胎儿，母亲的过失不归责
+      [易错点] 把母亲的过失算到孩子头上：母亲超速行驶，与一名酒后驾车的司机相撞，胎儿受伤。孩子出生后就自己的损害起诉那名司机，选项说“母亲也有过失，所以孩子的赔偿应当相应减少”，是错误的。母亲的过失通常不算作孩子的过失；在连带责任规则下，司机要对孩子的全部损害负责，至于司机能否向母亲请求分担，是两名加害人之间的问题。
+      [易错点] 不可预见的原告败诉的理由：按多数说，不可预见的原告败诉，是因为被告对其不负注意义务，不是因为缺少事实原因。没有被告的行为，损害就不会发生，事实原因是成立的。选项以“被告的行为不是损害的事实原因”为由判被告胜诉的，结论对而理由错。
+      [加州] 胎儿的法律地位：Cal. Civ. Code § 43.1 规定，已经受孕而尚未出生的孩子，在其出生后的利益所必需的范围内，视为已经存在的人，因此孩子活着出生后可以就出生前受到的伤害起诉。胎儿死产的，加州最高法院在 Justus v. Atchison 中认定死产的胎儿不是不法致死之诉法上的“人”，父母不能就胎儿的
+## C.3 积极作为义务 | Affirmative Duties to Act
+      规则：一个人没有救助或保护他人的一般义务，即使施救毫不费力、毫无危险。例外有四种：双方之间存在特殊关系；原告的危险是被告自己的行为造成的，不论该行为有无过错；被告已经着手救助；成文法或合同要求被告作为。负有义务的人只需尽合理的注意，有义务不等于违反了义务。 / There is no general duty to act affirmatively to aid or protect another, even when aid could be given without risk. A duty to act arises when (1) a special relationship exists between the parties, (2) the defendant's conduct, even if innocent, placed the plaintiff in peril, (3) the defendant voluntarily undertook to aid the plaintiff, or (4) a statute or contract imposes the duty. A person who undertakes a rescue must act with reasonable care.
+      [图 flow] 判断被告有没有积极作为义务
+    #### 作为与不作为
+      [例] 海滩上的旁观者
+    #### 特殊关系
+      [例] 浴场的救生员
+      [例] 旅馆门外的路人
+    #### 雇员伤害受保护的人
+      [图 columns] 雇员伤害受机构保护的人：两条责任路径
+      [例] 病房里的护工
+    #### 有义务不等于违反义务
+      [例] 从托儿所溜走的孩子
+    #### 自己的行为造成危险
+      [例] 无过错撞人后离开
+      [图 timeline] 无过错的碰撞之后
+      [例] 航班上的醉酒乘客
+    #### 已经着手救助
+      [例] 游到半路放弃
+      [例] 把病人留在无人照看的房间
+      [图 columns] 没有作为义务的人：不救、施救与法定免责
+    #### 成文法与合同
+    #### 好撒玛利亚人法
+      [例] 邻桌的医生
+      [易错点] 用注意标准或免责法规创设义务：选项说“合理的医生看到有人晕倒会上前抢救”，或者“本州有好撒玛利亚人法”，都不能使旁观者负责。前者讲的是有了义务之后应当怎样做，属于注意标准；后者只是减轻施救者的责任。两者都不能给没有义务的旁观者创设救助义务。
+      [易错点] 被告最有力的抗辩：被告只是没有救助或保护原告的，“被告不负有注意义务”通常比“被告没有违反义务”“第三人的行为是替代原因”更有力。前者是法官决定的法律问题，成立则其余要件不必再审；后两者多半是交陪审团判断的事实问题。
+      [易错点] 第三人的犯罪与被告的义务：第三人故意犯罪并不当然使被告免责。被告已经负有义务，而他的过失正好给可预见的犯罪提供了机会的，例如旅馆的门锁坏了不修，窃贼入室伤人，犯罪不切断因果关系。第三人的恶意行为完全无法预见的，既可能说明被告对这种风险不负义务，也可能构成替代原因（见 C.18(a)）。
+      [加州] 保护义务的两步分析与好撒玛利亚人法：加州同样不承认一般性的救助义务。加州最高法院在 Brown v. USA Taekwondo 中把保护他人的义务分两步判断：先看有没有特殊关系或者其他产生积极保护义务的情形；找到义务的来源之后，再用 Rowland v. Christian 的政策因素检验是否应当限制这项义务。 / 加州的好撒玛利亚
+## C.4 控制第三人的义务与过失委托 | Duty to Control Third Parties and Negligent Entrustment
+      规则：一个人原则上没有义务控制他人的行为。被告与加害人之间有特殊关系，因而有能力也有权限控制对方，并且知道或应当知道有必要加以控制的，须以合理注意防止对方伤害他人。把汽车、枪支等危险物品交给自己知道或应当知道不能安全使用的人，构成过失委托。两种情形下，被告承担的都是自己过失的直接责任，不是替代责任。 / As a rule, there is no duty to control the conduct of a third person to prevent him from harming another. A duty arises when the defendant has a special relationship with the third person that gives the defendant the ability and authority to control him, and the defendant knows or should know that control is needed. One who entrusts a dangerous chattel to a person he knows or should know is unfit to use it safely is liable for the resulting harm (negligent entrustment).
+      [图 columns] 两类特殊关系
+    #### 控制第三人的义务
+      [图 flow] 判断被告是否因没有管住第三人而负责
+      [例] 收容机构里的少年
+      [例] 骑车冲上公路的男孩
+      [图 relation] 骑车冲上公路案的四方
+    #### 直接责任与替代责任
+      [图 tree] 父母为未成年子女的侵权负责的依据
+    #### 过失委托
+      [图 elements] 过失委托的要件
+      [例] 把车交给屡次酒驾的儿子
+      [例] 一向守规矩的儿子
+      [例] 没有驾照但开得小心的借车人
+      [易错点] 父母不负替代责任不等于父母不负责：选项说“儿子有过失，所以父母应当赔偿”，是错误的，普通法上父母不替子女承担替代责任。选项说“父母不替子女的侵权负责，所以父母不赔”，同样可能是错误的：父母明知子女有危险的习惯而不管束，或者把车、枪交给不能安全使用的子女，要为自己的过失承担直接责任。判断时看父母事先知道什么、做了什么。
+      [补充] 与中国法的对照
+## C.5 合理人标准 | Reasonable Person Standard
+      规则：注意义务的一般标准，是合理谨慎的人在相同或类似情况下会尽到的注意。这是客观标准：行为人的智力、性格、经验和善意都不降低标准；身体残疾作为“情况”的一部分加以考虑；高于常人的知识和技能必须用上。行为是否合理，通过比较预防的负担与损害的概率和严重程度来判断。 / The defendant must act as a reasonably prudent person would act under the same or similar circumstances. The standard is objective: mental deficiency, inexperience, and good faith do not lower it, but a physical disability is taken into account, and superior knowledge or skill must be used. Conduct is unreasonable when the burden of adequate precautions is less than the probability of harm multiplied by the gravity of the resulting injury (B < PL).
+      [图 columns] 行为人的个人情况是否改变合理人标准
+    #### 客观标准
+    #### 风险与预防成本的衡量
+      [图 balance] Hand 公式：B 与 P × L 的比较
+    #### 习惯做法与法规
+      [例] 没有配备收音机的拖船
+      [表] 三种外部标准对违反义务的作用（3 行：一般行业的习惯做法、专业人员的执业惯例（医疗等）、安全法规）
+    #### 身体残疾
+      [例] 不用盲杖的盲人
+    #### 精神障碍与智力
+      [例] 智力障碍者与汽油桶
+    #### 知识、技能与经验
+      [例] 熟悉山路的本地司机
+    #### 醉酒
+    #### 突发疾病
+      [例] 开车时第一次心脏病发作
+    #### 紧急情况
+      [图 flow] 紧急情况原则的适用
+      [例] 自己超速造成的险情
+      [易错点] 成年被告的精神障碍：题目交代成年被告患有精神疾病或智力障碍，选项说“应当按与被告智力相当的人的标准衡量”或者“被告已经尽了自己的能力，所以没有过失”，是错误的。成年人的精神和智力缺陷不降低标准；能够调整标准的是身体残疾。被告是儿童并且没有从事成人活动的，智力才在考虑之列。
+      [易错点] 善意与尽力：“被告真诚地相信自己的做法是安全的”“被告已经尽了最大的努力”“被告是新手”，都不是抗辩。合理人标准衡量的是行为在客观上是否合理，不是被告主观上是否用心。
+      [易错点] 全行业的做法与守法：“被告的做法与全行业一致”和“被告遵守了全部法规”只是合理注意的证据，不足以使被告取得简易判决。反过来，“被告偏离了行业的习惯做法”也只是过失的证据。只有两种情形下外部标准能直接决定违反义务：专业人员的执业惯例，以及符合条件的安全法规。
+## C.6 特殊注意标准：公共承运人、搭乘者与受寄人 | Special Standards of Care: Common Carriers, Passengers, and Bailees
+      规则：三种关系适用高于或低于合理人标准的特别标准。公共承运人对乘客负最高程度的注意，有轻微过失即须负责。私人司机对车内的人负合理注意义务，不论对方是否付费；只有在少数设有搭乘者法的州，司机对免费搭乘者才仅就重大过失或恣意、故意的不当行为负责。受寄人的注意标准取决于寄托对谁有利：仅寄托人受益的，只对重大过失负责；双方受益的，负合理注意义务；仅受寄人受益的，轻微过失也要负责。 / A common carrier owes its passengers the highest degree of care and is liable for slight negligence. A driver owes a nonpaying guest ordinary care, unless a guest statute limits liability to gross negligence or willful and wanton misconduct. A bailee is liable only for gross negligence if the bailment is for the bailor's sole benefit, for ordinary negligence if it is for mutual benefit, and for even slight negligence if it is for the bailee's sole benefit.
+      [图 ladder] 三档注意程度
+    #### 公共承运人
+      [例] 偏离路线时遇到地陷
+    #### 私人司机与搭乘者法
+      [图 flow] 司机对车内的人适用哪一档标准
+      [例] 按月分摊油费的拼车
+    #### 寄托
+      [图 columns] 寄托的三种类型与受寄人的注意标准
+      [例] 无偿保管的割草机
+      [例] 借来修剪共用的院子
+      [例] 借来只修剪自家草坪
+      [易错点] 最高注意不等于严格责任：选项说公共承运人“对乘客在运输途中受到的一切伤害负责”或者“承担严格责任”，是错误的。承运人只对过失负责，乘客仍须证明承运人有所疏忽，并证明因果关系和损害；最高注意降低的只是“疏忽”的门槛。
+      [易错点] 私人拼车的注意标准：私人拼车既不因载人而适用最高注意，也不因同车而适用搭乘者法。司机没有向公众营运，就不是公共承运人；乘车人分担了费用，或者题目没有给出搭乘者法，就不是搭乘者法上的免费搭乘者。两种特别标准都不适用时，回到合理人标准。
+      [加州] 载客的注意标准：加州以成文法规定承运人的注意标准：有偿运送旅客的，必须为旅客的安全尽最大限度的注意和勤勉（Cal. Civ. Code § 2100）；无偿运送旅客的，尽通常的注意和勤勉（Cal. Civ. Code § 2096）。加州原有的搭乘者法已被加州最高法院认定违反平等保护而失效（Brown v. Mer
+      [补充] 与中国法的对照
+
+===== C-2.md =====
+## C.7 儿童的注意标准 | Standard of Care for Children
+      规则：儿童是否有过失，按年龄、智力和经验相同的合理儿童在类似情况下会怎样做来衡量。未满 5 岁的儿童一般没有过失能力。儿童从事通常只由成年人从事的危险活动时，改按成年人的合理人标准衡量。 / A child is held to the standard of a reasonable child of the same age, intelligence, and experience under like circumstances. A child under five is generally incapable of negligence. A child who engages in a dangerous activity characteristically undertaken by adults is held to the standard of a reasonable adult.
+      [图 flow] 儿童适用的注意标准
+    #### 合理儿童标准
+      [例] 后院练习击球
+    #### 年龄下限
+      [例] 撒在过道上的积木
+    #### 成人活动例外
+      [图 columns] 儿童标准与成年人标准的活动界线
+      [例] 驾驶拖拉机上公路
+      [例] 驾驶雪地摩托的原告
+    #### 成年人标准下的个人特征
+      [图 columns] 成年人标准对个人特征的处理
+    #### 适用范围
+      [易错点] 用儿童标准的理由回答成人活动：未成年人驾驶汽车、摩托艇或雪地摩托的案件中，常见的错误选项有三种。“同龄的孩子通常也会这样驾驶”是儿童标准的说法，这里不适用。“他已经尽了自己最大的努力”不成立，合理人标准本来就不问主观上是否尽力。“他没有驾照，所以有过失”也不成立，驾照是行政许可，不能证明事故发生时的驾驶方式低于标准。正确的理由只
+      [补充] 与中国法的对照
+## C.8 专业人员的注意标准 | Professional Standards of Care
+      规则：专业人员执业时，须具备并运用本行业合格从业者在相同或类似社区通常具备的知识和技能。专科医生按本专科的全国标准衡量。适用的专业标准是什么、被告是否低于这一标准，通常须由专家证言证明。 / A professional must possess and exercise the knowledge and skill of an ordinary member of the profession in good standing in the same or similar communities. A medical specialist is held to the national standard of the specialty. The applicable standard and its breach must ordinarily be established by expert testimony.
+      [图 tree] 专业人员适用的注意标准
+    #### 合格从业者的通常水平
+    #### 专科医生与全国标准
+      [例] 自称心脏病专家的全科医生
+      [例] 小镇诊所的全科医生
+    #### 专家证言
+      [图 columns] 专家证言与违反义务的证明
+      [例] 拔阻生智齿之前不拍片
+      [例] 只谈个人习惯的专家
+    #### 不需要专家证言的情形
+      [例] 留在腹腔里的纱布
+    #### 律师等其他专业人员
+      [例] 错过诉讼时效的律师
+      [易错点] 以个人做法代替行业标准的证言：医疗过失的题目里，专家证言如果是“我个人会一开始就植入钢钉”“换了我会用另一种疗法”“我认为那样效果更好”，说明的只是个人偏好或另一个学派的做法，原告对违反义务的证明不足，被告应当获得法律上判决。合格的证言要说出两层意思：行业公认的标准要求怎样做，被告的做法低于这一标准。
+      [易错点] 把公认的执业做法只当作证据：“遵守行业的习惯做法只是合理注意的证据，陪审团仍然可以认定过失”，这是普通过失的规则。专业人员的诊疗和执业判断一般以行业公认的做法为标准：被告的做法符合公认的做法，原告又没有专家证言证明偏离的，法院不会让陪审团自行评价这种做法是否合理。
+      [补充] 与中国法的对照
+  ### C.8(a) 心理治疗师的保护义务 | Psychotherapist's Duty to Protect
+      规则：心理治疗师认定，或者按本行业的标准应当认定，患者对他人构成严重的暴力危险时，须以合理注意保护可以识别的潜在受害人。 / When a therapist determines, or pursuant to the standards of the profession should determine, that a patient presents a serious danger of violence to another, the therapist incurs an obligation to use reasonable care to protect the intended victim against such danger.
+    #### 义务的来源
+      [图 relation] 治疗师、患者与潜在受害人
+      [图 flow] 保护义务的判断顺序
+    #### 义务产生的条件
+      [图 columns] 三项规则对时间的不同要求
+      [例] 下个月的报复计划
+    #### 义务的内容
+    #### 义务的界限
+      [例] 扬言自杀的患者
+      [例] 笼统的报复言论
+      [易错点] 把即时性当作要件：“威胁不是即将发生的”“患者还没有想好手段”都不能否定保护义务。危险即将发生是威吓和自卫的要件，这里只要求危险严重而可信。反过来，危险再紧迫，指向的只是患者自己或不特定的公众时，义务也不产生。
+      [易错点] 义务的来源不是成文法：保护义务来自治疗师与患者之间的特殊关系，是普通法上的义务。题目末尾附带一条要求公民救助他人的法规，或者一条免除救助者责任的好撒玛利亚人法时，这些法规与治疗师的义务无关，以它们为理由的选项不是正确答案。
+      [加州] 加州民法典第 43.92 条：加州以 Cal. Civ. Code § 43.92 限定了 Tarasoff 义务的范围：只有患者向心理治疗师传达了针对可合理识别的受害人的严重人身暴力威胁，治疗师才可能负责。与判例原来的表述相比，仅仅是治疗师“应当认定”危险存在还不够，必须有患者实际传达的威胁。治疗师作出合理的努力，把威胁通知潜
+      [补充] 保密义务与证据法上的特权
+## C.9 知情同意 | Informed Consent
+      规则：医生在治疗前须向患者披露治疗的性质、重大风险和替代方案。医生没有披露应当披露的风险的，患者可以按过失请求赔偿，但须证明：合理的患者知情后会拒绝治疗，并且这项风险实际发生、造成了损害。患者根本没有同意的治疗构成殴击。 / A physician must disclose the nature of the proposed treatment, its material risks, and the available alternatives. A patient who consented without adequate disclosure may recover in negligence only by proving that a reasonable person in the patient's position would have declined the treatment if informed, and that the undisclosed risk materialized and caused harm. Treatment without any consent is a battery.
+      [图 flow] 未经充分同意的治疗：确定诉因
+    #### 殴击与过失的界线
+      [表] 殴击与知情同意之诉（6 行：适用情形、过错、实际损害、名义赔偿、惩罚性赔偿、专家证言）
+      [例] 做错了膝盖
+    #### 披露的内容与范围
+      [图 columns] 披露范围的两种标准
+    #### 因果关系与损害
+      [图 elements] 知情同意之诉的要件
+      [例] 没有披露的足下垂风险
+      [例] 手术成功之后的起诉
+    #### 免于披露的情形
+      [图 columns] 免于披露的四种情形
+      [例] 凭印象隐瞒致命风险
+      [易错点] 手术成功之后的知情同意之诉：题目常常把医生写得理亏、患者写得愤怒，手术却十分成功。诉因是过失时，没有披露的风险没有变成现实的损害，原告就败诉；“患者有权知情”“患者本来会拒绝”都不能代替损害。只有患者根本没有同意，或者治疗超出同意的范围时，才按殴击处理，那时手术成功不是抗辩。
+      [易错点] 原告本人事后的说法：决定上的因果关系，多数法域问的是合理的患者会不会拒绝，不是原告本人会不会拒绝。选项以“原告作证说自己一定会拒绝”作为因果关系成立的理由，在采用客观标准的法域并不充分。治疗是救命所必需、风险又很小的，合理的患者仍会接受，因果关系不成立。
+      [加州] 合理患者标准与客观的因果关系：加州在 Cobbs v. Grant 中采用合理患者标准：医生须披露合理的患者作决定时认为重要的信息。因果关系也采用客观标准，问的是处在原告地位的合理人充分知情后是否会拒绝治疗；原告事后表示“我不会同意”并不充分。 / 加州还把披露义务延伸到两种情形：患者拒绝医生建议的检查或治疗时，医生须披露拒绝的
+      [补充] 与中国法的对照
+## C.10 不当出生、不当生命与不当怀孕 | Wrongful Birth, Wrongful Life, and Wrongful Pregnancy
+      规则：医疗过失使父母失去避免怀孕或终止妊娠的机会时，多数法域准许父母请求赔偿：孩子健康但在计划之外的，是不当怀孕之诉；孩子有先天缺陷的，是不当出生之诉。孩子本人以自己本不该出生为由提起的不当生命之诉，多数法域不予承认。 / Most jurisdictions allow parents to recover for wrongful pregnancy, where negligence results in the birth of a healthy but unplanned child, and for wrongful birth, where negligence deprives them of the choice to avoid conceiving or to terminate the pregnancy of a child born with a defect. Most jurisdictions do not recognize the child's own action for wrongful life.
+    #### 三种诉讼的区分
+      [图 flow] 生育医疗过失：确定诉讼的种类
+      [表] 三种诉讼的比较（3 行：不当怀孕、不当出生、不当生命）
+      [图 timeline] 过失发生的阶段与对应的诉讼
+    #### 不当怀孕
+      [例] 结扎手术失败
+    #### 不当出生
+      [例] 读错的遗传检测报告
+    #### 不当生命
+      [例] 患病孩子本人的起诉
+    #### 与普通医疗过失的区别
+      [例] 分娩时的产钳损伤
+      [易错点] 原告与诉讼名称的对应：父母起诉对应不当怀孕（孩子健康）和不当出生（孩子有缺陷），孩子本人起诉对应不当生命。常见的错误选项让父母提起不当生命之诉，或者因为“多数州不承认不当生命之诉”而否定父母的不当出生请求。判断时先看原告是谁，再看孩子是否健康。
+      [易错点] 赔偿范围的界限：不当怀孕之诉不赔抚养健康孩子的普通费用；不当出生之诉只赔因缺陷而额外发生的费用；少数州承认的不当生命之诉同样只赔额外的医疗和护理费用。把“从出生到成年的全部抚养费”或“一生的生活费”列为赔偿项目的选项，按多数规则都是错的。
+      [加州] 不当生命之诉：加州最高法院在 Turpin v. Sortini 中准许孩子提起不当生命之诉，但把赔偿限于因缺陷而额外发生的医疗、护理和特殊教育费用，不赔一般的痛苦，也不赔普通的生活开销。Cal. Civ. Code § 43.6 规定，孩子不能以自己本不该被怀上或本不该出生为由起诉父母。
+      [补充] 堕胎法的变化
+## C.11 土地占有人对进入者的义务 | Duties Land Possessors Owe to Entrants
+      规则：按传统规则，土地占有人的义务取决于进入者的身份。对未被发现的侵入者不负注意义务；对已发现或可预见的侵入者，须警告已知的、隐蔽的、足以致人死亡或重伤的人为危险；对被许可人，须警告已知的隐蔽危险；对受邀人，还须合理检查，发现危险并加以排除或警告。不少法域已经取消了其中部分或全部分类，改用统一的合理注意标准。 / Under the traditional rule, a land possessor's duty depends on the entrant's status. No duty of care is owed to an undiscovered trespasser. A discovered or anticipated trespasser must be warned of known, concealed artificial conditions that risk death or serious bodily harm. A licensee must be warned of known concealed dangers. An invitee is also owed reasonable inspection to discover dangers and make them safe. Many jurisdictions have replaced some or all of these categories with a duty of reasonable care.
+      [图 flow] 占有人责任的分析顺序
+    #### 土地占有人
+      [例] 演出的赞助电台
+      [图 relation] 演出火灾中的控制与义务
+    #### 传统规则与现代规则
+      [图 columns] 各州对进入者身份的三种处理
+    #### 进入者的身份
+      [图 ladder] 传统规则下的四种身份
+      [表] 传统规则下四种身份对应的义务（4 行：未被发现的侵入者、已发现或可预见的侵入者、被许可人、受邀人）
+    #### 对侵入者的义务
+      [例] 抄近路的居民
+      [例] 半夜翻墙的小偷
+      [例] 夏季与初冬的猎人
+      [例] 深夜停车场的灯杆
+      [例] 林地里的断枝
+      [例] 林地打猎误伤邻居
+    #### 对被许可人的义务
+      [例] 烧烤聚会上的深坑
+      [例] 客人早已知道的台阶
+    #### 对受邀人的义务
+      [图 columns] 地面异物与推定知道
+      [例] 超市走道上的香蕉皮
+      [例] 店员指路去库房
+      [例] 药店柜台后的升降口
+      [图 timeline] 药店顾客身份的变化
+    #### 现代规则下的分析
+      [例] 没有上锁的枪柜
+    #### 相关规则
+      [易错点] 社交客人的身份：英语里社交客人常被称作 invited guest，但在传统分类中他是被许可人，不是受邀人。没有付费、不为主人的营业利益而来、场所也不向公众开放的私人做客，都属于被许可人。主人对他没有检查义务，只须警告已知的隐蔽危险。
+      [易错点] 对侵入者一概不负义务的说法：“占有人对侵入者不负任何义务”过于宽泛。准确的规则是：对未被发现、也无从预见的侵入者不负注意义务；对已发现或可预见的侵入者，仍须警告已知的致命人为危险，并在活动中尽合理注意。两种说法同时出现在选项里时，表述更精确的那一个才是正确答案。还要留意时间上的错位：占有人预见到的是夏季的侵入者，原告却在冬季进
+      [易错点] 不知情的分量随身份变化：占有人不知道、也没有理由知道危险存在的，对侵入者和被许可人不负责，因为他对这两类人没有检查义务。对受邀人还要再问一步：合理的检查能否发现。同一根松动的灯杆，凌晨砸伤擅自停车的人，占有人不负责；白天砸伤顾客，占有人可能负责。
+      [加州] 统一的合理注意标准：加州自 Rowland v. Christian 起不再按进入者的身份划分义务，依 Cal. Civ. Code § 1714 对一切进入者统一适用当时情形下的合理注意。进入者的身份仍然影响损害的可预见性和占有人应当采取的措施，但不机械地决定责任。该案列出的考虑因素包括：损害的可预见性，原告受损害的
+      [补充] 与中国法的对照
+  ### C.11(a) 吸引性妨害 | Attractive Nuisance
+      规则：儿童侵入者因土地上的人为条件受伤时，具备五项条件的，占有人负责：占有人知道或有理由知道儿童可能闯入；该条件有致儿童死亡或重伤的不合理风险；儿童因年幼没有发现该条件或认识不到风险；维持该条件的效用和消除危险的负担与风险相比都轻微；占有人没有尽合理注意消除危险或保护儿童。 / A land possessor is liable for harm to child trespassers caused by an artificial condition if (a) the possessor knows or has reason to know that children are likely to trespass; (b) the condition poses an unreasonable risk of death or serious bodily harm; (c) because of their youth the children do not discover the condition or realize the risk; (d) the condition's utility and the burden of eliminating the danger are slight compared with the risk; and (e) the possessor fails to use reasonable care to protect them.
+      [图 elements] 吸引性妨害的五项要件
+    #### 要件的内容
+      [图 balance] 第四项要件的权衡
+      [例] 工地上没拔钥匙的挖掘机
+    #### 儿童对风险的认识
+      [图 columns] 吸引性妨害通常适用与不适用的情形
+      [例] 发动挖掘机的少年
+      [例] 没有护垫的蹦床
+      [例] 半结冰的人工鸭塘
+    #### 规则的名称与吸引的要求
+    #### 儿童自己的过失
+      [易错点] 没有独立的成人活动例外：儿童的注意标准有成人活动例外（见 C.7），吸引性妨害规则没有。16 岁的少年发动工地上的挖掘机受伤而不能获赔，理由不是操作机械属于成人活动，而是这个年龄的人能够认识其中的风险，第三项要件不满足。
+      [易错点] 纯粹比较过失下全部败诉的理由：题目问儿童侵入者在纯粹比较过失的法域为什么全部败诉时，“孩子自己有过失”不是答案，因为过失只减少赔偿。“孩子不是被危险物吸引进来的”也不是答案，这一要求已被现代规则放弃。正确的理由是：按孩子的年龄和经验，他能够理解这一风险，占有人对他不负吸引性妨害规则下的义务。
+      [易错点] 儿童加人工池塘不等于吸引性妨害：事实里出现“聪明”“11 岁或 12 岁”“危险明显”“多块警示牌”这类交代时，第三项要件通常不满足。五项要件要逐项核对，其中一项不满足，规则就不适用。
+
+===== C-3.md =====
+## C.12 对土地外之人的义务与不动产出卖人的责任 | Duties to Persons Outside the Land and Liability of Sellers of Real Property
+      规则：土地占有人对土地之外的人，就土地上的活动和人为状况负合理注意义务；对自然状况，传统上不负义务。土地出售并交付之后，这些义务随占有转移给买受人，但出卖人对出售时已经存在、自己知道或有理由知道的危险状况，在一段合理的期间内仍然负责，直到买受人有合理机会发现并补救为止。 / A possessor of land owes a duty of reasonable care to persons outside the land as to activities and artificial conditions on the land, but traditionally owes no duty as to natural conditions. A vendor of land remains liable for physical harm caused by a dangerous condition existing at the time of transfer, of which the vendor knew or had reason to know, until the vendee has had a reasonable opportunity to discover and remedy it.
+      [图 columns] 土地外之人受害时占有人的义务
+    #### 土地上的活动
+      [例] 越过围墙的烟花
+    #### 人为状况
+      [例] 年久失修的院墙
+    #### 自然状况
+      [例] 倒向公路的枯树
+    #### 与土地无关的危险
+      [例] 酒店门外的袭击
+    #### 出卖人责任的原则与例外
+      [表] 出卖人对两类受害人的责任（5 行：危险状况的种类、出卖人一方的条件、买受人一方的条件、一般情形下责任何时终止、责任延长的情形）
+      [图 timeline] 出卖人责任的存续期间
+      [例] 过户第三天坠落的招牌
+      [例] 半年后坠落的招牌
+      [例] 装饰板遮住的螺栓
+      [图 columns] 招牌坠落的三种情形
+      [例] 草丛下朽坏的盖板
+      [易错点] 卖掉房屋不等于责任终止：出卖人搬走的第二天，屋顶的瓦片滑落，砸伤了路过的行人。“出卖人已经不是所有人，也不再占有房屋”不是免责的理由：买受人接手只有一天，没有合理机会检查和修理，出卖人的责任还在延续。反过来，“屋顶在出售时有缺陷”本身也不足以使出卖人负责，正确的表述必须包含出卖人知道或应当知道这一危险。
+      [易错点] 买受人知情的两种后果：受害人在土地之上时，买受人已经知道危险，或者出卖人已经如实披露的，出卖人不负责。受害人在土地之外时，买受人知情并不立即免除出卖人的责任，责任持续到买受人有合理机会采取补救措施为止。两条规则适用的危险也不同：前者包括自然状况，后者只限人为状况。
+      [加州] 自然状况不再免责：加州不适用自然状况的免责规则。加州最高法院在 Sprecher v. Adamson Companies 中认定，占有人对自然状况给土地之外的人造成的危险，同样按 Cal. Civ. Code § 1714 的一般合理注意标准负责；状况是否天然形成，只是判断注意是否合理时考虑的因素之一。
+## C.13 房东对租户的义务 | Landlord's Duties to Tenants
+      规则：房东把租赁房屋的占有和控制交给租户之后，原则上不负维护义务，也不对租赁部分之内的危险状况造成的损害负责。例外有六种：出租时没有披露已知的潜在缺陷；公共区域；房东保留控制、为安全使用租赁部分所必需的部分；有过失的修缮；违反修缮的约定；为接纳公众而出租。 / A lessor who has transferred possession and control of the premises is generally not liable for physical harm caused by dangerous conditions on them. The lessor remains liable for (1) undisclosed latent dangers of which the lessor knows or has reason to know, (2) common areas and other parts retained in the lessor's control, (3) negligent repairs, (4) breach of a covenant to repair, and (5) dangerous conditions on premises leased for admission of the public.
+      [图 tree] 房东责任的原则与例外
+    #### 已知的潜在缺陷
+      [例] 墙内老化的电线
+    #### 公共区域与安全使用所必需的部分
+      [例] 公共庭院里的狗
+      [表] 租户的动物在公共区域伤人（4 行：责任的基础、家养动物，饲养人知道其有恶性倾向、家养动物，从未显露恶性倾向、野生动物，如租户饲养的老虎）
+      [易错点] 有义务与违反义务：公共庭院被狗咬伤的案件里，常见的两个选项是“房东对租户的客人不负义务”和“房东不知道这只狗有恶性倾向”。前者是错的：公共区域由房东控制，房东对租户和访客都负合理注意义务。房东胜诉的正确理由是后者，即他没有理由知道危险，没有违反义务。
+    #### 修缮中的过失与约定的修缮义务
+      [例] 自愿修理的扶手
+    #### 为接纳公众而出租
+      [例] 展销会的入口台阶
+    #### 六种例外的比较
+      [表] 房东六种例外责任的比较（5 行：已知的潜在缺陷、公共区域；安全使用所必需的部分、有过失的修缮、约定的修缮、为接纳公众而出租）
+    #### 成文法与现代趋势
+    #### 第三人的犯罪行为
+      [图 flow] 现代规则下房东对第三人犯罪的责任
+      [例] 失修三个月的门禁
+      [例] 完好的门锁被撬
+## C.14 过失本身 | Negligence Per Se
+      规则：被告没有正当理由违反一项法规，该法规旨在防止原告所受的这一类损害，原告又属于该法规要保护的那一类人的，违反本身即确立注意义务及其违反。原告仍须证明因果关系和损害。 / An actor is negligent per se if, without excuse, the actor violates a statute that is designed to protect against the type of accident the actor's conduct causes, and the accident victim is within the class of persons the statute is designed to protect. The plaintiff must still prove causation and damages.
+      [图 flow] 判断违反法规是否构成过失本身
+    #### 可以借用的法规
+    #### 受保护的人群与损害的类型
+      [例] 没有围栏的泳池
+      [例] 池边滑倒的送货员
+    #### 目的不符的违反
+      [例] 街上洗车结成的冰
+      [表] 证明违反义务的四条途径（4 行：合理人标准、习惯做法、过失本身、事实自证）
+      [表] 法规目的与损害类型的对应（5 行：私家泳池须设围栏、私家泳池须设围栏、运畜船须设分隔围栏、禁止在街上洗车、周日歇业法）
+    #### 违反的效力
+      [图 ladder] 违反法规的三种效力
+      [图 columns] 过失本身解决与不解决的问题
+      [例] 没有喷淋设备的仓库
+      [易错点] 把仓库失火当作严格责任：这类案件中常见的错误选项援引 Rylands v. Fletcher，主张仓库主人对火灾负严格责任。该案（水库溃决，淹没邻人的矿井）确立的是“非自然使用土地”的严格责任，在美国已经被异常危险活动规则吸收，只适用于爆破、剧毒化学品、核设施一类活动（见 I.2）。普通仓库失火、家用水管爆裂都不在其内，正
+    #### 免责事由
+      [例] 越过中线的心脏病发作
+      [易错点] 初步证明成立与最终胜诉：上例中，“原告没有完成初步证明”是错误的理由：越线违章加上碰撞受伤，已经足以支持过失本身。被告胜诉是因为免责事由的证据无人反驳。如果原告提出证据，表明司机早有心脏病史、医生叮嘱过不要开车，免责与否就成为陪审团要判断的事实问题。
+    #### 不允许免责的法规
+      [例] 不问年龄的售酒禁令
+    #### 儿童违反法规
+      [例] 十四岁的无照驾驶
+    #### 原告违反法规
+    #### 遵守法规不等于尽到注意
+    #### 被告可以提出的理由
+      [图 columns] 使过失本身不成立的两类理由
+      [易错点] 把遵守法规的规则倒过来用：“遵守法规是尽到合理注意的证据”不能倒推成“违反任何法规都是过失的证据”。违反法规要产生效力，必须先通过人群和损害类型两项检验。目的不符的违反（为疏导交通而禁止洗车）和执照类法规的违反（无照驾驶）不成立过失本身，原告须另行举证。
+      [易错点] 只有刑事处罚的法规：“该法规只规定了刑事处罚，没有规定民事责任”不是排除过失本身的理由。过失本身借用的大多正是刑事法规和行政法规，它不需要法规创设民事诉权。
+      [易错点] 过失本身不等于责任成立：过失本身成立之后，原告还要证明事实原因、近因和损害，被告也仍然可以主张比较过失和自甘风险。题目交代“即使被告遵守了法规，原告也会受到同样的损害”时，缺少的是事实原因，过失本身不能弥补这一欠缺（见 C.16）。
+      [加州] 违反法规产生可反驳的推定：Cal. Evid. Code § 669 把过失本身规定为推定。原告证明下列四项事实的，推定被告没有尽到应有的注意。 / 被告可以证明自己已经像一个想要守法的合理谨慎的人那样行事，以此推翻推定。被告是儿童的，可以证明自己尽到了同等成熟程度、智力和能力的儿童通常的注意，但从事通常只由成年人从事、需要
+## C.15 事实自证 | Res Ipsa Loquitur
+      规则：原告没有直接证据证明被告具体做错了什么时，如果事故属于没有过失通常不会发生的那一类，证据又充分排除了原告自己和第三人的行为等其他原因，并且所指向的过失在被告对原告的义务范围之内，事实认定者可以从事故本身推论被告有过失。 / Under res ipsa loquitur, the trier of fact may infer that the defendant was negligent when (1) the accident is of a kind that ordinarily does not occur in the absence of negligence, (2) other responsible causes, including the conduct of the plaintiff and third persons, are sufficiently eliminated by the evidence, and (3) the indicated negligence is within the scope of the defendant's duty to the plaintiff.
+      [图 elements] 事实自证的三个要件
+    #### 没有过失通常不会发生
+      [例] 坡道上溜走的货车
+      [例] 跑上公路的牛
+    #### 其他原因的排除
+      [图 columns] 事实自证适用与不适用的典型情形
+      [例] 罐头里的玻璃碎片
+      [例] 扶梯骤停与外包维护
+      [例] 超市门口的购物车
+    #### 原告自己的行为
+      [例] 刹车失灵后的慌乱
+    #### 程序上的效果
+      [图 flow] 事实自证在诉讼中的作用（多数规则）
+      [图 ladder] 事实自证的三种效力
+      [例] 医院的自动门
+      [易错点] 事实自证不等于原告胜诉：事实自证的作用是让案件到达陪审团面前，不是替原告赢得案件。选项说“原告胜诉，因为适用事实自证”，或者“法院应当指示陪审团认定被告有过失”，都把允许性推论当成了强制性的推定。同样，被告提出了已尽注意的证据，也不意味着法院应当判被告胜诉。
+    #### 多名被告
+      [例] 酒店窗口飞出的椅子
+      [例] 全麻后膝盖上的烧伤
+      [图 relation] 全麻烧伤案：医疗团队与事实自证
+      [例] 失语老人的骨折
+      [图 timeline] 失语老人骨折案：封闭的控制链
+      [易错点] 其中一人与全体：Ybarra 类型的案件中，可以得出的推论是被告之中至少有一人有过失，不是每一名被告都有过失。选项写“可以推论两名被告都有过失”的，范围过宽；正确的表述是“可以推论其中一名被告有过失”。
+      [表] 事实自证与选择责任（3 行：一般的事实自证（Byrne v. Boadle）、医疗团队与先后控制（Ybarra v. Spangard）、选择责任（Summers v. Tice））
+    #### 产品事故中的零售商
+      [例] 使用两年后起火的电视机
+      [易错点] 用“商店卖了这件产品”支持过失：常见的错误选项说，商店应当负责，因为这件产品是它卖出的。这是严格产品责任的理由，不是过失的理由（见 J.1、J.3）。即使改按严格产品责任起诉，甲仍须证明缺陷在产品离开商店时就已经存在，使用两年后仅凭“火起于电视机”同样难以证明。合同相对性则不是障碍：过失之诉和严格产品责任都不要求原告与被告有合同关
+      [加州] 影响提出证据责任的推定：Cal. Evid. Code § 646 把事实自证规定为影响提出证据责任的推定（推定的分类见 evidence:F.4）。基础事实成立后，被告须提出证据，足以支持他没有过失或者其过失不是事故近因的认定；不提出的，陪审团必须认定被告有过失。 / 被告提出这样的证据之后，推定消失。陪审团可以从同样的
+      [补充] 与中国法的对照
+## C.16 事实原因与近因 | Actual Cause and Proximate Cause
+      规则：因果关系分两步判断。第一步是事实原因：没有被告的过失，损害就不会发生；多个原因各自都足以造成损害时，改问被告的过失是不是造成损害的实质因素。第二步是近因：损害须属于使被告的行为构成过失的那一类风险，即可以预见的损害类型。 / The defendant's negligent conduct is an actual cause of the plaintiff's harm if the harm would not have occurred but for that conduct; where multiple causes are each sufficient to produce the harm, each is a cause if it was a substantial factor. The conduct is a proximate cause only if the harm is within the scope of the risks that made the conduct negligent, that is, a foreseeable type of harm.
+      [图 flow] 因果关系的两步判断
+      [例] 过道上的油迹
+    #### 事实原因：若无检验
+      [例] 漏做的巡查
+      [例] 不合规范的商业街与特大洪水
+      [例] 闯红灯的对方
+      [例] 两份各自不足量的毒物
+    #### 多个充分原因：实质因素检验
+      [例] 两家工厂的碱性废水
+    #### 原因无法查明时的特别规则
+      [图 columns] 事实原因的四种情形
+    #### 近因：风险范围内的损害
+      [表] 超速行驶的三种结局（3 行：来不及刹车，撞上前车；按限速行驶本可刹住、对方突然闯红灯，按限速行驶也刹不住、因超速提前到达某处，被恰好倒下的大树砸中）
+      [例] 超速追尾
+      [例] 提前五分钟到达的倒树
+      [例] 绕路的大巴与地陷
+    #### 损害的类型、方式与程度
+      [图 columns] 近因要求预见什么
+    #### 介入原因概览
+      [图 tree] 近因的判断：有无介入原因
+    #### 法官与陪审团的分工
+      [易错点] 用可预见性回答事实原因的问题：两股力量各自都足以造成损害（两场火合烧一栋房屋、两家工厂各自排放足量的废水）时，争议在事实原因，正确的选项是“被告的行为是造成损害的实质因素”。谈“损害可以预见”“后果并不遥远”的选项讨论的是近因，即使内容正确，也没有回答被告提出的“没有我，损害照样发生”。
+      [易错点] 把巧合当作因果关系：超速、晚点、走错路线，把原告恰好送到雷击、倒树或地陷的位置上，通过了若无检验，但没有近因。这类题目的正确选项通常表述为被告的过失与损害之间“缺乏因果联系”，不能因为若无检验得到满足就认定责任成立。区别在于过失是否增加了这类损害的风险：明知前方封路仍然闯入而陷落的，风险因绕行而增加，近因成立。
+      [易错点] 注意标准与因果关系：公共承运人的更高注意义务、过失本身、事实自证，解决的都是义务和违反，不替代因果关系的证明。题目写明“即使被告遵守了规范，原告也会受到同样的损害”的，结论是没有事实原因，不论被告的违反多么明显。
+      [加州] 以实质因素说明因果关系：加州的陪审团指示一般不用“若无”的说法，而是问被告的行为是不是造成损害的实质因素（CACI No. 430；Mitchell v. Gonzales）。实质因素是合理人会认为对损害有所促成的因素，须超出微不足道或者纯属理论上的影响，不必是唯一的原因。这一标准没有放弃若无检验的实质：除多个独立的充分原
+      [补充] 与中国法的对照
+
+===== C-4.md =====
+## C.17 失去机会原则 | Loss of Chance Doctrine
+      规则：医疗过失降低了患者存活或康复的机会，而这一机会原本就不超过 50% 时，原告按传统规则无法证明事实原因。承认失去机会原则的法域把失去的机会本身当作可以赔偿的损害，原告可以按失去的机会所占的比例获得赔偿。 / Under the loss of chance doctrine, a patient whose chance of survival or recovery was reduced by a health care provider's negligence may recover for the lost chance itself, even though the chance was 50 percent or less and the patient therefore cannot prove that the negligence more likely than not caused the ultimate harm. Damages are ordinarily the full damages for the ultimate harm multiplied by the percentage of the chance that was lost.
+      [图 flow] 漏诊案件中因果关系的判断
+    #### 传统规则：全有或全无
+      [例] 存活机会 40% 的漏诊
+      [例] 存活机会 70% 的漏诊
+    #### 失去的机会作为损害
+    #### 赔偿的计算
+      [图 elements] 按比例计算赔偿额
+      [例] 承认失去机会原则的法域
+      [例] 机会从 45% 降到 20%
+      [表] 同一漏诊在两种规则下的结果（3 行：60%、40%、45%）
+      [易错点] 不能弥补因果关系缺口的规则：题目问“患者的存活机会不超过 50% 时，原告在哪一类法域最可能胜诉”，应当选承认失去机会原则的法域。另外两个常见的选项都不对。严格责任只免去对过错的证明，原告仍然要证明因果关系。配偶权损失（loss of consortium）只是一个损害项目，以被告对患者的死亡或伤害负有责任为前提，同样绕不开事
+      [易错点] 比例赔偿的基数与比例：失去机会原则下的赔偿不是全额。基数是最终损害的全部赔偿额，比例是失去的机会，即过失前后两个机会之差，不是原有的机会。反过来，机会超过 50% 的案件按传统规则已经可以赔全额，不因机会只有 70% 而按七成计算。
+      [加州] 加州适用传统规则：加州的上诉法院拒绝采纳失去机会原则（Dumas v. Cooney、Bromme v. Pavitt）。医疗过失案件的原告必须证明，按合理的医学上的可能性，即超过 50% 的可能，被告的过失造成了损害；患者原有的存活机会不超过 50% 的，因果关系不能成立。
+## C.18 介入原因 | Intervening Causes
+      规则：在被告的过失行为之后发生、与之共同造成损害的行为或事件是介入原因。介入原因通常不免除被告的责任；只有当它不可预见、使损害超出被告的过失所带来的风险范围时，才成为替代原因，切断近因。 / An intervening cause is a force that comes into operation after the defendant's negligent act and combines with it to cause the plaintiff's harm. It relieves the defendant of liability only if it is a superseding cause, that is, an unforeseeable intervening force that brings about harm outside the scope of the risk created by the defendant's negligence.
+      [图 tree] 介入原因的分类
+    #### 介入原因与替代原因
+    #### 对被告所造成处境的正常反应
+      [例] 手术中伤及神经
+      [例] 被恶意切除的健康器官
+      [例] 慢跑者垫外套
+      [图 columns] 施救加重伤害时两人的责任
+      [例] 躲车时撞倒旁人
+      [例] 拄拐时滑倒
+      [例] 几个月后摔下楼梯
+      [例] 看台上抛出的棒球
+      [图 timeline] 棒球砸伤案：三项伤害与近因
+    #### 独立的介入力量
+      [例] 养伤时遇到龙卷风
+      [例] 雷击引爆未清理的油气
+    #### 责任的分担
+      [例] 只起诉医生时追加杂货店
+      [图 relation] 腕伤恶化案中的请求
+      [易错点] 介入者有过失不等于被告免责：选择题常把“护士的过失是替代原因”“后一个侵权人的过失切断了因果关系”列为选项。救治、救助、避险和后续伤病中的普通过失都在可预见的范围之内，最初的侵权人对包括加重部分在内的全部损害负责。介入者是否也要负责、是否受豁免保护，是另一个问题，不影响最初的侵权人。
+      [易错点] 事故之前的旧疾与事故之后的新伤：两者都使损害扩大，适用的规则不同。事故发生前原告已有的疾病或特殊体质（血友病、脆骨症、旧腰伤）使这一次的伤害异常严重，适用蛋壳原告规则，严重程度不必可预见。事故发生前原告一切正常，事故造成的伤使他后来再次受伤（膝盖发软摔下楼梯），适用本节的后续伤害规则，要问新的伤害是不是原伤的正常后果。
+      [补充] 第三次重述的表述
+  ### C.18(a) 第三人的犯罪行为 | Criminal Acts of Third Parties
+      规则：第三人的犯罪行为或故意侵权通常不可预见，构成替代原因。但被告应当预见这种犯罪，或者这种犯罪正是被告的过失所带来的风险的，犯罪不切断近因。 / The criminal or intentionally tortious act of a third person is ordinarily a superseding cause. It does not relieve the defendant of liability, however, if the defendant knew or should have known that such an act was likely, or if the likelihood of such an act is the very hazard that made the defendant's conduct negligent.
+      [图 flow] 第三人的犯罪是否切断近因
+    #### 一般规则与两项例外
+      [例] 治安良好的停车场
+      [例] 屡次失窃后关闭夜间照明
+      [例] 不修门锁的旅馆
+      [例] 租来的汽车里的炸弹
+    #### 义务在于防范犯罪的情形
+    #### 可预见性由陪审团判断
+      [例] 沟槽旁没有警示灯的工地
+      [图 timeline] 沟槽案：因果链上的四个环节
+      [易错点] 犯罪并不当然切断近因：看到第三人的盗窃、抢劫或袭击，不能直接认定替代原因。先看题目有没有交代“高犯罪率街区”“此前多次失窃”“门锁损坏”“照明被关掉”之类的事实。有这类事实，犯罪可能是可预见的；治安良好的地方突然发生与被告的疏忽无关的暴力犯罪或纵火，才是典型的替代原因。
+      [易错点] 双方都申请简易判决：双方同时提出简易判决动议，不意味着法院必须支持其中一方。争点是行为是否合理、损害是否可预见，而双方各有证据支持时，两项动议都应驳回。原告只证明了事实原因，不等于证明了近因。
+## C.19 救助原则与消防员规则 | Rescue Doctrine and Firefighter's Rule
+      规则：因过失使他人或自己陷入危险的人，对前来救助而受伤的人负责：救助者是可预见的原告，救助行为不是替代原因。消防员、警察等职业救援人员则不能就促使他们到场的那类职务固有危险所造成的伤害，向因过失造成险情的人请求赔偿。 / Danger invites rescue. A defendant whose negligence places another person, or himself, in peril is liable to a rescuer who is injured in a reasonable rescue attempt. Under the firefighter's rule, however, a professional rescuer such as a firefighter or police officer may not recover from a person whose negligence created the very hazard that the rescuer was called to confront.
+      [图 elements] 救助者请求赔偿的条件
+    #### 救助原则
+      [例] 冲进着火的车库
+      [例] 施救之后走回货车
+    #### 可能承担责任的人
+      [例] 独自攀岩的摄影师
+      [例] 设计过失导致的翻车
+      [图 relation] 翻车事故中救助者的请求
+    #### 救助者自身的过失
+    #### 消防员规则
+      [图 flow] 消防员规则是否排除请求
+      [例] 灭火时被横梁砸伤
+      [例] 出警制止斗殴的警察
+      [例] 路边收水管的消防员
+      [例] 返程途中的车祸
+    #### 两条规则的比较
+      [表] 救助原则与消防员规则（5 行：适用的规则、对因过失造成险情的人、对与险情无关的独立过失、对故意伤害、理由）
+      [易错点] 被救者没有过失：救助原则不是“谁被救谁赔偿”。被告必须有过失，并且是这一过失造成了险情。被救者因不可抗力遇险、自己毫无过失的，救助者值得称赞，却不能向他请求赔偿；此时要找的是有没有第三人因过失造成了险情。
+      [易错点] 消防员规则的适用对象：这一规则以“消防员”命名，适用对象却包括警察和急救人员；出警制止斗殴、救火时受的伤，都不能回头向因过失引起警情的人请求赔偿。反过来，货车司机、路过的医生等普通人出手救助，不论多么专业，适用的都是救助原则。
+      [加州] 加州的法定例外：加州保留消防员规则（Walters v. Sloan），把它看作主要自甘风险的一种，同时以 Cal. Civ. Code § 1714.9 规定了例外。在下列情形，警察、消防员和公共机构雇用的急救人员仍然可以请求赔偿： / 判例另外承认独立原因的例外：与促使救援人员到场的事由无关的过失，不受这一规则
+      [补充] 与中国法的对照
+## C.20 酒类供应者的责任 | Liability of Alcohol Providers
+      规则：普通法上，向他人提供酒类的人对饮酒者醉酒后造成的损害不负责任，因为法律把饮酒而不是供酒看作损害的近因。许多州的酒馆责任法改变了这一规则：商业售酒者向未成年人或明显醉酒的人售酒的，对饮酒者给第三人造成的伤害负责。私人聚会的主人只在少数法域承担类似的责任。 / At common law, one who furnished alcohol was not liable for injuries caused by the intoxicated drinker, because the consumption of the alcohol, not its furnishing, was deemed the proximate cause of the harm. Many states have enacted dram shop statutes that impose liability on commercial sellers who serve a minor or a visibly intoxicated person who then injures a third party. Social hosts are liable only in a minority of jurisdictions.
+      [图 columns] 醉酒者伤人后的三类被告
+    #### 普通法规则
+    #### 酒馆责任法
+      [例] 继续卖酒给站不稳的客人
+    #### 社交主人
+      [例] 朋友家的生日聚会
+    #### 与介入原因的关系
+      [例] 酒会之后又去了酒吧
+      [图 relation] 酒会、酒吧与醉酒驾车：行人的三个请求
+      [易错点] 先确认被告的身份：醉酒者伤人后起诉供酒的人，先确认两件事：题目有没有给出酒馆责任法或承认供酒者责任的规则；被告是收钱卖酒的商家，还是无偿请客的主人。只约束销售者的法条套不到社交主人身上。
+      [加州] 加州的规则：加州以成文法回到了普通法的立场：造成损害的近因是饮酒，不是供酒（Cal. Civ. Code § 1714(b)、Cal. Bus. & Prof. Code § 25602）。商业售酒者和社交主人原则上都不因供酒对饮酒者或第三人承担民事责任。例外有两项： / 两项例外都要求证明供酒与损害之间的因果
+      [例] 加州：向 19 岁的客人供酒
+## C.21 蛋壳原告规则 | Eggshell Plaintiff Rule
+      规则：被告须接受原告本来的样子。被告的侵权行为造成原告人身伤害的，即使原告既有的身体或精神状况使损害远比常人严重，严重程度无法预见，被告也要对由此造成的全部损害负责。 / A tortfeasor takes the plaintiff as he finds him. Once the defendant's tortious conduct has caused physical harm to the plaintiff, the defendant is liable for the full extent of that harm, even if a preexisting physical or mental condition makes the harm far more severe than a reasonable person could have foreseen.
+      [图 timeline] 原告的状况出现在何时
+    #### 规则的内容
+      [例] 购物车轻撞血友病患者
+      [例] 失去嗅觉的调香师
+    #### 责任成立在先
+      [例] 合规驾驶时鸣笛
+    #### 赔偿限于造成和加重的部分
+      [图 elements] 被告的赔偿范围
+      [例] 电梯骤降加重原有残疾
+    #### 与近因、后续伤害规则的区别
+      [表] 可预见性在过失各要件中的作用（5 行：注意义务、违反义务、事实原因、近因、损害的范围）
+      [易错点] 选项里的“全部残疾”：原有残疾因事故加重时，正确的选项说的是“加重的部分”（aggravation）：新伤加上旧疾恶化的增量。“赔偿原告的全部残疾”把事故之前就存在的部分也算了进去，是错误的；“原告体质特殊，被告不负责”或者“只赔普通人会受的伤”同样错误。
+      [补充] 与中国法的对照
+## C.22 过失之诉可获赔偿的损害 | Recoverable Damages in Negligence
+      规则：过失之诉以实际损害为要件。原告可以请求补偿性赔偿，范围包括人身伤害、财产损害以及由此产生的经济损失和精神痛苦；不能请求名义赔偿；被告只有普通过失的，不能请求惩罚性赔偿。没有人身伤害或财产损害相伴的纯经济损失，原则上不能在过失之诉中获赔。 / Actual harm is an element of negligence. A successful plaintiff recovers compensatory damages for personal injury and property damage and for the economic and emotional losses that flow from them. Nominal damages are not available, and punitive damages require conduct more culpable than ordinary negligence, such as recklessness or malice. Pure economic loss unaccompanied by personal injury or property damage is generally not recoverable in negligence.
+      [图 tree] 过失之诉中的三种赔偿
+    #### 实际损害与三种赔偿
+    #### 补偿性赔偿的范围
+      [例] 分心撞断两根肋骨
+    #### 减损义务与平行来源规则
+    #### 惩罚性赔偿
+      [图 ladder] 过错程度与惩罚性赔偿
+      [例] 醉酒后以两倍限速行驶
+      [例] 七倍于补偿性赔偿的惩罚性赔偿
+    #### 纯经济损失规则
+      [图 flow] 经济损失能否在过失之诉中获赔
+      [例] 挖断电缆后停电歇业
+      [例] 碎石机噪音使酒店退订
+      [易错点] 把人身伤害引起的收入损失当作纯经济损失：纯经济损失的“纯”，指没有人身伤害或财产损害相伴。原告身体受伤而失去收入，是人身伤害引起的经济损失，不论数额多大都可以获赔，而且适用蛋壳原告规则。判断时先确认原告本人有没有受到人身伤害或财产损害，再看经济损失。
+      [易错点] 直接适用比例上限：看到惩罚性赔偿是补偿性赔偿的若干倍，不要直接拿个位数比例衡量。单纯的过失根本不能判给惩罚性赔偿，比例再低也不行。比例也不是固定的上限，联邦最高法院拒绝划出一条明确的界线。
+      [加州] 特殊关系下的纯经济损失：加州在纯经济损失上比一般规则宽。J'Aire Corp. v. Gregory 认定，被告与原告之间存在特殊关系时，原告可以在过失之诉中请求纯经济损失。是否存在特殊关系按六项因素判断：交易在多大程度上意在影响原告，损害的可预见性，原告受损的确定程度，被告的行为与损害之间联系的紧密程度，被告行为的道德
+      [补充] 与中国法的对照
+## C.23 生存之诉与不法致死之诉 | Survival and Wrongful Death Actions
+      规则：普通法上，侵权请求随受害人或加害人的死亡而消灭，也不承认因他人死亡而产生的请求。各州以成文法设立了两种诉讼：生存之诉使死者生前已有的请求继续存在，由遗产代理人为遗产主张；不法致死之诉赔偿死者的配偶和近亲属因其死亡遭受的损失。 / At common law a tort claim abated on the death of either the victim or the tortfeasor, and no action lay for causing a person's death. Statutes in every state have changed both rules. A survival statute preserves the claims the decedent could have brought had he lived, which the personal representative prosecutes for the benefit of the estate. A wrongful death statute gives the decedent's spouse and next of kin a claim for the losses they suffer as a result of the death.
+      [图 timeline] 两种诉讼覆盖的时间段
+    #### 普通法规则与成文法
+    #### 生存之诉
+      [例] 死后继续主张诽谤
+    #### 不法致死之诉
+      [例] 旁观而没有施救的医生
+    #### 两种诉讼的关系
+      [表] 生存之诉与不法致死之诉（6 行：赔偿谁的损失、由谁起诉、可以赔偿的项目、不包括的项目、赔偿的归属、责任的基础）
+      [例] 抢救十天后去世
+      [图 relation] 货车撞人致死：两种诉讼的当事人
+      [易错点] 把死者的痛苦放进不法致死之诉：死者生前的疼痛和痛苦由生存之诉赔偿，归入遗产；不法致死之诉赔的是家属失去的扶养和陪伴。选项让家属在不法致死之诉中请求“死者临终前的痛苦”，是把两种诉讼混在了一起。判断时以死亡为界：死亡之前的损失属于死者，死亡之后的损失属于家属。
+      [易错点] 认为一切请求都能存续：人身伤害和财产损害的请求可以由遗产继续主张，诽谤、侵害隐私、恶意控告等请求在多数州随本人的死亡而消灭。
+      [加州] 加州的两种诉讼：不法致死之诉规定在 CCP § 377.60 以下。可以起诉的是死者的配偶、同居伴侣、子女和已故子女的后代；死者没有后代的，是依无遗嘱继承可以取得死者财产的人。受死者扶养的推定配偶、继子女、父母等也可以起诉，遗产代理人可以代这些人起诉。赔偿的是他们自己的损失，包括失去的经济支持和陪伴、照顾，不包括他
+      [补充] 与中国法的对照
+## C.24 政府侵权豁免 | Governmental Tort Immunity
+      规则：政府未经自己同意不受起诉。联邦政府以联邦侵权索赔法放弃了主权豁免：联邦雇员在受雇范围内因过失或不法行为造成损害，而私人在同样情形下依行为地法应当负责的，由美国承担责任。这一放弃不及于裁量性职能、列举的故意侵权和严格责任。 / A government is immune from tort liability unless it has consented to be sued. Under the Federal Tort Claims Act, the United States is liable for harm caused by the negligent or wrongful act or omission of a federal employee acting within the scope of employment, if a private person would be liable under the law of the place where the act or omission occurred. The waiver does not extend to discretionary functions, most intentional torts, or claims based on strict liability.
+      [图 tree] 政府侵权豁免的层次
+    #### 以雇员的过失为依据的请求
+      [例] 邮车司机开车看手机
+    #### 裁量性职能与执行中的过失
+      [图 columns] 政策判断与执行中的过失
+      [例] 步道旁的护栏
+    #### 严格责任不在放弃的范围内
+      [例] 联邦机构的爆破作业
+      [例] 联邦核设施的阀门
+      [图 columns] 经营核设施：私营企业与联邦政府
+    #### 州、市政机构与官员个人
+      [易错点] 对联邦政府主张严格责任：题目出现联邦机构的爆破、核泄漏、危险物质逃逸，又说明原告依联邦侵权索赔法起诉时，严格责任不是可选的依据。先问联邦雇员有没有过失：有，再检查裁量性职能等例外；没有，美国不负责。私营企业从事同样的活动则适用严格责任。
+      [易错点] 把政策判断与执行混为一谈：“政府的行为都涉及裁量”不是正确的分析。受保护的是建立在公共政策考虑之上的判断；开车、检修设备、按既定规程操作中的疏忽，属于执行层面，不受裁量性职能例外保护。官员的级别高低不决定结论。
+
+===== D-1.md =====
+# D 过失侵权的抗辩 | Defenses to Negligence
+      导语：原告证明了过失的全部要件，被告仍然可以用原告一方的行为来抗辩。这类抗辩有两种：原告没有为自身安全尽到合理注意的，按与有过失（contributory negligence）或比较过失（comparative negligence）处理；原告明知某一具体风险而自愿接受的，构成自甘风险（assumption of risk）。本章先讲原告有过失时的三种处理制度，再讲他人的过失在什么情况下算到原告头上，最后讲自甘风险。这些抗辩在严格责任和产品责任中的效果，分别见 I.3 和 J.2。
+      [图 tree] 本章的结构
+    #### 默认适用的制度
+    #### 抗辩与被告的责任基础
+      [表] 原告的行为在不同责任基础下的效果（4 行：过失、鲁莽或恣意、故意侵权、严格责任）
+    #### 举证责任与事实问题
+    #### 分析顺序
+      [易错点] 被告无力赔偿不是抗辩：被告贫困、没有保险或者无力履行判决（judgment-proof），不影响侵权责任的成立，也不减少赔偿额。偿付能力只关系到判决能否执行，以及原告在连带责任下选择向哪一名被告请求。
+      [补充] 与中国法的对照
+## D.1 比较过失与与有过失 | Comparative and Contributory Negligence
+      规则：原告没有为自身安全尽到合理注意，这一过失又是其损害的原因之一的，被告可以据此抗辩。传统的与有过失规则完全阻却原告的过失请求；比较过失规则按原告的过错比例减少赔偿，其中修正比较过失在原告的过错达到法定门槛时阻却全部赔偿。 / A plaintiff who fails to exercise reasonable care for her own safety is contributorily negligent if that failure is a legal cause of her harm. At common law, contributory negligence completely bars recovery in negligence. Under comparative negligence, it reduces the plaintiff's damages in proportion to her share of fault; under the modified form, it bars recovery once her fault reaches the statutory threshold.
+      [图 columns] 原告有过失时的三种制度
+      [例] 原告负六成过错
+      [表] 四种规则下原告可以获得的赔偿（4 行：纯粹比较过失、修正比较过失：原告不高于被告即可、修正比较过失：原告须低于被告、传统与有过失）
+    #### 原告过失的认定
+      [图 elements] 原告过失的构成
+    #### 因果关系与风险范围
+      [例] 驾照过期的行人
+    #### 改变默认规则的措辞
+      [图 flow] 确定题目适用的制度
+    #### 损害发生后的扩大
+      [易错点] 与损害无关的违规：选择题中常见的错误选项是：原告有某种违规或疏忽（驾照过期、车辆没有年检、喝过酒但过马路的方式并无不当），所以应当扣减赔偿。原告的过失必须是损害的原因，损害还要属于这一过失所带来的那一类风险。与事故的发生无关的违规，在任何一种制度下都不起作用。
+  ### D.1(a) 纯粹比较过失 | Pure Comparative Negligence
+      规则：纯粹比较过失下，原告的过失从不阻却请求。事实认定者确定各方的过错比例，原告的赔偿按其本人的比例扣减；原告的过错超过被告的，仍可就其余部分获赔。 / Under pure comparative negligence, a plaintiff's contributory fault never bars recovery. The factfinder assigns a percentage of fault to each party, and the plaintiff's damages are reduced by her own percentage, even when her fault is greater than the defendant's.
+      [图 flow] 纯粹比较过失的计算步骤
+    #### 计算方法
+      [例] 超速与违章掉头
+    #### 多名被告
+      [例] 两名被告与连带责任
+      [图 relation] 两名被告：对外连带，对内分担
+    #### 双方都受损
+      [例] 双方都受损的碰撞
+    #### 适用范围
+      [例] 故意撞车
+    #### 被比较过失吸收的规则
+      [易错点] 赔偿总额与追偿对象：比较过失回答的是原告总共能得到多少，连带责任回答的是向谁请求。题目问“原告可以从被告乙处获得多少”时，在连带责任下答案是扣减原告比例之后的全额，不是乙自己的过错比例所对应的数额；题目指明按份责任的，才按乙的比例计算。题目问的如果是乙最终负担多少，答案又回到乙自己的比例。
+      [加州] 加州采纯粹比较过失：加州最高法院在 Li v. Yellow Cab Co.（1975 年）中以判例废除了与有过失的完全抗辩，改采纯粹比较过失：原告的过错即使达到 80%，仍可就其余 20% 获赔。同一判决废除了最后明显机会规则，并把属于与有过失变体的那一部分自甘风险并入比较过失。多名被告时，American Moto
+      [补充] 联邦成文法与海事法
+  ### D.1(b) 修正比较过失 | Modified Comparative Negligence
+      规则：修正比较过失下，原告的过错低于门槛时按比例减少赔偿，达到门槛时不能获赔。门槛有两种：一些州要求原告的过错低于被告，原告的过错达到 50% 即不能获赔；多数州只要求原告的过错不高于被告，超过 50% 才不能获赔。 / Under modified comparative negligence, a plaintiff's damages are reduced in proportion to her fault, but she recovers nothing if her fault reaches the statutory threshold. Some states bar a plaintiff whose fault is equal to or greater than the defendant's (50 percent or more); most bar only a plaintiff whose fault is greater than the defendant's (more than 50 percent).
+      [图 columns] 修正比较过失的两种门槛
+    #### 两种门槛
+      [例] 各占一半的过错
+    #### 多名被告时的比较对象
+      [例] 两名被告各占三成
+      [例] 四方各占四分之一
+      [表] 多名被告时各种规则下的结果（5 行：纯粹比较过失、修正比较过失，合计比较（两种门槛结果相同）、修正比较过失，逐个比较，原告不高于该被告即可、修正比较过失，逐个比较，原告须低于该被告、传统与有过失）
+      [图 flow] 修正比较过失下的两步判断
+    #### 门槛问题与简易判决
+      [例] 双方都申请简易判决
+      [易错点] 过错各占一半：只知道法域采用修正比较过失，还不能回答双方各占 50% 时原告能否获赔。条文要求原告的过错“低于”被告的，原告不能获赔；条文只禁止原告的过错“超过”被告的，原告获赔一半。
+      [易错点] 把各被告的比例直接相加：多名被告的题目中，常见的错误是不看条文，习惯性地把各被告的过错比例相加，再与原告比较。条文写“某一被告”（a defendant）的，应当逐个比较；写“合计”（combined）的，才相加。条文里的“等于”（equal to）则决定过错相等时原告能否获赔。
+  ### D.1(c) 传统与有过失规则 | Traditional Contributory Negligence Rule
+      规则：传统规则下，原告只要有过失并且促成了自己的损害，不论过错多轻，过失请求都被完全阻却。被告有最后明显机会避免损害而没有利用的，原告仍可获赔。与有过失不能对抗故意侵权，也不能对抗鲁莽或恣意的行为。 / At common law, a plaintiff whose own negligence contributes to her harm is barred from any recovery in negligence, however slight her fault. She may nonetheless recover if the defendant had the last clear chance to avoid the harm and failed to use it. Contributory negligence is not a defense to intentional torts or to willful, wanton, or reckless misconduct.
+      [图 flow] 传统规则下原告能否获赔
+    #### 基本规则
+    #### 最后明显机会规则
+      [图 columns] 最后明显机会规则下的两种原告
+      [例] 倒在车道上的行人
+      [例] 突然冲出的行人
+      [例] 都没有看路的行人和司机
+      [例] 湿落叶上打滑的车
+      [图 timeline] 湿落叶案：最后明显机会出现在何时
+    #### 与有过失不能对抗的请求
+      [例] 保安殴打醉酒的顾客
+      [例] 横穿马路与醉酒飙车
+      [易错点] 在比较过失法域援引最后明显机会：最后明显机会规则是为缓和传统规则而设的，只存在于与有过失阻却赔偿的法域。在比较过失法域，双方先后的过失都计入过错比例，这一规则不再适用。题目没有指明适用传统与有过失的，选项提到“被告有最后明显机会”，通常是错误的理由。
+      [加州] 最后明显机会规则已废除：加州在 Li v. Yellow Cab Co. 中改采纯粹比较过失，同时废除了最后明显机会这一独立规则。双方谁有机会、在什么时点能够避免损害，只是陪审团确定过错比例时考虑的事实。
+## D.2 他人过失的归责 | Imputed Negligence
+      规则：原告本人没有过失时，与原告有某种关系的第三人的过失，原则上不算作原告的过失。只有当原告与该第三人的关系足以使原告在作为被告时为其过失承担替代责任，例如雇主与职务范围内的雇员、合伙人、共同事业的成员，该过失才归于原告。父母的过失不归于子女，配偶一方的过失不归于另一方，司机的过失不归于乘客。 / The negligence of a third person is imputed to a plaintiff, so as to bar or reduce the plaintiff's recovery, only when the relationship between them is such that the plaintiff would be vicariously liable for that person's negligence if sued as a defendant. A parent's negligence is not imputed to a child, a spouse's negligence is not imputed to the other spouse, and a driver's negligence is not imputed to a passenger.
+      [图 flow] 第三人的过失是否归于原告
+    #### 一般规则
+      [例] 副驾驶座上的妻子
+      [例] 打电话的父亲
+      [图 relation] 打电话的父亲：三方之间的请求
+      [例] 过错相等的孕妇
+    #### 替代责任关系
+      [例] 送货途中的公司货车
+    #### 派生请求
+      [例] 受伤妻子的丈夫
+    #### 原告自己的过失与归责的区别
+    #### 归责与家庭成员间豁免
+      [表] 家庭成员间豁免与他人过失的归责（4 行：解决的问题、现行规则、保留豁免的后果、废除豁免的后果）
+      [易错点] 把豁免与归责混为一谈：常见的错误说法是：法域保留传统的家庭成员间豁免和与有过失规则时，父母的过失归于孩子，孩子不能获赔。豁免只决定孩子能否起诉父母，归责决定父母的过失能否用来对抗孩子向第三人的请求。不论当地是否保留豁免，都按“父母的过失不归于子女”作答。
+      [易错点] 把同车关系当作归责的理由：司机有过失，乘客起诉另一辆车的司机时，选项以“原告乘坐的车辆的司机也有过失”为由扣减乘客的赔偿，是错误的。只有乘客与司机构成雇佣、合伙或共同事业关系，司机的过失才归于乘客。乘客本人是否有过失，要另外判断。
+      [加州] 父母和配偶的过失：加州同样不把父母或配偶的过失归于原告。Cal. Fam. Code § 783 规定，已婚的人因第三人的过失受伤的，其配偶的过失同时促成了损害这一事实不是该第三人的抗辩，除非没有婚姻关系时它本来也构成抗辩。加州已经废除父母子女间的豁免（见 B.4），被告可以在同一诉讼中对疏于看管的父母提出交叉请求，
+      [补充] 与中国法的对照
+## D.3 自甘风险 | Assumption of Risk
+      规则：原告实际知道某一具体风险、理解其危险性质并自愿面对的，构成自甘风险。自甘风险可以是明示的，即事先以协议免除被告的责任，协议不违反公共政策即有效；也可以是默示的，即从原告的行为推断。传统规则下，它是过失和鲁莽请求的完全抗辩，但不能对抗故意侵权。在多数比较过失法域，明示自甘风险和主要自甘风险仍然完全阻却请求，次要自甘风险并入比较过失。 / A plaintiff assumes the risk when she knows of a specific risk, appreciates its nature, and voluntarily chooses to encounter it. The assumption may be express, by an advance agreement that is enforced unless it violates public policy, or implied from conduct. At common law it is a complete defense to negligence and recklessness, but not to intentional torts. In most comparative negligence jurisdictions, implied assumption of risk is treated as comparative fault unless the defendant owed no duty.
+      [图 elements] 默示自甘风险的三项要求
+    #### 知道并理解具体风险
+      [例] 有裂纹的塑料凳
+    #### 自愿
+      [例] 唯一的楼梯
+    #### 明示自甘风险
+      [图 flow] 免责协议能否阻却请求
+      [图 ladder] 免责协议可以预先免除的过错
+      [例] 攀岩馆的免责书
+      [例] 教练故意松开保护绳
+      [例] 只看过墙上的告示
+    #### 主要自甘风险
+      [图 columns] 体育活动中的固有风险及其界限
+      [例] 哨响后的擒抱
+    #### 次要自甘风险
+      [图 flow] 比较过失法域中默示自甘风险的处理
+      [例] 湿滑的走廊
+    #### 不同法域的效果
+      [表] 三种自甘风险的效果（3 行：明示自甘风险、主要自甘风险、次要自甘风险）
+      [例] 搭乘醉酒司机的车
+      [例] 驶入爆破区的司机
+    #### 与原告过失的区别
+      [表] 原告过失与默示自甘风险的区别（6 行：判断标准、原告对风险的认识、原告的行为是否须不合理、可以对抗的请求、传统规则下的效果、比较过失法域的效果）
+      [例] 烂醉的游戏参与者
+    #### 不适用自甘风险的情形
+      [易错点] 把默示自甘风险表述为客观标准：选择题中常见的错误选项是“合理人会认识到这一风险，所以原告自甘风险”。默示自甘风险要求原告本人实际知道并理解风险。合理人应当知道而原告实际不知道的，是原告过失的问题，效果按与有过失或比较过失确定。
+      [易错点] 比较过失法域中的自甘风险：“比较过失法域中自甘风险只减少赔偿”这一说法只对次要自甘风险成立。明示自甘风险和主要自甘风险即使在纯粹比较过失法域，也完全阻却请求。回答之前先分清属于哪一种：有没有有效的免责协议，损害是不是活动的固有风险。
+      [易错点] 对抗免责协议的理由：原告签了清楚的免责协议后起诉被告的过失，最有力的理由是免除该项责任违反公共政策，或者被告的行为属于故意或鲁莽。“原告没有料到会发生这种事故”不是有力的理由，因为明示的协议以条款的范围为准，不要求原告预见具体的事故；“签字的决定不合理”也不是，合理与否是原告过失的标准。
+      [加州] 主要与次要自甘风险及免责协议：
+
+===== E-1.md =====
+# E 过失造成精神痛苦 | Negligent Infliction of Emotional Distress
+      导语：过失造成精神痛苦（negligent infliction of emotional distress，简称 NIED）处理的问题很窄：原告没有因被告的过失受到身体伤害，能否单独就精神痛苦请求赔偿。普通法的回答是原则上不能，例外只有三类：原告本人险些受害，原告同时目睹近亲属受到伤害，或者双方之间存在特别容易造成严重精神损害的关系或事务。本章先说明这一限制的理由和三类请求共通的要求，再分三个小节逐一展开。伴随身体伤害的精神痛苦按过失之诉的一般赔偿规则处理（见 C.22），故意或鲁莽造成的精神痛苦见 A.4。
+      [图 tree] 本章的结构
+    #### 适用范围
+      [例] 撞伤之后的焦虑
+    #### 限制的理由
+      [图 ladder] 限制纯粹精神痛苦的三种标准
+    #### 分析顺序
+## E.1 过失造成精神痛苦 | Negligent Infliction of Emotional Distress
+      规则：原告没有受到身体伤害的，只有在三类情形下才可以就被告的过失所造成的严重精神痛苦获赔：被告的过失使原告本人面临即时的身体伤害危险；原告同时目睹被告因过失使其近亲属受到严重的身体伤害；或者过失发生在特别容易造成严重精神损害的关系或事务之中。传统规则还要求精神痛苦表现为身体症状。 / A plaintiff who suffers no bodily harm may recover for negligently inflicted emotional distress only if (1) the defendant's negligence placed the plaintiff in immediate danger of bodily harm, (2) the plaintiff contemporaneously perceived the negligent infliction of serious bodily injury on a close family member, or (3) the negligence occurred in a relationship or undertaking in which it was especially likely to cause serious emotional harm. Traditionally, the distress must be manifested by physical symptoms.
+      [图 flow] 判断原告能否就精神痛苦获赔
+    #### 过失之诉中的一类请求
+    #### 三类请求
+      [表] 三类请求的要件比较（3 行：险些受害、旁观者请求、既有关系与特殊情形）
+    #### 严重的精神痛苦
+    #### 身体症状
+      [图 columns] 传统规则下的身体症状
+    #### 三类请求之外的精神痛苦
+      [例] 工作压力导致的精神崩溃
+    #### 与故意造成精神痛苦的区别
+      [图 columns] 精神痛苦获得赔偿的三种途径
+      [易错点] 以损害可以预见为由支持请求：选择题中常见的错误选项是“被告应当预见到原告会因此痛苦，所以应当赔偿”。可预见性是过失之诉的一般要求，但对纯粹的精神痛苦，它不足以产生注意义务。亲人出事后家属悲痛、目击惨祸的路人受到惊吓，都可以预见；这些原告仍然必须落入三类请求之一。
+      [易错点] 用一类请求的事实弥补另一类的缺口：三类请求的要件不能互相替代。原告与受害人是近亲属，不能代替同时目睹；原告亲眼看到了事故，不能代替近亲属关系；原告出现了中风这样严重的身体症状，既不能代替身处危险区域，也不能代替同时目睹。判断时先确定原告主张的是哪一类，再在这一类之内逐项核对。
+      [易错点] 题目强调原告没有身体症状：原告出现了心脏病发作、长期失眠等症状的，按传统规则和第三次重述都满足要求，不必区分。题目特意交代“原告没有任何身体症状”，并且选项以此为分界时，要看题目采用哪一种表述：题目说明所在法域要求身体表现的，请求不成立；题目只要求严重的精神损害的，这一点不妨碍原告获赔。
+      [加州] 加州的处理方式：加州最高法院反复说明，过失造成精神痛苦不是独立的侵权，而是过失之诉，适用注意义务、违反义务、因果关系和损害这几项通常的要件（Burgess v. Superior Court）。加州把这类案件分成两种：旁观者案件适用 Thing v. La Chusa 的三项要件（见 E.1(b)）；直接受害人（d
+      [补充] 接触致病物质后的恐惧
+      [补充] 与中国法的对照
+  ### E.1(a) 险些受害 | Near Misses and the Zone of Danger
+      规则：被告的过失使原告本人面临即时的身体伤害危险，原告因这一危险遭受严重精神痛苦的，即使没有被碰到，也可以请求赔偿。传统的多数规则还要求精神痛苦表现为身体症状。 / A defendant whose negligence places the plaintiff in immediate danger of bodily harm is subject to liability for serious emotional distress resulting from that danger, even though no physical impact occurs. Under the traditional majority rule, the distress must be manifested by physical symptoms.
+      [图 elements] 险些受害的四个要件
+    #### 危险区域
+      [图 columns] 原告是否在危险区域之内
+      [例] 扑倒躲开闯红灯的汽车
+      [例] 咖啡馆里的朋友
+    #### 冲击规则与危险区域规则
+    #### 痛苦的来源
+      [例] 躲开汽车，陌生人被撞
+    #### 施救者
+      [例] 施救的路人
+      [易错点] 受害人是陌生人时的两类请求：题目交代被撞的是陌生人时，旁观者请求可以直接排除，但不能就此认定原告败诉。还要回头看原告本人有没有躲闪、险些被撞的事实：有的，原告依危险区域规则请求，与死者有没有亲属关系无关。原告只是在安全的位置目击的，两类请求都不成立。
+  ### E.1(b) 旁观者请求 | Bystander Claims
+      规则：被告因过失使他人受到身体伤害，原告是受害人的近亲属，事发时在场并同时目睹了伤害的发生，因此遭受严重精神痛苦的，可以请求赔偿。多数州不要求原告本人处于危险区域。 / A bystander outside the zone of danger may recover for serious emotional distress caused by the defendant's negligent infliction of bodily injury on another if the bystander (1) is closely related to the injured person, (2) was present at the scene of the injury, and (3) personally observed or otherwise contemporaneously perceived the injury-producing event.
+      [图 flow] 判断旁观者请求是否成立
+    #### 被告对受害人的过失
+    #### 近亲属
+      [例] 目睹陌生孩子被撞
+    #### 同时目睹
+      [图 timeline] 原告何时感知亲人受伤
+      [例] 超市门口目睹女儿被撞
+      [例] 十分钟后才走出店门
+      [例] 事后得知儿子自杀的父亲
+    #### 严重程度与身体症状
+    #### 要求旁观者身处危险区域的少数规则
+    #### 与故意侵权中第三人规则的比较
+      [表] 第三人受害时的两套规则（4 行：被告对第三人的行为、在场的近亲属、其他在场者、不在场的近亲属）
+      [易错点] 套用故意侵权的其他在场者规则：故意造成精神痛苦的规则允许近亲属以外的在场者在精神痛苦导致身体伤害时获赔。过失案件没有对应的规则，目睹陌生人受伤的路人即使当场心脏病发作，也不能依旁观者请求获赔。
+      [补充] 近亲属的其他请求
+      [图 timeline] 加州规则的演变
+      [加州] 加州的旁观者规则：Dillon v. Legg 推翻了要求旁观者身处危险区域的 Amaya v. Home Ice, Fuel & Supply Co.，改以精神痛苦是否可以预见为标准，并列出三项参考因素：原告是否在事故现场附近，是否亲身感知事故的发生，与受害人是否关系密切。Thing v. La Chusa 为了防
+  ### E.1(c) 既有关系与特殊情形 | Preexisting Relationships and Special Circumstances
+      规则：被告的过失发生在特别容易造成严重精神损害的关系、事务或活动之中的，原告即使没有面临身体危险，也没有目睹任何人受伤，仍可以就严重的精神痛苦获赔。典型情形是错误通知死讯或重病，以及过失处理遗体。 / A defendant is subject to liability for serious emotional harm caused by negligent conduct that occurs in the course of specified categories of activities, undertakings, or relationships in which negligent conduct is especially likely to cause serious emotional harm, such as erroneously reporting a death or a fatal illness or mishandling a corpse. The plaintiff need not be within the zone of danger or witness an injury.
+      [图 tree] 特殊情形的范围
+    #### 典型情形
+      [例] 婚检样本弄混
+      [例] 认错遗体提前火化
+    #### 适用的限度
+      [例] 账单多收 200 美元
+    #### 关系所生义务的边界
+      [图 relation] 精神科医生的义务对象
+    #### 与其他诉因的区别
+      [例] 体检档案弄混，误告患艾滋病
+      [表] 误告患艾滋病一例中的各个诉因（6 行：过失造成精神痛苦：特殊情形、过失造成精神痛苦：险些受害、过失造成精神痛苦：旁观者请求、侵害隐私（见 H.3）、过失虚假陈述（见 H.5(b)）、诽谤（见 H.1））
+      [易错点] 把处理遗体的责任当作严格责任：医院认错遗体、殡仪馆弄丢骨灰的题目，正确的依据是过失造成精神痛苦。选项说医院无论是否尽到注意都要负责，或者说适用严格责任的，是错误的：原告仍须证明被告没有尽到合理注意，例如没有核对标签。这一类请求免除的只是身处危险区域和同时目睹两项要求。
+      [易错点] 传播与公开：诽谤所要求的传播，把陈述告知原告以外的一个人就够了。公开私人事实和虚假形象所要求的公开，是向公众或相当多的人传播，只告诉雇主一人不够。误报病情的题目中，选项以诊所把结果告诉了雇主为由主张侵害隐私的，混淆了这两个概念。
+      [加州] 加州的直接受害人：加州把被告对原告本人负有注意义务的案件称为直接受害人案件。义务有三种来源：被告自己承担的义务，法律规定的义务，以及双方之间的关系所产生的义务（Marlene F. v. Affiliated Psychiatric Medical Clinic）。被告违反义务造成严重精神痛苦的，原告不必受到身体伤害
+
+===== H-3.md =====
+## H.6 妨害 | Nuisance
+      规则：妨害描述的是原告受侵害的利益，不是被告行为的种类。公共妨害是对公众共有权利的不合理干扰；私人妨害是对他人使用和享用土地的实质而且不合理的干扰，不以有形物进入土地为条件。被告只在两种情形下负责：干扰出于故意并且不合理；或者干扰并非故意，但出于过失、鲁莽或异常危险活动。 / A public nuisance is an unreasonable interference with a right common to the general public. A private nuisance is a nontrespassory invasion of another's interest in the private use and enjoyment of land. A defendant is liable only if the invasion is intentional and unreasonable, or unintentional and otherwise actionable under the rules governing negligent, reckless, or abnormally dangerous conduct.
+      [图 tree] 妨害的两种类型
+    #### 受保护的利益
+    #### 责任基础
+      [图 columns] 妨害的三种责任基础
+      [例] 化工厂的三种情形
+    #### 与相邻诉因的区别
+      [表] 无形干扰造成营业损失时的四种诉因（4 行：私人妨害、侵入土地、异常危险活动、过失）
+      [例] 酒店旁的碎石机
+      [易错点] 从设备的危险性推出严格责任：事实把被告的设备描述为“具有不可避免的危险”（unavoidably dangerous），并不意味着应当选择异常危险活动的严格责任。先看损害的形态：没有人受伤，没有财物损坏，原告只是失去了顾客，严格责任和过失都不成立，应当考虑私人妨害。
+      [易错点] 吸引性妨害不属于妨害：吸引性妨害（attractive nuisance）是土地占有人对儿童侵入者的注意义务规则，属于过失法（见 C.11(a)），与本节的两种妨害没有关系，名称只是历史的遗留。三个概念保护的对象各不相同：公共妨害保护公共权利，原告不必有土地；私人妨害保护土地的使用和享用，原告必须有占有利益；吸引性妨害保
+  ### H.6(a) 公共妨害 | Public Nuisance
+      规则：公共妨害是对公众共有权利的不合理干扰，例如危害公共健康、安全、安宁、舒适或便利。政府可以起诉请求制止，不必证明特殊损害；私人只有遭受了与一般公众种类不同的损害，才能请求赔偿，受害程度更重是不够的。 / A public nuisance is an unreasonable interference with a right common to the general public, such as the public health, safety, peace, comfort, or convenience. Public officials may sue to abate it. A private plaintiff may recover damages only if he has suffered harm different in kind, not merely in degree, from that suffered by other members of the public.
+      [图 flow] 公共妨害的判断步骤
+    #### 公众共有的权利
+    #### 公共妨害中的不合理性
+    #### 政府提起的诉讼
+    #### 私人提起的诉讼与特殊损害
+      [图 columns] 特殊损害：种类不同与程度不同
+      [例] 落入航道的高尔夫球
+      [例] 排污的化工厂
+      [图 relation] 排污案中谁可以起诉
+      [例] 步道旁的垃圾场
+      [例] 堵死的公路
+    #### 公共妨害的救济与抗辩
+      [易错点] 程度更重不是种类不同：选项说原告“受到的影响比任何人都大”“每天都要经过那里”，描述的只是程度。每天带孩子去公园的人，比一年去一次的人多受许多倍的烦扰，所受的仍然是同一种损害。判断时把原告的损害与公众的损害并排比较：公众是不便，原告是受伤、财物受损、自己的土地无法进出或者生计丧失的，才是种类不同。
+      [易错点] 两种妨害的起诉资格不能互换：“原告对受影响的土地没有占有利益”只能用来对抗私人妨害之诉；“原告没有受到种类不同的损害”只能用来对抗私人提起的公共妨害之诉。原告在公共场所受扰而以私人妨害起诉的，败诉的理由是没有占有利益，不是没有特殊损害。以公共妨害起诉的原告即使没有任何土地，只要受了人身伤害，也可以胜诉。
+      [加州] 加州的成文法规定：加州把妨害规定在成文法里。Cal. Civ. Code § 3479 的定义包括：有害健康、有伤风化或冒犯感官的事物，妨碍财产的自由使用以致干扰对生活或财产的舒适享用的事物，以及非法阻碍航道、公园、广场、街道或公路通行的事物。同时影响整个社区、街区或相当多的人的妨害是公共妨害，各人所受烦扰或损害的程
+  ### H.6(b) 私人妨害 | Private Nuisance
+      规则：私人妨害是对原告使用和享用其占有的土地的实质而且不合理的干扰。干扰是否实质，按社区中正常人的感受判断；故意的干扰是否不合理，看损害的严重程度是否超过被告行为的效用。 / A private nuisance is a substantial and unreasonable interference with the plaintiff's use and enjoyment of land in which he has a possessory interest. An interference is substantial if it would be offensive, inconvenient, or annoying to a normal person in the community; an intentional interference is unreasonable if the gravity of the harm outweighs the utility of the defendant's conduct.
+      [图 elements] 私人妨害的要件
+    #### 原告的资格
+      [例] 公园里的鸽子和老鼠
+    #### 干扰的形态
+    #### 实质的干扰
+      [图 columns] 客观标准的两个方向
+      [例] 夜班工人与割草声
+      [例] 教堂的钟声
+      [例] 高压设备与精密仪器
+      [例] 被截断的溪流
+    #### 不合理的干扰
+      [图 balance] 不合理性的权衡
+    #### 不必权衡的四种情形
+      [图 elements] 不必权衡即属不合理的四种情形
+      [例] 夜间轰鸣的空调外机
+      [例] 住宅区里的通宵酒吧
+    #### 采光、景观与观感
+      [例] 新房与恶意围墙
+      [例] 院子里的旧农机
+    #### 自然状况
+      [图 flow] 邻地的状况能否构成妨害
+      [例] 伸过车库的老橡树
+      [例] 荒地上的枯树
+    #### 被告与责任基础
+    #### 损害赔偿
+      [图 columns] 永久妨害与持续妨害
+    #### 禁令
+      [图 flow] 私人妨害：从责任到救济
+      [例] 水泥厂与永久性损害赔偿
+    #### 自力排除
+      [例] 彻夜鸣响的警报器
+    #### 抗辩
+      [表] 私人妨害中常见的抗辩（7 行：自找妨害、遵守法规、取得许可、符合分区、立法的明确授权、原告的过失、自甘风险、他人也在造成干扰、时效取得）
+      [例] 校园旁的兄弟会会所
+      [例] 养牛场与养老社区
+      [图 timeline] Spur 案：自找妨害与救济
+      [例] 合规经营的工厂与患病的邻居
+      [易错点] 异常敏感与蛋壳原告规则：两条规则处在不同的阶段。私人妨害中，原告的异常敏感影响的是侵权是否成立：正常人不受影响的，干扰不实质，被告完全不负责任。蛋壳原告规则（eggshell plaintiff rule，见 C.21）适用于侵权已经成立之后的损害范围：被告须按原告本来的体质赔偿全部损害。题目交代“只有原告觉得吵”“其他邻
+      [易错点] 故意在私人妨害中的作用：有两种相反的错误。一种是认为原告没有证明过失就不能胜诉：妨害可以出于故意、过失、鲁莽或异常危险活动，被告明知干扰而持续的，不需要过失。另一种是认为被告接到投诉后继续，妨害就当然成立：这只满足故意，干扰是否实质、是否不合理仍须单独证明，原告的用途异常敏感的照样败诉。
+      [易错点] 把合规和后来迁入当作完全抗辩：“被告遵守了一切法规和许可”“被告符合分区规划”“原告买房时工厂已经在那里”，都不能单独使被告胜诉。它们是权衡中对被告有利的因素。浓烟使人患病、噪音使正常人无法入睡这类严重的损害，干扰不合理，这些因素不改变结论。
+      [易错点] 自找妨害与自甘风险：自找妨害是妨害法上的概念，通说只把它当作一个因素。自甘风险是一般侵权法上的抗辩，在传统规则下可以完全排除赔偿（见 D.3）。选项用“原告明知工厂存在而自愿搬来，所以自甘风险”来否定妨害的，混淆了两者：原告买下附近的土地，不等于同意承受一切干扰。
+      [易错点] 责任与禁令是两个问题：被告的活动有很高的社会效用、雇用了大量工人，并不使妨害不成立。损害严重的，原告通常可以获得赔偿；这些因素主要影响的是法院是否责令停产。反过来，妨害成立也不意味着一定有禁令。题目问原告能否胜诉与问法院是否应当下令关闭，答案可以不同。
+      [易错点] 规则表述不完整的选项：私人妨害的正确表述同时包含三个要素：以正常敏感度的人（a person of normal sensibilities）为标准，干扰实质（substantial），并且不合理（unreasonable）。只说“干扰使原告无法忍受”的选项缺少客观标准；只说“被告的行为不合理”或者“被告有过失”的选项，
+      [加州] 自然状况与政府许可：加州在两个问题上与传统规则不同。 / 邻居修剪越界的枝根也须合理行事，不得不必要地损害树木（Booska v. Patel）。在依法划定、明确允许工商业用途的区域内，对获准用途的合理而必要的经营，法院不得以禁令制止，除非有证据表明被告采用了不必要而且有害的经营方法（Cal. Code Civ. Pr
+      [加州] 加州关于私人妨害的其他规定：
+      [补充] 与中国法的对照
+
+===== I-1.md =====
+# I 普通法上的严格责任 | Common-Law Strict Liability
+      导语：严格责任（strict liability）不以过错为要件：被告即使尽到了最高的注意，仍要赔偿。普通法只对两类情形适用这种责任，一是饲养动物，二是从事异常危险活动（abnormally dangerous activity）。本章先讲动物致害，依次是家养动物、野生动物和牲畜侵入，再讲异常危险活动，最后讲原告的过失和自甘风险在严格责任中的效果。缺陷产品的严格责任是另一套规则，见 J。
+      [图 tree] 本章的结构
+    #### 严格责任的含义
+      [图 columns] 严格责任免去和保留的证明
+    #### 适用范围
+    #### 与过失等请求的关系
+    #### 分析顺序
+      [易错点] 对联邦政府主张严格责任：联邦侵权索赔法只就联邦雇员的“过失或不法的作为或不作为”放弃主权豁免。联邦最高法院在 Dalehite v. United States 和 Laird v. Nelms 中认定，原告不能以严格责任为依据起诉美国，即使行为地的州法对私人从事同样的活动适用严格责任。联邦机构的爆破、军用飞机的音爆造成损
+      [补充] 与中国法的对照
+## I.1 动物致害的严格责任 | Strict Liability for Harm Caused by Animals
+      规则：动物的所有人或占有人在三种情形下承担严格责任：饲养的是野生动物；饲养的是家养动物，而他知道或有理由知道该动物具有同类动物通常没有的危险倾向；牲畜或其他动物（狗和猫除外）侵入了他人的土地。三种情形下，责任都只及于使该动物危险的那种特性或者该次侵入所造成的损害。 / An owner or possessor of an animal is subject to strict liability for physical harm caused by (1) a wild animal, (2) a domestic animal that the owner knows or has reason to know has dangerous tendencies abnormal for its category, or (3) livestock or other animals, except dogs and cats, that intrude upon the land of another. In each case liability is limited to harm that results from the dangerous propensity, or the intrusion, that justifies strict liability.
+      [图 flow] 判断动物致害适用的规则
+    #### 责任主体
+    #### 三类动物的规则
+      [表] 三类动物的严格责任（3 行：家养动物、野生动物、牲畜侵入）
+    #### 损害与危险特性的联系
+    #### 合法进入者与侵入者
+      [图 columns] 进入土地者的身份与动物的严格责任
+      [例] 翻墙的小偷与抄表员
+      [易错点] 严格责任不成立不等于不负责任：动物致害的题目中，常见的错误推理是“这只动物不符合严格责任的条件，所以饲养人不负责任”。严格责任和过失是两条并行的请求。狗从未显露恶性倾向、损害与动物的危险特性无关、牛跑上公路挡住了车道，这些事实只排除严格责任；饲养人明知隐患而不加约束的，仍然按过失负责，违反拴绳条例的还可以成立过失本身。回答时两条
+  ### I.1(a) 家养动物 | Domestic Animals
+      规则：家养动物的饲养人原则上不负严格责任。只有当他知道或有理由知道该动物具有同类动物通常没有的危险倾向时，才对这一倾向造成的损害负严格责任，即使他已尽最高注意加以防范。不具备这一条件的，饲养人只在有过失时负责。 / A possessor of a domestic animal that he knows or has reason to know has dangerous propensities abnormal to its class is subject to strict liability for harm done by the animal, although he has exercised the utmost care to prevent it. This liability is limited to harm that results from the abnormally dangerous propensity of which the possessor knows or has reason to know; absent such knowledge, the possessor is liable only for negligence.
+      [图 elements] 家养动物严格责任的要件
+    #### 家养动物的范围
+    #### 恶性倾向
+    #### 知道或有理由知道
+      [图 columns] 饲养人是否知情
+    #### 损害出自已知的倾向
+      [例] 咬断铁链的牧羊犬
+      [例] 狂奔撞倒访客
+      [例] 把老人扑倒的大狗
+    #### 没有知情时的责任
+      [例] 爱追车的狗第一次咬人
+      [例] 追自行车的小狗
+      [图 columns] 家养动物伤人时的三种请求依据
+    #### 狗咬伤成文法
+      [易错点] “一咬规则”的字面理解：“每只狗都有一次免费咬人的机会”这一说法在两个方向上都不准确。第一，知情不以咬过人为前提：狗曾经无故扑向路人、邻居多次投诉，饲养人就有理由知道，第一次咬人也适用严格责任。第二，知情针对的是具体的倾向：知道狗咬人的饲养人，对狗撞倒人的损害不负严格责任。选项以“这只狗以前没有咬过人”为由否定严格责任的，
+      [加州] 加州的狗咬伤成文法：Cal. Civ. Code § 3342 规定，狗在公共场所咬伤他人，或者在私人场所（包括狗主人自己的房产）咬伤合法在场的人的，狗的所有人承担赔偿责任，不问这只狗以前是否凶恶，也不问所有人是否知情。 / Under Cal. Civ. Code § 3342, the owner of a dog
+  ### I.1(b) 野生动物与牲畜侵入 | Wild Animals and Trespassing Livestock
+      规则：野生动物的饲养人对该类动物的危险特性造成的损害负严格责任，不问他是否知道这只动物危险，也不问他采取了多么周密的防范措施。牲畜或其他动物（狗和猫除外）侵入他人土地的，饲养人对侵入造成的损害负严格责任。 / A possessor of a wild animal is subject to strict liability for harm done by the animal, although the possessor has exercised the utmost care to confine it, if the harm results from a dangerous propensity that is characteristic of wild animals of its class. An owner or possessor of livestock or other animals, except for dogs and cats, that intrude upon the land of another is subject to strict liability for physical harm caused by the intrusion.
+    #### 野生动物的认定
+    #### 防范措施与外力
+    #### 危险特性的范围
+      [图 columns] 野生动物的危险特性之内与之外
+      [例] 雷暴中逃出的黑熊
+      [例] 被食桶绊倒
+      [例] 拔了毒牙的蛇
+      [例] 门廊上睡觉的猴子
+    #### 牲畜侵入
+      [例] 钻过栅栏的羊群
+    #### 侵入的原因
+      [例] 陌生人半夜打开羊圈
+      [例] 雷暴中受惊的牛群
+    #### 不适用牲畜侵入规则的情形
+      [例] 公路上赶牛
+      [例] 邻居的狗刨坏郁金香
+    #### 圈养法与围栏法
+      [图 columns] 牲畜侵入的三种规则
+    #### 外力介入时两类规则的区别
+      [图 flow] 动物因外力逃出时的责任
+      [易错点] 动物逃出与自然力：同样是雷击劈坏围栏，野生动物逃出伤人的，饲养人负严格责任，雷击能否预见都不是抗辩；牲畜逃出侵入邻地的，要看这种雷击在当地能否合理预见，常见的雷暴不免责，空前的天灾和陌生人的破坏则使严格责任不适用。两条规则方向相反，回答之前先确定动物的类别。
+## I.2 异常危险活动 | Abnormally Dangerous Activities
+      规则：从事异常危险活动的人，对该活动造成的人身伤害和财产损害负严格责任，即使他已尽最高注意。一项活动在两个条件下属于异常危险：即使所有人都尽到合理注意，它仍然带来可预见而且极为显著的损害风险；它不是通常使用的活动。责任只及于使该活动异常危险的那一种损害。 / One who carries on an abnormally dangerous activity is subject to strict liability for physical harm resulting from the activity, although he has exercised the utmost care. An activity is abnormally dangerous if it creates a foreseeable and highly significant risk of physical harm even when reasonable care is exercised by all actors and is not one of common usage. Liability is limited to the kind of harm, the possibility of which makes the activity abnormally dangerous.
+      [图 flow] 异常危险活动严格责任的判断顺序
+    #### 规则的来源
+      [图 timeline] 异常危险活动规则的演变
+    #### 两项要件
+      [图 elements] 异常危险活动的两项要件
+    #### 六项因素
+      [图 balance] 第二次重述的六项因素
+    #### 由法院认定
+    #### 典型的活动
+      [图 columns] 异常危险活动的常见例子
+    #### 已尽最高注意不是抗辩
+      [例] 一公里外的爆破
+      [例] 熏蒸的毒气渗入邻楼
+    #### 事实原因
+      [例] 皆伐后的滑坡
+    #### 风险范围
+      [图 nest] 严格责任逐层收窄的范围
+      [图 columns] 异常危险活动的风险范围
+      [例] 居民区旁的毒烟
+      [例] 泄漏的毒液使车辆打滑
+      [例] 炸药仓库的瓦片
+      [例] 罐车变道剐蹭
+      [例] 熏蒸前搬离时扭伤
+    #### 原告的异常敏感活动
+      [例] 受惊的母貂
+    #### 介入原因
+    #### 可以获赔的损害
+    #### 受保护的原告
+    #### 发包人与独立承揽人
+      [例] 外包的爆破
+    #### 与严格产品责任的区别
+      [图 relation] 烟花事故中的两种严格责任
+      [例] 游乐园的烟花
+      [易错点] “对一切损害负责”的选项：选项说从事异常危险活动的人“对该活动造成的任何损害负严格责任”，是错误的表述。严格责任只及于使活动异常危险的那种风险造成的损害。毒烟使居民中毒在范围之内，泄漏的毒液使车辆打滑不在范围之内；两种事实常常出现在相邻的题目里，区别就在损害是不是出自毒性。判断时追问一句损害是怎样发生的。
+      [易错点] 题干着力描写被告的谨慎：熏蒸、喷洒农药、爆破一类的题目，常用很长的篇幅描写被告检查得多么仔细、设备多么先进、手续多么齐全。这些事实只与过失有关。活动属于异常危险活动、损害又出自其特有风险的，被告的注意程度不影响结论。反过来，被告最有力的主张通常不在注意程度上，而在事实原因、风险范围和原告一方的行为上。
+      [易错点] 危险的活动不都是异常危险活动：选项以“被告的活动具有危险性”为由主张严格责任的，要先检查两项要件。开车、供电、供水、通常的枪支使用都可能造成严重损害，但属于通常使用，或者合理注意足以控制风险，只按过失处理。普通仓库失火、家用水管爆裂也不适用 Rylands v. Fletcher 的规则。
+      [加州] 加州的极度危险活动：加州法院沿用第一次重述的名称，称之为极度危险活动（ultrahazardous activity），判断时参照第二次重述 § 520 的六项因素，活动是否属于此类由法官决定。Luthringer v. Moore（1948 年）是熏蒸案件的代表：灭虫人员用氢氰酸气体熏蒸一栋商业建筑的地下室，毒气渗入
+## I.3 严格责任的抗辩 | Defenses to Strict Liability
+      规则：被告已尽注意、遵守法规都不是严格责任的抗辩，可以成为抗辩的是原告一方的行为。传统规则下，原告只是没有发现或防备危险的，赔偿不受影响；原告明知危险仍自愿面对的，构成自甘风险，完全不能获赔。在比较过失法域，原告的过失和默示自甘风险都按原告的过错比例减少赔偿。 / In contributory negligence jurisdictions, a plaintiff's failure to discover or guard against the danger is not a defense to strict liability, but a plaintiff who knowingly and voluntarily encounters the risk assumes it and is barred from recovery. In comparative negligence jurisdictions, the plaintiff's recovery is reduced in proportion to the plaintiff's share of responsibility.
+      [表] 原告的行为对严格责任的影响（4 行：没有发现或防备危险、明知具体风险仍自愿面对、事先签订有效的免责协议、为获取利益而接触动物或参与活动）
+      [图 flow] 传统规则下原告行为的效果
+    #### 不构成抗辩的事由
+    #### 没有发现或防备危险
+      [例] 院子里晾衣服的邻居
+    #### 明知危险仍自愿面对
+      [例] 读懂警示后翻越围栏
+      [例] 只写“禁止入内”的牌子
+      [例] 捡球的球手与救人的路人
+    #### 比较过失法域的处理
+    #### 最后明显机会规则
+      [例] 读懂警示后进入爆破区
+      [例] 低头看手机的徒步者
+    #### 为获取利益而接近危险的原告
+      [例] 受托检查炸药库的审计员
+    #### 侵入者
+    #### 履行法定义务的被告
+    #### 各种主张的效果
+      [图 columns] 被告的各种主张在严格责任中的效果
+      [易错点] 没有注意到危险与明知危险：传统规则下，这两种情形的结果截然相反。原告没有看到警示牌、没有留意爆破时间表，是单纯的与有过失，不影响严格责任，原告获得全额赔偿。原告读懂了警示仍然进入，是自甘风险，得不到任何赔偿。选项说“原告没有尽到合理注意，所以不能获赔”的，在传统规则下是错误的；正确的理由只能是原告实际知道风险并自愿面对。
+      [易错点] 用被告的注意程度回答抗辩问题：题目问被告最有力的抗辩时，“被告架设了围栏并张贴了警示”“被告选择了偏远的地点”“被告达到了最高的安全标准”都不是答案，它们只能对抗过失请求。警示牌的意义不在于说明被告尽了注意，而在于它可以证明原告知道风险。
+      [加州] 比较过失与兽医规则：加州采纯粹比较过失，比较过失的原则也适用于严格责任：原告的过失按比例减少赔偿，不再是全有或全无（Daly v. General Motors Corp.，1978 年，针对严格产品责任，见 J.2）。默示自甘风险依 Knight v. Jewett 分为两类：次要自甘风险并入比较过失；主要自甘风险否

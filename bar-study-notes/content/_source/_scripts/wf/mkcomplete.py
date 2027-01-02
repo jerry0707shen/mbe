@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""mkcomplete.py audit <subject>                      → audit-<subject>.js
+   mkcomplete.py complete <subject> <gaps.json> <parts> [--no-overview]  → complete-<subject>-<k>.js
+   gaps.json: {"A-2": [gap, …], …} (the byFile value returned by the audit workflow)"""
+import json, sys, re
+ROOT='/home/user/mbe/bar-study-notes/content/'
+WF='/tmp/claude-0/s/947319725202/scratchpad/wf/'
+NAMES={"civpro":"民事诉讼法","conlaw":"宪法","contracts":"合同法","criminal":"刑法与刑事诉讼法","evidence":"证据法","property":"不动产法","torts":"侵权法"}
+mode, s = sys.argv[1], sys.argv[2]
+allu=[u for u in json.load(open(ROOT+'_source/units.json')) if u['subject']==s]
+units=[u for u in allu if u['chapter']!='0']
+bych={}
+for u in units: bych.setdefault(u['chapter'],[]).append(u)
+files=[]
+for u in units:
+    last=bych[u['chapter']][-1]['name']==u['name']
+    nxt=''
+    if last:
+        tops=[c for x in bych[u['chapter']] for c in x['codes'] if re.fullmatch(r'[^.()]+\.\d+',c)]
+        if tops:
+            pre,num=tops[-1].rsplit('.',1)
+            nxt=f"{pre}.{max(int(c.rsplit('.',1)[1]) for c in tops)+1}"
+    files.append({"name":u['name'],"codes":u['codes'],"title":u['title'],"next":nxt})
+args={"subject":s,"subjectName":NAMES[s],"caRequired":s in('civpro','evidence'),"files":files}
+if mode=='audit':
+    t=open(WF+'audit-subject.js',encoding='utf8').read()
+    assert "/*ARGS*/{}" in t
+    t=t.replace("/*ARGS*/{}",json.dumps(args,ensure_ascii=False)).replace("name: 'audit-subject'",f"name: 'audit-{s}'")
+    open(WF+f'audit-{s}.js','w',encoding='utf8').write(t)
+    print(f'audit-{s}.js', len(files), 'files')
+else:
+    gaps=json.load(open(sys.argv[3],encoding='utf8'))
+    parts=int(sys.argv[4])
+    nextof={f['name']:f['next'] for f in files}
+    def mk(u):
+        return {"subject":s,"subjectName":NAMES[s],"name":u['name'],"chapter":u['chapter'],"code":u['code'],"title":u['title'],"en":u['en'],
+                "part":u['part'],"parts":u['parts'],"codes":u['codes'],"next":nextof.get(u['name'],''),"overview":u['chapter']=='0'}
+    todo=[mk(u) for u in allu if u['chapter']!='0']
+    ov=[mk(u) for u in allu if u['chapter']=='0']
+    # files with gaps take longer; spread them evenly, and put the overview in the first group
+    todo.sort(key=lambda u: -len(gaps.get(u['name'],[])))
+    groups=[[] for _ in range(parts)]
+    for i,u in enumerate(todo): groups[i%parts].append(u)
+    if ov and '--no-overview' not in sys.argv: groups[0]=ov+groups[0]
+    base=open(WF+'complete-units.js',encoding='utf8').read()
+    adding=[{"file":n,"code":g.get('code',''),"topic":g['topic']} for n,v in gaps.items() for g in v if g.get('kind')=='missing' or g.get('severity')=='high']
+    for a in ("/*ARGS*/{}","/*UNITS*/[]","/*GAPS*/{}","/*ADDING*/[]","name: 'complete-units'"): assert base.count(a)==1, a
+    for k,g in enumerate(groups):
+        names={u['name'] for u in g}
+        t=base.replace("/*ARGS*/{}",json.dumps(args,ensure_ascii=False)).replace("/*UNITS*/[]",json.dumps(g,ensure_ascii=False)) \
+              .replace("/*ADDING*/[]",json.dumps(adding,ensure_ascii=False) if any(u['overview'] for u in g) else '[]').replace("/*GAPS*/{}",json.dumps({n:v for n,v in gaps.items() if n in names},ensure_ascii=False)).replace("name: 'complete-units'",f"name: 'complete-{s}-{k+1}'")
+        if '--detail' in sys.argv: t=t.replace("const detail = false","const detail = true")
+        open(WF+f'complete-{s}-{k+1}.js','w',encoding='utf8').write(t)
+        print(f'complete-{s}-{k+1}.js', len(g), ' '.join(u['name']+(f"({len(gaps.get(u['name'],[]))})" if gaps.get(u['name']) else '') for u in g))
+    unknown=[n for n in gaps if n not in {u['name'] for u in todo}]
+    if unknown: print('!! gaps for unknown files:', unknown)

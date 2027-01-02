@@ -5,6 +5,7 @@
 //   node tools/build.mjs              build every subject
 //   node tools/build.mjs torts        build one subject
 //   node tools/build.mjs --strict     fail when a chapter or section of the outline is missing
+//   node tools/build.mjs --english    also require the amount of English described in content/ENGLISH.md
 //   node tools/build.mjs --terms      also list the glossary terms whose English never appears in the text
 //
 // The pages are static; GitHub Pages serves the generated files as they are.
@@ -17,6 +18,7 @@ import { renderChapter, renderGlossary, sectionId, chapterId } from './lib/rende
 
 const args = process.argv.slice(2);
 const strict = args.includes('--strict');
+const english = args.includes('--english');
 const only = args.filter((a) => !a.startsWith('--'));
 const skeleton = loadSkeleton();
 const drills = existsSync(join(CONTENT, 'drills.json')) ? JSON.parse(readFileSync(join(CONTENT, 'drills.json'), 'utf8')) : {};
@@ -30,7 +32,7 @@ const built = new Map();        // subject key → { chapters: [{info, rendered}
 for (const subject of skeleton.subjects) {
   const groups = new Map();
   for (const file of subjectFiles(subject.key)) {
-    const r = checkFile(file, skeleton);
+    const r = checkFile(file, skeleton, null, { english });
     if (r.errors.length) { failed = true; problems.push(`错误：\n${fmt(r.errors)}`); }
     if (r.parsed.meta.subject !== subject.key) { failed = true; problems.push(`${file}: subject 与所在目录不一致`); continue; }
     const key = r.parsed.meta.chapter;
