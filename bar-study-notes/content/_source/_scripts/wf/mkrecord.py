@@ -8,6 +8,14 @@ import json, sys, os, re, subprocess
 ROOT = '/home/user/mbe/bar-study-notes/'
 WF = '/tmp/claude-0/s/947319725202/scratchpad/wf/'
 NAMES = {"civpro": "民事诉讼法", "conlaw": "宪法", "contracts": "合同法", "criminal": "刑法与刑事诉讼法", "evidence": "证据法", "property": "不动产法", "torts": "侵权法"}
+def snapshot(s, tag):
+    """Copy of the subject's files as they are now: the confirm step of the workflow compares with it."""
+    import shutil, glob
+    d = f'/tmp/claude-0/s/947319725202/scratchpad/base/{s}-{tag}'
+    os.makedirs(d, exist_ok=True)
+    for f in glob.glob(ROOT + f'content/{s}/*.md'):
+        shutil.copy2(f, d)
+    return d
 s = sys.argv[1]
 tag = sys.argv[sys.argv.index('--tag') + 1] if '--tag' in sys.argv else 'v1'
 only = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
@@ -39,7 +47,7 @@ if '--dry' in sys.argv or not todo:
     sys.exit(0)
 t = open(WF + 'record-units.js', encoding='utf8').read()
 assert '/*ARGS*/{}' in t and '/*UNITS*/[]' in t
-t = t.replace('/*ARGS*/{}', json.dumps({'subject': s, 'subjectName': NAMES[s]}, ensure_ascii=False)).replace('/*UNITS*/[]', json.dumps(todo, ensure_ascii=False))
+t = t.replace('/*ARGS*/{}', json.dumps({'subject': s, 'subjectName': NAMES[s], 'base': snapshot(s, 'record-' + tag)}, ensure_ascii=False)).replace('/*UNITS*/[]', json.dumps(todo, ensure_ascii=False))
 t = t.replace("name: 'record-units'", f"name: 'record-{s}-{tag}'")
 open(WF + f'record-{s}-{tag}.js', 'w', encoding='utf8').write(t)
 print(f'record-{s}-{tag}.js')

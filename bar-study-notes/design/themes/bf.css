@@ -198,7 +198,7 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .ch-head { display: flex; align-items: flex-start; gap: 0; margin-right: -12px; margin-left: -16px; padding-right: 12px; padding-left: 16px; }
   .sec::before { right: -12px; left: -16px; }
   /* 四级标记回到行首，仍是各自的块，并且伸出正文的左缘：章和节的贴到屏幕左边，小节和知识点的左缘落在提示框竖线那条线上。
-     标题排在块的右边，折行时不掉到块的下面（给块留出的宽度按最长的号算） */
+     标题排在块的右边，折行时不掉到块的下面（给块留出的宽度按最长的号算），最后一行不只剩一个字；中文和英文之间的空由 gap 给 */
   .book :is(.sec-h, .sub-h, .topic) { display: flex; }
   .ch-code, .sec-h .code, .sub-h .code, .topic .tno { position: static; flex: none; align-self: flex-start; }
   .ch-code { min-width: calc(2.1rem + 16px); height: 2.1rem; margin: 0 .55rem 0 -16px; padding-left: 16px; border-radius: 0 3px 3px 0; font-size: 1.4rem; line-height: 2.1rem; }
@@ -211,6 +211,7 @@ a.xref:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .sub-h .code { height: 1.3334rem; margin: .0917rem 0 0 -9px; padding: 0 .4em; font-size: .8667rem; line-height: 1.3334rem; }
   .topic .tno { margin: .0717rem 0 0 -9px; }
   :is(.sec-h, .sub-h, .topic) .ttl { text-wrap: pretty; }
+  :is(.sec-h, .sub-h, .topic) .ttl::after { content: none; }
   .sec-h .ttl { max-width: calc(100% - 4.4rem); }
   .sub-h .ttl { max-width: calc(100% - 4.6rem); }
   .topic .ttl { max-width: calc(100% - 1.8rem); }

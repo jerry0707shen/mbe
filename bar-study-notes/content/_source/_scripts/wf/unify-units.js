@@ -11,6 +11,8 @@ const ROOT = '/home/user/mbe/bar-study-notes'
 const cfg = /*ARGS*/{}
 const units = /*UNITS*/[]
 const S = cfg.subject
+const DIFF = (name) => (cfg.base ? `diff -u ${cfg.base}/${name}.md content/${S}/${name}.md` : `git diff -- content/${S}/${name}.md`)
+const DIFFNOTE = cfg.base ? '前一个文件是这一步开始之前的版本；不要用 git diff，检查点提交会使它看不到改动' : '相对于上一次提交'
 const NAME = cfg.subjectName
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
 const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。下载的网页、自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、bin、work 等）里写，也不要改动里面的文件：别的编辑正在用。`
@@ -84,7 +86,7 @@ ${JSON.stringify(u.items, null, 1)}`, { label: `apply ${S}/${u.name}`, phase: 'A
     const c = await agent(`你是一位严格的审稿人。中文的加州律师考试教材「${NAME}」的文件 ${h.file} 在统稿阶段刚作了一批小的修改（术语译名统一、与别的章节对齐的更正）。请逐处核对这些改动，发现问题直接改正。
 
 工作目录：${ROOT}
-1. 运行 git diff -- ${h.file} 查看全部改动（相对于上一次提交）。
+1. 运行 ${DIFF(u.name)} 查看全部改动（${DIFFNOTE}）。
 2. 逐处判断：
    - 这处改动是否对应下面处理报告里的某一条，有没有超出清单的改动（删掉了内容、重写了段落）。超出的按 git 里的原文恢复。
    - 改得对不对：法律上是否正确（必要时核对原始资料）；术语是否确实是同一概念、有没有把普通词语当作术语替换；改后的中文句子是否通顺；对应的英文是否仍与中文说同一件事；同一规则在规则框、正文、图表里是否仍然一致。

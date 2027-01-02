@@ -13,6 +13,8 @@ const DEPS = `${CDIR}/deps`
 const cfg = /*ARGS*/{}
 const units = /*UNITS*/[]
 const S = cfg.subject
+const DIFF = (name) => (cfg.base ? `diff -u ${cfg.base}/${name}.md content/${S}/${name}.md` : `git diff -- content/${S}/${name}.md`)
+const DIFFNOTE = cfg.base ? '前一个文件是这一步开始之前的版本；不要用 git diff，检查点提交会使它看不到改动' : '相对于上一次提交'
 const NAME = cfg.subjectName
 const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）。其他网站在这个环境里都打不开，不要尝试。自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录里写，也不要改动里面的文件：别的编辑正在用。`
 
@@ -95,7 +97,7 @@ const results = await pipeline(
 
 你是一位严格的审稿人。「${NAME}」的文件 ${h.file} 刚由一位编辑查过“两头落空”的内容，补回了几处规则、改了几处交叉引用。请逐处核对他的改动，发现问题直接改正。
 
-1. 运行 git diff -- ${h.file} 查看全部改动（相对于上一次提交）。压缩前的版本在 ${h.backup}${u.condensed ? '' : '（这个文件没有压缩过，没有备份）'}。
+1. 运行 ${DIFF(u.name)} 查看全部改动（${DIFFNOTE}）。压缩前的版本在 ${h.backup}${u.condensed ? '' : '（这个文件没有压缩过，没有备份）'}。
 2. 逐处判断：
    - 补回的内容是否与压缩前的版本一致，法律上是否正确（条件、例外、数字、条文号）；拿不准的查原始资料。${NET}
    - 是否确有必要：打开编辑所说的对方那一节，确认那里确实没有讲全。对方已经讲全的，这处补回是多余的，按 git 里的原文恢复。

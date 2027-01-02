@@ -11,6 +11,8 @@ const ROOT = '/home/user/mbe/bar-study-notes'
 const cfg = /*ARGS*/{}
 const units = /*UNITS*/[]
 const S = cfg.subject
+const DIFF = (name) => (cfg.base ? `diff -u ${cfg.base}/${name}.md content/${S}/${name}.md` : `git diff -- content/${S}/${name}.md`)
+const DIFFNOTE = cfg.base ? '前一个文件是这一步开始之前的版本；不要用 git diff，检查点提交会使它看不到改动' : '相对于上一次提交'
 const NAME = cfg.subjectName
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
 const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则及咨询委员会注释 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 、/rules/frap/rule_4 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。加州法典、加州判例、各州判例、Restatement 条文在这个环境里都查不到原文：不要尝试打开别的网站，也不要用搜索结果的摘要当作原文。下载的网页、自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、bin、work 等）里写，也不要改动里面的文件：别的编辑正在用。`
@@ -129,7 +131,7 @@ ${numbered(u.open)}`, { label: `triage ${S}/${u.name}`, phase: 'Triage', schema:
 
 这本书按读者的要求改过两件事，修改和提意见时都要守住。第一，英文句只写在规则框里（每个规则框一句，以 > 开头）；正文、例题、易错点、加州框、注里都没有单独成段的英文，术语的英文写在中文后面的括号里；不要在规则框以外添加以 > 开头的行，也不要把“正文里没有英文句”当作缺点。第二，全书刚做过一轮精简，删掉了重复和次要的内容；不要把内容加回来，不要扩写：更正用替换，确实缺了规则才补，一两句写完。另外，列表项或段落开头的小标题写成 __车主__。任何人经车主许可……（双下划线只包住小标题，句号或冒号在外面），同一个列表要么每项都有，要么都没有；改到这类句子时保持这种写法。
 
-1. 运行 git diff -- ${h.file} 查看这个文件相对于上一次提交的全部改动。逐处判断：
+1. 运行 ${DIFF(u.name)} 查看这个文件的全部改动（${DIFFNOTE}）。逐处判断：
    - 改动是否对应核对人报告里的某一条；有没有超出范围的改动（删掉了规则、例题、数字或加州框，重写了段落）。超出的按 git 里的原文恢复。
    - 标为 corrected 的：改得对不对。自己到 www.law.cornell.edu 核对原文，不要只看核对人的说明。
    - 标为 verified 的：抽查至少一半，打开核对人写的网址确认原文确实如此。

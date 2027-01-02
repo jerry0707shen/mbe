@@ -12,6 +12,8 @@ const ROOT = '/home/user/mbe/bar-study-notes'
 const cfg = /*ARGS*/{}
 const chapters = /*CHAPTERS*/[]
 const S = cfg.subject
+const DIFF = (name) => (cfg.base ? `diff -u ${cfg.base}/${name}.md content/${S}/${name}.md` : `git diff -- content/${S}/${name}.md`)
+const DIFFNOTE = cfg.base ? '前一个文件是这一步开始之前的版本；不要用 git diff，检查点提交会使它看不到改动' : '相对于上一次提交'
 const NAME = cfg.subjectName
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
 const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则及咨询委员会注释 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。下载的网页、自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、bin、work 等）里写，也不要改动里面的文件：别的编辑正在用。`
@@ -151,7 +153,7 @@ const checkPrompt = (c, f, list, fix) => {
 先读 content/AUTHORING.md 和 content/ENGLISH2.md。
 
 这本书按读者的要求改过两件事，修改和提意见时都要守住。第一，英文句只写在规则框里（每个规则框一句，以 > 开头）；正文、例题、易错点、加州框、注里都没有单独成段的英文，术语的英文写在中文后面的括号里；不要在规则框以外添加以 > 开头的行，也不要把“正文里没有英文句”当作缺点。第二，全书刚做过一轮精简，删掉了重复和次要的内容；不要把内容加回来，不要扩写：更正用替换，确实缺了规则才补，一两句写完。另外，列表项或段落开头的小标题写成 __车主__。任何人经车主许可……（双下划线只包住小标题，句号或冒号在外面），同一个列表要么每项都有，要么都没有；改到这类句子时保持这种写法。
-1. 运行 git diff -- ${fileOf(f.name)} 查看全部改动（相对于上一次提交）。
+1. 运行 ${DIFF(f.name)} 查看全部改动（${DIFFNOTE}）。
 2. 逐处判断：
    - 有没有丢内容：被删掉的每一句，里面的要件、例外、数字、期限、判例、加州规则、例题的事实情形，是否在本文件别处（或者同一章的另一个文件里，编辑的说明中应当写明）仍然有。丢了的，按 git 里的原文恢复或者补回去。
    - 改得对不对：法律上是否正确（涉及规则内容的改动，能核对的自己核对原文，不要只看编辑的说明）；改后的中文是否通顺、是否更清楚；对应的英文是否仍与中文说同一件事；同一规则在规则框、正文、图表、例题里是否仍然一致。
