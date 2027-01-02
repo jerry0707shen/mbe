@@ -69,3 +69,9 @@ collect.py 现在也收 unify（apply/confirm）阶段的 open_questions；recor
 - 版式落地流程已按新要求改好：wf/design-apply.js（试跑 wf/_run10.mjs）；沙盒准备步骤：mksite → design/apply/marklead.py --write（仅沙盒）→ build → 端口 8772 → build-sample → shots current / bf（参考截图和高度）→ figcheck 基线。
 - 图表渲染共性问题流程：wf/fig-polish.js（试跑 wf/_run14.mjs），在版式落地后的同一沙盒里跑。
 - 考试形式的权威来源：www.calbar.ca.gov 可访问（2027 年 2 月考试：MBE 200 题 + 书面部分用 ExamSoft）。
+
+## 10:37 notes
+- Roll-out sandbox ready: S/design/site-bf (server 8772), sample regenerated from sandbox pages, old-design heights desk 19623 / phone 32404 (apply-out/old-sample/current), figure baseline apply-out/figs-old/summary.json.
+  Still needed when bf.css arrives: copy bf.css into sandbox design/themes, `shots.js bf` → refDesk/refPhone + reference shots; re-sync tools if tools-format-v2 review changed them.
+- Unify stage: run design/apply/marklead.py (dry, no --write) on the subject's content and hand the unify agents the list of list items that look like run-in heads but are not marked (`__…__`), so that lead marking is complete after condensation.
+- Tools sandbox vs repo at 10:35: only comment changes in tools/test/format-v2.mjs and one reader.css rule (.topic .tno + .ttl max-width). Copy after the tools workflow ends.
