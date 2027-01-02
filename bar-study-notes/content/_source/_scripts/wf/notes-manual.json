@@ -1,0 +1,23 @@
+{
+ "civpro": {
+  "E-1": [
+   "“政府利益分析法”改为“政府利益分析（governmental interest analysis）”，与 property 的写法和术语表一致。"
+  ]
+ },
+ "evidence": {
+  "B-1": [
+   "B.3 对 nolo contendere（不抗辩答辩）的描述与 criminal L-1（L.5 有罪答辩部分）对齐：打开 content/criminal/L-1.md 找到讲 nolo contendere 的一段，两处说的效果要一致（答辩本身在其后的民事诉讼中不得用作对事实的承认；但据此作出的有罪判决仍可按 FRE 803(22) 以外的途径处理的限度，以 FRE 410、803(22) 的条文为准）。两处有出入的，查条文后改正本文件；对方错了的写进 open_questions。"
+  ]
+ },
+ "torts": {
+  "C-4": [
+   "C.19 救援人规则与 D-1 对同一规则（救援人自己有过失时的处理，Restatement (Second) of Torts § 472）的表述对齐：打开 content/torts/D-1.md 对照，两处说法矛盾的，查明正确的规则后改正本文件；D-1 错了的写进 open_questions。"
+  ],
+  "F-1": [
+   "innkeeper 的译名：全书作“旅馆（经营者）”，本文件里的“旅店”改为“旅馆”。"
+  ],
+  "A-1": [
+   "innkeeper 的译名：全书作“旅馆（经营者）”，本文件里的“旅店”改为“旅馆”。"
+  ]
+ }
+}

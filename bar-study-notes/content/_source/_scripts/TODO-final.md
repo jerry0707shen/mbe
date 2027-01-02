@@ -90,3 +90,11 @@ collect.py 现在也收 unify（apply/confirm）阶段的 open_questions；recor
 - Cron job 77d39743 (minutes 7 and 37 of every hour, session-only) enqueues the progress-report prompt. Use wf/status.py + wf/bookstat.py for numbers. At the very end (after the final summary): CronDelete 77d39743.
 - civpro: "hearing" = 听证 everywhere (C-1 12 places “听审”, J-1/J-2/J-3/L-2/L-3/G-2/A-3/B-1 ~30 places); “不当致死” → “不法致死” (A-2 l.1924, D-1, evidence H-2); glossary additions Realignment 重新排列 / Hearing 听证 / Wrongful Death 不法致死; small-claims limit AB 1827 (held Aug 2026 → not law; numbers 12,500/6,250 stay) → California verification round.
 - torts: material fact “重大事实” (H-2) vs “重要事实” (J-2, J-1, F-1) → 重大事实; innkeeper 旅馆 (F-1 9 places “旅店”, A-1 1); “举证责任” → “证明责任” (H-1, J-1, J-2; other subjects: contracts 16, property 6, conlaw 5, civpro 5 — except when quoting PRC statutes); C-4 C.19 rescuer rule to match D-1 (Restatement § 472); glossary "Reasonable Prudent Person" → "Reasonably Prudent Person"; Whitehead v. City of Oakland (Cal. 2025) sentence for D.3 :::ca → California round; Veh. Code § 27315 / CACI 712 → California round.
+
+## 12:05 跨章引用不落空（新增一步）
+- 首批精简结果（contracts P2-1、B-1，conlaw A-1，criminal D-2）质量好：条目逐条核对，核对人补回 2–4 条限定语；图全部保留，只删了与别处重复的表（B-1 两张）。
+- 风险：各文件同时压缩，“别处主讲”可能两头落空。办法：
+  1. 模板（complete-units.js，12:00 之后生成的脚本）加了依赖记录 `S/condense/deps/<科目>__<文件>.tsv`：压缩人登记靠别处保留的内容；清点、压缩、核对三步都先 grep 别的文件对本文件的依赖。
+  2. 每科全部压缩完之后、统稿之前跑 `python3 wf/mkxref.py <s>` → `xref-<s>-x1.js`（每个文件一位编辑追查依赖并补回，另一位核对）。先做检查点提交（核对一步看 git diff）。结果里的 targetNotes 并入统稿的 notes。
+  3. 七科都做完后，跨科的 [[科目:编号]] 引用再看一遍（build --strict 查编号是否存在；内容是否讲全由终审通读把关）。
+- 每科收尾顺序（更新）：检查点提交 → xref → 提交 → syncoutline → digest → 附录结果 → 统稿 mkunify（notes：附录 chapterProblems、xref targetNotes、TODO 里的术语项、marklead 候选）→ 核对记录 mkrecord → 终审 mkaccept → numbers --check → build → 提交推送。

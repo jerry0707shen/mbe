@@ -35,7 +35,8 @@
   ],
   "find": [
    "轻率漠视",
-   "只有轻率的人才会传播"
+   "只有轻率的人才会传播",
+   "罔顾"
   ],
   "subjects": [
    "conlaw",
@@ -1172,13 +1173,14 @@
   ],
   "find": [
    "没有合理根据的情况下逮捕",
-   "适用合理根据、特定性"
+   "适用合理根据、特定性",
+   "合理根据"
   ],
   "subjects": [
    "civpro",
    "conlaw"
   ],
-  "reason": "probable cause 全书作“相当理由”。civpro E-1（Bivens 案的无令状逮捕）和 conlaw P-1（Zurcher 案的搜查令要件）两处“合理根据”指的就是它，改“相当理由”。其余的“合理根据”是别的标准（《存储通信法》的 reasonable grounds、HUD 的 reasonable cause、UCC 的 reasonable grounds for insecurity）或普通用语，不改。"
+  "reason": "probable cause 全书作“相当理由”。civpro E-1（Bivens 案的无令状逮捕）和 conlaw P-1（Zurcher 案的搜查令要件）两处“合理根据”指的就是它，改“相当理由”。其余的“合理根据”是别的标准（《存储通信法》的 reasonable grounds、HUD 的 reasonable cause、UCC 的 reasonable grounds for insecurity）或普通用语，不改。 evidence H-2（§ 1042(c)）等处残留的“合理根据”在指 probable cause / reasonable cause 时改为“相当理由”；指 rational basis 等其他概念的不改。"
  },
  {
   "en": "venue",
@@ -2011,5 +2013,163 @@
     "where": "criminal"
    }
   ]
+ },
+ {
+  "en": "Unruh Civil Rights Act",
+  "zh": "《昂鲁民权法》",
+  "deprecated": [
+   "安鲁"
+  ],
+  "find": [
+   "安鲁"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw"
+  ],
+  "reason": "加州政府的中文材料把 Unruh 写作“昂鲁”；property 已用“昂鲁”，civpro、conlaw 的“安鲁”改从之。法律名称第一次出现时写成《昂鲁民权法》（Unruh Civil Rights Act）。"
+ },
+ {
+  "en": "hearing",
+  "zh": "听证",
+  "deprecated": [
+   "听审"
+  ],
+  "find": [
+   "听审"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "criminal",
+   "evidence",
+   "property",
+   "torts"
+  ],
+  "reason": "全书绝大多数地方作“听证”（近七百处），“听审”只剩十几处。作名词指一次 hearing 的改为“听证”；“opportunity to be heard”写“陈述意见的机会”；确属另一概念（如法院“审理”案件）的不改。"
+ },
+ {
+  "en": "material fact",
+  "zh": "重大事实",
+  "deprecated": [
+   "重要事实"
+  ],
+  "find": [
+   "重要事实"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "criminal",
+   "evidence",
+   "property",
+   "torts"
+  ],
+  "reason": "虚假陈述、披露义务、简易判决（genuine dispute of material fact）里的 material fact 全书作“重大事实”（civpro 术语表同）。“重要事实”改从之；只是普通的形容（并非 material fact 这一术语）的不改。",
+  "senses": [
+   {
+    "where": "虚假陈述、欺诈、披露义务、追认、简易判决中的 material fact",
+    "zh": "重大事实"
+   },
+   {
+    "where": "evidence 里讲 materiality（与案件的实体争点有关）",
+    "zh": "按证据法术语表，不改"
+   }
+  ]
+ },
+ {
+  "en": "misrepresentation",
+  "zh": "虚假陈述",
+  "deprecated": [
+   "不实陈述"
+  ],
+  "find": [
+   "不实陈述"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "evidence",
+   "torts"
+  ],
+  "reason": "各科术语表都作“虚假陈述”，正文四百余处；“不实陈述”只剩四处，改从之。作谓语或定语的“陈述不实”“不实的宣传”是普通描述，不是译名，不改。"
+ },
+ {
+  "en": "case-in-chief",
+  "zh": "主诉举证",
+  "deprecated": [
+   "举证阶段"
+  ],
+  "find": [
+   "举证阶段"
+  ],
+  "subjects": [
+   "evidence",
+   "criminal",
+   "civpro"
+  ],
+  "reason": "刑法术语表 Case-in-Chief→主诉举证，刑法全科和 evidence F-3 都这样写；evidence 其余各章（B-1、D-1、D-2、E-1、F-1、G-2、H-2）的“举证阶段”在指一方的 case-in-chief 时改为“主诉举证”，第一次出现写成“主诉举证（case-in-chief）”。泛指“举证的过程”而不是这一术语的不改。"
+ },
+ {
+  "en": "believing death to be imminent",
+  "zh": "相信死亡迫近",
+  "deprecated": [
+   "相信自己即将死亡",
+   "相信自己马上就要死去",
+   "相信自己即将死去"
+  ],
+  "find": [
+   "即将死亡",
+   "马上就要死去",
+   "即将死去"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "G.3(f) 规则框和图作“相信死亡迫近”，F-3、G-2、G-3 同；F-2、G-4、G-6 的几处旧写法改从之。"
+ },
+ {
+  "en": "competency (of a witness)",
+  "zh": "作证资格",
+  "deprecated": [
+   "证人资格"
+  ],
+  "find": [
+   "证人资格"
+  ],
+  "subjects": [
+   "civpro",
+   "evidence"
+  ],
+  "reason": "civpro、evidence 术语表 Competency→作证资格。civpro J-1 讲 Fed. R. Civ. P. 32(d)(3)(A) 的两处“证人资格”改为“证人的作证资格”。"
+ },
+ {
+  "en": "probate",
+  "zh": "遗嘱认证",
+  "deprecated": [
+   "遗嘱检验"
+  ],
+  "find": [
+   "遗嘱检验"
+  ],
+  "subjects": [
+   "property",
+   "civpro"
+  ],
+  "reason": "civpro 术语表 Probate Exception→遗嘱认证例外，civpro 正文 28 处作“遗嘱认证”；property I-2 等处的“遗嘱检验（程序）”改为“遗嘱认证（程序）”。"
+ },
+ {
+  "en": "plat",
+  "zh": "分块平面图",
+  "deprecated": [
+   "分割图"
+  ],
+  "find": [
+   "分割图"
+  ],
+  "subjects": [
+   "property"
+  ],
+  "reason": "property 术语表 Easement Implied by Plat→依分块平面图默示的地役权，正文 36 处作“分块平面图”；K-1 等处的“分割图”改从之。"
  }
 ]

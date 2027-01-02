@@ -886,7 +886,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Cal. Evid. Code § 607 的条文和 People v. Roder (1983) 33 Cal.3d 491 的判旨无法联网核对。F.4 加州框新增的一句（推定事实是犯罪要件的，不能照 § 607 指示陪审团必须认定，只能作为允许性推论）依据的是记忆中的 Roder 判旨和 CALCRIM 使用说明对该案的引用，需要人工对照原文复核。Carella v. California, 491 U.S. 263 已在 LII 核对，该案的指示照 Vehicle Code § 10855、Penal Code § 484(b) 作出，并不含 § 607 的“引起合理怀疑”一语，引它只支持“针对犯罪要件的强制性指示违宪”。",
@@ -948,16 +949,29 @@
    "图 F-4（拆出来的第二张“法院的权限”图）“可以裁量”栏只有一条，栏内留白较多。这是按审稿人的方案拆的，没有另加条目；如果要补齐，正文里现成的有“在诉讼的任何阶段作出司法认知（FRE 201(d)）”和“刑事案件中指示陪审团可以作出允许性推论（须有合理联系）”。",
    "几处折行靠改文字解决不了，属于样式的共性问题：手机上表 F-3“争点自动保 / 留”；电脑上图 F-1、图 F-10 根节点的说明文字（“作 / 证”“争 / 议”“法 / 院”）；图 F-15 条目里的“上诉法 / 院”“认 / 知”。"
   ],
-  "en_open": [],
+  "en_open": [
+   "加州条文本轮没能全部再次联网核对：WebSearch 的共用额度在查完 Cal. Evid. Code § 771 和 § 777 两条（都与正文一致）后用尽，按要求没有绕过限制。§§ 451–453、457、459、600–607、641、646、662–664、667、669、765–767、773–776、1237 的表述与我掌握的条文逐条对过，没有发现出入，上一轮编辑也查证过其中的 §§ 453、457、459；但我的知识截止于 2026 年 6 月，无法排除 2026 年立法季通过、2027 年 1 月 1 日生效的修改。",
+   "LII 上没有的判例只能按通说核对：United States v. Jones（第六巡回法院，1978）、People v. Sanchez、People v. Roder。其中第 1129–1131 行“刑事案件一审是法官审理的，上诉法院可以首次认知”是从 Jones 的理由（陪审团有权不接受）反推出来的，没有找到直接的判例依据。",
+   "第 1295–1297 行说 FRE 301 采纳泡沫破裂（Thayer）理论，这是考试的通行说法，予以保留。立法史上并非纯粹的泡沫破裂理论：两院协商报告允许法院在对方提出反证后仍指示陪审团可以从基础事实作出推论。正文第 1339–1341 行已经写了“基础事实仍可支持推论”，实质上没有出入。",
+   "“交叉询问引出重要新事项的，法院必须准许再直接询问”（图 F-3、第 595–602 行）是备考资料的通行说法，FRE 611 没有明文，各法院多表述为法院的裁量；上一轮法律审稿人没有提出异议，保留。",
+   "同一英文对应两个中文的有两处，是两个不同的概念，我认为应当保留，请统稿确认：personal knowledge 在 FRE 602 的意义上译“亲身知识”（术语表），在司法认知部分指法官私下知道的事，中文原文是“法官的个人知识／个人见闻”（第 193、1058–1067、1179 行）；conclusive 在 FRE 201(f) 处中文原文是“确定的事实／终局的”，在推定部分是“结论性推定”。",
+   "统稿时请注意第 863 行和第 935 行的“非当事人的证人”（nonparty witnesses，指不是当事人的证人）。术语决定表把“非当事人”统一为“案外人”，机械替换会变成“案外人的证人”，意思就错了，这两处需要人工处理。"
+  ],
   "glossary": [
    {
     "zh": "心理状态",
     "en": "Mental State",
     "reason": "建议新增一条，不是改现有条目。术语表只有 State of Mind → 心理状态，那是 FRE 803(3) 的用语；FRE 704(b) 的条文用语是 mental state or condition，F-1 和 F-2 都照条文标 mental state。两条并存（像 Past Recollection Recorded 和 Recorded Recollection 那样），以后核对时不会再把它当作与术语表不一致。编辑报告的另一处（recorded recollection）术语表里已有对应条目，不用改。"
+   },
+   {
+    "zh": "心理状态",
+    "old": "State of Mind",
+    "en": "State of Mind / Mental State",
+    "reason": "沿用上一轮编辑的建议，属于补充而不是改错：术语表只有 State of Mind → 心理状态（FRE 803(3) 传闻例外的用语）。本章第 119 行讲 FRE 704(b)，条文用语是 mental state or condition，正文写“心理状态（mental state）”是对的。建议术语表给“心理状态”补上 Mental State 这一英文（或另列一行），免得统稿时把正文误改成 state of mind。"
    }
   ],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 117,
   "cond_unsure": [],
   "cond_notes": [],
@@ -986,7 +1000,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "People v. Chatman (2006) 38 Cal.4th 344, 377–384 和 People v. Melton (1988) 44 Cal.3d 713, 744：加州判例在本环境无法在线核对。F.5 加州框的写法（检方问被告其他证人是否在撒谎，加州不一概禁止；被告亲历有关事件、可能知道对方证人为何说谎或弄错的，法院可以裁量准许；提问只是争辩或只会引出无关、猜测性回答的不准许；Chatman 把 Melton 区分为不了解实情的人评价他人陈述）凭记忆写成，我的记忆与审稿意见一致，仍需人工对照判决原文。",
@@ -1057,7 +1072,14 @@
    "其他文件里同一术语的旧写法（不在本次修改范围）：“凯利-弗莱标准”还在 A-1 第 453、1104 行和 P1-1 第 154 行；new scientific technique(s) 在 0-1 第 309 行、F-1 第 225 行、P1-1 第 154 行写作“新的科学方法”，本文件统一为“新的科学技术”；“放弃（waiver）”还在 F-3 第 568 行、G-6 第 338 行、H-2 第 183、426 行，术语表是“弃权”。",
    "截图里的图号比审稿意见里的图号大一号（例如意见里的图 F-27 现在显示为图 F-28），是 F 章前面的文件多了一张图所致，与本文件的改动无关；本报告按图题指称。"
   ],
-  "en_open": [],
+  "en_open": [
+   "加州法条只能看到搜索摘要，看不到原文。本次用 WebSearch 复核、两个以上来源一致的有：Evid. Code § 710（仍是未满 10 岁；把年龄提高到 11 岁的 AB 1742 已于 2024-02-01 未获通过）、§ 801.1（general civil case，2024-01-01 生效，(b) 款保留“达不到合理可能性”的证言）、Penal Code § 29、§ 795、§ 1341、§ 721(b)(3)、§ 703.5 的主体规则和家事调解除外，以及 Chatman、Sargon、Sanchez 的判旨。§ 703.5 的四项例外在摘要里被截断；§§ 702、800、403(a)(2)、870、813、1416、703、704、1150、1261、720、722(b)、730、805、351.1、1107、Code Civ. Proc. § 657(2)，以及 Melton、Anderson、Lewis、Hutchinson、Kelly、Stoll、Leahy、Vang，这一轮没有逐条再搜，按通说和我自己的了解判断无误。没有搜到 2025、2026 年修改上述条文的法案，但搜索不能排除遗漏；统稿时建议对照 leginfo 原文或 Judicial Council 的 2025、2026 年立法摘要再核一遍。",
+   "Bullcoming v. New Mexico 在 LII 上打不开（三个地址都是 404）。“由没有参与检验的分析人员代替出庭（surrogate testimony）不满足对质权”这一点，是通过 Smith v. Arizona 判词对该案的复述核对的，没有看到该案原文。",
+   "跨章译名不一致，本文件内部一致，这一步没有改：self-defense 在本文件和证据法多数章节写“正当防卫”，刑法科目的术语表和 criminal F.4(a) 的标题写“自卫”，本文件 1320 行正好交叉引用到那里；new scientific techniques 在 F-1:225 还写“新的科学方法”，A-1:453 写“科学技术证据”；Advisory Committee's Note 各章有“说明”“注释”“修订说明”三种写法，本文件统一为“咨询委员会说明”。留给每科统稿处理。",
+   "两个规则框的英文超过 520 个字符，检查脚本列为提示（374 行 F.6 约 680 字符，879 行 F.7 约 536 字符）。两处都是条文列举式的规则（FRE 601、605、606 的三组规则；FRE 702 的资格加四项条件），与中文规则框逐项对应，再压缩就要丢要件或者与中文对不上，所以保留。是否接受由统稿决定。",
+   "手机上图表里的中文词被拆到两行（例如图 F-40 的“普遍／接受”，加州专家证言对照表行名的“被告的心／理状态”）。这是渲染层 text-wrap: balance 的共性问题，不是本文件的文字能稳妥解决的，没有处理。",
+   "本文件之外的线索，供其他章节复核：搜索摘要显示 AB 2556（Stats. 2026, ch. 50，2026-06-30 签署）修改了 Evid. Code §§ 782 和 1103，内容是性侵案件中敏感证据的处理，生效日期摘要里没有写，按惯例是 2027-01-01。与 F-2 无关，涉及 D 章的品格证据和被害人可信性，我没有核实原文。"
+  ],
   "glossary": [
    {
     "zh": "不属于传闻的陈述",
@@ -1070,10 +1092,22 @@
     "old": "State of Mind",
     "en": "State of Mind（传闻例外 FRE 803(3) 的语境）；另增一条 Mental State（FRE 704(b)、Cal. Penal Code § 29 的用语）",
     "reason": "术语表只有 State of Mind 一条。F.7 讲的是 FRE 704(b) 的 mental state or condition 和加州 Penal Code § 29 的 required mental states，条文用语不是 state of mind，正文按条文写 mental state。建议术语表增补这一条并注明各自的语境，否则统稿时会被当作与术语表不一致。"
+   },
+   {
+    "zh": "不属于传闻的陈述",
+    "old": "Statements Excluded from Hearsay",
+    "en": "Statements That Are Not Hearsay（并入 Hearsay Exclusion 一条，不再单列）",
+    "reason": "术语表里 Hearsay Exclusion 和 Statements Excluded from Hearsay 两条英文对同一个中文，违反一个中文对一个英文。FRE 801(d) 的标题是 Statements That Are Not Hearsay，教材和判例的通行简称是 hearsay exclusion；Statements Excluded from Hearsay 不是条文或判例的用语。本文件 303、305 行用的是 hearsay exclusions，保留。"
+   },
+   {
+    "zh": "心理状态",
+    "old": "State of Mind",
+    "en": "State of Mind；Mental State（FRE 704(b)、Cal. Penal Code § 29 语境）",
+    "reason": "术语表只有 State of Mind，那是 FRE 803(3) 传闻例外的用语。FRE 704(b) 的原文是 mental state or condition，Cal. Penal Code § 29 是 required mental states；本文件 F.7 讲刑事被告心理状态的各处都用 mental state，是条文用语，正文保留。建议术语表给“心理状态”补上 Mental State，或者分列两条并注明各自的语境。"
    }
   ],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 113,
   "cond_unsure": [],
   "cond_notes": [],
@@ -1738,7 +1772,8 @@
    "recheck",
    "enrich",
    "law-en",
-   "integrity"
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "Maryland v. Craig 的必要性门槛（G.4“当庭对质的两项保障”）：正文沿用原有的“严重的精神伤害，而不只是紧张或者不情愿”，现写成充分条件（“法院认定……的，即属确有必要”）。判决原文只要求精神伤害 more than de minimis，没有确定最低标准，还要求伤害来自被告在场而不是法庭环境本身。是否把最低门槛和这一点写进正文，请人工决定。",
@@ -2019,7 +2054,8 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "integrity"
   ],
   "open_zh": [
    "H.3 律师本人写的访谈笔记（唯一目击者已去世）：现在按刷题要点 EVI-0166、CIV-0256 给出考试结论（笔记中记录证人所述事实的部分提供，律师的印象遮去），并写明最高法院在 Upjohn 中没有表态、下级法院有的认为绝对不得取得。Upjohn、Hickman、Rule 26(b)(3) 及 1970 年咨询委员会注释已在 law.cornell.edu 核对；法律意见引用的 In re Grand Jury Investigation, 599 F.2d 1224 (3d Cir. 1979) 命令提供已去世雇员的访谈备忘录一节无法核对。“考试按这一结论作答”这个判断建议人工确认。",

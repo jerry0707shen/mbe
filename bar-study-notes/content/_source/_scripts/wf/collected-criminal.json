@@ -135,7 +135,8 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "integrity"
   ],
   "open_zh": [
    "United States v. DeCoster（第八巡回上诉法院，2016）：正文写“联邦上诉法院维持过对负责高管判处的三个月监禁，前提是地区法院认定两名高管有过失”。LII 不收录巡回法院判决，这句话依据审校意见和记忆，未能核对原文；请人工核对判决书，尤其是三份意见各自对“过失”前提的表述和刑期。（同一段中 Park 案只判罚金、可责性的论述、无力防止的抗辩及举证分配、21 U.S.C. § 333(a)(1) 的一年刑期，已在 LII 核对无误。）",
@@ -361,7 +362,8 @@
    "enrich",
    "law-en",
    "integrity",
-   "figure"
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "C-2.md 需要跟进：C.4 加州框仍只写 Estes 规则，没有限定最初的取得必须是盗窃（含骗取占有），与 C-1.md 加州框的 People v. Williams（2013 年）结论表面上相反；C.8 引的 People v. Williams 是 2001 年的攻击罪案件，仍未注年份（M-1.md 还有第三个同名案件）。C-2.md 补上以后，可以在 C-1.md 加州框恢复“见 [[C.4]]”。",
@@ -422,7 +424,16 @@
    "两处对通说的概括照中文译出，教科书之间说法不完全一致：附条件买卖 the better view treats it as false pretenses（中文“较有力的见解仍按诈骗取财处理”）；放弃作为未遂的抗辩 most jurisdictions do not recognize it even there（中文“多数法域连这也不承认”）。",
    "几个译法需要复核：小标题 Receiving Distinguished from Conspiracy and Complicity（收受赃物与共谋、共犯、事后从犯的区别）和 Loss of Stolen Character（赃物性质的丧失）；“权利凭证”写作 written instruments embodying a chose in action（短语出自 *Bell v. United States*，但中文的“权利凭证”还包括契据）；“遗产管理人”写作 personal representatives；修车厂的留置权写作 possessory lien；`Cal. Penal Code § 473(b)` 里的“汇票”写作 money order（条文列举的是 check, bond, bank bill, note, cashier's check, traveler's check, money order，没有与“汇票”一一对应的词）。",
    "false token 在定稿中文里对应两个不同的词：`MPC § 223.7` 的“假代币”和 `Cal. Penal Code § 532(b)` 的“虚假凭证”。两处都照各自条文的含义保留了中文，英文相同；统稿时可以考虑是否统一或加说明。",
-   "上面那条 MPC § 224.1 更正的核对程度有限：依据是两部照抄 MPC 表述的州法的检索摘要加上对 MPC 条文的记忆，没有看到 MPC 官方文本。如果复核发现 MPC 原文不是 fraud or injury，应把中文恢复为备份原文，并把对应的英文句改回 facilitating a fraud by another。"
+   "上面那条 MPC § 224.1 更正的核对程度有限：依据是两部照抄 MPC 表述的州法的检索摘要加上对 MPC 条文的记忆，没有看到 MPC 官方文本。如果复核发现 MPC 原文不是 fraud or injury，应把中文恢复为备份原文，并把对应的英文句改回 facilitating a fraud by another。",
+   "WebSearch 这一轮的额度已经用完，两次调用都被拒绝，也没有改用其他办法检索。加州法条（Cal. Penal Code §§ 484、487、488、490a、490.2、490.3、496、470、473(b)、476a、532(b)、666.1，Veh. Code § 10851）和判例（Ashley、Williams、Avery、Davis、Page、Cooper）这次只凭记忆核对，没有看到官方文本。2025–2026 年的修法没有查实：AB 2943 对 § 487 合并计算数额的规定、2026 年提出的公职人员盗窃和铜线盗窃法案是否通过、§ 490.2 和 § 666.1 是否又有修改。正文没有据此改动，需要有人对照官方条文确认 2027-01-01 的现行文本。",
+   "MPC 原文在 Cornell 上没有。这次改动的 § 223.1(2)(b)、§ 223.2、§ 223.5、§ 223.8、§ 224.1(2)、§ 224.2 和编辑对 § 224.1(1) 的更正，都是凭对条文的记忆核对，与审稿人引用的几部照搬 MPC 的州法一致，但没有逐字对照官方文本。",
+   "渲染层的两个问题这一步改不了（只能改 C-1.md）：手机上 8 张图题把中文词拆开；图 C-10、C-15 的节点里英文前面的最后一个汉字被甩到下一行。图表编辑在第 140 行和第 178 行的意见里给了 tools/lib/render.mjs 和 tools/lib/diagram.mjs 的具体改法，并说在临时副本里试过，建议并入“图表渲染的共性毛病”一起处理。",
+   "五张要件图（图 C-5、C-13、C-16、C-19、C-25）是按“渲染层不改时”的办法改的内容，中文解释移到了图注。以后渲染层如果按图表编辑的办法改了，可以考虑把解释放回各框，手机上更方便。图 C-19 和图 C-20 里两处“或者”是为了让电脑上的折行落在词与词之间，按这台机器的字体试排有效，换一种字体可能又折回原样。",
+   "false token 在本文件里对应两个中文：MPC § 223.7 的“假代币”和 Cal. Penal Code § 532(b) 的“虚假凭证”，各自切合条文的含义，没有改；是否统一或在术语表里分列两义，留给统稿。",
+   "术语表是“Merger 合并”，而本文件里“合并”专指合并立法（consolidation），merger 写作“并入”“互不吸收”，与 C-2、D-1 的行文一致。术语表的英文没有问题，所以没有列进 glossary，统稿时留意这个中文译名的冲突。",
+   "跨文件的译名不一致，都不在这一步可以改的范围：content/criminal/A-2.md 把 recklessly 写作“轻率”，术语表和 A-1、B-1、C-3 都是“鲁莽”；本文件的“遗产管理人（personal representatives）”在 content/glossary/property.tsv 里是“遗产代理人”。",
+   "编辑提出的两处对通说的概括照原样保留：附条件买卖 the better view treats it as false pretenses；放弃 most jurisdictions do not recognize it even there（与 D.1(a) 的写法一致）。教科书之间说法不完全一致，没有查到可以逐字核对的来源。",
+   "编辑提出复核的几个译法没有改：小标题 Receiving Distinguished from Conspiracy and Complicity 和 Loss of Stolen Character，possessory lien，§ 473(b) 的 money order 对“汇票”。“权利凭证”的括注仍是 written instruments embodying a chose in action，比中文窄（中文还包括契据），只在英文规则句里补了 deed。"
   ],
   "en_open": [],
   "glossary": [],
@@ -661,7 +672,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "共谋对附随情况的“传统规则”（目标犯罪对年龄实行严格责任时，共谋者仍须对年龄有认识；误信已达同意年龄的不成立共谋法定强奸）依据的是 Barbri 等备考资料的讲法，凭记忆写成，Cornell LII 查不到出处；MPC § 5.03 评注对附随情况有意留白也是凭记忆（正文没有写这一点）。*United States v. Feola* 的判旨和对红绿灯问题的保留已在 Cornell 核对。D.3 新加的“题目没有给出法条或另作说明的，按传统规则作答”建议人工确认。",
@@ -711,10 +723,21 @@
    "英文编辑的其余疑点：Powell 之后不少联邦法院放弃一致性规则，与我了解的情况一致，没有逐一核对各巡回法院；Mens rea alone is not punishable 保留未改；术语表里没有的术语（target offense、completed offense、dangerous proximity test、last act test、unequivocality test、hybrid / pure legal impossibility、inherent impossibility、rule of consistency、protected class rule、tacit agreement、continuing offense、co-conspirator statement、acts of concealment、jurisdictional fact）仍未入表，是否补充请统稿人决定。",
    "临时文件方面有一处需要说明：处理过程中我误把共用的临时目录 /tmp/claude-0/s/947319725202/scratchpad/lii 当成自己的目录，覆盖过其中别的任务留下的 totext.py，并对目录里全部 html 跑了一遍转换，期间可能短暂覆盖过别的任务的若干 .txt。事后核对，totext.py 和这些 .txt 都已被对方的脚本重新写回，没有留下我的版本；目录里还留着我下载的 5 个 LII 判决 html（364_587、328_640、420_770、420_671、148_197），没有删。此后的临时文件都放在我自己的目录 /tmp/claude-0/s/947319725202/scratchpad/crimD1-review-7f3a 里。"
   ],
-  "en_open": [],
+  "en_open": [
+   "MPC 条文在 LII 上查不到原文，正文里 § 5.01(1)(2)(4)、§ 5.03(5)(6)、§ 5.04、§ 5.05(1)(2)(3)、§ 1.07(1)(b) 都是不加引号的转述。§ 5.01(4)、§ 5.05(3) 的原文有法学院案例教材和州议会资料的检索摘要印证；§ 5.05(2) 的 shall/may 和适用前提只有一份州议会资料的摘要加通说印证；§ 1.07(1)(b) 的原文没有查到。统稿时如能拿到 ALI 文本，请再核一次。",
+   "第 461-463 行“重新掂量刑罚的后果或临阵胆怯而彻底收手，按 MPC 的评注仍是自愿放弃”：评注原文没有查到，只有二手资料的相近说法（change of heart、timidity、lack of perseverance）。这是教科书普遍转引的内容，正文按通说保留，没有加引号。",
+   "加州（第 1124-1126 行）：§ 188(a)(3)、People v. Gentile、SB 775 对帮助犯的效果有多个来源印证；专门针对“共谋者”依自然而可能的后果规则承担谋杀、谋杀未遂责任是否同样被取消，没有查到直接来源（CALCRIM No. 417 的现行文字没有看到）。正文按“§ 188(a)(3) 适用于一切参与犯罪的人”的通说保留。",
+   "加州法条和陪审团指示的时效：§§ 21a、182、184、654、663、664 在 2025-2026 年没有查到修订，但只凭检索摘要不能排除；CALCRIM No. 420 的内容与通说一致，几处英文用语（truly and affirmatively reject the conspiracy、by word or deed、failure to act）检索摘要没有给出逐字原文，正文里都没有加引号。",
+   "州法院判例 People v. Rizzo、People v. Jaffe、People v. Dlugash、People v. Lauria、People v. Superior Court (Decker)、People v. Swain、In re Cruz、People v. Gentile 在 LII 上没有全文，只按通说和检索摘要核对了案情和结论，没有逐字核对判词。",
+   "“共谋与未遂不合并、可以同时定罪”作为联邦法院和多数州的通行规则（第 55、96、947-949 行）：这是备考资料的通说，没有找到一手来源印证各州的做法。",
+   "译名：本章已全部用“鲁莽”（术语表 Recklessly 鲁莽，共 13 处）。本科目目前只剩 criminal/A-2.md 还在用“轻率”（33 处），请统稿时统一。",
+   "拼写：刑法科目（A-2、D-1、E-1）一律写 co-conspirator，证据法科目和证据法术语表（Coconspirator Statement 共谋者的陈述）按 FRE 801(d)(2)(E) 写 coconspirator。本章第 991、993、1002 行的 co-conspirator statement(s) 与本章其余各处保持一致，没有改；是否全书统一，请统稿决定。",
+   "术语表 criminal.tsv 没有收本章用到的下列术语，是否补收请统稿决定（现有条目不需要改）：target offense 目标犯罪、completed offense 既遂罪、dangerous proximity test 危险接近检验、last act test 最后行为检验、unequivocality test 明确性检验、hybrid legal impossibility 混合型法律不能、pure legal impossibility 纯粹的法律不能、inherent impossibility 固有不能、rule of consistency 一致性规则、tacit agreement 默示协议、continuing offense 持续犯、acts of concealment 掩盖行为、jurisdictional fact 管辖性事实。",
+   "图的外观：电脑版有几处中文词在换行处被拆开（图 D-3、D-5、D-8、D-13、D-16），是全书渲染的共性问题，figshots 量不出来，没有在本文件里处理。图 D-12 根节点的注写作“impossibility 犯罪客观上不可能完成”（用空格不用全角冒号）：我试过改成冒号，电脑版冒号会落到第二行行首，所以保留修订者的写法。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 84,
   "cond_unsure": [],
   "cond_notes": [],
@@ -739,7 +762,8 @@
    "final",
    "fill",
    "inventory",
-   "condense"
+   "condense",
+   "ccheck"
   ],
   "open_zh": [
    "MPC § 5.01(3) 的条文和适用范围是凭记忆写的，LII 不收 MPC，无法联网查证。需要人工对照条文和官方评注确认四点：(1) 对方是卧底或假意答应的人时照样适用（条文说“即使对方既没有实施也没有着手”，E.1 的例题也这样用）；(2) 提供被害人的照片和行踪属于“帮助”；(3) 预付酬金不算帮助，笔记把它留在“法院有分歧”一档；(4) “单纯的请求和许诺报酬不在此列”，依据是 § 2.06(3)(a) 把教唆和帮助分列两项、教唆另由 § 5.02 处理。",
@@ -845,13 +869,32 @@
    "Wharton 规则的扩展适用，本文件写“行贿与受贿、赌博”，E-1.md 写“行贿受贿和违禁品买卖”，没有改，留给统稿。",
    "只改了 /home/user/mbe/bar-study-notes/content/criminal/D-2.md；原文备份在 /tmp/claude-0/s/947319725202/scratchpad/condense/criminal/D-2.before.md；没有运行 tools/build.mjs，没有提交。"
   ],
-  "cond_open": [],
-  "cond_altered": [],
-  "cond_restored": 0,
-  "cond_verdict": null,
+  "cond_open": [
+   "字数 7497（D.4 3357，D.5 含 D.5(a) 4140），在 6600 到 7500 之内，但贴着上限，高于目标 7100。118 条、8 个 A 例题、5 张表的全部行都在，文件里已经没有成段的重复讲解；再压只能照清单的后备顺序把例题「中介与三名借款人」「请保安留门」改成正文段落，我没有做。",
+   "下列条目现在只写在图里（符合“删重复”的要求，我没有搬回正文），后面的环节改图的文字时不能删：D.4-07（只看犯罪的定义；两人合伙入室盗窃不适用）、D.4-09 的一般表述（立法表明另行处罚的，规则让位、并罚）、D.4-11（目标犯罪照常处罚），都在流程图「Wharton 规则的适用步骤」；D.4-37（不要求相识、见面、同时加入或参与每一次行动）在要件图「同一个共谋的认定：共同利益」；D.5-22（亲自踩点、携工具到场可能另行成立未遂）在阶梯图和例题「请保安留门」；D.5(a)-01、-02 在规则框和时间线图。另外，Kotteakos 一段只写“定罪被撤销”，前提“偏差损害被告的实质权利”只留在「共谋的个数」起诉与审判一项（同一判例）。",
+   "本文件压成“一句加引用”的内容依赖 D-1.md 和 E-1.md，这两个文件还在被别的步骤压缩。我核对时下列内容都还在，那边不能删：[[D.3]] 的夫妻与法人、双边说与单边说、外显行为（MPC § 5.03(5)）、Pinkerton 规则的条件、退出（MPC § 5.03(6)）；[[D.1(a)]] 的“自愿”与“完全”；[[D.2]]「共谋与教唆中的不能犯」；[[D.1]] 加州框里 Decker 的案情；E-1.md 的 [[E.1]]「不成立共犯的人」、[[E.1(a)]]「撤回鼓励」「退出的效果」、[[E.2]]、[[E.3]]。D.5 的「与中国法的对照」整框删去，我没有恢复（属于背景材料）；它的要点（美国法把教唆规定为独立罪名，请求他人犯罪即已构成犯罪）现在只在 D-1.md 章首的对照框里，那一句要留。",
+   "跨文件不一致，留给统稿，本次没有改：Wharton 规则的扩展适用，本文件写“行贿与受贿、赌博”，E-1.md [[E.1]] 写“行贿受贿和违禁品买卖”；necessary party 的译名，本文件和 E-1.md 是“必要参与方”，D-1.md [[D.3]]「主体上的其他限制」是“必要参与人”。",
+   "加州法条打不开原文，以下只有检索摘要，列为需要复核。Cal. Penal Code § 653f：Justia 的 2024 年法典文本和 CALCRIM No. 441 一致，(a)(b)(c) 项须两名证人或一名证人加佐证，(d)(e)(f) 项须一名证人加佐证，正文“对其中多数犯罪”与此相符；没有检索到 2025、2026 年对 § 653f 的修正（2025 年的 AB 379 改的是 § 647、§ 653.25 等），但检索不完整。People v. Saephanh 的结论有两个来源印证。Decker 否定 Adami：恢复谋杀未遂指控的结论有多个来源印证，“disapproved”的原话只见于二手摘要。这几处正文都没有改动。",
+   "压缩前就有、不是这次压缩造成的：15 个 #### 小标题没有英文名，双边说、单边说、外显行为、事实不能、接近检验、实质步骤检验等借自 D-1.md 的术语在本文件两个 ## 节里没有英文；加 --en2 检查报 15 处错误、12 处提示。备份与 HEAD 相同，也是这样。按任务指定的命令（不带 --en2）检查通过，我没有动，留给英文环节。",
+   "说明（不是问题）：图 11 张、表 5 张、规则框 3 个，压缩前后相同，表的行数不变；图里只有两处图注改了文字，意思没有变。11 张图前面都有引出语；表「四种责任中的放弃与退出」的引出语被删（表不要求），没有恢复。编辑列出的 9 处没有把握的地方逐一核过，除上面改正的以外都可以接受。联邦部分对照 Cornell LII 原文核过，没有发现错误：18 U.S.C. § 373(a)(b)(c)、Gebardi、Holte、Iannelli、Kotteakos、Blumenthal、Braverman、Ocasio、Hansen。只修改了 /home/user/mbe/bar-study-notes/content/criminal/D-2.md，共三处；下载的网页和脚本在 /tmp/claude-0/s/947319725202/scratchpad/rev-crimD2-Ayiw6b 。"
+  ],
+  "cond_altered": [
+   {
+    "where": "D.5 易错点「向卧底提出请求后的罪名」第一段末句（D.5-37）。原文是“教唆也不成立”；压缩稿照清单的转述写成“只有……才”，把一种例外写成了唯一的例外，与同节辩解表矛盾（法律不能是抗辩；普通法下请求没有到达对方的教唆不成立）。",
+    "was": "只有被告本人是目标犯罪不予处罚的一方（如只处罚出售时的买方，见 [[D.4]]）时，教唆才不成立。",
+    "now": "被告本人是目标犯罪不予处罚的一方（如只处罚出售时的买方，见 [[D.4]]）时，教唆也不成立。"
+   },
+   {
+    "where": "D.5(a)「对方答应以后的放弃」共犯一项（D.5(a)-20 后半）。这句话原是例题「劝阻失败」的分析，前提是乙没有表态、两人没有协议；例题删去后它成了“对方答应以后”标题下的一般规则。对方答应过的，共谋已经成立，退出共犯关系免不掉共谋罪（同一列表的共谋一项、对照表共谋行、E-1.md「退出的效果」都这样写），“只定教唆”不对。",
+    "was": "可以主张已经退出共犯关系；退出成立的只定教唆，不成立的作为共犯对目标犯罪负责，教唆并入该罪。",
+    "now": "可以主张已经退出共犯关系。退出成立的不对目标犯罪负责，只定教唆（对方答应过的定共谋）；不成立的作为共犯对目标犯罪负责，教唆并入该罪。"
+   }
+  ],
+  "cond_restored": 2,
+  "cond_verdict": "ok",
   "cond_size": [
    11146,
-   7476
+   7497
   ],
   "overview_open": []
  },

@@ -156,7 +156,10 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "A.5 加州框对 CCP § 872.710(c) 考虑因素的转述（税费和修缮的负担是否使占有权益不堪重负、土地的性质及其变化、各项地产设立时的情况及此后的变化、法院认为重要的其他因素）是凭对条文的记忆改的，已删去条文没有的“设立人的意图”；LII 不收加州法典，未能对照原文，建议人工核对条文措辞。",
@@ -422,7 +425,9 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "C.2 将来起租的一年期口头租约：现在不标多数、少数，写成“一部分州（加州在内）适用一年条款，另一部分州只看租期本身”，与 contracts:C.10(a) 一致。依据都只凭记忆，LII 不收录重述和州法，未能核对原文：Restatement (Second) of Contracts § 125(4)；加州 Cal. Civ. Code § 1624(a)(1)、(a)(3) 和 Wickson v. Monarch Cycle Mfg. Co.（Cal. 1900）；纽约 Young v. Dake。需人工核对 § 125(4) 的原文，以及加州是否确属从订约之日起算的一类。",
@@ -547,7 +552,9 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "Restatement (Second) of Torts § 358(2)（以及 § 353(2)）：出租人积极隐瞒潜在瑕疵的，责任持续到承租人实际发现并有合理机会采取防范措施之时。已按法律核查意见改正，并与侵权法分册 C.13 的表述一致，但 Cornell LII 不收录重述，没有对照原文。",
@@ -988,7 +995,9 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "E.7 排他性的认定：正文新增“文件没有排他用语时，法院可以从权利的性质和设立时的情形认定排他”，例子是电力、电信线路的在人役权（电力公司让有线电视公司在已有线杆上加挂线缆）。依据是 Henley v. Continental Cablevision (Mo. Ct. App. 1985) 等州判例和《第一次财产法重述》§ 493，都凭记忆，LII 不收录，没有查到原文。“法院也多认定”这一程度的说法是否合适，请复核。",
@@ -1118,7 +1127,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "`UCC § 9-334` 的顺位规则不含知情要件，这一点已对照 LII 上的条文 (c) 至 (f) 核实，但 Official Comment 在 LII 上查不到。正文现在写“未作附着物登记、又不符合其他例外的，即使对方知情，担保权益也劣后”，建议对照 Official Comment 或判例复核这句话是否说得过于绝对。",
@@ -1215,10 +1225,20 @@
    "本轮没有提到的几处原有图中文字仍有词被拆在两行，属于全书共性的折行问题，没有动：图 F-1（手机）“拆除损 / 害”“附着物登 / 记”；图 F-5（手机）标签“终身地产 / 人安装”；图 F-6“推定 / 附着”；图 F-8（手机）“周期性 / 租赁”“无法预知 / 的”；图 F-9“遗产代理 / 人”；图 F-13“权 / 益不适用 20 天宽限期”和（手机）“担保权 / 人 secured party 胜出”；图 F-14“定期租赁按 / 期届满”。",
    "图中文字的断行是按 1280 和 390 像素两种宽度下的实际排版调的，其他宽度下可能不同。"
   ],
-  "en_open": [],
+  "en_open": [
+   "“in a signed record”（§ 9-334(f)(1)；正文第 615–622 行和图 F-12）：LII 上的 UCC 条文仍是 authenticated record。signed record 是 2022 年 UCC 修正案的用语，只通过检索摘要在加州现行条文上得到印证（Cal. Com. Code § 9334，2024 年 1 月 1 日生效；Justia 与 public.law 的摘要一致），没有看到修正后的官方文本；未采纳修正案的州仍是 authenticated record。正文保留 signed record，中文已注明“2022 年修订前称 authenticated record”。",
+   "加州条文（Cal. Civ. Code §§ 660、1013、1013.5、1019；Cal. Code Civ. Proc. §§ 871.1–871.7、741；Cal. Com. Code § 9334）打不开官方原文，只有检索摘要互相印证（Justia、FindLaw、public.law 一致），没有检索到 2025–2026 年通过的修正。加州框里的英文都是转述，没有加引号。",
+   "*Teaff v. Hewitt* 的三项标准（annexation、adaptation、intention）按通说转述，州法院判决在 LII 上查不到原文。",
+   "术语表：“随土地移转”在 content/glossary/property.tsv 里对应 Run with the Land（讲契约随土地移转），本章讲附着物用的是 pass with the land。两个说法在各自的场合都对，直接替换术语表条目会影响讲契约的各章，所以没有列入应改条目；统稿时请决定是否为附着物另加一条 Pass with the Land。另外，本章的推定附着 constructive annexation、安装人 annexor、附着物登记 fixture filing、购置款担保权益 purchase-money security interest、建筑贷款按揭 construction mortgage、善意改良人 good-faith improver、作物原则 doctrine of emblements 在术语表里都没有条目。",
+   "跨章统一：reasonable rental value 的中文各章不一（本章正文和图 F-10 用“合理租金”，C-1、C-2、E-2 用“合理租值”，A-2 用“合理租金价值”）；本章写 reenter，C-1 的作物原则一句写 re-enter。留给统稿统一。",
+   "没有一手来源可以核对的几处概括，按原文保留：改良人成文法“多数州”及其通常条件（善意、权利外观）；租约被没收后拆除权是否消灭的判例分歧；承租人另订新租约而未保留拆除权的旧规则“现代判例多已放弃”；周期性租赁在考试中按租期不确定适用作物原则；“部分法院”认为已成熟待收割的作物不随土地移转。",
+   "图 F-7（口头十年租约的时间线）“第 10 年末”一格的英文说明是 holdover tenant。例题的分析走的是另一条路：口头十年租约违反反欺诈法，自始成立周期性租赁，十年过后“这一租赁仍然存续”，按这条路乙并不是严格意义上的逾期占有人；按另一种说法（口头约定的期限届满时租赁终止，继续占有并收租后成立新的周期性租赁）才是。两条路结论相同，正文第 336 行也把两种情形并列，所以保留；如要更严谨，可把这一格的说明改成只写事实（如“原定的 10 年已过”）。",
+   "篇幅规范：规则框的英文是三句、519 个字符（ENGLISH.md 写的是“一到两句”），营业附着物的定义因此用了括号里的短写法 (chattels annexed for business use)，完整的定义在第 302 行；正文另有 10 条英文是三句（第 92、114、165、413、485、723、766、822、842、879 行），十余句超过 35 个词，多数贴着条文写（§ 9-334(d)、(e)(1)、(f)，§ 9-604(d)，Cal. Civ. Code §§ 660、1019、1013.5 等）。中文对应的段落或列表都是三点，三位审稿人没有提出异议，拆开会割裂要件，所以没有动；如果统稿要严格执行“一到两句”，需要另行处理。",
+   "图中仍有个别词被拆在两行，是 reader.css 里图表统一用 text-wrap: balance 造成的全书共性问题（待办“图表渲染的共性毛病”），没有逐张调字数：电脑和手机都有的是图 F-6“（推定 / 附着 constructive annexation）”、图 F-9“遗产代理 / 人”、图 F-13 第 4 步说明“权 / 益不适用 20 天宽限期”、图 F-14“定期租赁按 / 期届满”；只在手机上有的是图 F-1“拆除损 / 害”“附着物登 / 记”、图 F-5 标签“终身地产 / 人安装”、图 F-8“周期性 / 租赁”“无法预知 / 的”、图 F-13“担保权 / 人 secured party 胜出”；表 F-2 在手机上各列较窄。都不影响阅读，没有截断或重叠。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 59,
   "cond_unsure": [],
   "cond_notes": [],
@@ -1496,7 +1516,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "加州“as is”条款：加州框新增的一项（卖方明知瑕疵而不告知属于欺诈，免除自己欺诈责任的约定无效，针对特定瑕疵的免责声明不能代替如实告知）依据 Cal. Civ. Code § 1668、§ 1572(3)、§ 1710(3)、§ 1102(c) 和 Lingsch v. Savage (1963) 213 Cal.App.2d 729，都是凭记忆写的。本环境只能访问 law.cornell.edu，那里没有加州法典和加州判例，原文未能核对。",
@@ -1556,17 +1577,33 @@
    "留给统稿决定的译名：（1）本章和合同法各章都写“罚金（penalty）”，术语表（property、contracts）是“惩罚性违约金”；（2）H.10 全节以“as is”条款为行文用语，术语表是“按现状出售条款”，现在只在定义处注明；（3）“定金”的术语标注是 earnest money，英文规则句和例题里也用 deposit；（4）“实际交割规则（actual-closing rule）”是编辑自拟的描述性说法，英文规则句用判例名 Ellsworth Dobbs 和 minority rule 指称，没有查到更通行的固定名称。",
    "排版上没有再处理的几处：图 H-24 中间一栏的标题在电脑上折成两行（两种改法都会让这一栏的栏头比左右两栏高一行）；表 H-12 第一列变窄后，电脑上第 1 行行名在“明知”中间折行；图 H-38 手机上“no knowledge：卖 / 方不知道瑕疵存在”、图 H-28 手机上“登 / 记”等中文词被拆行，是均衡折行造成的共性问题，改文字解决不了。"
   ],
-  "en_open": [],
+  "en_open": [
+   "本轮 WebSearch 的额度已经用完，加州法条没能再独立核对一遍：Civ. Code §§ 1102、1102.3、1102.13、1492、1624(a)(4)、1657、1668、1675–1678、1710.2、2079、2079.14、3050、3275、3307、3387、3389、3391、895 以下、941、943、945，Bus. & Prof. Code § 10136；Restatement (Second) of Contracts §§ 161、317、356、374 和各判例的判旨同样只能与记忆逐条对照，没有发现出入，英文都是不加引号的转述。UCC §§ 2-601、2-612、2-716、2-718 的引文已在 LII 逐字核对无误。",
+   "H.8 加州框 § 1675 的 3%：AB 1406（2025–2026 会期，拟提高新建公寓单元定金条款的法定比例）最终是否签署、是否已于 2027 年 1 月 1 日生效，没有查到。正文仍按一般的 3% 规则写。请在 leginfo 上确认；如已生效，需要在这个框的列表里补一句。",
+   "三处转述与条文用语不完全一样，没有改：§ 1668 条文是 against the policy of the law，正文写“无效 / is void”；§ 1492 条文是 accompanied with an offer of such compensation；§ 1675(d) 的举证人是 the party seeking to uphold the provision，正文写“卖方 / the seller”。",
+   "§ 1102.3 的邮寄期限（第 1341 行）：我把“邮寄送达后”改成了“邮寄的自投邮后”，依据是改稿人在 FindLaw 和 Justia 上核对过的条文用语 five days after delivery by deposit in the mail。我这一轮打不开原文，请在 leginfo 上复核一次；如不同意这处改动，把这四个字按备份恢复成“邮寄送达后”、保留英文标注即可。",
+   "H.10 “as is”条款的答题取向（原有的中文内容，没有改）：正文第 1230 行写“选择题没有说明本州立场时，按‘条款明确、没有欺诈和隐瞒即可免责’作答，这不是多数规则”，图 H-41 写“默认按免责作答”。按我的记忆，Barbri 和 Themis 的提纲写的是笼统的“as is”条款不能免除明知潜在瑕疵而不披露的责任，与这一取向相反；NCBE 的立场我无法核实，LII 的 Wex 词条也没有涉及。正文已经写明各州有分歧、论述题两种立场都要写。请对照 NCBE 真题的解析确认默认答法。",
+   "可以考虑补充而没有补的：AB 2992（Civ. Code § 1670.50，2025 年 1 月 1 日起要求买方经纪人的代理协议采用书面）与 H.11 加州框有关。我没有可靠来源可以核对条文，也不确定是否在考试范围内，没有写进正文。",
+   "留给统稿决定的译名（改稿人已经列出，我同意暂不改）：本章和合同法各章写“罚金（penalty）”，术语表是“惩罚性违约金”；H.10 以“as is”条款为行文用语，术语表是“按现状出售条款”，现在只在定义处注明；“减轻损害（mitigation）”与术语表的“减损义务（Duty to Mitigate）”；“定金”标注 earnest money，英文规则句和例题里也用 deposit；“实际交割规则（actual-closing rule）”是自拟的描述性说法，英文规则句用判例名和 minority rule 指称。",
+   "英文句的长度：六个规则框的英文都是三到四句，H.8 加州框三句（ENGLISH.md 要求一到两句）；另有十几处单句在 40 到 55 个词之间（如第 1256、1658、1361、1095 行）。都在 520 个字符的上限之内，检查没有提示，写法与 H-1 相同。为了要件齐全没有再压缩，如要严格执行“一到两句”，需要统一决定是删内容还是放宽。",
+   "排版上的遗留，属于共性的渲染问题，改本章文字解决不了：图 H-38 的 figshots 提示是误报（把 text 和 note 合在一起量宽度），电脑和手机截图都显示正常；图 H-24 中间一栏的标题在电脑上折成两行；图 H-38、图 H-28 在手机上有中文词被拆行（如“卖 / 方”）。"
+  ],
   "glossary": [
    {
     "zh": "重大瑕疵",
     "old": "Substantial Defect",
     "en": "Material Defect（披露义务、房屋物理缺陷的语境；产权瑕疵的语境保留 Substantial Defect）",
     "reason": "术语表这一条出自 H-1 的产权瑕疵（substantial defect in title）。H.10、H.11 讲卖方和经纪人的披露义务，通行说法是 material defect / material latent defect，正文已经按此写。术语表需要按语境补一个译名，否则同一个中文词对应两个英文说法会被当成不一致。"
+   },
+   {
+    "zh": "重大瑕疵",
+    "old": "Substantial Defect",
+    "en": "Material Defect（披露义务、房屋物理缺陷的语境，另立一条；产权瑕疵的语境保留 Substantial Defect）",
+    "reason": "术语表这一条出自 H-1 的产权瑕疵（使产权不适销的 substantial defect），在那个语境里是对的。H.10、H.11 讲卖方和经纪人对房屋物理缺陷的披露义务，通行说法是 material defect / material latent defect，正文按通行说法写（第 1186、1630 行等），没有改成术语表的写法。术语表需要按语境补一个译名，否则同一个中文词对应两个英文会被统稿当成不一致。我独立核对后与改稿人的意见相同。"
    }
   ],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 122,
   "cond_unsure": [],
   "cond_notes": [],
@@ -2251,7 +2288,9 @@
    "fill",
    "recheck",
    "enrich",
-   "integrity"
+   "law-en",
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "联动费（linkage fee）的定义在 Cornell 上无从核对（Wex 没有 exaction、impact fee、linkage fee 词条）。K.4 按通说写成“通常对办公、商业等非住宅项目收取，用于可负担住房、托幼或公共交通”，并称它与影响费一样须通过本质关联和大致相称的检验。后一点由 Koontz（金钱条件，已核对原文）和 Sheetz（按收费表收取的交通影响费，已核对原文）推出，最高法院没有专门就联动费作过判决；第九巡回法院 Commercial Builders of Northern California v. City of Sacramento (1991) 未能核对，正文没有引用。影响费后面补的半句说明（“用来分担项目给道路、学校等公共设施增加的开支”）同样出自通说。请复核这两处定义。",

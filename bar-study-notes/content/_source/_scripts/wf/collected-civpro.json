@@ -1,7 +1,8 @@
 {
  "0-1": {
   "stages": [
-   "overview"
+   "overview",
+   "overview-review"
   ],
   "open_zh": [],
   "fill_open": [],
@@ -367,7 +368,8 @@
    "law-en",
    "integrity",
    "figure",
-   "fix-en"
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "欺诈性合并与本州被告规则：原稿同一段里两句话互相矛盾，现按 E57 处理为“与原告同州的被告被认定为欺诈性合并的，他同时是法院所在州公民时，本州被告规则也不因他而适用；被告与原告不同州、只是法院所在州公民的，这一规则能否适用，上诉法院没有一致意见”。请确认这符合作者本意，并复核各上诉法院目前的立场（LII 上没有最高法院判例直接回答后一问题）。",
@@ -459,7 +461,14 @@
    "图表剩下的版面问题要改样式或者原来就有，本文件内没有处理：家事关系和遗嘱认证例外的树形图第一层节点在电脑上仍折成 3+3（要调 reader.css 的框宽）；涉外当事人流程图的起点框在手机上把“75,000 美元”分在两行；CAFA 三种情形对比表的手机表头“本州争 / 议例外”；表 A-13 在电脑上有两行行名折行；梯形图的注在手机上从连字符处换行。",
    "A.8“移送不当时的处理”表里的“法院也应主动审查”没有加“依职权（sua sponte）”：表格里原来就没有这处英文，审稿人也没有提，未动。"
   ],
-  "en_open": [],
+  "en_open": [
+   "加州法条仍然没有官方原文可核对（本环境只能打开 www.law.cornell.edu）。检索摘要（Justia、FindLaw、public.law 等二手来源）与正文一致，也没有显示 2025–2026 年有修正的：CCP § 410.30、§ 430.90（自原审法院收到发回裁定起 30 天）、§ 425.10(b)、§ 425.11、§ 426.30、§ 581，Fam. Code § 2320（最近一次修正是 2011 年；2026 年生效的 SB 1427 联合申请程序没有改这一条）。这次没有单独检索的：CCP § 382、§ 428.10、§ 474，Civ. Code § 1781、§ 3295(e)，Fam. Code § 200，Prob. Code § 7050。这些条文的英文都是转述、没有加引号；有条件时请对照 leginfo 逐字核一遍。",
+   "Rule 81(c)(3)（移送后的陪审请求）：现行条文仍是 2009 年的文本，第 1928、1930 行和图 A-47 与它一致。待生效的修正（删去“州法不要求明确请求的不必提出”的例外，改由 Rule 38 统一管）据检索摘要已由司法会议在 2026 年 9 月通过，最高法院如在 2027 年 5 月 1 日前转交国会，2027 年 12 月 1 日生效。最高法院 2026 年 4 月 8 日的命令（2026 年 12 月 1 日生效）只涉及上诉规则、破产规则和证据规则，不含民事规则。修正生效后这一句英文、中文的“通常须”和图 A-47 要一并重写。",
+   "A.5 加州框的 Baumann v. Chase Investment Services Corp.（PAGA 诉讼不是集团诉讼，在第九巡回区不能依 CAFA 移送）是第九巡回上诉法院判决，LII 上查不到，没有做引证核查。",
+   "A.6(a) 有两句没有最高法院判例可以核对，按下级法院的通说保留：§ 1367(b) 的 “plaintiff” 指本诉原告；原告被反诉后依 Rule 14(b) 引入第三方时 § 1367(b) 是否适用，下级法院有分歧。",
+   "A.8 的流程图（图 A-39）和表 A-17 把“移送的人不是原告起诉的被告”（如原告移送）归为程序性缺陷。这是原有的中文内容，下级法院的做法并不完全一致（有的法院把非当事人的移送当作管辖缺陷）。没有可靠来源可以定论，未改。",
+   "A.5 正文写明“原告在移送后删去集团主张，CAFA 管辖是否随之消失，在 Royal Canin 之后还没有定论”。这一点目前确实没有最高法院判例，以后有新判例时需要更新。"
+  ],
   "glossary": [
    {
     "zh": "本州被告规则",
@@ -476,10 +485,26 @@
     "zh": "裁量拒绝",
     "en": "Discretion to Decline Jurisdiction",
     "reason": "术语表没有这一条，建议新增。A-2 的 A.5(a)（§ 1332(d)(3)）和 A.6(a)（§ 1367(c)）现在统一写 discretion to decline，原来的 discretionary declination 不是通行说法。"
+   },
+   {
+    "zh": "本州被告规则",
+    "old": "Forum Defendant Rule",
+    "en": "Forum-Defendant Rule",
+    "reason": "术语表的写法没有错，是写法不统一：民诉正文 23 处里 21 处带连字符（A-1、A-2、A-3，包括小标题和括注），只有 I-2 的 2 处不带。两种写法法院都在用（最高法院在 Home Depot 案的反对意见里写的是 forum defendants）。建议术语表改成带连字符的写法，I-2 的两处随之统一；如果决定保留术语表的写法，则要在统稿时改 A-1、A-2、A-3 的正文。"
+   },
+   {
+    "zh": "同州被告",
+    "en": "Nondiverse Defendant",
+    "reason": "术语表没有这一条，建议新增并定下中文。A-2 写的是同州被告（nondiverse defendant）、同州的人（nondiverse party）；A-1、A-3 对同一英文写的是“不分散的当事人”“不分散的被告”，跨文件不一致。"
+   },
+   {
+    "zh": "裁量拒绝",
+    "en": "Discretion to Decline Jurisdiction",
+    "reason": "术语表没有这一条，建议新增。A-2 的 A.5(a)（§ 1332(d)(3)）和 A.6(a)（§ 1367(c)）的小标题、图、表统一写 discretion to decline；I-1 写的是 decline to exercise supplemental jurisdiction。另外 A.6(a) 的节标题英文 Limits & Discretionary Refusal 来自 content/outline 和 skeleton.json，本次无权改动，统稿时可以一并考虑。"
    }
   ],
-  "verdict": null,
-  "en_check": null,
+  "verdict": "ok",
+  "en_check": true,
   "en_lines": 150,
   "cond_unsure": [],
   "cond_notes": [],
@@ -2224,7 +2249,8 @@
    "enrich",
    "law-en",
    "integrity",
-   "figure"
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "CCP § 575.2（法律意见 2）：已改为“向提出制裁动议的一方支付提出该动议的合理费用（含律师费）；处罚之前必须事先通知并给予陈述意见的机会”，框末的联邦与加州对比句也相应改了。依据是审稿人的引文和我对法条的记忆，两者一致；LII 不收录加州法典，没有对照官方文本，需人工复核。",
@@ -2283,10 +2309,44 @@
    "最高法院判例的英文转述凭记忆写成，本次未在 LII 逐一重查（Jarkesy、Perttu v. Richards、FCC v. AT&T 已查）：Beacon Theatres（only under the most imperative circumstances；discretion very narrowly limited）、Dairy Queen、Ross v. Bernhard、Curtis v. Loether、Tull、Terry、Great-West v. Knudson（personal liability to pay money / particular funds or property in the defendant's possession）、Feltner、Markman、Lytle、Parklane、Link v. Wabash、National Hockey League（flagrant bad faith）、Rockwell、Roell v. Withrow、Thomas v. Arn、Raddatz、McDonough、Liteky、Edmonson、Powers、Flowers、Johnson v. California、Purkett v. Elem（need not be persuasive, or even plausible）、Hernandez、J.E.B.、Ross v. Oklahoma、Martinez-Salazar、Unitherm。",
    "咨询委员会注释的内容凭记忆转述：Rule 16 的 1983 年注释（授权不含当场和解的权限；正当理由标准比明显不公宽松；延期不要求正式动议）、Rule 47/48 的 1991 年注释（民事案件不设候补陪审员；拒绝附和多数意见不是免除陪审员的正当理由）、Rule 51 的 2003 年注释（显见错误的考虑因素，含 impact on nonparties）。",
    "“有因回避理由成立时，法院不得以申请人还有无因回避次数为由拒绝”：英文照中文写成 “the court may not deny the challenge because the party still has peremptory challenges available”，没有找到可以直接引用的权威出处。",
-   "K.1(b) 规则框的英文保留了原有的表述（加了反引号）：把 on motion or on its own、the party, its attorney, or both 写进去会超过 520 字符，这两点放在“触发制裁的行为”下面的英文句里；如果正文英文句以后删除，这两个说法只剩在图的说明和中文括号里（on motion、sua sponte）。"
+   "K.1(b) 规则框的英文保留了原有的表述（加了反引号）：把 on motion or on its own、the party, its attorney, or both 写进去会超过 520 字符，这两点放在“触发制裁的行为”下面的英文句里；如果正文英文句以后删除，这两个说法只剩在图的说明和中文括号里（on motion、sua sponte）。",
+   "章名中英文不对应（第 7 行）没有在本文件里处理：需要统稿人在 content/outline/civpro.txt 第 86 行、content/skeleton.json 和 K-1.md 三处同时改，建议中文章名为“审前会议与陪审团审理”。",
+   "渲染层（reader.css）的四个共性问题本任务不能改，截图里仍然存在：高亮数字与单位在手机上被拆行（如“3 / 次”“150 美 / 元”）；手机上流程图的侧向出口与向下箭头的位置容易读反；流程图和分栏图里单个汉字被甩到下一行；图题里的引注显示成衬线体。审稿人给的 CSS 改法见 figure 第 425、1094、59、574 行四条意见。",
+   "WebSearch 的共用额度在处理过程中用完，下列加州内容没有能再核对原文，正文按通说保留：CCP § 631(b)(c)(f)(4)（150 美元、按阵营缴纳、缴纳期限及其英文括注）；CCP §§ 2024.050、2024.060 的措辞（confirmed in writing）；Cal. Rules of Court 3.722–3.725 的 180/45/30/15 天；rule 3.1332 的 affirmative showing of good cause；CCP § 170.3 的 written verified statement 和 earliest practicable opportunity。",
+   "CCP § 231.7：自 2026 年 1 月 1 日起只适用于列举的几类民事案件（SB 645），以及受保护特征的清单（这次从表格移到正文并配了英文句），依据仍是二手来源和记忆，需要对照现行条文复核。",
+   "CCP § 575.2 的英文括注 lesser penalties 没有改；条文原话应为 penalties of a lesser nature（编辑和我的记忆一致，但没有能核对原文）。",
+   "J.O. v. Superior Court（2026）：核心结论有多个来源印证。异议由哪一位法官审理、初步证明之后举证责任如何转移等程序细节没有查到，正文没有写。",
+   "TriCoast Builders v. Fonnegra：英文句里的 lack of prejudice alone does not compel relief 是对判决要旨的转述，不是原话。",
+   "“可以作为无因回避理由”的收入与教育程度、政治倾向、婚姻状况三项（图和正文）：依据是 J.E.B. 关于合理依据审查的一般说法，没有逐项的最高法院判例；政治倾向还牵涉第一修正案，下级法院是否一律允许没有核对。如果统稿时认为不稳妥，图、正文和英文句要一起删。",
+   "Rule 81(c)(3) 修正草案“最早在 2027 年 12 月 1 日生效”：LII 上只有现行条文，无法核对草案内容和日期。",
+   "下级法院判例没有能核对：Johnson v. Mammoth Recreations、Bentler v. Bank of America（包括英文用 joint and several liability 还是 jointly liable）、Morning v. Zapata Protein、In re County of Orange。“有因回避成立时法院不得以申请人尚有无因回避为由拒绝”仍然没有找到可以直接引用的出处。",
+   "K.1(b) 规则框的英文有 680 字符，检查脚本留 1 条“过长”提示。这是按 law 审稿人的要求补全要素的结果；如果要压回 520 字符以内，只能去掉 Rule 16(e) 一句，或者去掉四类触发行为的列举。"
   ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "弃权",
+    "old": "Waiver",
+    "en": "Waiver",
+    "reason": "英文无误，建议改的是中文译名：K-1 全篇写“放弃（waiver / waived）”，术语表自己的 Waiver of Defenses、Waiver of Service 也用“放弃”，建议这一条的中文改为“放弃”。A-1.md 另有两处“弃权（waiver）”需要同步。"
+   },
+   {
+    "zh": "更正",
+    "old": "Reformation",
+    "en": "Reformation",
+    "reason": "英文无误，建议中文改为“合同更正”：K-1 写“合同更正（reformation）”，而“更正”在同一文件里对应 correct（撤销或更正仲裁裁决 vacate or correct），两者需要区分。"
+   },
+   {
+    "zh": "非常情况",
+    "en": "Extraordinary Circumstances",
+    "reason": "建议新增。这是 Rule 73(b)(3) 的用语；术语表里“特殊情况”对应 Exceptional Circumstances，K-1 已改为“非常情况（extraordinary circumstances）”以免撞名。A-3.md 有一处“特殊情形（extraordinary circumstances）”，统稿时一并看。"
+   },
+   {
+    "zh": "特别主事官",
+    "en": "Master",
+    "reason": "建议新增。Rule 53 现行条文用 master，2003 年修订后不再称 special master；K-1 已统一为“特别主事官（master）”，M-1.md 相同，O-1.md 还有一处“特别主事官（special master）”。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
   "en_lines": 161,
