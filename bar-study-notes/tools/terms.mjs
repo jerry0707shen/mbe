@@ -29,6 +29,7 @@ const singular = (en) => en.replace(/ies$/, 'y').replace(/(ch|sh|ss|x)es$/, '$1'
 
 function loadGlossary(subject) {
   const map = new Map();
+  const senses = [];
   const p = join(CONTENT, 'glossary', `${subject}.tsv`);
   if (!existsSync(p)) return map;
   for (const line of readFileSync(p, 'utf8').split('\n')) {
@@ -38,6 +39,16 @@ function loadGlossary(subject) {
     // "甲；乙" or "甲 / 乙" in the glossary are alternatives that are all accepted.
     const alts = zh.split(/[；;\/]|（/)[0] ? zh.split(/[；;\/]/).map((z) => z.replace(/（.*?）/g, '').trim()).filter(Boolean) : [];
     map.set(norm(en), { en: en.trim(), zh: alts });
+    // "Merger (Easements)" and "Merger (Mortgages)" are senses of one English word. The text glosses it
+    // as plain "merger", so the bare word is accepted with the translation of any of its senses.
+    const bare = en.replace(/\s*\([^)]*\)\s*$/, '').trim();
+    if (bare && bare !== en.trim()) senses.push([bare, alts]);
+  }
+  for (const [bare, alts] of senses) {
+    const key = norm(bare);
+    const have = map.get(key);
+    if (have) have.zh = [...new Set([...have.zh, ...alts])];
+    else map.set(key, { en: bare, zh: [...alts] });
   }
   return map;
 }
