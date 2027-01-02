@@ -1,0 +1,102 @@
+{
+ "subjects": [
+  {
+   "key": "civpro",
+   "name": "民事诉讼法",
+   "en": "Civil Procedure",
+   "short": "民诉",
+   "v": "fbd7e07a8271",
+   "chapters": 15,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "conlaw",
+   "name": "宪法",
+   "en": "Constitutional Law",
+   "short": "宪法",
+   "v": "5591e4b4a342",
+   "chapters": 17,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "contracts",
+   "name": "合同法",
+   "en": "Contracts",
+   "short": "合同",
+   "v": "9bc716e329ce",
+   "chapters": 10,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "criminal",
+   "name": "刑法与刑事诉讼法",
+   "en": "Criminal Law and Procedure",
+   "short": "刑法刑诉",
+   "v": "31c1134e4c4a",
+   "chapters": 15,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "evidence",
+   "name": "证据法",
+   "en": "Evidence",
+   "short": "证据",
+   "v": "38361aa32cb1",
+   "chapters": 9,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "property",
+   "name": "不动产法",
+   "en": "Real Property",
+   "short": "不动产",
+   "v": "77147afe9dc8",
+   "chapters": 14,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  },
+  {
+   "key": "torts",
+   "name": "侵权法",
+   "en": "Torts",
+   "short": "侵权",
+   "v": "30a138d1bfcd",
+   "chapters": 10,
+   "done": 0,
+   "sections": 0,
+   "figures": 0,
+   "tables": 0,
+   "examples": 0,
+   "chars": 0
+  }
+ ]
+}

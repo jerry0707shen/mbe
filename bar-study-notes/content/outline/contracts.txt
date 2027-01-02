@@ -1,0 +1,124 @@
+# 合同法 | Contracts（subject: contracts）
+
+导 科目导读 | Overview（chapter: 0）
+序 定义 | Definitions（chapter: P1）
+序 合同基本分类 | Basic Classifications of Contracts（chapter: P2）
+  序.1 双务合同与单务合同 | Bilateral and Unilateral Contracts
+  序.2 明示合同与默示合同 | Express and Implied Contracts
+  序.3 无效、可撤销与不能强制执行 | Void, Voidable, and Unenforceable Contracts
+A 适用法律 | Governing Law（chapter: A）
+  A.1 UCC与普通法的分工 | When the UCC or Common Law Applies
+  A.2 货物买卖合同 | Contracts for the Sale of Goods
+B 合同成立 | Contract Formation（chapter: B）
+  B.1 合同成立的要件 | Elements of Contract Formation
+  B.2 合意（要约与承诺） | Mutual Assent: Offer and Acceptance
+    B.2(a) 要约 | Offers
+    B.2(b) 要约的终止 | Termination of Offers
+    B.2(c) 要约的撤销 | Revocation of Offers
+    B.2(d) 不可撤销的要约 | Irrevocable Offers
+    B.2(e) 拒绝与反要约 | Rejection and Counteroffers
+    B.2(f) 承诺 | Acceptance
+  B.3 含附加条款或不同条款的承诺 | Acceptance with Additional or Different Terms
+  B.4 生效时点与投邮规则 | When Acceptance Takes Effect and the Mailbox Rule
+    B.4(a) 承诺与拒绝先后寄出 | When Acceptance and Rejection Are Both Sent
+  B.5 事实默示合同 | Contracts Implied in Fact
+  B.6 条款的确定性 | Definiteness of Terms
+  B.7 对价 | Consideration
+    B.7(a) 对价的替代与例外 | Substitutes for Consideration and Exceptions
+  B.8 合同的修改 | Contract Modification
+  B.9 要件三：不存在抗辩 | Third Requirement: No Defense to Enforcement
+C 成立与强制执行的抗辩 | Defenses to Formation and Enforcement（chapter: C）
+  C.1 欠缺行为能力 | Lack of Capacity
+  C.2 胁迫 | Duress
+  C.3 不当影响 | Undue Influence
+  C.4 错误与误解 | Mistake and Misunderstanding
+    C.4(a) 共同错误 | Mutual Mistake
+    C.4(b) 单方错误 | Unilateral Mistake
+    C.4(c) 误解（合同用语的歧义） | Misunderstanding: Ambiguous Contract Terms
+  C.5 欺诈、虚假陈述与不披露 | Fraud, Misrepresentation, and Nondisclosure
+    C.5(a) 不披露与积极隐瞒 | Nondisclosure and Active Concealment
+  C.6 撤销权须在合理期间内行使（Restatement (Second) § 381） | Avoidance Within a Reasonable Time (Restatement (Second) § 381)
+  C.7 违法 | Illegality
+  C.8 违反公共政策 | Violation of Public Policy
+  C.9 显失公平 | Unconscionability
+  C.10 反欺诈法 | Statute of Frauds
+    C.10(a) 适用反欺诈法的合同 | Contracts Within the Statute of Frauds
+    C.10(b) UCC反欺诈法的例外 | Exceptions to the UCC Statute of Frauds
+    C.10(c) 普通法反欺诈法的例外 | Exceptions to the Common-Law Statute of Frauds
+D 合同内容与解释 | Contract Terms and Interpretation（chapter: D）
+  D.1 口头证据规则 | Parol Evidence Rule
+    D.1(a) 部分整合与完全整合 | Partial and Complete Integration
+  D.2 合同解释：平义规则与不利于起草方的解释 | Contract Interpretation: Plain Meaning and Construction Against the Drafter
+  D.3 UCC补缺规则与交易背景 | UCC Gap Fillers and Commercial Context
+  D.4 履行细节由一方指定（UCC § 2-311） | Performance Details Specified by One Party (UCC § 2-311)
+  D.5 UCC交付与风险转移 | Delivery and Risk of Loss Under the UCC
+    D.5(a) 经承运人运送 | Delivery Through a Carrier
+    D.5(b) 不经承运人的交付 | Delivery Without a Carrier
+  D.6 产量合同与需求合同 | Output and Requirements Contracts
+  D.7 独家交易与默示的最大努力义务（UCC § 2-306(2)） | Exclusive Dealing and the Implied Duty of Best Efforts (UCC § 2-306(2))
+E 履行、违约与义务解除 | Performance, Breach, and Discharge（chapter: E）
+  E.1 重大违约与轻微违约（普通法） | Material and Minor Breach Under Common Law
+    E.1(a) 迟延履行 | Late Performance
+  E.2 UCC完美提交规则及其例外 | UCC Perfect Tender Rule and Its Exceptions
+    E.2(a) 卖方的补正权 | Seller's Right to Cure
+    E.2(b) 分期交付合同 | Installment Contracts
+  E.3 UCC货物的受领与撤销受领 | Acceptance and Revocation of Acceptance Under the UCC
+    E.3(a) 货物的受领 | Acceptance of Goods
+    E.3(b) 撤销受领 | Revocation of Acceptance
+  E.4 拒收的方式与拒收后买方的义务（UCC §§ 2-602–2-605） | How to Reject Goods and the Buyer's Duties After Rejection (UCC §§ 2-602–2-605)
+  E.5 诚信与公平交易义务 | Duty of Good Faith and Fair Dealing
+  E.6 合同条件及其免除 | Contractual Conditions and Excuse of Conditions
+  E.7 推定条件与履行顺序（Restatement (Second) § 234） | Constructive Conditions and Order of Performance (Restatement (Second) § 234)
+  E.8 履行不能、不可行与目的落空 | Impossibility, Impracticability, and Frustration of Purpose
+    E.8(a) 履行不能 | Impossibility of Performance
+    E.8(b) 履行不可行 | Impracticability of Performance
+    E.8(c) 合同目的落空 | Frustration of Purpose
+  E.9 暂时的不可行或目的落空（Restatement (Second) § 269） | Temporary Impracticability or Frustration (Restatement (Second) § 269)
+  E.10 预期违约 | Anticipatory Repudiation
+    E.10(a) 合理不安与要求充分保证 | Reasonable Grounds for Insecurity and Demands for Adequate Assurance
+  E.11 替代清偿协议与清偿 | Accord and Satisfaction
+  E.12 合同更替（替换当事人） | Novation: Substitution of a Party
+  E.13 合同义务的其他解除方式：免除、合意解除、替代合同、不起诉约定（含UCC § 1-306） | Other Methods of Discharge: Release, Mutual Rescission, Substituted Contract, and Covenant Not to Sue (Including UCC § 1-306)
+F 货物买卖中的担保 | Warranties in Sales of Goods（chapter: F）
+  F.1 所有权担保 | Warranty of Title
+  F.2 明示担保 | Express Warranties
+  F.3 适销性默示担保 | Implied Warranty of Merchantability
+  F.4 特定用途适合性默示担保 | Implied Warranty of Fitness for a Particular Purpose
+  F.5 默示担保的排除 | Disclaimer of Implied Warranties
+  F.6 违反担保的救济限制 | Limits on Remedies for Breach of Warranty
+G 第三人权利 | Third-Party Rights（chapter: G）
+  G.1 第三人受益人 | Third-Party Beneficiaries
+    G.1(a) 意定受益人与附带受益人 | Intended and Incidental Beneficiaries
+    G.1(b) 受益人权利的确定与执行 | Vesting and Enforcement of Beneficiary Rights
+  G.2 允诺人对受益人的抗辩 | Promisor's Defenses Against the Beneficiary
+  G.3 受诺人的救济；受益人对受诺人的请求 | Promisee's Remedies and the Beneficiary's Claim Against the Promisee
+  G.4 权利转让 | Assignment of Rights
+    G.4(a) 转让的限制 | Limits on Assignment
+    G.4(b) 无偿转让与撤销 | Gratuitous Assignments and Revocation
+    G.4(c) 受让人与转让人的权利 | Rights of Assignees and Assignors
+    G.4(d) 重复转让 | Successive Assignments
+  G.5 义务委托 | Delegation of Duties
+  G.6 概括转让“合同”（UCC § 2-210） | General Assignment of a Contract (UCC § 2-210)
+  G.7 受托人对债权人的责任（assumption） | Delegatee's Liability to the Obligee by Assumption
+H 救济 | Remedies（chapter: H）
+  H.1 期待损害 | Expectation Damages
+  H.2 价值损失难以确定时的替代计量（Restatement (Second) § 348） | Alternatives When Loss in Value Is Uncertain (Restatement (Second) § 348)
+  H.3 间接损害与可预见性 | Consequential Damages and Foreseeability
+  H.4 附带损害 | Incidental Damages
+  H.5 信赖损害 | Reliance Damages
+  H.6 返还不当得利 | Restitution for Unjust Enrichment
+  H.7 违约方的返还请求（Restatement (Second) § 374） | Restitution for a Breaching Party (Restatement (Second) § 374)
+  H.8 违约买方取回预付款（UCC § 2-718(2)–(3)） | A Breaching Buyer's Recovery of Payments (UCC § 2-718(2)–(3))
+  H.9 惩罚性赔偿 | Punitive Damages
+  H.10 约定违约金与罚金 | Liquidated Damages and Penalties
+  H.11 特定履行 | Specific Performance
+  H.12 撤销合同 | Rescission
+  H.13 合同更正 | Reformation
+  H.14 经济浪费与价值减少 | Economic Waste and Diminution in Value
+  H.15 减轻损害 | Mitigation of Damages
+  H.16 名义赔偿与律师费（American rule） | Nominal Damages and Attorney's Fees (American Rule)
+  H.17 UCC卖方的救济与损害赔偿 | The Seller's UCC Remedies and Damages
+    H.17(a) 卖方取回已交付货物 | Seller's Reclamation of Delivered Goods
+  H.18 卖方的价款之诉（UCC § 2-709） | Seller's Action for the Price (UCC § 2-709)
+  H.19 UCC买方的救济与损害赔偿 | The Buyer's UCC Remedies and Damages
+  H.20 货物买卖的诉讼时效（UCC § 2-725） | Statute of Limitations for Sales of Goods (UCC § 2-725)

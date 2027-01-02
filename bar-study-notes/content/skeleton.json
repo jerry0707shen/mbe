@@ -1,0 +1,6669 @@
+{
+ "subjects": [
+  {
+   "key": "civpro",
+   "name": "民事诉讼法",
+   "en": "Civil Procedure",
+   "short": "民诉",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "civpro-sec-1",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "联邦事物管辖",
+     "en": "Subject-Matter Jurisdiction",
+     "legacy": "civpro-sec-2",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "事物管辖的三种来源",
+       "en": "Three Bases for Subject-Matter Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-3",
+       "freq": "H"
+      },
+      {
+       "code": "A.2",
+       "title": "联邦问题管辖",
+       "en": "Federal Question Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-8",
+       "freq": "H"
+      },
+      {
+       "code": "A.3",
+       "title": "分散管辖",
+       "en": "Diversity Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-13",
+       "freq": "H"
+      },
+      {
+       "code": "A.4",
+       "title": "涉外当事人的分散管辖",
+       "en": "Alienage Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-19",
+       "freq": "M"
+      },
+      {
+       "code": "A.5",
+       "title": "大型集团诉讼的分散管辖",
+       "en": "Diversity Jurisdiction Under CAFA",
+       "lvl": 2,
+       "legacy": "civpro-sec-23",
+       "freq": "M"
+      },
+      {
+       "code": "A.5(a)",
+       "title": "CAFA管辖的拒绝与排除",
+       "en": "CAFA Exceptions & Discretion to Decline Jurisdiction",
+       "lvl": 3,
+       "legacy": "civpro-sec-27",
+       "freq": "L"
+      },
+      {
+       "code": "A.6",
+       "title": "补充管辖",
+       "en": "Supplemental Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-32",
+       "freq": "H"
+      },
+      {
+       "code": "A.6(a)",
+       "title": "补充管辖的限制与裁量拒绝",
+       "en": "Limits & Discretionary Refusal",
+       "lvl": 3,
+       "legacy": "civpro-sec-36",
+       "freq": "H"
+      },
+      {
+       "code": "A.7",
+       "title": "家事关系例外",
+       "en": "Domestic Relations & Probate Exceptions",
+       "lvl": 2,
+       "legacy": "civpro-sec-42",
+       "freq": "L"
+      },
+      {
+       "code": "A.8",
+       "title": "移送",
+       "en": "Removal to Federal Court",
+       "lvl": 2,
+       "legacy": "civpro-sec-45",
+       "freq": "H"
+      },
+      {
+       "code": "A.9",
+       "title": "发回州法院",
+       "en": "Remand to State Court",
+       "lvl": 2,
+       "legacy": "civpro-sec-50",
+       "freq": "H"
+      },
+      {
+       "code": "A.10",
+       "title": "回避审理原则",
+       "en": "Abstention Doctrines",
+       "lvl": 2,
+       "legacy": "civpro-sec-55",
+       "freq": "L"
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "对人管辖",
+     "en": "Personal Jurisdiction",
+     "legacy": "civpro-sec-60",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "对人管辖的要求",
+       "en": "Requirements for Personal Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-61",
+       "freq": "H"
+      },
+      {
+       "code": "B.1(a)",
+       "title": "对人管辖的传统依据",
+       "en": "Traditional Bases for Personal Jurisdiction",
+       "lvl": 3,
+       "legacy": "civpro-sec-65",
+       "freq": "H"
+      },
+      {
+       "code": "B.1(b)",
+       "title": "长臂管辖：最低联系与公平合理",
+       "en": "Long-Arm Jurisdiction: Minimum Contacts and Fair Play",
+       "lvl": 3,
+       "legacy": "civpro-sec-68",
+       "freq": "H"
+      },
+      {
+       "code": "B.2",
+       "title": "对物管辖与准对物管辖",
+       "en": "In Rem and Quasi In Rem Jurisdiction",
+       "lvl": 2,
+       "legacy": "civpro-sec-73",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "送达与通知",
+     "en": "Service of Process & Notice",
+     "legacy": "civpro-sec-77",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "传票与起诉状的送达",
+       "en": "Service of the Summons and Complaint",
+       "lvl": 2,
+       "legacy": "civpro-sec-78",
+       "freq": "H"
+      },
+      {
+       "code": "C.1(a)",
+       "title": "送达方式",
+       "en": "Methods of Service",
+       "lvl": 3,
+       "legacy": "civpro-sec-82",
+       "freq": "H"
+      },
+      {
+       "code": "C.2",
+       "title": "放弃送达",
+       "en": "Waiver of Service",
+       "lvl": 2,
+       "legacy": "civpro-sec-86",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "地区管辖与移转",
+     "en": "Venue & Transfer",
+     "legacy": "civpro-sec-89",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "适当地区与移转",
+       "en": "Proper Venue and Transfer",
+       "lvl": 2,
+       "legacy": "civpro-sec-90",
+       "freq": "H"
+      },
+      {
+       "code": "D.1(a)",
+       "title": "地区移转与法院选择条款",
+       "en": "Transfer of Venue and Forum Selection Clauses",
+       "lvl": 3,
+       "legacy": "civpro-sec-94",
+       "freq": "H"
+      },
+      {
+       "code": "D.2",
+       "title": "不方便法院",
+       "en": "Forum Non Conveniens",
+       "lvl": 2,
+       "legacy": "civpro-sec-99",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "联邦法院适用的法律",
+     "en": "Erie Doctrine",
+     "legacy": "civpro-sec-102",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "联邦法院中的州法",
+       "en": "State Law in Federal Court",
+       "lvl": 2,
+       "legacy": "civpro-sec-103",
+       "freq": "H"
+      },
+      {
+       "code": "E.1(a)",
+       "title": "实体与程序的划分",
+       "en": "Substance Versus Procedure",
+       "lvl": 3,
+       "legacy": "civpro-sec-106",
+       "freq": "H"
+      },
+      {
+       "code": "E.2",
+       "title": "联邦普通法",
+       "en": "Federal Common Law",
+       "lvl": 2,
+       "legacy": "civpro-sec-111",
+       "freq": "L"
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "禁令与临时限制令",
+     "en": "Injunctions & TRO",
+     "legacy": "civpro-sec-114",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "初步禁令",
+       "en": "Preliminary Injunctions",
+       "lvl": 2,
+       "legacy": "civpro-sec-116",
+       "freq": "H"
+      },
+      {
+       "code": "F.2",
+       "title": "临时限制令",
+       "en": "Temporary Restraining Orders",
+       "lvl": 2,
+       "legacy": "civpro-sec-119",
+       "freq": "H"
+      },
+      {
+       "code": "F.2(a)",
+       "title": "不经通知的临时限制令",
+       "en": "Temporary Restraining Orders Without Notice",
+       "lvl": 3,
+       "legacy": "civpro-sec-122",
+       "freq": "H"
+      },
+      {
+       "code": "F.3",
+       "title": "永久禁令",
+       "en": "Permanent Injunctions",
+       "lvl": 2,
+       "legacy": "civpro-sec-125",
+       "freq": "L"
+      },
+      {
+       "code": "F.4",
+       "title": "禁令的内容与受拘束的人",
+       "en": "Contents of an Injunction and Persons Bound",
+       "lvl": 2,
+       "legacy": "civpro-sec-128",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "诉状",
+     "en": "Pleadings",
+     "legacy": "civpro-sec-131",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "请求救济的诉状",
+       "en": "Pleadings Stating a Claim for Relief",
+       "lvl": 2,
+       "legacy": "civpro-sec-132",
+       "freq": "H"
+      },
+      {
+       "code": "G.2",
+       "title": "特别事项的诉答",
+       "en": "Pleading Special Matters",
+       "lvl": 2,
+       "legacy": "civpro-sec-135",
+       "freq": "M"
+      },
+      {
+       "code": "G.3",
+       "title": "回应性诉状（答辩）",
+       "en": "Responsive Pleadings: The Answer",
+       "lvl": 2,
+       "legacy": "civpro-sec-137",
+       "freq": "H"
+      },
+      {
+       "code": "G.4",
+       "title": "允许的诉状与答辩期限",
+       "en": "Permitted Pleadings and Time to Respond",
+       "lvl": 2,
+       "legacy": "civpro-sec-140",
+       "freq": "M"
+      },
+      {
+       "code": "G.5",
+       "title": "诉状的修改",
+       "en": "Amendments to Pleadings",
+       "lvl": 2,
+       "legacy": "civpro-sec-144",
+       "freq": "H"
+      },
+      {
+       "code": "G.5(a)",
+       "title": "补入积极抗辩",
+       "en": "Adding Affirmative Defenses",
+       "lvl": 3,
+       "legacy": "civpro-sec-148",
+       "freq": "M"
+      },
+      {
+       "code": "G.5(b)",
+       "title": "未及时提出而放弃的抗辩",
+       "en": "Defenses Waived by Failure to Raise Them Timely",
+       "lvl": 3,
+       "legacy": "civpro-sec-150",
+       "freq": "H"
+      },
+      {
+       "code": "G.5(c)",
+       "title": "修改的溯及",
+       "en": "Relation Back of Amendments",
+       "lvl": 3,
+       "legacy": "civpro-sec-155",
+       "freq": "H"
+      },
+      {
+       "code": "G.6",
+       "title": "补充诉状与审理中、审理后的修改",
+       "en": "Supplemental Pleadings and Amendments During or After Trial",
+       "lvl": 2,
+       "legacy": "civpro-sec-157",
+       "freq": "M"
+      },
+      {
+       "code": "G.7",
+       "title": "反诉",
+       "en": "Counterclaims",
+       "lvl": 2,
+       "legacy": "civpro-sec-161",
+       "freq": "H"
+      },
+      {
+       "code": "G.7(a)",
+       "title": "同一交易或事件的判断因素",
+       "en": "Factors for Identifying the Same Transaction or Occurrence",
+       "lvl": 3,
+       "legacy": "civpro-sec-164",
+       "freq": "M"
+      },
+      {
+       "code": "G.8",
+       "title": "交叉请求",
+       "en": "Crossclaims",
+       "lvl": 2,
+       "legacy": "civpro-sec-166",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "向法院所作的证明与制裁",
+     "en": "Rule 11 Sanctions",
+     "legacy": "civpro-sec-169",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "向法院所作的证明",
+       "en": "Representations to the Court",
+       "lvl": 2,
+       "legacy": "civpro-sec-170",
+       "freq": "H"
+      },
+      {
+       "code": "H.2",
+       "title": "制裁的种类与承担者",
+       "en": "Types of Sanctions and Who May Be Sanctioned",
+       "lvl": 2,
+       "legacy": "civpro-sec-174",
+       "freq": "M"
+      },
+      {
+       "code": "H.3",
+       "title": "制裁动议程序与安全港",
+       "en": "Sanctions Motions and the Safe Harbor",
+       "lvl": 2,
+       "legacy": "civpro-sec-177",
+       "freq": "H"
+      }
+     ]
+    },
+    {
+     "key": "I",
+     "code": "I",
+     "figPrefix": "I",
+     "title": "当事人与请求的合并",
+     "en": "Joinder & Class Actions",
+     "legacy": "civpro-sec-180",
+     "sections": [
+      {
+       "code": "I.1",
+       "title": "当事人的任意合并",
+       "en": "Permissive Joinder of Parties",
+       "lvl": 2,
+       "legacy": "civpro-sec-181",
+       "freq": "M"
+      },
+      {
+       "code": "I.2",
+       "title": "请求合并、分离与分别审理",
+       "en": "Joinder of Claims, Severance, and Separate Trials",
+       "lvl": 2,
+       "legacy": "civpro-sec-185",
+       "freq": "M"
+      },
+      {
+       "code": "I.3",
+       "title": "当事人的强制合并",
+       "en": "Required Joinder of Parties",
+       "lvl": 2,
+       "legacy": "civpro-sec-189",
+       "freq": "H"
+      },
+      {
+       "code": "I.3(a)",
+       "title": "必要当事人",
+       "en": "Required Parties",
+       "lvl": 3,
+       "legacy": "civpro-sec-191",
+       "freq": "H"
+      },
+      {
+       "code": "I.3(b)",
+       "title": "合并是否可行",
+       "en": "Feasibility of Joinder",
+       "lvl": 3,
+       "legacy": "civpro-sec-194",
+       "freq": "H"
+      },
+      {
+       "code": "I.4",
+       "title": "参加诉讼",
+       "en": "Intervention",
+       "lvl": 2,
+       "legacy": "civpro-sec-198",
+       "freq": "M"
+      },
+      {
+       "code": "I.5",
+       "title": "第三方诉讼",
+       "en": "Impleader",
+       "lvl": 2,
+       "legacy": "civpro-sec-201",
+       "freq": "H"
+      },
+      {
+       "code": "I.6",
+       "title": "互争权利诉讼",
+       "en": "Interpleader",
+       "lvl": 2,
+       "legacy": "civpro-sec-204",
+       "freq": "M"
+      },
+      {
+       "code": "I.7",
+       "title": "集团诉讼",
+       "en": "Class Actions",
+       "lvl": 2,
+       "legacy": "civpro-sec-207",
+       "freq": "H"
+      },
+      {
+       "code": "I.7(a)",
+       "title": "集团诉讼的三种类型",
+       "en": "Three Types of Class Actions",
+       "lvl": 3,
+       "legacy": "civpro-sec-209",
+       "freq": "H"
+      },
+      {
+       "code": "I.8",
+       "title": "集团诉讼的通知、退出、拘束力与和解",
+       "en": "Class Notice, Opt-Out Rights, Binding Effect, and Settlement",
+       "lvl": 2,
+       "legacy": "civpro-sec-211",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "J",
+     "code": "J",
+     "figPrefix": "J",
+     "title": "发现程序",
+     "en": "Discovery",
+     "legacy": "civpro-sec-216",
+     "sections": [
+      {
+       "code": "J.1",
+       "title": "可发现的信息",
+       "en": "Scope of Discovery",
+       "lvl": 2,
+       "legacy": "civpro-sec-217",
+       "freq": "H"
+      },
+      {
+       "code": "J.2",
+       "title": "发现的时间顺序、发现计划会议与当事人约定",
+       "en": "Discovery Timing, Planning Conferences, and Stipulations",
+       "lvl": 2,
+       "legacy": "civpro-sec-222",
+       "freq": "M"
+      },
+      {
+       "code": "J.3",
+       "title": "证言录取",
+       "en": "Depositions",
+       "lvl": 2,
+       "legacy": "civpro-sec-227",
+       "freq": "H"
+      },
+      {
+       "code": "J.3(a)",
+       "title": "录取中的异议",
+       "en": "Objections During Depositions",
+       "lvl": 3,
+       "legacy": "civpro-sec-232",
+       "freq": "M"
+      },
+      {
+       "code": "J.4",
+       "title": "其他发现手段",
+       "en": "Other Discovery Methods",
+       "lvl": 2,
+       "legacy": "civpro-sec-237",
+       "freq": "H"
+      },
+      {
+       "code": "J.5",
+       "title": "传唤令与组织证言",
+       "en": "Subpoenas and Organizational Depositions",
+       "lvl": 2,
+       "legacy": "civpro-sec-241",
+       "freq": "M"
+      },
+      {
+       "code": "J.6",
+       "title": "电子存储信息",
+       "en": "Electronically Stored Information",
+       "lvl": 2,
+       "legacy": "civpro-sec-247",
+       "freq": "M"
+      },
+      {
+       "code": "J.6(a)",
+       "title": "未保存ESI的制裁",
+       "en": "Sanctions for Failure to Preserve ESI",
+       "lvl": 3,
+       "legacy": "civpro-sec-251",
+       "freq": "H"
+      },
+      {
+       "code": "J.7",
+       "title": "发现文件的签署证明",
+       "en": "Signing and Certifying Discovery Papers",
+       "lvl": 2,
+       "legacy": "civpro-sec-255",
+       "freq": "L"
+      },
+      {
+       "code": "J.7(a)",
+       "title": "违反签署证明义务的制裁",
+       "en": "Sanctions for Violating Discovery Certification Requirements",
+       "lvl": 3,
+       "legacy": "civpro-sec-259",
+       "freq": "L"
+      },
+      {
+       "code": "J.8",
+       "title": "保护令、强制发现与发现制裁",
+       "en": "Protective Orders, Motions to Compel, and Discovery Sanctions",
+       "lvl": 2,
+       "legacy": "civpro-sec-262",
+       "freq": "H"
+      },
+      {
+       "code": "J.9",
+       "title": "初始披露",
+       "en": "Initial Disclosures",
+       "lvl": 2,
+       "legacy": "civpro-sec-269",
+       "freq": "H"
+      },
+      {
+       "code": "J.10",
+       "title": "专家披露、审前披露与补充义务",
+       "en": "Expert Disclosures, Pretrial Disclosures, and Supplementation",
+       "lvl": 2,
+       "legacy": "civpro-sec-274",
+       "freq": "M"
+      },
+      {
+       "code": "J.11",
+       "title": "律师工作成果",
+       "en": "Attorney Work Product",
+       "lvl": 2,
+       "legacy": "civpro-sec-279",
+       "freq": "H"
+      },
+      {
+       "code": "J.11(a)",
+       "title": "特权日志",
+       "en": "Privilege Logs",
+       "lvl": 3,
+       "legacy": "civpro-sec-284",
+       "freq": "L"
+      },
+      {
+       "code": "J.12",
+       "title": "专家的发现",
+       "en": "Discovery Concerning Experts",
+       "lvl": 2,
+       "legacy": "civpro-sec-288",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "K",
+     "code": "K",
+     "figPrefix": "K",
+     "title": "审前会议与审前令",
+     "en": "Pretrial Conferences & Jury Trial",
+     "legacy": "civpro-sec-292",
+     "sections": [
+      {
+       "code": "K.1",
+       "title": "审前会议",
+       "en": "Pretrial Conferences",
+       "lvl": 2,
+       "legacy": "civpro-sec-293",
+       "freq": "M"
+      },
+      {
+       "code": "K.1(a)",
+       "title": "日程令",
+       "en": "Scheduling Orders",
+       "lvl": 3,
+       "legacy": "civpro-sec-297",
+       "freq": "L"
+      },
+      {
+       "code": "K.1(b)",
+       "title": "审前会议制裁与审前令的修改",
+       "en": "Pretrial Conference Sanctions & Modification of Pretrial Orders",
+       "lvl": 3,
+       "legacy": "civpro-sec-301",
+       "freq": "L"
+      },
+      {
+       "code": "K.2",
+       "title": "陪审权与陪审请求",
+       "en": "The Right to a Jury Trial & Jury Demands",
+       "lvl": 2,
+       "legacy": "civpro-sec-306",
+       "freq": "H"
+      },
+      {
+       "code": "K.3",
+       "title": "陪审员选任与陪审团指示",
+       "en": "Jury Selection & Jury Instructions",
+       "lvl": 2,
+       "legacy": "civpro-sec-312",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "L",
+     "code": "L",
+     "figPrefix": "L",
+     "title": "动议",
+     "en": "Motions",
+     "legacy": "civpro-sec-316",
+     "sections": [
+      {
+       "code": "L.1",
+       "title": "驳回动议与诉答判决",
+       "en": "Motions to Dismiss & Judgment on the Pleadings",
+       "lvl": 2,
+       "legacy": "civpro-sec-317",
+       "freq": "H"
+      },
+      {
+       "code": "L.1(a)",
+       "title": "驳回动议的理由与抗辩放弃",
+       "en": "Grounds for Dismissal & Waiver of Defenses",
+       "lvl": 3,
+       "legacy": "civpro-sec-319",
+       "freq": "H"
+      },
+      {
+       "code": "L.1(b)",
+       "title": "诉答判决动议",
+       "en": "Motions for Judgment on the Pleadings",
+       "lvl": 3,
+       "legacy": "civpro-sec-321",
+       "freq": "M"
+      },
+      {
+       "code": "L.2",
+       "title": "更明确陈述动议与删除动议",
+       "en": "Motions for a More Definite Statement & Motions to Strike",
+       "lvl": 2,
+       "legacy": "civpro-sec-323",
+       "freq": "L"
+      },
+      {
+       "code": "L.3",
+       "title": "简易判决动议",
+       "en": "Motions for Summary Judgment",
+       "lvl": 2,
+       "legacy": "civpro-sec-327",
+       "freq": "H"
+      },
+      {
+       "code": "L.4",
+       "title": "法律上判决动议",
+       "en": "Motions for Judgment as a Matter of Law",
+       "lvl": 2,
+       "legacy": "civpro-sec-330",
+       "freq": "H"
+      },
+      {
+       "code": "L.4(a)",
+       "title": "续提法律上判决动议",
+       "en": "Renewed Motions for Judgment as a Matter of Law",
+       "lvl": 3,
+       "legacy": "civpro-sec-333",
+       "freq": "H"
+      },
+      {
+       "code": "L.5",
+       "title": "新审动议",
+       "en": "Motions for a New Trial",
+       "lvl": 2,
+       "legacy": "civpro-sec-335",
+       "freq": "H"
+      },
+      {
+       "code": "L.5(a)",
+       "title": "新审的理由",
+       "en": "Grounds for a New Trial",
+       "lvl": 3,
+       "legacy": "civpro-sec-337",
+       "freq": "H"
+      },
+      {
+       "code": "L.6",
+       "title": "变更判决与判决后救济",
+       "en": "Altering or Amending Judgments & Postjudgment Relief",
+       "lvl": 2,
+       "legacy": "civpro-sec-340",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "M",
+     "code": "M",
+     "figPrefix": "M",
+     "title": "裁决与判决",
+     "en": "Verdicts & Judgments",
+     "legacy": "civpro-sec-343",
+     "sections": [
+      {
+       "code": "M.1",
+       "title": "缺席判决的效力",
+       "en": "Effect of Default Judgments",
+       "lvl": 2,
+       "legacy": "civpro-sec-344",
+       "freq": "M"
+      },
+      {
+       "code": "M.2",
+       "title": "缺席登记与缺席判决程序",
+       "en": "Entry of Default & Default Judgment Procedure",
+       "lvl": 2,
+       "legacy": "civpro-sec-346",
+       "freq": "H"
+      },
+      {
+       "code": "M.3",
+       "title": "自愿撤诉与非自愿驳回",
+       "en": "Voluntary & Involuntary Dismissal",
+       "lvl": 2,
+       "legacy": "civpro-sec-348",
+       "freq": "H"
+      },
+      {
+       "code": "M.4",
+       "title": "陪审团人数、裁决形式与法官审理的认定",
+       "en": "Jury Size, Verdict Forms & Findings in Bench Trials",
+       "lvl": 2,
+       "legacy": "civpro-sec-352",
+       "freq": "M"
+      }
+     ]
+    },
+    {
+     "key": "N",
+     "code": "N",
+     "figPrefix": "N",
+     "title": "请求排除与争点排除",
+     "en": "Preclusion / Res Judicata & Collateral Estoppel",
+     "legacy": "civpro-sec-356",
+     "sections": [
+      {
+       "code": "N.1",
+       "title": "请求排除（既判力）",
+       "en": "Claim Preclusion (Res Judicata)",
+       "lvl": 2,
+       "legacy": "civpro-sec-357",
+       "freq": "H"
+      },
+      {
+       "code": "N.2",
+       "title": "争点排除（间接禁反言）",
+       "en": "Issue Preclusion (Collateral Estoppel)",
+       "lvl": 2,
+       "legacy": "civpro-sec-361",
+       "freq": "H"
+      }
+     ]
+    },
+    {
+     "key": "O",
+     "code": "O",
+     "figPrefix": "O",
+     "title": "上诉",
+     "en": "Appeals",
+     "legacy": "civpro-sec-365",
+     "sections": [
+      {
+       "code": "O.1",
+       "title": "终局判决规则及其例外",
+       "en": "Final Judgment Rule & Its Exceptions",
+       "lvl": 2,
+       "legacy": "civpro-sec-366",
+       "freq": "H"
+      },
+      {
+       "code": "O.1(a)",
+       "title": "上诉期限与例外一览",
+       "en": "Appeal Deadlines & Exceptions at a Glance",
+       "lvl": 3,
+       "legacy": "civpro-sec-368",
+       "freq": "H"
+      },
+      {
+       "code": "O.1(b)",
+       "title": "部分终局判决",
+       "en": "Partial Final Judgments",
+       "lvl": 3,
+       "legacy": "civpro-sec-371",
+       "freq": "M"
+      },
+      {
+       "code": "O.1(c)",
+       "title": "法定中间上诉",
+       "en": "Statutory Interlocutory Appeals",
+       "lvl": 3,
+       "legacy": "civpro-sec-372",
+       "freq": "H"
+      },
+      {
+       "code": "O.1(d)",
+       "title": "认证上诉",
+       "en": "Certified Interlocutory Appeals",
+       "lvl": 3,
+       "legacy": "civpro-sec-373",
+       "freq": "M"
+      },
+      {
+       "code": "O.1(e)",
+       "title": "附带裁定原则",
+       "en": "Collateral Order Doctrine",
+       "lvl": 3,
+       "legacy": "civpro-sec-374",
+       "freq": "H"
+      },
+      {
+       "code": "O.1(f)",
+       "title": "执行令与禁止令",
+       "en": "Writs of Mandamus & Prohibition",
+       "lvl": 3,
+       "legacy": "civpro-sec-375",
+       "freq": "L"
+      },
+      {
+       "code": "O.1(g)",
+       "title": "牵连上诉管辖",
+       "en": "Pendent Appellate Jurisdiction",
+       "lvl": 3,
+       "legacy": "civpro-sec-376",
+       "freq": "L"
+      },
+      {
+       "code": "O.1(h)",
+       "title": "集团认证裁定的上诉",
+       "en": "Permissive Appeals of Class Certification Orders",
+       "lvl": 3,
+       "legacy": "civpro-sec-377",
+       "freq": "L"
+      },
+      {
+       "code": "O.2",
+       "title": "上诉审查标准",
+       "en": "Standards of Appellate Review",
+       "lvl": 2,
+       "legacy": "civpro-sec-378",
+       "freq": "H"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "conlaw",
+   "name": "宪法",
+   "en": "Constitutional Law",
+   "short": "宪法",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "conlaw-sec-1",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "联邦法院管辖权的宪法限制",
+     "en": "Constitutional Limits on Federal Court Jurisdiction",
+     "legacy": "conlaw-sec-2",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "州主权豁免（第十一修正案）",
+       "en": "State Sovereign Immunity (Eleventh Amendment)",
+       "lvl": 2,
+       "legacy": "conlaw-sec-3",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "最高法院的原审与上诉管辖及国会的控制",
+       "en": "The Supreme Court's Original and Appellate Jurisdiction and Congressional Control",
+       "lvl": 2,
+       "legacy": "conlaw-sec-8",
+       "freq": ""
+      },
+      {
+       "code": "A.3",
+       "title": "州法院对联邦请求的并行管辖",
+       "en": "Concurrent State Court Jurisdiction over Federal Claims",
+       "lvl": 2,
+       "legacy": "conlaw-sec-12",
+       "freq": ""
+      },
+      {
+       "code": "A.4",
+       "title": "充分且独立的州法依据",
+       "en": "Adequate and Independent State Grounds",
+       "lvl": 2,
+       "legacy": "conlaw-sec-15",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "可诉性",
+     "en": "Justiciability",
+     "legacy": "conlaw-sec-19",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "起诉资格",
+       "en": "Standing",
+       "lvl": 2,
+       "legacy": "conlaw-sec-20",
+       "freq": ""
+      },
+      {
+       "code": "B.1(a)",
+       "title": "第三方与组织的起诉资格",
+       "en": "Third-Party and Organizational Standing",
+       "lvl": 3,
+       "legacy": "conlaw-sec-24",
+       "freq": ""
+      },
+      {
+       "code": "B.1(b)",
+       "title": "纳税人起诉资格",
+       "en": "Taxpayer Standing",
+       "lvl": 3,
+       "legacy": "conlaw-sec-27",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "咨询意见、成熟性与争议消灭",
+       "en": "Advisory Opinions, Ripeness, and Mootness",
+       "lvl": 2,
+       "legacy": "conlaw-sec-30",
+       "freq": ""
+      },
+      {
+       "code": "B.2(a)",
+       "title": "争议消灭",
+       "en": "Mootness",
+       "lvl": 3,
+       "legacy": "conlaw-sec-33",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "政治问题原则",
+       "en": "Political Question Doctrine",
+       "lvl": 2,
+       "legacy": "conlaw-sec-37",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "国会的权力",
+     "en": "Congressional Powers",
+     "legacy": "conlaw-sec-41",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "商业条款",
+       "en": "Commerce Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-42",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "执行内战修正案的权力",
+       "en": "Power to Enforce the Civil War Amendments",
+       "lvl": 2,
+       "legacy": "conlaw-sec-46",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "征税权",
+       "en": "Taxing Power",
+       "lvl": 2,
+       "legacy": "conlaw-sec-50",
+       "freq": ""
+      },
+      {
+       "code": "C.4",
+       "title": "开支权",
+       "en": "Spending Power",
+       "lvl": 2,
+       "legacy": "conlaw-sec-53",
+       "freq": ""
+      },
+      {
+       "code": "C.5",
+       "title": "国会的其他列举权力与必要且适当条款",
+       "en": "Other Enumerated Powers and the Necessary and Proper Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-57",
+       "freq": ""
+      },
+      {
+       "code": "C.6",
+       "title": "国会的战争与国防权",
+       "en": "Congressional War and Defense Powers",
+       "lvl": 2,
+       "legacy": "conlaw-sec-61",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "总统的权力",
+     "en": "Presidential Powers",
+     "legacy": "conlaw-sec-65",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "总统的国内权力",
+       "en": "The President's Domestic Powers",
+       "lvl": 2,
+       "legacy": "conlaw-sec-66",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "条约与外交权",
+       "en": "Treaties and Foreign Affairs Powers",
+       "lvl": 2,
+       "legacy": "conlaw-sec-70",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "总统与国会的权力冲突：Youngstown框架",
+       "en": "Conflicts Between Presidential and Congressional Power: The Youngstown Framework",
+       "lvl": 2,
+       "legacy": "conlaw-sec-75",
+       "freq": ""
+      },
+      {
+       "code": "D.4",
+       "title": "总统豁免与行政特权",
+       "en": "Presidential Immunity and Executive Privilege",
+       "lvl": 2,
+       "legacy": "conlaw-sec-79",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "联邦各分支之间的关系",
+     "en": "Separation of Powers Among the Federal Branches",
+     "legacy": "conlaw-sec-83",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "国会权力的授予",
+       "en": "Delegation of Congressional Power",
+       "lvl": 2,
+       "legacy": "conlaw-sec-84",
+       "freq": ""
+      },
+      {
+       "code": "E.2",
+       "title": "两院通过、呈送总统、否决与立法否决",
+       "en": "Bicameralism, Presentment, Vetoes, and Legislative Vetoes",
+       "lvl": 2,
+       "legacy": "conlaw-sec-88",
+       "freq": ""
+      },
+      {
+       "code": "E.3",
+       "title": "立法豁免：言论或辩论条款与州议员豁免",
+       "en": "Legislative Immunity: Speech or Debate Clause and State Legislator Immunity",
+       "lvl": 2,
+       "legacy": "conlaw-sec-93",
+       "freq": ""
+      },
+      {
+       "code": "E.4",
+       "title": "弹劾与第三条法官的任期保障",
+       "en": "Impeachment and Article III Judicial Tenure",
+       "lvl": 2,
+       "legacy": "conlaw-sec-97",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "政府间豁免",
+     "en": "Intergovernmental Immunities",
+     "legacy": "conlaw-sec-101",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "州对联邦法的豁免（第十修正案）",
+       "en": "State Immunity from Federal Regulation (Tenth Amendment)",
+       "lvl": 2,
+       "legacy": "conlaw-sec-102",
+       "freq": ""
+      },
+      {
+       "code": "F.2",
+       "title": "联邦对州税收与规制的豁免",
+       "en": "Federal Immunity from State Taxation and Regulation",
+       "lvl": 2,
+       "legacy": "conlaw-sec-107",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "联邦制对州权力的限制",
+     "en": "Federalism Limits on State Power",
+     "legacy": "conlaw-sec-111",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "休眠商业条款",
+       "en": "Dormant Commerce Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-112",
+       "freq": ""
+      },
+      {
+       "code": "G.1(a)",
+       "title": "歧视性规制",
+       "en": "Discriminatory Regulations",
+       "lvl": 3,
+       "legacy": "conlaw-sec-116",
+       "freq": ""
+      },
+      {
+       "code": "G.1(b)",
+       "title": "不当负担州际商业的规制",
+       "en": "Regulations That Unduly Burden Interstate Commerce",
+       "lvl": 3,
+       "legacy": "conlaw-sec-121",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "州对州际与对外商业的征税",
+       "en": "State Taxation of Interstate and Foreign Commerce",
+       "lvl": 2,
+       "legacy": "conlaw-sec-125",
+       "freq": ""
+      },
+      {
+       "code": "G.3",
+       "title": "最高条款与联邦法优先适用",
+       "en": "Supremacy Clause and Federal Preemption",
+       "lvl": 2,
+       "legacy": "conlaw-sec-129",
+       "freq": ""
+      },
+      {
+       "code": "G.4",
+       "title": "州际协定",
+       "en": "Interstate Compacts",
+       "lvl": 2,
+       "legacy": "conlaw-sec-134",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "纳入原则",
+     "en": "Incorporation Doctrine",
+     "legacy": "conlaw-sec-137",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "纳入原则",
+       "en": "Incorporation Doctrine",
+       "lvl": 2,
+       "legacy": "conlaw-sec-138",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "I",
+     "code": "I",
+     "figPrefix": "I",
+     "title": "州行为要件",
+     "en": "State Action Requirement",
+     "legacy": "conlaw-sec-143",
+     "sections": [
+      {
+       "code": "I.1",
+       "title": "州行为要件",
+       "en": "State Action Requirement",
+       "lvl": 2,
+       "legacy": "conlaw-sec-144",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "J",
+     "code": "J",
+     "figPrefix": "J",
+     "title": "正当程序（第五与第十四修正案）",
+     "en": "Due Process (Fifth and Fourteenth Amendments)",
+     "legacy": "conlaw-sec-149",
+     "sections": [
+      {
+       "code": "J.1",
+       "title": "实质正当程序",
+       "en": "Substantive Due Process",
+       "lvl": 2,
+       "legacy": "conlaw-sec-150",
+       "freq": ""
+      },
+      {
+       "code": "J.1(a)",
+       "title": "非基本权利的审查",
+       "en": "Review of Nonfundamental Rights",
+       "lvl": 3,
+       "legacy": "conlaw-sec-155",
+       "freq": ""
+      },
+      {
+       "code": "J.2",
+       "title": "程序性正当程序",
+       "en": "Procedural Due Process",
+       "lvl": 2,
+       "legacy": "conlaw-sec-159",
+       "freq": ""
+      },
+      {
+       "code": "J.3",
+       "title": "常见剥夺情形所需的程序",
+       "en": "Required Procedures for Common Deprivations",
+       "lvl": 2,
+       "legacy": "conlaw-sec-163",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "K",
+     "code": "K",
+     "figPrefix": "K",
+     "title": "平等保护（第五与第十四修正案）",
+     "en": "Equal Protection (Fifth and Fourteenth Amendments)",
+     "legacy": "conlaw-sec-166",
+     "sections": [
+      {
+       "code": "K.1",
+       "title": "平等保护分析",
+       "en": "Equal Protection Analysis",
+       "lvl": 2,
+       "legacy": "conlaw-sec-167",
+       "freq": ""
+      },
+      {
+       "code": "K.2",
+       "title": "种族优惠措施",
+       "en": "Race-Based Affirmative Action",
+       "lvl": 2,
+       "legacy": "conlaw-sec-173",
+       "freq": ""
+      },
+      {
+       "code": "K.3",
+       "title": "投票权与选区划分",
+       "en": "Voting Rights and Redistricting",
+       "lvl": 2,
+       "legacy": "conlaw-sec-178",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "L",
+     "code": "L",
+     "figPrefix": "L",
+     "title": "征收（第五修正案）",
+     "en": "Takings (Fifth Amendment)",
+     "legacy": "conlaw-sec-183",
+     "sections": [
+      {
+       "code": "L.1",
+       "title": "征收",
+       "en": "Takings",
+       "lvl": 2,
+       "legacy": "conlaw-sec-184",
+       "freq": ""
+      },
+      {
+       "code": "L.1(a)",
+       "title": "物理占有征收与规制性征收",
+       "en": "Physical Takings and Regulatory Takings",
+       "lvl": 3,
+       "legacy": "conlaw-sec-189",
+       "freq": ""
+      },
+      {
+       "code": "L.1(b)",
+       "title": "开发许可的附加条件",
+       "en": "Land-Use Exactions",
+       "lvl": 3,
+       "legacy": "conlaw-sec-193",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "M",
+     "code": "M",
+     "figPrefix": "M",
+     "title": "其他保护",
+     "en": "Other Constitutional Protections",
+     "legacy": "conlaw-sec-197",
+     "sections": [
+      {
+       "code": "M.1",
+       "title": "第四条特权与豁免条款",
+       "en": "Article IV Privileges and Immunities Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-198",
+       "freq": ""
+      },
+      {
+       "code": "M.2",
+       "title": "第十四修正案特权或豁免条款",
+       "en": "Fourteenth Amendment Privileges or Immunities Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-203",
+       "freq": ""
+      },
+      {
+       "code": "M.3",
+       "title": "充分信任与尊重条款",
+       "en": "Full Faith and Credit Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-207",
+       "freq": ""
+      },
+      {
+       "code": "M.4",
+       "title": "契约条款",
+       "en": "Contract Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-212",
+       "freq": ""
+      },
+      {
+       "code": "M.4(a)",
+       "title": "实质损害与手段目的权衡",
+       "en": "Substantial Impairment and Means–Ends Analysis",
+       "lvl": 3,
+       "legacy": "conlaw-sec-215",
+       "freq": ""
+      },
+      {
+       "code": "M.4(b)",
+       "title": "公共合同与适用例外",
+       "en": "Public Contracts and Exceptions",
+       "lvl": 3,
+       "legacy": "conlaw-sec-219",
+       "freq": ""
+      },
+      {
+       "code": "M.5",
+       "title": "褫夺公权法案与溯及既往的刑事法律",
+       "en": "Bills of Attainder and Ex Post Facto Laws",
+       "lvl": 2,
+       "legacy": "conlaw-sec-223",
+       "freq": ""
+      },
+      {
+       "code": "M.6",
+       "title": "违宪条件",
+       "en": "Unconstitutional Conditions",
+       "lvl": 2,
+       "legacy": "conlaw-sec-226",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "N",
+     "code": "N",
+     "figPrefix": "N",
+     "title": "宗教自由（第一修正案）",
+     "en": "Freedom of Religion (First Amendment)",
+     "legacy": "conlaw-sec-231",
+     "sections": [
+      {
+       "code": "N.1",
+       "title": "禁止确立宗教条款",
+       "en": "Establishment Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-232",
+       "freq": ""
+      },
+      {
+       "code": "N.2",
+       "title": "宗教自由行使条款",
+       "en": "Free Exercise Clause",
+       "lvl": 2,
+       "legacy": "conlaw-sec-237",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "O",
+     "code": "O",
+     "figPrefix": "O",
+     "title": "言论自由（第一修正案）",
+     "en": "Freedom of Speech (First Amendment)",
+     "legacy": "conlaw-sec-243",
+     "sections": [
+      {
+       "code": "O.1",
+       "title": "政府言论与强制资助",
+       "en": "Government Speech and Compelled Subsidies",
+       "lvl": 2,
+       "legacy": "conlaw-sec-248",
+       "freq": ""
+      },
+      {
+       "code": "O.2",
+       "title": "基于内容与内容中立的规制",
+       "en": "Content-Based and Content-Neutral Regulations",
+       "lvl": 2,
+       "legacy": "conlaw-sec-252",
+       "freq": ""
+      },
+      {
+       "code": "O.3",
+       "title": "竞选资金（捐款限制与支出限制）",
+       "en": "Campaign Finance: Contribution and Expenditure Limits",
+       "lvl": 2,
+       "legacy": "conlaw-sec-257",
+       "freq": ""
+      },
+      {
+       "code": "O.4",
+       "title": "公共论坛",
+       "en": "Public Forums",
+       "lvl": 2,
+       "legacy": "conlaw-sec-261",
+       "freq": ""
+      },
+      {
+       "code": "O.4(a)",
+       "title": "有限论坛与非公共论坛",
+       "en": "Limited Public Forums and Nonpublic Forums",
+       "lvl": 3,
+       "legacy": "conlaw-sec-266",
+       "freq": ""
+      },
+      {
+       "code": "O.4(b)",
+       "title": "私人财产",
+       "en": "Speech on Private Property",
+       "lvl": 3,
+       "legacy": "conlaw-sec-269",
+       "freq": ""
+      },
+      {
+       "code": "O.5",
+       "title": "挑衅性言论",
+       "en": "Fighting Words",
+       "lvl": 2,
+       "legacy": "conlaw-sec-272",
+       "freq": ""
+      },
+      {
+       "code": "O.6",
+       "title": "煽动即将发生的违法行为",
+       "en": "Incitement to Imminent Lawless Action",
+       "lvl": 2,
+       "legacy": "conlaw-sec-276",
+       "freq": ""
+      },
+      {
+       "code": "O.7",
+       "title": "真实威胁",
+       "en": "True Threats",
+       "lvl": 2,
+       "legacy": "conlaw-sec-280",
+       "freq": ""
+      },
+      {
+       "code": "O.8",
+       "title": "淫秽",
+       "en": "Obscenity",
+       "lvl": 2,
+       "legacy": "conlaw-sec-284",
+       "freq": ""
+      },
+      {
+       "code": "O.9",
+       "title": "未成年人保护与不同传播媒介",
+       "en": "Protection of Minors and Regulation Across Media",
+       "lvl": 2,
+       "legacy": "conlaw-sec-288",
+       "freq": ""
+      },
+      {
+       "code": "O.10",
+       "title": "商业言论",
+       "en": "Commercial Speech",
+       "lvl": 2,
+       "legacy": "conlaw-sec-291",
+       "freq": ""
+      },
+      {
+       "code": "O.11",
+       "title": "公立学校学生的言论",
+       "en": "Public School Student Speech",
+       "lvl": 2,
+       "legacy": "conlaw-sec-294",
+       "freq": ""
+      },
+      {
+       "code": "O.12",
+       "title": "政府雇员的言论",
+       "en": "Public Employee Speech",
+       "lvl": 2,
+       "legacy": "conlaw-sec-298",
+       "freq": ""
+      },
+      {
+       "code": "O.13",
+       "title": "表达性行为与象征性言论",
+       "en": "Expressive Conduct and Symbolic Speech",
+       "lvl": 2,
+       "legacy": "conlaw-sec-302",
+       "freq": ""
+      },
+      {
+       "code": "O.14",
+       "title": "事前限制",
+       "en": "Prior Restraints",
+       "lvl": 2,
+       "legacy": "conlaw-sec-305",
+       "freq": ""
+      },
+      {
+       "code": "O.14(a)",
+       "title": "许可制度的程序保障",
+       "en": "Procedural Safeguards for Licensing Schemes",
+       "lvl": 3,
+       "legacy": "conlaw-sec-309",
+       "freq": ""
+      },
+      {
+       "code": "O.15",
+       "title": "模糊与过宽的法律",
+       "en": "Vagueness and Overbreadth",
+       "lvl": 2,
+       "legacy": "conlaw-sec-313",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "P",
+     "code": "P",
+     "figPrefix": "P",
+     "title": "新闻自由（第一修正案）",
+     "en": "Freedom of the Press (First Amendment)",
+     "legacy": "conlaw-sec-316",
+     "sections": [
+      {
+       "code": "P.1",
+       "title": "诽谤与实际恶意标准",
+       "en": "Defamation and the Actual Malice Standard",
+       "lvl": 2,
+       "legacy": "conlaw-sec-317",
+       "freq": ""
+      },
+      {
+       "code": "P.1(a)",
+       "title": "原告身份与过错标准",
+       "en": "Plaintiff Status and Fault Standards",
+       "lvl": 3,
+       "legacy": "conlaw-sec-321",
+       "freq": ""
+      },
+      {
+       "code": "P.2",
+       "title": "发布真实信息与普遍适用的法律",
+       "en": "Publication of Truthful Information and Laws of General Applicability",
+       "lvl": 2,
+       "legacy": "conlaw-sec-325",
+       "freq": ""
+      },
+      {
+       "code": "P.3",
+       "title": "旁听刑事审判与查阅政府信息",
+       "en": "Access to Criminal Trials and Government Information",
+       "lvl": 2,
+       "legacy": "conlaw-sec-329",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "Q",
+     "code": "Q",
+     "figPrefix": "Q",
+     "title": "结社自由（第一修正案）",
+     "en": "Freedom of Association (First Amendment)",
+     "legacy": "conlaw-sec-332",
+     "sections": [
+      {
+       "code": "Q.1",
+       "title": "结社自由",
+       "en": "Freedom of Association",
+       "lvl": 2,
+       "legacy": "conlaw-sec-333",
+       "freq": ""
+      },
+      {
+       "code": "Q.2",
+       "title": "效忠宣誓、成员身份询问与强制披露",
+       "en": "Loyalty Oaths, Membership Inquiries, and Compelled Disclosure",
+       "lvl": 2,
+       "legacy": "conlaw-sec-338",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "contracts",
+   "name": "合同法",
+   "en": "Contracts",
+   "short": "合同",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "contracts-sec-1",
+     "sections": []
+    },
+    {
+     "key": "P1",
+     "code": "序",
+     "figPrefix": "序1",
+     "title": "定义",
+     "en": "Definitions",
+     "legacy": "contracts-sec-2",
+     "sections": []
+    },
+    {
+     "key": "P2",
+     "code": "序",
+     "figPrefix": "序2",
+     "title": "合同基本分类",
+     "en": "Basic Classifications of Contracts",
+     "legacy": "contracts-sec-7",
+     "sections": [
+      {
+       "code": "序.1",
+       "title": "双务合同与单务合同",
+       "en": "Bilateral and Unilateral Contracts",
+       "lvl": 2,
+       "legacy": "contracts-sec-8",
+       "freq": ""
+      },
+      {
+       "code": "序.2",
+       "title": "明示合同与默示合同",
+       "en": "Express and Implied Contracts",
+       "lvl": 2,
+       "legacy": "contracts-sec-13",
+       "freq": ""
+      },
+      {
+       "code": "序.3",
+       "title": "无效、可撤销与不能强制执行",
+       "en": "Void, Voidable, and Unenforceable Contracts",
+       "lvl": 2,
+       "legacy": "contracts-sec-18",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "适用法律",
+     "en": "Governing Law",
+     "legacy": "contracts-sec-22",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "UCC与普通法的分工",
+       "en": "When the UCC or Common Law Applies",
+       "lvl": 2,
+       "legacy": "contracts-sec-23",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "货物买卖合同",
+       "en": "Contracts for the Sale of Goods",
+       "lvl": 2,
+       "legacy": "contracts-sec-27",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "合同成立",
+     "en": "Contract Formation",
+     "legacy": "contracts-sec-31",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "合同成立的要件",
+       "en": "Elements of Contract Formation",
+       "lvl": 2,
+       "legacy": "contracts-sec-32",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "合意（要约与承诺）",
+       "en": "Mutual Assent: Offer and Acceptance",
+       "lvl": 2,
+       "legacy": "contracts-sec-37",
+       "freq": ""
+      },
+      {
+       "code": "B.2(a)",
+       "title": "要约",
+       "en": "Offers",
+       "lvl": 3,
+       "legacy": "contracts-sec-38",
+       "freq": ""
+      },
+      {
+       "code": "B.2(b)",
+       "title": "要约的终止",
+       "en": "Termination of Offers",
+       "lvl": 3,
+       "legacy": "contracts-sec-43",
+       "freq": ""
+      },
+      {
+       "code": "B.2(c)",
+       "title": "要约的撤销",
+       "en": "Revocation of Offers",
+       "lvl": 3,
+       "legacy": "contracts-sec-45",
+       "freq": ""
+      },
+      {
+       "code": "B.2(d)",
+       "title": "不可撤销的要约",
+       "en": "Irrevocable Offers",
+       "lvl": 3,
+       "legacy": "contracts-sec-48",
+       "freq": ""
+      },
+      {
+       "code": "B.2(e)",
+       "title": "拒绝与反要约",
+       "en": "Rejection and Counteroffers",
+       "lvl": 3,
+       "legacy": "contracts-sec-54",
+       "freq": ""
+      },
+      {
+       "code": "B.2(f)",
+       "title": "承诺",
+       "en": "Acceptance",
+       "lvl": 3,
+       "legacy": "contracts-sec-58",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "含附加条款或不同条款的承诺",
+       "en": "Acceptance with Additional or Different Terms",
+       "lvl": 2,
+       "legacy": "contracts-sec-62",
+       "freq": ""
+      },
+      {
+       "code": "B.4",
+       "title": "生效时点与投邮规则",
+       "en": "When Acceptance Takes Effect and the Mailbox Rule",
+       "lvl": 2,
+       "legacy": "contracts-sec-66",
+       "freq": ""
+      },
+      {
+       "code": "B.4(a)",
+       "title": "承诺与拒绝先后寄出",
+       "en": "When Acceptance and Rejection Are Both Sent",
+       "lvl": 3,
+       "legacy": "contracts-sec-69",
+       "freq": ""
+      },
+      {
+       "code": "B.5",
+       "title": "事实默示合同",
+       "en": "Contracts Implied in Fact",
+       "lvl": 2,
+       "legacy": "contracts-sec-71",
+       "freq": ""
+      },
+      {
+       "code": "B.6",
+       "title": "条款的确定性",
+       "en": "Definiteness of Terms",
+       "lvl": 2,
+       "legacy": "contracts-sec-74",
+       "freq": ""
+      },
+      {
+       "code": "B.7",
+       "title": "对价",
+       "en": "Consideration",
+       "lvl": 2,
+       "legacy": "contracts-sec-78",
+       "freq": ""
+      },
+      {
+       "code": "B.7(a)",
+       "title": "对价的替代与例外",
+       "en": "Substitutes for Consideration and Exceptions",
+       "lvl": 3,
+       "legacy": "contracts-sec-82",
+       "freq": ""
+      },
+      {
+       "code": "B.8",
+       "title": "合同的修改",
+       "en": "Contract Modification",
+       "lvl": 2,
+       "legacy": "contracts-sec-86",
+       "freq": ""
+      },
+      {
+       "code": "B.9",
+       "title": "要件三：不存在抗辩",
+       "en": "Third Requirement: No Defense to Enforcement",
+       "lvl": 2,
+       "legacy": "contracts-sec-91",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "成立与强制执行的抗辩",
+     "en": "Defenses to Formation and Enforcement",
+     "legacy": "contracts-sec-94",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "欠缺行为能力",
+       "en": "Lack of Capacity",
+       "lvl": 2,
+       "legacy": "contracts-sec-95",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "胁迫",
+       "en": "Duress",
+       "lvl": 2,
+       "legacy": "contracts-sec-100",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "不当影响",
+       "en": "Undue Influence",
+       "lvl": 2,
+       "legacy": "contracts-sec-105",
+       "freq": ""
+      },
+      {
+       "code": "C.4",
+       "title": "错误与误解",
+       "en": "Mistake and Misunderstanding",
+       "lvl": 2,
+       "legacy": "contracts-sec-109",
+       "freq": ""
+      },
+      {
+       "code": "C.4(a)",
+       "title": "共同错误",
+       "en": "Mutual Mistake",
+       "lvl": 3,
+       "legacy": "contracts-sec-111",
+       "freq": ""
+      },
+      {
+       "code": "C.4(b)",
+       "title": "单方错误",
+       "en": "Unilateral Mistake",
+       "lvl": 3,
+       "legacy": "contracts-sec-115",
+       "freq": ""
+      },
+      {
+       "code": "C.4(c)",
+       "title": "误解（合同用语的歧义）",
+       "en": "Misunderstanding: Ambiguous Contract Terms",
+       "lvl": 3,
+       "legacy": "contracts-sec-119",
+       "freq": ""
+      },
+      {
+       "code": "C.5",
+       "title": "欺诈、虚假陈述与不披露",
+       "en": "Fraud, Misrepresentation, and Nondisclosure",
+       "lvl": 2,
+       "legacy": "contracts-sec-123",
+       "freq": ""
+      },
+      {
+       "code": "C.5(a)",
+       "title": "不披露与积极隐瞒",
+       "en": "Nondisclosure and Active Concealment",
+       "lvl": 3,
+       "legacy": "contracts-sec-129",
+       "freq": ""
+      },
+      {
+       "code": "C.6",
+       "title": "撤销权须在合理期间内行使（Restatement (Second) § 381）",
+       "en": "Avoidance Within a Reasonable Time (Restatement (Second) § 381)",
+       "lvl": 2,
+       "legacy": "contracts-sec-132",
+       "freq": ""
+      },
+      {
+       "code": "C.7",
+       "title": "违法",
+       "en": "Illegality",
+       "lvl": 2,
+       "legacy": "contracts-sec-137",
+       "freq": ""
+      },
+      {
+       "code": "C.8",
+       "title": "违反公共政策",
+       "en": "Violation of Public Policy",
+       "lvl": 2,
+       "legacy": "contracts-sec-141",
+       "freq": ""
+      },
+      {
+       "code": "C.9",
+       "title": "显失公平",
+       "en": "Unconscionability",
+       "lvl": 2,
+       "legacy": "contracts-sec-144",
+       "freq": ""
+      },
+      {
+       "code": "C.10",
+       "title": "反欺诈法",
+       "en": "Statute of Frauds",
+       "lvl": 2,
+       "legacy": "contracts-sec-148",
+       "freq": ""
+      },
+      {
+       "code": "C.10(a)",
+       "title": "适用反欺诈法的合同",
+       "en": "Contracts Within the Statute of Frauds",
+       "lvl": 3,
+       "legacy": "contracts-sec-151",
+       "freq": ""
+      },
+      {
+       "code": "C.10(b)",
+       "title": "UCC反欺诈法的例外",
+       "en": "Exceptions to the UCC Statute of Frauds",
+       "lvl": 3,
+       "legacy": "contracts-sec-153",
+       "freq": ""
+      },
+      {
+       "code": "C.10(c)",
+       "title": "普通法反欺诈法的例外",
+       "en": "Exceptions to the Common-Law Statute of Frauds",
+       "lvl": 3,
+       "legacy": "contracts-sec-155",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "合同内容与解释",
+     "en": "Contract Terms and Interpretation",
+     "legacy": "contracts-sec-157",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "口头证据规则",
+       "en": "Parol Evidence Rule",
+       "lvl": 2,
+       "legacy": "contracts-sec-158",
+       "freq": ""
+      },
+      {
+       "code": "D.1(a)",
+       "title": "部分整合与完全整合",
+       "en": "Partial and Complete Integration",
+       "lvl": 3,
+       "legacy": "contracts-sec-163",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "合同解释：平义规则与不利于起草方的解释",
+       "en": "Contract Interpretation: Plain Meaning and Construction Against the Drafter",
+       "lvl": 2,
+       "legacy": "contracts-sec-167",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "UCC补缺规则与交易背景",
+       "en": "UCC Gap Fillers and Commercial Context",
+       "lvl": 2,
+       "legacy": "contracts-sec-172",
+       "freq": ""
+      },
+      {
+       "code": "D.4",
+       "title": "履行细节由一方指定（UCC § 2-311）",
+       "en": "Performance Details Specified by One Party (UCC § 2-311)",
+       "lvl": 2,
+       "legacy": "contracts-sec-176",
+       "freq": ""
+      },
+      {
+       "code": "D.5",
+       "title": "UCC交付与风险转移",
+       "en": "Delivery and Risk of Loss Under the UCC",
+       "lvl": 2,
+       "legacy": "contracts-sec-180",
+       "freq": ""
+      },
+      {
+       "code": "D.5(a)",
+       "title": "经承运人运送",
+       "en": "Delivery Through a Carrier",
+       "lvl": 3,
+       "legacy": "contracts-sec-183",
+       "freq": ""
+      },
+      {
+       "code": "D.5(b)",
+       "title": "不经承运人的交付",
+       "en": "Delivery Without a Carrier",
+       "lvl": 3,
+       "legacy": "contracts-sec-185",
+       "freq": ""
+      },
+      {
+       "code": "D.6",
+       "title": "产量合同与需求合同",
+       "en": "Output and Requirements Contracts",
+       "lvl": 2,
+       "legacy": "contracts-sec-188",
+       "freq": ""
+      },
+      {
+       "code": "D.7",
+       "title": "独家交易与默示的最大努力义务（UCC § 2-306(2)）",
+       "en": "Exclusive Dealing and the Implied Duty of Best Efforts (UCC § 2-306(2))",
+       "lvl": 2,
+       "legacy": "contracts-sec-192",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "履行、违约与义务解除",
+     "en": "Performance, Breach, and Discharge",
+     "legacy": "contracts-sec-196",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "重大违约与轻微违约（普通法）",
+       "en": "Material and Minor Breach Under Common Law",
+       "lvl": 2,
+       "legacy": "contracts-sec-197",
+       "freq": ""
+      },
+      {
+       "code": "E.1(a)",
+       "title": "迟延履行",
+       "en": "Late Performance",
+       "lvl": 3,
+       "legacy": "contracts-sec-202",
+       "freq": ""
+      },
+      {
+       "code": "E.2",
+       "title": "UCC完美提交规则及其例外",
+       "en": "UCC Perfect Tender Rule and Its Exceptions",
+       "lvl": 2,
+       "legacy": "contracts-sec-205",
+       "freq": ""
+      },
+      {
+       "code": "E.2(a)",
+       "title": "卖方的补正权",
+       "en": "Seller's Right to Cure",
+       "lvl": 3,
+       "legacy": "contracts-sec-209",
+       "freq": ""
+      },
+      {
+       "code": "E.2(b)",
+       "title": "分期交付合同",
+       "en": "Installment Contracts",
+       "lvl": 3,
+       "legacy": "contracts-sec-213",
+       "freq": ""
+      },
+      {
+       "code": "E.3",
+       "title": "UCC货物的受领与撤销受领",
+       "en": "Acceptance and Revocation of Acceptance Under the UCC",
+       "lvl": 2,
+       "legacy": "contracts-sec-217",
+       "freq": ""
+      },
+      {
+       "code": "E.3(a)",
+       "title": "货物的受领",
+       "en": "Acceptance of Goods",
+       "lvl": 3,
+       "legacy": "contracts-sec-218",
+       "freq": ""
+      },
+      {
+       "code": "E.3(b)",
+       "title": "撤销受领",
+       "en": "Revocation of Acceptance",
+       "lvl": 3,
+       "legacy": "contracts-sec-222",
+       "freq": ""
+      },
+      {
+       "code": "E.4",
+       "title": "拒收的方式与拒收后买方的义务（UCC §§ 2-602–2-605）",
+       "en": "How to Reject Goods and the Buyer's Duties After Rejection (UCC §§ 2-602–2-605)",
+       "lvl": 2,
+       "legacy": "contracts-sec-227",
+       "freq": ""
+      },
+      {
+       "code": "E.5",
+       "title": "诚信与公平交易义务",
+       "en": "Duty of Good Faith and Fair Dealing",
+       "lvl": 2,
+       "legacy": "contracts-sec-234",
+       "freq": ""
+      },
+      {
+       "code": "E.6",
+       "title": "合同条件及其免除",
+       "en": "Contractual Conditions and Excuse of Conditions",
+       "lvl": 2,
+       "legacy": "contracts-sec-238",
+       "freq": ""
+      },
+      {
+       "code": "E.7",
+       "title": "推定条件与履行顺序（Restatement (Second) § 234）",
+       "en": "Constructive Conditions and Order of Performance (Restatement (Second) § 234)",
+       "lvl": 2,
+       "legacy": "contracts-sec-243",
+       "freq": ""
+      },
+      {
+       "code": "E.8",
+       "title": "履行不能、不可行与目的落空",
+       "en": "Impossibility, Impracticability, and Frustration of Purpose",
+       "lvl": 2,
+       "legacy": "contracts-sec-247",
+       "freq": ""
+      },
+      {
+       "code": "E.8(a)",
+       "title": "履行不能",
+       "en": "Impossibility of Performance",
+       "lvl": 3,
+       "legacy": "contracts-sec-249",
+       "freq": ""
+      },
+      {
+       "code": "E.8(b)",
+       "title": "履行不可行",
+       "en": "Impracticability of Performance",
+       "lvl": 3,
+       "legacy": "contracts-sec-253",
+       "freq": ""
+      },
+      {
+       "code": "E.8(c)",
+       "title": "合同目的落空",
+       "en": "Frustration of Purpose",
+       "lvl": 3,
+       "legacy": "contracts-sec-258",
+       "freq": ""
+      },
+      {
+       "code": "E.9",
+       "title": "暂时的不可行或目的落空（Restatement (Second) § 269）",
+       "en": "Temporary Impracticability or Frustration (Restatement (Second) § 269)",
+       "lvl": 2,
+       "legacy": "contracts-sec-262",
+       "freq": ""
+      },
+      {
+       "code": "E.10",
+       "title": "预期违约",
+       "en": "Anticipatory Repudiation",
+       "lvl": 2,
+       "legacy": "contracts-sec-265",
+       "freq": ""
+      },
+      {
+       "code": "E.10(a)",
+       "title": "合理不安与要求充分保证",
+       "en": "Reasonable Grounds for Insecurity and Demands for Adequate Assurance",
+       "lvl": 3,
+       "legacy": "contracts-sec-271",
+       "freq": ""
+      },
+      {
+       "code": "E.11",
+       "title": "替代清偿协议与清偿",
+       "en": "Accord and Satisfaction",
+       "lvl": 2,
+       "legacy": "contracts-sec-275",
+       "freq": ""
+      },
+      {
+       "code": "E.12",
+       "title": "合同更替（替换当事人）",
+       "en": "Novation: Substitution of a Party",
+       "lvl": 2,
+       "legacy": "contracts-sec-282",
+       "freq": ""
+      },
+      {
+       "code": "E.13",
+       "title": "合同义务的其他解除方式：免除、合意解除、替代合同、不起诉约定（含UCC § 1-306）",
+       "en": "Other Methods of Discharge: Release, Mutual Rescission, Substituted Contract, and Covenant Not to Sue (Including UCC § 1-306)",
+       "lvl": 2,
+       "legacy": "contracts-sec-286",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "货物买卖中的担保",
+     "en": "Warranties in Sales of Goods",
+     "legacy": "contracts-sec-290",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "所有权担保",
+       "en": "Warranty of Title",
+       "lvl": 2,
+       "legacy": "contracts-sec-291",
+       "freq": ""
+      },
+      {
+       "code": "F.2",
+       "title": "明示担保",
+       "en": "Express Warranties",
+       "lvl": 2,
+       "legacy": "contracts-sec-296",
+       "freq": ""
+      },
+      {
+       "code": "F.3",
+       "title": "适销性默示担保",
+       "en": "Implied Warranty of Merchantability",
+       "lvl": 2,
+       "legacy": "contracts-sec-301",
+       "freq": ""
+      },
+      {
+       "code": "F.4",
+       "title": "特定用途适合性默示担保",
+       "en": "Implied Warranty of Fitness for a Particular Purpose",
+       "lvl": 2,
+       "legacy": "contracts-sec-305",
+       "freq": ""
+      },
+      {
+       "code": "F.5",
+       "title": "默示担保的排除",
+       "en": "Disclaimer of Implied Warranties",
+       "lvl": 2,
+       "legacy": "contracts-sec-310",
+       "freq": ""
+      },
+      {
+       "code": "F.6",
+       "title": "违反担保的救济限制",
+       "en": "Limits on Remedies for Breach of Warranty",
+       "lvl": 2,
+       "legacy": "contracts-sec-314",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "第三人权利",
+     "en": "Third-Party Rights",
+     "legacy": "contracts-sec-319",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "第三人受益人",
+       "en": "Third-Party Beneficiaries",
+       "lvl": 2,
+       "legacy": "contracts-sec-320",
+       "freq": ""
+      },
+      {
+       "code": "G.1(a)",
+       "title": "意定受益人与附带受益人",
+       "en": "Intended and Incidental Beneficiaries",
+       "lvl": 3,
+       "legacy": "contracts-sec-323",
+       "freq": ""
+      },
+      {
+       "code": "G.1(b)",
+       "title": "受益人权利的确定与执行",
+       "en": "Vesting and Enforcement of Beneficiary Rights",
+       "lvl": 3,
+       "legacy": "contracts-sec-326",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "允诺人对受益人的抗辩",
+       "en": "Promisor's Defenses Against the Beneficiary",
+       "lvl": 2,
+       "legacy": "contracts-sec-330",
+       "freq": ""
+      },
+      {
+       "code": "G.3",
+       "title": "受诺人的救济；受益人对受诺人的请求",
+       "en": "Promisee's Remedies and the Beneficiary's Claim Against the Promisee",
+       "lvl": 2,
+       "legacy": "contracts-sec-334",
+       "freq": ""
+      },
+      {
+       "code": "G.4",
+       "title": "权利转让",
+       "en": "Assignment of Rights",
+       "lvl": 2,
+       "legacy": "contracts-sec-337",
+       "freq": ""
+      },
+      {
+       "code": "G.4(a)",
+       "title": "转让的限制",
+       "en": "Limits on Assignment",
+       "lvl": 3,
+       "legacy": "contracts-sec-340",
+       "freq": ""
+      },
+      {
+       "code": "G.4(b)",
+       "title": "无偿转让与撤销",
+       "en": "Gratuitous Assignments and Revocation",
+       "lvl": 3,
+       "legacy": "contracts-sec-343",
+       "freq": ""
+      },
+      {
+       "code": "G.4(c)",
+       "title": "受让人与转让人的权利",
+       "en": "Rights of Assignees and Assignors",
+       "lvl": 3,
+       "legacy": "contracts-sec-347",
+       "freq": ""
+      },
+      {
+       "code": "G.4(d)",
+       "title": "重复转让",
+       "en": "Successive Assignments",
+       "lvl": 3,
+       "legacy": "contracts-sec-351",
+       "freq": ""
+      },
+      {
+       "code": "G.5",
+       "title": "义务委托",
+       "en": "Delegation of Duties",
+       "lvl": 2,
+       "legacy": "contracts-sec-354",
+       "freq": ""
+      },
+      {
+       "code": "G.6",
+       "title": "概括转让“合同”（UCC § 2-210）",
+       "en": "General Assignment of a Contract (UCC § 2-210)",
+       "lvl": 2,
+       "legacy": "contracts-sec-357",
+       "freq": ""
+      },
+      {
+       "code": "G.7",
+       "title": "受托人对债权人的责任（assumption）",
+       "en": "Delegatee's Liability to the Obligee by Assumption",
+       "lvl": 2,
+       "legacy": "contracts-sec-360",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "救济",
+     "en": "Remedies",
+     "legacy": "contracts-sec-363",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "期待损害",
+       "en": "Expectation Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-364",
+       "freq": ""
+      },
+      {
+       "code": "H.2",
+       "title": "价值损失难以确定时的替代计量（Restatement (Second) § 348）",
+       "en": "Alternatives When Loss in Value Is Uncertain (Restatement (Second) § 348)",
+       "lvl": 2,
+       "legacy": "contracts-sec-368",
+       "freq": ""
+      },
+      {
+       "code": "H.3",
+       "title": "间接损害与可预见性",
+       "en": "Consequential Damages and Foreseeability",
+       "lvl": 2,
+       "legacy": "contracts-sec-371",
+       "freq": ""
+      },
+      {
+       "code": "H.4",
+       "title": "附带损害",
+       "en": "Incidental Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-375",
+       "freq": ""
+      },
+      {
+       "code": "H.5",
+       "title": "信赖损害",
+       "en": "Reliance Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-378",
+       "freq": ""
+      },
+      {
+       "code": "H.6",
+       "title": "返还不当得利",
+       "en": "Restitution for Unjust Enrichment",
+       "lvl": 2,
+       "legacy": "contracts-sec-381",
+       "freq": ""
+      },
+      {
+       "code": "H.7",
+       "title": "违约方的返还请求（Restatement (Second) § 374）",
+       "en": "Restitution for a Breaching Party (Restatement (Second) § 374)",
+       "lvl": 2,
+       "legacy": "contracts-sec-385",
+       "freq": ""
+      },
+      {
+       "code": "H.8",
+       "title": "违约买方取回预付款（UCC § 2-718(2)–(3)）",
+       "en": "A Breaching Buyer's Recovery of Payments (UCC § 2-718(2)–(3))",
+       "lvl": 2,
+       "legacy": "contracts-sec-388",
+       "freq": ""
+      },
+      {
+       "code": "H.9",
+       "title": "惩罚性赔偿",
+       "en": "Punitive Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-391",
+       "freq": ""
+      },
+      {
+       "code": "H.10",
+       "title": "约定违约金与罚金",
+       "en": "Liquidated Damages and Penalties",
+       "lvl": 2,
+       "legacy": "contracts-sec-394",
+       "freq": ""
+      },
+      {
+       "code": "H.11",
+       "title": "特定履行",
+       "en": "Specific Performance",
+       "lvl": 2,
+       "legacy": "contracts-sec-397",
+       "freq": ""
+      },
+      {
+       "code": "H.12",
+       "title": "撤销合同",
+       "en": "Rescission",
+       "lvl": 2,
+       "legacy": "contracts-sec-401",
+       "freq": ""
+      },
+      {
+       "code": "H.13",
+       "title": "合同更正",
+       "en": "Reformation",
+       "lvl": 2,
+       "legacy": "contracts-sec-405",
+       "freq": ""
+      },
+      {
+       "code": "H.14",
+       "title": "经济浪费与价值减少",
+       "en": "Economic Waste and Diminution in Value",
+       "lvl": 2,
+       "legacy": "contracts-sec-408",
+       "freq": ""
+      },
+      {
+       "code": "H.15",
+       "title": "减轻损害",
+       "en": "Mitigation of Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-411",
+       "freq": ""
+      },
+      {
+       "code": "H.16",
+       "title": "名义赔偿与律师费（American rule）",
+       "en": "Nominal Damages and Attorney's Fees (American Rule)",
+       "lvl": 2,
+       "legacy": "contracts-sec-415",
+       "freq": ""
+      },
+      {
+       "code": "H.17",
+       "title": "UCC卖方的救济与损害赔偿",
+       "en": "The Seller's UCC Remedies and Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-418",
+       "freq": ""
+      },
+      {
+       "code": "H.17(a)",
+       "title": "卖方取回已交付货物",
+       "en": "Seller's Reclamation of Delivered Goods",
+       "lvl": 3,
+       "legacy": "contracts-sec-421",
+       "freq": ""
+      },
+      {
+       "code": "H.18",
+       "title": "卖方的价款之诉（UCC § 2-709）",
+       "en": "Seller's Action for the Price (UCC § 2-709)",
+       "lvl": 2,
+       "legacy": "contracts-sec-424",
+       "freq": ""
+      },
+      {
+       "code": "H.19",
+       "title": "UCC买方的救济与损害赔偿",
+       "en": "The Buyer's UCC Remedies and Damages",
+       "lvl": 2,
+       "legacy": "contracts-sec-427",
+       "freq": ""
+      },
+      {
+       "code": "H.20",
+       "title": "货物买卖的诉讼时效（UCC § 2-725）",
+       "en": "Statute of Limitations for Sales of Goods (UCC § 2-725)",
+       "lvl": 2,
+       "legacy": "contracts-sec-432",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "criminal",
+   "name": "刑法与刑事诉讼法",
+   "en": "Criminal Law and Procedure",
+   "short": "刑法刑诉",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "criminal-sec-1",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "一般原则",
+     "en": "General Principles",
+     "legacy": "criminal-sec-2",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "犯罪的构成要素",
+       "en": "Elements of a Crime",
+       "lvl": 2,
+       "legacy": "criminal-sec-3",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "作为与不作为",
+       "en": "Acts and Omissions",
+       "lvl": 2,
+       "legacy": "criminal-sec-7",
+       "freq": ""
+      },
+      {
+       "code": "A.3",
+       "title": "因果关系",
+       "en": "Causation",
+       "lvl": 2,
+       "legacy": "criminal-sec-11",
+       "freq": ""
+      },
+      {
+       "code": "A.4",
+       "title": "犯意",
+       "en": "Mens Rea",
+       "lvl": 2,
+       "legacy": "criminal-sec-15",
+       "freq": ""
+      },
+      {
+       "code": "A.4(a)",
+       "title": "普通法的犯意分类",
+       "en": "Common-Law Categories of Mens Rea",
+       "lvl": 3,
+       "legacy": "criminal-sec-16",
+       "freq": ""
+      },
+      {
+       "code": "A.4(b)",
+       "title": "MPC的四级犯意",
+       "en": "The MPC's Four Levels of Culpability",
+       "lvl": 3,
+       "legacy": "criminal-sec-20",
+       "freq": ""
+      },
+      {
+       "code": "A.4(c)",
+       "title": "故意视而不见",
+       "en": "Willful Blindness",
+       "lvl": 3,
+       "legacy": "criminal-sec-24",
+       "freq": ""
+      },
+      {
+       "code": "A.5",
+       "title": "MPC的默认心态与逐要件分析",
+       "en": "MPC Default Mens Rea and Element-by-Element Analysis",
+       "lvl": 2,
+       "legacy": "criminal-sec-27",
+       "freq": ""
+      },
+      {
+       "code": "A.6",
+       "title": "转移故意",
+       "en": "Transferred Intent",
+       "lvl": 2,
+       "legacy": "criminal-sec-31",
+       "freq": ""
+      },
+      {
+       "code": "A.7",
+       "title": "替代责任与亲自实施者的责任",
+       "en": "Vicarious Liability and Liability of the Direct Actor",
+       "lvl": 2,
+       "legacy": "criminal-sec-35",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "杀人罪",
+     "en": "Homicide",
+     "legacy": "criminal-sec-39",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "谋杀",
+       "en": "Murder",
+       "lvl": 2,
+       "legacy": "criminal-sec-40",
+       "freq": ""
+      },
+      {
+       "code": "B.1(a)",
+       "title": "普通法谋杀与二级谋杀",
+       "en": "Common-Law Murder and Second-Degree Murder",
+       "lvl": 3,
+       "legacy": "criminal-sec-41",
+       "freq": ""
+      },
+      {
+       "code": "B.1(b)",
+       "title": "一级谋杀与MPC谋杀",
+       "en": "First-Degree Murder and Murder Under the MPC",
+       "lvl": 3,
+       "legacy": "criminal-sec-46",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "重罪谋杀规则的适用界限",
+       "en": "Limits on the Felony Murder Rule",
+       "lvl": 2,
+       "legacy": "criminal-sec-50",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "非预谋杀人",
+       "en": "Manslaughter",
+       "lvl": 2,
+       "legacy": "criminal-sec-53",
+       "freq": ""
+      },
+      {
+       "code": "B.3(a)",
+       "title": "非预谋故意杀人与非故意杀人",
+       "en": "Voluntary and Involuntary Manslaughter",
+       "lvl": 3,
+       "legacy": "criminal-sec-54",
+       "freq": ""
+      },
+      {
+       "code": "B.3(b)",
+       "title": "MPC的非预谋杀人",
+       "en": "Manslaughter Under the MPC",
+       "lvl": 3,
+       "legacy": "criminal-sec-58",
+       "freq": ""
+      },
+      {
+       "code": "B.4",
+       "title": "较轻罪名的陪审团指示",
+       "en": "Lesser-Included Offense Instructions",
+       "lvl": 2,
+       "legacy": "criminal-sec-62",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "其他犯罪",
+     "en": "Other Crimes",
+     "legacy": "criminal-sec-68",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "盗窃罪群",
+       "en": "Theft Offenses",
+       "lvl": 2,
+       "legacy": "criminal-sec-69",
+       "freq": ""
+      },
+      {
+       "code": "C.1(a)",
+       "title": "侵占罪与收受赃物罪",
+       "en": "Embezzlement and Receiving Stolen Property",
+       "lvl": 3,
+       "legacy": "criminal-sec-74",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "合并盗窃罪与财产范围",
+       "en": "Consolidated Theft and Property Subject to Theft",
+       "lvl": 2,
+       "legacy": "criminal-sec-78",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "伪造罪",
+       "en": "Forgery",
+       "lvl": 2,
+       "legacy": "criminal-sec-81",
+       "freq": ""
+      },
+      {
+       "code": "C.4",
+       "title": "抢劫罪",
+       "en": "Robbery",
+       "lvl": 2,
+       "legacy": "criminal-sec-84",
+       "freq": ""
+      },
+      {
+       "code": "C.5",
+       "title": "入室盗窃",
+       "en": "Burglary",
+       "lvl": 2,
+       "legacy": "criminal-sec-88",
+       "freq": ""
+      },
+      {
+       "code": "C.6",
+       "title": "刑事侵入",
+       "en": "Criminal Trespass",
+       "lvl": 2,
+       "legacy": "criminal-sec-92",
+       "freq": ""
+      },
+      {
+       "code": "C.7",
+       "title": "强奸罪",
+       "en": "Rape",
+       "lvl": 2,
+       "legacy": "criminal-sec-95",
+       "freq": ""
+      },
+      {
+       "code": "C.8",
+       "title": "攻击罪与殴击罪",
+       "en": "Assault and Battery",
+       "lvl": 2,
+       "legacy": "criminal-sec-100",
+       "freq": ""
+      },
+      {
+       "code": "C.9",
+       "title": "绑架与非法拘禁",
+       "en": "Kidnapping and False Imprisonment",
+       "lvl": 2,
+       "legacy": "criminal-sec-103",
+       "freq": ""
+      },
+      {
+       "code": "C.10",
+       "title": "放火罪",
+       "en": "Arson",
+       "lvl": 2,
+       "legacy": "criminal-sec-107",
+       "freq": ""
+      },
+      {
+       "code": "C.11",
+       "title": "持有型犯罪",
+       "en": "Possession Offenses",
+       "lvl": 2,
+       "legacy": "criminal-sec-111",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "未完成罪",
+     "en": "Inchoate Offenses",
+     "legacy": "criminal-sec-115",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "未遂",
+       "en": "Attempt",
+       "lvl": 2,
+       "legacy": "criminal-sec-117",
+       "freq": ""
+      },
+      {
+       "code": "D.1(a)",
+       "title": "未遂的放弃抗辩",
+       "en": "Abandonment as a Defense to Attempt",
+       "lvl": 3,
+       "legacy": "criminal-sec-121",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "不能犯：事实不能与法律不能",
+       "en": "Factual and Legal Impossibility",
+       "lvl": 2,
+       "legacy": "criminal-sec-124",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "共谋",
+       "en": "Conspiracy",
+       "lvl": 2,
+       "legacy": "criminal-sec-127",
+       "freq": ""
+      },
+      {
+       "code": "D.4",
+       "title": "共谋的主体与结构",
+       "en": "Parties to and Structures of Conspiracy",
+       "lvl": 2,
+       "legacy": "criminal-sec-132",
+       "freq": ""
+      },
+      {
+       "code": "D.5",
+       "title": "教唆",
+       "en": "Solicitation",
+       "lvl": 2,
+       "legacy": "criminal-sec-137",
+       "freq": ""
+      },
+      {
+       "code": "D.5(a)",
+       "title": "教唆的合并与放弃",
+       "en": "Merger and Renunciation of Solicitation",
+       "lvl": 3,
+       "legacy": "criminal-sec-141",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "犯罪参与人",
+     "en": "Parties to Crime",
+     "legacy": "criminal-sec-145",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "共犯责任",
+       "en": "Accomplice Liability",
+       "lvl": 2,
+       "legacy": "criminal-sec-147",
+       "freq": ""
+      },
+      {
+       "code": "E.1(a)",
+       "title": "共犯的退出",
+       "en": "Withdrawal by an Accomplice",
+       "lvl": 3,
+       "legacy": "criminal-sec-152",
+       "freq": ""
+      },
+      {
+       "code": "E.2",
+       "title": "普通法参与人分类与无辜代理人",
+       "en": "Common-Law Parties and the Innocent Agent Doctrine",
+       "lvl": 2,
+       "legacy": "criminal-sec-154",
+       "freq": ""
+      },
+      {
+       "code": "E.3",
+       "title": "事后从犯",
+       "en": "Accessory After the Fact",
+       "lvl": 2,
+       "legacy": "criminal-sec-158",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "抗辩事由",
+     "en": "Defenses",
+     "legacy": "criminal-sec-162",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "胁迫",
+       "en": "Duress",
+       "lvl": 2,
+       "legacy": "criminal-sec-163",
+       "freq": ""
+      },
+      {
+       "code": "F.2",
+       "title": "紧急避险",
+       "en": "Necessity",
+       "lvl": 2,
+       "legacy": "criminal-sec-168",
+       "freq": ""
+      },
+      {
+       "code": "F.3",
+       "title": "精神失常",
+       "en": "Insanity",
+       "lvl": 2,
+       "legacy": "criminal-sec-172",
+       "freq": ""
+      },
+      {
+       "code": "F.3(a)",
+       "title": "Durham检验与证明责任",
+       "en": "The Durham Test and the Burden of Proof",
+       "lvl": 3,
+       "legacy": "criminal-sec-175",
+       "freq": ""
+      },
+      {
+       "code": "F.4",
+       "title": "正当防卫与为他人防卫",
+       "en": "Self-Defense and Defense of Others",
+       "lvl": 2,
+       "legacy": "criminal-sec-177",
+       "freq": ""
+      },
+      {
+       "code": "F.4(a)",
+       "title": "正当防卫",
+       "en": "Self-Defense",
+       "lvl": 3,
+       "legacy": "criminal-sec-178",
+       "freq": ""
+      },
+      {
+       "code": "F.4(b)",
+       "title": "为他人防卫与不完全自卫",
+       "en": "Defense of Others and Imperfect Self-Defense",
+       "lvl": 3,
+       "legacy": "criminal-sec-182",
+       "freq": ""
+      },
+      {
+       "code": "F.5",
+       "title": "防卫财产、防止犯罪与执法中的武力",
+       "en": "Defense of Property, Crime Prevention, and Use of Force in Law Enforcement",
+       "lvl": 2,
+       "legacy": "criminal-sec-186",
+       "freq": ""
+      },
+      {
+       "code": "F.6",
+       "title": "醉态",
+       "en": "Intoxication",
+       "lvl": 2,
+       "legacy": "criminal-sec-191",
+       "freq": ""
+      },
+      {
+       "code": "F.7",
+       "title": "事实与法律认识错误",
+       "en": "Mistake of Fact and Mistake of Law",
+       "lvl": 2,
+       "legacy": "criminal-sec-194",
+       "freq": ""
+      },
+      {
+       "code": "F.8",
+       "title": "被害人同意",
+       "en": "Victim Consent",
+       "lvl": 2,
+       "legacy": "criminal-sec-198",
+       "freq": ""
+      },
+      {
+       "code": "F.9",
+       "title": "警察圈套",
+       "en": "Entrapment",
+       "lvl": 2,
+       "legacy": "criminal-sec-203",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "逮捕、搜查与扣押（第四修正案）",
+     "en": "Arrests, Searches, and Seizures (Fourth Amendment)",
+     "legacy": "criminal-sec-207",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "政府行为与申请资格",
+       "en": "Government Action and Standing to Challenge a Search",
+       "lvl": 2,
+       "legacy": "criminal-sec-209",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "什么构成搜查：物理侵入与合理隐私期待",
+       "en": "What Counts as a Search: Physical Intrusion and Reasonable Expectation of Privacy",
+       "lvl": 2,
+       "legacy": "criminal-sec-214",
+       "freq": ""
+      },
+      {
+       "code": "G.3",
+       "title": "逮捕",
+       "en": "Arrests",
+       "lvl": 2,
+       "legacy": "criminal-sec-218",
+       "freq": ""
+      },
+      {
+       "code": "G.4",
+       "title": "询问、拦截与拍身",
+       "en": "Police Encounters, Stops, and Frisks",
+       "lvl": 2,
+       "legacy": "criminal-sec-222",
+       "freq": ""
+      },
+      {
+       "code": "G.5",
+       "title": "交通拦停",
+       "en": "Traffic Stops",
+       "lvl": 2,
+       "legacy": "criminal-sec-226",
+       "freq": ""
+      },
+      {
+       "code": "G.6",
+       "title": "令状要求",
+       "en": "The Warrant Requirement",
+       "lvl": 2,
+       "legacy": "criminal-sec-229",
+       "freq": ""
+      },
+      {
+       "code": "G.7",
+       "title": "一目了然原则",
+       "en": "Plain View Doctrine",
+       "lvl": 2,
+       "legacy": "criminal-sec-233",
+       "freq": ""
+      },
+      {
+       "code": "G.8",
+       "title": "紧急情况",
+       "en": "Exigent Circumstances",
+       "lvl": 2,
+       "legacy": "criminal-sec-236",
+       "freq": ""
+      },
+      {
+       "code": "G.9",
+       "title": "汽车例外",
+       "en": "Automobile Exception",
+       "lvl": 2,
+       "legacy": "criminal-sec-239",
+       "freq": ""
+      },
+      {
+       "code": "G.10",
+       "title": "逮捕附带搜查",
+       "en": "Search Incident to Arrest",
+       "lvl": 2,
+       "legacy": "criminal-sec-242",
+       "freq": ""
+      },
+      {
+       "code": "G.11",
+       "title": "同意搜查",
+       "en": "Consent Searches",
+       "lvl": 2,
+       "legacy": "criminal-sec-247",
+       "freq": ""
+      },
+      {
+       "code": "G.12",
+       "title": "清点搜查",
+       "en": "Inventory Searches",
+       "lvl": 2,
+       "legacy": "criminal-sec-250",
+       "freq": ""
+      },
+      {
+       "code": "G.13",
+       "title": "拦截拍身与特殊需要",
+       "en": "Stops and Frisks and Special Needs",
+       "lvl": 2,
+       "legacy": "criminal-sec-253",
+       "freq": ""
+      },
+      {
+       "code": "G.14",
+       "title": "特殊需要搜查与行政检查",
+       "en": "Special Needs Searches and Administrative Inspections",
+       "lvl": 2,
+       "legacy": "criminal-sec-256",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "供述与不自证其罪特权",
+     "en": "Confessions and the Privilege Against Self-Incrimination",
+     "legacy": "criminal-sec-259",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "正当程序与供述的自愿性",
+       "en": "Due Process and the Voluntariness of Confessions",
+       "lvl": 2,
+       "legacy": "criminal-sec-260",
+       "freq": ""
+      },
+      {
+       "code": "H.2",
+       "title": "第五修正案不自证其罪特权",
+       "en": "Fifth Amendment Privilege Against Self-Incrimination",
+       "lvl": 2,
+       "legacy": "criminal-sec-263",
+       "freq": ""
+      },
+      {
+       "code": "H.2(a)",
+       "title": "Miranda警告",
+       "en": "Miranda Warnings",
+       "lvl": 3,
+       "legacy": "criminal-sec-264",
+       "freq": ""
+      },
+      {
+       "code": "H.2(b)",
+       "title": "羁押与讯问",
+       "en": "Custody and Interrogation",
+       "lvl": 3,
+       "legacy": "criminal-sec-267",
+       "freq": ""
+      },
+      {
+       "code": "H.2(c)",
+       "title": "受保护的证言性交流",
+       "en": "Protected Testimonial Communications",
+       "lvl": 3,
+       "legacy": "criminal-sec-270",
+       "freq": ""
+      },
+      {
+       "code": "H.2(d)",
+       "title": "公共安全例外",
+       "en": "Public Safety Exception",
+       "lvl": 3,
+       "legacy": "criminal-sec-274",
+       "freq": ""
+      },
+      {
+       "code": "H.2(e)",
+       "title": "援引Miranda权利",
+       "en": "Invoking Miranda Rights",
+       "lvl": 3,
+       "legacy": "criminal-sec-277",
+       "freq": ""
+      },
+      {
+       "code": "H.2(f)",
+       "title": "放弃Miranda权利",
+       "en": "Waiving Miranda Rights",
+       "lvl": 3,
+       "legacy": "criminal-sec-282",
+       "freq": ""
+      },
+      {
+       "code": "H.3",
+       "title": "讯问以外的特权主张、集体实体与豁免",
+       "en": "Invoking the Privilege Outside Interrogation, Collective Entities, and Immunity",
+       "lvl": 2,
+       "legacy": "criminal-sec-285",
+       "freq": ""
+      },
+      {
+       "code": "H.4",
+       "title": "第六修正案律师权",
+       "en": "Sixth Amendment Right to Counsel",
+       "lvl": 2,
+       "legacy": "criminal-sec-290",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "I",
+     "code": "I",
+     "figPrefix": "I",
+     "title": "获得律师帮助的权利",
+     "en": "Right to the Assistance of Counsel",
+     "legacy": "criminal-sec-293",
+     "sections": [
+      {
+       "code": "I.1",
+       "title": "第五与第六修正案律师权",
+       "en": "Fifth and Sixth Amendment Rights to Counsel",
+       "lvl": 2,
+       "legacy": "criminal-sec-294",
+       "freq": ""
+      },
+      {
+       "code": "I.2",
+       "title": "有效的律师帮助",
+       "en": "Effective Assistance of Counsel",
+       "lvl": 2,
+       "legacy": "criminal-sec-297",
+       "freq": ""
+      },
+      {
+       "code": "I.3",
+       "title": "自行辩护权与放弃律师",
+       "en": "Self-Representation and Waiver of Counsel",
+       "lvl": 2,
+       "legacy": "criminal-sec-302",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "J",
+     "code": "J",
+     "figPrefix": "J",
+     "title": "警方安排的辨认程序",
+     "en": "Police-Arranged Identification Procedures",
+     "legacy": "criminal-sec-305",
+     "sections": [
+      {
+       "code": "J.1",
+       "title": "列队与警方安排的辨认",
+       "en": "Lineups and Other Police-Arranged Identifications",
+       "lvl": 2,
+       "legacy": "criminal-sec-306",
+       "freq": ""
+      },
+      {
+       "code": "J.1(a)",
+       "title": "辨认的正当程序审查",
+       "en": "Due Process Review of Identification Procedures",
+       "lvl": 3,
+       "legacy": "criminal-sec-307",
+       "freq": ""
+      },
+      {
+       "code": "J.1(b)",
+       "title": "庭内辨认的独立来源",
+       "en": "Independent Source for In-Court Identification",
+       "lvl": 3,
+       "legacy": "criminal-sec-311",
+       "freq": ""
+      },
+      {
+       "code": "J.1(c)",
+       "title": "辨认中的律师权与不自证其罪",
+       "en": "Right to Counsel and Self-Incrimination in Identification Procedures",
+       "lvl": 3,
+       "legacy": "criminal-sec-314",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "K",
+     "code": "K",
+     "figPrefix": "K",
+     "title": "排除规则",
+     "en": "The Exclusionary Rule",
+     "legacy": "criminal-sec-318",
+     "sections": [
+      {
+       "code": "K.1",
+       "title": "排除规则",
+       "en": "The Exclusionary Rule",
+       "lvl": 2,
+       "legacy": "criminal-sec-319",
+       "freq": ""
+      },
+      {
+       "code": "K.1(a)",
+       "title": "排除规则的例外",
+       "en": "Exceptions to the Exclusionary Rule",
+       "lvl": 3,
+       "legacy": "criminal-sec-323",
+       "freq": ""
+      },
+      {
+       "code": "K.1(b)",
+       "title": "违反Miranda的排除限制",
+       "en": "Limits on Exclusion for Miranda Violations",
+       "lvl": 3,
+       "legacy": "criminal-sec-327",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "L",
+     "code": "L",
+     "figPrefix": "L",
+     "title": "公正审判与认罪答辩",
+     "en": "Fair Trial and Guilty Pleas",
+     "legacy": "criminal-sec-331",
+     "sections": [
+      {
+       "code": "L.1",
+       "title": "陪审团审判权",
+       "en": "Right to Trial by Jury",
+       "lvl": 2,
+       "legacy": "criminal-sec-332",
+       "freq": ""
+      },
+      {
+       "code": "L.2",
+       "title": "陪审团的组成：公平横截面、死刑资格审查与Batson规则",
+       "en": "Jury Composition: Fair Cross Section, Death Qualification, and the Batson Rule",
+       "lvl": 2,
+       "legacy": "criminal-sec-335",
+       "freq": ""
+      },
+      {
+       "code": "L.3",
+       "title": "受审能力",
+       "en": "Competency to Stand Trial",
+       "lvl": 2,
+       "legacy": "criminal-sec-341",
+       "freq": ""
+      },
+      {
+       "code": "L.4",
+       "title": "对质权、共同被告供述（Bruton）与出庭在场权",
+       "en": "Confrontation, Codefendant Confessions (Bruton), and the Right to Be Present",
+       "lvl": 2,
+       "legacy": "criminal-sec-345",
+       "freq": ""
+      },
+      {
+       "code": "L.5",
+       "title": "检方披露有利证据的义务（Brady）",
+       "en": "The Prosecution's Duty to Disclose Favorable Evidence (Brady)",
+       "lvl": 2,
+       "legacy": "criminal-sec-350",
+       "freq": ""
+      },
+      {
+       "code": "L.6",
+       "title": "认罪答辩",
+       "en": "Guilty Pleas",
+       "lvl": 2,
+       "legacy": "criminal-sec-354",
+       "freq": ""
+      },
+      {
+       "code": "L.7",
+       "title": "残酷和异常的刑罚（第八修正案）",
+       "en": "Cruel and Unusual Punishment (Eighth Amendment)",
+       "lvl": 2,
+       "legacy": "criminal-sec-359",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "M",
+     "code": "M",
+     "figPrefix": "M",
+     "title": "一事不再理",
+     "en": "Double Jeopardy",
+     "legacy": "criminal-sec-363",
+     "sections": [
+      {
+       "code": "M.1",
+       "title": "一事不再理",
+       "en": "Double Jeopardy",
+       "lvl": 2,
+       "legacy": "criminal-sec-364",
+       "freq": ""
+      },
+      {
+       "code": "M.1(a)",
+       "title": "危险附着与允许再审的例外",
+       "en": "Attachment of Jeopardy and Exceptions Permitting Retrial",
+       "lvl": 3,
+       "legacy": "criminal-sec-368",
+       "freq": ""
+      },
+      {
+       "code": "M.1(b)",
+       "title": "双重主权原则",
+       "en": "Dual Sovereignty Doctrine",
+       "lvl": 3,
+       "legacy": "criminal-sec-373",
+       "freq": ""
+      },
+      {
+       "code": "M.2",
+       "title": "争点排除",
+       "en": "Issue Preclusion",
+       "lvl": 2,
+       "legacy": "criminal-sec-376",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "N",
+     "code": "N",
+     "figPrefix": "N",
+     "title": "证明责任",
+     "en": "Burden of Proof",
+     "legacy": "criminal-sec-380",
+     "sections": [
+      {
+       "code": "N.1",
+       "title": "证明责任与证据充分性",
+       "en": "Burden of Proof and Sufficiency of the Evidence",
+       "lvl": 2,
+       "legacy": "criminal-sec-381",
+       "freq": ""
+      },
+      {
+       "code": "N.1(a)",
+       "title": "检方的证明责任",
+       "en": "The Prosecution's Burden of Proof",
+       "lvl": 3,
+       "legacy": "criminal-sec-382",
+       "freq": ""
+      },
+      {
+       "code": "N.1(b)",
+       "title": "陪审团指示中的推定",
+       "en": "Presumptions in Jury Instructions",
+       "lvl": 3,
+       "legacy": "criminal-sec-385",
+       "freq": ""
+      },
+      {
+       "code": "N.1(c)",
+       "title": "证据不足与无罪判决",
+       "en": "Insufficient Evidence and Judgment of Acquittal",
+       "lvl": 3,
+       "legacy": "criminal-sec-388",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "O",
+     "code": "O",
+     "figPrefix": "O",
+     "title": "上诉与审判错误",
+     "en": "Appeals and Trial Errors",
+     "legacy": "criminal-sec-391",
+     "sections": [
+      {
+       "code": "O.1",
+       "title": "无害错误规则",
+       "en": "Harmless Error Rule",
+       "lvl": 2,
+       "legacy": "criminal-sec-392",
+       "freq": ""
+      },
+      {
+       "code": "O.2",
+       "title": "结构性错误与显见错误",
+       "en": "Structural Error and Plain Error",
+       "lvl": 2,
+       "legacy": "criminal-sec-395",
+       "freq": ""
+      },
+      {
+       "code": "O.3",
+       "title": "上诉审查标准",
+       "en": "Standards of Appellate Review",
+       "lvl": 2,
+       "legacy": "criminal-sec-400",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "evidence",
+   "name": "证据法",
+   "en": "Evidence",
+   "short": "证据",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "evidence-sec-1",
+     "sections": []
+    },
+    {
+     "key": "P1",
+     "code": "序",
+     "figPrefix": "序",
+     "title": "定义",
+     "en": "Definitions",
+     "legacy": "evidence-sec-2",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "证明价值",
+     "en": "Probative Value",
+     "legacy": "evidence-sec-7",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "相关性与不公平偏见排除",
+       "en": "Relevance and Exclusion for Unfair Prejudice",
+       "lvl": 2,
+       "legacy": "evidence-sec-8",
+       "freq": ""
+      },
+      {
+       "code": "A.1(a)",
+       "title": "相关性",
+       "en": "Relevance",
+       "lvl": 3,
+       "legacy": "evidence-sec-9",
+       "freq": ""
+      },
+      {
+       "code": "A.1(b)",
+       "title": "不公平偏见排除",
+       "en": "Exclusion for Unfair Prejudice",
+       "lvl": 3,
+       "legacy": "evidence-sec-13",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "示范性证据与实验",
+       "en": "Demonstrative Evidence and Experiments",
+       "lvl": 2,
+       "legacy": "evidence-sec-19",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "政策性排除",
+     "en": "Policy-Based Exclusions",
+     "legacy": "evidence-sec-25",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "事后补救措施",
+       "en": "Subsequent Remedial Measures",
+       "lvl": 2,
+       "legacy": "evidence-sec-26",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "和解要约与和解谈判",
+       "en": "Settlement Offers and Negotiations",
+       "lvl": 2,
+       "legacy": "evidence-sec-31",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "答辩与认罪协商",
+       "en": "Pleas and Plea Discussions",
+       "lvl": 2,
+       "legacy": "evidence-sec-36",
+       "freq": ""
+      },
+      {
+       "code": "B.4",
+       "title": "支付或表示支付医疗费",
+       "en": "Payments or Offers to Pay Medical Expenses",
+       "lvl": 2,
+       "legacy": "evidence-sec-41",
+       "freq": ""
+      },
+      {
+       "code": "B.5",
+       "title": "责任保险",
+       "en": "Liability Insurance",
+       "lvl": 2,
+       "legacy": "evidence-sec-45",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "实物与书证",
+     "en": "Physical and Documentary Evidence",
+     "legacy": "evidence-sec-50",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "证据的鉴真",
+       "en": "Authentication of Evidence",
+       "lvl": 2,
+       "legacy": "evidence-sec-51",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "最佳证据规则",
+       "en": "Best Evidence Rule",
+       "lvl": 2,
+       "legacy": "evidence-sec-57",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "完整性规则",
+       "en": "Rule of Completeness",
+       "lvl": 2,
+       "legacy": "evidence-sec-64",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "品格证据",
+     "en": "Character Evidence",
+     "legacy": "evidence-sec-69",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "品格证据的一般规则",
+       "en": "General Rules for Character Evidence",
+       "lvl": 2,
+       "legacy": "evidence-sec-70",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "刑事案件",
+       "en": "Criminal Cases",
+       "lvl": 2,
+       "legacy": "evidence-sec-74",
+       "freq": ""
+      },
+      {
+       "code": "D.2(a)",
+       "title": "被告的品格",
+       "en": "The Defendant's Character",
+       "lvl": 3,
+       "legacy": "evidence-sec-75",
+       "freq": ""
+      },
+      {
+       "code": "D.2(b)",
+       "title": "被害人的品格（非性犯罪案件）",
+       "en": "The Victim's Character in Cases Other Than Sex Offenses",
+       "lvl": 3,
+       "legacy": "evidence-sec-78",
+       "freq": ""
+      },
+      {
+       "code": "D.2(c)",
+       "title": "被害人的品格（杀人案件）",
+       "en": "The Victim's Character in Homicide Cases",
+       "lvl": 3,
+       "legacy": "evidence-sec-81",
+       "freq": ""
+      },
+      {
+       "code": "D.2(d)",
+       "title": "被害人的品格（性犯罪案件）",
+       "en": "The Victim's Character in Sex Offense Cases",
+       "lvl": 3,
+       "legacy": "evidence-sec-85",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "民事案件",
+       "en": "Civil Cases",
+       "lvl": 2,
+       "legacy": "evidence-sec-88",
+       "freq": ""
+      },
+      {
+       "code": "D.3(a)",
+       "title": "一般规则",
+       "en": "General Rule",
+       "lvl": 3,
+       "legacy": "evidence-sec-89",
+       "freq": ""
+      },
+      {
+       "code": "D.3(b)",
+       "title": "被害人的品格（性犯罪案件）",
+       "en": "The Victim's Character in Civil Sex Misconduct Cases",
+       "lvl": 3,
+       "legacy": "evidence-sec-92",
+       "freq": ""
+      },
+      {
+       "code": "D.4",
+       "title": "证明品格的方法",
+       "en": "Methods of Proving Character",
+       "lvl": 2,
+       "legacy": "evidence-sec-96",
+       "freq": ""
+      },
+      {
+       "code": "D.5",
+       "title": "其他犯罪、不法行为或行为",
+       "en": "Other Crimes, Wrongs, or Acts",
+       "lvl": 2,
+       "legacy": "evidence-sec-100",
+       "freq": ""
+      },
+      {
+       "code": "D.6",
+       "title": "性侵与儿童猥亵案件的例外",
+       "en": "Exceptions for Sexual Assault and Child Molestation Cases",
+       "lvl": 2,
+       "legacy": "evidence-sec-104",
+       "freq": ""
+      },
+      {
+       "code": "D.7",
+       "title": "习惯与惯常做法",
+       "en": "Habit and Routine Practice",
+       "lvl": 2,
+       "legacy": "evidence-sec-107",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "弹劾",
+     "en": "Impeachment",
+     "legacy": "evidence-sec-111",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "先前不一致陈述",
+       "en": "Prior Inconsistent Statements",
+       "lvl": 2,
+       "legacy": "evidence-sec-112",
+       "freq": ""
+      },
+      {
+       "code": "E.1(a)",
+       "title": "外部证据",
+       "en": "Extrinsic Evidence",
+       "lvl": 3,
+       "legacy": "evidence-sec-115",
+       "freq": ""
+      },
+      {
+       "code": "E.2",
+       "title": "先前定罪",
+       "en": "Prior Convictions",
+       "lvl": 2,
+       "legacy": "evidence-sec-118",
+       "freq": ""
+      },
+      {
+       "code": "E.2(a)",
+       "title": "超过十年的定罪",
+       "en": "Convictions More Than Ten Years Old",
+       "lvl": 3,
+       "legacy": "evidence-sec-121",
+       "freq": ""
+      },
+      {
+       "code": "E.2(b)",
+       "title": "赦免或撤销定罪",
+       "en": "Pardons or Annulments of Convictions",
+       "lvl": 3,
+       "legacy": "evidence-sec-124",
+       "freq": ""
+      },
+      {
+       "code": "E.3",
+       "title": "具体行为事例",
+       "en": "Specific Instances of Conduct",
+       "lvl": 2,
+       "legacy": "evidence-sec-127",
+       "freq": ""
+      },
+      {
+       "code": "E.4",
+       "title": "诚实品格",
+       "en": "Character for Truthfulness",
+       "lvl": 2,
+       "legacy": "evidence-sec-130",
+       "freq": ""
+      },
+      {
+       "code": "E.5",
+       "title": "感知、记忆与表达能力",
+       "en": "Capacity to Perceive, Remember, and Communicate",
+       "lvl": 2,
+       "legacy": "evidence-sec-133",
+       "freq": ""
+      },
+      {
+       "code": "E.6",
+       "title": "偏见",
+       "en": "Bias",
+       "lvl": 2,
+       "legacy": "evidence-sec-136",
+       "freq": ""
+      },
+      {
+       "code": "E.7",
+       "title": "以矛盾弹劾与枝节问题",
+       "en": "Impeachment by Contradiction and Collateral Matters",
+       "lvl": 2,
+       "legacy": "evidence-sec-139",
+       "freq": ""
+      },
+      {
+       "code": "E.8",
+       "title": "弹劾传闻陈述人",
+       "en": "Impeaching a Hearsay Declarant",
+       "lvl": 2,
+       "legacy": "evidence-sec-142",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "证据的提出",
+     "en": "Presentation of Evidence",
+     "legacy": "evidence-sec-145",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "唤起记忆",
+       "en": "Refreshing Recollection",
+       "lvl": 2,
+       "legacy": "evidence-sec-146",
+       "freq": ""
+      },
+      {
+       "code": "F.2",
+       "title": "询问的方式与顺序",
+       "en": "Mode and Order of Examination",
+       "lvl": 2,
+       "legacy": "evidence-sec-151",
+       "freq": ""
+      },
+      {
+       "code": "F.3",
+       "title": "司法认知",
+       "en": "Judicial Notice",
+       "lvl": 2,
+       "legacy": "evidence-sec-155",
+       "freq": ""
+      },
+      {
+       "code": "F.4",
+       "title": "推定",
+       "en": "Presumptions",
+       "lvl": 2,
+       "legacy": "evidence-sec-160",
+       "freq": ""
+      },
+      {
+       "code": "F.5",
+       "title": "普通证人的证言",
+       "en": "Lay Witness Testimony",
+       "lvl": 2,
+       "legacy": "evidence-sec-164",
+       "freq": ""
+      },
+      {
+       "code": "F.6",
+       "title": "作证资格",
+       "en": "Witness Competency",
+       "lvl": 2,
+       "legacy": "evidence-sec-168",
+       "freq": ""
+      },
+      {
+       "code": "F.7",
+       "title": "专家证言",
+       "en": "Expert Testimony",
+       "lvl": 2,
+       "legacy": "evidence-sec-171",
+       "freq": ""
+      },
+      {
+       "code": "F.8",
+       "title": "异议、前提问题与规则适用范围",
+       "en": "Objections, Preliminary Questions, and Scope of the Rules",
+       "lvl": 2,
+       "legacy": "evidence-sec-177",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "传闻",
+     "en": "Hearsay",
+     "legacy": "evidence-sec-183",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "传闻与非传闻",
+       "en": "Hearsay and Nonhearsay",
+       "lvl": 2,
+       "legacy": "evidence-sec-184",
+       "freq": ""
+      },
+      {
+       "code": "G.1(a)",
+       "title": "传闻的定义",
+       "en": "Definition of Hearsay",
+       "lvl": 3,
+       "legacy": "evidence-sec-185",
+       "freq": ""
+      },
+      {
+       "code": "G.1(b)",
+       "title": "多重传闻",
+       "en": "Hearsay Within Hearsay",
+       "lvl": 3,
+       "legacy": "evidence-sec-189",
+       "freq": ""
+      },
+      {
+       "code": "G.1(c)",
+       "title": "非传闻用途",
+       "en": "Nonhearsay Uses of Statements",
+       "lvl": 3,
+       "legacy": "evidence-sec-192",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "不属于传闻的陈述",
+       "en": "Statements Excluded from Hearsay",
+       "lvl": 2,
+       "legacy": "evidence-sec-195",
+       "freq": ""
+      },
+      {
+       "code": "G.2(a)",
+       "title": "对方当事人的陈述",
+       "en": "Opposing Party's Statements",
+       "lvl": 3,
+       "legacy": "evidence-sec-196",
+       "freq": ""
+      },
+      {
+       "code": "G.2(b)",
+       "title": "证人的先前陈述",
+       "en": "Prior Statements by a Witness",
+       "lvl": 3,
+       "legacy": "evidence-sec-200",
+       "freq": ""
+      },
+      {
+       "code": "G.2(c)",
+       "title": "共谋者的陈述",
+       "en": "Coconspirator Statements",
+       "lvl": 3,
+       "legacy": "evidence-sec-205",
+       "freq": ""
+      },
+      {
+       "code": "G.3",
+       "title": "传闻例外",
+       "en": "Hearsay Exceptions",
+       "lvl": 2,
+       "legacy": "evidence-sec-208",
+       "freq": ""
+      },
+      {
+       "code": "G.3(a)",
+       "title": "即时感觉印象",
+       "en": "Present Sense Impression",
+       "lvl": 3,
+       "legacy": "evidence-sec-209",
+       "freq": ""
+      },
+      {
+       "code": "G.3(b)",
+       "title": "激动陈述",
+       "en": "Excited Utterance",
+       "lvl": 3,
+       "legacy": "evidence-sec-212",
+       "freq": ""
+      },
+      {
+       "code": "G.3(c)",
+       "title": "业务记录",
+       "en": "Business Records",
+       "lvl": 3,
+       "legacy": "evidence-sec-215",
+       "freq": ""
+      },
+      {
+       "code": "G.3(d)",
+       "title": "为医疗诊断或治疗所作的陈述",
+       "en": "Statements Made for Medical Diagnosis or Treatment",
+       "lvl": 3,
+       "legacy": "evidence-sec-218",
+       "freq": ""
+      },
+      {
+       "code": "G.3(e)",
+       "title": "心理、情绪或身体状况的陈述",
+       "en": "Statements of Mental, Emotional, or Physical Condition",
+       "lvl": 3,
+       "legacy": "evidence-sec-221",
+       "freq": ""
+      },
+      {
+       "code": "G.3(f)",
+       "title": "临终陈述",
+       "en": "Dying Declarations",
+       "lvl": 3,
+       "legacy": "evidence-sec-224",
+       "freq": ""
+      },
+      {
+       "code": "G.3(g)",
+       "title": "陈述人不能出庭",
+       "en": "Unavailability of the Declarant",
+       "lvl": 3,
+       "legacy": "evidence-sec-228",
+       "freq": ""
+      },
+      {
+       "code": "G.3(h)",
+       "title": "违背利益的陈述",
+       "en": "Statements Against Interest",
+       "lvl": 3,
+       "legacy": "evidence-sec-232",
+       "freq": ""
+      },
+      {
+       "code": "G.3(i)",
+       "title": "公共记录",
+       "en": "Public Records",
+       "lvl": 3,
+       "legacy": "evidence-sec-237",
+       "freq": ""
+      },
+      {
+       "code": "G.3(j)",
+       "title": "记录的过去回忆",
+       "en": "Recorded Recollection",
+       "lvl": 3,
+       "legacy": "evidence-sec-240",
+       "freq": ""
+      },
+      {
+       "code": "G.3(k)",
+       "title": "先前证言",
+       "en": "Former Testimony",
+       "lvl": 3,
+       "legacy": "evidence-sec-244",
+       "freq": ""
+      },
+      {
+       "code": "G.3(l)",
+       "title": "专业论著",
+       "en": "Learned Treatises",
+       "lvl": 3,
+       "legacy": "evidence-sec-247",
+       "freq": ""
+      },
+      {
+       "code": "G.3(m)",
+       "title": "古旧文书",
+       "en": "Ancient Documents",
+       "lvl": 3,
+       "legacy": "evidence-sec-250",
+       "freq": ""
+      },
+      {
+       "code": "G.3(n)",
+       "title": "剩余例外",
+       "en": "Residual Exception",
+       "lvl": 3,
+       "legacy": "evidence-sec-255",
+       "freq": ""
+      },
+      {
+       "code": "G.4",
+       "title": "对质权",
+       "en": "Right of Confrontation",
+       "lvl": 2,
+       "legacy": "evidence-sec-258",
+       "freq": ""
+      },
+      {
+       "code": "G.4(a)",
+       "title": "对质权的一般规则",
+       "en": "General Confrontation Clause Rule",
+       "lvl": 3,
+       "legacy": "evidence-sec-259",
+       "freq": ""
+      },
+      {
+       "code": "G.4(b)",
+       "title": "证言性陈述",
+       "en": "Testimonial Statements",
+       "lvl": 3,
+       "legacy": "evidence-sec-262",
+       "freq": ""
+      },
+      {
+       "code": "G.4(c)",
+       "title": "正在发生的紧急情况",
+       "en": "Ongoing Emergencies",
+       "lvl": 3,
+       "legacy": "evidence-sec-265",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "特权",
+     "en": "Privileges",
+     "legacy": "evidence-sec-268",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "配偶特权",
+       "en": "Spousal Privileges",
+       "lvl": 2,
+       "legacy": "evidence-sec-271",
+       "freq": ""
+      },
+      {
+       "code": "H.1(a)",
+       "title": "配偶免证特权",
+       "en": "Adverse Spousal Testimony Privilege",
+       "lvl": 3,
+       "legacy": "evidence-sec-273",
+       "freq": ""
+      },
+      {
+       "code": "H.1(b)",
+       "title": "婚内秘密交流特权",
+       "en": "Confidential Marital Communications Privilege",
+       "lvl": 3,
+       "legacy": "evidence-sec-276",
+       "freq": ""
+      },
+      {
+       "code": "H.1(c)",
+       "title": "配偶特权不适用的情形",
+       "en": "Exceptions to the Spousal Privileges",
+       "lvl": 3,
+       "legacy": "evidence-sec-279",
+       "freq": ""
+      },
+      {
+       "code": "H.2",
+       "title": "律师与当事人特权",
+       "en": "Attorney–Client Privilege",
+       "lvl": 2,
+       "legacy": "evidence-sec-282",
+       "freq": ""
+      },
+      {
+       "code": "H.3",
+       "title": "律师工作成果",
+       "en": "Attorney Work Product",
+       "lvl": 2,
+       "legacy": "evidence-sec-287",
+       "freq": ""
+      },
+      {
+       "code": "H.4",
+       "title": "医师与病人特权",
+       "en": "Physician–Patient Privilege",
+       "lvl": 2,
+       "legacy": "evidence-sec-290",
+       "freq": ""
+      },
+      {
+       "code": "H.5",
+       "title": "心理治疗师与病人特权",
+       "en": "Psychotherapist–Patient Privilege",
+       "lvl": 2,
+       "legacy": "evidence-sec-293",
+       "freq": ""
+      },
+      {
+       "code": "H.6",
+       "title": "反对自证其罪特权",
+       "en": "Privilege Against Self-Incrimination",
+       "lvl": 2,
+       "legacy": "evidence-sec-297",
+       "freq": ""
+      },
+      {
+       "code": "H.7",
+       "title": "政府线人特权与神职人员特权",
+       "en": "Government Informant and Clergy Privileges",
+       "lvl": 2,
+       "legacy": "evidence-sec-301",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "property",
+   "name": "不动产法",
+   "en": "Real Property",
+   "short": "不动产",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "property-sec-1",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "现有地产与将来权益",
+     "en": "Present Estates and Future Interests",
+     "legacy": "property-sec-2",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "绝对的非限嗣继承地产",
+       "en": "Fee Simple Absolute",
+       "lvl": 2,
+       "legacy": "property-sec-6",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "转让限制",
+       "en": "Restraints on Alienation",
+       "lvl": 2,
+       "legacy": "property-sec-10",
+       "freq": ""
+      },
+      {
+       "code": "A.3",
+       "title": "限嗣继承地产",
+       "en": "Fee Tail",
+       "lvl": 2,
+       "legacy": "property-sec-14",
+       "freq": ""
+      },
+      {
+       "code": "A.4",
+       "title": "可废止地产的三种",
+       "en": "Three Types of Defeasible Fees",
+       "lvl": 2,
+       "legacy": "property-sec-17",
+       "freq": ""
+      },
+      {
+       "code": "A.4(a)",
+       "title": "自动终止的可废止地产",
+       "en": "Fee Simple Determinable",
+       "lvl": 3,
+       "legacy": "property-sec-21",
+       "freq": ""
+      },
+      {
+       "code": "A.4(b)",
+       "title": "附解除条件的可废止地产",
+       "en": "Fee Simple Subject to a Condition Subsequent",
+       "lvl": 3,
+       "legacy": "property-sec-24",
+       "freq": ""
+      },
+      {
+       "code": "A.4(c)",
+       "title": "受执行权益约束的可废止地产",
+       "en": "Fee Simple Subject to an Executory Limitation",
+       "lvl": 3,
+       "legacy": "property-sec-27",
+       "freq": ""
+      },
+      {
+       "code": "A.5",
+       "title": "终身地产",
+       "en": "Life Estates",
+       "lvl": 2,
+       "legacy": "property-sec-31",
+       "freq": ""
+      },
+      {
+       "code": "A.6",
+       "title": "收回占有之诉的时效",
+       "en": "Statute of Limitations for Recovering Possession",
+       "lvl": 2,
+       "legacy": "property-sec-36",
+       "freq": ""
+      },
+      {
+       "code": "A.7",
+       "title": "复归可能权",
+       "en": "Possibility of Reverter",
+       "lvl": 2,
+       "legacy": "property-sec-39",
+       "freq": ""
+      },
+      {
+       "code": "A.8",
+       "title": "重新进入权",
+       "en": "Right of Entry",
+       "lvl": 2,
+       "legacy": "property-sec-42",
+       "freq": ""
+      },
+      {
+       "code": "A.9",
+       "title": "既得与或然剩余地产权",
+       "en": "Vested and Contingent Remainders",
+       "lvl": 2,
+       "legacy": "property-sec-45",
+       "freq": ""
+      },
+      {
+       "code": "A.10",
+       "title": "终身地产之后的剩余地产权人",
+       "en": "Remaindermen After a Life Estate",
+       "lvl": 2,
+       "legacy": "property-sec-50",
+       "freq": ""
+      },
+      {
+       "code": "A.11",
+       "title": "复归权",
+       "en": "Reversion",
+       "lvl": 2,
+       "legacy": "property-sec-53",
+       "freq": ""
+      },
+      {
+       "code": "A.12",
+       "title": "合并、可毁灭规则、Shelley’s Case 与 Worthier Title",
+       "en": "Merger, Destructibility of Contingent Remainders, Shelley's Case, and Worthier Title",
+       "lvl": 2,
+       "legacy": "property-sec-56",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "共有",
+     "en": "Concurrent Ownership",
+     "legacy": "property-sec-60",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "按份共有",
+       "en": "Tenancy in Common",
+       "lvl": 2,
+       "legacy": "property-sec-62",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "联合共有的设立",
+       "en": "Creation of Joint Tenancy",
+       "lvl": 2,
+       "legacy": "property-sec-66",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "联合共有的切断",
+       "en": "Severance of Joint Tenancy",
+       "lvl": 2,
+       "legacy": "property-sec-69",
+       "freq": ""
+      },
+      {
+       "code": "B.4",
+       "title": "夫妻共有",
+       "en": "Tenancy by the Entirety",
+       "lvl": 2,
+       "legacy": "property-sec-73",
+       "freq": ""
+      },
+      {
+       "code": "B.5",
+       "title": "共有人的租金与费用补偿",
+       "en": "Rent and Contribution Among Cotenants",
+       "lvl": 2,
+       "legacy": "property-sec-76",
+       "freq": ""
+      },
+      {
+       "code": "B.6",
+       "title": "分割与账目清算",
+       "en": "Partition and Accounting",
+       "lvl": 2,
+       "legacy": "property-sec-80",
+       "freq": ""
+      },
+      {
+       "code": "B.7",
+       "title": "共有人之间的信义关系与拍卖买回",
+       "en": "Fiduciary Duties Among Cotenants and Repurchase at Auction",
+       "lvl": 2,
+       "legacy": "property-sec-85",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "出租人与承租人",
+     "en": "Landlord and Tenant",
+     "legacy": "property-sec-88",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "租赁的类型",
+       "en": "Types of Tenancies",
+       "lvl": 2,
+       "legacy": "property-sec-89",
+       "freq": ""
+      },
+      {
+       "code": "C.1(a)",
+       "title": "周期性租赁",
+       "en": "Periodic Tenancy",
+       "lvl": 3,
+       "legacy": "property-sec-94",
+       "freq": ""
+      },
+      {
+       "code": "C.1(b)",
+       "title": "任意租赁",
+       "en": "Tenancy at Will",
+       "lvl": 3,
+       "legacy": "property-sec-98",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "租约与反欺诈法",
+       "en": "Leases and the Statute of Frauds",
+       "lvl": 2,
+       "legacy": "property-sec-103",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "承租人的付租义务",
+       "en": "Tenant's Duty to Pay Rent",
+       "lvl": 2,
+       "legacy": "property-sec-106",
+       "freq": ""
+      },
+      {
+       "code": "C.4",
+       "title": "租赁物被征收",
+       "en": "Condemnation of Leased Property",
+       "lvl": 2,
+       "legacy": "property-sec-110",
+       "freq": ""
+      },
+      {
+       "code": "C.5",
+       "title": "逾期占有的承租人",
+       "en": "Holdover Tenants",
+       "lvl": 2,
+       "legacy": "property-sec-115",
+       "freq": ""
+      },
+      {
+       "code": "C.6",
+       "title": "居住适宜默示担保",
+       "en": "Implied Warranty of Habitability",
+       "lvl": 2,
+       "legacy": "property-sec-119",
+       "freq": ""
+      },
+      {
+       "code": "C.7",
+       "title": "报复性驱逐",
+       "en": "Retaliatory Eviction",
+       "lvl": 2,
+       "legacy": "property-sec-124",
+       "freq": ""
+      },
+      {
+       "code": "C.8",
+       "title": "推定驱逐",
+       "en": "Constructive Eviction",
+       "lvl": 2,
+       "legacy": "property-sec-128",
+       "freq": ""
+      },
+      {
+       "code": "C.8(a)",
+       "title": "出租人的修缮与告知义务",
+       "en": "Landlord's Duties to Repair and Disclose",
+       "lvl": 3,
+       "legacy": "property-sec-133",
+       "freq": ""
+      },
+      {
+       "code": "C.9",
+       "title": "交付占有的义务",
+       "en": "Duty to Deliver Possession",
+       "lvl": 2,
+       "legacy": "property-sec-138",
+       "freq": ""
+      },
+      {
+       "code": "C.10",
+       "title": "出租人的减损义务",
+       "en": "Landlord's Duty to Mitigate Damages",
+       "lvl": 2,
+       "legacy": "property-sec-142",
+       "freq": ""
+      },
+      {
+       "code": "C.11",
+       "title": "租约转让",
+       "en": "Assignment of Leases",
+       "lvl": 2,
+       "legacy": "property-sec-145",
+       "freq": ""
+      },
+      {
+       "code": "C.11(a)",
+       "title": "转让须经出租人同意",
+       "en": "Landlord Consent to Assignment",
+       "lvl": 3,
+       "legacy": "property-sec-149",
+       "freq": ""
+      },
+      {
+       "code": "C.12",
+       "title": "转租",
+       "en": "Subleases",
+       "lvl": 2,
+       "legacy": "property-sec-153",
+       "freq": ""
+      },
+      {
+       "code": "C.13",
+       "title": "出租人转让复归权",
+       "en": "Landlord's Transfer of the Reversion",
+       "lvl": 2,
+       "legacy": "property-sec-157",
+       "freq": ""
+      },
+      {
+       "code": "C.14",
+       "title": "租约中的购买选择权与优先购买权",
+       "en": "Purchase Options and Rights of First Refusal in Leases",
+       "lvl": 2,
+       "legacy": "property-sec-160",
+       "freq": ""
+      },
+      {
+       "code": "C.15",
+       "title": "交还租约",
+       "en": "Surrender of a Lease",
+       "lvl": 2,
+       "legacy": "property-sec-165",
+       "freq": ""
+      },
+      {
+       "code": "C.16",
+       "title": "押金",
+       "en": "Security Deposits",
+       "lvl": 2,
+       "legacy": "property-sec-170",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "不动产契约与衡平地役",
+     "en": "Real Covenants and Equitable Servitudes",
+     "legacy": "property-sec-174",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "不动产契约",
+       "en": "Real Covenants",
+       "lvl": 2,
+       "legacy": "property-sec-175",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "衡平地役",
+       "en": "Equitable Servitudes",
+       "lvl": 2,
+       "legacy": "property-sec-179",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "共同计划原则",
+       "en": "Common Scheme Doctrine",
+       "lvl": 2,
+       "legacy": "property-sec-183",
+       "freq": ""
+      },
+      {
+       "code": "D.4",
+       "title": "契约与衡平地役的终止",
+       "en": "Termination of Covenants and Equitable Servitudes",
+       "lvl": 2,
+       "legacy": "property-sec-187",
+       "freq": ""
+      },
+      {
+       "code": "D.5",
+       "title": "公寓、合作公寓与业主协会",
+       "en": "Condominiums, Cooperatives, and Homeowners Associations",
+       "lvl": 2,
+       "legacy": "property-sec-191",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "地役权、许可与收益权",
+     "en": "Easements, Licenses, and Profits",
+     "legacy": "property-sec-195",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "地役权",
+       "en": "Easements",
+       "lvl": 2,
+       "legacy": "property-sec-196",
+       "freq": ""
+      },
+      {
+       "code": "E.1(a)",
+       "title": "明示授予的地役权",
+       "en": "Easements by Express Grant",
+       "lvl": 3,
+       "legacy": "property-sec-199",
+       "freq": ""
+      },
+      {
+       "code": "E.1(b)",
+       "title": "时效地役权",
+       "en": "Prescriptive Easements",
+       "lvl": 3,
+       "legacy": "property-sec-202",
+       "freq": ""
+      },
+      {
+       "code": "E.1(c)",
+       "title": "依既存使用默示的地役权",
+       "en": "Easements Implied from Prior Use",
+       "lvl": 3,
+       "legacy": "property-sec-205",
+       "freq": ""
+      },
+      {
+       "code": "E.1(d)",
+       "title": "必要地役权",
+       "en": "Easements by Necessity",
+       "lvl": 3,
+       "legacy": "property-sec-208",
+       "freq": ""
+      },
+      {
+       "code": "E.2",
+       "title": "地役权的范围、位置、使用与维修",
+       "en": "Scope, Location, Use, and Maintenance of Easements",
+       "lvl": 2,
+       "legacy": "property-sec-211",
+       "freq": ""
+      },
+      {
+       "code": "E.3",
+       "title": "消极地役权与光线权",
+       "en": "Negative Easements and Rights to Light",
+       "lvl": 2,
+       "legacy": "property-sec-214",
+       "freq": ""
+      },
+      {
+       "code": "E.4",
+       "title": "地役权的终止",
+       "en": "Termination of Easements",
+       "lvl": 2,
+       "legacy": "property-sec-217",
+       "freq": ""
+      },
+      {
+       "code": "E.5",
+       "title": "许可",
+       "en": "Licenses",
+       "lvl": 2,
+       "legacy": "property-sec-221",
+       "freq": ""
+      },
+      {
+       "code": "E.6",
+       "title": "收益权",
+       "en": "Profits à Prendre",
+       "lvl": 2,
+       "legacy": "property-sec-225",
+       "freq": ""
+      },
+      {
+       "code": "E.7",
+       "title": "收益权与在人役权的转让与分拆",
+       "en": "Transfer and Apportionment of Profits and Easements in Gross",
+       "lvl": 2,
+       "legacy": "property-sec-228",
+       "freq": ""
+      },
+      {
+       "code": "E.8",
+       "title": "侧面支撑与地下支撑",
+       "en": "Lateral and Subjacent Support",
+       "lvl": 2,
+       "legacy": "property-sec-232",
+       "freq": ""
+      },
+      {
+       "code": "E.9",
+       "title": "水权",
+       "en": "Water Rights",
+       "lvl": 2,
+       "legacy": "property-sec-235",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "附着物",
+     "en": "Fixtures",
+     "legacy": "property-sec-238",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "附着物",
+       "en": "Fixtures",
+       "lvl": 2,
+       "legacy": "property-sec-239",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "时效取得",
+     "en": "Adverse Possession",
+     "legacy": "property-sec-243",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "时效取得",
+       "en": "Adverse Possession",
+       "lvl": 2,
+       "legacy": "property-sec-244",
+       "freq": ""
+      },
+      {
+       "code": "G.1(a)",
+       "title": "期间合并、所得产权与推定占有",
+       "en": "Tacking, Title Acquired, and Constructive Possession",
+       "lvl": 3,
+       "legacy": "property-sec-247",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "时效取得的特殊情形",
+       "en": "Special Cases of Adverse Possession",
+       "lvl": 2,
+       "legacy": "property-sec-250",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "土地买卖",
+     "en": "Land Sale Contracts",
+     "legacy": "property-sec-253",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "土地买卖合同的要件与合并原则",
+       "en": "Land Sale Contract Requirements and the Merger Doctrine",
+       "lvl": 2,
+       "legacy": "property-sec-254",
+       "freq": ""
+      },
+      {
+       "code": "H.2",
+       "title": "反欺诈法的部分履行例外",
+       "en": "Part Performance Exception to the Statute of Frauds",
+       "lvl": 2,
+       "legacy": "property-sec-258",
+       "freq": ""
+      },
+      {
+       "code": "H.3",
+       "title": "适销产权担保",
+       "en": "Covenant of Marketable Title",
+       "lvl": 2,
+       "legacy": "property-sec-261",
+       "freq": ""
+      },
+      {
+       "code": "H.3(a)",
+       "title": "不适销的情形与买方的选择",
+       "en": "Unmarketable Title and the Buyer's Options",
+       "lvl": 3,
+       "legacy": "property-sec-264",
+       "freq": ""
+      },
+      {
+       "code": "H.4",
+       "title": "违反适销产权担保的损害赔偿",
+       "en": "Damages for Breach of the Covenant of Marketable Title",
+       "lvl": 2,
+       "legacy": "property-sec-267",
+       "freq": ""
+      },
+      {
+       "code": "H.5",
+       "title": "衡平转换与风险负担",
+       "en": "Equitable Conversion and Risk of Loss",
+       "lvl": 2,
+       "legacy": "property-sec-270",
+       "freq": ""
+      },
+      {
+       "code": "H.6",
+       "title": "履行期限",
+       "en": "Time for Performance",
+       "lvl": 2,
+       "legacy": "property-sec-273",
+       "freq": ""
+      },
+      {
+       "code": "H.7",
+       "title": "强制实际履行",
+       "en": "Specific Performance",
+       "lvl": 2,
+       "legacy": "property-sec-276",
+       "freq": ""
+      },
+      {
+       "code": "H.8",
+       "title": "土地买卖合同的违约救济与定金",
+       "en": "Remedies for Breach of Land Sale Contracts and Earnest Money",
+       "lvl": 2,
+       "legacy": "property-sec-279",
+       "freq": ""
+      },
+      {
+       "code": "H.9",
+       "title": "建造人默示担保",
+       "en": "Builder's Implied Warranties",
+       "lvl": 2,
+       "legacy": "property-sec-283",
+       "freq": ""
+      },
+      {
+       "code": "H.10",
+       "title": "出卖人的披露义务与“as is”条款",
+       "en": "Seller's Duty to Disclose and“As Is” Clauses",
+       "lvl": 2,
+       "legacy": "property-sec-286",
+       "freq": ""
+      },
+      {
+       "code": "H.11",
+       "title": "不动产经纪人与佣金",
+       "en": "Real Estate Brokers and Commissions",
+       "lvl": 2,
+       "legacy": "property-sec-289",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "I",
+     "code": "I",
+     "figPrefix": "I",
+     "title": "产权移转：契据与登记",
+     "en": "Conveyancing: Deeds and Recording",
+     "legacy": "property-sec-293",
+     "sections": [
+      {
+       "code": "I.1",
+       "title": "契据的要件",
+       "en": "Requirements for a Valid Deed",
+       "lvl": 2,
+       "legacy": "property-sec-294",
+       "freq": ""
+      },
+      {
+       "code": "I.1(a)",
+       "title": "转让意思与契据交付",
+       "en": "Intent to Convey and Delivery of a Deed",
+       "lvl": 3,
+       "legacy": "property-sec-298",
+       "freq": ""
+      },
+      {
+       "code": "I.2",
+       "title": "三类契据",
+       "en": "Three Types of Deeds",
+       "lvl": 2,
+       "legacy": "property-sec-303",
+       "freq": ""
+      },
+      {
+       "code": "I.2(a)",
+       "title": "一般担保契据",
+       "en": "General Warranty Deeds",
+       "lvl": 3,
+       "legacy": "property-sec-304",
+       "freq": ""
+      },
+      {
+       "code": "I.2(b)",
+       "title": "特别担保契据",
+       "en": "Special Warranty Deeds",
+       "lvl": 3,
+       "legacy": "property-sec-308",
+       "freq": ""
+      },
+      {
+       "code": "I.2(c)",
+       "title": "放弃契据",
+       "en": "Quitclaim Deeds",
+       "lvl": 3,
+       "legacy": "property-sec-310",
+       "freq": ""
+      },
+      {
+       "code": "I.3",
+       "title": "契据禁反言",
+       "en": "Estoppel by Deed",
+       "lvl": 2,
+       "legacy": "property-sec-313",
+       "freq": ""
+      },
+      {
+       "code": "I.4",
+       "title": "产权链与链外契据",
+       "en": "Chain of Title and Deeds Outside the Chain",
+       "lvl": 2,
+       "legacy": "property-sec-316",
+       "freq": ""
+      },
+      {
+       "code": "I.5",
+       "title": "三类登记法与通知",
+       "en": "Three Types of Recording Statutes and Notice",
+       "lvl": 2,
+       "legacy": "property-sec-320",
+       "freq": ""
+      },
+      {
+       "code": "I.6",
+       "title": "善意有偿买受人与庇护规则",
+       "en": "Bona Fide Purchasers for Value and the Shelter Rule",
+       "lvl": 2,
+       "legacy": "property-sec-324",
+       "freq": ""
+      },
+      {
+       "code": "I.7",
+       "title": "产权保险",
+       "en": "Title Insurance",
+       "lvl": 2,
+       "legacy": "property-sec-330",
+       "freq": ""
+      },
+      {
+       "code": "I.8",
+       "title": "以遗嘱移转不动产",
+       "en": "Transfer of Real Property by Will",
+       "lvl": 2,
+       "legacy": "property-sec-333",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "J",
+     "code": "J",
+     "figPrefix": "J",
+     "title": "按揭与其他担保方式",
+     "en": "Mortgages and Other Security Devices",
+     "legacy": "property-sec-336",
+     "sections": [
+      {
+       "code": "J.1",
+       "title": "按揭的有效要件",
+       "en": "Requirements for a Valid Mortgage",
+       "lvl": 2,
+       "legacy": "property-sec-337",
+       "freq": ""
+      },
+      {
+       "code": "J.2",
+       "title": "按揭理论与止赎前的占有",
+       "en": "Mortgage Theories and Possession Before Foreclosure",
+       "lvl": 2,
+       "legacy": "property-sec-341",
+       "freq": ""
+      },
+      {
+       "code": "J.3",
+       "title": "购置款按揭",
+       "en": "Purchase-Money Mortgages",
+       "lvl": 2,
+       "legacy": "property-sec-345",
+       "freq": ""
+      },
+      {
+       "code": "J.4",
+       "title": "判决留置权",
+       "en": "Judgment Liens",
+       "lvl": 2,
+       "legacy": "property-sec-349",
+       "freq": ""
+      },
+      {
+       "code": "J.5",
+       "title": "未来垫款按揭",
+       "en": "Future Advance Mortgages",
+       "lvl": 2,
+       "legacy": "property-sec-352",
+       "freq": ""
+      },
+      {
+       "code": "J.5(a)",
+       "title": "未来垫款的顺位",
+       "en": "Priority of Future Advances",
+       "lvl": 3,
+       "legacy": "property-sec-354",
+       "freq": ""
+      },
+      {
+       "code": "J.6",
+       "title": "顺位的变动：变更、劣后约定与代位",
+       "en": "Changes in Priority: Modification, Subordination, and Subrogation",
+       "lvl": 2,
+       "legacy": "property-sec-357",
+       "freq": ""
+      },
+      {
+       "code": "J.7",
+       "title": "信托契据",
+       "en": "Deeds of Trust",
+       "lvl": 2,
+       "legacy": "property-sec-359",
+       "freq": ""
+      },
+      {
+       "code": "J.8",
+       "title": "按揭的替代形式：衡平按揭与分期付款土地买卖合同",
+       "en": "Mortgage Alternatives: Equitable Mortgages and Installment Land Contracts",
+       "lvl": 2,
+       "legacy": "property-sec-361",
+       "freq": ""
+      },
+      {
+       "code": "J.9",
+       "title": "承担按揭与附按揭受让",
+       "en": "Assumption of a Mortgage and Taking Subject to a Mortgage",
+       "lvl": 2,
+       "legacy": "property-sec-363",
+       "freq": ""
+      },
+      {
+       "code": "J.9(a)",
+       "title": "附按揭受让",
+       "en": "Taking Subject to a Mortgage",
+       "lvl": 3,
+       "legacy": "property-sec-366",
+       "freq": ""
+      },
+      {
+       "code": "J.10",
+       "title": "转让即到期条款与加速到期条款",
+       "en": "Due-on-Sale and Acceleration Clauses",
+       "lvl": 2,
+       "legacy": "property-sec-368",
+       "freq": ""
+      },
+      {
+       "code": "J.11",
+       "title": "止赎与受偿顺序",
+       "en": "Foreclosure and Priority of Payment",
+       "lvl": 2,
+       "legacy": "property-sec-372",
+       "freq": ""
+      },
+      {
+       "code": "J.11(a)",
+       "title": "差额判决",
+       "en": "Deficiency Judgments",
+       "lvl": 3,
+       "legacy": "property-sec-377",
+       "freq": ""
+      },
+      {
+       "code": "J.12",
+       "title": "赎回：衡平赎回权、阻碍赎回与法定赎回权",
+       "en": "Redemption: Equitable Redemption, Clogging, and Statutory Redemption",
+       "lvl": 2,
+       "legacy": "property-sec-379",
+       "freq": ""
+      },
+      {
+       "code": "J.13",
+       "title": "代替止赎的契据与混同",
+       "en": "Deeds in Lieu of Foreclosure and Merger",
+       "lvl": 2,
+       "legacy": "property-sec-382",
+       "freq": ""
+      },
+      {
+       "code": "J.14",
+       "title": "按揭本票的转让",
+       "en": "Transfer of the Mortgage Note",
+       "lvl": 2,
+       "legacy": "property-sec-385",
+       "freq": ""
+      },
+      {
+       "code": "J.15",
+       "title": "提前还款",
+       "en": "Prepayment",
+       "lvl": 2,
+       "legacy": "property-sec-389",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "K",
+     "code": "K",
+     "figPrefix": "K",
+     "title": "分区",
+     "en": "Zoning",
+     "legacy": "property-sec-392",
+     "sections": [
+      {
+       "code": "K.1",
+       "title": "分区条例的效力",
+       "en": "Validity of Zoning Ordinances",
+       "lvl": 2,
+       "legacy": "property-sec-393",
+       "freq": ""
+      },
+      {
+       "code": "K.2",
+       "title": "分区与私人限制的关系",
+       "en": "Zoning and Private Restrictions",
+       "lvl": 2,
+       "legacy": "property-sec-398",
+       "freq": ""
+      },
+      {
+       "code": "K.3",
+       "title": "变通许可",
+       "en": "Variances",
+       "lvl": 2,
+       "legacy": "property-sec-401",
+       "freq": ""
+      },
+      {
+       "code": "K.4",
+       "title": "特别例外、重新分区与点状分区",
+       "en": "Special Exceptions, Rezoning, and Spot Zoning",
+       "lvl": 2,
+       "legacy": "property-sec-405",
+       "freq": ""
+      },
+      {
+       "code": "K.5",
+       "title": "既存的不符用途",
+       "en": "Existing Nonconforming Uses",
+       "lvl": 2,
+       "legacy": "property-sec-408",
+       "freq": ""
+      },
+      {
+       "code": "K.6",
+       "title": "计划用途与既得权利",
+       "en": "Planned Uses and Vested Rights",
+       "lvl": 2,
+       "legacy": "property-sec-411",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "L",
+     "code": "L",
+     "figPrefix": "L",
+     "title": "冲突法",
+     "en": "Conflict of Laws",
+     "legacy": "property-sec-414",
+     "sections": [
+      {
+       "code": "L.1",
+       "title": "不动产案件的法律选择",
+       "en": "Choice of Law in Real Property Cases",
+       "lvl": 2,
+       "legacy": "property-sec-415",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "M",
+     "code": "M",
+     "figPrefix": "M",
+     "title": "公平住房与住房歧视",
+     "en": "Fair Housing and Housing Discrimination",
+     "legacy": "property-sec-419",
+     "sections": [
+      {
+       "code": "M.1",
+       "title": "《公平住房法》与住房歧视",
+       "en": "The Fair Housing Act and Housing Discrimination",
+       "lvl": 2,
+       "legacy": "property-sec-420",
+       "freq": ""
+      },
+      {
+       "code": "M.2",
+       "title": "源自一八六六年《民权法》的种族歧视禁令",
+       "en": "Prohibition of Racial Discrimination Under the Civil Rights Act of 1866",
+       "lvl": 2,
+       "legacy": "property-sec-426",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "N",
+     "code": "N",
+     "figPrefix": "N",
+     "title": "反永久权规则",
+     "en": "Rule Against Perpetuities",
+     "legacy": "property-sec-429",
+     "sections": [
+      {
+       "code": "N.1",
+       "title": "反永久权规则",
+       "en": "Rule Against Perpetuities",
+       "lvl": 2,
+       "legacy": "property-sec-430",
+       "freq": ""
+      },
+      {
+       "code": "N.1(a)",
+       "title": "反永久权规则的适用范围",
+       "en": "Scope of the Rule Against Perpetuities",
+       "lvl": 3,
+       "legacy": "property-sec-434",
+       "freq": ""
+      },
+      {
+       "code": "N.1(b)",
+       "title": "反永久权规则的现代改革",
+       "en": "Modern Reforms to the Rule Against Perpetuities",
+       "lvl": 3,
+       "legacy": "property-sec-439",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "torts",
+   "name": "侵权法",
+   "en": "Torts",
+   "short": "侵权",
+   "chapters": [
+    {
+     "key": "0",
+     "code": "导",
+     "figPrefix": "0",
+     "title": "科目导读",
+     "en": "Overview",
+     "legacy": "torts-sec-1",
+     "sections": []
+    },
+    {
+     "key": "A",
+     "code": "A",
+     "figPrefix": "A",
+     "title": "故意侵权",
+     "en": "Intentional Torts",
+     "legacy": "torts-sec-2",
+     "sections": [
+      {
+       "code": "A.1",
+       "title": "殴击",
+       "en": "Battery",
+       "lvl": 2,
+       "legacy": "torts-sec-4",
+       "freq": ""
+      },
+      {
+       "code": "A.2",
+       "title": "威吓",
+       "en": "Assault",
+       "lvl": 2,
+       "legacy": "torts-sec-9",
+       "freq": ""
+      },
+      {
+       "code": "A.3",
+       "title": "非法拘禁",
+       "en": "False Imprisonment",
+       "lvl": 2,
+       "legacy": "torts-sec-14",
+       "freq": ""
+      },
+      {
+       "code": "A.4",
+       "title": "故意造成精神痛苦",
+       "en": "Intentional Infliction of Emotional Distress",
+       "lvl": 2,
+       "legacy": "torts-sec-18",
+       "freq": ""
+      },
+      {
+       "code": "A.4(a)",
+       "title": "针对第三人的行为",
+       "en": "Conduct Directed at a Third Person",
+       "lvl": 3,
+       "legacy": "torts-sec-24",
+       "freq": ""
+      },
+      {
+       "code": "A.5",
+       "title": "公众人物的IIED请求与宪法限制",
+       "en": "Public Figures' IIED Claims and Constitutional Limits",
+       "lvl": 2,
+       "legacy": "torts-sec-27",
+       "freq": ""
+      },
+      {
+       "code": "A.6",
+       "title": "侵入土地",
+       "en": "Trespass to Land",
+       "lvl": 2,
+       "legacy": "torts-sec-31",
+       "freq": ""
+      },
+      {
+       "code": "A.7",
+       "title": "侵害动产与侵占",
+       "en": "Trespass to Chattels and Conversion",
+       "lvl": 2,
+       "legacy": "torts-sec-35",
+       "freq": ""
+      },
+      {
+       "code": "A.8",
+       "title": "转移故意",
+       "en": "Transferred Intent",
+       "lvl": 2,
+       "legacy": "torts-sec-39",
+       "freq": ""
+      },
+      {
+       "code": "A.9",
+       "title": "未成年人与精神障碍者的故意侵权责任",
+       "en": "Intentional Tort Liability of Minors and Persons with Mental Disabilities",
+       "lvl": 2,
+       "legacy": "torts-sec-44",
+       "freq": ""
+      },
+      {
+       "code": "A.10",
+       "title": "侵权的赔偿种类与禁令",
+       "en": "Tort Damages and Injunctions",
+       "lvl": 2,
+       "legacy": "torts-sec-48",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "code": "B",
+     "figPrefix": "B",
+     "title": "故意侵权的抗辩",
+     "en": "Defenses to Intentional Torts",
+     "legacy": "torts-sec-51",
+     "sections": [
+      {
+       "code": "B.1",
+       "title": "原告的同意",
+       "en": "Plaintiff's Consent",
+       "lvl": 2,
+       "legacy": "torts-sec-52",
+       "freq": ""
+      },
+      {
+       "code": "B.1(a)",
+       "title": "表见同意与法律推定同意",
+       "en": "Apparent Consent and Consent Implied by Law",
+       "lvl": 3,
+       "legacy": "torts-sec-58",
+       "freq": ""
+      },
+      {
+       "code": "B.2",
+       "title": "故意侵权的特权",
+       "en": "Privileges in Intentional Tort Cases",
+       "lvl": 2,
+       "legacy": "torts-sec-62",
+       "freq": ""
+      },
+      {
+       "code": "B.2(a)",
+       "title": "自卫、保护他人与保护财产",
+       "en": "Self-Defense, Defense of Others, and Defense of Property",
+       "lvl": 3,
+       "legacy": "torts-sec-67",
+       "freq": ""
+      },
+      {
+       "code": "B.2(b)",
+       "title": "取回动产",
+       "en": "Recapture of Chattels",
+       "lvl": 3,
+       "legacy": "torts-sec-74",
+       "freq": ""
+      },
+      {
+       "code": "B.2(c)",
+       "title": "店主的调查性扣留",
+       "en": "Shopkeeper's Privilege to Detain for Investigation",
+       "lvl": 3,
+       "legacy": "torts-sec-78",
+       "freq": ""
+      },
+      {
+       "code": "B.3",
+       "title": "逮捕、制止犯罪与管教特权",
+       "en": "Privileges to Arrest, Prevent Crime, and Discipline",
+       "lvl": 2,
+       "legacy": "torts-sec-81",
+       "freq": ""
+      },
+      {
+       "code": "B.4",
+       "title": "政府、家庭成员间与慈善机构的豁免",
+       "en": "Governmental, Intrafamily, and Charitable Immunities",
+       "lvl": 2,
+       "legacy": "torts-sec-86",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "code": "C",
+     "figPrefix": "C",
+     "title": "过失",
+     "en": "Negligence",
+     "legacy": "torts-sec-89",
+     "sections": [
+      {
+       "code": "C.1",
+       "title": "过失的构成要件",
+       "en": "Elements of Negligence",
+       "lvl": 2,
+       "legacy": "torts-sec-90",
+       "freq": ""
+      },
+      {
+       "code": "C.2",
+       "title": "不可预见的原告与未出生的孩子",
+       "en": "Unforeseeable Plaintiffs and Unborn Children",
+       "lvl": 2,
+       "legacy": "torts-sec-96",
+       "freq": ""
+      },
+      {
+       "code": "C.3",
+       "title": "积极作为义务",
+       "en": "Affirmative Duties to Act",
+       "lvl": 2,
+       "legacy": "torts-sec-100",
+       "freq": ""
+      },
+      {
+       "code": "C.4",
+       "title": "控制第三人的义务与过失委托",
+       "en": "Duty to Control Third Parties and Negligent Entrustment",
+       "lvl": 2,
+       "legacy": "torts-sec-105",
+       "freq": ""
+      },
+      {
+       "code": "C.5",
+       "title": "合理人标准",
+       "en": "Reasonable Person Standard",
+       "lvl": 2,
+       "legacy": "torts-sec-109",
+       "freq": ""
+      },
+      {
+       "code": "C.6",
+       "title": "特殊注意标准：公共承运人、搭乘者与受寄人",
+       "en": "Special Standards of Care: Common Carriers, Passengers, and Bailees",
+       "lvl": 2,
+       "legacy": "torts-sec-114",
+       "freq": ""
+      },
+      {
+       "code": "C.7",
+       "title": "儿童的注意标准",
+       "en": "Standard of Care for Children",
+       "lvl": 2,
+       "legacy": "torts-sec-119",
+       "freq": ""
+      },
+      {
+       "code": "C.8",
+       "title": "专业人员的注意标准",
+       "en": "Professional Standards of Care",
+       "lvl": 2,
+       "legacy": "torts-sec-124",
+       "freq": ""
+      },
+      {
+       "code": "C.8(a)",
+       "title": "心理治疗师的保护义务",
+       "en": "Psychotherapist's Duty to Protect",
+       "lvl": 3,
+       "legacy": "torts-sec-128",
+       "freq": ""
+      },
+      {
+       "code": "C.9",
+       "title": "知情同意",
+       "en": "Informed Consent",
+       "lvl": 2,
+       "legacy": "torts-sec-132",
+       "freq": ""
+      },
+      {
+       "code": "C.10",
+       "title": "不当出生、不当生命与不当怀孕",
+       "en": "Wrongful Birth, Wrongful Life, and Wrongful Pregnancy",
+       "lvl": 2,
+       "legacy": "torts-sec-138",
+       "freq": ""
+      },
+      {
+       "code": "C.11",
+       "title": "土地占有人对进入者的义务",
+       "en": "Duties Land Possessors Owe to Entrants",
+       "lvl": 2,
+       "legacy": "torts-sec-142",
+       "freq": ""
+      },
+      {
+       "code": "C.11(a)",
+       "title": "吸引性妨害",
+       "en": "Attractive Nuisance",
+       "lvl": 3,
+       "legacy": "torts-sec-147",
+       "freq": ""
+      },
+      {
+       "code": "C.12",
+       "title": "对土地外之人的义务与不动产出卖人的责任",
+       "en": "Duties to Persons Outside the Land and Liability of Sellers of Real Property",
+       "lvl": 2,
+       "legacy": "torts-sec-151",
+       "freq": ""
+      },
+      {
+       "code": "C.13",
+       "title": "房东对租户的义务",
+       "en": "Landlord's Duties to Tenants",
+       "lvl": 2,
+       "legacy": "torts-sec-155",
+       "freq": ""
+      },
+      {
+       "code": "C.14",
+       "title": "过失本身",
+       "en": "Negligence Per Se",
+       "lvl": 2,
+       "legacy": "torts-sec-159",
+       "freq": ""
+      },
+      {
+       "code": "C.15",
+       "title": "事实自证",
+       "en": "Res Ipsa Loquitur",
+       "lvl": 2,
+       "legacy": "torts-sec-164",
+       "freq": ""
+      },
+      {
+       "code": "C.16",
+       "title": "事实原因与近因",
+       "en": "Actual Cause and Proximate Cause",
+       "lvl": 2,
+       "legacy": "torts-sec-170",
+       "freq": ""
+      },
+      {
+       "code": "C.17",
+       "title": "失去机会原则",
+       "en": "Loss of Chance Doctrine",
+       "lvl": 2,
+       "legacy": "torts-sec-174",
+       "freq": ""
+      },
+      {
+       "code": "C.18",
+       "title": "介入原因",
+       "en": "Intervening Causes",
+       "lvl": 2,
+       "legacy": "torts-sec-178",
+       "freq": ""
+      },
+      {
+       "code": "C.18(a)",
+       "title": "第三人的犯罪行为",
+       "en": "Criminal Acts of Third Parties",
+       "lvl": 3,
+       "legacy": "torts-sec-182",
+       "freq": ""
+      },
+      {
+       "code": "C.19",
+       "title": "救助原则与消防员规则",
+       "en": "Rescue Doctrine and Firefighter's Rule",
+       "lvl": 2,
+       "legacy": "torts-sec-185",
+       "freq": ""
+      },
+      {
+       "code": "C.20",
+       "title": "酒类供应者的责任",
+       "en": "Liability of Alcohol Providers",
+       "lvl": 2,
+       "legacy": "torts-sec-189",
+       "freq": ""
+      },
+      {
+       "code": "C.21",
+       "title": "蛋壳原告规则",
+       "en": "Eggshell Plaintiff Rule",
+       "lvl": 2,
+       "legacy": "torts-sec-193",
+       "freq": ""
+      },
+      {
+       "code": "C.22",
+       "title": "过失之诉可获赔偿的损害",
+       "en": "Recoverable Damages in Negligence",
+       "lvl": 2,
+       "legacy": "torts-sec-196",
+       "freq": ""
+      },
+      {
+       "code": "C.23",
+       "title": "生存之诉与不法致死之诉",
+       "en": "Survival and Wrongful Death Actions",
+       "lvl": 2,
+       "legacy": "torts-sec-200",
+       "freq": ""
+      },
+      {
+       "code": "C.24",
+       "title": "政府侵权豁免",
+       "en": "Governmental Tort Immunity",
+       "lvl": 2,
+       "legacy": "torts-sec-203",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "D",
+     "code": "D",
+     "figPrefix": "D",
+     "title": "过失侵权的抗辩",
+     "en": "Defenses to Negligence",
+     "legacy": "torts-sec-206",
+     "sections": [
+      {
+       "code": "D.1",
+       "title": "比较过失与与有过失",
+       "en": "Comparative and Contributory Negligence",
+       "lvl": 2,
+       "legacy": "torts-sec-207",
+       "freq": ""
+      },
+      {
+       "code": "D.1(a)",
+       "title": "纯粹比较过失",
+       "en": "Pure Comparative Negligence",
+       "lvl": 3,
+       "legacy": "torts-sec-208",
+       "freq": ""
+      },
+      {
+       "code": "D.1(b)",
+       "title": "修正比较过失",
+       "en": "Modified Comparative Negligence",
+       "lvl": 3,
+       "legacy": "torts-sec-211",
+       "freq": ""
+      },
+      {
+       "code": "D.1(c)",
+       "title": "传统与有过失规则",
+       "en": "Traditional Contributory Negligence Rule",
+       "lvl": 3,
+       "legacy": "torts-sec-214",
+       "freq": ""
+      },
+      {
+       "code": "D.2",
+       "title": "他人过失的归责",
+       "en": "Imputed Negligence",
+       "lvl": 2,
+       "legacy": "torts-sec-217",
+       "freq": ""
+      },
+      {
+       "code": "D.3",
+       "title": "自甘风险",
+       "en": "Assumption of Risk",
+       "lvl": 2,
+       "legacy": "torts-sec-220",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "code": "E",
+     "figPrefix": "E",
+     "title": "过失造成精神痛苦",
+     "en": "Negligent Infliction of Emotional Distress",
+     "legacy": "torts-sec-223",
+     "sections": [
+      {
+       "code": "E.1",
+       "title": "过失造成精神痛苦",
+       "en": "Negligent Infliction of Emotional Distress",
+       "lvl": 2,
+       "legacy": "torts-sec-224",
+       "freq": ""
+      },
+      {
+       "code": "E.1(a)",
+       "title": "险些受害",
+       "en": "Near Misses and the Zone of Danger",
+       "lvl": 3,
+       "legacy": "torts-sec-225",
+       "freq": ""
+      },
+      {
+       "code": "E.1(b)",
+       "title": "旁观者请求",
+       "en": "Bystander Claims",
+       "lvl": 3,
+       "legacy": "torts-sec-228",
+       "freq": ""
+      },
+      {
+       "code": "E.1(c)",
+       "title": "既有关系与特殊情形",
+       "en": "Preexisting Relationships and Special Circumstances",
+       "lvl": 3,
+       "legacy": "torts-sec-231",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "F",
+     "code": "F",
+     "figPrefix": "F",
+     "title": "对他人行为的责任",
+     "en": "Liability for the Conduct of Others",
+     "legacy": "torts-sec-234",
+     "sections": [
+      {
+       "code": "F.1",
+       "title": "雇主责任",
+       "en": "Employer Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-235",
+       "freq": ""
+      },
+      {
+       "code": "F.1(a)",
+       "title": "时间、地点、目的检验",
+       "en": "Time, Place, and Purpose Test",
+       "lvl": 3,
+       "legacy": "torts-sec-238",
+       "freq": ""
+      },
+      {
+       "code": "F.1(b)",
+       "title": "雇员的故意侵权",
+       "en": "Intentional Torts by Employees",
+       "lvl": 3,
+       "legacy": "torts-sec-241",
+       "freq": ""
+      },
+      {
+       "code": "F.1(c)",
+       "title": "受雇范围之外的行为",
+       "en": "Conduct Outside the Scope of Employment",
+       "lvl": 3,
+       "legacy": "torts-sec-244",
+       "freq": ""
+      },
+      {
+       "code": "F.2",
+       "title": "雇主责任以外的委托人责任",
+       "en": "Principal Liability Outside the Employment Relationship",
+       "lvl": 2,
+       "legacy": "torts-sec-247",
+       "freq": ""
+      },
+      {
+       "code": "F.3",
+       "title": "其他替代责任关系",
+       "en": "Other Vicarious Liability Relationships",
+       "lvl": 2,
+       "legacy": "torts-sec-250",
+       "freq": ""
+      },
+      {
+       "code": "F.4",
+       "title": "雇员与独立承揽人的区分",
+       "en": "Employees Versus Independent Contractors",
+       "lvl": 2,
+       "legacy": "torts-sec-253",
+       "freq": ""
+      },
+      {
+       "code": "F.4(a)",
+       "title": "区分雇员与承揽人的因素",
+       "en": "Factors Distinguishing Employees from Independent Contractors",
+       "lvl": 3,
+       "legacy": "torts-sec-256",
+       "freq": ""
+      },
+      {
+       "code": "F.5",
+       "title": "对独立承揽人侵权的责任",
+       "en": "Liability for Torts of Independent Contractors",
+       "lvl": 2,
+       "legacy": "torts-sec-259",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "G",
+     "code": "G",
+     "figPrefix": "G",
+     "title": "多名被告的责任",
+     "en": "Liability of Multiple Defendants",
+     "legacy": "torts-sec-263",
+     "sections": [
+      {
+       "code": "G.1",
+       "title": "连带责任",
+       "en": "Joint and Several Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-264",
+       "freq": ""
+      },
+      {
+       "code": "G.2",
+       "title": "补偿",
+       "en": "Indemnity",
+       "lvl": 2,
+       "legacy": "torts-sec-267",
+       "freq": ""
+      },
+      {
+       "code": "G.3",
+       "title": "分担",
+       "en": "Contribution",
+       "lvl": 2,
+       "legacy": "torts-sec-270",
+       "freq": ""
+      },
+      {
+       "code": "G.4",
+       "title": "选择责任",
+       "en": "Alternative Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-273",
+       "freq": ""
+      },
+      {
+       "code": "G.5",
+       "title": "共同事业",
+       "en": "Joint Enterprise",
+       "lvl": 2,
+       "legacy": "torts-sec-276",
+       "freq": ""
+      },
+      {
+       "code": "G.6",
+       "title": "市场份额责任",
+       "en": "Market Share Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-281",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "H",
+     "code": "H",
+     "figPrefix": "H",
+     "title": "经济侵权与其他侵权",
+     "en": "Economic and Other Torts",
+     "legacy": "torts-sec-285",
+     "sections": [
+      {
+       "code": "H.1",
+       "title": "诽谤",
+       "en": "Defamation",
+       "lvl": 2,
+       "legacy": "torts-sec-286",
+       "freq": ""
+      },
+      {
+       "code": "H.1(a)",
+       "title": "口头诽谤与书面诽谤",
+       "en": "Slander and Libel",
+       "lvl": 3,
+       "legacy": "torts-sec-291",
+       "freq": ""
+      },
+      {
+       "code": "H.1(b)",
+       "title": "原告身份与过错的宪法要求",
+       "en": "Constitutional Requirements for Plaintiff Status and Fault",
+       "lvl": 3,
+       "legacy": "torts-sec-295",
+       "freq": ""
+      },
+      {
+       "code": "H.1(c)",
+       "title": "诽谤的抗辩与绝对特权",
+       "en": "Defamation Defenses and Absolute Privilege",
+       "lvl": 3,
+       "legacy": "torts-sec-298",
+       "freq": ""
+      },
+      {
+       "code": "H.1(d)",
+       "title": "有条件特权",
+       "en": "Qualified Privilege",
+       "lvl": 3,
+       "legacy": "torts-sec-301",
+       "freq": ""
+      },
+      {
+       "code": "H.2",
+       "title": "有害虚假陈述：商业诋毁与所有权诋毁",
+       "en": "Injurious Falsehood: Trade Libel and Slander of Title",
+       "lvl": 2,
+       "legacy": "torts-sec-306",
+       "freq": ""
+      },
+      {
+       "code": "H.3",
+       "title": "侵害隐私",
+       "en": "Invasion of Privacy",
+       "lvl": 2,
+       "legacy": "torts-sec-309",
+       "freq": ""
+      },
+      {
+       "code": "H.3(a)",
+       "title": "盗用姓名或肖像",
+       "en": "Appropriation of Name or Likeness",
+       "lvl": 3,
+       "legacy": "torts-sec-311",
+       "freq": ""
+      },
+      {
+       "code": "H.3(b)",
+       "title": "虚假形象",
+       "en": "False Light",
+       "lvl": 3,
+       "legacy": "torts-sec-315",
+       "freq": ""
+      },
+      {
+       "code": "H.3(c)",
+       "title": "侵扰独处",
+       "en": "Intrusion upon Seclusion",
+       "lvl": 3,
+       "legacy": "torts-sec-318",
+       "freq": ""
+      },
+      {
+       "code": "H.3(d)",
+       "title": "公开私人事实",
+       "en": "Public Disclosure of Private Facts",
+       "lvl": 3,
+       "legacy": "torts-sec-322",
+       "freq": ""
+      },
+      {
+       "code": "H.4",
+       "title": "故意干扰商业关系",
+       "en": "Intentional Interference with Business Relations",
+       "lvl": 2,
+       "legacy": "torts-sec-327",
+       "freq": ""
+      },
+      {
+       "code": "H.4(a)",
+       "title": "干扰商业关系的抗辩",
+       "en": "Defenses to Interference with Business Relations",
+       "lvl": 3,
+       "legacy": "torts-sec-331",
+       "freq": ""
+      },
+      {
+       "code": "H.5",
+       "title": "故意与过失虚假陈述",
+       "en": "Intentional and Negligent Misrepresentation",
+       "lvl": 2,
+       "legacy": "torts-sec-334",
+       "freq": ""
+      },
+      {
+       "code": "H.5(a)",
+       "title": "故意虚假陈述",
+       "en": "Intentional Misrepresentation",
+       "lvl": 3,
+       "legacy": "torts-sec-335",
+       "freq": ""
+      },
+      {
+       "code": "H.5(b)",
+       "title": "过失虚假陈述",
+       "en": "Negligent Misrepresentation",
+       "lvl": 3,
+       "legacy": "torts-sec-338",
+       "freq": ""
+      },
+      {
+       "code": "H.5(c)",
+       "title": "隐瞒与披露义务",
+       "en": "Concealment and the Duty to Disclose",
+       "lvl": 3,
+       "legacy": "torts-sec-342",
+       "freq": ""
+      },
+      {
+       "code": "H.6",
+       "title": "妨害",
+       "en": "Nuisance",
+       "lvl": 2,
+       "legacy": "torts-sec-346",
+       "freq": ""
+      },
+      {
+       "code": "H.6(a)",
+       "title": "公共妨害",
+       "en": "Public Nuisance",
+       "lvl": 3,
+       "legacy": "torts-sec-347",
+       "freq": ""
+      },
+      {
+       "code": "H.6(b)",
+       "title": "私人妨害",
+       "en": "Private Nuisance",
+       "lvl": 3,
+       "legacy": "torts-sec-351",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "I",
+     "code": "I",
+     "figPrefix": "I",
+     "title": "普通法上的严格责任",
+     "en": "Common-Law Strict Liability",
+     "legacy": "torts-sec-355",
+     "sections": [
+      {
+       "code": "I.1",
+       "title": "动物致害的严格责任",
+       "en": "Strict Liability for Harm Caused by Animals",
+       "lvl": 2,
+       "legacy": "torts-sec-356",
+       "freq": ""
+      },
+      {
+       "code": "I.1(a)",
+       "title": "家养动物",
+       "en": "Domestic Animals",
+       "lvl": 3,
+       "legacy": "torts-sec-358",
+       "freq": ""
+      },
+      {
+       "code": "I.1(b)",
+       "title": "野生动物与牲畜侵入",
+       "en": "Wild Animals and Trespassing Livestock",
+       "lvl": 3,
+       "legacy": "torts-sec-361",
+       "freq": ""
+      },
+      {
+       "code": "I.2",
+       "title": "异常危险活动",
+       "en": "Abnormally Dangerous Activities",
+       "lvl": 2,
+       "legacy": "torts-sec-365",
+       "freq": ""
+      },
+      {
+       "code": "I.3",
+       "title": "严格责任的抗辩",
+       "en": "Defenses to Strict Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-369",
+       "freq": ""
+      }
+     ]
+    },
+    {
+     "key": "J",
+     "code": "J",
+     "figPrefix": "J",
+     "title": "产品责任",
+     "en": "Products Liability",
+     "legacy": "torts-sec-374",
+     "sections": [
+      {
+       "code": "J.1",
+       "title": "严格产品责任",
+       "en": "Strict Products Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-376",
+       "freq": ""
+      },
+      {
+       "code": "J.1(a)",
+       "title": "制造缺陷",
+       "en": "Manufacturing Defects",
+       "lvl": 3,
+       "legacy": "torts-sec-380",
+       "freq": ""
+      },
+      {
+       "code": "J.1(b)",
+       "title": "设计缺陷",
+       "en": "Design Defects",
+       "lvl": 3,
+       "legacy": "torts-sec-386",
+       "freq": ""
+      },
+      {
+       "code": "J.1(c)",
+       "title": "警示缺陷",
+       "en": "Warning Defects",
+       "lvl": 3,
+       "legacy": "torts-sec-391",
+       "freq": ""
+      },
+      {
+       "code": "J.1(d)",
+       "title": "商业供应者",
+       "en": "Commercial Suppliers",
+       "lvl": 3,
+       "legacy": "torts-sec-396",
+       "freq": ""
+      },
+      {
+       "code": "J.1(e)",
+       "title": "可赔损害与纯经济损失",
+       "en": "Recoverable Damages and Pure Economic Loss",
+       "lvl": 3,
+       "legacy": "torts-sec-400",
+       "freq": ""
+      },
+      {
+       "code": "J.2",
+       "title": "产品责任的抗辩",
+       "en": "Defenses to Products Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-404",
+       "freq": ""
+      },
+      {
+       "code": "J.3",
+       "title": "过失产品责任",
+       "en": "Negligence in Products Liability",
+       "lvl": 2,
+       "legacy": "torts-sec-408",
+       "freq": ""
+      },
+      {
+       "code": "J.3(a)",
+       "title": "注意义务与违反",
+       "en": "Duty of Care and Breach",
+       "lvl": 3,
+       "legacy": "torts-sec-412",
+       "freq": ""
+      },
+      {
+       "code": "J.4",
+       "title": "违反担保的责任",
+       "en": "Liability for Breach of Warranty",
+       "lvl": 2,
+       "legacy": "torts-sec-415",
+       "freq": ""
+      },
+      {
+       "code": "J.4(a)",
+       "title": "适销性默示担保",
+       "en": "Implied Warranty of Merchantability",
+       "lvl": 3,
+       "legacy": "torts-sec-420",
+       "freq": ""
+      },
+      {
+       "code": "J.4(b)",
+       "title": "特定用途适合性默示担保",
+       "en": "Implied Warranty of Fitness for a Particular Purpose",
+       "lvl": 3,
+       "legacy": "torts-sec-423",
+       "freq": ""
+      },
+      {
+       "code": "J.4(c)",
+       "title": "明示担保",
+       "en": "Express Warranties",
+       "lvl": 3,
+       "legacy": "torts-sec-427",
+       "freq": ""
+      },
+      {
+       "code": "J.5",
+       "title": "商业卖方对产品的虚假陈述",
+       "en": "Commercial Sellers' Misrepresentations About Products",
+       "lvl": 2,
+       "legacy": "torts-sec-432",
+       "freq": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

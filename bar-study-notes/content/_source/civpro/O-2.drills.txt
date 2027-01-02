@@ -1,0 +1,46 @@
+- [CIV-0158] De Novo Review on Appeal
+  判断点：普通新审/减额按滥用裁量审查，但只要以“违宪过高”挑战惩罚性赔偿，一律升级为 De Novo。
+  对比（易混对比：Remittitur vs. Additur；普通新审 vs. 宪法惩罚赔偿）：
+    · **减额（Remittitur）vs. 增额（Additur）**：联邦法院**允许**减额裁定（不违反民事陪审权（Civil Jury Trial）），但**禁止**增额裁定（*Dimick v. Schiedt*，强加陪审团从未裁定过的额外赔偿违宪；注意部分州法院允许增额）。
+    · **新审动议vs. JMOL**：前者法官**可以**权衡证据（如认为裁决严重违背证据权重），后者法官**严禁**权衡证据或评判证人可信度。
+  原图（matrix）：联邦上诉法院四大审查标准对照表
+    表头：审查标准 ｜ 尊让程度 ｜ 典型适用对象 ｜ 推翻门槛
+    行：De Novo（重新审查） ｜ 无尊让 ｜ 纯法律问题、宪法争点（含违宪过高惩罚赔偿） ｜ 认为初审误解或错用法律
+    行：Abuse of Discretion ｜ 高度尊让 ｜ 普通新审动议、证据裁决、初步禁令、发现令 ｜ 决定明显任意或不合理
+    行：Clear Error（明显错误） ｜ 高度尊让 ｜ 法官独任审理（Bench Trial）的事实认定 ｜ 无理性法官会作此认定
+    行：Substantial Evidence ｜ 极高尊让 ｜ 陪审团的事实认定（或 JMOL 审查基础） ｜ 无理性陪审团会作此认定
+
+- [CIV-0148] Constitutional Review of Punitive Damages Ratios
+  判断点：惩罚性赔偿考两刀：① 走正当程序上诉用 ***de novo***（别选 abuse of discretion！）；② **超 9:1**（如 20:1）几乎必属违宪过高。
+  对比（跨科联动（Con Law + Civ Pro）：惩罚性赔偿的双重考点）：
+    · **审查标准切换（*Cooper Industries*）**：质疑证据上过高 → **Abuse of discretion**；质疑**违宪/正当程序（Due Process）** → **De novo**！
+    · **比例红线（*State Farm*）**：一般**不超过 9:1（个位数）**；但若不当行为极其恶劣且**补偿性赔偿极小**（例如名义/微小经济损失），才可能破例允许略高于 9:1；反之若补偿性赔偿**本身很可观**（如本题 100 万美元），往往连 9:1 都很难保住。
+
+- [CIV-0186] Review of Evidentiary Rulings for Abuse of Discretion
+  判断点：绝大多数证据采纳裁决（尤其是相关性、证明价值与不公平偏见等风险的权衡权衡）按“滥用裁量”审查；无害错误不是审查标准。
+  对比（易混对比：审查标准（是否出错）vs. 无害错误 / 明显错误（能否推翻））：
+    · **第一步（是否出错 — Standard of Review）**：纯法律 → **De Novo**；独任事实 → **Clear Error**；陪审团事实 → **Substantial Evidence**；证据采纳/庭审管理 → **Abuse of Discretion**。
+    · **第二步（出错后是否推翻 — 异议已保留）**：适用**无害错误（Harmless Error）**——仅当错误影响了当事人**实质性权利**时才推翻。
+    · **例外（未及时异议 — 显见错误 / 显见错误）**：适用极严苛的**显而易见错误（Plain Error）**，且同样须影响实质性权利。
+
+- [CIV-0188] Appellate Deference to Witness Credibility Findings
+  判断点：独任审理中，法官可口头记明认定、当事人无需异议即可上诉，但证人可信度受 Clear Error 高度尊让。
+  对比（易混对比：上诉保留异议要求 — 法官的事实认定与法律结论（Findings and Conclusions） vs. 陪审团指示（Jury Instructions） / 证据裁定与异议（Evidentiary Rulings））：
+    · **独任审理事实认定**：**无需**当庭异议即可在上诉中质疑证据充分性（且无需先提修改或补充事实认定（Amended Findings）动议）。
+    · **陪审团指示& 证据采纳**：原则上**必须**及时在记录上具体提出异议，否则丧失常规审查权，仅能在极严苛的**显而易见错误（Plain Error）**下获救济。
+
+- [CIV-0204] Review of Rejected Jury Instruction Language
+  判断点：陪审团指示上诉一分为二：拒用当事人措辞看**滥用裁量**，指示内容讲错法律看 **De Novo**。
+  对比（易混对比：陪审团指示上诉的三档审查标准）：
+    · **拒绝当事人措辞 / 编排形式（已异议）**：**Abuse of Discretion**（高度尊让；只要整体准确，无需照念当事人措辞）。
+    · **指示内容实质误述法律（已异议）**：**De Novo**（无尊让；纯法律问题）。
+    · **当事人未及时异议**：不论上述哪类瑕疵，一律降格为极难推翻的**显而易见错误（Plain Error）**，须证明错误明显且影响实质权利。
+
+- [CIV-0162] Appealing a Preliminary Injunction
+  判断点：初步禁令可依禁令裁定的上诉立即上诉（交地区法院书记官），总体决定按滥用裁量标准审查。
+
+- [CIV-0194] Clear Error Review of Bench Trial Findings
+  判断点：Bench Trial 法官的事实认定**不是**不可审查，而是按 **Clear Error** 高度尊让审查。
+
+- [CIV-0200] De Novo Review of Summary Judgment
+  判断点：未陈述可获救济的请求、诉答判决（Judgment on the Pleadings）、简易判决与法律上判决（JMOL/RJMOL）在上诉中一律按 **De Novo** 审查。

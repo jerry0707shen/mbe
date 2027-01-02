@@ -1,0 +1,93 @@
+# 证据法 | Evidence（subject: evidence）
+
+导 科目导读 | Overview（chapter: 0）
+序 定义 | Definitions（chapter: P1）
+A 证明价值 | Probative Value（chapter: A）
+  A.1 相关性与不公平偏见排除 | Relevance and Exclusion for Unfair Prejudice
+    A.1(a) 相关性 | Relevance
+    A.1(b) 不公平偏见排除 | Exclusion for Unfair Prejudice
+  A.2 示范性证据与实验 | Demonstrative Evidence and Experiments
+B 政策性排除 | Policy-Based Exclusions（chapter: B）
+  B.1 事后补救措施 | Subsequent Remedial Measures
+  B.2 和解要约与和解谈判 | Settlement Offers and Negotiations
+  B.3 答辩与认罪协商 | Pleas and Plea Discussions
+  B.4 支付或表示支付医疗费 | Payments or Offers to Pay Medical Expenses
+  B.5 责任保险 | Liability Insurance
+C 实物与书证 | Physical and Documentary Evidence（chapter: C）
+  C.1 证据的鉴真 | Authentication of Evidence
+  C.2 最佳证据规则 | Best Evidence Rule
+  C.3 完整性规则 | Rule of Completeness
+D 品格证据 | Character Evidence（chapter: D）
+  D.1 品格证据的一般规则 | General Rules for Character Evidence
+  D.2 刑事案件 | Criminal Cases
+    D.2(a) 被告的品格 | The Defendant's Character
+    D.2(b) 被害人的品格（非性犯罪案件） | The Victim's Character in Cases Other Than Sex Offenses
+    D.2(c) 被害人的品格（杀人案件） | The Victim's Character in Homicide Cases
+    D.2(d) 被害人的品格（性犯罪案件） | The Victim's Character in Sex Offense Cases
+  D.3 民事案件 | Civil Cases
+    D.3(a) 一般规则 | General Rule
+    D.3(b) 被害人的品格（性犯罪案件） | The Victim's Character in Civil Sex Misconduct Cases
+  D.4 证明品格的方法 | Methods of Proving Character
+  D.5 其他犯罪、不法行为或行为 | Other Crimes, Wrongs, or Acts
+  D.6 性侵与儿童猥亵案件的例外 | Exceptions for Sexual Assault and Child Molestation Cases
+  D.7 习惯与惯常做法 | Habit and Routine Practice
+E 弹劾 | Impeachment（chapter: E）
+  E.1 先前不一致陈述 | Prior Inconsistent Statements
+    E.1(a) 外部证据 | Extrinsic Evidence
+  E.2 先前定罪 | Prior Convictions
+    E.2(a) 超过十年的定罪 | Convictions More Than Ten Years Old
+    E.2(b) 赦免或撤销定罪 | Pardons or Annulments of Convictions
+  E.3 具体行为事例 | Specific Instances of Conduct
+  E.4 诚实品格 | Character for Truthfulness
+  E.5 感知、记忆与表达能力 | Capacity to Perceive, Remember, and Communicate
+  E.6 偏见 | Bias
+  E.7 以矛盾弹劾与枝节问题 | Impeachment by Contradiction and Collateral Matters
+  E.8 弹劾传闻陈述人 | Impeaching a Hearsay Declarant
+F 证据的提出 | Presentation of Evidence（chapter: F）
+  F.1 唤起记忆 | Refreshing Recollection
+  F.2 询问的方式与顺序 | Mode and Order of Examination
+  F.3 司法认知 | Judicial Notice
+  F.4 推定 | Presumptions
+  F.5 普通证人的证言 | Lay Witness Testimony
+  F.6 作证资格 | Witness Competency
+  F.7 专家证言 | Expert Testimony
+  F.8 异议、前提问题与规则适用范围 | Objections, Preliminary Questions, and Scope of the Rules
+G 传闻 | Hearsay（chapter: G）
+  G.1 传闻与非传闻 | Hearsay and Nonhearsay
+    G.1(a) 传闻的定义 | Definition of Hearsay
+    G.1(b) 多重传闻 | Hearsay Within Hearsay
+    G.1(c) 非传闻用途 | Nonhearsay Uses of Statements
+  G.2 不属于传闻的陈述 | Statements Excluded from Hearsay
+    G.2(a) 对方当事人的陈述 | Opposing Party's Statements
+    G.2(b) 证人的先前陈述 | Prior Statements by a Witness
+    G.2(c) 共谋者的陈述 | Coconspirator Statements
+  G.3 传闻例外 | Hearsay Exceptions
+    G.3(a) 即时感觉印象 | Present Sense Impression
+    G.3(b) 激动陈述 | Excited Utterance
+    G.3(c) 业务记录 | Business Records
+    G.3(d) 为医疗诊断或治疗所作的陈述 | Statements Made for Medical Diagnosis or Treatment
+    G.3(e) 心理、情绪或身体状况的陈述 | Statements of Mental, Emotional, or Physical Condition
+    G.3(f) 临终陈述 | Dying Declarations
+    G.3(g) 陈述人不能出庭 | Unavailability of the Declarant
+    G.3(h) 违背利益的陈述 | Statements Against Interest
+    G.3(i) 公共记录 | Public Records
+    G.3(j) 记录的过去回忆 | Recorded Recollection
+    G.3(k) 先前证言 | Former Testimony
+    G.3(l) 专业论著 | Learned Treatises
+    G.3(m) 古旧文书 | Ancient Documents
+    G.3(n) 剩余例外 | Residual Exception
+  G.4 对质权 | Right of Confrontation
+    G.4(a) 对质权的一般规则 | General Confrontation Clause Rule
+    G.4(b) 证言性陈述 | Testimonial Statements
+    G.4(c) 正在发生的紧急情况 | Ongoing Emergencies
+H 特权 | Privileges（chapter: H）
+  H.1 配偶特权 | Spousal Privileges
+    H.1(a) 配偶免证特权 | Adverse Spousal Testimony Privilege
+    H.1(b) 婚内秘密交流特权 | Confidential Marital Communications Privilege
+    H.1(c) 配偶特权不适用的情形 | Exceptions to the Spousal Privileges
+  H.2 律师与当事人特权 | Attorney–Client Privilege
+  H.3 律师工作成果 | Attorney Work Product
+  H.4 医师与病人特权 | Physician–Patient Privilege
+  H.5 心理治疗师与病人特权 | Psychotherapist–Patient Privilege
+  H.6 反对自证其罪特权 | Privilege Against Self-Incrimination
+  H.7 政府线人特权与神职人员特权 | Government Informant and Clergy Privileges

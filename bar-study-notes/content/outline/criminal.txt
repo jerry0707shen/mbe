@@ -1,0 +1,123 @@
+# 刑法与刑事诉讼法 | Criminal Law and Procedure（subject: criminal）
+
+导 科目导读 | Overview（chapter: 0）
+A 一般原则 | General Principles（chapter: A）
+  A.1 犯罪的构成要素 | Elements of a Crime
+  A.2 作为与不作为 | Acts and Omissions
+  A.3 因果关系 | Causation
+  A.4 犯意 | Mens Rea
+    A.4(a) 普通法的犯意分类 | Common-Law Categories of Mens Rea
+    A.4(b) MPC的四级犯意 | The MPC's Four Levels of Culpability
+    A.4(c) 故意视而不见 | Willful Blindness
+  A.5 MPC的默认心态与逐要件分析 | MPC Default Mens Rea and Element-by-Element Analysis
+  A.6 转移故意 | Transferred Intent
+  A.7 替代责任与亲自实施者的责任 | Vicarious Liability and Liability of the Direct Actor
+B 杀人罪 | Homicide（chapter: B）
+  B.1 谋杀 | Murder
+    B.1(a) 普通法谋杀与二级谋杀 | Common-Law Murder and Second-Degree Murder
+    B.1(b) 一级谋杀与MPC谋杀 | First-Degree Murder and Murder Under the MPC
+  B.2 重罪谋杀规则的适用界限 | Limits on the Felony Murder Rule
+  B.3 非预谋杀人 | Manslaughter
+    B.3(a) 非预谋故意杀人与非故意杀人 | Voluntary and Involuntary Manslaughter
+    B.3(b) MPC的非预谋杀人 | Manslaughter Under the MPC
+  B.4 较轻罪名的陪审团指示 | Lesser-Included Offense Instructions
+C 其他犯罪 | Other Crimes（chapter: C）
+  C.1 盗窃罪群 | Theft Offenses
+    C.1(a) 侵占罪与收受赃物罪 | Embezzlement and Receiving Stolen Property
+  C.2 合并盗窃罪与财产范围 | Consolidated Theft and Property Subject to Theft
+  C.3 伪造罪 | Forgery
+  C.4 抢劫罪 | Robbery
+  C.5 入室盗窃 | Burglary
+  C.6 刑事侵入 | Criminal Trespass
+  C.7 强奸罪 | Rape
+  C.8 攻击罪与殴击罪 | Assault and Battery
+  C.9 绑架与非法拘禁 | Kidnapping and False Imprisonment
+  C.10 放火罪 | Arson
+  C.11 持有型犯罪 | Possession Offenses
+D 未完成罪 | Inchoate Offenses（chapter: D）
+  D.1 未遂 | Attempt
+    D.1(a) 未遂的放弃抗辩 | Abandonment as a Defense to Attempt
+  D.2 不能犯：事实不能与法律不能 | Factual and Legal Impossibility
+  D.3 共谋 | Conspiracy
+  D.4 共谋的主体与结构 | Parties to and Structures of Conspiracy
+  D.5 教唆 | Solicitation
+    D.5(a) 教唆的合并与放弃 | Merger and Renunciation of Solicitation
+E 犯罪参与人 | Parties to Crime（chapter: E）
+  E.1 共犯责任 | Accomplice Liability
+    E.1(a) 共犯的退出 | Withdrawal by an Accomplice
+  E.2 普通法参与人分类与无辜代理人 | Common-Law Parties and the Innocent Agent Doctrine
+  E.3 事后从犯 | Accessory After the Fact
+F 抗辩事由 | Defenses（chapter: F）
+  F.1 胁迫 | Duress
+  F.2 紧急避险 | Necessity
+  F.3 精神失常 | Insanity
+    F.3(a) Durham检验与证明责任 | The Durham Test and the Burden of Proof
+  F.4 正当防卫与为他人防卫 | Self-Defense and Defense of Others
+    F.4(a) 正当防卫 | Self-Defense
+    F.4(b) 为他人防卫与不完全自卫 | Defense of Others and Imperfect Self-Defense
+  F.5 防卫财产、防止犯罪与执法中的武力 | Defense of Property, Crime Prevention, and Use of Force in Law Enforcement
+  F.6 醉态 | Intoxication
+  F.7 事实与法律认识错误 | Mistake of Fact and Mistake of Law
+  F.8 被害人同意 | Victim Consent
+  F.9 警察圈套 | Entrapment
+G 逮捕、搜查与扣押（第四修正案） | Arrests, Searches, and Seizures (Fourth Amendment)（chapter: G）
+  G.1 政府行为与申请资格 | Government Action and Standing to Challenge a Search
+  G.2 什么构成搜查：物理侵入与合理隐私期待 | What Counts as a Search: Physical Intrusion and Reasonable Expectation of Privacy
+  G.3 逮捕 | Arrests
+  G.4 询问、拦截与拍身 | Police Encounters, Stops, and Frisks
+  G.5 交通拦停 | Traffic Stops
+  G.6 令状要求 | The Warrant Requirement
+  G.7 一目了然原则 | Plain View Doctrine
+  G.8 紧急情况 | Exigent Circumstances
+  G.9 汽车例外 | Automobile Exception
+  G.10 逮捕附带搜查 | Search Incident to Arrest
+  G.11 同意搜查 | Consent Searches
+  G.12 清点搜查 | Inventory Searches
+  G.13 拦截拍身与特殊需要 | Stops and Frisks and Special Needs
+  G.14 特殊需要搜查与行政检查 | Special Needs Searches and Administrative Inspections
+H 供述与不自证其罪特权 | Confessions and the Privilege Against Self-Incrimination（chapter: H）
+  H.1 正当程序与供述的自愿性 | Due Process and the Voluntariness of Confessions
+  H.2 第五修正案不自证其罪特权 | Fifth Amendment Privilege Against Self-Incrimination
+    H.2(a) Miranda警告 | Miranda Warnings
+    H.2(b) 羁押与讯问 | Custody and Interrogation
+    H.2(c) 受保护的证言性交流 | Protected Testimonial Communications
+    H.2(d) 公共安全例外 | Public Safety Exception
+    H.2(e) 援引Miranda权利 | Invoking Miranda Rights
+    H.2(f) 放弃Miranda权利 | Waiving Miranda Rights
+  H.3 讯问以外的特权主张、集体实体与豁免 | Invoking the Privilege Outside Interrogation, Collective Entities, and Immunity
+  H.4 第六修正案律师权 | Sixth Amendment Right to Counsel
+I 获得律师帮助的权利 | Right to the Assistance of Counsel（chapter: I）
+  I.1 第五与第六修正案律师权 | Fifth and Sixth Amendment Rights to Counsel
+  I.2 有效的律师帮助 | Effective Assistance of Counsel
+  I.3 自行辩护权与放弃律师 | Self-Representation and Waiver of Counsel
+J 警方安排的辨认程序 | Police-Arranged Identification Procedures（chapter: J）
+  J.1 列队与警方安排的辨认 | Lineups and Other Police-Arranged Identifications
+    J.1(a) 辨认的正当程序审查 | Due Process Review of Identification Procedures
+    J.1(b) 庭内辨认的独立来源 | Independent Source for In-Court Identification
+    J.1(c) 辨认中的律师权与不自证其罪 | Right to Counsel and Self-Incrimination in Identification Procedures
+K 排除规则 | The Exclusionary Rule（chapter: K）
+  K.1 排除规则 | The Exclusionary Rule
+    K.1(a) 排除规则的例外 | Exceptions to the Exclusionary Rule
+    K.1(b) 违反Miranda的排除限制 | Limits on Exclusion for Miranda Violations
+L 公正审判与认罪答辩 | Fair Trial and Guilty Pleas（chapter: L）
+  L.1 陪审团审判权 | Right to Trial by Jury
+  L.2 陪审团的组成：公平横截面、死刑资格审查与Batson规则 | Jury Composition: Fair Cross Section, Death Qualification, and the Batson Rule
+  L.3 受审能力 | Competency to Stand Trial
+  L.4 对质权、共同被告供述（Bruton）与出庭在场权 | Confrontation, Codefendant Confessions (Bruton), and the Right to Be Present
+  L.5 检方披露有利证据的义务（Brady） | The Prosecution's Duty to Disclose Favorable Evidence (Brady)
+  L.6 认罪答辩 | Guilty Pleas
+  L.7 残酷和异常的刑罚（第八修正案） | Cruel and Unusual Punishment (Eighth Amendment)
+M 一事不再理 | Double Jeopardy（chapter: M）
+  M.1 一事不再理 | Double Jeopardy
+    M.1(a) 危险附着与允许再审的例外 | Attachment of Jeopardy and Exceptions Permitting Retrial
+    M.1(b) 双重主权原则 | Dual Sovereignty Doctrine
+  M.2 争点排除 | Issue Preclusion
+N 证明责任 | Burden of Proof（chapter: N）
+  N.1 证明责任与证据充分性 | Burden of Proof and Sufficiency of the Evidence
+    N.1(a) 检方的证明责任 | The Prosecution's Burden of Proof
+    N.1(b) 陪审团指示中的推定 | Presumptions in Jury Instructions
+    N.1(c) 证据不足与无罪判决 | Insufficient Evidence and Judgment of Acquittal
+O 上诉与审判错误 | Appeals and Trial Errors（chapter: O）
+  O.1 无害错误规则 | Harmless Error Rule
+  O.2 结构性错误与显见错误 | Structural Error and Plain Error
+  O.3 上诉审查标准 | Standards of Appellate Review

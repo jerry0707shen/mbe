@@ -1,0 +1,30 @@
+- [CRP-0015] Harmless Error and Comment on a Defendant’s Silence
+  判断点：小冷知识记住就不忘：确立“无害错误规则”的鼻祖判例 *Chapman v. California*，考的恰恰就是检方评论被告未作证！看到题干写“overwhelming evidence”，先排结构性错误，再选无害错误。
+  对比（易混对比：上诉三大错误审查标准（刑事））：
+    · **结构性错误（Structural Error）**：如剥夺陪审团、法官有偏见、彻底剥夺律师权 → **自动撤销**，永远不算无害（见 CRP-0008）。
+    · **无害错误（Harmless Error，已异议）**：普通宪法错误（如 *Griffin* 评论沉默、非法采纳 *Miranda* 供述）→ 检方须**排除合理怀疑**证明未影响裁决（*Chapman*）；非宪法证据错误标准更松。
+    · **显见错误（Plain Error，未异议）**：辩方漏提异议 → **被告**须证明存在明显错误、影响实质权利且严重损害司法公正与声誉（*United States v. Olano*）。
+
+- [NCBE-197] Plain Error Review Without a Timely Objection
+  判断点：原审律师忘提异议别选“彻底弃权”或“只能告无效辩护”：直接上诉里还有最后一张救命牌——影响实质权利的显见错误（Plain Error）。
+  原图（matrix）：联邦刑事上诉四档错误审查标准对比表
+    表头：错误类别 ｜ 是否已提异议 ｜ 举证方与审查标准 ｜ 代表规则 / 判例
+    行：宪法性庭审错误（如对质条款） ｜ 是（已保留） ｜ 检方须**排除合理怀疑**证明错误无害 ｜ *Chapman v. California*
+    行：非宪法性庭审错误（如普通传闻） ｜ 是（已保留） ｜ 未对实质权利产生实质不利影响则无害 ｜ 无害错误（Harmless Error） / *Kotteakos*
+    行：结构性错误（如剥夺律师/偏见法官） ｜ 是（已保留） ｜ **自动撤销定罪**，不适用无害错误审查 ｜ *Arizona v. Fulminante*
+    行：未保留之显见错误（Plain Error） ｜ 否（漏提异议） ｜ 被告证明：错误 + 明显 + 影响实质权利 + 损司法公正 ｜ 显见错误（Plain Error） / *Olano*（本题）
+
+- [CRP-0008] Denial of a Jury Trial as Structural Error
+  判断点：刑事法官“只能往无罪导，绝不能往有罪导”——一旦看到法官指示有罪裁决，立刻贴上“结构性错误”标签，证据再铁也必须撤销原判。
+  对比（易混对比：民事 JMOL vs. 刑事指示裁决 & 结构性错误 vs. 审判错误）：
+    · **民事诉讼（可判原告胜诉）vs. 刑事诉讼（只能导无罪）**：民事法官在证据一边倒时可依法律上判决（Judgment as a Matter of Law）直接判原告胜诉；刑事法官只能在证据不足时判被告无罪，**永远不能**直接判被告有罪，这源于刑事审判中的陪审团否决权（Jury Nullification）的制度空间。
+    · **结构性错误（自动撤销）vs. 普通宪法错误（*Chapman* 无害错误）**：剥夺陪审团审判、错误定义合理怀疑、法官有偏见、彻底无律师等属结构性错误，证据再铁也翻案；采纳非法供述、检方评论被告未作证（*Griffin*）则属普通审判错误，压倒性证据可救活（见 CRP-0015）。
+
+- [CRP-0059] Clear Error Review of Factual Findings
+  判断点：无论在刑诉还是民诉里，只要题目同时问“初审法官的历史事实认定 + 法律结论”各自的上诉审查标准，直接锁定黄金搭档：**Clear error + De novo**！
+  原图（matrix）：美国联邦上诉四大审查标准速查表
+    表头：审查标准 ｜ 尊让程度 ｜ 适用对象 ｜ 典型例子
+    行：**De Novo**（重新审查） ｜ 零尊让（独立重判） ｜ 纯法律问题 / 宪法定性 ｜ RS 与 PC 结论（**本题**）、法条解释、陪审团指示内容
+    行：**Clear Error**（明显错误） ｜ 高度尊让 ｜ 法官（非陪审团）事实认定 ｜ 排除听证会历史事实（**本题**）、独任审判事实认定
+    行：**Substantial Evidence** ｜ 极高尊让 ｜ 陪审团事实认定 ｜ 陪审团裁决、证据充分性（*Jackson v. Virginia*）
+    行：**Abuse of Discretion** ｜ 高度尊让 ｜ 法官程序与裁量决定 ｜ 证据可采性（如证明价值与不公平偏见等风险的权衡（Balancing Probative Value and Unfair Prejudice））、是否准予重审/延期

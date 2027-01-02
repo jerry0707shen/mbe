@@ -1,0 +1,41 @@
+- [CIV-0220] Prejudgment Seizure in Replevin
+  判断点：诉中想把被告手里的**特定动产直接拿到原告手里**，选 **Replevin**；扣第三方钱选 Garnishment；中立管理选 Receivership。
+  原图（matrix）：六大诉前临时救济（诉前财产保全、禁令与临时限制令（Injunctions and Restraining Orders）、财产接管人（Receivers））速查矩阵
+    表头：临时救济 ｜ 对象/标的 ｜ 诉中由谁持有/控制 ｜ 持续时间
+    行：Replevin（动产返还，本题） ｜ 被告占有的特定动产 ｜ 直接移交原告占有 ｜ 整个诉讼待决期间
+    行：Attachment（财产扣押） ｜ 被告名下财产（担保金钱判决） ｜ 法院/警长查封保管 ｜ 诉讼待决期间
+    行：Garnishment（第三方扣押） ｜ 第三方持有的被告资产（工资/存款） ｜ 第三方冻结扣留 ｜ 待法院进一步通知
+    行：Receivership（接管人） ｜ 争议资产或公司业务 ｜ 中立第三方（接管人）管理 ｜ 诉讼待决期间
+    行：TRO（临时限制令） ｜ 命令/禁止特定行为 ｜ 不直接移交所有权/占有 ｜ 最长 14 天（或至 PI 听证）
+    行：Preliminary Injunction（PI） ｜ 命令/禁止特定行为 ｜ 维持现状至判决 ｜ 整个诉讼待决期间
+
+- [CIV-0260] Notice Before Issuing a Preliminary Injunction
+  判断点：把 **CIV-0239** 和本题并排记：单方 **TRO** 可以不通知（但须律师书面证明）；**初步禁令**是“**永远必须通知，写了证明也没用**”！
+
+- [CIV-0239] Temporary Restraining Orders Without Notice
+  判断点：看到 ex parte TRO 别只看“有没有不可弥补损害”——MBE 最爱考漏掉**律师书面证明为何不通知**。
+  对比（易混对比：单方 TROvs. 初步禁令（Preliminary Injunction））：
+    · **通知要求**：**初步禁令**绝对必须通知对方（无例外）；**TRO** 可无通知（ex parte），但须“宣誓书/核实诉状具体事实 + **律师书面证明**免通知理由”。
+    · **期限与上诉**：**TRO** 默认最长 **14 天**（可因正当理由续延 14 天），通常**不可立即上诉**（除非超期等同初步禁令）；**初步禁令**持续至案件终结，依禁令裁定的上诉（Injunction Appeal） **可当然立即上诉**。
+
+- [CIV-0295] Extending a Temporary Restraining Order for Good Cause
+  判断点：单方 TRO 的“**14 + 14 天**”不是自动白送的！**没对方同意 + 没突发不可预见的 good cause**（比如证人早订好的度假），直接撤销！
+
+- [NCBE-043] Specificity Required in a Temporary Restraining Order
+  判断点：看到题干说禁令或 TRO 裁定书里写“*incorporated by reference*（参见/援引起诉状或动议）”，立刻拉响警报——禁令内容与拘束范围明令禁止！
+  对比（易混对比：临时限制令（TRO） vs. 初步禁令（Preliminary Injunction））：
+    · **通知要求**：TRO 符合临时限制令（Temporary Restraining Order）时可**单方无通知**签发；初步禁令（Preliminary Injunction）**必须**先向对方发出通知并给予听证机会。
+    · **有效期限与上诉性**：TRO 最长 **14 天**（可延一次 14 天），通常**不可**立即提起中间上诉（除非实质拖延成初步禁令）；初步禁令持续至终审判决，依禁令裁定的上诉（Injunction Appeal） **可立即中间上诉**。
+    · **担保金**：两者原则上均须申请人提供担保，但**美国联邦政府及其官员/机构豁免**；两者均受禁令内容与拘束范围（Scope of an Injunction）“正文详述、禁止援引他文”的同等约束。
+  原图（tree）：单方临时限制令（Ex Parte TRO）合规审查树
+    审查单方 TRO 是否合法签发 [总览]
+      1. 紧迫且不可弥补损害 [通过]：号召下周更大规模示威瘫痪军事基地，金钱无法弥补。
+      2. 免通知书面证明 [通过]：联邦检察官已附宣誓书，说明查找与通知未果的努力。
+      3. 裁定书内容明确性 [不通过]：须独立写明理由、具体条款及合理详尽的受限行为。
+        禁止援引其他文件 [致命违章]：一句话裁定直接援引起诉状与 TRO 动议 → 签发不当（选 A）。
+
+- [CIV-0227] Who Is Bound by a Preliminary Injunction?
+  判断点：禁令绑人的黄金公式：三类法定身份（当事人 / 高管代理雇员律师 / 积极合谋者）+ 实际通知。
+
+- [CIV-0265] Injunction Terms and Actual Notice
+  判断点：禁令裁定书三大必备内容：**理由、具体条款、合理描述禁止/命令行为**；非当事人受罚只需收到**禁令本身**的实际通知，无需收到**听证通知**。

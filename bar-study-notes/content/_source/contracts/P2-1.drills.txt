@@ -1,0 +1,6 @@
+- [CON-0172] Emergency Medical Services and Quasi-Contract
+  判断点：看到急救题里同时出现 **C（implied-in-fact）** 和 **D（the law will imply a promise to pay）**：伤者**昏迷/神志不清**一律选 **D（法律默示/准合同）**！
+  对比（跨科联系：医生路边急救的 Torts（侵权）+ Contracts（合同）双视角）：
+    · **Contracts（收费权）**：**专业医护人员**救助昏迷/神志不清伤者 → **准合同（Implied-in-Law）**，可收**合理市场价**；若换成**非医疗普通路人**顺手把人拉出车外 → 推定为**无偿好心施救（gratuitous）**，**不能**收费！
+    · **Contracts 辨析（C vs. D）**：**伤者清醒点头**让医生缝针 = **事实默示（Implied-in-Fact）**；**伤者昏迷/神志不清** = **法律默示（Implied-in-Law / Quasi-Contract）**！
+    · **Torts（救助责任）**：普通法无救助义务（No Duty to Rescue）；但**一旦自愿开始施救**，须尽合理谨慎义务且不得使伤者处境更糟——注意很多州的《好撒玛利亚人法（Good Samaritan Statutes）》仅保护**免费/无偿（gratuitous）**急救的医生免于一般过失责任，若事后收费可能影响该法定豁免（但 MBE 合同法照常支持准合同收费！）。
