@@ -325,15 +325,15 @@ a.xref:hover { border-bottom-color: var(--accent); }
 :root[data-examples="figs"] :is(.fig, .tbl) { margin: 1rem 0 1.4rem; }
 
 .fig, .tbl { margin: 1.3rem 0 1.5rem; }
-.fig figcaption, .tbl figcaption { font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }
+.fig figcaption, .tbl figcaption { text-wrap: balance; font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }
 .fig-no { color: var(--accent); margin-right: .7em; font-variant-numeric: tabular-nums; }
 .fig-note { font-size: .86rem; color: var(--muted); margin: .45rem 0 0 !important; }
 .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line-strong); border-radius: 8px; }
 .tbl table { width: 100%; border-collapse: collapse; font-size: .93rem; line-height: 1.55; }
 .tbl th, .tbl td { padding: .5em .75em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 .tbl th + th, .tbl th + td, .tbl td + td { border-left: 1px solid var(--line); }
-.tbl thead th { background: var(--side-bg); color: var(--strong); font-family: var(--sans); font-weight: 700; border-bottom: 1.5px solid var(--line-strong); white-space: nowrap; }
-.tbl tbody th { font-weight: 700; color: var(--strong); background: color-mix(in srgb, var(--side-bg) 55%, transparent); min-width: 6.5em; }
+.tbl thead th { background: var(--side-bg); color: var(--strong); font-family: var(--sans); font-weight: 700; border-bottom: 1.5px solid var(--line-strong); min-width: 5em; text-wrap: balance; }
+.tbl tbody th { font-weight: 700; color: var(--strong); background: color-mix(in srgb, var(--side-bg) 55%, transparent); min-width: 6.5em; text-wrap: balance; }
 .tbl tbody tr:last-child > * { border-bottom: 0; }
 .tbl td { min-width: 8em; }
 .tbl .mk { font-family: var(--sans); font-weight: 700; margin-right: .3em; }
@@ -343,7 +343,7 @@ a.xref:hover { border-bottom-color: var(--accent); }
 .box .tbl-scroll { background: var(--bg); }
 
 /* ---------- 5. Diagrams ---------- */
-.dg { container-type: inline-size; padding: 1.1rem 1rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--fig-bg); font-family: var(--sans); font-size: .92rem; line-height: 1.45; }
+.dg { text-wrap: balance; container-type: inline-size; padding: 1.1rem 1rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--fig-bg); font-family: var(--sans); font-size: .92rem; line-height: 1.45; }
 .dg b { color: var(--strong); font-weight: 700; }
 .dg .cite { font-family: inherit; font-size: inherit; color: inherit; white-space: normal; }
 .dg mark.num { font-weight: inherit; }

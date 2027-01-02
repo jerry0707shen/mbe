@@ -12,6 +12,7 @@ const agent = async (prompt, opts) => { calls.push({ label: opts.label, phase: o
   if (l.startsWith('enrich')) return { enLines: 40, checkPassed: true, corrections: [], unsure: ['u1'] };
   if (l.startsWith('law')) return { findings: [{ line: 10, kind: 'wrong-law', text: 't', problem: 'p', fix: 'f', severity: 'high' }], summary: 's' };
   if (l.startsWith('integrity')) return { findings: [], summary: 's' };
+  if (l.startsWith('figure')) return { findings: [{ line: 30, kind: 'figure', text: '图 A-1', problem: 'p', fix: 'f', severity: 'medium' }], summary: '看了 17 张图、4 张表' };
   if (l.startsWith('fix')) return { handled: [{ line: 10, result: '采纳' }], checkPassed: true };
   if (l.startsWith('verify')) return { fixed: [], openQuestions: [], checkPassed: true, diffClean: true, verdict: 'ok' };
   throw new Error('unexpected label ' + l);

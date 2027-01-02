@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """mkcomplete.py audit <subject>                      → audit-<subject>.js
    mkcomplete.py complete <subject> <gaps.json> <parts> [--no-overview]  → complete-<subject>-<k>.js
-   mkcomplete.py complete <subject> <gaps.json> --like post-<base>-<k>.js [--plus A-1,G-4] [--overview]
+   mkcomplete.py complete <subject> <gaps.json> --like post-<base>-<k>.js [--plus A-1,G-4] [--overview] [--chunk 4]
                                                        → complete-<subject>-<tag>.js with the same units as that post script
+                                                         (--chunk: split into workflows of at most that many units, tags <tag>a, <tag>b …)
    gaps.json: {"A-2": [gap, …], …} (the byFile value returned by the audit workflow)"""
 import json, sys, re
 ROOT='/home/user/mbe/bar-study-notes/content/'
@@ -50,9 +51,19 @@ else:
         want=[x['name'] for x in json.loads(m.group(1))]+plus
         missing=[n for n in want if n not in {u['name'] for u in todo}]
         assert not missing, missing
-        groups=[[u for u in todo if u['name'] in want]]
-        tags=[re.sub(r'^post-[a-z]+-?','',re.sub(r'\.js$','',like)) or '1']
-        if ov and '--overview' in sys.argv: groups[0]=ov+groups[0]
+        g=[u for u in todo if u['name'] in want]
+        tag=re.sub(r'^post-[a-z]+-?','',re.sub(r'\.js$','',like)) or '1'
+        if ov and '--overview' in sys.argv: g=ov+g
+        chunk=int(sys.argv[sys.argv.index('--chunk')+1]) if '--chunk' in sys.argv else 0
+        if chunk and len(g)>chunk:
+            # several small workflows instead of one: a workflow runs at most 8 agents at a time,
+            # and the review stage needs three per unit
+            n=-(-len(g)//chunk)
+            groups=[[] for _ in range(n)]
+            for i,u in enumerate(g): groups[i%n].append(u)
+            tags=[tag+chr(97+k) for k in range(n)]
+        else:
+            groups=[g]; tags=[tag]
     else:
         groups=[[] for _ in range(parts)]
         for i,u in enumerate(todo): groups[i%parts].append(u)

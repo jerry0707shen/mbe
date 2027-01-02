@@ -1,138 +1,142 @@
-##### audit conlaw:scope
+##### audit criminal:scope
 工作目录：/home/user/mbe/bar-study-notes
-这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「宪法」一科，读者把它当唯一的教材。全科各章的源文件：
-content/conlaw/A-1.md（A.1 至 A.4）
-content/conlaw/B-1.md（B.1 至 B.3）
-content/conlaw/C-1.md（C.1 至 C.6）
-content/conlaw/D-1.md（D.1 至 D.4）
-content/conlaw/E-1.md（E.1 至 E.4）
-content/conlaw/F-1.md（F.1 至 F.2）
-content/conlaw/G-1.md（G.1 至 G.2）
-content/conlaw/G-2.md（G.3 至 G.4）
-content/conlaw/H-1.md（H.1）
-content/conlaw/I-1.md（I.1）
-content/conlaw/J-1.md（J.1 至 J.3）
-content/conlaw/K-1.md（K.1 至 K.3）
-content/conlaw/L-1.md（L.1 至 L.1(b)）
-content/conlaw/M-1.md（M.1 至 M.6）
-content/conlaw/N-1.md（N.1 至 N.2）
-content/conlaw/O-1.md（O.1 至 O.4(b)）
-content/conlaw/O-2.md（O.5 至 O.12）
-content/conlaw/O-3.md（O.13 至 O.15）
-content/conlaw/P-1.md（P.1 至 P.3）
-content/conlaw/Q-1.md（Q.1 至 Q.2）
-全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/conlaw/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「刑法与刑事诉讼法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/criminal/A-1.md（A.1 至 A.4(c)）
+content/criminal/A-2.md（A.5 至 A.7）
+content/criminal/B-1.md（B.1 至 B.4）
+content/criminal/C-1.md（C.1 至 C.3）
+content/criminal/C-2.md（C.4 至 C.8）
+content/criminal/C-3.md（C.9 至 C.11）
+content/criminal/D-1.md（D.1 至 D.3）
+content/criminal/D-2.md（D.4 至 D.5(a)）
+content/criminal/E-1.md（E.1 至 E.3）
+content/criminal/F-1.md（F.1 至 F.5）
+content/criminal/F-2.md（F.6 至 F.9）
+content/criminal/G-1.md（G.1 至 G.5）
+content/criminal/G-2.md（G.6 至 G.14）
+content/criminal/H-1.md（H.1 至 H.4）
+content/criminal/I-1.md（I.1 至 I.3）
+content/criminal/J-1.md（J.1 至 J.1(c)）
+content/criminal/K-1.md（K.1 至 K.1(b)）
+content/criminal/L-1.md（L.1 至 L.7）
+content/criminal/M-1.md（M.1 至 M.2）
+content/criminal/N-1.md（N.1 至 N.1(c)）
+content/criminal/O-1.md（O.1 至 O.3）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/criminal/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
 如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
-A-1（新节编号 A.5）、B-1（新节编号 B.4）、C-1（新节编号 C.7）、D-1（新节编号 D.5）、E-1（新节编号 E.5）、F-1（新节编号 F.3）、G-2（新节编号 G.5）、H-1（新节编号 H.2）、I-1（新节编号 I.2）、J-1（新节编号 J.4）、K-1（新节编号 K.4）、L-1（新节编号 L.2）、M-1（新节编号 M.7）、N-1（新节编号 N.3）、O-3（新节编号 O.16）、P-1（新节编号 P.4）、Q-1（新节编号 Q.3）
+A-2（新节编号 A.8）、B-1（新节编号 B.5）、C-3（新节编号 C.12）、D-2（新节编号 D.6）、E-1（新节编号 E.4）、F-2（新节编号 F.10）、G-2（新节编号 G.15）、H-1（新节编号 H.5）、I-1（新节编号 I.4）、J-1（新节编号 J.2）、K-1（新节编号 K.2）、L-1（新节编号 L.8）、M-1（新节编号 M.3）、N-1（新节编号 N.2）、O-1（新节编号 O.4）
 各章文件此刻还在由别的编辑逐章审校，内容以你读到的为准；提要是稍早生成的，下结论之前用 Grep 在文件里再确认一次。
-章节编号总表：content/outline/conlaw.txt
-加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/conlaw.txt
+章节编号总表：content/outline/criminal.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/criminal.txt
 
 你的任务：逐条核对官方范围提纲。提纲里的每一个条目（包括最细的子条目），在教材里找到讲它的位置，判断是否讲到了可以答题的程度：有规则表述，有要件或判断标准，有主要的例外。
 报告：完全没有讲的条目（missing）；只提了一句、没有展开的条目（thin）；讲错的条目（wrong）。每条指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。教材已经讲清楚的不要报告。
 
 不要修改任何文件。
 
-##### audit conlaw:mbe
+##### audit criminal:mbe
 工作目录：/home/user/mbe/bar-study-notes
-这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「宪法」一科，读者把它当唯一的教材。全科各章的源文件：
-content/conlaw/A-1.md（A.1 至 A.4）
-content/conlaw/B-1.md（B.1 至 B.3）
-content/conlaw/C-1.md（C.1 至 C.6）
-content/conlaw/D-1.md（D.1 至 D.4）
-content/conlaw/E-1.md（E.1 至 E.4）
-content/conlaw/F-1.md（F.1 至 F.2）
-content/conlaw/G-1.md（G.1 至 G.2）
-content/conlaw/G-2.md（G.3 至 G.4）
-content/conlaw/H-1.md（H.1）
-content/conlaw/I-1.md（I.1）
-content/conlaw/J-1.md（J.1 至 J.3）
-content/conlaw/K-1.md（K.1 至 K.3）
-content/conlaw/L-1.md（L.1 至 L.1(b)）
-content/conlaw/M-1.md（M.1 至 M.6）
-content/conlaw/N-1.md（N.1 至 N.2）
-content/conlaw/O-1.md（O.1 至 O.4(b)）
-content/conlaw/O-2.md（O.5 至 O.12）
-content/conlaw/O-3.md（O.13 至 O.15）
-content/conlaw/P-1.md（P.1 至 P.3）
-content/conlaw/Q-1.md（Q.1 至 Q.2）
-全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/conlaw/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「刑法与刑事诉讼法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/criminal/A-1.md（A.1 至 A.4(c)）
+content/criminal/A-2.md（A.5 至 A.7）
+content/criminal/B-1.md（B.1 至 B.4）
+content/criminal/C-1.md（C.1 至 C.3）
+content/criminal/C-2.md（C.4 至 C.8）
+content/criminal/C-3.md（C.9 至 C.11）
+content/criminal/D-1.md（D.1 至 D.3）
+content/criminal/D-2.md（D.4 至 D.5(a)）
+content/criminal/E-1.md（E.1 至 E.3）
+content/criminal/F-1.md（F.1 至 F.5）
+content/criminal/F-2.md（F.6 至 F.9）
+content/criminal/G-1.md（G.1 至 G.5）
+content/criminal/G-2.md（G.6 至 G.14）
+content/criminal/H-1.md（H.1 至 H.4）
+content/criminal/I-1.md（I.1 至 I.3）
+content/criminal/J-1.md（J.1 至 J.1(c)）
+content/criminal/K-1.md（K.1 至 K.1(b)）
+content/criminal/L-1.md（L.1 至 L.7）
+content/criminal/M-1.md（M.1 至 M.2）
+content/criminal/N-1.md（N.1 至 N.1(c)）
+content/criminal/O-1.md（O.1 至 O.3）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/criminal/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
 如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
-A-1（新节编号 A.5）、B-1（新节编号 B.4）、C-1（新节编号 C.7）、D-1（新节编号 D.5）、E-1（新节编号 E.5）、F-1（新节编号 F.3）、G-2（新节编号 G.5）、H-1（新节编号 H.2）、I-1（新节编号 I.2）、J-1（新节编号 J.4）、K-1（新节编号 K.4）、L-1（新节编号 L.2）、M-1（新节编号 M.7）、N-1（新节编号 N.3）、O-3（新节编号 O.16）、P-1（新节编号 P.4）、Q-1（新节编号 Q.3）
+A-2（新节编号 A.8）、B-1（新节编号 B.5）、C-3（新节编号 C.12）、D-2（新节编号 D.6）、E-1（新节编号 E.4）、F-2（新节编号 F.10）、G-2（新节编号 G.15）、H-1（新节编号 H.5）、I-1（新节编号 I.4）、J-1（新节编号 J.2）、K-1（新节编号 K.2）、L-1（新节编号 L.8）、M-1（新节编号 M.3）、N-1（新节编号 N.2）、O-1（新节编号 O.4）
 各章文件此刻还在由别的编辑逐章审校，内容以你读到的为准；提要是稍早生成的，下结论之前用 Grep 在文件里再确认一次。
-章节编号总表：content/outline/conlaw.txt
-加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/conlaw.txt
+章节编号总表：content/outline/criminal.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/criminal.txt
 
-你的任务：按 NCBE 公布的 MBE Subject Matter Outline 中「宪法」部分的全部条目（凭你对该大纲的了解逐项列出，包括各大类下的子项），以及 MBE 真题中反复考查的规则，核对教材有没有遗漏。重点找：大纲条目整项缺失；多数规则与少数规则没有区分；重要的例外、期限、数字缺失；近年的修订或主导判例没有反映（联邦证据规则、民事诉讼规则和刑事诉讼规则近几年每年 12 月 1 日生效的修订，直到 2026 年 12 月 1 日生效的这一批；最高法院近年改变规则的判决）。涉及规则现行条文的，先到 Cornell LII 查看条文和修订说明再下结论，不要凭印象。
+你的任务：按 NCBE 公布的 MBE Subject Matter Outline 中「刑法与刑事诉讼法」部分的全部条目（凭你对该大纲的了解逐项列出，包括各大类下的子项），以及 MBE 真题中反复考查的规则，核对教材有没有遗漏。重点找：大纲条目整项缺失；多数规则与少数规则没有区分；重要的例外、期限、数字缺失；近年的修订或主导判例没有反映（联邦证据规则、民事诉讼规则和刑事诉讼规则近几年每年 12 月 1 日生效的修订，直到 2026 年 12 月 1 日生效的这一批；最高法院近年改变规则的判决）。涉及规则现行条文的，先到 Cornell LII 查看条文和修订说明再下结论，不要凭印象。
 每条指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。有把握的才报告；教材已经讲清楚的不要报告。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
 
 不要修改任何文件。
 
-##### audit conlaw:essay
+##### audit criminal:essay
 工作目录：/home/user/mbe/bar-study-notes
-这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「宪法」一科，读者把它当唯一的教材。全科各章的源文件：
-content/conlaw/A-1.md（A.1 至 A.4）
-content/conlaw/B-1.md（B.1 至 B.3）
-content/conlaw/C-1.md（C.1 至 C.6）
-content/conlaw/D-1.md（D.1 至 D.4）
-content/conlaw/E-1.md（E.1 至 E.4）
-content/conlaw/F-1.md（F.1 至 F.2）
-content/conlaw/G-1.md（G.1 至 G.2）
-content/conlaw/G-2.md（G.3 至 G.4）
-content/conlaw/H-1.md（H.1）
-content/conlaw/I-1.md（I.1）
-content/conlaw/J-1.md（J.1 至 J.3）
-content/conlaw/K-1.md（K.1 至 K.3）
-content/conlaw/L-1.md（L.1 至 L.1(b)）
-content/conlaw/M-1.md（M.1 至 M.6）
-content/conlaw/N-1.md（N.1 至 N.2）
-content/conlaw/O-1.md（O.1 至 O.4(b)）
-content/conlaw/O-2.md（O.5 至 O.12）
-content/conlaw/O-3.md（O.13 至 O.15）
-content/conlaw/P-1.md（P.1 至 P.3）
-content/conlaw/Q-1.md（Q.1 至 Q.2）
-全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/conlaw/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「刑法与刑事诉讼法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/criminal/A-1.md（A.1 至 A.4(c)）
+content/criminal/A-2.md（A.5 至 A.7）
+content/criminal/B-1.md（B.1 至 B.4）
+content/criminal/C-1.md（C.1 至 C.3）
+content/criminal/C-2.md（C.4 至 C.8）
+content/criminal/C-3.md（C.9 至 C.11）
+content/criminal/D-1.md（D.1 至 D.3）
+content/criminal/D-2.md（D.4 至 D.5(a)）
+content/criminal/E-1.md（E.1 至 E.3）
+content/criminal/F-1.md（F.1 至 F.5）
+content/criminal/F-2.md（F.6 至 F.9）
+content/criminal/G-1.md（G.1 至 G.5）
+content/criminal/G-2.md（G.6 至 G.14）
+content/criminal/H-1.md（H.1 至 H.4）
+content/criminal/I-1.md（I.1 至 I.3）
+content/criminal/J-1.md（J.1 至 J.1(c)）
+content/criminal/K-1.md（K.1 至 K.1(b)）
+content/criminal/L-1.md（L.1 至 L.7）
+content/criminal/M-1.md（M.1 至 M.2）
+content/criminal/N-1.md（N.1 至 N.1(c)）
+content/criminal/O-1.md（O.1 至 O.3）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/criminal/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
 如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
-A-1（新节编号 A.5）、B-1（新节编号 B.4）、C-1（新节编号 C.7）、D-1（新节编号 D.5）、E-1（新节编号 E.5）、F-1（新节编号 F.3）、G-2（新节编号 G.5）、H-1（新节编号 H.2）、I-1（新节编号 I.2）、J-1（新节编号 J.4）、K-1（新节编号 K.4）、L-1（新节编号 L.2）、M-1（新节编号 M.7）、N-1（新节编号 N.3）、O-3（新节编号 O.16）、P-1（新节编号 P.4）、Q-1（新节编号 Q.3）
+A-2（新节编号 A.8）、B-1（新节编号 B.5）、C-3（新节编号 C.12）、D-2（新节编号 D.6）、E-1（新节编号 E.4）、F-2（新节编号 F.10）、G-2（新节编号 G.15）、H-1（新节编号 H.5）、I-1（新节编号 I.4）、J-1（新节编号 J.2）、K-1（新节编号 K.2）、L-1（新节编号 L.8）、M-1（新节编号 M.3）、N-1（新节编号 N.2）、O-1（新节编号 O.4）
 各章文件此刻还在由别的编辑逐章审校，内容以你读到的为准；提要是稍早生成的，下结论之前用 Grep 在文件里再确认一次。
-章节编号总表：content/outline/conlaw.txt
-加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/conlaw.txt
+章节编号总表：content/outline/criminal.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/criminal.txt
 
-你的任务：从加州论述题（California essay）的角度核对。先列出「宪法」在加州论述题中常见的争点（按你对历年加州论述题的了解，可以到 https://www.calbar.ca.gov/ 查往年试题，查不到就凭了解），然后逐个检查：教材里有没有一条可以直接写进答卷的规则表述（中文和英文），要件是否列全，分析顺序是否清楚。本科目按一般规则作答，但教材里已有的“加州”框内容要准确。
+你的任务：从加州论述题（California essay）的角度核对。先列出「刑法与刑事诉讼法」在加州论述题中常见的争点（按你对历年加州论述题的了解，可以到 https://www.calbar.ca.gov/ 查往年试题，查不到就凭了解），然后逐个检查：教材里有没有一条可以直接写进答卷的规则表述（中文和英文），要件是否列全，分析顺序是否清楚。本科目按一般规则作答，但教材里已有的“加州”框内容要准确。
 报告缺失、过于单薄或有误的地方，指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。教材已经讲清楚的不要报告。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
 
 不要修改任何文件。
 
-##### audit conlaw:consistency
+##### audit criminal:consistency
 工作目录：/home/user/mbe/bar-study-notes
-这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「宪法」一科，读者把它当唯一的教材。全科各章的源文件：
-content/conlaw/A-1.md（A.1 至 A.4）
-content/conlaw/B-1.md（B.1 至 B.3）
-content/conlaw/C-1.md（C.1 至 C.6）
-content/conlaw/D-1.md（D.1 至 D.4）
-content/conlaw/E-1.md（E.1 至 E.4）
-content/conlaw/F-1.md（F.1 至 F.2）
-content/conlaw/G-1.md（G.1 至 G.2）
-content/conlaw/G-2.md（G.3 至 G.4）
-content/conlaw/H-1.md（H.1）
-content/conlaw/I-1.md（I.1）
-content/conlaw/J-1.md（J.1 至 J.3）
-content/conlaw/K-1.md（K.1 至 K.3）
-content/conlaw/L-1.md（L.1 至 L.1(b)）
-content/conlaw/M-1.md（M.1 至 M.6）
-content/conlaw/N-1.md（N.1 至 N.2）
-content/conlaw/O-1.md（O.1 至 O.4(b)）
-content/conlaw/O-2.md（O.5 至 O.12）
-content/conlaw/O-3.md（O.13 至 O.15）
-content/conlaw/P-1.md（P.1 至 P.3）
-content/conlaw/Q-1.md（Q.1 至 Q.2）
-全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/conlaw/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「刑法与刑事诉讼法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/criminal/A-1.md（A.1 至 A.4(c)）
+content/criminal/A-2.md（A.5 至 A.7）
+content/criminal/B-1.md（B.1 至 B.4）
+content/criminal/C-1.md（C.1 至 C.3）
+content/criminal/C-2.md（C.4 至 C.8）
+content/criminal/C-3.md（C.9 至 C.11）
+content/criminal/D-1.md（D.1 至 D.3）
+content/criminal/D-2.md（D.4 至 D.5(a)）
+content/criminal/E-1.md（E.1 至 E.3）
+content/criminal/F-1.md（F.1 至 F.5）
+content/criminal/F-2.md（F.6 至 F.9）
+content/criminal/G-1.md（G.1 至 G.5）
+content/criminal/G-2.md（G.6 至 G.14）
+content/criminal/H-1.md（H.1 至 H.4）
+content/criminal/I-1.md（I.1 至 I.3）
+content/criminal/J-1.md（J.1 至 J.1(c)）
+content/criminal/K-1.md（K.1 至 K.1(b)）
+content/criminal/L-1.md（L.1 至 L.7）
+content/criminal/M-1.md（M.1 至 M.2）
+content/criminal/N-1.md（N.1 至 N.1(c)）
+content/criminal/O-1.md（O.1 至 O.3）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/criminal/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
 如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
-A-1（新节编号 A.5）、B-1（新节编号 B.4）、C-1（新节编号 C.7）、D-1（新节编号 D.5）、E-1（新节编号 E.5）、F-1（新节编号 F.3）、G-2（新节编号 G.5）、H-1（新节编号 H.2）、I-1（新节编号 I.2）、J-1（新节编号 J.4）、K-1（新节编号 K.4）、L-1（新节编号 L.2）、M-1（新节编号 M.7）、N-1（新节编号 N.3）、O-3（新节编号 O.16）、P-1（新节编号 P.4）、Q-1（新节编号 Q.3）
+A-2（新节编号 A.8）、B-1（新节编号 B.5）、C-3（新节编号 C.12）、D-2（新节编号 D.6）、E-1（新节编号 E.4）、F-2（新节编号 F.10）、G-2（新节编号 G.15）、H-1（新节编号 H.5）、I-1（新节编号 I.4）、J-1（新节编号 J.2）、K-1（新节编号 K.2）、L-1（新节编号 L.8）、M-1（新节编号 M.3）、N-1（新节编号 N.2）、O-1（新节编号 O.4）
 各章文件此刻还在由别的编辑逐章审校，内容以你读到的为准；提要是稍早生成的，下结论之前用 Grep 在文件里再确认一次。
-章节编号总表：content/outline/conlaw.txt
-加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/conlaw.txt
-术语译名表：content/glossary/conlaw.tsv
+章节编号总表：content/outline/criminal.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/criminal.txt
+术语译名表：content/glossary/criminal.tsv
 
 你的任务：检查全科各章之间是否一致。用 Grep 在全科文件里交叉核对：
 - 同一条规则在不同章节的表述是否矛盾（要件数目、期限、金额、票数、举证责任、多数规则与少数规则的归属）。

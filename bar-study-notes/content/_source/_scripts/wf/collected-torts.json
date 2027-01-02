@@ -1,0 +1,310 @@
+{
+ "0-1": {
+  "stages": [],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "A-1": {
+  "stages": [
+   "write",
+   "law",
+   "cover",
+   "fix",
+   "verify",
+   "polish",
+   "final"
+  ],
+  "open_zh": [
+   "Restatement 条文本轮仍凭记忆：Second §§ 13、18、19、21、27、35、36、46、48、674、682，以及第三次重述关于单一故意说和“明知原告格外反感”的条文，LII 都不收录。只用 LII Wex 的 battery、assault、false imprisonment 条目核对了殴击和威吓的故意表述、冒犯性的客观标准，结论与两条法律意见一致。",
+   "单一故意说与双重故意说的新例子（未经同意搂抱或亲吻不太熟的同事）假定这种接触客观上冒犯。单一故意说下“有故意”不等于责任成立，被告的相信合理时可按表见同意免责（B.1(a)）。正文此处没有加这一交叉引用，是否补一句请人工决定。",
+   "脱离途径“不必损坏财物”一项：Restatement (Second) § 36 comment a（凭记忆）说原告不必冒损害人身、自己的动产或对第三人承担实质责任的风险，但只是技术性地侵入他人财产、至多引起名义赔偿的途径仍算合理。新图把它列为四项并列条件之一，表述比重述略宽，请复核。",
+   "White v. Muniz 的陪审团指示（老人必须认识到自己行为的冒犯性）按记忆改写，未能调出判决原文。",
+   "恶意控告用于民事诉讼时的少数规则：英文改用 special injury，译“特殊损害”。哪些州采这一规则、具体包括哪些损害，未能查证原始判例。",
+   "加州判例（Scofield、Sheldon Appel、Lackner、Zamos、Christensen、Taylor v. Vallelunga、Siliznoff）和 Cal. Civ. Code § 3294 本轮只调整了行文，内容沿用上一轮。加州资料无法联网核对，仍需复核。",
+   "图“算作原告身体的物品”保留了“牵着的狗”，出处未能核实；§ 18 评注明确举的例子是所骑的马。",
+   "样章 content/exemplar.md 仍是旧写法：A.1 规则框“被告故意造成……接触，即构成殴击”，单一故意说与双重故意说用“拍肩表示亲热”作例子，A.2 流程图注“故意造成接触本身也满足”。本轮只允许改 A-1.md，样章没有动；其他章节以样章为准，建议同步。",
+   "（非法律问题，请顺带过目）为与新规则框一致，另改了审稿意见没有点到的几处表述，规则内容未变：A.2 流程图注改为“意图造成接触本身的，也满足”；A.3 流程图第三个节点和章首比较表“非法拘禁”一行改用“不知道有合理的脱离途径”；比较表的引语随表头改为“实际损害与赔偿”；恶意控告一段加了英文后超过两百字，把检察官豁免一句另起一段。"
+  ],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "A-2": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "B-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "C-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "C-2": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "C-3": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "C-4": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "D-1": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "E-1": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "F-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "G-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "H-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "H-2": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "H-3": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "I-1": {
+  "stages": [
+   "write",
+   "law"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "J-1": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ },
+ "J-2": {
+  "stages": [
+   "write"
+  ],
+  "open_zh": [],
+  "fill_open": [],
+  "fill_rejected": [],
+  "other_files": [],
+  "recheck_open": [],
+  "en_unsure": [],
+  "en_open": [],
+  "glossary": [],
+  "verdict": null,
+  "en_check": null,
+  "en_lines": null
+ }
+}

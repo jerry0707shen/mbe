@@ -3,8 +3,7 @@
 import json, os, sys, collections
 BASE = '/root/.claude/projects/-home-user-mbe/31a79d45-63c4-58eb-99aa-00c2f75ad03d/subagents/workflows'
 WF = '/tmp/claude-0/s/947319725202/scratchpad/wf'
-runs = [('wf_5719e34b-30c', 'pilot', 'w8v1p1637'), ('wf_be837770-ecc', 'en-trial', 'wmp9ev9ac'),
-        ('wf_643cb7dd-097', 'run-criminal', 'w2o7an5ma')]
+runs = [('wf_5719e34b-30c', 'pilot', 'w8v1p1637'), ('wf_be837770-ecc', 'en-trial', 'wmp9ev9ac')]
 for line in open(os.path.join(WF, 'runs.tsv')):
     p = line.rstrip('\n').split('\t')
     if len(p) >= 2 and p[0].startswith('wf_'):

@@ -280,20 +280,97 @@ function treeList(n, ctx, level) {
 
 // --- relation (SVG) ---
 const NODE_W = 124, GAP_X = 78, GAP_Y = 54, FS = 13, LH = 18, PAD = 14;
+const RL_CLOSE = /^[，。；：、）」』”’！？％%,.;:)\]]$/, RL_OPEN = /^[（「『“‘(\[]$/;
+// Latin words and numbers such as $75,000.01 stay whole.
+const rlTokens = (s) => plain(s).match(/[A-Za-z0-9'’.$§&-]+(?:,\d[\d.]*)*|\s+|[^\sA-Za-z0-9]/g) || [];
+let rlSegmenter;
+function rlWordStarts(text) {
+  if (rlSegmenter === undefined) {
+    try { rlSegmenter = new Intl.Segmenter('zh-Hans', { granularity: 'word' }); } catch { rlSegmenter = null; }
+  }
+  if (!rlSegmenter) return null;
+  const set = new Set();
+  for (const seg of rlSegmenter.segment(text)) set.add(seg.index);
+  return set;
+}
 function wrapText(s, maxPx, fs) {
   const lines = [];
   let cur = '', w = 0;
   const cw = (ch) => (/[\u0000-\u00ff\u2010-\u2027]/.test(ch) ? fs * 0.56 : fs);
-  // Keep Latin words together.
-  const tokens = plain(s).match(/[A-Za-z0-9'’.$§&-]+|\s+|[^\sA-Za-z0-9]/g) || [];
-  for (const tok of tokens) {
+  for (const tok of rlTokens(s)) {
     const tw = [...tok].reduce((a, ch) => a + cw(ch), 0);
-    if (w + tw > maxPx && cur.trim()) { lines.push(cur.trim()); cur = ''; w = 0; }
+    // No line starts with closing punctuation, none ends with an opening bracket.
+    if (w + tw > maxPx && cur.trim() && !RL_CLOSE.test(tok)) {
+      let carry = '';
+      const last = cur.trimEnd().slice(-1);
+      if (RL_OPEN.test(last) && cur.trim().length > 1) { carry = last; cur = cur.trimEnd().slice(0, -1); }
+      lines.push(cur.trim()); cur = carry; w = carry ? cw(carry) : 0;
+    }
     if (!cur && /^\s+$/.test(tok)) continue;
     cur += tok; w += tw;
   }
   if (cur.trim()) lines.push(cur.trim());
   return lines;
+}
+// The same number of lines, broken where it reads best: lines of about equal length,
+// breaks at spaces and after punctuation rather than inside brackets, no one-character line.
+function wrapBalanced(s, maxPx, fs) {
+  const greedy = wrapText(s, maxPx, fs);
+  const n = greedy.length;
+  if (n < 2) return greedy;
+  const toks = rlTokens(s), m = toks.length;
+  const tw = toks.map((tok) => textPx(tok, fs));
+  const space = toks.map((tok) => /^\s+$/.test(tok));
+  const depth = [];
+  for (let i = 0, d = 0; i <= m; i++) {
+    depth[i] = d;
+    if (i < m && /^[（(\[「『“]$/.test(toks[i])) d++;
+    else if (i < m && /^[）)\]」』”]$/.test(toks[i])) d = Math.max(0, d - 1);
+  }
+  // Where Chinese words begin, so that a break does not split a word such as 行为.
+  const starts = rlWordStarts(toks.join(''));
+  const inWord = [];
+  for (let i = 0, at = 0; i < m; at += toks[i].length, i++) inWord[i] = starts ? !starts.has(at) : false;
+  const avg = tw.reduce((a, v, i) => a + (space[i] ? 0 : v), 0) / n;
+  const cjk = (tok) => tok.length === 1 && !/[\u0000-\u00ff\u2010-\u2027]/.test(tok);
+  // Cost of one line made of tokens i..j-1, or Infinity when it cannot be a line.
+  const lineCost = (i, j) => {
+    while (i < j && space[i]) i++;
+    while (j > i && space[j - 1]) j--;
+    if (i >= j) return Infinity;
+    if (RL_CLOSE.test(toks[i]) && i > 0) return Infinity;
+    if (RL_OPEN.test(toks[j - 1]) && j < m) return Infinity;
+    let w = 0;
+    for (let k = i; k < j; k++) w += tw[k];
+    const fit = w - (j - i > 1 && RL_CLOSE.test(toks[j - 1]) ? tw[j - 1] : 0);
+    let cost = ((w - avg) / avg) ** 2;
+    if (fit > maxPx + 0.01) { if (j - i > 1) return Infinity; cost += 1; }
+    if (j - i === 1 && cjk(toks[i])) cost += 2;
+    return cost;
+  };
+  const breakCost = (i) => {
+    if (space[i] || space[i - 1]) return depth[i] > 0 ? 0.25 : 0;
+    if (depth[i] > 0) return 0.5;
+    if (RL_CLOSE.test(toks[i - 1])) return -0.05;
+    if (RL_OPEN.test(toks[i])) return 0;
+    return cjk(toks[i - 1]) && cjk(toks[i]) ? (inWord[i] ? 0.34 : 0.04) : 0.01;
+  };
+  const best = Array.from({ length: n + 1 }, () => Array(m + 1).fill(Infinity));
+  const from = Array.from({ length: n + 1 }, () => Array(m + 1).fill(-1));
+  best[0][0] = 0;
+  for (let k = 1; k <= n; k++) {
+    for (let j = k; j <= m; j++) {
+      for (let i = k - 1; i < j; i++) {
+        if (best[k - 1][i] === Infinity) continue;
+        const c = best[k - 1][i] + lineCost(i, j) + (i > 0 ? breakCost(i) : 0);
+        if (c < best[k][j]) { best[k][j] = c; from[k][j] = i; }
+      }
+    }
+  }
+  if (best[n][m] === Infinity) return greedy;
+  const out = [];
+  for (let k = n, j = m; k > 0; k--) { const i = from[k][j]; out.unshift(toks.slice(i, j).join('').trim()); j = i; }
+  return out.every(Boolean) ? out : greedy;
 }
 const textPx = (s, fs) => [...s].reduce((a, ch) => a + (/[\u0000-\u00ff\u2010-\u2027]/.test(ch) ? fs * 0.56 : fs), 0);
 const x = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -304,8 +381,8 @@ function relationSvg(spec, uid) {
   const boxes = new Map();
   const rowH = Array(rows + 1).fill(0);
   for (const n of spec.nodes) {
-    const lines = wrapText(n.text, NODE_W - 16, FS);
-    const note = n.note ? wrapText(n.note, NODE_W - 12, 11) : [];
+    const lines = wrapBalanced(n.text, NODE_W - 16, FS);
+    const note = n.note ? wrapBalanced(n.note, NODE_W - 12, 11) : [];
     const h = 16 + lines.length * LH + note.length * 15;
     boxes.set(n.id, { n, lines, note, h });
     rowH[n.row] = Math.max(rowH[n.row], h);
@@ -345,7 +422,7 @@ function relationSvg(spec, uid) {
     const cls = `rl-edge${e.style === 'dashed' ? ' dashed' : ''}${tone(e.tone)}`;
     edges += `<line class="${cls}" x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}"${arrow !== 'none' ? ` marker-end="url(#${uid}-a)"` : ''}${arrow === 'both' ? ` marker-start="url(#${uid}-a)"` : ''}/>`;
     if (e.label) {
-      const lines = wrapText(e.label, 92, 11.5);
+      const lines = wrapBalanced(e.label, 92, 11.5);
       const lw = Math.max(...lines.map((l) => textPx(l, 11.5))) + 8;
       const lh = lines.length * 14 + 4;
       const mx = (sx + ex) / 2, my = (sy + ey) / 2;

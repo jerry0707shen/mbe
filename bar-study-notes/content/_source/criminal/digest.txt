@@ -1,0 +1,2481 @@
+
+===== A-1.md =====
+# A 一般原则 | General Principles
+      导语：本章讲各种犯罪共通的成立条件：自愿的行为或者违反法律义务的不作为，罪名所要求的犯意，两者同时存在；罪名以结果为要件的，行为还必须是结果的原因。前四节依次说明构成要素、作为与不作为、因果关系和犯意，犯意分为普通法的四类和《模范刑法典》（Model Penal Code，简称 MPC）的四级。MPC 的默认心态、转移故意和替代责任见 A.5 至 A.7；各罪的要件见 B 和 C，未完成罪和共犯见 D 和 E，抗辩事由见 F。
+      [图 tree] 本章的结构
+    #### 刑法的渊源与犯罪的分类
+    #### 两套犯意体系
+      [图 columns] 普通法与 MPC 的犯意体系
+    #### 分析顺序
+## A.1 犯罪的构成要素 | Elements of a Crime
+      规则：一项犯罪通常由四个要素构成：客观行为、犯意、两者的同时性，以及结果犯中行为与结果之间的因果关系。检方必须把罪名定义中的每一个要素证明到排除合理怀疑的程度。 / A crime generally requires a voluntary act or a culpable omission (actus reus), a culpable mental state (mens rea), concurrence of the act and the mental state, and, for result crimes, actual and proximate causation of the prohibited result. The prosecution must prove every element of the offense beyond a reasonable doubt.
+      [图 elements] 犯罪的四个要素
+    #### 四个要素
+    #### 证明责任
+    #### 结果犯与行为犯
+      [例] 口袋里的可卡因
+    #### 同时性
+      [图 timeline] 犯意必须存在于行为当时
+      [例] 撞死仇人之后的庆幸
+      [例] 拿错的清洁剂
+      [例] 同款雨伞
+      [易错点] 事前的打算与事后的态度：行为人事前有某种打算，或者事后对结果感到庆幸，都不能代替行为发生时的犯意。错误选项常以“被告早就想杀死被害人”或者“被告事后承认很高兴”为由认定谋杀。正确的做法是只看造成死亡的那个行为实施时，被告是什么心态。
+      [加州] 成文法上的同时性：Cal. Penal Code § 20 规定，每一项犯罪都必须有行为与故意的结合，或者行为与刑事过失的结合。这是同时性要求的成文法表述。
+      [补充] 与中国法的对照
+## A.2 作为与不作为 | Acts and Omissions
+      规则：刑事责任必须建立在自愿的身体动作之上，或者建立在不作为之上。不作为只有在被告负有法律上的作为义务、知道产生义务的事实并且有能力履行时才构成犯罪，道德义务不够。 / Criminal liability must be based on conduct that includes a voluntary act or an omission to perform an act of which the defendant was physically capable. An omission is a basis for liability only if the defendant had a legal duty to act, knew the facts giving rise to the duty, and was reasonably able to perform it; a moral duty alone is not enough.
+      [图 flow] 客观行为的判断
+    #### 自愿行为
+      [例] 被警察带到街上的醉酒者
+    #### 此前的自愿行为
+      [例] 明知会发病仍然开车
+    #### 身份不是行为
+    #### 持有
+    #### 不作为
+      [图 tree] 作为义务的五类来源
+      [例] 见死不救的路人
+      [例] 扶上车又丢在小巷
+      [例] 倒车把人碰进水里
+    #### 知情与履行的可能
+      [例] 休班医生的心肺复苏
+      [图 columns] 休班医生的三种做法
+    #### 不作为与犯意、因果关系
+      [例] 因信仰拒绝送医的父母
+      [例] 烫手甩掉的火柴
+      [图 timeline] 火柴案：行为、义务与犯意
+      [易错点] 先核对义务，再看心态：题目描述路人见死不救、知情不报时，被告多么冷漠、救助多么容易，都不是判断的依据。先逐一核对五类义务，一类都不具备的，不构成犯罪。
+      [易错点] 不构成犯罪的两种理由：不作为不构成犯罪，可能是因为没有义务，也可能是因为有义务而无法履行，两种理由常常作为不同的选项并列出现。休班医生没有动手的，理由是没有义务；已经动手而缺少器械的，理由是无法履行。选结论时要连同理由一起核对。
+      [易错点] 普通法谋杀与预谋：题目问的是普通法谋杀时，“被告没有预谋和深思熟虑”不是有效的辩护理由。预谋是成文法划分一级谋杀的条件；普通法谋杀只要求恶意预谋的四种心态之一（见 B.1(a)）。拒绝送医的父母能够争辩的是没有恶意，不是没有预谋。
+      [加州] 无意识状态：Cal. Penal Code § 26 把“在没有意识的状态下实施行为的人”列为不能构成犯罪的人，梦游、癫痫发作和非自愿醉态造成的无意识都在其内。自愿醉酒造成的无意识不适用这一规定，按醉态的规则处理（见 F.6）。
+      [补充] 救助义务的立法与中国法的对照
+## A.3 因果关系 | Causation
+      规则：结果犯要求被告的行为既是结果的事实原因，又是结果的近因。事实原因按若无检验判断；近因要求结果是行为自然而可能的后果，中间没有不可预见的介入原因切断因果链。 / For a result crime, the defendant's conduct must be both the actual cause and the proximate cause of the result. Conduct is an actual cause if the result would not have occurred but for the conduct or, where several causes are each sufficient, if the conduct was a substantial factor. It is a proximate cause if the result is a natural and probable consequence of the conduct and no unforeseeable intervening cause supersedes it.
+      [图 flow] 因果关系的两层判断
+    #### 事实原因
+      [图 columns] 事实原因的四种情形
+      [例] 两枪同时致命
+      [例] 下毒之后被他人枪杀
+      [例] 醉酒驾驶与突然冲出的行人
+    #### 近因
+    #### 蛋壳脑袋规则
+      [例] 一拳打死血友病人
+    #### 介入原因
+      [表] 常见的介入原因（9 行：救治中的普通医疗过失、重大的医疗过失、医生故意加害、被害人拒绝治疗或输血、被害人为逃避攻击而受伤或死亡、医生依法撤除生命维持设备、第三人没有及时施救、被害人自己的过失、无关第三人的故意犯罪、异常的自然事件）
+      [例] 刺伤之后的感染与拒绝输血
+      [例] 病房里的无关杀手
+    #### 被害人自杀
+      [例] 诬告一年之后的自杀
+      [例] 慢性毒药与过量止痛药
+      [图 timeline] 投毒案的因果链
+      [表] 两个被害人自杀案件的比较（5 行：行为与死亡的间隔、被告的心态、对自杀可能的认识、自杀与行为的关系、近因）
+    #### 因果关系不成立时的责任
+      [易错点] 被害人的过失不是抗辩：刑法不承认与有过失或比较过失。“被害人自己也有过失”只说明过错不止一方，不能使被告免责。能够使被告免责的主张是另一种：换成完全守法的人，结果照样发生，被告的违法之处对结果没有起作用。前者不否定因果关系，后者否定事实原因。
+      [易错点] 只说对一半的选项：认定因果关系成立的选项，理由必须同时包含事实原因和近因。“没有被告的行为被害人就不会死”只说了事实原因，“死亡是可以预见的”只说了近因。两个选项都得出“成立”的结论时，选两层理由都说全的那一个。
+      [易错点] 被害人拒绝治疗之后的争点：被害人不肯去医院、拒绝输血，几乎从不切断因果链，这类案件的争点往往转到罪名的轻重上。被告先遭重击、随即还手致人死亡的，应当考虑非预谋故意杀人，辩方可以请求法官就这一较轻的罪名指示陪审团（见 B.4）。 / 普通法公认的充分挑衅有遭受严重殴打或互殴、撞见配偶通奸、遭到非法逮捕、目睹近亲属受袭，单纯的言
+      [加州] 实质因素与三年零一天：加州的陪审团指示不要求被告的行为是唯一的原因：行为是造成结果的实质因素即可，实质因素是指不只是微不足道或遥远的因素（People v. Jennings）。被害人或第三人也有过失，不影响被告的责任。 / Cal. Penal Code § 194 把普通法的期限改成了可以反驳的推定：死亡发生在行为之
+      [补充] 一年零一天规则
+      [补充] 与中国法的对照
+## A.4 犯意 | Mens Rea
+      规则：除严格责任犯罪外，被告在实施行为的当时必须具有罪名所要求的心态。普通法按罪名把犯意分为特定故意、一般故意、恶意和严格责任四类；MPC 按蓄意、明知、轻率、过失四个等级，对每一个实质要件分别确定所需的心态。 / Unless the offense is one of strict liability, the defendant must have acted with the culpable mental state required by the definition of the offense at the time of the prohibited conduct. The common law classifies crimes as specific intent, general intent, malice, or strict liability offenses; the Model Penal Code requires that the defendant act purposely, knowingly, recklessly, or negligently with respect to each material element.
+      [图 flow] 确定罪名要求的犯意
+    #### 犯意的对象
+    #### 犯意与动机
+    #### 犯意的证明
+    #### 两套体系的差别
+  ### A.4(a) 普通法的犯意分类 | Common-Law Categories of Mens Rea
+      规则：普通法把罪名分为特定故意、一般故意、恶意和严格责任四类。自愿醉态和不合理的事实认识错误只能否定特定故意；严格责任犯罪中，事实认识错误再合理也不是抗辩。 / A specific intent crime requires, beyond the prohibited act, an intent to achieve a further objective; a general intent crime requires only an intent to do the prohibited act. Malice is an intent to cause the prohibited harm or reckless disregard of an obvious risk of it. Strict liability requires no mental state as to at least one element. Voluntary intoxication and an unreasonable mistake of fact are defenses only to specific intent crimes.
+      [表] 普通法的四类犯意（4 行：特定故意、一般故意、恶意、严格责任）
+    #### 特定故意
+      [图 columns] 特定故意犯罪及其特定目的
+      [例] 醉酒后拿错雨伞
+    #### 一般故意
+      [例] 醉酒后推人
+    #### 恶意
+      [例] 偷车撞毁店面
+    #### 严格责任
+      [例] 查验了假驾照仍然售酒
+    #### 条文没有写明心态时的解释
+      [图 flow] 条文没有写明心态时的解释
+    #### 条文写明心态时的认识错误
+      [例] 没有查验证件的酒保
+      [表] 向未成年人售酒的三种情形（3 行：查验了足以乱真的假驾照、没有查验证件，以为顾客 26 岁、没有查验证件，以为顾客 22 岁）
+    #### 未完成罪、共犯与过失犯罪
+      [例] 考场里的假火警
+      [图 relation] 假火警案的两个罪名
+      [易错点] 严格责任定罪的理由：严格责任的题目里常有一个选项说被告“本应更仔细地核实”“没有尽到合理的注意”，这是过失的措辞。严格责任定罪不需要任何过错，唯一的理由是被告实施了条文禁止的行为。选择这类过失理由的选项，结论即使正确，理由也是错的。
+      [易错点] 把重罪谋杀的思路用到财产犯罪上：重罪过程中意外致人死亡可以构成重罪谋杀，这是杀人罪的特别规则。偷车时意外撞坏店面、行窃时意外引起火灾，不能用盗窃的故意代替恶意毁坏财物或放火罪的恶意，检方必须单独证明被告对损坏或燃烧是故意或轻率。
+      [易错点] 没有出示的证件：判断被告的心态，只看被告当时实际知道什么。顾客口袋里的假证件、事后才查明的事实，被告当时没有接触过，都不影响他的认识。反过来，被告看过一张足以乱真的假证件，在严格责任的条文下仍然有罪，在要求明知的条文下才可能无罪。
+      [加州] 加州的犯意用语：加州刑法典没有采用 MPC 的四级犯意，判例仍然区分特定故意与一般故意，Cal. Penal Code § 7 另外定义了“故意地”（willfully）、“明知地”（knowingly）和“恶意地”（maliciously）等用语。 / 在法定强奸上加州属于少数：被告真诚而合理地相信对方已达同意年
+  ### A.4(b) MPC的四级犯意 | The MPC's Four Levels of Culpability
+      规则：MPC 把犯意分为蓄意、明知、轻率、过失四级，对罪名的每一个实质要件分别适用。轻率和过失都要求严重偏离应有的行为标准；两者的分界是行为人是否实际意识到风险。 / A person acts purposely when it is his conscious object to engage in the conduct or to cause the result; knowingly when he is aware of the nature of his conduct or the existence of the circumstances, or is practically certain that his conduct will cause the result; recklessly when he consciously disregards a substantial and unjustifiable risk; and negligently when he should be aware of such a risk. Recklessness and negligence each require a gross deviation from the standard of a law-abiding or reasonable person.
+      [图 ladder] MPC 的四级犯意
+    #### 四级的定义
+      [图 flow] 判断行为人对结果的心态
+      [例] 货机上的定时炸弹
+    #### 明知与轻率的分界
+      [例] 刹车漏油仍然超速
+    #### 轻率与过失的分界
+      [例] 留在茶几上的手枪
+      [例] 醉酒后没有看见红灯
+    #### 较高的等级满足较低的要求
+      [例] 故意烧毁化肥厂
+    #### 与普通法分类的对应
+      [易错点] 很高的可能性与明知：题目说被告“意识到结果很可能发生”时，对应的是轻率，不是明知。对结果的明知要求知道结果几乎必然发生。附随情况则不同：行为人意识到某一事实极可能存在的，MPC 即认定为明知，除非他实际相信该事实不存在（MPC § 2.02(7)，见 A.4(c)）。
+      [易错点] 用普通过失认定 MPC 的过失：“被告不够小心”“换了谨慎的人会多看一眼”只说明普通过失。MPC 的轻率和过失都要求严重偏离应有的标准，普通的疏忽不构成犯罪。
+      [补充] 与中国法的对照
+  ### A.4(c) 故意视而不见 | Willful Blindness
+      规则：罪名要求明知某一事实时，行为人主观上相信该事实极可能存在，又采取刻意的行动避免确认的，视为明知。两项要件必须同时具备，仅有怀疑、轻率或过失都不够。 / Knowledge of a fact may be established by willful blindness: the defendant subjectively believed that there was a high probability that the fact existed and took deliberate actions to avoid learning of that fact. Recklessness or negligence as to the fact does not suffice.
+      [图 elements] 故意视而不见的两项要件
+    #### 规则的来源
+    #### 与轻率、过失的界限
+      [图 ladder] 对某一事实的认识程度
+    #### 证明
+      [例] 代人携带上锁的行李箱
+      [例] 低价收购的旧车
+      [易错点] 只证明了一项要件：适用最高法院的标准时，两项要件缺一不可。只证明被告“本应起疑”或者“稍加核实就能发现”，说的是过失；只证明被告意识到了风险，而没有证明他采取了回避真相的行动，说的是轻率。两种情形都不能认定明知。
+
+===== A-2.md =====
+## A.5 MPC的默认心态与逐要件分析 | MPC Default Mens Rea and Element-by-Element Analysis
+      规则：按《模范刑法典》（MPC），除严格责任的例外，行为人必须对犯罪的每一个实质要件都具有法律要求的犯意。条文没有为某个实质要件规定犯意的，至少须有轻率；条文只规定了一种犯意而没有区分要件的，这种犯意适用于全部实质要件，除非明显另有立法目的。 / Under the Model Penal Code, a person is not guilty of an offense unless he acted purposely, knowingly, recklessly, or negligently, as the law may require, with respect to each material element of the offense. If the statute prescribes no culpability for a material element, at least recklessness is required; if it prescribes one kind of culpability without distinguishing among the material elements, that culpability applies to all of them unless a contrary purpose plainly appears.
+      [图 flow] 确定某个要件所需的犯意
+    #### 实质要件
+      [图 tree] 犯罪要件的分类
+    #### 只写了一种犯意的条文
+      [例] 写明“明知”的售酒条文
+    #### 没有写犯意的条文
+      [图 columns] 条文未写犯意时的两种处理
+      [例] 挂车脱落堵塞公路
+    #### 附随情况的犯意
+      [例] 老年活动中心门口的抢劫
+      [例] 夜店门口的抢劫
+      [表] 年龄要件的四种犯意安排（4 行：严格责任、过失、轻率、明知）
+    #### 严格责任的范围
+      [易错点] 把默认心态当成严格责任或明知：加重要件没有写犯意时，选择题中常见两个错误选项：“年龄适用严格责任，证明客观年龄即可”，以及“检方必须证明被告明知被害人的年龄”。在 MPC 法域两者都不对。可以判处监禁的罪名不适用严格责任；空白处填入的是轻率，不必升到明知。
+      [易错点] 用“应当知道”证明默认心态：选项说被告“本应知道”“稍加注意就能发现”，描述的是过失。默认心态是轻率，检方必须证明被告本人实际意识到风险；被告确实没有想到的，即使这种疏忽很不应该，也不满足默认心态。例外是自愿醉态：行为人只因醉酒才没有意识到风险的，MPC 仍按轻率处理（见 A.4(b)）。
+      [易错点] 上诉审对犯意证据的审查：被告以犯意的证据不足为由上诉时，“上诉法院不得质疑陪审团的认定”这种绝对的说法是错的。上诉法院不重新权衡证据，但要审查：按对检方最有利的方式看待全部证据，是否有任何理性的事实认定者能够排除合理怀疑地认定该要件（Jackson v. Virginia，见 N.1(c)）。老年活动中心一例的证据足以支持
+      [加州] 加州对未写犯意的条文：加州没有采用 MPC 的默认规则。条文没有写犯意的，法院依据 Cal. Penal Code § 20 关于犯罪须有行为与故意或刑事过失相结合的规定，推定该罪要求某种犯意（People v. Vogel），只有公共福利性质的管制犯罪才解释为严格责任。加州的犯意用语和年龄认识错误的少数规则见 A.4(
+      [补充] 联邦法院的相近做法
+      [补充] 与中国法的对照
+## A.6 转移故意 | Transferred Intent
+      规则：行为人意图对某一对象造成某种损害，实际上却对另一对象造成了同类损害的，原有的故意视为针对实际受害的对象，行为人就实际发生的结果负既遂的责任。故意不因转移而消耗，对原目标仍可成立未遂。 / Under the doctrine of transferred intent, a defendant who intends to cause a particular harm to one person but instead causes the same kind of harm to another is treated as having intended the harm that actually occurred, and is guilty of the completed crime against the actual victim. The intent is not used up: the defendant may also be convicted of attempt against the intended victim.
+      [图 relation] 朝甲开枪而打死乙
+    #### 适用的情形
+      [图 flow] 转移故意的适用步骤
+    #### 预谋与深思熟虑的转移
+      [例] 借车的副总裁
+      [例] 装弹之后的反悔
+      [图 timeline] 汽车炸弹案的经过
+    #### 对原目标的责任
+    #### 只适用于既遂
+      [例] 擦肩而过的子弹
+      [表] 朝甲开枪的四种结局（4 行：甲未中，乙死亡、甲、乙都死亡、甲未中，乙受伤、甲、乙都未被击中）
+    #### 同类损害之间才转移
+      [例] 砖头砸碎落地窗
+    #### 被害人身份等加重要件
+      [例] 误杀便衣警察
+    #### 只转移行为人本人的故意
+      [例] 领班指使小丑打观众
+    #### 抗辩与减轻事由的转移
+    #### 不需要转移故意的情形
+      [例] 朝车厢开枪
+      [图 columns] 三种伤错人的情形
+    #### MPC 的规定
+      [易错点] 未受伤的旁人与原目标：选择题中有两种方向相反的错误选项。一种说被告“对擦肩而过的旁人也构成谋杀未遂”，这是把一个杀人故意复制到没有受害的人身上，而转移故意只用于既遂犯罪。另一种说被告“打死的既然是旁人，对原目标就不再负责”，或者“两罪合并为一罪”；故意不因转移而消耗，对原目标的谋杀未遂与对旁人的谋杀既遂并存。
+      [加州] 加州的致命区域理论：加州在转移故意上采用多数规则。被告朝原目标开枪而误杀旁人的，可以同时被判对旁人的谋杀和对原目标的谋杀未遂，故意不因转移而用尽（People v. Scott）。转移故意不适用于谋杀未遂，检方须证明被告有杀死该名被害人的故意（People v. Bland）。 / 加州另外承认致命区域（kill zo
+      [补充] 与侵权法上转移故意的区别
+      [补充] 与中国法的对照
+## A.7 替代责任与亲自实施者的责任 | Vicarious Liability and Liability of the Direct Actor
+      规则：替代责任是指成文法规定被告为他人（通常是雇员）实施的犯罪行为承担刑事责任。它免除的是被告本人的客观行为；严格责任免除的是犯意。两者相互独立，可以单独适用，也可以并用。雇主或公司承担责任，不免除亲自实施犯罪行为的人的个人责任。 / Vicarious liability holds a defendant criminally liable for the acts of another, typically an employee acting within the scope of employment, and so dispenses with the requirement that the defendant personally commit the actus reus; strict liability, by contrast, dispenses with mens rea. An agent who personally commits an offense remains individually liable even though he acted on behalf of an employer or corporation that is also liable.
+      [表] 四种归责方式的区别（4 行：直接责任、严格责任、替代责任、共犯责任）
+    #### 替代责任的含义
+    #### 替代责任与严格责任的关系
+      [例] 查验假驾照后售酒
+      [图 relation] 售酒案中的两条归责路径
+    #### 正当程序的限制
+      [例] 出国度假的肉店店主
+      [例] 把卫生事务交给下属的总裁
+      [图 flow] 替代责任的成立条件
+    #### 公司的刑事责任
+      [图 columns] 公司刑事责任的两种规则
+    #### 亲自实施者的个人责任
+      [例] 奉命雇用童工的主管
+    #### 与共犯责任的区别
+      [易错点] 不在场与不知情：选择题中常见的错误选项以“店主当时不在场”“店主对销售毫不知情”为由认定店主无罪。这两点能够排除共犯责任，却不能对抗替代责任，因为替代责任不问的正是被告本人的行为和认识。判断店主的责任，先看条文是否规定了替代责任，再看正当程序的两个条件。
+      [易错点] 正当程序的限制并未取消：“严格责任犯罪不受正当程序限制”“立法机关可以对替代责任规定任何刑罚”这类绝对的说法是错的。替代责任要求被告居于控制地位，并且一般只能判处罚金。严格责任同样有界限：对完全消极、行为人无从知道负有义务的不作为科以刑罚，联邦最高法院在 Lambert v. California 中认定违反正当程序。反过
+      [补充] 与中国法的对照
+
+===== B-1.md =====
+# B 杀人罪 | Homicide
+      导语：杀人罪（homicide）处理不法致人死亡的行为。普通法以被告有没有恶意预谋（malice aforethought）为界，把它分为谋杀（murder）和非预谋杀人（manslaughter）；多数州的成文法再把谋杀分成一级和二级，模范刑法典（Model Penal Code，简称 MPC）则按蓄意、明知、轻率、过失四级犯意重新划分。本章先讲谋杀的四种心态和等级，再讲重罪谋杀规则的适用界限和两种非预谋杀人，最后讲审判中何时应当向陪审团指示较轻的罪名。因果关系见 A.3，正当防卫等抗辩事由见 F。
+      [图 tree] 普通法与多数州的杀人罪分类
+    #### 三套规则
+    #### 分析顺序
+      [图 flow] 致人死亡案件的分析顺序
+    #### 因果关系与死亡的时间
+    #### 转移故意
+## B.1 谋杀 | Murder
+      规则：谋杀是怀有恶意预谋而不法杀死他人。恶意预谋有四种形态，具备其一即可：杀人的故意，造成严重身体伤害的故意，对人命的极端漠视，以及在实施重罪的过程中致人死亡。 / Murder is the unlawful killing of another human being with malice aforethought. Malice aforethought exists if the defendant acts with (1) intent to kill, (2) intent to inflict great bodily harm, (3) reckless indifference to an unjustifiably high risk to human life (a depraved heart), or (4) intent to commit a felony (felony murder).
+      [图 elements] 恶意预谋的四种形态
+    #### 不法杀死他人
+      [例] 未报告虐童的保育员
+    #### 被害人的同意与被告的动机
+      [例] 应绝症妻子的请求开枪
+      [图 columns] 结束他人生命的三种情形
+    #### 恶意预谋的含义
+  ### B.1(a) 普通法谋杀与二级谋杀 | Common-Law Murder and Second-Degree Murder
+      规则：普通法上的谋杀不分等级，具备四种恶意之一即成立。在把谋杀分级的法域，有恶意预谋而不符合一级谋杀条件的杀人，都是二级谋杀。 / At common law there were no degrees of murder. In jurisdictions that divide murder into degrees, a killing committed with malice aforethought that does not meet the statutory requirements for first-degree murder is second-degree murder.
+    #### 杀人的故意
+      [例] 朝胸口开枪
+    #### 造成严重身体伤害的故意
+      [例] 铁棍砸向膝盖和腰部
+      [易错点] 谋杀未遂只接受杀人的故意：谋杀既遂有四种恶意，谋杀未遂只有一种心态，即杀人的故意。被告想把对方打成重伤而对方没有死的，不构成谋杀未遂，只能按加重殴击等罪处理。以极端漠视人命或重罪谋杀为基础的“谋杀未遂”也不存在，因为未遂要求被告追求犯罪结果（见 D.1）。同样的道理适用于严格责任犯罪：出售掺假药品既遂不要求犯意，公司负责人还
+      [表] 被告不追求危害结果时的四种指控（4 行：放火罪（见 C.10）、谋杀、非故意杀人、出售掺假药品未遂）
+    #### 极端漠视人命
+      [图 flow] 没有杀人或重伤故意时的定性
+      [例] 朝包厢开枪与跳弹
+      [例] 俄罗斯轮盘
+      [例] 朝废弃的房屋试枪
+      [易错点] 用“没有杀人的故意”否定谋杀：选择题问谋杀定罪应否撤销时，“应当撤销，因为被告没有杀人的故意”通常是错误选项。谋杀有四种恶意，否定了杀人的故意，还要逐一否定重伤故意、极端漠视人命和重罪谋杀。正确的理由必须针对与案情最接近的那一种恶意，例如“被告没有意识到屋内有人”。
+      [例] 靶子后面的游乐场
+      [例] 索回手表时枪走火
+      [例] 借保安之手
+      [图 relation] 柜员案中的因果链
+    #### 重罪谋杀
+    #### 二级谋杀的范围
+      [加州] 加州的恶意定义：Cal. Penal Code § 187 把谋杀定义为怀有恶意预谋不法杀死一个人或者一个胎儿，杀害胎儿在加州直接构成谋杀，合法的堕胎除外。§ 188 把恶意分为两种：明示恶意是故意不法地夺取他人生命；默示恶意是没有相当的挑衅，或者杀人时的情形表明被告有一颗“放纵而邪恶的心”。判例把默示恶意解释为被
+  ### B.1(b) 一级谋杀与 MPC 的谋杀 | First-Degree Murder and Murder Under the MPC
+      规则：在分级的法域，一级谋杀通常包括三类：有意、经过预谋和深思熟虑的杀人；以投毒、埋伏、酷刑等法定手段实施的谋杀；在法条列举的重罪中发生的谋杀。MPC 不给谋杀分级：蓄意或明知地致人死亡，或者轻率地致人死亡并表现出对人命价值的极端漠视，都是谋杀。 / First-degree murder typically includes (1) a deliberate and premeditated killing, (2) a murder committed by statutorily specified means such as poison, lying in wait, or torture, and (3) a murder committed during the perpetration of an enumerated felony. Under the Model Penal Code, criminal homicide is murder when it is committed purposely or knowingly, or recklessly under circumstances manifesting extreme indifference to the value of human life.
+      [图 flow] 判断谋杀的等级
+    #### 预谋与深思熟虑
+      [例] 回停车场取枪
+      [例] 牌桌上拔枪
+      [例] 上门挑衅后开枪
+      [表] 最初侵害人杀死对方后的罪名（3 行：为制造杀人或重伤的借口而挑衅、先以刀枪等致命武力攻击、先以推搡、挥拳等非致命武力动手，对方突然使用致命武力）
+    #### 法定手段
+      [例] 咖啡里的安眠药
+    #### 列举重罪中的杀人
+      [例] 把重罪谋杀列为三级的法条
+    #### MPC 的谋杀
+      [表] 分级的州法与 MPC 对谋杀的规定（4 行：是否分级、成立标准、重伤故意致死、重罪中致人死亡）
+      [例] 越狱途中撞死车主
+      [加州] 联邦法与加州法上的一级谋杀：联邦的谋杀罪规定在 18 U.S.C. § 1111，只适用于有联邦管辖依据的案件；加州的规定在 Cal. Penal Code § 189。两部法律都把谋杀分为两级，列举之外的谋杀都是二级。 / 加州法另规定，证明杀人经过深思熟虑和预谋，不要求证明被告成熟而有意义地思考过其行为的严重性（§ 189
+      [补充] 与中国法的对照
+## B.2 重罪谋杀规则的适用界限 | Limits on the Felony Murder Rule
+      规则：被告在实施或企图实施固有危险重罪的过程中致人死亡的，构成谋杀，不要求杀人的故意。这一规则受五项限制：被告须构成基础重罪；基础重罪须独立于杀伤行为；致命的行为须发生在重罪持续期间；死亡须是重罪可以预见的结果；按多数规则，致死行为须出自被告或其同伙。 / A killing, even an accidental one, committed during the commission of or an attempt to commit an inherently dangerous felony is murder. The defendant must be guilty of the underlying felony; the felony must be independent of the killing; the death must be a foreseeable result of the felony and must be caused before the felons reach a place of temporary safety; and, under the majority agency theory, the fatal act must be committed by the defendant or a co-felon.
+      [图 flow] 重罪谋杀的五项检查
+    #### 基础重罪
+      [例] 房东雇人放火骗保
+      [表] 四项候选罪名能否充当基础重罪（4 行：放火罪、入室盗窃、共谋、保险欺诈）
+    #### 独立于杀伤行为的重罪
+      [例] 玻璃瓶砸头
+    #### 重罪的持续期间
+      [图 timeline] 重罪谋杀规则覆盖的时间范围
+      [例] 公寓抢劫后的心脏病发
+      [图 timeline] 公寓抢劫案：行为在前，死亡在后
+      [例] 逃跑途中与躲藏数日之后
+    #### 因果关系
+      [例] 抢劫未遂中的猝死与走火
+    #### 造成死亡的人
+      [例] 玩具枪抢劫便利店
+      [图 relation] 玩具枪抢劫案的三方
+      [表] 四种情形下重罪谋杀是否成立（4 行：被告或同伙杀死被害人、警察或路人、警察、被害人或路人开枪，误杀无辜的人、警察或被害人合法击毙被告的同伙、同伙意外打死另一名同伙）
+      [例] 被店主击毙的同伙
+    #### 共犯的责任与死刑的限制
+      [图 flow] 重罪谋杀的共犯能否判处死刑
+      [例] 把同伙送到银行门口
+    #### 重罪谋杀与基础重罪的关系
+      [易错点] 基础重罪落空之后：被告对基础重罪有抗辩，或者基础重罪与杀人合并时，只能得出“重罪谋杀不成立”的结论，不能直接得出“不构成谋杀”。接下来还要检查杀人的故意、重伤故意和极端漠视人命。持枪指人而走火、用酒瓶砸头致死的案件，重罪谋杀不成立，谋杀仍然成立。
+      [易错点] 共犯的主观愿望：同伙事先约定“不许伤人”，或者被告本人没有带枪、没有进入现场，都不妨碍重罪谋杀成立。共犯的责任看的是死亡是否发生在重罪之中、是否可以预见，不看他是否希望有人死亡。这些事实只在判断能否判处死刑时才有意义。
+      [加州] 加州对重罪谋杀的限制：Cal. Penal Code § 189 把列举重罪中的杀人定为一级谋杀。2019 年生效的改革（Senate Bill 1437）之后，参与列举重罪而有人死亡的，只有下列三种人构成谋杀（§ 189(e)）： / 第三项借用了 Tison v. Arizona 的标准。这一标准在联邦宪法上只是判处
+      [补充] 与中国法的对照
+## B.3 非预谋杀人 | Manslaughter
+      规则：非预谋杀人是没有恶意预谋的不法杀人，分为两种。非预谋故意杀人是有杀人的故意、但因充分挑衅或不完全自卫而减轻的杀人。非故意杀人是没有杀人的故意，因刑事过失、轻率或者实施不法行为而致人死亡。 / Manslaughter is an unlawful killing without malice aforethought. Voluntary manslaughter is an intentional killing committed in the heat of passion upon adequate provocation or, in many states, in an honest but unreasonable belief in the need to use deadly force. Involuntary manslaughter is an unintentional killing caused by criminal negligence or by the commission of an unlawful act, such as a misdemeanor or a felony that does not support felony murder.
+      [图 tree] 非预谋杀人的两种类型
+      [图 columns] 从谋杀降为非预谋杀人的两条路线
+  ### B.3(a) 非预谋故意杀人与非故意杀人 | Voluntary and Involuntary Manslaughter
+      规则：故意杀人在下列四项条件同时具备时减为非预谋故意杀人：挑衅足以使合理人陷入激情而失去自制；被告确实被激怒；从挑衅到杀人之间合理人来不及冷静；被告确实没有冷静下来。没有杀人的故意，因刑事过失或轻率致人死亡，或者在实施轻罪、不合格的重罪时致人死亡的，构成非故意杀人。 / Provocation reduces a killing to voluntary manslaughter if (1) the provocation would arouse sudden and intense passion in an ordinary person, causing him to lose self-control; (2) the defendant was in fact provoked; (3) there was not sufficient time between the provocation and the killing for the passions of a reasonable person to cool; and (4) the defendant in fact did not cool off. Involuntary manslaughter is an unintended killing resulting from criminal negligence or from an unlawful act.
+    #### 充分挑衅
+      [图 elements] 充分挑衅的四项条件
+    #### 挑衅的种类
+      [图 columns] 普通法上的挑衅是否充分
+      [例] 酒吧里的辱骂
+    #### 冷静期
+      [例] 三天后的复仇
+      [例] 十天后的嘲讽
+      [图 timeline] 重新激起的挑衅：十天的经过
+      [易错点] 一直没有消气：“被告十天来始终怒不可遏，所以没有冷静期”是错误的理由。冷静期有客观和主观两项条件，合理人已经冷静的，被告自己没有消气也不能减轻。十天后的嘲讽一案可以减轻，是因为出现了重新激起激情的新事件；没有这一事件，被告怀恨十天后杀人是谋杀。同样，陌生人在超市里骂一句“傻瓜”，只是言词，背后没有任何严重的挑衅，
+    #### 杀死的对象
+      [图 columns] 杀死的不是挑衅者时
+      [例] 同卵双胞胎
+    #### 不完全自卫
+      [例] 把手机当成手枪
+    #### 减轻事由的证明责任
+    #### 非故意杀人
+      [图 ladder] 驾车致人死亡的三种结果
+      [例] 超速闯红灯
+      [例] 以为已经卸弹的手枪
+      [例] 抽屉里的塑料蛇
+      [例] 一拳之后头部撞地
+      [易错点] 轻罪致死规则与重罪谋杀规则：两条规则的结构相同，都是用实施另一个犯罪的事实代替对死亡的心态，但结果不同。重罪谋杀规则以固有危险重罪为基础，定的是谋杀。轻罪致死规则以轻罪为基础，定的是非故意杀人，不是谋杀。题目里的基础行为是超速、殴击之类的轻罪时，“重罪谋杀”的选项是错的。
+      [易错点] 没有杀人故意的案件与非预谋故意杀人：非预谋故意杀人以杀人或重伤的故意为前提。交通肇事、枪支走火等没有杀人故意的案件，选项里的非预谋故意杀人可以直接排除，需要判断的只是谋杀（极端漠视人命）、非故意杀人和无罪三者之一。反过来，被告有意开枪杀人的，没有非故意杀人的余地。
+      [加州] 加州的非预谋杀人：Cal. Penal Code § 192 把非预谋杀人分为三种：故意的，指突然争吵或激情状态下的杀人；非故意的，指实施不构成重罪的不法行为，或者以不法方式、未尽应有的谨慎实施可能致人死亡的合法行为；以及驾驶车辆致人死亡的。加州不把充分挑衅限定在固定的类别之内，言词和长期累积的挑衅也可以成立，标准是
+  ### B.3(b) MPC 的非预谋杀人 | Manslaughter Under the MPC
+      规则：MPC 的非预谋杀人有两种：轻率地致人死亡；或者本来构成谋杀的杀人，是在极端精神或情绪困扰的影响下实施的，而这种困扰有合理的解释或理由。过失致人死亡另成立过失杀人。 / Under the Model Penal Code, criminal homicide is manslaughter when (a) it is committed recklessly, or (b) a homicide that would otherwise be murder is committed under the influence of extreme mental or emotional disturbance for which there is reasonable explanation or excuse. The reasonableness of the explanation or excuse is determined from the viewpoint of a person in the actor's situation under the circumstances as he believes them to be.
+      [图 ladder] MPC 的三种杀人罪
+    #### 轻率与过失
+      [例] 浴盆里的婴儿
+    #### 极端精神或情绪困扰
+      [表] 普通法的充分挑衅与 MPC 的极端精神或情绪困扰（6 行：引发的原因、言词、时间、被害人、合理性的判断、证明责任）
+      [例] 长期精神折磨后的爆发
+      [易错点] 在 MPC 的题目里套用普通法的限制：题目说明适用 MPC 时，“仅有言词不够”“已经过了冷静期”“被害人不是挑衅者”都不是否定减轻的理由，要问的只是被告的困扰有没有合理的解释。术语也要分清：MPC 的非预谋杀人既包括轻率致死，也包括极端困扰下的故意杀人；普通法题目中按非故意杀人处理的刑事过失致死，在 MPC 下是过失杀人。
+      [补充] 与中国法的对照
+## B.4 较轻罪名的陪审团指示 | Lesser-Included Offense Instructions
+      规则：被包含的较轻罪名，是全部要件都包含在被控罪名之中的罪名。证据能使理性的陪审团认定被告不构成较重的罪名而构成较轻的罪名的，法院应当依请求向陪审团指示该较轻罪名；没有证据支持的罪名不作指示。 / An offense is a lesser-included offense when its elements are a subset of the elements of the charged offense. A defendant is entitled to an instruction on a lesser-included offense if the evidence would permit a jury rationally to find him guilty of the lesser offense and acquit him of the greater.
+      [图 flow] 是否给出较轻罪名的指示
+    #### 被包含的较轻罪名
+      [例] 是否持刀的争议
+    #### 给出指示的条件
+      [例] 检方证人提到的挑衅
+    #### 杀人案件中的逐罪名核对
+      [表] 记录中的证据与应当指示的罪名（5 行：杀人的故意或重伤的故意、另有充分挑衅或不完全自卫的证据、另有非故意致死的证据，如走火、过失、轻率、全部证据都指向有意的杀人行为、没有任何挑衅或自卫的证据）
+      [例] 撞见通奸后开枪
+    #### 指示的效果
+    #### 与无罪判决动议的区别
+      [图 columns] 无罪判决动议与较轻罪名的指示
+      [例] 被打一拳后持刀刺人
+      [易错点] 把指示当作对证据的评价：“证据足以支持谋杀，所以不必指示较轻的罪名”和“法院给出了较轻罪名的指示，说明谋杀的证据不足”都是错误的推理。指示只表示记录中有支持该罪名的证据，法院并没有认定哪一个罪名成立。相反的错误是凡有请求就给：全部证据都表明被告有意开枪的，法院应当拒绝非故意杀人的指示。
+      [加州] 法院主动指示的义务：加州法院对被包含的较轻罪名负有主动指示的义务：只要有实质证据支持，不论当事人是否请求、是否反对，法院都必须指示，非预谋故意杀人的两种形态（激情杀人和不完全自卫）都在此列（People v. Breverman）。联邦法院和多数州只在当事人提出请求时才给出这一指示。
+      [补充] 与中国法的对照
+
+===== C-1.md =====
+# C 其他犯罪 | Other Crimes
+      导语：本章讲杀人罪以外的主要罪名，共十一节，分为四组：取得他人财物的犯罪，以暴力、侵入或毁坏方式实施的犯罪，侵害人身的犯罪，以及持有型犯罪。区分这些罪名，要看被取走的是什么权利，行为人以什么方式取得、进入或接触，以及行为当时怀有什么意图。犯意的一般规则见 A.4，未遂与共谋见 D，共犯见 E，抗辩事由见 F。
+      [图 tree] 本章的结构
+    #### 分析顺序
+    #### 犯意的类别
+      [图 columns] 本章各罪的犯意类别
+## C.1 盗窃罪群 | Theft Offenses
+      规则：普通法上的盗窃罪（larceny）是以侵夺方式取得并带走他人的动产，取得时具有永久剥夺他人财产的故意。靠欺骗取得占有的仍是盗窃，称为骗取占有（larceny by trick）。就过去或现存的重大事实作虚假陈述，使被害人因信赖而转移所有权的，是另一个罪名，即诈骗取财（false pretenses）。 / Larceny is the trespassory taking and carrying away of the personal property of another with the intent to permanently deprive the owner of it. Larceny by trick is larceny in which possession is obtained by fraud. False pretenses is obtaining title to the property of another by a knowingly false representation of a past or existing material fact, with the intent to defraud, on which the victim relies.
+    #### 罪名的分工
+      [图 ladder] 对财物的三层权利
+      [图 flow] 普通法取财罪名的判断顺序
+    #### 盗窃罪的要件
+      [图 elements] 盗窃罪的要件
+    #### 以侵夺方式取得
+      [例] 骗员工去搬画
+      [图 relation] 画廊取画案中的责任归属
+    #### 带走
+      [例] 未出店门的商店行窃
+      [例] 拿起之后的赠与
+      [例] 展柜里的复制品
+    #### 他人的动产
+      [图 columns] 普通法盗窃罪的对象
+      [例] 墓地里的铜像
+      [例] 记在脑子里的配方
+      [例] 被留置的汽车
+    #### 永久剥夺的故意
+      [图 columns] 取走时的打算与永久剥夺的故意
+      [例] 擅自借走的吉他
+    #### 持续侵夺
+      [图 columns] 取得之后才起意的四种情形
+      [例] 兜风之后卖车
+      [例] 拿错的雨伞
+      [例] 被解雇高管的深夜取物
+      [图 timeline] 高管案中两个罪名的故意时点
+    #### 遗失物、误放物与误交付的财物
+      [图 flow] 拾得他人财物与普通法盗窃
+      [例] 滑落的钱包
+    #### 骗取占有
+      [例] 试驾后开走
+      [例] 戴到门外看的名表
+    #### 诈骗取财
+      [图 elements] 诈骗取财的要件
+      [图 columns] 陈述的类型与诈骗取财
+      [例] 借款不还
+      [例] 虚报的营业额
+      [例] 空头支票买电视
+      [例] 以为属于自己的古董钟
+      [图 columns] 同一幅画的三种取得方式
+      [表] 骗取占有与诈骗取财（6 行：被害人打算转移的权利、欺骗的内容、对将来的虚假允诺、犯意、罪名归属、典型事实）
+      [易错点] 违约与取财犯罪的界限：借钱不还、收了预付款不履行，事实只写到事后没有履行的，不构成诈骗取财。只有事实写明行为人在借钱或订约的当时就不打算履行，才需要讨论虚假允诺，并且要区分传统规则与现代规则。钱款的所有权已经随借款或付款转移，这类事实也不是盗窃或侵占。
+      [易错点] 既遂之后的放弃：商店行窃的题目常在行为人把商品藏好以后安排他放回货架，再给出“已经放弃，不构成犯罪”的选项。盗窃在取得并稍加移动时已经既遂，放回只是量刑情节。放弃只可能是未遂的抗辩：普通法和多数法域不承认它，MPC 和少数法域承认，但要求犯罪尚未既遂、放弃是彻底的而不是推迟、并且完全出于自愿。因为害怕警报、听到警笛
+      [易错点] 事后的谎言与事后的威胁：取得财物以后才说的谎，不会使盗窃变成骗取占有或诈骗取财；这两个罪名都要求财物是因为欺骗才交到行为人手里的。取得财物以后隔了一段时间才使用的暴力或威胁，也不会使盗窃变成抢劫。扒手抓起乘客的包后立即推开乘客冲出车厢，暴力用于当场的逃离，按多数规则是抢劫（见 C.4）；一周后偶遇失主时加以恐吓，仍只是盗窃
+  ### C.1(a) 侵占罪与收受赃物罪 | Embezzlement and Receiving Stolen Property
+      规则：侵占罪是合法占有他人财物的人欺诈性地把该财物据为己有。收受赃物罪（receiving stolen property）是明知财物是他人犯罪所得而取得对它的占有或控制，并意图永久剥夺所有人的财产。 / Embezzlement is the fraudulent conversion of the property of another by a person in lawful possession of that property. Receiving stolen property is receiving possession and control of stolen personal property, knowing it to have been obtained by another person through a criminal offense, with the intent to permanently deprive the owner of it.
+    #### 侵占罪的要件
+      [图 elements] 侵占罪的要件
+      [例] 打算补回的十万美元
+      [例] 捐给慈善机构的客户款
+      [例] 理财顾问的谎言
+      [例] 受托人兑现存单
+      [图 timeline] 受托人案中的既遂与数额
+    #### 雇员经手的财物
+      [图 flow] 雇员拿走经手财物的罪名
+      [例] 收银抽屉里的现金
+      [例] 没有进收银机的货款
+      [例] 保险箱里的现金袋
+      [表] 四种取财犯罪的比较（4 行：盗窃、骗取占有、侵占、诈骗取财）
+      [易错点] 骗取占有与侵占的时点：两者的行为人都是经占有人同意拿到财物的，区别在据为己有的故意产生的时间。取得占有以前就怀有这一故意、靠欺骗拿到手的，是骗取占有；合法取得占有以后才起意的，是侵占。题目通常用“一开始就打算”“后来手头拮据”之类的事实交代时点。
+      [易错点] 等额归还与原物归还：侵占的题目常给出“被告打算归还，所以没有犯意”的选项。金钱一旦被挪用，日后归还的只能是等额的另一笔钱，这不是抗辩；事后真的还了，甚至多还了，只影响量刑。能够否定犯意的只有一种情形：行为人借用的是特定物，打算并且有能力很快归还同一件原物。
+    #### 收受赃物罪的要件
+      [图 elements] 收受赃物罪的要件
+    #### 赃物性质的丧失
+      [表] 四种情形下的赃物性质（4 行：卧底警员假装入伙，窃贼偷到车后卖给被告，警方始终没有接管车辆、窃贼被当场抓获后配合警方，照原计划把车送给被告、车主谎报失窃骗取保险金，自己把车卖给以为是赃车的被告、窃贼把车交给与警方合作的线人，线人经营的车行再把车卖给被告）
+      [例] 警方截获后送达的名表
+    #### 与共谋、共犯和事后从犯的区别
+      [图 columns] 围绕同一起犯罪的四种责任
+      [例] 扔给头目的手表
+      [例] 朋友送来的感冒药
+      [补充] 与中国法的对照
+## C.2 合并盗窃罪与财产范围 | Consolidated Theft and Property Subject to Theft
+      规则：MPC 把盗窃、骗取占有、诈骗取财、侵占、勒索和收受赃物合并为一个盗窃罪，多数州的成文法也作了类似的合并，称为合并盗窃罪（consolidated theft）：检方指控盗窃以后，可以用其中任何一种方式来证明。财产的范围扩大到任何有价值的东西；以欺骗、威胁或其他逃避付款的手段取得明知须付费的服务，构成服务盗窃（theft of services）。 / The Model Penal Code, followed in substance by most states, consolidates larceny, embezzlement, false pretenses, extortion, and receiving stolen property into a single offense of theft, which may be proved by evidence of any manner of theft. Property subject to theft is anything of value. Purposely obtaining services known to be available only for compensation, by deception, threat, or other means of avoiding payment, is theft of services.
+    #### 罪名的合并
+      [图 tree] MPC 盗窃罪的行为方式
+    #### 财产的范围
+      [图 nest] MPC 对财产范围的扩大
+      [例] 配方数据与百年松树
+    #### 服务盗窃
+      [例] 吃完之后拒绝付款
+      [例] 拒付搬家费
+      [例] 偷电与假代币
+    #### 取得方式与剥夺故意的放宽
+    #### 分级
+      [图 ladder] MPC 对盗窃的分级
+      [表] 普通法与 MPC 的盗窃规则（10 行：罪名体系、对象、取得行为、骗得占有与骗得所有权、虚假允诺、剥夺的故意、拾得或误拿之后才起意、切下后立即运走的土地附着物、吃饭不付款、逃票、拒付劳务费、收受赃物的认识）
+      [易错点] 题目指定的法律：同一事实在两套规则下的结论可能相反，答题前先看题目指定的是普通法、MPC 还是某条成文法。题目写明普通法的，不能因为行为确实不诚实就认定盗窃成立，仍须逐项核对对象是不是有体动产、有没有带走、取得的是占有还是所有权。题目适用合并盗窃罪的，也不能只说构成盗窃，还要指出是以哪一种方式构成，并核对该方式的要
+      [加州] 加州的盗窃罪：加州把盗窃、侵占和诈骗取财合并为一个盗窃罪（theft）：Cal. Penal Code § 484 在同一条文里列举了这几种取得方式，Cal. Penal Code § 490a 规定其他法律中的 larceny、embezzlement 和 stealing 一律读作 theft。合并只免去了检
+## C.3 伪造罪 | Forgery
+      规则：伪造罪（forgery）是怀着欺诈的故意，制作或者实质性地篡改一份具有表面法律意义（apparent legal significance）的文书，使文书本身成为虚假的。文书制作完成即既遂，不要求有人受骗。把伪造的文书当作真实的文书拿出来使用，是另一个罪名，即行使伪造文书（uttering）。 / Forgery is the false making or material alteration, with intent to defraud, of a writing which, if genuine, would have apparent legal significance. The writing itself must be false, not merely its contents, and the crime is complete upon the making; no one need be defrauded. Uttering is offering a forged writing as genuine, knowing it to be false, with intent to defraud.
+      [图 elements] 伪造罪的要件
+    #### 制作与篡改
+    #### 文书的虚假与内容的虚假
+      [图 columns] 文书虚假与内容虚假
+    #### 表面法律意义
+      [例] 仿造的名人信件
+    #### 欺诈的故意与既遂
+      [例] 添零的支票
+    #### 行使伪造文书
+      [图 timeline] 一张伪造支票上的三个罪名
+      [例] 冒签支票购物
+    #### MPC 的规定
+      [例] 印制奢侈品商标
+      [易错点] 内容不实的真实文书：选择题常把“文件里写了假话”与伪造混在一起。用自己的真名签发一份内容不实的合同、发票或证明，用自己的账户开出空头支票，都不是伪造，因为文书确实出自署名人之手。这类行为按诈骗取财或空头支票罪处理。伪造要求文书在出处或完整性上是假的，例如冒签、涂改、越权填写。
+      [补充] 与中国法的对照
+
+===== C-2.md =====
+## C.4 抢劫罪 | Robbery
+      规则：抢劫罪（robbery）是使用暴力，或者以立即伤害人身相威胁，从他人的身上或面前取走其财物的盗窃。它要求盗窃罪的全部要件，另加两项：财物取自被害人的身上或面前；取得财物靠的是暴力或威胁。 / Robbery is larceny from the person or presence of another by force or intimidation: a trespassory taking and carrying away of the personal property of another, from the other's person or presence, by force or by threat of immediate death or serious bodily injury, with the intent to permanently deprive the other of the property.
+      [图 elements] 抢劫罪的构成
+    #### 五个要件
+    #### 暴力
+      [图 columns] 取财的方式与罪名
+      [例] 地铁里的扒手
+      [例] 长椅上醉倒的人
+      [例] 争夺挎包
+      [例] 打架之后拿走钱包
+    #### 暴力发生的时间
+      [图 timeline] 暴力发生的时间与罪名
+      [例] 逃出店门时打倒店员
+    #### 威胁
+      [图 flow] 以威胁取财的定性
+      [例] 口袋里的“枪”
+      [例] 识破玩具枪的店员
+      [例] 砸车的威胁
+    #### 身上或面前
+      [例] 锁在卧室里的屋主
+    #### 既遂与未遂
+      [例] 杂货店里空手逃走
+    #### 被包含的罪名与合并
+      [例] 抓走公文包
+      [例] 暗巷里的老板与员工
+      [图 relation] 暗巷一案的两个抢劫罪
+      [图 columns] 罪名的合并与并罚
+    #### 与敲诈勒索、诈骗取财的区别
+      [表] 抢劫罪、敲诈勒索与诈骗取财的区别（5 行：取财手段、威胁的内容、伤害的时间、财物如何取得、被害人交出财物的原因）
+      [例] 短信里的两项威胁
+    #### MPC 的抢劫罪
+      [易错点] 把说谎当作诈骗取财：行为人谎称有枪、拿玩具枪冒充真枪，题目往往强调他“说了谎”，错误选项据此定诈骗取财。判断的依据是被害人交出财物的原因。被害人因为害怕马上受到伤害而交出财物的，是抢劫；被害人相信了虚假的陈述、自愿转移所有权的，才是诈骗取财。
+      [易错点] 威胁的内容与时间：“不给钱就砸你的车”“不给钱就公开你的丑事”“明天不给钱就打断你的腿”，都不成立抢劫罪。前两句威胁的不是人身，第三句的伤害不是立即发生，三种情形都按敲诈勒索处理。只有以立即伤害人身或者毁掉住宅相威胁，并当场从被害人的身上或面前取财，才是抢劫。
+      [易错点] 抢劫罪与其组成部分重复定罪：选项把抢劫罪与盗窃罪、攻击罪或殴击罪并列为“均可定罪”的，通常是错的。用来完成抢劫的取财、威胁和暴力都并入抢劫罪；抢劫未遂同样吸收其中的攻击罪。能够单独定罪的只有抢劫完成之后另行施加的暴力，以及针对另一名被害人的抢劫。
+      [易错点] 被害人没有害怕：被害人识破了假枪，或者为了配合警方而交出财物的，抢劫罪不既遂，但结论不是无罪，更不是诈骗取财。行为人已经着手实行，成立抢劫未遂。反过来，枪是假的而被害人信以为真的，抢劫罪既遂。
+      [加州] 加州的抢劫罪：加州刑法典把抢劫罪定义为以暴力或恐惧为手段，违背他人的意愿，从其身上或紧邻的范围内取走其占有的动产（Cal. Penal Code § 211）。与普通法相比有三点不同： / 在有人居住的住宅内抢劫，抢劫公共交通工具的驾驶员或乘客，抢劫正在使用或刚用完自动取款机的人，是一级抢劫；其余是二级（Cal.
+      [补充] 与中国法的对照
+## C.5 入室盗窃 | Burglary
+      规则：普通法上的入室盗窃（burglary）是在夜间破门进入他人的住宅，进入时意图在屋内实施重罪。现代成文法大多取消了破门、住宅和夜间的限制，只要求不法进入或滞留于建筑物，并意图在其中实施犯罪。 / At common law, burglary is the breaking and entering of the dwelling of another at nighttime with the intent to commit a felony therein. Modern statutes generally define burglary as an unlawful or unprivileged entry into, or remaining in, a building or other structure with the intent to commit a crime therein.
+      [图 elements] 普通法入室盗窃的五个要件
+    #### 破门
+      [图 tree] 破门的认定
+      [例] 冒充查表员
+      [例] 敞开的大门
+      [例] 石头下的备用钥匙
+      [例] 聚会客人与壁橱
+      [图 timeline] 聚会客人在哪一步破门
+      [例] 偷完东西砸窗逃走
+    #### 进入
+      [图 columns] 什么算进入
+      [例] 伸进窗户的手臂
+      [例] 窗台上的一条腿
+    #### 他人的住宅
+      [例] 废弃空屋里的赃款
+    #### 夜间
+      [例] 黄昏时分
+    #### 进入时的重罪故意
+      [例] 躲雨之后起意
+      [例] 取回被偷的电脑
+      [例] 订婚戒指的归属
+    #### 既遂与合并
+      [图 timeline] 入室盗窃的既遂时点
+    #### 现代成文法与 MPC
+      [表] 入室盗窃的普通法、现代成文法与 MPC（5 行：进入方式、场所、归属、时间、进入时的故意）
+      [表] 进入商店行窃的三种情形（3 行：营业时间从正门进入购物区，意图偷窃、营业时间进入“员工专用”的库房行窃、躲在店内，等打烊后出来行窃）
+      [例] 营业中的便利店
+      [易错点] 罪名中的“盗窃”二字：入室盗窃不以偷东西为要件，也不以屋内的罪得逞为要件。夜间破门进入他人住宅意图强奸或杀人的，进门时入室盗窃即已既遂。反过来，进屋偷了东西也不一定是入室盗窃：进入时没有重罪故意的，只成立盗窃罪和刑事侵入。
+      [易错点] 按普通法作答时漏查要件：题目写明适用普通法时，五个要件要逐一核对。常见的缺项有四种： / 缺任何一项，答案都是不成立入室盗窃，再看盗窃罪或刑事侵入是否成立。
+      [易错点] 受邀进屋的人：受邀进屋的人也可能犯入室盗窃。客人擅自打开屋内关着的房门或壁橱门，进入许可范围以外的部分，并且当时意图在里面实施重罪的，成立入室盗窃。客人只是走进敞着门的房间顺手拿走东西，或者只打开抽屉、首饰盒的，没有破门，只成立盗窃罪。
+      [易错点] 把入室盗窃与屋内的罪合并：选项说“盗窃并入入室盗窃，只定一罪”，或者说“没有偷到东西，所以只是入室盗窃未遂”的，都不对。入室盗窃在进入时已经既遂，它与屋内实施的盗窃、抢劫或其未遂各自独立，可以并罚。只有 MPC 原则上不允许两罪并定。
+      [加州] 加州的入室盗窃：加州刑法典规定，意图实施盗窃或任何重罪而进入房屋、房间、公寓、商店、仓库或其他建筑物的，构成入室盗窃（Cal. Penal Code § 459）。与普通法相比： / 侵入有人居住的住宅是一级入室盗窃，其余是二级（Cal. Penal Code § 460）。 / 白天从正门进入营业中的商店，进门时
+      [补充] 译名与中国法的对照
+## C.6 刑事侵入 | Criminal Trespass
+      规则：刑事侵入（criminal trespass）是没有许可，也没有法律上的特权，故意进入或滞留于他人的土地或建筑物。MPC 和多数成文法要求行为人明知自己无权进入。它不要求行为人意图在里面实施其他犯罪，这是它与入室盗窃的区别。 / Criminal trespass is intentionally entering or remaining on the land or in the building of another without license or privilege; the MPC and most statutes require that the actor know he is not licensed or privileged to do so. Unlike burglary, it requires no intent to commit a crime inside.
+      [图 flow] 无权进入之后的罪名
+    #### 进入与滞留
+    #### 许可的范围
+      [图 columns] 进入的许可及其范围
+      [例] 受托看房的邻居
+      [图 relation] 看房一案的许可链
+      [例] 撬开卧室门的看房人
+    #### 明知与积极抗辩
+      [图 elements] MPC 刑事侵入的三项积极抗辩
+      [例] 废弃厂房里的摄影师
+    #### 与入室盗窃的衔接
+      [例] 酒店地下室里过夜
+      [图 timeline] 酒店地下室一案的分段分析
+      [易错点] 把进入后的犯罪算作入室盗窃：按普通法判断入室盗窃，只看进入那一刻的心态。为了躲雨、睡觉、取暖而闯入，事后在屋里偷了东西、打了人的，是刑事侵入加上盗窃罪或殴击罪。选项以“他毕竟撬了门”或者“他最后确实偷了东西”为由认定入室盗窃的，忽略了同时性。
+      [易错点] 获准进入的人：先看许可有没有附加限制，再看行为有没有超出。房主交出钥匙而没有设限的，受托人在屋里招待客人不是刑事侵入，客人的进入也合法。房主明确划出禁区的，闯入禁区才是无权进入；此时如果带着犯罪故意打开禁区的门，成立的是入室盗窃。
+## C.7 强奸罪 | Rape
+      规则：普通法上的强奸罪（rape）是男子违背女子的意愿，以暴力或暴力威胁与妻子以外的女子性交。强奸罪是一般故意犯罪，对同意的认识错误必须合理才是抗辩。法定强奸（statutory rape）是与未达法定同意年龄的人性交，对方是否同意无关紧要，多数州对年龄实行严格责任。 / At common law, rape is unlawful sexual intercourse with a woman, not the defendant's wife, by force or threat of force and without her consent. Rape is a general intent crime, so only an honest and reasonable mistake as to consent is a defense. Statutory rape is sexual intercourse with a person under the age of consent; consent is irrelevant and, in most jurisdictions, even a reasonable mistake as to age is no defense.
+      [图 columns] 强奸罪定义的三个版本
+    #### 普通法的要件
+    #### 现代成文法与 MPC
+      [图 elements] MPC（1962 年）强奸罪的四种情形
+    #### 以欺骗取得的同意
+      [表] 两类欺诈对同意的效力（2 行：事实欺诈（fraud in the factum）、诱因欺诈（fraud in the inducement））
+      [例] 谎称医疗检查
+      [例] 冒充富豪并许诺结婚
+    #### 犯意与对同意的认识错误
+      [图 ladder] 三个罪名对认识错误的态度
+      [例] 对同意的不合理误信
+    #### 法定强奸
+      [图 flow] 法定强奸的判断
+      [例] 酒吧里的假驾照
+      [易错点] 把一切欺骗都当作无效的同意：行为人撒了谎，不等于同意无效。只有使对方不知道正在发生性交的欺骗才否定同意。对方知道是性交，只是被婚约、身份、金钱方面的谎言打动的，同意有效，不成立强奸罪。
+      [易错点] 三个罪名的错误规则相互套用：对同意的错误与对年龄的错误适用不同的规则。强奸罪中对同意的误信，合理才是抗辩；法定强奸中对年龄的误信，在多数州再合理也不是抗辩；意图强奸的攻击罪和强奸未遂是特定故意犯罪，真诚的误信就够。选项说“强奸罪是严格责任犯罪”，或者说“法定强奸的被告合理地相信对方已成年，所以无罪”，按多数规则都是错的。
+      [加州] 加州：合理的年龄错误是抗辩：加州的法定强奸是与未满 18 岁 的未成年人非法性交（Cal. Penal Code § 261.5）。加州属于少数：被告真诚而合理地相信对方已满 18 岁的，构成抗辩（People v. Hernandez）。这一抗辩不适用于对未满 14 岁 的儿童实施猥亵行为的罪名（Cal. Penal Cod
+      [补充] 相关规则的位置
+      [补充] 与中国法的对照
+## C.8 攻击罪与殴击罪 | Assault and Battery
+      规则：殴击罪（battery）是不法地对他人的身体施加力量，造成身体伤害或者冒犯性的接触。攻击罪（assault）有两种形态：殴击未遂；或者故意以言语之外的举动，使他人合理地预期自己即将受到身体伤害。 / Battery is the unlawful application of force to the person of another, resulting in bodily injury or an offensive touching. Assault is either (1) an attempt to commit a battery or (2) the intentional creation, other than by mere words, of a reasonable apprehension in the mind of the victim of imminent bodily harm.
+      [图 tree] 攻击罪与殴击罪的结构
+    #### 殴击罪
+      [例] 拐杖与奶茶
+      [例] 帽子与背包
+    #### 攻击罪的两种形态
+      [表] 殴击罪与攻击罪两种形态的比较（3 行：殴击罪、攻击罪：殴击未遂、攻击罪：使人预期受害）
+      [图 flow] 没有发生接触时攻击罪的判断
+      [例] 从背后扔石头
+      [例] 卡壳的手枪
+      [例] 空枪指人
+      [例] 隔街放狠话
+    #### 未遂形态与特定故意
+      [例] 楼顶扔下的砖头
+    #### 合并与参与人
+      [例] 团长与小丑
+      [图 relation] 团长、小丑与观众
+    #### 与侵权法和 MPC 的区别
+      [表] 刑法与侵权法在殴击和攻击上的异同（5 行：殴击的心态、没有接触时的责任形态、从背后出手落空，对方毫不知情、紧贴身体的物品、没有造成伤害的冒犯性接触）
+      [易错点] 被害人没有察觉：被害人背对着行为人、没有看见也没有听见时，先分清行为人想做什么。真想打中而没有打中的，是殴击未遂，不需要被害人察觉，攻击罪成立。只想吓唬而对方毫不知情的，没有人产生预期，攻击罪不成立。已经打中的，是殴击罪，同样不问被害人事先是否察觉。
+      [易错点] 给殴击罪加上特定故意：殴击罪是一般故意犯罪。选项称检方必须证明被告“意图伤害被害人”或者具有“特定故意”的，是错误的表述。要求特定故意的是殴击未遂，以及意图强奸、意图杀人之类的加重攻击。
+      [易错点] 幕后指使者的罪名：指使他人打人而对方照做的，指使者不是“只成立教唆罪”，教唆已经并入既遂的殴击罪；也不需要借助转移故意。他是共犯，与动手的人按同一罪名处罚。在普通法和多数州，两人事先达成的合意还可以另行成立共谋罪，与殴击罪并罚。
+      [加州] 加州的攻击罪：加州刑法典把攻击罪定义为“不法地企图对他人的身体施加暴力伤害，并且具有这样做的现实能力”（Cal. Penal Code § 240），只承认殴击未遂这一种形态。行为人没有现实能力的，例如枪里没有子弹，又没有把枪当棍棒使用，不成立攻击罪；持枪威吓可以按另外的罪名处罚（Cal. Penal Code 
+      [补充] 与中国法的对照
+
+===== C-3.md =====
+## C.9 绑架与非法拘禁 | Kidnapping and False Imprisonment
+      规则：非法拘禁（false imprisonment）是没有法律授权、未经有效同意而限制他人的行动自由。绑架（kidnapping）在非法拘禁之外，还要求移动被害人，或者把被害人藏匿在隐蔽的处所。MPC 对绑架的要求更高：移动或拘禁须达到法定的程度，并且出于四种法定目的之一。 / False imprisonment is the unlawful confinement of a person without valid consent. Kidnapping is unlawful confinement plus either movement of the victim or concealment in a secret place. Under the MPC, kidnapping requires unlawfully removing the victim from his residence or business, or a substantial distance from where he is found, or confining him for a substantial period in a place of isolation, for ransom, to facilitate a felony, to inflict bodily injury or terror, or to interfere with a governmental function.
+      [图 nest] 非法拘禁、绑架与加重绑架
+    #### 非法拘禁的要件
+      [图 elements] 非法拘禁的四个要件
+    #### 拘禁
+      [例] 拦在门口与逼入角落
+    #### 不法与有效同意
+    #### 犯意与事实认识错误
+      [例] 警报响起后的留置
+      [例] 养老院里的访客
+    #### 绑架的三种定义
+      [表] 非法拘禁与绑架的三种定义（4 行：非法拘禁、早期普通法的绑架、现代多数规则的绑架、MPC 的绑架）
+      [例] 骗进地下室
+      [例] 废弃仓库与赎金
+    #### 附随于其他犯罪的移动
+      [图 columns] 抢劫、强奸过程中的移动
+      [例] 押到金库门口的柜员
+      [例] 后屋的保险箱与车上的人质
+    #### 被害人的同意与假绑架
+      [例] 自导自演的绑架电话
+    #### 绑架的犯意与相关规则
+    #### 跨州犯罪的属地管辖
+      [例] 跨州关押与越界开枪
+      [例] 红灯路口的劫车
+      [图 timeline] 跨州劫车：管辖与绑架的成立
+      [易错点] 把拘禁等同于上锁：“房门没有锁，被害人随时可以走”“被害人是自己走进房间的”这类说法不足以排除拘禁。被害人因为害怕受到伤害而不敢离开，或者被骗进去之后才发现出不来，都是拘禁。不构成拘禁的是被害人确有其他去路，或者行为人只是不让被害人进入某处。
+      [易错点] 把 MPC 的目的要件套用到多数规则：勒索赎金、便于实施重罪等目的是 MPC 绑架的要件，在现代多数规则下只是加重情形。按多数规则，行为人没有任何特别目的，只要不法拘禁并移动或藏匿了被害人，普通绑架就成立。反过来，题目指明适用 MPC 时，只有移动而没有四种目的之一的，不成立绑架。
+      [易错点] 侵权法与刑法的非法拘禁：两者都不要求房门上锁，都不承认受胁迫的“同意”。区别在于：侵权法要求原告当时知道自己被拘禁，或者因拘禁受到实际损害（见 torts:A.3），刑法的要件里没有这一项。侵权法的题目多围绕店主的调查性留置特权展开（见 torts:B.2(c)），刑法的题目则着重于限制有没有法律授权、被害人的顺从是不是有
+      [加州] 加州的绑架与非法拘禁：加州刑法典把非法拘禁定义为不法侵害他人的人身自由（Cal. Penal Code § 236），以暴力、威胁、欺诈或欺骗实施的可按重罪处罚（Cal. Penal Code § 237）。普通绑架是以暴力或其他使人恐惧的手段劫持、扣留他人，并把他带到另一国、另一州、另一县或同一县的另一处（Cal. P
+      [补充] 与中国法的对照
+## C.10 放火罪 | Arson
+      规则：普通法上的放火罪（arson）是恶意焚烧他人的住宅。恶意包括故意焚烧和轻率漠视明显的起火风险；焚烧要求建筑本身的材料被火烧焦。现代成文法把对象扩大到其他建筑物和财产，把爆炸造成的损害包括进来，并处罚为骗取保险金而烧自己财产的行为。 / At common law, arson is the malicious burning of the dwelling of another. Malice requires an intent to burn or a reckless disregard of an obvious risk that the structure will burn; burning requires some charring of the structure itself. Modern statutes extend arson to other structures and property, to damage caused by explosion, and to burning one's own property to defraud an insurer.
+      [图 elements] 普通法放火罪的四个要件
+    #### 恶意
+      [图 ladder] 行为人的心态与放火罪的恶意
+      [例] 木屋里的火堆
+      [例] 撞断加油机
+      [图 tree] 撞断加油机案的两项罪名
+      [例] 掉进干草堆的烟蒂
+    #### 焚烧
+      [图 columns] 普通法上的焚烧
+      [例] 被扑灭的燃烧瓶
+    #### 住宅
+    #### 他人的
+      [例] 烧掉自己的空房骗保
+    #### 现代成文法与 MPC
+      [表] 放火罪在普通法、现代成文法与 MPC 下的范围（4 行：心态、行为与损害、对象、归属）
+    #### 与其他罪名的关系
+    #### 恶意毁坏财物
+      [例] 砸碎橱窗的石头
+      [易错点] 把恶意理解为想烧房子：“被告没有烧毁建筑的意图，所以不成立放火罪”这一说法是错的。恶意不要求特定故意，意识到明显的起火风险而置之不顾就够了。相反的错误是把一切引起火灾的行为都算作放火：行为人根本没有意识到风险的，只是过失。事实里的“明知”“被警告过”等字样，表明行为人意识到了风险。
+      [易错点] 普通法与成文法的范围：烧自己的房屋、烧商店或仓库、只炸不烧，在普通法下都不是放火罪，在多数州的现代成文法下都可以是。同一组事实的结论取决于题目适用的法律，作答前先确认题目是要求按普通法，还是给出了法条。
+      [加州] 加州的放火罪：加州的放火罪是故意且恶意地（willfully and maliciously）点燃、烧毁任何建筑物、林地或财产（Cal. Penal Code § 451），对象不限于住宅，也不限于他人的建筑。烧自己的动产原则上不算放火，但意图欺诈，或者因此伤及他人或他人财产的除外。 / 轻率地引起火灾在加州不是
+      [补充] 与中国法的对照
+## C.11 持有型犯罪 | Possession Offenses
+      规则：持有型犯罪（possession offenses）由成文法规定，处罚对毒品、非法武器等违禁品的支配和控制。持有可以是实际持有或推定持有，可以由一人单独持有或数人共同持有。被告必须知道该物品在自己的控制之下，并且知道它是什么，但不必知道持有它违法。持有还须是自愿行为：被告有意取得了该物品，或者知道自己控制着它并有足够的时间终止持有。 / Possession offenses punish knowing dominion and control over contraband. Possession may be actual or constructive, sole or joint. The defendant must be aware that he possesses the item and of its nature, but need not know that possession is illegal. Possession is a voluntary act only if the possessor knowingly procured or received the item, or was aware of his control of it for a sufficient period to have been able to terminate his possession.
+      [图 flow] 判断持有是否成立
+    #### 支配和控制
+      [图 columns] 持有的三种形态
+      [例] 手套箱里的枪和毒品
+      [例] 茶几上的毒品
+    #### 持有作为自愿行为
+      [例] 扔到床上的手枪
+      [例] 递到手里的一小包
+      [图 timeline] 接过海洛因之后的四个时点
+    #### 两项明知
+      [例] 被塞进背包的海洛因
+      [例] 当成面粉的白色粉末
+    #### 管制物质类似物
+      [图 tree] 类似物案件中明知的证明
+      [例] “浴盐”案的陪审团指示
+    #### 与其他罪名的关系
+      [易错点] 在场或靠近不等于持有：“毒品是在被告乘坐的车里找到的”“被告当时就在放着毒品的房间里”这类事实不足以认定持有。持有要求被告知道物品存在，并有支配它的能力和意图。共同持有也是如此：每一个被认定持有的人都要有自己的知情和控制。
+      [易错点] 不知道物品的性质与不知道违法：真诚地把可卡因当成面粉，是对物品性质的事实认识错误，否定明知。知道是海洛因而不知道海洛因受管制，或者以为某种新型毒品“法律还没有管”，是法律认识错误，不是抗辩。类似物案件的第二条证明途径正是这一区分的体现。
+      [易错点] 把持有型犯罪当作严格责任：法条没有写“明知”，不等于不要求明知。对处罚较重的持有型犯罪，法院通常要求被告知道使其行为违法的事实。选项用“被告客观上持有了违禁品”或者“一般人都知道这种东西违法”来支持定罪的，忽略了被告本人的明知。
+      [加州] 加州的持有毒品罪：加州的持有管制物质罪（Cal. Health & Safety Code § 11350、Cal. Health & Safety Code § 11377）要求四点：被告持有管制物质；知道它存在；知道它是管制物质；数量达到可供使用的量（usable amount），残留的痕迹不够。被告不必知道具体
+      [补充] 与中国法的对照
+
+===== D-1.md =====
+# D 未完成罪 | Inchoate Offenses
+      导语：未完成罪（inchoate offenses）处罚目标犯罪完成之前的行为，共三种：未遂、共谋和教唆。三者都要求特定故意，区别在于各自处罚什么行为、在哪个时点成立、目标犯罪既遂以后是否并入既遂罪。本章先讲未遂及其放弃抗辩和不能犯，再讲共谋的要件、共谋者对同伙犯罪的责任和退出，最后两节是 D.4 和 D.5。因帮助或鼓励他人犯罪而承担的责任放在 E。
+      [图 columns] 三种未完成罪
+      [图 timeline] 从起意到既遂：刑事责任产生的时点
+    #### 特定故意
+    #### 合并
+      [表] 普通法与 MPC 的主要分歧（10 行：未遂的行为门槛、未遂的放弃、不能犯、共谋的主体、共谋的外显行为、同伙实施的犯罪、共谋与既遂罪、退出共谋、教唆的成立、教唆的放弃）
+    #### 分析顺序
+      [补充] 与中国法的对照
+## D.1 未遂 | Attempt
+      规则：被告怀有实施某一犯罪的特定故意，实施了超出单纯预备的外显行为，而犯罪最终没有完成的，构成该罪的未遂。外显行为须达到的程度，MPC 和多数州采实质步骤标准，普通法采接近标准。 / A person is guilty of attempt if, with the specific intent to commit a crime, he commits an overt act that goes beyond mere preparation but fails to complete the crime. Under the Model Penal Code and in most states, the act must be a substantial step strongly corroborative of the actor's criminal purpose; at common law, it must come dangerously close to completion.
+      [图 elements] 未遂的两个要件
+    #### 特定故意
+      [例] 只想打断一条腿
+      [例] 猛踩油门吓唬同事
+      [例] 闹市醉酒飙车
+      [例] 抢劫中手枪走火
+      [图 flow] 谋杀既遂与谋杀未遂的心态
+      [表] 既遂与未遂要求的心态（5 行：谋杀、非故意杀人、法定强奸、殴击罪、放火罪）
+      [例] 误信对方已经成年
+      [例] 利用表兄杀行长
+    #### 越过预备的外显行为
+      [例] 踩点与定制的液压钳
+      [例] 开车搜寻出纳员
+      [图 timeline] 预备与未遂的界线
+      [例] 约定十天后交易
+    #### 与既遂罪的关系
+      [易错点] 想重伤而没有打死：题目的事实是被告想重伤对方而对方没有死亡的，“谋杀未遂”这一选项是错的。谋杀既遂有四种心态，谋杀未遂只有一种，即杀人的故意。重伤故意、极端漠视人命和重罪谋杀规则，都只在被害人死亡时才能支持谋杀罪。
+      [易错点] 用既遂罪的心态认定未遂：法定强奸、放火罪、殴击罪的既遂分别只要求严格责任、恶意和一般故意，它们的未遂却都要求特定故意。选项说“该罪不要求犯意，所以它的未遂也不要求”的，是把既遂罪的心态搬到了未遂上。
+      [易错点] 非法逮捕不是无罪的理由：警察没有逮捕令，又没有紧急情况或住户的同意，进入住宅实施逮捕的，违反第四修正案（Payton v. New York）。后果是排除在住宅内取得的物证和陈述，不是撤销指控：非法逮捕本身从不妨碍追诉和定罪（Ker-Frisbie 规则，Frisbie v. Collins；另见 United State
+      [加州] 加州的未遂：Cal. Penal Code § 21a 把未遂定义为两个要件：实施该罪的特定故意，以及朝向实施该罪的“直接但未奏效的行为”（direct but ineffectual act）。行为须超出单纯预备；加州法院认为，犯意已经清楚表明的，轻微的推进行为也可以满足要求（People v. Superi
+  ### D.1(a) 未遂的放弃抗辩 | Abandonment as a Defense to Attempt
+      规则：普通法和多数法域不承认放弃抗辩：行为一旦越过预备，未遂即告成立，此后收手不影响定罪。MPC 和采纳这一规则的州把放弃作为积极抗辩，条件是被告自愿而完全地放弃了犯罪目的。 / At common law, abandonment is not a defense once the defendant has gone beyond mere preparation. Under the Model Penal Code, it is an affirmative defense that the defendant abandoned the effort to commit the crime or otherwise prevented its commission, under circumstances manifesting a complete and voluntary renunciation of his criminal purpose.
+      [图 flow] 放弃抗辩的判断
+    #### 普通法的立场
+      [例] 没有倒掉的毒酒
+      [图 timeline] 毒酒案的两条责任线
+    #### MPC 的放弃抗辩
+      [例] 把汽油倒进下水道
+    #### 自愿与完全
+      [图 columns] 放弃的动机与抗辩的成立
+      [例] 看见警车后收手
+      [例] 改天再来或换一家
+      [例] 踩点后改去邻市的银行
+    #### 放弃抗辩的范围
+      [易错点] 先看题目指定的法：各法域对未遂放弃的做法并不统一。题目写明普通法的，放弃不是抗辩；写明 MPC 的，才分析放弃是否自愿而完全。两种法下结论相同的情形也很常见：因为害怕被捕、推迟作案或改换目标而停手的，无论按哪一种法都成立未遂。
+## D.2 不能犯：事实不能与法律不能 | Factual and Legal Impossibility
+      规则：事实不能不是抗辩：被告意图实施犯罪并越过了预备，只因他不知道的事实而无法得逞的，仍成立未遂。法律不能是抗辩：被告想做的事即使完全按他的设想完成也不构成犯罪的，不成立未遂。这两条规则同样适用于共谋和教唆。 / Factual impossibility is not a defense: a defendant who intends to commit a crime and takes the required step toward it is guilty of attempt even though facts unknown to him make completion impossible. Legal impossibility is a defense: if the conduct the defendant intended would not be a crime even if completed exactly as he planned, he cannot be convicted of attempting it.
+      [图 flow] 事实不能与法律不能的检验
+    #### 判断方法
+    #### 事实不能
+      [例] 射程不够的手枪
+      [例] 假可卡因的两名卖方
+      [图 relation] 假可卡因交易中的两名卖方
+      [例] 卧底出售的“赃物”
+    #### 法律不能
+      [例] 烧自己的仓库
+      [图 columns] 对法律的两种相反的误解
+    #### 混合型法律不能
+      [图 tree] 不能犯的分类
+    #### 共谋与教唆中的不能犯
+      [例] 雇到的杀手是卧底
+      [易错点] 按合理人的认识判断：选项说“合理人会知道手枪打不了这么远”或者“合理人不会知道”，都答非所问。不能犯和未遂的特定故意只看被告本人的认识：他是否相信自己能够得逞，并且意图得逞。
+      [易错点] 把缺少故意当作事实不能：卖方明知货物是假的，不成立贩毒未遂，原因是没有贩毒的特定故意。不能因为“事实不能不是抗辩”就认定他也成立未遂。分析时先确认特定故意和越过预备的行为，再看犯罪为什么没有完成。
+      [易错点] 笼统地说“不能犯不是抗辩”：事实不能不是抗辩，法律不能是抗辩。选项只笼统地写“不能犯不是抗辩”（impossibility is not a defense）的，表述不准确；另有选项完整写出犯罪的各个要件并得出有罪结论的，应选后者。
+      [补充] 固有不能
+## D.3 共谋 | Conspiracy
+      规则：共谋是两个或两个以上的人为实施犯罪而达成的协议。被告须有达成协议的故意和实现犯罪目标的故意。普通法上协议达成即成立，多数法域如今还要求任一共谋者实施一个外显行为。共谋不与目标犯罪合并；共谋者还要对同伙为推进共谋而实施的、可以合理预见的犯罪负责。 / A conspiracy is an agreement between two or more persons to commit a crime, made with the intent to agree and the intent to achieve the unlawful objective. At common law the crime is complete upon agreement; most jurisdictions now also require an overt act in furtherance by any conspirator. Conspiracy does not merge into the completed offense, and each conspirator is liable for the reasonably foreseeable crimes a co-conspirator commits in furtherance of the conspiracy.
+      [图 elements] 共谋的构成要件
+    #### 协议
+      [例] 包装相同的两箱可卡因
+      [例] 九次盗窃只参加三次
+    #### 两个故意
+      [例] 同伙瞒着带枪
+    #### 双边说与单边说
+      [表] 协议相对方的情形与共谋的成立（6 行：唯一的相对方是假意同意的卧底警察或线人、唯一的相对方因精神失常而没有真实的犯意、三人达成协议，其中一人是卧底、相对方有真实的犯意，但享有外交豁免或作证豁免、其余同谋者在同一审判中全部被判无罪、相对方另案被判无罪、未被起诉、在逃或已死亡）
+      [例] 与卧底警察约定走私
+      [例] 享有外交豁免的同伙
+    #### 外显行为
+      [例] 合法买来的地图
+      [图 columns] 共谋的外显行为与未遂的实质步骤
+    #### 与目标犯罪不合并
+    #### 对同伙犯罪的责任
+      [图 elements] Pinkerton 责任的条件
+      [例] 留在家中接应的同伙
+    #### 共谋的存续
+    #### 退出
+      [图 timeline] 退出共谋的时点与效果
+      [例] 作案前一天通知退出
+      [例] 留下字条和车钥匙
+      [例] 早已退回的建材
+      [图 timeline] 建材案：共谋在哪一刻成立
+      [易错点] 普通法下容易答反的三处：普通法下的共谋有三处容易答反：不要求外显行为，协议达成即成立；不与目标犯罪合并，可以与既遂罪并罚；退出不能免除共谋罪本身，只切断对同伙此后犯罪的责任。MPC 在这几处几乎都相反：采单边说，一般要求外显行为，不采 Pinkerton 规则，挫败共谋的放弃可以免除共谋罪，目标全部实现时共谋并入既遂罪。分
+      [易错点] 把未遂的门槛用在共谋上：选项以“被告尚未迈出实质步骤”（substantial step）为由否定共谋的，是把未遂的要件搬到了共谋上。共谋只要求协议，至多再加一个外显行为，打电话、付定金这样的预备行为已经足够。
+      [易错点] 与卧底达成协议后的罪名：在采双边说的法域，被告只与卧底警察达成协议的，不成立共谋；行为离既遂尚远的，也不成立未遂。结论却不一定是无罪：被告主动提议犯罪的，提议本身已经构成教唆（见 D.5）。
+      [加州] 加州的共谋：加州的共谋规定在 Cal. Penal Code § 182。Cal. Penal Code § 184 要求任何共谋都必须有一个外显行为，协议本身不够，没有 MPC 那样的重罪例外。加州沿用双边说，唯一的相对方是假意同意的政府人员的，不成立共谋。被告在任何外显行为实施之前退出的，不成立共谋；此后退
+
+===== D-2.md =====
+## D.4 共谋的主体与结构 | Parties to and Structures of Conspiracy
+      规则：共谋至少要有两个参与者，但并非任何二人之间的协议都可以定共谋。目标犯罪按定义必须由两人共同实施的，仅这两人之间的协议不另定共谋，这是 Wharton 规则。法律为保护某一类人而设立的罪名，受保护者不成立该罪的共谋。多名参与者属于一个共谋还是几个共谋，取决于他们有没有共同的目标、是否相互依存。 / Under Wharton's Rule, an agreement by two persons to commit a crime that by definition requires two participants cannot be prosecuted as a conspiracy unless more persons take part than the crime requires. A member of the class that a statute is designed to protect cannot be convicted of conspiring to violate it. Separate agreements form a single conspiracy only when the participants share a common objective and each knows that the venture's success depends on the others.
+      [图 tree] 共谋的主体与结构
+    #### 共谋的参与者
+    #### Wharton 规则
+      [例] 二人约定决斗
+    #### 受保护者规则
+      [图 flow] 受保护者规则的适用步骤
+      [例] 未达同意年龄的女友
+      [例] 向卧底求购
+      [表] Wharton 规则与受保护者规则的区别（6 行：针对的犯罪、典型罪名、二人之间的协议、第三人加入协议、教唆与共犯责任、MPC 的立场）
+    #### 共谋的个数
+    #### 链条式共谋
+      [例] 互不相识的上下游
+      [例] 快餐连锁店的贩毒链
+      [图 relation] 快餐连锁店的贩毒链：一个共谋
+    #### 轮辐式共谋
+      [例] 中介与三名借款人
+      [图 relation] 没有轮辋的轮辐：三个共谋
+      [例] 分销同一批赃物
+      [表] 共谋的三种结构（5 行：形态、成员之间、共谋的个数、对同伙犯罪的责任、代表判例）
+      [易错点] 买方与贩卖罪：选择题中常见的错误选项是“买方促成了交易，所以是贩卖罪的共犯”或者“买方开口求购即构成教唆”。买方是这类交易的必要参与方，法律只处罚出售一方，买方不因卖方的罪名受罚，但可以另行构成持有型犯罪。
+      [易错点] 法定强奸共谋的撤销理由：成年人与未达同意年龄者约定发生性关系，双边说下共谋不成立，理由只有受保护者规则。“未成年人没有共谋的能力”不对，她可以共谋盗窃。“适用 Wharton 规则”也不对：该规则针对双方都可罚的犯罪，而法定强奸只处罚成年人，也不以未成年人的同意为要件。反过来，通奸、重婚、决斗的双方都可罚，适用的是 Wha
+      [易错点] 互不相识与同一个中心人物：成员互不相识、从未联络，不妨碍他们属于同一个链条式共谋。几个人都与同一个中心人物打交道，也不足以把他们连成一个共谋。两种情形的判断标准都是共同利益。选项把共谋的主观要件说成一般故意的，同样是错的：每个成员都必须有达成协议并实现犯罪目标的特定故意。
+      [补充] 与中国法的对照
+## D.5 教唆 | Solicitation
+      规则：行为人怀着使他人实施某一犯罪的特定故意，请求、命令或鼓励该人实施这一犯罪的，构成教唆。请求到达对方时犯罪即告完成；对方拒绝、没有行动或者根本不可能完成，都不影响成立。MPC 不要求请求实际到达对方，行为意在传达即可。 / A person commits solicitation when, with the specific intent that another person commit a crime, he requests, commands, or encourages that person to commit it. The offense is complete when the request is communicated; it is immaterial that the person solicited refuses, fails to act, or could not have committed the crime. Under the MPC, a solicitation that never reaches its addressee still suffices if the actor's conduct was designed to effect the communication.
+      [图 elements] 教唆的要件
+    #### 请求行为
+      [例] 对方当场拒绝
+    #### 特定故意
+      [例] 气头上的一句话
+    #### 请求的传达
+      [例] 被截获的信
+    #### 辩解与抗辩
+      [表] 教唆案件中各种辩解的效力（7 行：对方拒绝，或者答应后什么也没做、对方是卧底、没有能力或没有机会完成犯罪（事实不能）、对方没有责任能力或享有不受追诉的豁免、请求没有到达对方、所请求的行为本身不是犯罪（法律不能）、教唆人本人是目标犯罪不予处罚的一方、自愿放弃并阻止了犯罪）
+    #### 向卧底或假意配合者提出的请求
+      [图 columns] 向卧底或假意答应的人提出请求
+      [例] 雇卧底杀害前妻
+      [例] 请保安留门
+      [易错点] 对方是卧底不等于无罪：题目给出普通法和双边说，被告向卧底提议共同犯罪或者请对方犯罪，随即被捕，身上没有任何作案工具或货物。共谋因对方没有真实的犯意而不成立，未遂因距离既遂尚远而不成立，但结论不是无罪：提出请求这一行为已经构成教唆。被告本人是目标犯罪不予处罚的一方时，教唆也不成立，例如法律只处罚出售行为而被告是买方（见 D
+      [加州] 加州的教唆罪：加州没有概括的教唆罪。Cal. Penal Code § 653f 只处罚教唆法条列举的犯罪，包括谋杀、抢劫、入室盗窃、绑架、放火、暴力强奸和贿赂等。对其中多数犯罪，教唆必须由两名证人的证言，或者一名证人的证言加上佐证情况来证明。请求没有到达对方的，加州法院认为教唆不成立，但可以按教唆的未遂处罚（P
+      [补充] 与中国法的对照
+  ### D.5(a) 教唆的合并与放弃 | Merger and Renunciation of Solicitation
+      规则：被教唆人答应的，教唆并入共谋；被教唆人着手或完成犯罪的，教唆人按共犯对未遂或既遂负责，教唆不再单独定罪。普通法不承认教唆的放弃抗辩。MPC 和少数法域承认：教唆人自愿而完全地放弃犯罪目的，并且说服对方放弃或以其他方式阻止了犯罪的，不负教唆的责任。 / Solicitation merges into the conspiracy, attempt, or completed offense that results from it, so the solicitor cannot be convicted of both. At common law, renunciation is no defense once the solicitation has been communicated. Under the MPC, it is an affirmative defense that the solicitor, under circumstances manifesting a complete and voluntary renunciation of his criminal purpose, persuaded the person solicited not to commit the crime or otherwise prevented its commission.
+    #### 合并
+      [图 timeline] 从提出请求到既遂：教唆的去向
+      [例] 偷来的跑车
+      [例] 买汽油途中被捕
+      [例] 雇凶杀人得手
+      [易错点] 三个罪名一并定罪：买凶杀人得手后，选项列出“教唆、共谋和谋杀三罪”或者“谋杀未遂和谋杀两罪”的，都是错误的。教唆并入共谋和既遂罪，未遂并入既遂罪，只有共谋在普通法上不合并。正确的组合是共谋加谋杀。
+    #### 放弃
+      [图 elements] MPC 的教唆放弃抗辩
+      [例] 劝阻成功
+      [例] 让对方缓一缓
+      [例] 劝阻失败
+      [表] 四种责任中的放弃与退出（4 行：教唆、未遂、共谋、共犯）
+      [易错点] 普通法下的事后反悔：题目没有指明适用 MPC 的，按普通法作答：教唆人事后反悔，即使成功劝阻了对方，也不能免除教唆罪。只有题目明示适用 MPC，或者给出承认放弃抗辩的制定法时，才检查“自愿而完全”和“阻止犯罪”两个条件。
+
+===== E-1.md =====
+# E 犯罪参与人 | Parties to Crime
+      导语：犯罪参与人（parties to crime）的规则确定，没有亲手实施犯罪行为的人在什么条件下要为别人实施的犯罪负责。现代法把在犯罪之前或之中提供帮助、鼓励的人称为共犯（accomplice），与亲自实施犯罪的正犯（principal）同罪；重罪完成之后才帮助犯罪人逃避追究的人，只构成一个独立而较轻的罪名。本章先讲共犯责任的要件、范围和退出，再讲普通法对参与人的四种分类和无辜代理人规则，最后讲事后从犯。共谋者对同伙犯罪的责任见 D.3，教唆罪见 D.5，雇主为雇员承担的替代责任见 A.7。
+      [图 columns] 三种参与身份
+    #### 共犯责任与共谋、教唆的区别
+      [表] 共犯责任、共谋与教唆（5 行：性质、行为、是否要求协议、是否要求有人实施目标罪、目标罪既遂以后）
+    #### 分析顺序
+## E.1 共犯责任 | Accomplice Liability
+      规则：行为人怀着帮助正犯并使犯罪得以实施的故意，在犯罪之前或之中帮助、鼓励他人实施犯罪的，是共犯，与正犯同罪。仅仅在场或者仅仅知情不够。普通法和许多州还让共犯对正犯另外实施的、可以预见的犯罪负责；MPC 把共犯的责任限于他有意促成的犯罪。 / A person is liable as an accomplice to a crime committed by another if, with the intent to assist the principal and the intent that the crime be committed, he aids, abets, or encourages the principal before or during its commission. Mere presence or mere knowledge is not enough. An accomplice is guilty of the offense itself and, in many jurisdictions, of any other crime that was a natural and probable consequence of the crime he aided; the MPC limits liability to offenses he purposely promoted.
+      [图 elements] 共犯责任的要件
+    #### 派生的责任
+      [例] 朝尸体开枪的杀手
+      [图 timeline] 雇凶案的经过与罪名
+    #### 帮助或鼓励的行为
+      [例] 没有用上的撬棍
+      [例] 暗中撬门没有撬开
+      [图 columns] 帮助或鼓励：够与不够
+    #### 仅仅在场与不作为
+      [例] 围观头目行凶
+      [例] 商场里的同伴
+    #### 帮助的时间
+      [例] 殴打中的喊声与事后的催促
+    #### 双重故意
+      [例] 帮同伙翻窗后报警
+    #### 知情与故意
+      [图 flow] 明知用途而提供商品或服务
+      [例] 五金店的撬棍与枪店的手枪
+      [例] 高价出租的铺面
+      [例] 磨除指纹的手术
+      [例] 植发的技师
+    #### 轻率犯罪与过失犯罪的共犯
+      [例] 交给醉汉的车钥匙
+    #### 责任范围
+      [图 nest] 共犯的责任范围
+      [例] 便利店门口望风
+      [例] 已经废除重罪谋杀的州
+      [例] 悬崖边的计划
+      [图 relation] 悬崖案的三方关系
+    #### 与 Pinkerton 责任的区别
+      [表] 共犯责任与 Pinkerton 责任（5 行：归责的根据、是否要求协议、是否要求对目标罪提供帮助、责任范围、MPC 的立场）
+    #### 不成立共犯的人
+      [例] 买方与行贿人
+    #### 正犯未被定罪或罪名不同
+      [表] 正犯的处境对共犯责任的影响（5 行：在逃、死亡、身份不明或者没有被起诉、另案被判无罪，或者陪审团未能作出裁决、经认罪协商只被定较轻的罪、享有个人的宽恕事由或豁免，如精神失常、未成年、外交豁免、行为有正当化事由，或者根本没有实施犯罪）
+      [易错点] 把知情当作故意：选项说店主“知道顾客会拿去犯罪”，所以是共犯，这是把知情当成了故意。按常价出售通用的商品、提供普通的服务，只有知情，不成立共犯。要找的是能够推断故意的事实：价格是否异常，有没有分成，商品或服务是否几乎只能用于犯罪。商品或服务几乎只能用于犯罪的，即使收的是常价也可以成立共犯。
+      [易错点] 在场、没有阻止与正犯在逃：这类题目有三种常见的错误选项。以“被告在场并且事先知情”或者“被告没有阻止朋友”认定共犯的，忽略了共犯必须有帮助或鼓励的行为。以“正犯在逃”“正犯没有被起诉”或者“陪审团对正犯未能作出裁决”认定被告无罪的，用的是已被废除的普通法规则。决定被告责任的是他自己的行为和故意。
+      [易错点] 事先约定不许伤人：共犯事先要求正犯保证不伤人，或者本人没有带枪、没有进入现场，都不能免除他对抢劫中死伤结果的责任。重罪谋杀规则和自然而可能的后果规则看的都是结果在客观上能否预见，不看共犯是否希望它发生。这些事实只在判断能否对他判处死刑时才有意义（见 L.7）。
+      [易错点] 废除重罪谋杀不等于不成立谋杀：题目写明本州已经废除重罪谋杀规则的，不能据此直接选“不成立谋杀”。接下来要检查动手的同伙是否有杀人的故意、重伤的故意或者对人命的极端漠视；有的，其他参与者再依共犯的规则对这一谋杀负责。
+      [易错点] 幕后雇主的罪名：被雇的人已经着手的，雇主的罪名不止于教唆和共谋。他是共犯，罪名随正犯而定：正犯未遂的，雇主是未遂的共犯；正犯既遂的，雇主是既遂的共犯。朝尸体开枪、伸手去掏空口袋、扣动空枪的扳机、把面粉当作海洛因买下，都属于事实不能，不妨碍未遂成立。雇到的“杀手”是卧底警察的，同样只是事实不能；雇主付了定金的，按 M
+      [加州] 加州的帮助犯：Cal. Penal Code § 31 把直接实施犯罪的人、帮助和怂恿他人实施的人、不在场而事先建议和鼓励的人一律规定为正犯，§ 971 废除了正犯与事前从犯、一级正犯与二级正犯的区别。People v. Beeman 确认，帮助犯必须明知实行者的犯罪目的，并且怀有实施、鼓励或便利该罪的故意，单纯
+      [补充] 与中国法的对照
+  ### E.1(a) 共犯的退出 | Withdrawal by an Accomplice
+      规则：共犯在犯罪实施之前、事态还来得及阻止的时候有效退出的，不对这一犯罪负共犯责任。此前只提供过鼓励的，必须向正犯明确撤回；提供过物质帮助的，必须消除帮助的作用，做不到的，须及时报警或者以其他适当的方式努力阻止犯罪。 / An accomplice who effectively withdraws before the crime is committed, and before the chain of events has become unstoppable, is not liable for it. One who only encouraged the crime must communicate a repudiation of that encouragement to the principal. One who supplied material aid must neutralize it or, failing that, give timely warning to the police or otherwise make a proper effort to prevent the crime.
+      [图 flow] 退出共犯关系是否有效
+    #### 退出的时间
+      [例] 铁棍落下时喊停
+    #### 撤回鼓励
+      [例] 动手前一小时的劝阻
+    #### 消除物质帮助
+      [例] 借出的手枪和平面图
+      [例] 联系不上之后报警
+    #### 退出的效果
+      [易错点] 口头宣布退出：提供过枪支、车辆或图纸的共犯在作案前打电话、发短信说“我退出”，选项据此认定他不再负责的，是错误的。先看他提供的是哪一种帮助：只有鼓励的，明确撤回就够；有物质帮助的，必须收回或者报警。再看时间：正犯已经动手之后的任何表示都不算退出。
+      [加州] 加州的退出规则：加州的陪审团指示要求退出者做到两点（CALCRIM No. 401）：通知他所知道的其他参与者自己不再参与，通知要早到足以阻止犯罪；尽自己合理所能阻止犯罪，但不要求实际阻止成功。被告提出退出的，检方须排除合理怀疑地证明他没有退出。
+## E.2 普通法参与人分类与无辜代理人 | Common-Law Parties and the Innocent Agent Doctrine
+      规则：普通法把重罪的参与人分为四类：亲自实施犯罪的一级正犯，在场帮助或鼓励的二级正犯，不在场而在事前帮助或鼓励的事前从犯，重罪完成之后帮助犯罪人逃避追究的事后从犯。现代法取消了前三类的区别，一律按正犯处罚，只有事后从犯仍是独立的罪名。被告具备犯罪所要求的心态，利用一个没有犯意或者没有责任能力的人实施犯罪行为的，该行为归于被告，被告是正犯。 / At common law, the parties to a felony were principals in the first degree (who committed the act), principals in the second degree (who were present and aided or abetted), accessories before the fact (who aided or abetted but were absent), and accessories after the fact. Modern law treats the first three alike as principals. Under the innocent agent doctrine, one who, with the required mental state, causes an innocent or irresponsible person to commit the criminal act is guilty as a principal.
+    #### 四类参与人
+      [表] 普通法的四类参与人（4 行：一级正犯（principal in the first degree）、二级正犯（principal in the second degree）、事前从犯（accessory before the fact）、事后从犯（accessory ）
+    #### 普通法上的程序后果
+    #### 现代法的处理
+      [例] 银行抢劫中的走火
+      [图 relation] 银行抢劫案的参与人
+    #### 无辜代理人规则
+      [图 flow] 幕后指使者是正犯还是共犯
+      [例] 保姆与邻居的电脑
+      [图 relation] 保姆案：行为归于幕后的人
+      [例] 送蛋糕的骑手
+      [例] 谷仓里的马鞍
+      [图 relation] 马鞍案：三个人中谁构成入室盗窃
+      [例] 不知情的朋友与未成年女孩
+    #### 实施者具备犯意的情形
+    #### 四种情形的对照
+      [表] 四种情形的结论与依据（4 行：店主出售专门用来躲避测速的雷达探测器，买主超速、骗朋友用捡来的钥匙开门，把别人的音响搬出来、法律只处罚受贿的官员，行贿人被控为受贿的共犯、旅馆按通常的房价把房间租给卖淫者）
+      [易错点] 把幕后的人当作共犯：被告欺骗儿童、精神失常的人或者不知情的路人去拿东西、递毒药，选项说被告是盗窃或谋杀的共犯，或者以“被告没有亲手实施”为由认定无罪，都是错误的。被利用的人没有犯罪，被告是正犯。反过来，动手的人明知故犯的，幕后的人才是共犯。
+      [易错点] 被改动过的罪名要件：选择题有时改动某个罪名通常的要件，例如规定法定强奸罪须明知对方未达同意年龄。这种改动使亲手实施行为的人因缺少犯意而无罪，幕后知情的怂恿者依无辜代理人规则成为正犯。仍按通常的严格责任规则作答，会把实施者错认为正犯，把怂恿者错认为共犯。
+      [易错点] 结论相同而依据不同：选择题有时先给出类似上表的几个本州先例，再问哪一个最能支持对待决案件的处理。要比对的是依据，不是有罪无罪的结论。买毒品自用的学生被控贩卖罪的共犯，对应行贿人一例，依据是必要参与方；旅馆一例的结论也是无罪，但依据是缺少故意，与买方的处境无关。按常价为窃贼磨除指纹的整形医生，对应雷达探测器一例。隐瞒女孩
+      [加州] 加州的两类参与人：Cal. Penal Code § 30 把犯罪参与人只分为正犯和从犯两类，从犯专指重罪之后帮助犯罪人的人（§ 32，见 E.3）。§ 31 规定的正犯，除了直接实施犯罪的人和帮助、怂恿的人以外，还包括唆使不满 14 岁的儿童或者精神上无能力的人犯罪的人，以及以威胁、命令或胁迫迫使他人犯罪的人。后两
+      [补充] 与中国法的对照
+## E.3 事后从犯 | Accessory After the Fact
+      规则：明知他人已经实施了重罪，为了使其逃避逮捕、审判或处罚而在事后给予积极帮助的，是事后从犯。事后从犯不对原来的重罪负责，只构成一个独立而较轻的罪名；它的成立不以正犯被起诉或被定罪为条件。 / An accessory after the fact is one who, knowing that another has committed a felony, receives, relieves, comforts, or assists the felon in order to hinder the felon's apprehension, trial, or punishment. The felony must be complete when the aid is given. The accessory is not liable for the underlying felony but commits a separate, less serious offense, and may be convicted even if the principal has not been charged or convicted.
+      [图 elements] 事后从犯的要件
+    #### 重罪已经完成
+    #### 明知
+      [例] 珠宝店外等候的女友
+      [图 timeline] 珠宝店抢劫案：女友何时知情
+    #### 积极的帮助
+      [例] 拉上窗帘的邻居
+    #### 逃避追究的目的
+      [例] 连夜搬家的表弟
+    #### 法律后果
+    #### 接应司机的知情时点
+      [图 flow] 接应司机的身份
+      [例] 警铃响起时才知情的司机
+      [例] 下车以后才知情的朋友
+    #### 与相邻罪名的区别
+      [表] 事后从犯与相邻罪名（6 行：犯罪之前或之中帮助、鼓励，或者事先答应事后接应、窝藏、重罪完成之后，明知而帮助犯罪人逃避追究、明知是赃物而取得并意图据为己有、明知重罪发生而积极隐瞒、收受好处，约定不告发或不追究、知情而不报告，没有任何积极行为）
+      [例] 捡走手表的路人
+      [易错点] 沉默与撒谎：知情之后保持沉默、不报案、拒绝回答，都不构成事后从犯；主动向警方提供虚假的去向或不在场证明，则是积极的帮助。选项以“她知道男友抢劫却没有报警”为由认定有罪，或者以“她只是说了一句话”为由认定无罪，都不对。
+      [易错点] 事后的帮助与原罪的共犯：犯罪结束以后才提供的帮助，不会使帮助者成为原罪的共犯。他不对抢劫、杀人本身负责，也不适用重罪谋杀规则。反过来，事先答应事后接应或窝藏的人不是事后从犯，而是共犯。选项以“被告在犯罪发生时并不知情”为由认定事后从犯不成立的，也是错误的，这一罪名要求的正是事后的明知。
+      [加州] 加州的事后从犯与接应司机：Cal. Penal Code § 32 规定，重罪实施之后，明知正犯实施了该重罪、已因该重罪被起诉或者已被定罪，而窝藏、隐匿或帮助他，意图使其逃避逮捕、审判、定罪或处罚的，是该重罪的从犯。§ 33 规定的刑罚是 5,000 美元以下的罚金、一年以下的郡监狱监禁或者依 § 1170(h) 判处的监禁
+      [补充] 与中国法的对照
+
+===== F-1.md =====
+# F 抗辩事由 | Defenses
+      导语：抗辩事由（defenses）是被告即使实施了被指控的行为，也不负刑事责任或者只负较轻责任的理由。它们的作用各不相同：有的说明行为在当时的情形下是正当的，有的承认行为不法但不宜谴责行为人，还有的只是否定检方须证明的某个犯罪要件。本章前五节依次讲胁迫、紧急避险、精神失常、正当防卫与为他人防卫，以及防卫财产、防止犯罪和执法中的武力；醉态、认识错误、被害人同意和警察圈套见 F.6 至 F.9。检方证明责任的一般规则见 N.1(a)。
+      [图 tree] 抗辩事由的分类与本章各节
+    #### 三类抗辩
+      [表] 三类抗辩的比较（5 行：着眼点、对行为的评价、第三人提供协助、对方能否以武力抵抗、说服责任）
+      [例] 精神失常者的袭击
+      [易错点] 正当与宽恕的用词：选择题的选项有时只在“正当”（justified）和“宽恕”（excused）两个词上有区别。正当防卫、紧急避险成立时，准确的说法是行为正当；胁迫、精神失常、醉态和未成年成立时，准确的说法是行为人得到宽恕。把正当防卫说成宽恕，或者把胁迫说成行为正当，即使结论同为无罪，也不是最准确的选项。
+    #### 证明责任
+    #### 本章的抗辩事由
+      [表] 本章抗辩事由一览（10 行：胁迫、紧急避险、精神失常、正当防卫、为他人防卫、防卫财产、防止犯罪、执法、醉态、事实认识错误、法律认识错误、被害人同意、警察圈套）
+    #### 未成年
+    #### 分析顺序
+      [图 flow] 抗辩事由的分析顺序
+      [加州] 本章涉及的加州规则：加州的规则有三处主要的不同，其余见各节。精神失常采 M'Naghten 检验，由被告以优势证据证明（见 F.3 和 F.3(a)）。胁迫不适用于可判处死刑的犯罪，也不适用于任何一种谋杀（见 F.1）。自愿醉态的证据只能用来证明被告实际上没有形成特定故意，在谋杀案件中只能用来证明他没有预谋、深思熟虑或
+      [补充] 与中国法的对照
+## F.1 胁迫 | Duress
+      规则：被告因他人以立即的死亡或严重身体伤害相威胁而实施犯罪，并合理地相信除了照办没有其他办法避免这一伤害的，可以主张胁迫而不负刑事责任。普通法上，胁迫不是故意杀人的抗辩；被告轻率地使自己陷入很可能受到胁迫的处境的，也不能主张。 / Duress excuses a defendant who commits a crime because another person threatens imminent death or serious bodily harm to the defendant or a third person, and the defendant reasonably believes that committing the crime is the only way to avoid the threatened harm. At common law, duress is not a defense to intentional homicide, and it is unavailable to a defendant who recklessly placed himself in a situation in which coercion was probable.
+      [图 elements] 胁迫的要件
+    #### 要件
+      [例] 枪指孩子逼抢银行
+      [例] 下个月兑现的威胁
+      [图 relation] 胁迫之下的犯罪由谁负责
+    #### 故意杀人
+      [例] 被逼杀死无辜路人
+      [例] 被枪逼着开车接应
+      [图 flow] 杀人案件中的胁迫
+    #### 自陷险境
+      [例] 加入帮派后被逼抢劫
+    #### 普通法与 MPC 的区别
+      [表] 普通法与 MPC 的胁迫规则（6 行：威胁的内容、时间要求、抗拒的标准、故意杀人、自陷险境、对财产的威胁）
+      [易错点] 胁迫与故意杀人：选项说“被告是在死亡威胁之下杀人的，所以无罪”，或者说“罪名应当减为非预谋故意杀人”，在普通法上都是错的：胁迫既不免除故意杀人的责任，也不降低罪名。只有两种情形结论不同：指控的是重罪谋杀，被告以胁迫对抗基础重罪；或者题目指明适用 MPC。
+      [易错点] 胁迫不否定犯意：被告在胁迫之下仍然是有意实施犯罪行为。选项说“被告没有犯意”或者“被告的行为不是自愿行为”，都不是胁迫成立的理由；胁迫是在犯罪要件齐备之后才起作用的宽恕事由。另一类错误选项把一般的压力当作胁迫：上级的命令、失业的压力、对名誉受损的担心都不是死亡或重伤的威胁。
+      [加州] 加州的胁迫规则：Cal. Penal Code § 26 规定，被告受到威胁，有合理的理由相信并且确实相信不照办就有生命危险的，不负刑事责任，但可判处死刑的犯罪除外。加州最高法院在 People v. Anderson 中认定，胁迫不是任何一种谋杀的抗辩，也不能把谋杀减为非预谋杀人；被告被控重罪谋杀的，仍然可以用胁
+## F.2 紧急避险 | Necessity
+      规则：被告合理地相信，为了避免一项迫近的损害必须实施某一行为，当时没有合理的合法办法可以代替，而且行为造成的损害小于所避免的损害的，其行为因紧急避险而正当。危险由被告的过错造成的，不能主张；普通法上，紧急避险不能使故意杀害无辜者的行为正当。 / Necessity justifies otherwise criminal conduct when the defendant reasonably believes the conduct is necessary to avoid an imminent harm, there is no reasonable legal alternative, and the harm caused is less than the harm avoided. The defense is unavailable if the defendant was at fault in creating the emergency, and at common law it never justifies the intentional killing of an innocent person.
+      [图 elements] 紧急避险的要件
+    #### 要件
+      [例] 闯入工厂抗议污染
+      [图 balance] 紧急避险的损害衡量
+      [例] 山火中破门避难
+    #### 必要性的持续
+      [例] 假释犯捡到的手枪
+      [图 flow] 捡到手枪之后的两种走向
+      [例] 越狱后滞留在外
+    #### 杀人案件
+      [例] 救生艇上的杀人
+    #### 紧急避险与胁迫的区别
+      [表] 紧急避险与胁迫（7 行：性质、危险的来源、威胁的内容、损害的比较、故意杀人（普通法）、重罪谋杀的基础重罪、MPC）
+      [易错点] 只看当初为什么违法：紧急避险要求必要性贯穿违法行为的全过程。选项只强调被告最初的动机正当，例如“捡枪是为了保护学生”，而被告被查获时危险早已消除，他也不在消除危险的路上，这样的选项是错的。最能支持抗辩的事实，是被告被查获时正在把危险物品送交警方。
+      [易错点] 以紧急避险为杀人开脱：无论压力来自他人的威胁还是自然力，普通法都不允许被告故意杀死无辜的人来保全自己。被人用枪逼着杀人按胁迫分析，海难中杀人求生按紧急避险分析，结论都是谋杀。
+      [加州] 加州的紧急避险：加州以判例承认紧急避险，被告须以优势证据证明六项事实：行为是在紧急状态下为防止对自己或他人的重大人身伤害或祸害而实施的；没有适当的合法替代办法；行为造成的危险不大于所避免的危险；被告实际相信行为有必要；处于同样情形的合理人也会这样相信；被告对紧急状态的产生没有重大责任。说服责任在被告，这一点与加州的
+      [补充] 刑事责任与民事赔偿
+## F.3 精神失常 | Insanity
+      规则：被告在行为当时因精神疾病或缺陷而符合所在法域采用的检验标准的，因精神失常而无罪。M'Naghten 检验要求被告不知道自己行为的性质，或者不知道该行为是错误的；MPC 检验要求被告缺乏实质的能力去认识行为的犯罪性，或者缺乏实质的能力使行为符合法律的要求。 / A defendant is not guilty by reason of insanity if, at the time of the offense, a mental disease or defect satisfied the jurisdiction's test. Under the M'Naghten test, the defendant must not have known the nature and quality of his act or that it was wrong. Under the Model Penal Code, he must have lacked substantial capacity either to appreciate the criminality of his conduct or to conform his conduct to the requirements of law.
+      [图 elements] 精神失常抗辩的结构
+    #### 适用的前提
+    #### 四种检验
+      [图 columns] 四种精神失常检验
+      [例] 把人当成木头
+      [例] 上帝的命令
+      [例] 明知违法却无法控制
+      [表] 三种典型事实在各检验下的结论（5 行：M'Naghten、M'Naghten 加不可抗拒冲动、MPC、Durham、联邦 18 U.S.C. § 17）
+    #### 精神失常与受审能力
+      [图 timeline] 三个时点的精神状态
+      [例] 开庭前才发病
+    #### 精神疾病证据的其他用途
+      [易错点] 有精神疾病不等于精神失常：诊断出精神疾病只满足了前提。选项说“被告患有精神分裂症，所以无罪”是错的，还要看疾病在行为当时是否使他不知道行为的性质或错误性（M'Naghten 检验），或者缺乏实质的认知、控制能力（MPC 检验）。被告作案后逃跑、藏匿凶器、编造谎言，通常说明他知道行为是错误的。
+      [易错点] 控制不住不符合 M'Naghten：事实写的是被告“知道这是违法的，但无法控制自己”时，按 M'Naghten 检验抗辩不成立，按不可抗拒冲动检验和 MPC 检验可以成立。事实写的是被告不明白自己在做什么时，各种检验下都可以成立，不必再找控制能力方面的理由。
+      [加州] 加州的精神失常检验：加州采 M'Naghten 检验。Cal. Penal Code § 25(b) 要求被告以优势证据证明，行为当时他不能知道或理解自己行为的性质，并且不能辨别是非。条文用的是“并且”，加州最高法院在 People v. Skinner 中把它解释为“或者”：两项具备其一即可，与传统的 M'Naght
+  ### F.3(a) Durham 检验与证明责任 | The Durham Test and the Burden of Proof
+      规则：按 Durham 检验，被告的不法行为是精神疾病或缺陷的产物的，不负刑事责任。精神失常是积极抗辩，被告被推定精神正常。多数州要求被告以优势证据证明精神失常，联邦法院要求清楚且令人信服的证据；MPC 和少数州在被告提出证据之后，由检方排除合理怀疑地证明被告精神正常。 / Under the Durham test, a defendant is not criminally responsible if his unlawful act was the product of mental disease or defect. Insanity is an affirmative defense, and every defendant is presumed sane. Most states require the defendant to prove insanity by a preponderance of the evidence; federal law requires clear and convincing evidence; under the Model Penal Code, once the defendant produces evidence of insanity, the prosecution must prove sanity beyond a reasonable doubt.
+    #### Durham 检验
+      [例] 产物检验下的纵火
+    #### 各州选择检验标准的自由
+      [例] 州修法收窄检验标准
+    #### 证明责任
+      [图 flow] 精神失常的证明责任
+      [例] 联邦法院的证明标准
+      [例] 普通证人与精神正常的推定
+    #### 审理中的其他规则
+      [易错点] 证明责任的三种分配：题目通常会写明该法域如何分配证明责任，应当按写明的规则作答。写明“被告须以清楚且令人信服的证据证明”的，陪审团认为可能性略高于一半时抗辩不成立；写明“检方须排除合理怀疑地证明被告精神正常”的，陪审团对被告是否精神正常存有合理怀疑时，就应当认定无罪。无论采用哪一种分配，检方对犯罪要件本身的证明责任都不
+      [加州] 加州与联邦的比较：加州和联邦法院都把说服责任放在被告身上，差别在于检验标准的表述和证明标准的高低。
+      [例] 加州法院的优势证据
+## F.4 正当防卫与为他人防卫 | Self-Defense and Defense of Others
+      规则：不是冲突挑起者的人，合理地相信为了保护自己或他人免受迫近的不法武力侵害而有必要使用武力的，可以使用与威胁相称的武力。只有合理地相信面临迫近的死亡或严重身体伤害时，才可以使用致命武力。 / A person who is not the aggressor may use force against another when he reasonably believes that such force is necessary to protect himself or a third person against the other's imminent use of unlawful force. Deadly force is justified only when he reasonably believes it is necessary to prevent imminent death or serious bodily harm.
+      [图 elements] 防卫成立的条件
+    #### 不法的武力
+    #### 非致命武力与致命武力
+      [图 columns] 两档武力的使用条件
+  ### F.4(a) 正当防卫 | Self-Defense
+      规则：被告合理地相信有必要使用武力抵御迫近的不法武力，并且武力与威胁相称的，成立正当防卫。多数州不要求在使用致命武力之前退避；少数州和 MPC 要求被告在能够完全安全地退避时先退避，在自己住宅内除外。最初的挑衅者不能主张正当防卫，除非他已经退出冲突并让对方知道，或者对方把非致命的冲突突然升级为致命攻击。 / Self-defense requires a reasonable belief that force is necessary to repel an imminent threat of unlawful force, and the force used must be proportionate. Most states impose no duty to retreat before using deadly force; a minority and the Model Penal Code require retreat when it can be done in complete safety, except in one's home. An initial aggressor may not claim self-defense unless he withdraws and communicates the withdrawal, or the other party suddenly escalates a nondeadly fight to deadly force.
+    #### 合理相信
+      [例] 事后才发现是假枪
+      [例] 醉酒者的错觉
+    #### 迫近
+      [例] 下周五的威胁
+      [例] 熟睡中的施暴者
+    #### 必要与相称
+      [例] 一推之后拔枪
+      [例] 朝闯入者的方向开枪
+    #### 退避义务与城堡原则
+      [图 flow] 使用致命武力之前是否必须退避
+      [例] 卧室里的持刀闯入者
+      [例] 退避法域里的胡椒喷雾
+      [例] 酒馆不是城堡
+    #### 最初的挑衅者
+      [图 flow] 最初的挑衅者能否防卫
+      [例] 一拳之后的匕首
+      [例] 酒吧里的口角
+      [图 timeline] 酒吧冲突中防卫权的得失
+      [例] 先动刀的人
+    #### 防卫权的终止
+      [例] 倒地之后的第三枪
+      [图 timeline] 三枪的定性
+    #### 误伤第三人
+    #### 证明与证据
+      [易错点] 把退避规则用于非致命武力：题目写明“本州要求先退避”时，先看被告用的是什么武力。被告用的是拳头、推搡或胡椒喷雾的，退避规则不适用，“被告没有退避，所以不成立正当防卫”是错误选项。被告用的是枪、刀或者驾车冲撞的，才需要继续判断有没有安全的退路、是不是在自己家里。
+      [易错点] 挑衅者一律不能防卫：“被告先动的手，所以不能主张正当防卫”过于绝对。最初的挑衅者只用了非致命武力而对方以致命武力回应的，或者他已经退出冲突并让对方知道的，防卫权恢复。反过来，“对方先骂人，所以对方是挑衅者”也是错的，言语不构成挑衅者意义上的侵害。
+      [易错点] 事后查明的事实：对方的枪是假的、没有子弹，或者对方其实只想开个玩笑，这些都是事后才知道的事实，不能用来否定正当防卫；判断的依据是被告行为当时的合理认识。相反的错误同样常见：对方事后被查出身上确实藏有武器，但被告当时并不知道，也没有理由相信自己有危险的，正当防卫不成立。
+  ### F.4(b) 为他人防卫与不完全自卫 | Defense of Others and Imperfect Self-Defense
+      规则：被告合理地相信第三人正面临迫近的不法武力，并且该第三人本人有权防卫的，可以使用该第三人有权使用的武力保护他；多数法域以被告的合理相信为准，合理的错误不影响抗辩。被告真诚地相信有必要使用致命武力自卫，但这一相信不合理的，正当防卫不成立；在承认不完全自卫的法域，谋杀减为非预谋故意杀人。 / A defendant may use force to defend a third person when he reasonably believes that the third person is threatened with imminent unlawful force and would be justified in using that force in self-defense; in most jurisdictions a reasonable mistake does not defeat the defense. Under the doctrine of imperfect self-defense, a defendant who kills with an honest but unreasonable belief that deadly force was necessary lacks malice and is guilty of voluntary manslaughter rather than murder.
+    #### 为他人防卫
+      [图 relation] 为他人防卫的三方关系
+      [例] 巷口救错了人
+      [例] 便衣警察的逮捕
+    #### 不完全自卫
+      [图 flow] 为自卫而杀人的三种结论
+      [例] 篮球场上的误判
+      [例] 借口自卫的杀人
+      [表] 正当防卫、不完全自卫与充分挑衅（4 行：被告的心理、客观方面、单纯的辱骂、结论）
+      [易错点] 不完全自卫不是无罪：不完全自卫成立时，正确的结论是非预谋故意杀人。“被告真诚地相信自己有危险，所以无罪”混淆了完全的和不完全的自卫：无罪要求这一相信同时是合理的。反过来，“被告的相信不合理，所以构成谋杀”在承认不完全自卫的法域也是错的。
+      [易错点] 防卫权终止后的减轻理由：被告在危险消失之后补枪杀人的，要看他当时的心理。他仍然真诚地相信有危险的，可以考虑不完全自卫；他已经不再害怕的，不完全自卫无从成立，只能看是否符合充分挑衅的条件。两种减轻事由的前提不同，不能互相替代。
+      [加州] 加州的自卫规则：加州不要求退避。陪审团指示写明，被告有权就地防卫，即使退避可以保证安全也不必退避，必要时还可以追击，直到危险消除。居住者知道或有理由相信有人非法强行闯入住宅，在住宅内对闯入者使用致命武力的，推定他合理地害怕自己或家人面临迫近的死亡或严重身体伤害，闯入者是家庭成员或同住者的除外（Cal. Penal 
+## F.5 防卫财产、防止犯罪与执法中的武力 | Defense of Property, Crime Prevention, and Use of Force in Law Enforcement
+      规则：占有人可以使用合理的非致命武力，阻止或终止对其财产的不法侵害；单纯为了保护财产，任何时候都不得使用致命武力。任何人都可以使用合理的非致命武力防止重罪或扰乱治安的行为，致命武力只能用来防止可能造成死亡或严重身体伤害的危险重罪。警察可以使用合理的武力实施合法逮捕，只有在嫌疑人对他人构成死亡或严重身体伤害的重大威胁时，才可以使用致命武力。 / A possessor may use reasonable nondeadly force to prevent or end an unlawful interference with property, but never deadly force solely to protect property. Anyone may use reasonable nondeadly force to prevent a felony or breach of the peace, but deadly force only to prevent a felony threatening death or serious bodily harm. A police officer may use reasonable force to make a lawful arrest, but deadly force only against a suspect who poses a significant threat of death or serious physical injury to others.
+      [表] 四种防卫与致命武力（4 行：正当防卫、为他人防卫、防卫住宅、防卫财产）
+    #### 防卫财产
+      [例] 用霰弹枪阻止偷车
+      [例] 偷车贼拔枪
+      [例] 朝灌木丛盲射
+    #### 住宅
+      [例] 深夜破门而入
+    #### 取回被夺走的财产
+      [图 timeline] 取回财产的时间界线
+      [例] 第二天上门夺回
+    #### 机械装置
+      [例] 车库里的弹簧枪
+    #### 防止犯罪
+      [图 ladder] 防止犯罪时允许使用的武力
+      [例] 路人制止撬窗入室
+    #### 逮捕与防止逃脱
+      [图 flow] 警察对逃跑的嫌疑人使用致命武力
+      [例] 翻墙逃跑的少年
+    #### 抵抗逮捕
+      [图 columns] 以武力抵抗不合法的逮捕
+      [例] 明知是警察仍然抗拒
+      [例] 不知道对方是便衣警察
+      [易错点] 没有死人不等于非致命武力：判断武力是否致命，看的是手段有没有造成死亡或严重身体伤害的重大可能，不是事后有没有人死亡。为保护汽车朝偷车贼开枪，对方只受了轻伤，仍然是使用致命武力，防卫财产不成立。反过来，合理地推开闯入者，对方意外摔死，使用的仍然是非致命武力。
+      [易错点] 保护财产的绝对化选项：“占有人可以使用任何必要的武力保护自己的财产”和“路人可以使用任何武力制止重罪”都是错误选项。保护财产不得使用致命武力；防止犯罪只有在犯罪危及生命或身体时才可以使用致命武力。另一类错误选项走向相反的方向，说路人“无权干预，因为财产不是他的”；防止犯罪的权利并不以此为条件。
+      [加州] 加州的有关规定：Cal. Penal Code § 834a 规定，知道或者经合理注意应当知道自己正被治安官员逮捕的人，有义务不使用武力或武器抵抗。加州最高法院在 People v. Curtis 中认定，这一条取消了以武力抵抗不合法逮捕的权利；但逮捕不合法时，警察不是在依法执行职务，被告只构成普通的殴击罪，不构成
+
+===== F-2.md =====
+## F.6 醉态 | Intoxication
+      规则：醉态本身不是抗辩，它的作用取决于醉态是否出于自愿。自愿醉态只能用来说明被告没有形成特定故意；对一般故意、恶意、轻率、过失和严格责任犯罪，它不是抗辩。MPC 允许自愿醉态否定蓄意和明知，不允许否定轻率。非自愿醉态对任何犯罪都可以成为抗辩，条件是它否定了犯罪要求的心态，或者使被告达到精神失常的标准。 / Voluntary intoxication is a defense only to specific intent crimes, and only if it prevented the defendant from forming the required intent; it is no defense to crimes of general intent, malice, recklessness, negligence, or strict liability. Under the MPC, it may negate purpose or knowledge but not recklessness. Involuntary intoxication is a defense to any crime if it negates a required mental state or renders the defendant legally insane.
+      [图 columns] 自愿醉态与非自愿醉态
+    #### 自愿与非自愿的界限
+      [表] 常见情形的定性与效力（6 行：教练谎称是阿司匹林，实为兴奋剂、被人强行灌酒、按处方服药，出现未被告知的反应、药物成瘾，忍不住自行服用、自行服用烈性药物后狂躁、不顾医生的警告，药酒同服）
+      [例] 教练给的“阿司匹林”
+    #### 自愿醉态的普通法规则
+      [图 flow] 自愿醉态的判断步骤
+      [例] 醉后穿走别人的外套
+      [例] 醉酒驾车撞死行人
+    #### 攻击罪、殴击罪与未遂
+      [表] 几个罪名与自愿醉态的证据（6 行：攻击罪（殴击未遂的形态）、谋杀未遂、预谋型一级谋杀、殴击罪、攻击罪（使人预期受害的形态）、极端漠视人命的谋杀）
+      [例] 醉后开枪未中
+    #### 杀人罪中的自愿醉态
+      [图 ladder] 自愿醉态在杀人罪各罪名上的作用
+      [例] 带枪买醉后的枪击
+    #### 借酒壮胆
+      [图 timeline] 借酒壮胆：犯意形成在饮酒之前
+      [例] 喝了八杯酒再上门
+    #### MPC 的规则
+      [例] 把阳台当成卧室
+    #### 完全排除醉态证据的州
+      [图 columns] 自愿醉态的三种立场
+    #### 非自愿醉态的效力
+      [例] 被掺了致幻剂的果汁
+      [例] 新药的罕见副作用
+    #### 醉态与精神失常
+    #### 证明责任
+      [易错点] 自愿醉态能把罪名降到哪里：选择题常把“被告醉得不省人事”与无罪或非预谋杀人连在一起。自愿醉态至多否定预谋和深思熟虑，把一级谋杀降为二级谋杀；它不能否定二级谋杀的恶意，也不能代替充分挑衅。被告喝酒之前已经决意杀人的，连这一步也降不了。
+      [易错点] 成瘾与没有料到的醉态：“被告酒精成瘾，无法控制自己不喝”“被告没想到这种酒后劲这么大”，都不能把醉态变成非自愿。非自愿醉态只有不知情、受强迫、处方药的意外反应和病理性醉态四种来源。反过来，醉态一旦是非自愿的，就不再受特定故意的限制，对殴击罪这样的一般故意犯罪也可以抗辩。
+      [易错点] 法域与心态词：同样是醉得不知道自己在做什么，结论随法域而变。普通法只看罪名是不是特定故意犯罪；MPC 看条文写的是蓄意、明知还是轻率。把普通法的特定故意清单套到 MPC 的题目上，或者在条文写明“轻率”时仍然认为醉态可以抗辩，都是常见的错误。
+      [加州] 加州：实际形成的故意与默示恶意：按多数规则，自愿醉态不能免除一般故意犯罪的责任；涉及特定故意时，问题是醉态的证据能否使陪审团对这一要件产生合理怀疑。 / 加州的规定更细。Cal. Penal Code § 29.4 规定，自愿醉态不使行为的罪责减轻，也不得用来否定被告形成某种心态的能力；这类证据只能用来判断被告是否实际形成了罪名要
+      [补充] 与中国法的对照
+## F.7 事实与法律认识错误 | Mistake of Fact and Mistake of Law
+      规则：事实认识错误能否成为抗辩，取决于它是否否定了所控犯罪要求的心态：对特定故意犯罪，真诚的错误即使不合理也够；对一般故意和恶意犯罪，错误必须既真诚又合理；对严格责任犯罪，任何错误都不是抗辩。法律认识错误原则上不是抗辩，例外有三种：错误否定了犯罪定义所要求的心态；被告合理信赖了事后被认定为错误的官方法律陈述；规定该罪的法律没有公布，公众无从合理得知。 / A mistake of fact is a defense if it negates the mental state required for the crime: an honest mistake, even if unreasonable, negates specific intent; a mistake must be honest and reasonable to excuse a general intent or malice crime; and no mistake excuses a strict liability crime. A mistake of law is no defense unless it negates a required mental state, the defendant reasonably relied on an official statement of the law later found erroneous, or the law was not published or reasonably made available.
+      [图 tree] 认识错误的分类与效力
+    #### 事实错误与法律错误的划分
+      [图 columns] 同一案件中的两种错误
+      [例] 失踪的配偶
+    #### 事实认识错误的普通法规则
+      [表] 各类犯罪中的事实认识错误与自愿醉态（5 行：特定故意、恶意、一般故意、轻率、刑事过失、严格责任）
+      [例] 颜色不同的雨伞
+      [例] 对同意的不合理误信
+      [例] 假证件与法定强奸
+    #### 真诚的错误与本应知道
+      [图 flow] 取错行李箱是否构成盗窃
+      [例] 行李转盘上的箱子
+    #### 合理的错误与各级过错
+      [例] 灌木丛后的“鹿”
+    #### 不合理的错误与较轻的罪名
+      [例] 伸进口袋的手
+    #### 醉后的错误
+      [例] 醉眼中的“劫匪”
+    #### 同一行为涉及几个罪名
+      [图 columns] 醉后误夺公文包：两个罪名分别判断
+      [例] 醉后夺回“自己的”公文包
+    #### 严格责任犯罪中的错误
+      [表] 四种常见错误的效力（4 行：向未成年人售酒、法定强奸、重婚罪、攻击罪或殴击罪）
+      [例] 没有亮明身份的便衣
+    #### MPC 的规则
+      [表] MPC 下可以否定各级心态的错误（4 行：蓄意、明知、轻率、过失、不要求心态）
+      [例] 以为是空仓库
+    #### 法律认识错误的原则
+      [例] 收门票的扑克比赛
+    #### 例外一：错误否定了犯罪要求的心态
+      [例] 租客拆走的吊灯
+      [图 relation] 跨州监护权案中的法律错误
+      [例] 跨州接走女儿
+    #### 私人律师的意见
+      [表] 听信私人律师意见的三种情形（3 行：律师把违法说成合法，条文不要求明知违法、律师把违法说成合法，条文要求明知违法或明知无权、律师把合法说成违法，被告照做）
+      [例] 律师说可以排污
+    #### 例外二：合理信赖官方的法律陈述
+      [图 elements] 信赖官方陈述的要件
+      [例] 州检察长的正式意见
+    #### 例外三：法律没有公布
+      [例] 从未听说的登记条例
+    #### 证明责任
+    #### 与相邻规则的关系
+      [易错点] 把法律错误当成事实错误：被告的辩解如果是记错了法定的年限、误解了条文的适用范围、不知道某种行为需要许可，都是法律认识错误，即使听起来像是弄错了情况。判断的办法是看被告对客观事实的认识有没有偏差：事实都看对了，只是对法律后果想错了，就是法律认识错误，原则上不是抗辩。
+      [易错点] 用“不合理”否定特定故意犯罪中的错误：选择题常见的错误选项是“被告的错误不合理，所以构成盗窃罪”。盗窃罪、抢劫罪、入室盗窃这类特定故意犯罪只要求错误真诚。“被告本应核实”“合理的人不会弄错”是过失的说法，不能代替特定故意。只有一般故意、恶意、轻率和过失犯罪才要求错误合理。
+      [易错点] 严格责任与合理的错误：法定强奸和向未成年人售酒的题目，常用“对方出示了逼真的假证件”“被告合理地相信对方已成年”来引导作答。多数州对年龄实行严格责任，这些事实不构成抗辩。只有题目指明适用 MPC，并且年龄界限不是 10 岁时，合理的年龄错误才是抗辩。
+      [易错点] 私人律师意见的两个方向：律师把违法的行为说成合法，被告照做，是法律认识错误，被告有罪；私人律师不是官方机构。律师把合法的行为说成违法，被告以为自己在犯罪而照做，是法律不能，被告无罪。还有一种情形容易漏掉：条文要求被告“明知自己无权”或“明知违法”时，律师的错误意见可以证明被告缺少这一明知，被告因欠缺犯意而无罪，理由不是信赖
+      [加州] 加州的规定：Cal. Penal Code § 26 把因不知或误解事实而行为、以致没有犯罪故意的人，列为不具有犯罪能力的人之一，这是事实认识错误抗辩的成文法依据；判例对一般故意犯罪同样要求错误合理。 / 加州在年龄错误上属于少数：被告真诚而合理地相信对方已满 18 岁的，是法定强奸的抗辩（People v. 
+      [补充] 与中国法的对照
+## F.8 被害人同意 | Victim Consent
+      规则：被害人的同意原则上不是犯罪的抗辩。只有在同意否定了犯罪的某个要件，或者排除了该罪所要防止的损害时，它才起作用；同意还必须由有能力的人自愿作出，行为不得超出同意的范围。同意从来不是杀人罪的抗辩。对造成身体伤害的犯罪，只有伤害不严重，或者行为和伤害是合法体育比赛等活动中可以合理预见的风险时，同意才有效。 / The victim's consent is generally not a defense to a crime. Consent is a defense only if it negates an element of the offense or precludes the harm that the law seeks to prevent, and only if it is given voluntarily by a person legally competent to give it. Consent is never a defense to homicide. Consent to bodily injury is a defense only if the injury is not serious or the conduct and injury are reasonably foreseeable hazards of a lawful athletic contest or other lawful activity.
+      [图 flow] 同意能否成为抗辩的判断步骤
+    #### 同意起作用的两种情形
+      [图 columns] 同意在三类犯罪中的效力
+    #### 杀人罪
+      [例] 绝症妻子的请求
+      [例] 自愿参加的俄罗斯轮盘
+    #### 身体伤害类犯罪
+      [图 timeline] 拳击比赛中同意的范围
+      [例] 比赛中的一拳与铃响后的一拳
+      [例] 约在停车场的“单挑”
+    #### 无效的同意
+      [图 elements] 无效同意的四种情形
+      [例] 谎称医疗检查
+    #### 同意的时间与事后的谅解
+      [例] 要求撤案的被害人
+    #### 不构成抗辩的相近情形
+      [易错点] 同意与杀人罪：杀人罪的题目里，“被害人自己提出请求”“被害人自愿参加”“被害人本来就活不久了”都是用来干扰判断的事实。任何等级的杀人罪都不接受同意作为抗辩，这些事实只可能影响量刑。
+      [易错点] 体育比赛中的殴击指控：运动员在比赛中受伤、对手被控殴击罪时，被告最有力的抗辩是被害人同意，判断标准是行为和伤害在这项运动中是否可以合理预见。“被告没有伤害的故意”不是好的抗辩，殴击罪只要求一般故意。“被告违反了比赛规则”也不当然排除同意，常见的犯规仍在可以预见的范围之内。
+      [易错点] 表面的同意：被害人说了同意，不等于同意有效。未达同意年龄的人对性行为的同意、醉得不省人事的人的同意、在暴力威胁下作出的同意、对行为性质受骗而作出的同意，在法律上都不算同意。判断时先看同意人有没有能力，再看同意是不是自愿、知情地作出的。
+      [加州] 加州：协助自杀与临终选择：加州把故意帮助、建议或鼓励他人自杀规定为重罪（Cal. Penal Code § 401）；亲手实施致死行为的仍按杀人罪处理，被害人的同意不是抗辩。2016 年生效的《临终选择法》（End of Life Option Act，Cal. Health & Safety Code § 443 以下）允
+      [补充] 与中国法的对照
+## F.9 警察圈套 | Entrapment
+      规则：警察圈套是指政府人员引诱被告实施了他原本没有倾向去实施的犯罪，犯罪的意图出自政府一方。联邦法院和多数州采主观标准，抗辩成立须同时具备政府引诱和被告缺乏犯罪倾向两个要件；政府只是提供了犯罪的机会，不构成圈套。MPC 和少数州采客观标准，只看警方的手段是否足以使原本不打算犯罪的人去犯罪。 / Entrapment occurs when government agents induce the defendant to commit a crime that the defendant was not predisposed to commit. Under the majority subjective test, the defense requires government inducement and a lack of predisposition; merely providing an opportunity to commit the crime is not entrapment. Under the objective test of the MPC and a minority of states, the question is whether the police methods created a substantial risk that persons not ready to commit the offense would commit it.
+      [图 flow] 主观标准的判断步骤
+    #### 政府引诱
+      [例] 损友的怂恿
+      [图 columns] 提供机会与引诱的区别
+      [例] 向毒贩问货
+    #### 犯罪倾向
+      [例] 线人两周的哀求
+    #### 客观标准
+      [图 columns] 主观标准与客观标准
+      [例] 多疑的毒贩
+    #### 证明责任
+      [图 flow] 联邦法院审理圈套抗辩的顺序
+      [表] 两类抗辩的证明责任（3 行：例子、与要件的关系、说服责任）
+    #### 否认犯罪与主张圈套
+    #### 提出抗辩的代价
+      [例] 同情抗辩与毒品前科
+    #### 政府参与的限度
+      [易错点] 私人引诱与提供机会：题目强调被告本来不想干、是被人说动的，并不等于警察圈套。先看引诱者是不是政府人员或线人：私人的怂恿再恶劣也不算。再看政府做了什么：假扮买家、提出交易只是提供机会。只有政府人员反复施压、利用同情或友情，使一个原本无意犯罪的人去犯罪，抗辩才可能成立。
+      [易错点] 圈套抗辩与同类前科：前科通常不能用来证明被告有犯罪的习性。被告一旦主张警察圈套，情况相反：犯罪倾向是他自己提出的争点，检方可以用同类前科反驳。证据法的题目问这类前科是否可采时，先看被告有没有提出圈套抗辩。
+      [易错点] 两种标准的混用：主观标准看被告，客观标准看警方。在主观标准下，警方的手段不光彩本身不能使抗辩成立，被告有犯罪倾向的，抗辩照样落空；在客观标准下，被告有前科也不能使抗辩落空。题目没有说明的，按主观标准作答；题目指明适用 MPC 或客观标准的，不要再分析被告的倾向。
+      [易错点] 圈套与否定要件的抗辩：州法要求被告以优势证据证明警察圈套，并不违反正当程序，因为圈套不否定任何犯罪要件。被告主张的如果是被害人同意、案发时不在场或者没有故意，州法就不能让他承担说服责任，这些主张否认的正是检方必须证明的要件。
+      [加州] 加州：客观标准：加州采客观标准（People v. Barraza）：问题是执法人员的行为是否足以使一个通常守法的人实施该罪。提供机会、使用合理的诱饵是允许的；反复纠缠、利用友情或同情、保证行为不违法、许以异常的报酬，则可能构成圈套。被告的犯罪倾向和前科与抗辩无关，检方不能借此提出前科。抗辩由被告以优势证据证明，并
+      [补充] 与中国法的对照
+
+===== G-1.md =====
+# G 逮捕、搜查与扣押（第四修正案） | Arrests, Searches, and Seizures (Fourth Amendment)
+      导语：第四修正案（Fourth Amendment）禁止政府进行不合理的搜查（search）和扣押（seizure），并要求令状（warrant）以相当理由（probable cause）为依据。本章先讲适用的前提：取证的是不是政府，被告本人的权利有没有受到侵害，警察的行为算不算搜查。接着讲对人身的扣押，即逮捕、拦截拍身和交通拦停，最后讲令状要求和各项令状例外。违法取得的证据能否使用，放在 K；讯问和供述的规则放在 H。
+      [图 tree] 第四修正案一章的结构
+    #### 条文与适用范围
+    #### 搜查与扣押的含义
+    #### 分析顺序
+      [图 flow] 第四修正案问题的分析顺序
+      [易错点] 跳过前两步直接讨论令状例外：题目给出一次没有令状的取证，容易让人直接去找适用哪一项例外。正确的做法是先确认三件事：取证的是政府；涉及的是被告本人的权益；行为构成搜查或扣押。房东自行翻查租客的抽屉、警察在公共空域观察后院、警察搜查的是别人的公寓，这三种情形分别在这三件事上就有了结论，不需要再讨论令状例外。
+    #### 依据的等级
+      [图 ladder] 干预的程度与所需的依据
+    #### 令状与令状例外
+      [表] 令状例外一览（8 行：G.10、G.9、G.7、G.11、G.8、G.4另见 G.13、G.12、G.14）
+      [补充] 与中国法的对照
+## G.1 政府行为与申请资格 | Government Action and Standing to Challenge a Search
+      规则：第四修正案只约束政府及其代理人，私人自行实施的搜查不在其内。被告申请排除证据，必须证明违法的搜查或扣押侵害了他本人的权利：他对被搜查的场所或被扣押的物品有合理隐私期待或财产利益，或者他本人被违法扣押。他人的权利受到侵害，不能成为被告申请排除的理由。 / The Fourth Amendment restrains only governmental action; a search by a private party is not covered unless that party acted as an agent or instrument of the government. Fourth Amendment rights are personal and may not be vicariously asserted: a defendant may obtain suppression only if the challenged search or seizure infringed his own reasonable expectation of privacy or property interest in the place searched or the item seized, or unlawfully seized his own person.
+      [图 flow] 被告能否申请排除证据
+    #### 政府行为
+      [例] 房东受警察指使
+      [例] 房东自行翻查抽屉
+      [例] 黑客的两次入侵
+      [图 timeline] 私人搜查转为政府搜查的时间点
+      [例] 快递员拆开的包裹
+    #### 申请资格
+      [表] 不同身份的人有无申请资格（8 行：场所或物品的所有人、承租人、合法占有人、租期内的旅馆住客、过夜客人、为做生意短暂到访的人、车内乘客，针对搜查车辆、经承租人许可驾驶租赁车辆、未列入合同的人、偷车的人、把自己的东西放进别人包里的人）
+      [例] 分装客与过夜的朋友
+      [例] 未列入合同的租车驾驶人
+      [例] 放进朋友手提包的毒品
+    #### 资格与动议的结果
+      [例] 房主请警察进屋
+    #### 车内乘客
+      [图 columns] 车内乘客可以挑战什么
+    #### 遗弃的财物
+      [易错点] 不产生申请资格的四种说法：选择题里常见的错误选项有四种：被告是搜查的目标；被告当时合法在场；被告被控持有型犯罪；被扣押的东西归被告所有。这四点单独都不产生申请资格。要问的只有一件事：被搜查的场所或物品上，有没有被告自己的合理隐私期待或财产利益。
+      [易错点] 有资格不等于证据排除：过夜客人对主人家有资格，但主人同意警察进入的，进入合法，证据照样可采。正确的选项是“房主有效同意”，不是“被告没有资格”，也不是“被告有资格，所以证据排除”。反过来，搜查明显违法而被告没有资格的，证据也可采。资格和合法性是两个问题，要分开回答。
+      [易错点] 私人违法取得的证据：选项说“房东的行为构成非法侵入，所以证据应当排除”是错的。排除规则针对的是政府的违法行为，私人搜查即使违法，也不触发第四修正案。需要检查的是两点：警察事先有没有指使或鼓励；警察事后的查看有没有超出私人已经看过的范围。
+      [加州] 加州的证据求真条款与申请资格：加州法院曾经采用比联邦更宽的排除规则：只要证据是违法搜查取得的，即使被侵害的是第三人的权利，被告也可以申请排除（People v. Martin）。1982 年选民通过第 8 号提案，在州宪法中加入证据求真条款（Truth-in-Evidence），现为 Cal. Const. art. I, § 
+## G.2 搜查的认定：物理侵入与合理隐私期待 | What Counts as a Search: Physical Intrusion and Reasonable Expectation of Privacy
+      规则：政府的行为符合下面两项检验中的任何一项，就构成第四修正案意义上的搜查：为取得信息而物理侵入人身、住宅（包括住宅庭院）、文件或财物；或者侵犯了当事人实际抱有、并且社会愿意承认为合理的隐私期待。两项都不符合的，不是搜查，既不需要令状，也不需要任何怀疑。 / A Fourth Amendment search occurs when the government, in order to obtain information, physically intrudes on a constitutionally protected area (persons, houses, papers, or effects), or when it infringes an actual, subjective expectation of privacy that society is prepared to recognize as reasonable. Conduct that does neither is not a search and requires neither a warrant nor any level of suspicion.
+      [图 flow] 判断是否构成搜查
+    #### 物理侵入检验
+      [例] 车底的 GPS 与门廊上的警犬
+    #### 合理隐私期待检验
+      [例] 街对面的热成像仪
+    #### 住宅庭院与开阔地
+      [图 nest] 住宅周围的三个区域
+      [例] 铁丝网围着的山坡
+    #### 不构成搜查的情形
+      [图 tree] 不构成搜查的几类情形
+    #### 向公众暴露的事物
+      [例] 高墙与直升机
+      [例] 邻居院子里看到的厨房
+    #### 感官增强技术
+    #### 第三方原则及其限制
+      [例] 凭法院调取令取得的基站记录
+    #### 错付信任
+      [例] 戴着录音设备的线人
+    #### 警犬嗅闻与化学检测
+    #### 垃圾与遗弃的物品
+      [例] 后巷的垃圾袋
+    #### 囚犯的牢房和人身检查
+    #### 相邻事实的对照
+      [表] 相邻事实的不同结论（9 行：空中观察、住宅周围、窗内的活动、垃圾、警犬嗅闻、第三方保存的记录、车辆追踪、随身行李、手机）
+      [易错点] 围栏和禁止入内的牌子：选项说“土地所有人已经采取一切合理措施排除他人，所以有合理隐私期待”是错的。围栏、铁丝网和告示牌只说明主观期待，开阔地上的期待不被社会承认为合理。判断的依据是这块地是不是住宅庭院，用 Dunn 的四个因素衡量。警察的进入是否构成州法上的非法侵入，与是否构成搜查无关。
+      [易错点] 只用一项检验下结论：“警察没有进入被告的土地，所以不是搜查”忽略了合理隐私期待检验，热成像就是反例。“车辆在公共道路上行驶，没有隐私期待，所以不是搜查”忽略了物理侵入检验，安装 GPS 就是反例。两项检验都要检查。
+      [易错点] 第三方原则的范围：银行记录和拨出的号码仍然适用第三方原则，政府凭传票即可调取。手机位置记录不适用：无论是运营商的基站记录还是谷歌的位置历史，也无论时间长短，调取都是搜查，原则上须有搜查令。仅有传票，或者标准低于相当理由的法院调取令，都不够。
+      [易错点] 不构成搜查之后的分析：警察的行为不构成搜查的，第四修正案的分析到此结束。此时再讨论警察有没有相当理由、有没有合理怀疑、是否属于某项令状例外，都是多余的。选项以“警察没有令状”或“警察没有相当理由”作为排除的理由，是错的。
+      [加州] 加州宪法与电子信息隐私：加州宪法 Cal. Const. art. I, § 13 另行禁止不合理的搜查和扣押，第 1 条还把隐私列为不可剥夺的权利。加州法院曾据此给予比联邦更多的保护，例如认定放在路边的垃圾也有隐私期待（People v. Krivda）。Greenwood 正是加州的案件：联邦最高法院指出，证据求真条款
+      [补充] 与中国法的对照
+## G.3 逮捕 | Arrests
+      规则：逮捕是对人身的扣押，必须有相当理由。在公共场所逮捕不需要逮捕令。进入嫌疑人自己的住宅逮捕，须有逮捕令，并有理由相信他在屋内；进入第三人的住宅逮捕，还须有搜查令；紧急情况或有效的同意可以代替令状。违法逮捕不妨碍起诉和审判，后果是排除由它取得的证据。 / An arrest must be supported by probable cause. An officer may make a warrantless arrest in a public place, but absent exigent circumstances or consent may enter a suspect's own home to arrest him only with an arrest warrant and reason to believe he is inside, and may enter a third party's home only with a search warrant. An unlawful arrest does not bar prosecution; the remedy is suppression of evidence obtained by exploiting it.
+      [图 columns] 逮捕地点与令状要求
+    #### 人身扣押的成立
+      [图 flow] 人身扣押何时成立
+      [例] 中枪后驾车逃脱
+    #### 相当理由
+      [图 columns] 同车乘客与相当理由
+      [例] 线人只指认了司机
+    #### 公共场所的逮捕
+      [例] 未系安全带被逮捕
+      [图 timeline] 无令状逮捕之后的相当理由审查
+    #### 住宅内的逮捕
+      [例] 钉上木板的空屋
+      [例] 只带逮捕令进入朋友家
+    #### 逮捕中使用的武力
+    #### 违法逮捕的后果
+      [图 columns] 违法逮捕影响什么
+      [例] 要求驳回谋杀指控
+      [例] 境外押回的商人与破门逮捕的女友
+      [易错点] 来得及申请逮捕令：选项说“警察有充足的时间申请逮捕令却没有申请，所以逮捕违法”，在公共场所逮捕的情形下是错的。公共场所的逮捕只要求相当理由，来不来得及申请令状无关。令状只在进入住宅时才成为问题。
+      [易错点] 逮捕令不等于搜查令：逮捕令授权进入的只有嫌疑人自己的住所，而且要有理由相信他此刻在屋内。只记住“有逮捕令就能进嫌疑人的家”，会漏掉后半句；把逮捕令用到第三人的住宅上，则违反 Steagald。
+      [易错点] 以驳回起诉为救济：“逮捕违法，所以法院没有管辖权”和“逮捕违法，所以应当驳回起诉”都是错误选项。无论是无令状破门，还是从境外强行押回，被告本人都不是可以排除的果实。正确的救济是排除利用违法逮捕取得的证据。
+      [易错点] 违反州法的逮捕：州法禁止对某种轻微违法实施逮捕，警察违反州法逮捕并搜查的，不当然违反第四修正案。只要有相当理由，逮捕在宪法上就是合理的，附带搜查取得的证据不因此排除（Moore）。
+      [加州] 加州的逮捕规则：Cal. Penal Code § 836 规定，警察可以无令状逮捕的情形是：有相当理由相信某人在他面前实施了犯罪；某人实施了重罪，即使不在他面前；有相当理由相信某人实施了重罪。因此轻罪原则上要求在警察面前实施，成文法另有例外，如家庭暴力。违反这一州法要求而有相当理由的逮捕，不违反第四修正案；由于证
+      [补充] 与中国法的对照
+## G.4 询问、拦截与拍身 | Police Encounters, Stops, and Frisks
+      规则：警察与公民的自愿接触不构成扣押，不需要任何依据。Terry 拦截是短暂的扣押，警察须有基于具体、可说明的事实的合理怀疑，认为对方正在或即将实施犯罪，或者涉及一起已经完成的重罪。拍身须另有合理怀疑认为对方持械并且危险，范围限于隔着外层衣物检查有无武器。 / An officer may approach a person and ask questions without any suspicion so long as a reasonable person would feel free to decline and leave. An officer may briefly detain a person on reasonable suspicion, based on specific and articulable facts, that criminal activity is afoot or that the person was involved in a completed felony, and may pat down the person's outer clothing for weapons only on reasonable suspicion that the person is armed and presently dangerous.
+      [表] 警察与公民接触的层次（4 行：自愿接触、Terry 拦截、拍身、逮捕）
+      [图 flow] 拦截与拍身的审查步骤
+    #### 自愿接触
+      [例] 车站大厅里的搭话
+      [补充] 纽约州的四级标准
+    #### 合理怀疑
+      [例] 高犯罪率街区的奔逃
+      [图 columns] 匿名举报与合理怀疑
+      [例] 没有细节的匿名举报
+    #### 拦截的范围与时间
+      [例] 带回警局按指纹
+    #### 拦截中的问话与 Miranda 警告
+      [例] 拦截中的几句问话
+    #### 拍身
+      [例] 橱窗前来回踱步
+    #### 触摸即知原则
+      [例] 揉捏之后才认出的硬块
+    #### 扣押的时间点与丢弃的物品
+      [例] 停步之后扔掉的毒品
+      [图 timeline] 扣押成立的时间与丢弃的时间
+      [易错点] 把拦截的依据当作拍身的依据：选项说“警察合法拦截了被告，所以可以拍身”是错的。拍身要求另一项合理怀疑，即对方持械并且危险。反过来，警察以找毒品为目的把手伸进口袋，即使拦截合法，也超出了拍身的范围。
+      [易错点] 高犯罪率地区：身处高犯罪率地区不构成合理怀疑；不理睬警察、照常走开也不构成。只有加上无缘无故的狂奔这类逃避行为，才够。选项把“被告在毒品交易频繁的地段”单独作为拦截的理由，是错的。
+      [易错点] 扣押与羁押：第四修正案上“不能自由离开”的扣押，不等于要求 Miranda 警告的羁押。Terry 拦截和普通的交通拦停都是扣押而不是羁押，警察不给警告就提问并不违法。拦截中没有给警告，不是排除回答的理由；要排除，须证明拦截本身没有合理怀疑，或者已经升级为事实上的逮捕。
+      [易错点] 涉及枪支的匿名举报：“举报涉及枪支，情况危险，所以匿名举报足以支持拦截拍身”是错误选项。J.L. 明确拒绝设立枪支例外，匿名举报必须有可以核实的细节，表明举报人确实了解犯罪情况。
+      [易错点] 合理的人认为不能离开：“合理的人认为自己不能离开”是扣押的必要条件，在权威展示的情形下还不充分，对方必须实际服从。警察喊“站住”而对方继续逃跑的，尚未构成扣押。
+      [加州] 加州的拦截标准：加州最高法院在 In re Tony C. 中表述的拦截标准与联邦标准一致：警察须能指出具体、可说明的事实，使他合理地怀疑与犯罪有关的活动已经发生、正在发生或即将发生，并且被拦截的人与此有关。People v. Souza 认定，夜间在高犯罪率地区见到警察就逃跑，是综合判断时可以考虑的重要事实。由于
+      [补充] 与中国法的对照
+## G.5 交通拦停 | Traffic Stops
+      规则：交通拦停是对驾驶人和全体乘客的扣押，须有合理怀疑或相当理由认为车上有人违法，交通违章即可，警察的真实动机不在审查之列。拦停只能持续到处理该违章合理所需的时间；没有另外的合理怀疑，不得为其他调查而延长。合法的拦停本身不授权搜查车辆。 / A traffic stop seizes the driver and every passenger and requires reasonable suspicion or probable cause of a traffic violation or other offense; the officer's subjective motive is irrelevant. The stop may last no longer than is reasonably necessary to complete its traffic-related mission and may not be prolonged for unrelated investigation, such as a dog sniff, absent independent reasonable suspicion. A lawful stop does not by itself authorize a search of the vehicle.
+      [图 flow] 交通拦停的审查顺序
+    #### 拦停的性质与依据
+    #### 借口拦停
+      [例] 超速三英里
+    #### 拦停中可以采取的措施
+      [图 columns] 拦停中各项措施所需的依据
+      [例] 命令乘客下车后的拍身
+    #### 拦停的时间与警犬嗅闻
+      [图 timeline] 拦停的时间界限
+      [例] 开完罚单后等警犬
+      [例] 查证期间的警犬嗅闻
+    #### 拦停与搜查车辆
+      [例] 只开罚单后的搜车
+    #### 乘客的主张
+      [例] 乘客的排除动议
+      [易错点] 警察的真实动机：“警察拦车的真正目的是查毒品，交通违章只是借口，所以拦停违法”是错误选项。拦停是否合法只看客观上有没有违章。动机只在一种情形下有意义：被告主张警察按种族选择性执法，那是平等保护的问题。
+      [易错点] 延长的时间很短：“警察只多留了几分钟，干预轻微，所以合法”是错误选项。拦停的任务完成之后，没有新的合理怀疑，多留一分钟也是违法扣押。两种情形也不能混在一起：查证期间顺便进行、没有增加时间的警犬嗅闻合法；任务完成后为等警犬而扣留违法。
+      [易错点] 命令下车与拍身：命令驾驶人和乘客下车是拦停自带的权力，不需要任何怀疑。拍身不是：对每一个被拍身的人，都要有合理怀疑认为他持械并且危险。选项把两者合在一起说“警察有权命令乘客下车并拍身”，前半句对，后半句错。
+      [易错点] 乘客的两种主张：乘客对车内不属于自己的部位，例如驾驶座一侧的手套箱，通常没有合理隐私期待，不能单独挑战对该部位的搜查。但拦停本身违法的，乘客可以直接挑战拦停，由此取得的证据一并排除。选项说“乘客对车辆没有隐私期待，所以无权申请排除”，在拦停违法时是错的。
+      [加州] 加州的交通拦停：Cal. Veh. Code § 2806.5 自 2024 年起要求，警察实施交通拦停或行人拦截时，在开始与侦查或违章有关的提问之前，应当先说明拦停的理由，除非为防止对生命或财产的紧迫威胁而有必要暂不说明。加州还以成文法禁止按种族和身份特征选择执法对象（Cal. Penal Code § 1351
+
+===== G-2.md =====
+## G.6 令状要求 | The Warrant Requirement
+      规则：搜查原则上须凭令状（warrant）进行；没有令状的搜查推定为不合理，控方必须证明它落入某一项公认的例外。有效的搜查令须由中立、超然的治安法官签发，以经宣誓的事实所支持的相当理由为根据，并具体写明要搜查的地点和要扣押的人或物。 / A search conducted without a warrant is presumptively unreasonable unless it falls within a recognized exception. A valid warrant must be issued by a neutral and detached magistrate, be based on probable cause supported by oath or affirmation, and particularly describe the place to be searched and the persons or things to be seized.
+      [图 elements] 有效搜查令的三个要件 Valid Search Warrant
+    #### 令状与例外的关系 | The Warrant Presumption and Its Exceptions
+      [图 flow] 有令状与无令状两条分析路径
+    #### 相当理由 | Probable Cause
+      [例] 匿名信与独立核实
+    #### 特定性 | Particularity
+    #### 中立超然的治安法官 | Neutral and Detached Magistrate
+      [表] 签发人是否中立超然（4 行：主持本案侦查的州总检察长、检察官、警察局长、每签发一张令状领一笔费用、拒绝签发则没有报酬的治安法官、签发之后随警察到现场、参与决定扣押哪些物品的治安法官、受法官监督、只就违反市政条例的行为签发逮捕令的法院书记员）
+      [例] 按件计酬的治安法官
+    #### 对宣誓书真实性的质疑 | Franks Hearing
+      [图 flow] Franks 听证的检验步骤 Franks Hearing
+      [例] 编造线人的破案记录
+      [例] 写错一天的日期
+      [例] 线人向警察说谎
+      [易错点] 线人说谎与警察说谎：宣誓书里有不实的内容，令状并不当然无效。先看是谁不实：线人骗了警察（the informant lied to the officer），令状照样有效；警察明知或轻率地骗了治安法官（the affiant lied to the magistrate），才进入下一步。再看这段话是否必需：删去之后仍有
+      [表] 善意例外不适用的四种情形（4 行：宣誓书造假Franks violation、治安法官放弃司法角色abandoned judicial role、宣誓书严重欠缺相当理由bare-bones affidavit、令状表面上严重欠缺特定性facially deficient w）
+    #### 执行的时间与敲门通报 | Timing and Knock-and-Announce
+      [易错点] 违反敲门通报规则的后果：题目写明警察没有敲门、没有通报或者只等了两三秒就破门，再问搜出的证据能否采纳。“违反敲门并通报规则，所以证据排除”（the evidence must be suppressed because the officers failed to knock and announce）是错误的结论。破门的
+    #### 搜查的范围 | Scope of the Search Under a Warrant
+      [例] 找电视机时拉开床头柜抽屉
+      [例] 红色包裹与地下室的机枪
+      [图 timeline] 红色包裹案：令状授权的终点
+      [易错点] 令状范围的大小与先后：执行令状时发现的其他物品能否采纳，要同时量大小和先后。大小：物品是不是在一个装得下目标物的地方发现的。先后：发现它的时候，令状所列的物品是否已经全部找到。有一项不符，这一发现就落在令状之外，须另找例外。此时常见的错误理由是“警察当时合法地在屋内”（the officers were lawfully
+    #### 对在场人员的处置 | Persons on the Premises
+      [例] 执行搜查令时的逮捕与搜身
+      [图 tree] 执行搜查令一案中各项证据的去向
+      [加州] 加州的令状执行规则：加州对搜查令的执行另有成文规定。令状须在签发后 10 天内执行并回报（Cal. Penal Code § 1534）；除治安法官基于正当理由批准夜间执行外，只能在上午 7 点到晚上 10 点之间执行（Cal. Penal Code § 1533）；警察须先告知身份和来意，被拒绝进入之后才可以破门（C
+## G.7 一目了然原则 | Plain View Doctrine
+      规则：警察合法地处在能够看到某件物品的位置，合法地有权接触到它，并且它的涉罪性质立即显而易见，即有相当理由（probable cause）相信它是违禁品或犯罪证据的，可以不凭令状扣押。 / Under the plain view doctrine, an officer may seize an item without a warrant if the officer is lawfully in the position from which the item is viewed, has a lawful right of access to the item, and its incriminating character is immediately apparent, meaning that the officer has probable cause to believe it is contraband or evidence of a crime.
+      [图 elements] 一目了然原则的三个条件 Plain View
+    #### 原则的性质 | Nature of the Doctrine
+    #### 合法的观察位置 | Lawful Vantage Point
+      [表] 合法观察位置的常见来源（6 行：执行有效的令状valid warrant、紧急情况exigent circumstances、同意consent、逮捕与保护性清查arrest and protective sweep、合法的拦停lawful stop、公共场所或开阔地pu）
+    #### 合法接触物品的权利 | Lawful Right of Access
+      [例] 隔着窗户看见茶几上的可卡因
+    #### 涉罪性质立即显而易见 | Immediately Apparent
+      [例] 搜查步枪时看到假钞
+      [例] 挪动音响查看序列号
+      [易错点] 只许看，不许动：一目了然原则允许的是“看见就拿”，不允许“拿起来再看”。掀开一张纸、翻起床垫、把音响转过来看编号，都已经是搜查，事先没有相当理由的，查到的东西排除。选项常说警察“当时合法地在屋内”（lawfully on the premises）或者“只挪动了几英寸”（moved it only a few in
+    #### 不要求无意中发现 | Inadvertence Not Required
+      [例] 早就想找到的手表
+    #### 触觉、嗅觉与听觉 | Plain Feel, Smell, and Hearing
+    #### 与其他例外的衔接 | Plain View Combined with Other Exceptions
+      [图 flow] 一目了然原则的分析步骤
+      [例] 假扮买家进门之后
+      [例] 楼下的搜身与楼上的开门
+      [图 relation] 谁的权利受到侵犯：搜身与开门
+      [易错点] 先确定谁有资格主张：题目里出现好几个人、好几次搜查时，先分清被告主张的是谁的权利受到侵犯。第四修正案的权利属于个人：警察对别人的搜查再违法，被告也不能据以排除针对自己的证据（a defendant may not vicariously assert another person's Fourth Amendment 
+## G.8 紧急情况 | Exigent Circumstances
+      规则：情势紧迫到来不及申请令状时，警察可以不凭令状进入或搜查，例如紧追逃跑的重罪嫌疑人，防止证据即将被毁灭，或者救助屋内受伤或即将受伤的人。是否紧迫，按当时的全部情况客观判断；搜查的范围和持续的时间以应对紧急情况所必需为限。 / Police may enter or search without a warrant when the exigencies of the situation make the needs of law enforcement so compelling that a warrantless search is objectively reasonable, as in the hot pursuit of a fleeing felon, the imminent destruction of evidence, or the need to render emergency aid. The search must be strictly circumscribed by the exigency that justifies it.
+      [图 tree] 紧急情况的主要类型 Exigent Circumstances
+    #### 一般标准 | General Standard
+      [表] 四种紧急情况（4 行：易灭失的证据evanescent evidence、证据即将被毁灭imminent destruction of evidence、紧追hot pursuit、紧急救助emergency aid）
+    #### 证据即将被毁灭 | Imminent Destruction of Evidence
+      [例] 敲门之后的冲马桶声
+      [例] 大麻味与搬动东西的声音
+      [例] 汽车旅馆里的贩毒嫌疑人
+      [图 timeline] 汽车旅馆案：哪一步使进入合法
+      [易错点] 警察自己引起的紧急情况：“是警察敲门才引得屋里的人毁证，所以紧急情况不成立”（the police created the exigency by knocking）是错误的推理。检验只看警察在紧急情况出现之前做了什么：行为合法的，如敲门、喊“警察”、请求谈话，紧急情况照样成立；行为违反或威胁违反第四修正案的，如谎称有令状
+    #### 易灭失的证据 | Evanescent Evidence
+    #### 紧追 | Hot Pursuit
+      [例] 追进车库的按喇叭司机
+    #### 紧急救助 | Emergency Aid
+      [例] 隔窗看见的斗殴
+      [例] 流血的屋主不让进门
+    #### 社区照护与住宅 | Community Caretaking and the Home
+      [例] 进屋收走屋主的枪
+      [图 columns] 无令状入宅的三条界线
+    #### 紧急情况的终点 | When the Exigency Ends
+      [例] 伤者送走之后的抽屉
+      [图 timeline] 紧急救助的起点与终点
+      [易错点] 凶案现场与火灾现场：“这是凶案现场，警察有权彻底搜查”（the police may search a homicide scene without a warrant）不是规则。紧急情况只覆盖救人、找凶手、防止复燃这类当场必须做的事，以及其间看到的摆在明处的东西。人已经救走、火已经扑灭、现场已经控制住之后，还想仔细搜
+## G.9 汽车例外 | Automobile Exception
+      规则：警察有相当理由（probable cause）相信一辆可以随时开动的车辆里有违禁品或犯罪证据的，可以不凭令状搜查这辆车，包括车上任何可能藏有目标物的部位和容器，不论容器属于司机还是乘客。 / Under the automobile exception, police who have probable cause to believe that a readily mobile vehicle contains contraband or evidence of a crime may search it without a warrant. The search may extend to every part of the vehicle and every container within it, whether it belongs to the driver or a passenger, in which the object of the search could be concealed.
+      [图 elements] 汽车例外的成立条件 Automobile Exception
+    #### 成立条件与理由 | Requirements and Rationale
+    #### 搜查的范围 | Scope of the Search
+      [图 flow] 汽车例外的搜查范围 Scope of the Search
+      [例] 大麻味与乘客的手提包
+      [例] 只盯上纸袋却搜遍后备箱
+      [例] 皮卡货斗上的工具箱
+    #### 搜查的时间与地点 | Time and Place of the Search
+      [例] 拖回警局两小时后再搜
+      [例] 车棚里盖着罩子的摩托车
+    #### 搜查汽车的其他根据 | Other Grounds for Searching a Vehicle
+      [表] 搜查汽车的五种根据（5 行：汽车例外automobile exception、逮捕附带搜查search incident to arrest、对车厢的武器检查protective search、同意consent、清点搜查inventory search）
+      [易错点] 汽车例外与逮捕附带搜查：这两项例外容易混淆。汽车例外要的是相当理由，给的是整辆车。逮捕附带搜查不要求对车有相当理由，但只给乘客车厢；被捕人一旦被铐进警车，就只能依靠“有理由相信车内有本次逮捕罪名的证据”这一个条件（Arizona v. Gant）。证据出自后备箱或货斗上的工具箱时，逮捕附带搜查无从适用，要看有没有针对车辆的
+      [加州] 加州：大麻气味与相当理由：加州允许 21 岁以上的成年人持有不超过 28.5 克的大麻，Cal. Health & Safety Code § 11362.1(c) 规定合法持有的大麻不构成拦截、搜查或逮捕的根据。加州上诉法院据此认为，车内有少量大麻或者只有大麻的气味，本身不足以构成搜查全车的相当理由；警察还需要有指向违法行
+## G.10 逮捕附带搜查 | Search Incident to Arrest
+      规则：警察合法地实施羁押性逮捕时，可以不凭令状搜查被捕人的人身，以及他当时伸手可及、可能取得武器或毁灭证据的范围。搜查须与逮捕在时间和地点上紧密相连，不需要另外的理由。 / Incident to a lawful custodial arrest, police may search without a warrant the arrestee's person and the area within his immediate control, meaning the area from which he might gain possession of a weapon or destructible evidence. The search must be substantially contemporaneous with the arrest and requires no additional justification.
+      [图 nest] 住宅内逮捕之后可以查看的四层范围
+    #### 合法的羁押性逮捕 | A Lawful Custodial Arrest
+    #### 人身与伸手可及的范围 | The Person and the Area Within Immediate Control
+    #### 手机与数字数据 | Cell Phones and Digital Data
+      [例] 逮捕后翻看手机
+    #### 身体样本 | Bodily Samples
+      [图 ladder] 逮捕之后提取身体样本的阶梯
+      [例] 重罪逮捕后的登记检查
+    #### 保护性清查 | Protective Sweep
+      [表] 保护性清查的两个层次（2 行：第一层、第二层）
+      [例] 清查时拉开床头柜抽屉
+      [例] 地下室壁橱里的可卡因
+      [图 tree] 住宅内逮捕之后的三条搜查路径
+      [例] 壁橱架子上的盒子
+      [易错点] 找同伙时打开的容器：在住宅内逮捕之后，警察到别的房间或地下室找同伙，对应的规则是保护性清查，不是逮捕附带搜查。检查两点：有没有合理怀疑相信屋里藏着危险的人（紧邻逮捕地点的空间不需要）；警察看的是不是藏得下人的地方。两个常见的错误选项走向相反的两端：一个说“逮捕之后警察可以搜查整栋房子”（incident to the 
+    #### 车辆 | Vehicles
+      [图 flow] 逮捕之后能否附带搜查车辆 Arizona v. Gant
+      [例] 贩毒被捕后搜查车厢
+      [例] 无证驾驶被捕后搜查车厢
+      [表] 汽车例外与逮捕附带搜查车辆的区别（4 行：条件、后备箱、货斗上的工具箱、上锁的容器、乘客的包、典型情形）
+      [补充] 与中国法的对照
+## G.11 同意搜查 | Consent Searches
+      规则：有权限的人自愿同意的，警察可以不凭令状、也不需要相当理由进行搜查。同意是否自愿，由控方证明，按全部情况判断；搜查不得超出同意的范围，范围按一个合理的人对双方对话的理解确定。 / A warrantless search is valid if the prosecution proves that consent was voluntarily given, under the totality of the circumstances, by a person with actual or apparent authority over the place or thing searched. The search may not exceed the scope of the consent, which is measured by what a reasonable person would have understood from the exchange between the officer and the person consenting.
+      [图 elements] 同意搜查的三个条件 Consent Search
+    #### 自愿性 | Voluntariness
+      [例] 没有告知可以拒绝
+      [例] 扬着一张白纸的搜查令
+      [易错点] 同意搜查不是知情同意：同意搜查只要求自愿，不要求“明知并且明智”。两种常见的说法都是错的：“警察没有告知被告有权拒绝，所以同意无效”（the officer failed to advise the defendant of the right to refuse）；“被告不知道自己可以拒绝，所以同意无效”。与之相对，放
+      [表] 同意搜查与放弃 Miranda 权利的区别（4 行：宪法依据、标准、警察是否须先告知权利、判例）
+    #### 同意的范围与撤回 | Scope and Withdrawal of Consent
+      [例] 找毒品时打开车里的纸袋
+    #### 第三人同意 | Third-Party Consent
+      [表] 第三人有没有权限同意搜查（4 行：合住的室友或配偶，就公共区域和共用的房间、合住的室友，就另一人独占并上锁的房间或箱子、已经搬走、但留有钥匙并自称仍住在那里的前女友、旅馆经理就在住的客房，房东就租期内的出租房屋）
+      [例] 旅馆经理打开客房
+      [图 columns] 私人日记作为证据的三种情形
+    #### 共同居住人意见不一 | Disputes Between Co-occupants
+      [图 flow] 共同居住人一人同意、一人反对
+      [例] 丈夫当面反对
+      [例] 丈夫被捕带走之后
+    #### 同意入内之后 | After a Consensual Entry
+      [例] 主人开门与过夜的客人
+## G.12 清点搜查 | Inventory Searches
+      规则：警察对合法占有的财物，例如依法扣押的车辆和被收押人随身的物品，可以不凭令状、也不需要相当理由进行清点，条件是清点按照既定的标准程序进行，并且不是为了侦查犯罪而找的借口。 / Police may conduct a warrantless inventory search of property lawfully in their custody, such as an impounded vehicle or an arrestee's belongings at booking, if the search is conducted according to standardized procedures and is not a pretext for a criminal investigation. Neither a warrant nor probable cause is required.
+      [图 elements] 清点搜查的成立条件 Inventory Search
+    #### 适用场合与理由 | Occasions and Purposes
+    #### 合法占有财物 | Lawful Custody of the Property
+      [例] 路边的清点
+    #### 标准程序 | Standardized Procedures
+      [例] 没有规定时撬开手提箱
+      [例] 按书面规定打开背包
+      [图 flow] 清点搜查是否有效
+    #### 不得借清点之名侦查 | No Pretext for Investigation
+      [易错点] 例行清点的说法：警察说“这是例行清点”并不解决问题。要核对三件事：车是不是依法扣押的；部门有没有标准程序，程序有没有规定这一步，尤其是打开封闭的容器；警员是不是照程序做的。缺少任何一项，清点都不成立。反过来，三项齐备时，“警察没有相当理由”“警察没有令状”“本可以让司机的朋友把车开走”（the police cou
+## G.13 拦截拍身与特殊需要 | Stops and Frisks and Special Needs
+      规则：警察合法拦截一个人之后，有合理怀疑相信他持械并且危险的，可以隔着外衣拍查武器；拦截和拍身各自需要自己的根据。此外，为了普通刑事执法以外的特殊需要而进行的搜查，即使没有令状和个别的怀疑，经过政府利益与隐私侵扰的衡量，也可能是合理的。 / An officer who has lawfully stopped a person may pat down the person's outer clothing for weapons if the officer reasonably suspects that the person is armed and dangerous. Separately, a search that serves special needs beyond the normal need for law enforcement may be reasonable without a warrant or individualized suspicion if the government's interest outweighs the intrusion on privacy.
+      [图 flow] 从拦截到拍身再到扣押 Stop and Frisk
+    #### 拦截与拍身各自的根据 | Separate Justifications for the Stop and the Frisk
+      [例] 持刀抢劫嫌疑人
+      [例] 逃票的老太太
+    #### 拍身的范围 | Scope of the Frisk
+      [表] 三种以警察安全为理由的搜查（5 行：前提、需要的怀疑、找什么、范围、章节）
+      [易错点] 合法拦截不等于可以拍身：“警察已经合法拦下被告，所以可以拍身”（because the stop was lawful, the officer could frisk the defendant）是错误的推理。拍身的根据不是拦截合法，而是有具体事实表明对方可能带着武器。同样，拍身中摸到明显不是武器的软包或小药瓶，警察凭“
+    #### 特殊需要的判断框架 | The Special Needs Framework
+      [图 balance] 特殊需要搜查的利益衡量 Balancing
+      [图 columns] 特殊需要成立与不成立的例子
+      [易错点] 借特殊需要之名的刑事侦查：特殊需要不是没有怀疑也可以搜查的通用许可。只要出现警察主导、目的在于查获普通犯罪证据的情节，如警察请校长代为搜查，检查站专门查毒品，医院把检验结果交给警方用于起诉，就不能适用特殊需要的宽松标准，须回到相当理由、令状或其他例外。 / A search whose primary purpose is 
+## G.14 特殊需要搜查与行政检查 | Special Needs Searches and Administrative Inspections
+      规则：学校搜查、行政检查、边境搜查、检查站、对假释犯的搜查等，服务于普通刑事执法以外的特殊需要的，可以不凭令状、不需要相当理由，有的甚至不需要任何个别怀疑。是否合理，取决于政府利益与隐私侵扰的衡量，以及方案是否限制了现场人员的裁量。 / Searches that serve special needs beyond ordinary law enforcement, including school searches, administrative inspections, border searches, highway checkpoints, and searches of parolees, may be reasonable without a warrant or probable cause. Their validity depends on a balance of the government's interest against the intrusion on privacy and on limits that constrain the discretion of officers in the field.
+      [表] 五类特殊需要搜查与行政检查（5 行：学校搜查school searches、行政检查administrative inspections、边境搜查border searches、检查站checkpoints、假释犯与缓刑犯parolees and probationers）
+    #### 学校搜查 | School Searches
+      [例] 厕所里抽烟的学生
+      [例] 警察请校长搜查书包
+      [图 relation] 警察借校长之手搜查书包
+      [易错点] 学校搜查中警察的角色：公立学校的人员搜查学生时，先看警察在其中扮演什么角色。校方为了维持校纪自行搜查的，只要有合理怀疑；警察找上门来、请校方代为搜查以侦查犯罪的，校方就是警察的代理人，须按对警察的要求衡量。“学校人员的搜查只需要合理怀疑”（a search by school officials requires onl
+    #### 公共雇员与药物检验 | Public Employees and Drug Testing
+    #### 行政检查 | Administrative Inspections
+      [图 flow] 行政检查是否需要令状 Administrative Inspections
+      [例] 汽车拆解场的登记检查
+      [易错点] 旅馆不是高度受监管行业：最高法院承认的高度受监管行业只有酒类、枪支、采矿和汽车拆解四种，不能因为某个行业要办执照、要接受检查就把它归进去。旅馆、餐馆、仓库和一般工厂都按普通规则处理：经营者不同意的，检查须有行政令状，或者至少给经营者事先向中立的裁决者提出异议的机会。“旅馆受到政府的广泛监管，所以警察可以随时无令状查看住客登
+    #### 边境搜查 | Border Searches
+      [图 ladder] 边境及其附近：措施与所需的根据
+      [例] 国际机场的入境检查
+    #### 检查站 | Checkpoints
+      [图 columns] 检查站：目的决定结论 Checkpoints
+      [例] 高速公路入口的缉毒检查站
+    #### 缓刑犯、假释犯与在押人员 | Probationers, Parolees, and Inmates
+      [图 ladder] 刑罚监督之下的隐私期待
+      [加州] 加州的假释搜查与酒驾检查站：加州的假释搜查是 Samson 的原型。Cal. Penal Code § 3067 规定，假释犯须同意随时接受假释官或其他治安官员的搜查，不论有无令状、有无理由。加州最高法院另加了两条限制：搜查不得是任意的、反复无常的或者出于骚扰（People v. Reyes）；警察搜查时必须已经知道对方是假释
+
+===== H-1.md =====
+# H 供述与不自证其罪特权 | Confessions and the Privilege Against Self-Incrimination
+      导语：被告在庭外所作的供述（confession）能否用来指控他，要分别通过三项彼此独立的审查：正当程序（due process）要求供述出于自愿，第五修正案的 Miranda 规则约束羁押讯问（custodial interrogation），第六修正案律师权（Sixth Amendment right to counsel）约束正式指控之后的取供。 / 本章依次讲自愿性（H.1）、不自证其罪特权（privilege against self-incrimination）与 Miranda 规则（H.2）、讯问以外的特权主张和豁免（immunity，H.3），以及第六修正案律师权（H.4）。违法取得的供述及其派生证据的排除范围见 K.1(b)，两种律师权的系统比较见 I.1。
+      [图 columns] 供述可采性的三项审查 Three Tests for Confessions
+    #### 分析顺序 | Order of Analysis
+      [表] 违反三项审查的后果（4 行：控方主诉举证case-in-chief、弹劾出庭作证的被告impeachment、派生证据derivative evidence、错误采纳后的上诉审查review on appeal）
+## H.1 正当程序与供述的自愿性 | Due Process and the Voluntariness of Confessions
+      规则：供述必须出于自愿。综合全部情况，警方的强制压倒了嫌疑人的意志的，供述违反正当程序，在审判中不得用于任何目的。没有警方强制，就谈不上正当程序意义上的非自愿；警方即使已经告知权利，强制之下取得的供述仍然不得使用。 / Under the Due Process Clauses of the Fifth and Fourteenth Amendments, a confession is admissible only if it is voluntary. A confession is involuntary if, under the totality of the circumstances, coercive police activity overbore the suspect's will. Coercive police activity is a necessary predicate to a finding of involuntariness, and an involuntary confession may not be used at trial for any purpose.
+      [图 elements] 非自愿供述的构成 Involuntary Confession
+    #### 警方强制是前提 | Coercive Police Activity as a Predicate
+      [例] 上帝的声音
+      [例] 重症监护室里的讯问
+    #### 综合全部情况 | Totality of the Circumstances
+      [图 columns] 自愿性审查的考虑因素
+      [例] 连续三十六小时的讯问
+      [例] 狱中的“保护”
+    #### 警察欺骗、威胁与许诺 | Deception, Threats, and Promises
+      [例] 谎称同伙已经招供
+      [例] 以孩子相威胁
+    #### 证明责任与程序 | Burden of Proof and Procedure
+    #### 非自愿供述的后果 | Consequences of an Involuntary Confession
+      [例] 追捕之后的威胁
+      [易错点] 把精神疾病或警告当作决定因素：两种错误选项很常见。一种说供述“出于精神疾病而不是自由意志”（the product of mental illness rather than free will），所以应当排除；没有警方强制时，这个理由不成立。另一种说警方“已经作了警告并取得放弃”，所以供述必然可采；警告只是因素之一，强制之下的
+      [补充] 与中国法的对照
+## H.2 第五修正案不自证其罪特权 | Fifth Amendment Privilege Against Self-Incrimination
+      规则：任何人不得在刑事案件中被强迫成为指控自己的证人。不自证其罪特权保护自然人不被政府强迫作出可能使自己入罪的证言性交流，不保护身体特征一类的实物证据，也不保护自愿写成的文件的内容。羁押讯问本身带有强制性，控方要在主诉举证中使用羁押讯问所得的陈述，必须证明警方事先作了 Miranda 警告并取得了有效的放弃。 / The Fifth Amendment provides that no person "shall be compelled in any criminal case to be a witness against himself." The privilege protects a natural person against compelled, testimonial, and incriminating communications. Because custodial interrogation is inherently compelling, statements stemming from it are inadmissible in the prosecution's case-in-chief unless the police gave Miranda warnings and obtained a valid waiver.
+      [图 elements] 特权的三个要件 Scope of the Privilege
+    #### 特权的要件 | Elements of the Privilege
+    #### 特权与 Miranda 规则的关系 | The Privilege and the Miranda Rule
+      [图 flow] Miranda 问题的分析步骤
+      [例] 追问与主动开口
+  ### H.2(a) Miranda警告 | Miranda Warnings
+      规则：羁押讯问开始之前，警方必须告知嫌疑人四项内容：有权保持沉默；所说的话可以在法庭上用来指控他；有权在讯问前咨询律师，并在讯问时有律师在场；无力聘请律师的，可以在讯问前获得指派的律师。警告不必逐字照念，合理地传达这四项内容即可。 / Before custodial interrogation, the police must warn the suspect that he has the right to remain silent, that anything he says can be used against him in a court of law, that he has the right to consult with an attorney and to have the attorney present during questioning, and that if he cannot afford an attorney one will be appointed for him prior to any questioning. No particular wording is required so long as the warnings reasonably convey these rights.
+      [图 elements] 四项警告 The Four Warnings
+    #### 警告的充分性 | Adequacy of the Warnings
+      [例] 通俗但完整的警告
+      [例] 漏掉指派律师
+    #### 必须警告的情形 | When Warnings Are Required
+      [例] 自称懂法的嫌疑人
+    #### 规则的性质与违反的后果 | Nature of the Rule and Remedy
+  ### H.2(b) 羁押与讯问 | Custody and Interrogation
+      规则：Miranda 只适用于羁押讯问。羁押是指嫌疑人被正式逮捕，或者行动自由受到与正式逮捕程度相当的限制，按处在嫌疑人位置上的合理人的感受客观判断。讯问是指直接提问，以及警方应当知道很可能引出入罪回答的言语或行为。 / A suspect is in custody when he is formally arrested or his freedom of movement is restrained to the degree associated with a formal arrest, as judged by a reasonable person in the suspect's position. Interrogation means express questioning or its functional equivalent: any words or actions on the part of the police, other than those normally attendant to arrest and custody, that the police should know are reasonably likely to elicit an incriminating response.
+    #### 羁押 | Custody
+      [图 flow] 羁押的判断 Custody
+      [图 columns] 常见情形：是否构成羁押
+      [例] 路边拦停时问“喝了几杯”
+      [例] 下车之后的一句“这是谁的”
+      [例] 自愿到警局谈话
+      [例] 凌晨四点的卧室
+      [例] 缓刑官的例行约谈
+      [例] 服刑人员在会议室
+      [易错点] 用地点或嫌疑人身份判断羁押：错误选项常把“谈话发生在警局”、“警察已经认定他是嫌疑人”（he was the focus of the investigation）或者“他当时不能自由离开”（he was not free to leave）直接等同于羁押。三者都不是标准。在警局里自愿谈话不是羁押，在自家卧室被包围却是；交通拦
+    #### 讯问 | Interrogation
+      [图 tree] 讯问的范围 Interrogation
+      [例] 押送途中的交谈
+      [例] 针对嫌疑人弱点的一番话
+      [例] 戴上手铐后的脱口而出
+      [例] 宣读逮捕令
+      [例] 配偶坚持要见面
+      [例] 警方请父母来劝
+      [图 relation] 警方安排的亲属会面
+    #### 卧底与线人 | Undercover Agents and Informants
+      [例] 起诉之前的牢房卧底
+      [易错点] 结论正确而理由错误：交通拦停的事实之下，常见的错误选项是“陈述可采，因为警察的提问不是讯问”（because the officer's question was not interrogation）。问“喝了多少”当然是讯问；陈述可采是因为路边拦停不构成羁押。反过来，嫌疑人戴着手铐脱口而出的话可采，理由是没有讯问，不
+  ### H.2(c) 受保护的证言性交流 | Protected Testimonial Communications
+      规则：特权只保护证言性交流，即明示或默示地陈述某一事实或者透露本人所知信息的交流。强制取得或展示身体特征不受特权限制。自愿制作的文件，内容不受保护；被强制交出文件的行为如果本身传达了文件存在、由其持有和真实性等事实，并可能使其入罪，则受保护。 / The privilege protects only testimonial communications. To be testimonial, a communication must, explicitly or implicitly, relate a factual assertion or disclose information. Compelling a suspect to furnish real or physical evidence, such as blood, fingerprints, or handwriting and voice exemplars, or to appear in a lineup, is not testimonial. The contents of voluntarily prepared documents are not privileged, but the act of producing them may be when the act itself communicates incriminating facts.
+      [表] 证言性交流与实物证据（4 行：证言性交流testimonial communication、身体特征和实物证据real or physical evidence、自发陈述volunteered statement、自愿制作的文件voluntarily prepared ）
+    #### 证言性的含义 | The Meaning of Testimonial
+      [例] 讯问中的点头
+      [例] 登记问题与六岁生日
+    #### 身体特征与当庭展示 | Physical Characteristics and In-Court Displays
+      [例] 拒绝抽血和拒绝抄写
+      [例] 当庭试穿夹克
+    #### 文件与提交行为 | Documents and the Act of Production
+      [图 elements] 提交行为默示的三项事实 Act of Production
+      [图 columns] 搜查令与传票下的私人文件
+      [例] 独资经营者的手写账本
+      [例] 搜查令与传票下的日记
+      [易错点] 文件内容入罪不是拒绝提交的理由：“文件的内容会证明他有罪，所以他可以拒绝交出”（because the contents would incriminate him）是错误的理由。内容是自愿写成的，从不受保护；能够援引特权的只是提交行为，而且以提交行为本身传达了政府尚不知道的入罪事实为前提。公司、合伙等组织的文件连这一保护也没有，
+  ### H.2(d) 公共安全例外 | Public Safety Exception
+      规则：警方为了消除对公众或警察的紧迫危险而提出的问题，即使发生在羁押之中，也不必先作 Miranda 警告；回答以及由此找到的物证都可以在主诉举证中使用。例外只覆盖为排除危险所必需的问题，危险消除后的调查性提问仍须先警告。 / Under the public safety exception, Miranda warnings are not required before questions reasonably prompted by a concern for the safety of the public or the police. The answers, and evidence found as a result, are admissible in the prosecution's case-in-chief. The exception covers only questions necessary to secure safety, not questions designed solely to elicit testimonial evidence.
+      [图 timeline] 超市追捕：例外的起止
+    #### 适用条件 | When the Exception Applies
+      [例] 超市里的空枪套
+    #### 例外的界限 | Limits of the Exception
+      [例] 找到枪之后的追问
+      [易错点] 紧急情况与公共安全例外：第四修正案之下的紧急情况（exigent circumstances）例外，包括紧追（hot pursuit，Warden v. Hayden）和紧急救助（emergency aid，Brigham City v. Stuart），解决的是警察能否不经令状进入住宅、实施搜查或逮捕（见 G.8），与取
+  ### H.2(e) 援引Miranda权利 | Invoking Miranda Rights
+      规则：嫌疑人必须清楚、明确地表示要保持沉默或者要律师，才算援引权利。援引沉默权的，警方必须立即停止讯问并切实尊重这一决定，经过相当时间并重新警告后可以再问。要求律师的，警方不得就任何罪名再行讯问，除非律师在场、嫌疑人主动重开与案件有关的谈话，或者嫌疑人脱离羁押已满 14 天。 / A suspect must invoke the right to remain silent or the right to counsel unambiguously. If the suspect invokes the right to silence, interrogation must cease and the police must scrupulously honor the request. If the suspect requests counsel, he may not be interrogated further about any offense until counsel is present, unless he himself initiates further communication with the police or there has been a break in custody of at least 14 days.
+    #### 援引必须清楚明确 | Unambiguous Invocation
+      [图 columns] 是否构成援引 Invocation
+      [例] 含糊的一句话
+    #### 援引沉默权之后 | After Invoking the Right to Silence
+      [例] 隔了几小时换案再问
+      [例] 隔十分钟再来劝
+    #### 要求律师之后 | After Requesting Counsel
+      [图 timeline] 要求律师之后的 14 天规则
+      [例] 要求律师后换个罪名再审
+      [例] 三年后的再次讯问
+      [例] “接下来我会怎么样”
+      [表] 援引沉默权与要求律师的区别（6 行：主导判例、警方的义务、涉及的罪名、恢复讯问的条件、不知情的其他警察、保护强度）
+    #### 沉默在审判中的使用 | Use of Silence at Trial
+      [图 timeline] 沉默的时点与控方能否使用
+      [例] 被捕前三天的沉默
+      [例] 自愿受询问时低头不语
+      [易错点] 把两条规则混在一起：常见的错误是把 14 天规则、律师在场的要求套用到只援引沉默权的嫌疑人身上，或者反过来认为要求律师之后“隔几个小时、换个罪名、重新警告”就可以再问。沉默权适用 Mosley 的“切实尊重”标准；律师权适用 Edwards 规则，换罪名、换警察、重新警告都不够。另一个常见错误是把“Maybe I sh
+  ### H.2(f) 放弃Miranda权利 | Waiving Miranda Rights
+      规则：放弃 Miranda 权利必须明知、明智且自愿：嫌疑人了解自己放弃的是什么权利、放弃会带来什么后果，并且没有受到警方的恐吓、强制或欺骗。放弃可以明示，也可以默示；嫌疑人收到警告并且听懂之后，未受强制而开口陈述，即构成默示放弃。控方须以优势证据证明放弃有效。 / A waiver of Miranda rights must be knowing, intelligent, and voluntary: made with full awareness of the right being abandoned and the consequences of abandoning it, and the product of a free choice rather than intimidation, coercion, or deception. A waiver may be express, or implied from an uncoerced statement made after the warnings were given and understood. The prosecution must prove a valid waiver by a preponderance of the evidence.
+      [图 elements] 有效放弃的要件 Valid Waiver
+    #### 明知且明智 | Knowing and Intelligent
+      [例] 律师来电没有转告
+      [例] 只说要谈贩枪案
+      [例] 听不懂警告的嫌疑人
+    #### 自愿 | Voluntary
+    #### 明示与默示的放弃 | Express and Implied Waiver
+      [例] 听懂后不签字就开口
+      [例] 沉默近三小时后的一句“是的”
+      [图 timeline] 沉默近三小时后的回答
+    #### 证明责任 | Burden of Proof
+      [易错点] 把外部事实当作放弃无效的理由：选项说“警方隐瞒了律师正在设法联系他的事实，所以放弃无效”（the waiver was invalid because the police did not tell him that a lawyer was trying to reach him），或者“嫌疑人没有在放弃书上签字，所以没有放弃
+      [加州] 未成年人讯问前的律师咨询：加州 Cal. Welf. & Inst. Code § 625.6 规定，17 岁及以下的未成年人在羁押讯问之前、放弃任何 Miranda 权利之前，必须先同律师当面、通过电话或视频商谈，这一商谈不得放弃。例外是警察合理地认为所问的信息为保护生命或财产免受紧迫威胁所必需，并且提问限于这一目的。联邦
+      [补充] 与中国法的对照
+## H.3 讯问以外的特权主张、集体实体与豁免 | Invoking the Privilege Outside Interrogation, Collective Entities, and Immunity
+      规则：不自证其罪特权可以在任何程序中主张，只要回答有可能在刑事案件中被用来指控本人，或者为指控提供线索。特权属于自然人；公司、合伙、工会等集体实体不享有特权，其文件保管人也不能以个人可能入罪为由拒绝交出组织的文件。政府给予使用及派生使用豁免之后，可以强制证人作证。 / The privilege may be asserted in any proceeding, civil or criminal, in which the witness reasonably believes that an answer could be used against him in a criminal prosecution or could lead to evidence that might be so used. It belongs only to natural persons: a collective entity has no privilege, and the custodian of its records may not resist a subpoena on the ground that production would incriminate him personally. A witness granted use and derivative use immunity may be compelled to testify.
+    #### 适用的程序 | Proceedings in Which the Privilege Applies
+      [例] 大陪审团里的会计
+    #### 被告与证人的主张方式 | How the Privilege Is Claimed
+      [图 columns] 主张特权的方式 Claiming the Privilege
+    #### 因主张特权而受处罚 | Penalties for Asserting the Privilege
+      [例] 不回答就开除
+    #### 集体实体原则 | The Collective Entity Doctrine
+      [表] 不同主体面对文件传票时的地位（4 行：公司、工会等集体实体collective entity、组织文件的保管人custodian、具有独立组织身份的合伙partnership、独资经营者sole proprietor）
+      [例] 财务总监拒交公司账本
+      [例] 一人公司与个体经营
+      [补充] 公司享有和不享有的宪法保护
+    #### 豁免 | Immunity
+      [图 ladder] 三种豁免的保护范围 Immunity
+      [例] 顺着豁免证言找到的证人
+      [例] 豁免证言牵出的同伙
+      [图 relation] 豁免证言的派生使用
+    #### 豁免的授予与限度 | Granting Immunity and Its Limits
+      [易错点] 最低限度的豁免：检方要强制证人作证，至少要给予的是不使用证言及其派生证据的豁免（immunity from the use of the testimony and of any evidence derived from it）。选项说“免于今后的一切追诉”（immunity from any future pr
+      [易错点] 股东只有一人的公司：“公司只有一名股东，公司的文件实际上就是他个人的文件，所以他可以援引特权”是错误的推理。是否享有特权取决于营业采取的法律形式，不取决于规模。注册为公司的，文件属于公司，保管人必须交出；没有注册的独资经营者才可以就提交行为主张特权。政府强制公司交出文件也不需要给予豁免。 / A corporation
+## H.4 第六修正案律师权 | Sixth Amendment Right to Counsel
+      规则：第六修正案保障被告在刑事追诉中获得律师帮助。这一权利在正式对抗性司法程序开始时自动附着，只针对已经指控的罪名，覆盖此后的每一个关键阶段。权利附着之后，政府不得在律师不在场、被告又没有有效放弃的情况下刻意引出被告关于该罪名的陈述。贫困被告在重罪案件中，以及在实际判处监禁的轻罪案件中，有权获得指派的律师。 / The Sixth Amendment right to counsel attaches when adversary judicial proceedings begin, as by indictment, information, arraignment, or preliminary hearing. It is offense-specific and applies at every critical stage. After attachment, the government may not deliberately elicit statements about the charged offense from the defendant without counsel present or a valid waiver. An indigent defendant is entitled to appointed counsel in any felony case and in any misdemeanor case that results in actual imprisonment.
+      [图 elements] 违反第六修正案的取供 Massiah Violation
+    #### 获得指派律师的范围 | Scope of the Right to Appointed Counsel
+      [图 flow] 贫困被告何时有权获得指派律师
+      [例] 没有律师而只判罚金
+      [例] 缓期执行的三十天
+      [加州] 加州：轻罪案件的指派律师：加州的保护比联邦的实际监禁标准更宽。依加州宪法和 Cal. Penal Code § 987，贫困被告在轻罪案件中同样有权获得指派的律师，不以最终判处监禁为条件。只被控违规行为（infraction）的人一般没有这一权利，除非他被逮捕后没有获释（Cal. Penal Code § 19.6）。 / 
+    #### 附着 | Attachment
+      [图 timeline] 第六修正案律师权的时间范围
+    #### 关键阶段 | Critical Stages
+      [图 columns] 关键阶段与非关键阶段 Critical Stages
+    #### 刻意引出 | Deliberate Elicitation
+      [例] 起诉后牢房线人套话
+      [表] 牢房卧底和线人的三个判例（3 行：Illinois v. Perkins、Kuhlmann v. Wilson、United States v. Henry）
+    #### 针对具体罪名 | Offense-Specific Scope
+      [例] 起诉抢劫后讯问未起诉的谋杀
+      [例] 入室盗窃与同一事件中的杀人
+    #### 放弃 | Waiver
+    #### 与 Miranda 律师权的区别 | Miranda and Sixth Amendment Counsel Compared
+      [表] Miranda 律师权与第六修正案律师权（7 行：启动时点、是否需要援引、罪名范围、警方行为的门槛、是否要求羁押、不知情的卧底、线人被动倾听、被告自发陈述）
+    #### 指控之后的精神鉴定 | Psychiatric Examinations After Charge
+      [例] 冒充招聘者的心理学家
+      [图 relation] 绕开律师的秘密鉴定
+    #### 违反的后果 | Remedy
+      [易错点] 用 Miranda 解决卧底问题：已被起诉的被告对牢房里的线人说了不利的话，选项常给出“排除，因为线人没有作 Miranda 警告”（because the informant did not give Miranda warnings）。这个理由不成立：被告不知道对方的身份，Miranda 不适用。正确的理由只能是第六修正案，而且
+      [易错点] 已有律师不等于不能接触：“被告已经有律师，警方不得在律师不在场时同他谈话”是过时的说法。Montejo v. Louisiana 之后，警方可以主动接触已被指控、已有律师的被告，作出警告并取得放弃。同样，“两项罪行出自同一事件，所以律师权一并覆盖”（because the offenses are factually re
+
+===== I-1.md =====
+# I 获得律师帮助的权利 | Right to the Assistance of Counsel
+      导语：刑事程序中的律师权（right to counsel）有两个宪法来源。第五修正案的不自证其罪特权经 Miranda v. Arizona 派生出羁押讯问中的律师权，用来抵消羁押讯问的强制气氛；第六修正案明文保障被告获得律师帮助的权利（right to the assistance of counsel），它从正式指控开始，及于此后追诉的每一个关键阶段。本章先比较这两种权利各自何时产生、保护什么、如何放弃，再讲律师的帮助在什么条件下才算有效，最后讲被告不要律师而自行辩护以及挑选律师的规则。Miranda 权利的援引和放弃见 H.2(e) 和 H.2(f)，第六修正案律师权的基本规则见 H.4，辨认程序中的律师权见 J.1(c)，认罪答辩见 L.6。
+      [图 tree] 本章的三个问题
+    #### 分析顺序
+## I.1 第五与第六修正案律师权 | Fifth and Sixth Amendment Rights to Counsel
+      规则：第五修正案律师权产生于羁押讯问。嫌疑人明确要求律师以后，在律师到场之前，警察不得就任何罪名继续讯问，除非嫌疑人自己重新开始交谈，或者羁押已经中断至少 14 天。第六修正案律师权在对抗性司法程序启动时附着，只及于已经指控的罪名，保障被告在此后的每一个关键阶段获得律师的帮助。两种权利都可以放弃，放弃必须明知、明智、自愿。 / The Fifth Amendment (Miranda) right to counsel arises during custodial interrogation; once a suspect unambiguously requests counsel, police may not interrogate him about any offense until counsel is present, unless he initiates further communication or there has been a 14-day break in custody. The Sixth Amendment right to counsel attaches when adversary judicial proceedings begin, is offense-specific, and guarantees counsel at every critical stage of the prosecution.
+      [图 timeline] 刑事程序各阶段的律师权
+      [表] 第五修正案律师权与第六修正案律师权（9 行：依据和目的、产生时间、是否要求羁押、适用的场合、适用的罪名、是否需要援引、卧底线人、放弃的标准、违反的后果）
+    #### 第五修正案律师权
+      [例] 羁押讯问中要求律师之后
+    #### 第六修正案律师权的范围与附着
+    #### 罪名特定
+      [例] 传讯时申请律师之后
+    #### 关键阶段
+      [图 columns] 各类程序中的律师权
+      [例] 指控之后的列队辨认
+    #### 定罪以后的程序
+    #### 正式指控之后的讯问与线人
+      [图 flow] 指控之后取得的供述
+      [例] 牢房里的线人
+      [例] 已有律师的被告接受讯问
+    #### 大陪审团程序
+      [图 columns] 大陪审团证人的地位
+      [例] 大陪审团证人
+      [易错点] 在法庭上申请律师与援引 Miranda：在传讯或保释听证中申请律师，效果限于第六修正案，而且只及于已指控的罪名。它不等于援引 Miranda 规则下的律师权，不能阻止警察就其他罪名讯问，也不能阻止警察在宣读警告后就已指控的罪名取得放弃。反过来，在羁押讯问中向警察说“我要律师”，效果及于所有罪名。判断时看请求是在什么场合、向谁提出的。
+      [易错点] 两种权利的适用条件：两种权利的适用条件不能互换。第五修正案律师权要求羁押和讯问，不要求指控；第六修正案律师权要求正式指控，不要求羁押，也不要求被告知道对方的身份。自愿到警局接受询问、可以随时离开的人说“我要律师”，不产生 Edwards 规则的效果。取保在外的被告对带着窃听器的同案人说的话，受第六修正案保护。尚未被指控
+      [易错点] 律师不在场的取证：律师不在场不当然违宪。指控之前的列队辨认、任何时候的照片辨认、提取指纹和笔迹样本，都不是关键阶段。选择题常在事实中写明被告已被起诉、律师未获通知，再让证人辨认照片。这一辨认不违反第六修正案，只能依正当程序审查辨认程序是否具有不必要的暗示性。
+      [加州] 加州的讯问与大陪审团规则：Cal. Welf. & Inst. Code § 625.6 规定，对 17 岁及以下的未成年人进行羁押讯问之前，以及未成年人放弃 Miranda 权利之前，必须先让他当面、通过电话或视频与律师商量，这一商量不得放弃。违反这一规定并不当然排除供述，法院在判断供述的可采性时把它作为一项因素考虑。联邦
+      [补充] 与中国法的对照
+## I.2 有效的律师帮助 | Effective Assistance of Counsel
+      规则：律师权是获得有效帮助的权利。被告主张律师的帮助无效的，须证明两点：律师的表现有缺陷，即低于客观的合理标准；这一缺陷给辩护造成了不利影响，即若非律师的失误，程序的结果有合理可能性会不同。合理可能性是足以动摇对结果的信心的可能性。两点都由被告证明，缺一不可。 / To establish ineffective assistance of counsel, a defendant must show (1) that counsel's performance was deficient, in that it fell below an objective standard of reasonableness, and (2) that the deficient performance prejudiced the defense, in that there is a reasonable probability that, but for counsel's unprofessional errors, the result of the proceeding would have been different. A reasonable probability is a probability sufficient to undermine confidence in the outcome.
+      [图 elements] Strickland 检验的两个要件
+    #### 适用范围
+    #### 表现有缺陷
+      [例] 调查后不传唤证人
+      [例] 死刑量刑中的减轻证据
+    #### 不利影响
+      [图 ladder] 不利影响的证明程度
+      [例] 没有核实的不在场证人
+      [表] 不利影响在各个阶段的含义（6 行：审判、死刑量刑、非死刑量刑、已经认罪、没有接受要约、上诉）
+    #### 认罪答辩阶段
+      [图 tree] 撤销认罪答辩的两步审查
+      [例] 没有告知驱逐出境后果
+      [例] 证据确凿的非公民被告
+      [例] 没有转达的认罪要约
+      [例] 错误建议拒绝要约
+    #### 推定不利影响的情形
+      [图 columns] 律师失误的三种审查方式
+      [例] 准备时间很短的指派律师
+      [例] 签过放弃上诉条款的被告
+    #### 利益冲突
+      [图 flow] 共同代理中的利益冲突
+      [例] 共同代理的两名被告
+    #### 被告的决定权
+      [图 columns] 辩护中的决定权
+      [例] 律师不顾反对承认有罪
+    #### 救济
+      [易错点] 败诉与表现有缺陷：辩护策略失败，不说明律师的表现有缺陷。事实中出现“律师经过调查后决定”“律师与被告商量后认为”之类的描述，通常指向受保护的策略选择；出现“律师没有联系”“律师没有查阅”“律师不知道这条规则”，才指向缺陷。“律师必须提交全部已知的减轻证据”“律师必须传唤被告提出的每一名证人”这类绝对化的说法都是错的。
+      [易错点] 不利影响的表述：不利影响的标准是 reasonable probability，即合理可能性。把它写成“结果必然不同”“若无失误被告会被宣告无罪”“结果更可能不同”，都抬高了标准；写成“失误可能对结果有某种影响”，又降低了标准。指派律师与自聘律师适用同一标准，以律师是被告自己请的为由驳回主张，也是错误的。
+      [易错点] 认罪阶段的两种不利影响：把审判阶段的标准套到认罪阶段，是常见的错误。被告认了罪的，问题是他是否本会坚持受审，不是受审能否胜诉；证据再充分也不当然排除不利影响，但须有认罪当时的证据印证，不能仅凭事后的反悔。被告没有接受要约的，问题是他是否本会接受、检方是否不会撤回、法院是否会批准、结果是否更轻，四项缺一不可。
+      [易错点] 推定不利影响的范围：需要证明不利影响是原则，推定是例外。推定只适用于关键阶段完全没有律师、律师完全没有对抗、没有按指示上诉，以及实际利益冲突影响了律师表现这几种情形。没有调查减轻证据、没有告知驱逐出境后果、没有转达要约，后果再严重也属于一般的失误，被告必须证明合理可能性。律师不顾明确反对承认有罪是结构性错误，前提是被告
+      [加州] 加州的无效帮助与移民后果告知：加州法院对无效帮助适用与 Strickland 相同的两步检验，依据是第六修正案和 Cal. Const. art. I, § 15（People v. Ledesma）。直接上诉中，只有记录清楚地显示律师的做法不可能有任何合理的策略目的，法院才会认定无效帮助；否则被告应当通过人身保护令程序提出，以
+      [补充] 与中国法的对照
+## I.3 自行辩护权与放弃律师 | Self-Representation and Waiver of Counsel
+      规则：被告有权不要律师而自行辩护。行使这一权利，被告必须清楚、明确地提出请求，并且明知、明智、自愿地放弃律师；法院应当使被告了解自行辩护的危险和不利，让记录显示他清楚自己在做什么。法律知识的多少不影响这一权利。有受审能力但因严重精神疾病而无法独自进行审判的被告，州可以坚持为他指派律师。 / A defendant has a Sixth Amendment right to represent himself if he clearly and unequivocally asserts it and knowingly, intelligently, and voluntarily waives the right to counsel. The court must make him aware of the dangers and disadvantages of self-representation, so that the record establishes that he knows what he is doing and that his choice is made with eyes open. A State may insist on counsel for a defendant who is competent to stand trial but too severely mentally ill to conduct trial proceedings by himself.
+      [图 flow] 自行辩护请求的处理
+    #### 自行辩护权的依据与条件
+    #### 有效的放弃
+      [例] 学历不高的被告坚持自行辩护
+      [例] 未作说明即准许自行辩护
+    #### 法律知识、受审能力与自辩能力
+      [图 columns] 与自行辩护有关的三种能力
+      [例] 有受审能力的精神分裂症患者
+    #### 自行辩护的限制
+      [图 timeline] 提出自行辩护请求的时间
+      [例] 备位律师的介入
+    #### 错误的后果
+    #### 选择律师的权利
+      [图 columns] 自聘律师与指派律师
+      [例] 被错误排除的自聘律师
+      [例] 不满指派律师的贫困被告
+      [易错点] 辩护水平与证据强弱：处理自行辩护的问题，两种常见的理由都不成立。一种是被告没有受过法律训练，所以法院拒绝他的请求是正当的；法律知识不是标准。另一种是检方的证据压倒性地充分，所以程序上的瑕疵无害；错误拒绝请求，以及没有有效放弃就让被告独自受审，都是结构性错误。决定结果的是记录：法官有没有讲清指控、可能的刑罚和自行辩护的风
+      [易错点] 受审能力与独自进行审判的能力：Godinez 与 Edwards 并不矛盾。前者说的是宪法的最低要求：有受审能力的被告就有能力放弃律师，州可以准许他自行辩护。后者说的是州的余地：对其中因严重精神疾病而无法独自进行审判的人，州可以不准许。“有受审能力的被告一律有权自行辩护”和“州必须为有严重精神疾病的被告指派律师”这两种说法都不准
+      [易错点] 指派律师的被告：贫困被告无权挑选指派律师，不等于他没有权利拒绝律师。他仍然享有自行辩护权，法院让他在现任律师和自行辩护之间选择时，仍须按 Faretta 的要求说明风险并留下记录。自聘律师的被告则相反：法院错误地不许他用自己选定的律师的，即使替代律师无可挑剔，定罪也要撤销。
+      [加州] 加州的 Marsden 动议与 Faretta 动议：被告要求更换指派律师的，加州法院必须给他机会说明具体的理由，通常在检察官不在场时进行。律师没有提供充分的代理，或者双方的冲突已经无法调和、很可能导致无效帮助的，法院应当更换（People v. Marsden）；不听取理由就驳回是错误。被告自己聘请的律师可以随时解聘，不需要证明这些理由，除非解聘会不
+      [补充] 与中国法的对照
+
+===== J-1.md =====
+# J 警方安排的辨认程序 | Police-Arranged Identification Procedures
+      导语：目击证人对被告的指认在陪审团面前很有分量，也容易出错。本章讨论警方安排的辨认程序（police-arranged identification procedure）受到的三项宪法限制：正当程序（due process）排除因警方不必要的暗示而不可靠的辨认；第六修正案律师权（Sixth Amendment right to counsel）要求正式追诉开始之后、被告本人到场的辨认有律师在场；不自证其罪特权（privilege against self-incrimination）则不妨碍警方要求嫌疑人展示外貌和声音。全章只有一节，依次讲正当程序审查、庭内辨认的独立来源、律师权与不自证其罪特权。律师权的一般规则见 I.1，证言性交流的界限见 H.2(c)，排除规则见 K.1。
+      [图 columns] 辨认程序受到的三项宪法限制
+    #### 分析顺序
+## J.1 列队与警方安排的辨认 | Lineups and Other Police-Arranged Identifications
+      规则：目击证人的辨认原则上可以采纳，是否可信由陪审团判断。有两种情形例外。警方安排的辨认程序不必要地具有暗示性，并造成误认的实质可能性的，依正当程序排除。对抗性司法程序启动之后，被告本人被带到证人面前辨认，律师不在场、被告也没有有效放弃的，关于该次辨认的证言依第六修正案排除。强制嫌疑人展示外貌、声音等身体特征，不违反不自证其罪特权。 / Identification evidence is generally admissible, with reliability left to the jury. Due process requires exclusion if a police-arranged procedure was unnecessarily suggestive and created a substantial likelihood of misidentification. The Sixth Amendment requires exclusion if the accused was exhibited to a witness in person after adversary judicial proceedings began, without counsel or a valid waiver. Compelled display of physical characteristics does not violate the privilege against self-incrimination.
+    #### 辨认的方式
+      [图 tree] 辨认的种类
+    #### 两种宪法审查
+      [表] 正当程序审查与律师在场权的比较（6 行：保护的利益、适用的阶段、适用的辨认方式、违反的条件、辨认本身可靠时、同一证人的庭内辨认）
+      [例] 律师在场的暗示性列队
+    #### 排除动议与审理程序
+      [补充] 与传闻规则的关系
+      [易错点] 混淆正当程序与律师权：选择题中有三种常见的错误说法。第一种说辨认程序有暗示，所以侵犯了律师权：暗示是正当程序的问题，律师权只看程序是否已经启动、被告本人是否到场、律师是否在场。第二种说辨认发生在起诉之前，所以被告无从质疑：起诉之前没有第六修正案律师权，正当程序审查照常适用。第三种说律师在场，所以辨认可以采纳：律师在场不能
+  ### J.1(a) 辨认的正当程序审查 | Due Process Review of Identification Procedures
+      规则：警方安排的辨认程序有不必要的暗示，并且综合全部情况造成误认的实质可能性的，采纳由此得到的辨认证据违反正当程序。程序有暗示而辨认仍然可靠的，证据可以采纳。暗示不是警方安排的，法院不作正当程序审查，可靠性留给陪审团判断。 / Due process bars identification evidence when law enforcement arranged a procedure that was both suggestive and unnecessary and, under the totality of the circumstances, the procedure created a substantial likelihood of misidentification. Reliability is the linchpin: an identification that is reliable despite the suggestion is admissible, and suggestive circumstances not arranged by the police go to the jury without judicial screening.
+      [图 flow] 辨认证据的正当程序审查
+    #### 警方安排
+      [例] 警局电梯口的相遇
+    #### 不必要的暗示
+      [图 tree] 暗示的常见来源
+      [例] 抢包五分钟后的现场辨认
+      [例] 病房里的单人辨认
+    #### 误认的实质可能性
+      [图 balance] 可靠性因素与暗示的权衡
+      [例] 三次辨认之后的确信
+      [图 timeline] Foster 案的三次辨认
+      [例] 银行大堂里的五分钟
+      [例] 深夜便利店的三秒钟
+    #### 审查的对象与后果
+      [易错点] 只看暗示，不看可靠性：选择题中常见的错误选项是“辨认程序具有暗示性，因此辨认应当排除”。暗示只是审查的起点。即使警方的程序有不必要的暗示，法院仍然要综合全部情况，检查证人在案发时是否看得久、光线是否充足、事先的描述是否准确、指认是否确定、间隔是否短暂；辨认可靠的，照样可以采纳。反过来，“证人十分确定，因此辨认可靠”也不成
+      [易错点] 把正当程序当作一般的可靠性审查：正当程序不授权法官排除一切不可靠的辨认。证人视力很差、案发时喝醉了、只看了一眼，都使辨认不可靠，但只要警方没有安排带有不必要暗示的程序，法官就不能以正当程序为由排除，辨认的分量由陪审团衡量。审查针对的是警方的不当程序，不是目击证人证言的一般弱点。
+      [补充] 州法院的不同做法
+  ### J.1(b) 庭内辨认的独立来源 | Independent Source for In-Court Identification
+      规则：庭外辨认因违法而被排除，不当然禁止同一证人在法庭上指认被告。控方证明庭内辨认有独立来源（independent source）的，即证人的指认出自违法程序之外对被告的观察，庭内辨认可以采纳。庭外辨认侵犯律师权的，控方须以清楚且令人信服的证据证明独立来源。 / When a pretrial identification is unlawful, the witness may still identify the defendant in court if the prosecution establishes that the in-court identification rests on an independent source, that is, on observations of the defendant other than the unlawful procedure. Where the pretrial identification violated the right to counsel, the prosecution must make this showing by clear and convincing evidence.
+    #### 庭外辨认的证言与庭内辨认
+      [图 timeline] 独立来源的时间关系
+    #### 三种违法及其后果
+      [表] 庭外辨认违法时两项证据的处理（3 行：侵犯第六修正案律师权、违反正当程序、辨认是非法逮捕或拘留的产物）
+      [例] 没有相当理由的带回拍照
+    #### 独立来源的含义
+      [图 elements] 庭内辨认的独立来源
+    #### 判断因素
+      [例] 电梯里对峙十分钟
+      [例] 夜跑时瞥见的侧脸
+    #### 证明责任与证明标准
+      [图 ladder] 辨认争议中的三种证明标准
+    #### 不能用独立来源补救的证言
+      [例] 检察官问起那次列队
+      [易错点] 庭外辨认违法之后的两种错误推论：庭外辨认违法时，有两种方向相反的错误推论。一种认为同一证人的庭内辨认自动排除；另一种认为庭内辨认是证人在法庭上重新作出的，不受影响。正确的规则在两者之间：庭内辨认应当排除，除非控方证明它有独立来源。侵犯律师权和违反正当程序两种情形都适用这一规则，区别是前一种情形的证明标准为清楚且令人信服的证据。
+      [补充] 第一次辨认就在法庭上
+  ### J.1(c) 辨认中的律师权与不自证其罪 | Right to Counsel and Self-Incrimination in Identification Procedures
+      规则：对抗性司法程序启动之后，把被告本人带到证人面前进行的列队辨认或单人辨认是关键阶段，律师必须在场，除非被告有效放弃。程序启动之前的辨认，以及任何阶段的照片辨认，都没有第六修正案律师权。不自证其罪特权只保护证言性交流，警方可以强制嫌疑人参加列队、说出指定的话、穿上指定的衣物。 / After adversary judicial proceedings begin, a lineup or showup at which the accused is exhibited to a witness is a critical stage requiring the presence of counsel absent a valid waiver. There is no right to counsel at an identification held before formal proceedings begin or at any photographic display. The privilege against self-incrimination protects only testimonial communications, so a suspect may be compelled to appear in a lineup, speak, or wear clothing for identification.
+    #### 律师在场权的两个条件
+      [图 flow] 辨认程序中的律师在场权
+    #### 对抗性司法程序的启动
+      [图 timeline] 律师权附着前后的辨认
+      [例] 逮捕当晚的警局列队
+      [例] 起诉后瞒着律师的列队
+      [例] 起诉后的照片辨认
+      [例] 另一起案件的列队辨认
+    #### 被告本人到场的辨认
+    #### 律师的作用、替代律师与放弃
+    #### Miranda 律师权与辨认
+    #### 不自证其罪特权与身体特征
+      [图 columns] 证言性交流与身体特征
+      [例] 穿上外套复述劫匪的话
+      [例] 抄写勒索字条
+    #### 拒绝配合的后果
+    #### 各种程序的比较
+      [表] 辨认和取证程序适用的宪法限制（4 行：程序启动前的列队辨认、单人辨认、程序启动后被告本人到场的列队辨认、单人辨认、照片辨认，不论在哪一阶段、抽血、采指纹、笔迹或声音样本、试穿衣物）
+      [易错点] 律师权附着不等于处处需要律师：律师权附着只说明被告从此有权在关键阶段得到律师帮助，不说明此后的每一个环节都要有律师在场。两个问题要分开回答：律师权是否已经附着，眼前的程序是不是关键阶段。只是告知指控、决定保释的首次到庭标志着律师权附着，本身却不一定是关键阶段（Rothgery）；起诉后采集指纹和笔迹样本也不是。 / 起诉后的照片
+      [易错点] 开口说话不等于证言：“警方强迫被告开口，因此侵犯了不自证其罪特权”是常见的错误选项。按警方指定的内容念一句话供证人辨别声音，或者抄写指定的句子供比对笔迹，利用的是声音和笔迹的物理特征，不是证言。这类事实真正要检查的是律师权。两名嫌疑人都被要求在列队中穿上指定的衣服、说劫匪的话：一人刚被逮捕、尚未被指控，辨认合法；另一人
+      [加州] 加州的辨认规则：加州在以下几个方面与联邦规则不同：
+      [补充] 与中国法的对照
+
+===== K-1.md =====
+# K 排除规则 | The Exclusionary Rule
+      导语：排除规则（exclusionary rule）决定违宪取得的证据能否在刑事审判中使用。警方违法取得的证据，以及顺着它找到的其他证据，原则上都不得用来证明被告有罪；是否排除，还要看受侵害的是不是被告本人的权利、检方把证据用在哪一种程序和用途上，以及有没有例外。本章先讲规则本身、毒树之果、申请资格和适用的程序，再讲独立来源、必然发现、因果关系的稀释、善意例外和弹劾例外，最后讲违反 Miranda 规则时排除范围受到的特别限制。取证行为本身是否违法，见 G（搜查与扣押）、H（供述）和 J（辨认程序）。
+      [图 tree] 本章的结构
+    #### 规则的性质
+      [图 balance] 是否排除的衡量
+    #### 分析顺序
+      [图 flow] 违法取得的证据是否排除
+## K.1 排除规则 | The Exclusionary Rule
+      规则：违反被告本人依第四、第五或第六修正案享有的权利而取得的证据，检方不得在刑事审判的主诉举证（case-in-chief）中用来证明被告有罪。由违法行为派生的证据，即毒树之果（fruit of the poisonous tree），同样排除，除非它与违法之间的联系已被切断。排除规则是法院为遏制警方违法而创设的救济，只在遏制效果超过代价的场合适用。 / Under the exclusionary rule, evidence obtained in violation of the defendant's own Fourth, Fifth, or Sixth Amendment rights is inadmissible in the prosecution's case-in-chief at a criminal trial, as is evidence derived from the violation (fruit of the poisonous tree) unless the taint has been dissipated. The rule is a judicially created remedy to deter police misconduct, not a personal constitutional right, and applies only where its deterrence benefits outweigh its social costs.
+    #### 触发规则的违法行为
+      [表] 违法取证的类型与排除范围（5 行：不合理的搜查、扣押和逮捕、强迫取得的非自愿供述、违反 Miranda 规则的羁押讯问、起诉后未经有效弃权而刻意引出陈述、不可靠的暗示性辨认；起诉后列队辨认而律师不在场）
+    #### 直接证据与毒树之果
+      [图 tree] 违法取证可能牵出的证据
+      [例] 储物柜的钥匙
+      [例] 试衣间上方的警探
+      [图 timeline] 试衣间案的污染链
+      [例] 住宅内的无令状逮捕
+      [易错点] 把排除规则当作撤销指控的理由：选项说“逮捕违法，所以指控应当撤销”或者“法院对被告没有管辖权”的，是错的。排除规则的后果只是某些证据不能使用，检方仍然可以凭其他证据继续追诉。被告的人身不是违法逮捕的果实；被害人凭案发时的独立记忆在法庭上指认被告，也不因逮捕违法而排除（United States v. Crews）。
+    #### 申请资格
+      [图 relation] 谁可以申请排除保险箱里的手枪
+      [例] 保险箱里的手枪
+      [易错点] 证据不利不等于有申请资格：选项说“搜查违法，所得证据不得用来指控任何人”或者“被告是这次搜查的目标”的，是错的。第四修正案的权利不能由他人代为主张。先问被搜查的是谁的住宅、汽车或物品，被告对它有没有合理隐私期待；答案是否定的，就不必再讨论搜查是否合法。
+    #### 适用的程序
+      [图 columns] 排除规则适用于哪些程序
+      [例] 大陪审团与假释听证
+      [例] 房东拍下的照片
+    #### 大陪审团程序与审判的比较
+      [表] 大陪审团程序与刑事审判（6 行：排除规则、传闻规则等证据规则、检方提出有利于被告的证据、律师在场、不自证其罪特权、按种族或性别歧视性地遴选成员）
+      [例] 只有传闻和违法证据的起诉书
+      [易错点] 以证据瑕疵攻击起诉书：被告以“大陪审团听取了违法搜查所得的证据”“起诉书全凭传闻”或者“检方没有向大陪审团出示对被告有利的证据”为由申请撤销起诉书的，申请都应当驳回。这三项理由针对的是证据，而证据方面的规则不适用于大陪审团。选择题里能使起诉书被撤销的常见理由，是大陪审团成员的遴选存在种族或性别歧视。
+    #### 违反敲门并通报规则
+      [例] 持有效令状破门而入
+    #### 州宪法与审理的法院
+      [图 columns] 州宪法提供更高保护时
+      [例] 路边的垃圾袋
+    #### 排除证据动议
+      [表] 排除听证中的证明责任（6 行：被告有申请资格、持令状的搜查违法；宣誓书有故意或轻率的虚假陈述、无令状的搜查符合某项令状例外；同意出于自愿、供述出于自愿；Miranda 权利的放弃有效、独立来源、必然发现、稀释、列队辨认侵犯律师权之后，庭内辨认另有独立来源）
+      [加州] 证据求真条款：加州在 Mapp 之前就采用了排除规则（People v. Cahan），此后还依州宪法作过比联邦法更宽的排除，例如允许被告对侵害第三人权利取得的证据提出异议。1982 年选民通过第 8 号提案，在州宪法中加入证据求真条款（Truth-in-Evidence，Cal. Const. art. I, 
+  ### K.1(a) 排除规则的例外 | Exceptions to the Exclusionary Rule
+      规则：违宪取得的证据在下列情形仍可采纳：证据实际上另经与违法无关的合法途径取得（独立来源）；即使没有违法，证据也必然会被合法发现（必然发现）；违法与证据之间的联系已经疏远到足以消除污染（因果关系的稀释）；警察客观上合理地信赖了事后被认定无效或有误的令状、法律、判例或记录（善意例外）。此外，违法取得的证据可以用来弹劾被告本人的当庭证言。 / Illegally obtained evidence is admissible if (1) it was obtained from a source independent of the illegality; (2) it inevitably would have been discovered by lawful means; (3) the connection between the illegality and the evidence is so attenuated as to dissipate the taint; or (4) the police acted in objectively reasonable reliance on a warrant, statute, or binding precedent later held invalid, or on an erroneous court record. Such evidence may also be used to impeach the defendant's own trial testimony.
+      [图 tree] 排除规则的例外
+    #### 独立来源
+      [例] 仓库里的毒品
+    #### 必然发现
+      [图 columns] 独立来源与必然发现
+      [例] 两百名志愿者的搜索
+      [易错点] 本可以申请令状：检方主张“警察当时已有相当理由，只要去申请就一定能拿到令状，所以证据必然会被发现”的，多数法院不接受。这样的主张如果成立，令状要求就形同虚设。必然发现要求合法发现的过程已经在进行或者必定会发生；独立来源要求警方实际上走了合法的途径。两者都不能建立在“本来可以合法取得”的假设上。
+    #### 因果关系的稀释
+      [图 columns] 判断稀释的三项因素
+      [例] 获释数日后的供述
+      [例] 违法逮捕后两小时的供述
+      [例] 拦停中查出的逮捕令
+      [图 timeline] 拦停案中的三项因素
+    #### 善意例外
+      [图 tree] 善意例外涵盖的信赖
+      [例] 事后被认定无效的令状
+      [例] 书记员没有更新的记录
+    #### 善意例外的限制
+      [图 flow] 信赖令状的警察能否主张善意例外
+      [例] 编造的线人证词
+      [易错点] 善意例外与没有违法：善意例外的前提是搜查或扣押已经违反第四修正案，只是证据不排除。另有一些合理的错误使行为根本不违法，分析在第一步就结束：警察合理地相信表示同意的人有权限的，搜查合法（见 G.11）；警察对法律的理解有误，但这一误解在客观上合理的，据此形成的合理怀疑仍然成立（Heien v. North Carolin
+    #### 弹劾例外
+      [表] 违法取得的证据能否用于弹劾（6 行：违法搜查取得的实物证据、违反 Miranda 规则取得的自愿陈述、违反第六修正案律师权取得的自愿陈述、非自愿供述、经豁免而被强制作出的证言、听取 Miranda 警告之后的沉默）
+      [例] 被排除的海洛因
+      [易错点] 弹劾例外的界限：三种选项是错的：检方在被告没有作证时就提出被排除的证据；检方用被排除的证据弹劾辩方的其他证人；法院把用于弹劾的证据当作认定有罪的依据。非自愿的供述、经豁免而被强制作出的证言和听取 Miranda 警告之后的沉默，连弹劾被告本人也不允许。
+      [表] 排除规则各项例外的比较（5 行：独立来源、必然发现、因果关系的稀释、善意例外、弹劾例外）
+  ### K.1(b) 违反 Miranda 的排除限制 | Limits on Exclusion for Miranda Violations
+      规则：违反 Miranda 规则取得、但出于自愿的陈述，检方不得在主诉举证中使用；除此之外，排除的范围比其他违宪取证窄。陈述可以用来弹劾被告，由它找到的实物证据和证人可以采纳，补作警告并经有效弃权后的供述原则上也可以采纳，除非警察故意采用先讯问、后警告的两步做法而没有采取补救措施。非自愿的供述不适用这些限制，任何用途都不得使用。 / A voluntary statement obtained in violation of Miranda is inadmissible in the prosecution's case-in-chief, but it may be used to impeach the defendant's trial testimony, and physical evidence or witnesses discovered through it are admissible. A later statement made after warnings and a valid waiver is also admissible unless the police deliberately used a two-step, question-first technique without curative measures. An involuntary statement may not be used for any purpose.
+      [图 columns] 违反 Miranda 规则的后果
+    #### 预防性规则
+    #### 派生的实物证据与证人
+      [例] 藏枪的地点
+      [易错点] 把实物证据当作毒树之果：选项说“手枪是未经警告的陈述的果实，应当排除”的，在陈述出于自愿时是错的。毒树之果规则完整适用于违法的搜查、扣押和逮捕，也适用于强迫取得的非自愿供述，但不适用于仅仅违反 Miranda 规则的情形。判断时先看陈述是否自愿：自愿的，只排除陈述；非自愿的，陈述和实物一并排除。
+    #### 补作警告之后的供述
+      [图 flow] 补作警告之后的供述能否采纳
+      [例] 疏忽之后的补作警告
+      [例] 故意的两步讯问
+    #### 用陈述弹劾被告
+      [例] 前后矛盾的行踪
+    #### 与非自愿供述和侵犯律师权的比较
+      [表] 三类违法取得的供述（4 行：检方的主诉举证、弹劾被告本人、派生的实物证据、其后再次作出的供述）
+      [例] 三十六小时的讯问
+      [图 ladder] 三类违法的排除力度
+      [易错点] Miranda 警告与违法逮捕：被告在没有相当理由的逮捕之后作出供述的，要分别通过两项审查。第五修正案的审查看有没有警告和有效的弃权；第四修正案的审查看供述与违法逮捕之间的联系是否已经稀释。选项说“警察宣读了 Miranda 警告，被告自愿放弃权利，所以供述可以采纳”的，只回答了前一项。反过来，仅仅违反 Miranda 规则而逮捕
+      [易错点] 先确认陈述出于自愿：本小节的各项限制都以陈述出于自愿为前提。事实中出现长时间讯问、剥夺睡眠饮食、暴力或威胁的，先按正当程序判断自愿性；供述一旦是非自愿的，弹劾、派生实物证据和后续供述的宽松规则都不适用。同样不得用于弹劾的还有经豁免而被强制作出的证言（见 H.3）和听取 Miranda 警告之后的沉默。
+      [加州] 加州法院对违反 Miranda 的处理：证据求真条款通过之前，加州最高法院依州宪法禁止用违反 Miranda 规则取得的陈述弹劾被告（People v. Disbrow）。条款通过之后，这一州法规则不再有效，加州法院适用 Harris v. New York：陈述出于自愿的，可以用来弹劾出庭作证的被告（People v. May）。警察明
+      [补充] 与中国法的对照
+
+===== L-1.md =====
+# L 公正审判与认罪答辩 | Fair Trial and Guilty Pleas
+      导语：本章讲刑事案件进入审判阶段以后被告享有的宪法保障。前两节讲由谁裁判：陪审团审判权的范围，以及陪审团应当怎样组成。中间三节讲审判怎样进行：被告须有受审能力，有权与不利于自己的证人对质并亲自在场，检方须披露对被告有利的证据。最后两节讲定罪和量刑：绝大多数案件以认罪答辩结案，认罪必须自愿、明知且明智；刑罚本身受第八修正案限制。审判以前取证是否合法，见 G 至 K；一事不再理、证明责任和上诉，见 M、N 和 O。
+      [图 tree] 本章的结构
+    #### 分析顺序
+      [图 timeline] 各阶段对应的保障
+      [表] 本章各项保障的依据与违反的后果（9 行：陪审团审判权、一致裁决、候选人库的公平横截面、无因回避不受种族、性别歧视、受审能力、对质权、Bruton 规则、出庭在场权、检方披露有利证据、认罪答辩的自愿与明知、刑罚的限度）
+    #### 其他审判保障
+      [表] 没有单独成节的审判保障（5 行：迅速审判权（right to a speedy trial）、公开审判权（right to a public trial）、公正的法官、出庭作证与提出辩护的权利、无罪推定在法庭上的体现）
+      [例] 起诉后拖延三年
+## L.1 陪审团审判权 | Right to Trial by Jury
+      规则：第六修正案保障刑事被告受陪审团审判（jury trial）的权利，这项权利经第十四修正案适用于各州。只有严重犯罪才有陪审权：一项罪名的法定最高监禁刑超过6 个月的，是严重犯罪；不超过 6 个月的，推定为轻微犯罪（petty offense），没有陪审权。陪审团至少6 人，有罪裁决必须是一致裁决（unanimous verdict）。除先前定罪（prior conviction）以外，任何提高法定最高刑或者法定最低刑（mandatory minimum）的事实，都必须由陪审团以排除合理怀疑（beyond a reasonable doubt）的标准认定，被告承认该事实的除外。 / The Sixth Amendment, applied to the states through the Fourteenth, guarantees a jury trial for serious offenses—those punishable by more than six months' imprisonment. A criminal jury must have at least six members, and a verdict of guilty must be unanimous. Other than the fact of a prior conviction, any fact that increases the statutory maximum or the mandatory minimum sentence must be submitted to the jury and proved beyond a reasonable doubt, unless the defendant admits it.
+      [图 flow] 有没有陪审团审判权
+    #### 严重犯罪与轻微犯罪
+      [例] 三项扰乱治安罪合并起诉
+      [例] 最高刑两年而实判六十天
+      [易错点] 用实际刑期或合计刑期判断陪审权：选项说“被告实际被判的刑期不到 6 个月，所以没有陪审权”，或者“各罪刑期相加超过 6 个月，所以有陪审权”的，都是错的。判断的对象是单个罪名的法定最高刑。只有没有法定最高刑的刑事藐视法庭罪，才看实际判处的刑期。
+    #### 陪审团的人数与一致裁决
+      [表] 陪审团人数与表决的要求（3 行：人数、表决、达不成一致）
+      [例] 州法院十一比一定罪
+      [例] 五人陪审团
+    #### 放弃陪审团审判
+    #### Apprendi 规则
+      [图 columns] 提高刑罚的事实由谁认定
+      [图 flow] 一项量刑事实的认定
+      [例] 法官认定仇恨动机而加刑
+      [例] 依前科记录加刑
+      [例] 挥舞枪支与法定最低刑
+      [例] 幅度以内的酌定量刑
+      [易错点] 把“量刑因素”的标签当作结论：选项说“法律明确把该事实规定为量刑因素，所以由法官认定”的，是错的。判断标准是效果，不是名称：该事实提高法定最高刑或者最低刑的，就必须交给陪审团。反过来，选项说“任何影响刑期的事实都必须由陪审团认定”的，也是错的；在法定幅度以内，法官可以自行认定量刑情节，先前定罪的存在也由法官认定。
+    #### 较轻罪名涉及的三项规则
+      [表] 较轻罪名涉及的三项规则（3 行：陪审团指示、一事不再理、要件与量刑因素）
+    #### 对陪审团裁决的事后质疑
+      [加州] 加州的陪审团审判：加州宪法对陪审权的保障比联邦宪法宽（Cal. Const. art. I, § 16）。 / Cunningham v. California 之后，加州修改了确定刑期法。现行 Cal. Penal Code § 1170(b) 规定，法院原则上不得判处超过中间刑期的刑罚；要判处上限刑期，加重情节须
+      [补充] 与中国法的对照
+## L.2 陪审团的组成：公平横截面、死刑资格审查与Batson规则 | Jury Composition: Fair Cross Section, Death Qualification, and the Batson Rule
+      规则：陪审团的组成受三层规则约束。第一，陪审员候选人库（venire）必须取自社区的公平横截面（fair cross section）；这是第六修正案的要求，只管候选人库，不管最终入选的小陪审团（petit jury）由哪些人组成。第二，入选的陪审员必须公正无偏。当事人可以不限次数地申请有因回避（challenge for cause）；死刑案件中，候选人对死刑的看法会阻止或者实质妨碍他依法履行陪审员职责的，可以有因剔除。第三，无因回避（peremptory challenge）不必说明理由，但依平等保护条款（Equal Protection Clause），检方和辩方都不得以种族、族裔或者性别为由行使，这就是 Batson 规则（Batson rule）。 / The Sixth Amendment requires that the venire from which a jury is drawn represent a fair cross section of the community, but the petit jury itself need only be impartial. A prospective juror may be removed for cause if the juror's views, including views on capital punishment, would prevent or substantially impair the performance of a juror's duties. Under Batson, the Equal Protection Clause forbids any party from exercising a peremptory challenge on the basis of race, ethnicity, or sex.
+      [图 timeline] 陪审团的产生与各环节的规则
+    #### 候选人库与公平横截面
+      [图 elements] 公平横截面主张的初步证明
+      [例] 只从男性车主名单中抽人
+      [例] 随机产生的全男性陪审团
+      [易错点] 把公平横截面用到小陪审团上：选项说“入选的十二名陪审员中没有被告所属的族裔，违反公平横截面要求”的，是错的。公平横截面只问候选人库是怎样产生的。针对小陪审团的构成，能够成立的主张只有两类：某个入选的陪审员实际上有偏见；或者一方以种族、族裔、性别为由行使了无因回避。
+    #### 公正的陪审员与两种回避
+      [表] 有因回避与无因回避（5 行：是否说明理由、次数、由谁决定、宪法地位、主要限制）
+      [表] 遴选中的错误及其后果（5 行：法官错误驳回有因回避申请，被告用无因回避把该候选人剔除、法官错误驳回有因回避申请，有偏见的候选人实际入选并参与裁决、法官错误驳回被告的无因回避，入选的陪审员都合格而且公正、死刑案件中，法官错误地有因剔除一名能够依法考虑死刑的候选人、一方以种）
+      [例] 被驳回的有因回避申请
+    #### 死刑资格审查
+      [图 columns] 候选人对死刑的态度与有因回避
+      [例] 个人反对但能依法投票
+      [易错点] 死刑案件错误剔除候选人的后果：选项说“法官错误剔除了反对死刑的候选人，所以定罪应当撤销”的，是错的；撤销的只是死刑判决。选项说“该错误无害，因为检方本来可以用无因回避剔除同一个人”的，也是错的；这类错误不适用无害错误规则。
+    #### Batson 规则
+      [表] Batson 规则的适用范围（3 行：禁止的理由、受约束的人、谁可以提出异议）
+      [图 flow] Batson 异议的三步审查
+      [例] 辩方剔除全部女性候选人
+      [例] 白人被告的异议
+      [例] 少数族裔会支持她
+      [例] 对比之下的借口
+      [易错点] 第二步与第三步的分工：选项说“检方的理由牵强、没有说服力，所以 Batson 异议在第二步成立”的，是错的。第二步只看理由在表面上是否与种族、性别无关；理由牵强与否，是第三步判断它是不是借口时才考虑的事情。反过来，理由本身以种族或者性别为依据的，不论听上去多么合乎策略，都通不过第二步。
+      [易错点] Batson 规则的适用对象：下列三种说法都是错的：只有检方受 Batson 规则约束；只有少数族裔的被告才能提出异议；Batson 规则只禁止种族歧视。辩方同样不得以种族或者性别为由行使无因回避；白人被告可以对剔除黑人候选人提出异议；以性别、族裔为由的回避同样违宪。以职业、年龄、受教育程度等为由的回避，不受 Batson 规则
+    #### 三种主张的区别
+      [表] 针对陪审团组成的三种宪法主张（5 行：针对的环节、宪法依据、是否要求证明歧视意图、谁可以主张、违反的后果）
+      [加州] 加州的无因回避规则：加州最高法院在 People v. Wheeler（1978）中依州宪法禁止以群体偏见为由行使无因回避，比 Batson 早八年；加州实务因此把这类异议称为 Batson/Wheeler 动议。 / 加州现行法比联邦规则严格得多。Cal. Code Civ. Proc. § 231.7 适用于 20
+      [补充] 与中国法的对照
+## L.3 受审能力 | Competency to Stand Trial
+      规则：正当程序条款禁止对无受审能力（competency to stand trial）的被告进行审判、定罪或者量刑。有受审能力，是指被告当下有足够的能力带着合理程度的理性理解与律师商议，并且对针对他的诉讼有理性的和事实上的理解。证据使人对被告的受审能力产生善意的怀疑的，即使控辩双方都没有提出，法院也必须主动举行听证。州可以推定被告有受审能力，要求被告以优势证据证明自己没有，但不得要求清楚且令人信服的证据（clear and convincing evidence）。被认定无受审能力的，程序中止，能力恢复后可以继续追诉。 / Due process forbids trying a defendant who is incompetent. A defendant is competent if he has sufficient present ability to consult with his lawyer with a reasonable degree of rational understanding and has a rational as well as factual understanding of the proceedings. If the evidence raises a bona fide doubt about competence, the court must hold a hearing on its own motion. A state may require the defendant to prove incompetence by a preponderance of the evidence, but not by clear and convincing evidence.
+      [图 timeline] 精神状态在三个时间点的法律意义
+    #### 判断标准
+      [图 elements] 受审能力的两项要件
+      [例] 候审期间的脑损伤
+    #### 提出与听证
+      [图 flow] 受审能力问题的处理
+      [例] 清楚且令人信服的证明标准
+      [例] 法官主动中止审判
+      [易错点] 以律师没有申请为由否定审查义务：选项说“辩护律师没有对受审能力提出异议，所以被告已经放弃这一主张”的，是错的。受审能力不能由无能力的人放弃；只要证据足以引起善意的怀疑，法官就有义务主动调查。选项说“被告犯罪时精神正常，所以有受审能力”的，同样是错的，那是把受审能力与精神失常抗辩混在了一起。
+    #### 无受审能力的后果
+      [例] 无法恢复能力的被告
+    #### 与其他能力标准的关系
+      [表] 受审能力与相关的能力标准（5 行：受审、作认罪答辩、放弃律师、在审判中自行辩护、被执行死刑）
+      [表] 受审能力与精神失常抗辩（6 行：考察的时间点、要回答的问题、标准、性质、成立的后果、两者的关系）
+      [加州] 加州的受审能力程序：加州的规则在 Cal. Penal Code §§ 1367–1370，标准与 Dusky 基本一致：被告因精神健康障碍或者发育障碍，不能理解刑事程序的性质，或者不能理性地协助律师辩护的，是无受审能力，不得受审或者被判处刑罚（§ 1367）。
+      [补充] 与中国法的对照
+## L.4 对质权、共同被告供述（Bruton）与出庭在场权 | Confrontation, Codefendant Confessions (Bruton), and the Right to Be Present
+      规则：第六修正案的对质条款（Confrontation Clause）禁止检方用未出庭者的证言性陈述（testimonial statement）证明所述事实，除非陈述人不能出庭（unavailability），并且被告此前有机会对他交叉询问（cross-examination）。共同的陪审团审判中，不出庭作证的共同被告在供述中直接指认另一名被告的，即使法官指示陪审团只能用它认定供述人有罪，采纳这份供述也侵害另一名被告的对质权（right to confrontation），这就是 Bruton 规则。被告还享有出庭在场权（right to be present），有权在审判的每一个关键阶段（critical stage）亲自在场；只有在审判开始后自愿缺席，或者经法官警告后仍然扰乱法庭，才丧失这项权利。 / Under the Confrontation Clause, a testimonial statement of a witness who does not testify at trial may not be admitted against the accused unless the witness is unavailable and the accused had a prior opportunity for cross-examination. Under Bruton, admitting at a joint jury trial a nontestifying codefendant's confession that directly implicates the defendant violates the Clause, even if the jury is instructed to consider it only against the confessor. / A defendant has the right to be present at every critical stage of the trial and loses it only by voluntary absence after trial has begun or by persisting in disruptive conduct after a warning.
+      [图 tree] 本节的三项规则
+    #### 对质条款的一般规则
+      [图 columns] 证言性陈述与非证言性陈述
+      [例] 报警电话与事后的笔录
+      [图 flow] 庭外陈述的对质条款分析
+      [易错点] 以可靠性或者传闻例外代替对质：选项说“该陈述符合传闻例外，所以可以采纳”或者“该陈述十分可靠，所以不违反对质条款”的，分析不完整。传闻规则和对质条款是两道独立的关卡：证言性陈述即使符合传闻例外，陈述人不出庭而被告又没有机会交叉询问的，仍然不得采纳。反过来，非证言性陈述完全不受对质条款限制，只需通过传闻规则。
+    #### Bruton 规则
+      [图 relation] Bruton 问题的结构
+      [表] Bruton 规则的适用条件（5 行：共同审判、陪审团审判、供述人不出庭作证、供述直接指认另一名被告、供述用来证明所述事实，并且具有证言性）
+      [表] 删改到什么程度才够（4 行：不删改，只给限制性指示、删去另一名被告的姓名和一切提到他存在的内容、姓名处留空白、写“已删除”或者用明显的符号代替、把姓名换成“另一个人”之类的中性说法，供述本身不直接指向他）
+      [例] 姓名处留下空白
+      [例] 改成中性的说法
+      [例] 相互吻合的两份供述
+      [例] 为反驳照抄的说法而提出
+      [易错点] 不能补救 Bruton 违反的三种情况：下列说法都是错的：法官已经给了限制性指示，所以可以采纳；两名被告的供述内容一致，所以没有损害；被指认的被告自己出庭作了证，所以对质权已经得到保障。能够消除问题的只有四种办法：供述人出庭接受交叉询问，有效的删改，分开审理，以及不为证明内容真实而提出。
+      [易错点] 私下对狱友或者朋友说的话：共同被告私下对狱友说“我和乙一起干的”，检方传唤狱友转述。Bruton 规则是对质条款的规则，对质条款只管证言性陈述；私下交谈不是为追诉而作的陈述，不具有证言性。Crawford 之后，下级法院普遍认为这类陈述不适用 Bruton 规则。它能否用来认定乙有罪，取决于传闻规则，例如是否属于违背利益的陈
+    #### 出庭在场权
+      [图 flow] 被告不在场时程序能否进行
+      [例] 在小会议室里遴选陪审员
+      [例] 警告之后仍然吵闹
+      [表] 被告与证人不同处一室的两种情形（5 行：判例、原因、前提、做法、对质权）
+      [图 columns] 结构性错误与适用无害错误规则的错误
+      [易错点] 把在场权当作不受限制的权利：选项说“被告有权出席审判的全过程，所以把他带离法庭必然违宪”的，是错的。法官事先明确警告、被告仍然扰乱法庭的，带离是合法的。选项说“被告缺席期间证人作了证，所以对质权受到侵害”的，也是错的；权利因被告自己的行为丧失，辩护律师仍在场交叉询问。要检查的只有两点：法官是否先给了警告，被告保证守规矩后能否回
+      [加州] 加州的 Aranda 规则与在场权：加州最高法院在 People v. Aranda（1965）中先于 Bruton 确立了类似的规则：检方要在共同审判中使用一名被告指认另一名被告的庭外陈述的，法院有三种选择，即把陈述中涉及另一名被告的部分有效地删去后合并审理，分开审理，或者排除该陈述。加州实务把这类问题称为 Aranda/Bruto
+      [补充] 与中国法的对照
+## L.5 检方披露有利证据的义务（Brady） | The Prosecution's Duty to Disclose Favorable Evidence (Brady)
+      规则：正当程序（due process）要求检方向辩方披露对被告有利、并且对定罪或者量刑具有实质性的证据，这类证据称为 Brady 材料（Brady material）。Brady 违反有三项要件：证据对被告有利，即属于开脱性证据（exculpatory evidence）或者弹劾证据（impeachment evidence）；证据被控方压下，不论出于故意还是疏忽；证据具有实质性（materiality），即假如当初披露，程序的结果有合理可能性（reasonable probability）会不同。 / Under Brady v. Maryland, the prosecution violates due process when it suppresses evidence favorable to the accused that is material either to guilt or to punishment, irrespective of the good faith or bad faith of the prosecution. Favorable evidence includes both exculpatory and impeachment evidence. Evidence is material if there is a reasonable probability that, had it been disclosed to the defense, the result of the proceeding would have been different.
+      [图 elements] Brady 违反的三项要件
+    #### 对被告有利的证据
+    #### 控方压下证据
+      [例] 没有移交的 DNA 报告
+    #### 实质性
+      [例] 关键证人得到的承诺
+      [例] 重复的边缘细节
+      [易错点] 没有披露不等于 Brady 违反：选项说“检方没有把对被告有利的证据交给辩方，所以定罪必须撤销”的，漏掉了实质性；只有披露后结果有合理可能性不同的，才构成违反。选项说“检察官并不知道这份证据”或者“检方不是故意的”所以不构成违反的，也是错的；控方团队中任何人掌握证据都算，主观状态无关。
+    #### 披露的时间与救济
+      [图 timeline] 披露义务在各个阶段的范围
+    #### 规则的边界
+      [图 tree] 控方处理证据的三类违宪行为
+      [表] Brady、Napue 与 Youngblood 三条规则的比较（5 行：判例、证据的状态、对主观状态的要求、影响结果的标准、对被告的难易）
+      [例] 认罪前没有披露证人的前科
+      [例] 漏水毁掉的布料
+      [例] 没有冷藏的衣物
+      [易错点] 压下证据与未保存证据的主观要求：两条规则的主观要求正好相反。证据还在控方手里、只是没有交给辩方的，适用 Brady 规则，不问检方是善意还是恶意。证据已经灭失、当时只是可能有用的，适用 Youngblood，被告必须证明警方恶意。选项把“警方并非故意”当作 Brady 违反的抗辩，或者把“证据可能对被告有利”当作未保存证据即违宪的
+    #### 成文法上的证据开示
+      [表] 联邦刑事案件中检方的披露义务（3 行：Brady 规则（正当程序）、Fed. R. Crim. P. 16、Jencks 法（18 U.S.C. § 3500）；Fed. R. Crim. P. 26.2）
+      [加州] 加州的披露规则：加州的成文法在三个方面比 Brady 规则的要求高。 / 加州职业行为规则第 3.8 条还要求检察官及时披露他知道或者应当知道的、可能否定被告有罪或者减轻罪责和刑罚的一切证据和信息，同样不以实质性为条件。
+      [补充] 与中国法的对照
+## L.6 认罪答辩 | Guilty Pleas
+      规则：认罪答辩（guilty plea）使被告不经审判即被定罪，必须出于自愿，并且是明知且明智（knowing and intelligent）的。法院接受认罪之前，记录必须显示被告了解指控的性质和基本要件、可能判处的最高刑和法定最低刑，以及因认罪而放弃的宪法权利，即陪审团审判、不自证其罪的特权和与不利证人对质的权利；放弃不能从沉默的记录中推定。有效的认罪答辩放弃此前发生的一切非管辖性瑕疵。检方违反认罪协议的，被告有权得到强制履行协议或者撤回认罪的救济。 / A guilty plea is valid only if it is voluntary and is a knowing and intelligent waiver of the defendant's trial rights. The record must affirmatively show that the defendant understood the nature and essential elements of the charge, the maximum penalty and any mandatory minimum, and the rights being waived: the privilege against self-incrimination, the right to trial by jury, and the right to confront one's accusers. / A valid guilty plea waives all nonjurisdictional defects that occurred before the plea. If the prosecution breaches a plea agreement, the defendant is entitled to specific performance of the agreement or withdrawal of the plea.
+      [图 tree] 认罪答辩的四个问题
+    #### 答辩的种类
+    #### 有效条件
+      [图 columns] 接受认罪前记录必须显示的三类事项
+      [例] 没有解释杀人的故意
+      [例] 只说了不必认罪
+    #### 宪法不要求的事项
+      [例] 以惯犯指控相威胁
+      [例] 坚称无辜的认罪
+    #### 认罪协议与法院
+      [表] 联邦认罪协议的三种类型（3 行：撤销指控型（Rule 11(c)(1)(A)）、量刑建议型（Rule 11(c)(1)(B)）、约定刑期型（Rule 11(c)(1)(C)））
+    #### 协议的违反
+      [例] 检方没有遵守承诺
+      [例] 被告拒绝作证
+    #### 认罪的法律效果
+      [表] 认罪答辩放弃与保留的主张（7 行：✗ 放弃、✓ 保留、✓ 保留、✓ 保留、✓ 保留、✓ 保留、✓ 保留）
+      [例] 有条件的认罪答辩
+      [例] 认罪后主张法律违宪
+      [例] 放弃上诉权之后的量刑错误
+    #### 撤回认罪与事后的救济
+      [图 timeline] 撤回认罪的时间与标准
+      [图 columns] 认罪之后能否推翻
+      [表] 认罪阶段的律师无效帮助（4 行：因错误建议而认罪、没有告知驱逐出境的后果、没有转告检方的条件、错误建议拒绝条件而受审）
+      [易错点] 把各种不满都当作推翻认罪的理由：选项说“被告认罪是为了躲避死刑，所以认罪是被迫的”“检方没有在认罪前披露证人的前科，所以认罪无效”或者“认罪前的搜查违法，所以定罪应当撤销”的，都是错的。先问认罪本身是否自愿、明知，再问有没有律师无效帮助、检方违约或者管辖权问题；这几项都不存在的，认罪不能推翻。
+      [易错点] 法官没有采纳量刑建议：检方依协议向法官建议了较轻的刑期，法官没有采纳，判了更重的刑。选项说“被告没有得到协议约定的刑期，所以有权撤回认罪”的，是错的。量刑建议对法院没有约束力，检方已经履行了自己的承诺，没有违约；法官事先告知过建议不约束法院的，被告无权撤回。只有双方约定了具体刑期而法院拒绝这一协议的，被告才有撤回的机会。
+      [加州] 加州的认罪程序：
+      [补充] 与中国法的对照
+## L.7 残酷和异常的刑罚（第八修正案） | Cruel and Unusual Punishment (Eighth Amendment)
+      规则：第八修正案（Eighth Amendment）禁止残酷和异常的刑罚（cruel and unusual punishment），经第十四修正案适用于各州；其中的过度罚金条款（Excessive Fines Clause）同样适用于各州。它禁止两类刑罚：本身野蛮的刑罚，以及与罪行严重不成比例的刑罚。对监禁刑，法院只作个案比例审查，极少认定违宪。对死刑和未成年人的终身监禁不得假释（life without parole），适用范畴规则：犯罪时未满18 岁的人和智力障碍者不得判处死刑；没有造成、也无意造成被害人死亡的侵害个人的犯罪不得判处死刑；犯罪时未满 18 岁的人，犯非杀人罪的不得判处终身监禁不得假释，犯杀人罪的不得强制判处。第八修正案还禁止把身份本身定为犯罪。 / The Eighth Amendment, applicable to the states through the Fourteenth, prohibits punishments that are inherently barbaric or grossly disproportionate to the offense. The death penalty may not be imposed for a crime against an individual that did not result, and was not intended to result, in the victim's death, on an offender who was under 18 at the time of the crime, or on an intellectually disabled offender. / A juvenile may not be sentenced to life without parole for a nonhomicide offense, and may not receive a mandatory sentence of life without parole for homicide. A state may punish conduct, but it may not make a status such as narcotics addiction a crime.
+      [图 tree] 第八修正案的内容
+    #### 适用范围与审查方法
+      [图 columns] 比例审查的两条路径
+    #### 刑罚的方式
+    #### 监禁刑的个案比例审查
+      [表] 个案比例审查的主要判例（6 行：Rummel v. Estelle、Hutto v. Davis、Solem v. Helm、Harmelin v. Michigan、Ewing v. California、Lockyer v. Andrade）
+      [例] 初犯持有大量毒品
+      [例] 小额空头支票与终身监禁
+    #### 死刑的范畴限制
+      [表] 不得判处死刑的情形（5 行：罪行：没有致人死亡的侵害个人的犯罪、罪行：重罪谋杀中没有动手杀人的共犯、罪犯：未成年人、罪犯：智力障碍者、罪犯：行刑时精神失常的人）
+      [图 flow] 重罪谋杀的共犯能否判处死刑
+      [例] 送同伙到银行门口的司机
+      [例] 智商 60 分的被告
+      [易错点] 定罪与死刑是两个问题：选项说“被告没有杀人故意，所以不构成谋杀罪”的，混淆了定罪与量刑：重罪谋杀的共犯不需要杀人故意就可以定罪。选项说“被告已被定为重罪谋杀，所以可以判处死刑”的，同样是错的：没有动手杀人的共犯，只有重大参与基础重罪并且对人的生命轻率漠视的，才可以判处死刑。先按共犯责任和退出规则解决定罪，再按 Enmun
+    #### 未成年人的终身监禁不得假释
+      [图 timeline] 未成年人量刑判例的发展
+      [表] 死刑与终身监禁不得假释的范畴规则（6 行：未成年人，非杀人罪、未成年人，杀人罪、成年人，没有致人死亡的侵害个人的犯罪（包括强奸儿童）、智力障碍者，谋杀罪、行刑时精神失常的人、其他成年人，谋杀罪）
+      [例] 十七岁犯谋杀的裁量量刑
+      [例] 十七岁犯持枪抢劫
+      [例] 十四岁被按成年人起诉
+      [易错点] 未成年人量刑规则的两处界线：第一处界线在罪行：非杀人罪，终身监禁不得假释一律禁止；杀人罪，只禁止强制判处。选项说“未成年人一律不得判处终身监禁不得假释”的，是错的。第二处界线在程序：杀人罪只要求量刑者有裁量权并考虑了年龄，选项说“法官没有认定被告永久不可矫正，所以违宪”的，也是错的。
+    #### 身份与行为
+      [图 columns] 身份与行为
+      [例] 把毒瘾定为犯罪
+      [例] 禁止在公园露宿的条例
+      [易错点] 行为出于身份不等于处罚身份：选项说“被告是慢性酒精中毒者，醉酒并非出于自愿，所以处罚他在公共场所醉酒等于处罚他的身份”的，是错的。只要法律处罚的是一项具体的行为，即使这一行为与行为人的状态密切相关，也不违反第八修正案。只有法律不要求任何行为、仅凭身份或者状态定罪的，才落入 Robinson 的禁止范围。
+    #### 过度罚金与过度保释金
+      [加州] 加州的刑罚限制：
+      [补充] 与中国法的对照
+
+===== M-1.md =====
+# M 一事不再理 | Double Jeopardy
+      导语：第五修正案的一事不再理条款（Double Jeopardy Clause）禁止同一个主权者就同一罪行让被告第二次受审或者重复受罚，这一条款经第十四修正案约束各州。第二次追诉能否进行，取决于四件事：两次指控是不是同一罪行，第一次程序中危险是否已经附着，第一次程序以什么方式结束，两次追诉是否出自同一个主权者。两次指控即使不是同一罪行，前案无罪判决已经认定的事实，同一主权者也不得在后案中重新争执。本章先讲同一罪行的判断、多重处罚和追诉时效，再讲危险附着与允许再审的情形、双重主权原则，最后讲争点排除。
+      [图 tree] 本章的结构
+    #### 条款的来源与目的
+    #### 分析顺序
+      [图 flow] 第二次追诉是否被禁止
+## M.1 一事不再理 | Double Jeopardy
+      规则：危险附着之后，同一个主权者不得就同一罪行再次追诉被告：无罪判决之后不得再诉，定罪之后不得再诉，对同一罪行的处罚也不得超出立法机关的授权。两项指控是否为同一罪行，按 Blockburger 检验判断：每一项罪名都要求证明一项对方不要求的要件的，是不同的罪行；一项罪名的要件全部包含在另一项之中的，两者是同一罪行。 / The Double Jeopardy Clause of the Fifth Amendment, applicable to the states through the Fourteenth Amendment, protects against (1) a second prosecution for the same offense after acquittal, (2) a second prosecution for the same offense after conviction, and (3) multiple punishments for the same offense. Under the Blockburger test, two offenses are not the same if each requires proof of an element that the other does not; a greater offense and its lesser-included offense are the same offense.
+      [图 columns] 条款的三项保护
+    #### 受条款约束的程序
+      [表] 各类程序是否受条款约束（8 行：重罪和轻罪的刑事审判、少年法院认定犯罪事实的听审、刑事藐视法庭、民事罚款、吊销执照、禁止从业、对物的民事没收、刑满之后的民事收容、撤销缓刑或假释、累犯加重；量刑时考虑未起诉的行为）
+      [例] 民事罚款之后的刑事追诉
+    #### 同一罪行与 Blockburger 检验
+      [图 columns] 入室盗窃与盗窃罪的要件比较
+      [例] 入室后取走财物
+    #### 被包含的较轻罪名
+      [图 nest] 层层包含的三个罪名
+      [例] 先判盗窃再诉抢劫
+      [例] 重罪谋杀定罪后再诉抢劫
+      [表] 常见罪名组合是否为同一罪行（7 行：抢劫罪与盗窃罪、重罪谋杀与基础重罪、一级谋杀与二级谋杀；谋杀与非预谋杀人、入室盗窃与屋内实施的盗窃、共谋与作为目标的既遂罪、对不同被害人实施的抢劫、攻击或杀人、先后两次实施的同名犯罪）
+    #### 同一事件中的不同罪行
+      [图 relation] 一枪伤及两人的罪名关系
+      [例] 一枪伤及两人
+    #### 再诉较重罪名的例外
+      [表] 较轻罪名受审后仍可追诉较重罪名的情形（4 行：较重罪名在前审时尚未完成、尽了应有的努力仍未发现、分开审理出自被告的选择、被告单方对较轻罪名认罪）
+      [例] 殴击定罪后被害人死亡
+      [图 tree] 前案审结后被害人死亡
+      [例] 被告反对合并审理
+      [例] 只对较轻罪名认罪
+    #### 同一次审判中的多重处罚
+      [图 flow] 同一次审判中能否并罚
+      [例] 持枪抢劫的加重刑
+      [例] 强奸与强奸中的重罪谋杀
+    #### 提出主张的时间与方式
+    #### 追诉时效
+      [图 timeline] 危险驾驶定罪后行人死亡
+      [例] 危险驾驶定罪后行人死亡
+      [例] 离开本州的期间
+      [易错点] 同一行为不等于同一罪行：选项以“两项指控出自同一行为”或者“出自同一事件”为由认定第二次追诉违宪的，是错的。标准是 Blockburger 检验之下的要件比较：同一行为触犯两个各有独立要件的罪名，或者伤害两名被害人，都可以分别追诉。反过来，两个罪名名称不同、规定在不同的法条里，也不说明它们是不同的罪行；较重罪名与它所包含的
+      [易错点] 较轻罪名与较重罪名的限制是双向的：先审较轻罪名再诉较重罪名被禁止，先审较重罪名再诉较轻罪名同样被禁止，前案是定罪还是无罪都不影响结论。“前案判得太轻”“前案定的是另一个罪名”都不是允许再诉的理由。
+      [易错点] 被害人事后死亡不一定允许再诉：选项只说“被害人在第一次审判之后才死亡，所以可以追诉”的，要先看前案的结局。前案就较轻罪名定罪的，可以再诉杀人罪。前案判无罪的，检方不能以已被否定的罪行为基础再诉重罪谋杀。
+      [易错点] 同一次审判中的并罚取决于立法意图：同一次审判中对两个罪名并罚的，不能仅凭“两罪按 Blockburger 检验是同一罪行”就认定违宪；立法机关明确授权累加处罚的，并罚合宪。Blockburger 检验在连续追诉中划定宪法上的界线，在同一次审判的处罚问题上只是推定立法意图的解释规则。
+      [易错点] 时效的起算日与起诉日：杀人罪的时效从被害人死亡之日起算，不从加害行为之日起算；检方在期间之内提出起诉书即可，审判是否在期间之内开始无关紧要。选项以“行为发生至今已超过时效期间”或者“期间届满时尚未开庭”为由认定时效已过的，是错的。
+      [加州] 加州：一个行为只罚一次与强制合并追诉：加州宪法第一条第 15 款同样禁止一事不再理。Cal. Penal Code § 1023 规定，被告就某一罪名被定罪、被判无罪或者曾被置于危险之中的，不得再就该罪名、它的未遂或者它必然包含的较轻罪名追诉。下面两项成文法规则比联邦宪法的保护更宽。
+  ### M.1(a) 危险附着与允许再审的例外 | Attachment of Jeopardy and Exceptions Permitting Retrial
+      规则：危险附着（attachment of jeopardy）之前，条款不起作用，指控被撤回或驳回之后检方可以重新起诉。陪审团审判中，危险在陪审团选定并宣誓时附着；法官审理中，危险在第一名证人宣誓时附着。危险附着之后，无罪判决一律终局。审判没有作出裁决就终止的，只有被告申请或同意，或者存在显然的必要，才可以再审。定罪经被告上诉被撤销的可以再审，撤销理由是证据不足的除外。 / Jeopardy attaches in a jury trial when the jury is empaneled and sworn, and in a bench trial when the first witness is sworn. Once jeopardy has attached, an acquittal bars retrial for the same offense. Retrial is permitted after a hung jury, after a mistrial declared for manifest necessity or with the defendant's consent (unless the prosecution intended to provoke a mistrial motion), and after a conviction is reversed on any ground other than insufficiency of the evidence.
+      [图 timeline] 刑事程序各阶段与危险附着
+    #### 危险附着的时点
+      [表] 危险附着的时点（4 行：陪审团审判（jury trial）、法官审理（bench trial）、认罪答辩（guilty plea）、少年法院认定犯罪事实的听审）
+      [例] 首名证人宣誓之前撤诉
+      [例] 陪审团宣誓后检方证人缺席
+    #### 附着之前的程序
+      [例] 预审驳回与大陪审团拒绝起诉
+      [例] 预审中听取过证人证言
+    #### 审判结束的四种方式
+      [图 tree] 审判结束的方式与能否再审
+    #### 无罪判决的终局性
+      [表] 检方能否就法院的裁定上诉（6 行：审判前驳回起诉、排除证据、陪审团的无罪裁决、审判中途法官判无罪；陪审团悬而不决后法官判无罪、陪审团裁决有罪后法官改判无罪、审判中途依被告申请、以与罪责无关的理由驳回起诉、刑罚）
+      [例] 法官误解法律而判无罪
+      [例] 有罪裁决之后法官改判无罪
+    #### 审判无效与显然的必要
+      [图 columns] 显然的必要：常见情形
+      [例] 法官因家事匆忙宣告审判无效
+      [例] 陪审员病倒
+    #### 被告申请或同意的审判无效
+      [图 flow] 审判无效之后能否再审
+      [例] 检察官故意宣读被排除的前科
+      [例] 检察官一时失言
+    #### 依被告申请的驳回起诉
+      [例] 举证结束后因起诉迟延驳回
+    #### 上诉撤销定罪之后的再审
+      [表] 撤销定罪的理由与能否再审（6 行：审判错误：错误采纳或排除证据、陪审团指示错误、检察官的不当行为、证据不足、裁决违背证据的分量、采纳了不应采纳的证据，去掉之后余下的证据不足、审判地或陪审团的来源地不当、起诉书有缺陷；认罪答辩无效）
+      [例] 排除违法证据后证据不足
+    #### 默示无罪
+      [图 timeline] 默示无罪与再审的范围
+      [例] 控一级谋杀只定二级谋杀
+    #### 分开审理与违反认罪协议
+      [例] 被告拒绝履行作证的承诺
+    #### 再审之后的量刑
+      [易错点] 危险附着与有无裁决是两回事：“被告尚未被定罪或判无罪，所以可以再次追诉”这一理由是错的。危险在陪审团宣誓或首名证人宣誓时已经附着，此后审判没有正当理由而终止的，没有任何裁决也不得再审。相反的错误是把审判之前的程序当作危险附着：预审听证、大陪审团程序和排除证据听证中，法官或大陪审团听取了证言，危险并没有附着。
+      [易错点] 律师权附着不等于危险附着：第六修正案律师权自正式起诉等对抗式司法程序开始时附着（见 H.4），危险要到审判开始才附着。事实写明“已经起诉”“已经传讯”或者“已经指派律师”，都不说明再次起诉受一事不再理条款限制。
+      [易错点] 悬而不决不是无罪：陪审团无法达成裁决的，即使多数陪审员主张无罪，也不是无罪判决，检方可以再审。陪审团主席口头报告的表决情况没有裁决的效力。
+      [易错点] 被告申请审判无效时看检方的意图：被告自己申请审判无效的，不能因为申请是检方的过错引起的就认定不得再审；只有检方意在挑起这一申请，才不得再审。被告没有申请也没有同意的，不问检方有无过错，只问是否存在显然的必要。两种情形的标准不能混用。
+      [易错点] 证据裁定错误与证据不足：上诉法院因错误采纳证据而撤销定罪的，可以再审，即使去掉该证据之后余下的证据不足以定罪。只有上诉法院认定初审的全部证据不足以支持定罪，才不得再审。“定罪已被撤销，所以不得再审”和“被告上诉就放弃了一切保护”两种说法都过于绝对；后一种说法还忽略了默示无罪对再审范围的限制。
+      [易错点] 无罪判决有错误也不能上诉：法官在审判中判无罪，即使明显适用了错误的法律，检方也不能上诉。检方可以上诉的是两种情形：危险附着之前的裁定，以及陪审团裁决有罪之后法官改判无罪。
+      [加州] 加州：审判无效、驳回起诉与再审量刑：加州宪法和成文法在下面几点上比联邦宪法更有利于被告。
+  ### M.1(b) 双重主权原则 | Dual Sovereignty Doctrine
+      规则：依双重主权原则（dual sovereignty doctrine），同一行为触犯两个主权者的法律的，构成两项罪行，两个主权者可以先后追诉、各自处罚，前一次追诉的结果是定罪还是无罪都不影响。两个政府是不是不同的主权者，取决于它们的追诉权是否出自不同的最终来源。联邦与州、州与州、联邦与印第安部落是不同的主权者；州与本州的市、县，联邦与属地、华盛顿特区是同一主权者。 / Under the dual sovereignty doctrine, one act that violates the laws of two sovereigns is two offenses, so successive prosecutions by separate sovereigns do not violate the Double Jeopardy Clause. Governments are separate sovereigns only if their powers to prosecute derive from independent ultimate sources. The federal government and a state, two states, and the federal government and an Indian tribe are separate sovereigns; a state and its municipalities, and the federal government and a territory, are not.
+      [图 tree] 追诉权的最终来源
+    #### 原则的依据与后果
+    #### 不同主权者与同一主权者
+      [表] 两个政府能否就同一行为先后追诉（6 行：联邦与州、甲州与乙州、联邦与印第安部落、美国的联邦或州与外国、州与本州的市、县、联邦与属地、华盛顿特区）
+      [例] 州法院判无罪之后联邦追诉
+      [例] 跨州的绑架与谋杀
+      [例] 市法院定罪之后州再诉
+      [例] 市法院定轻罪之后州诉重罪
+      [例] 部落法院定罪之后联邦追诉
+    #### 宪法之外的限制
+      [图 columns] 双重主权原则之外的三种限制
+      [易错点] 法条相同也是两项罪行：两个州的法条，或者联邦与州的法条，即使完全相同，也不影响双重主权原则的适用。选项以“两罪要件相同，所以是同一罪行”为由认定第二个主权者的追诉违宪的，是把 Blockburger 检验用错了地方；这一检验只在同一主权者内部使用。
+      [易错点] 市和县不是独立的主权者：市与州、县与州、同一州的两个县，都是同一主权者。市法院定罪或判无罪之后，州不得就同一罪行追诉。联邦与华盛顿特区、联邦与波多黎各等属地同样是同一主权者。印第安部落则相反，它与联邦、与州都是不同的主权者。
+      [易错点] 前案无罪不妨碍另一主权者追诉：州法院判无罪之后联邦追诉的，既不受同一罪行规则限制，也不受争点排除限制。选项以“被告已经被判无罪”或者“陪审团已经认定被告不在场”为由认定联邦的追诉违宪的，是错的。
+      [加州] 加州：另一法域已经追诉的行为：加州以成文法限制双重主权原则。Cal. Penal Code § 656 规定，被告已经因同一作为或不作为在联邦或者其他州、属地的刑事追诉中被定罪或判无罪的，可以此作为抗辩；§ 793 对起诉作了同样的规定。判例比较的是两次追诉所针对的行为：加州的罪名要求证明前一次追诉不要求的行为的，仍然可以追诉（
+## M.2 争点排除 | Issue Preclusion
+      规则：争点排除（issue preclusion，又称 collateral estoppel）是一事不再理条款的组成部分：一项最终事实经有效的终局判决认定之后，同一主权者不得在此后对同一被告的追诉中重新争执这一事实。后案的罪名即使与前案不是同一罪行，只要检方必须证明一项已被前案无罪判决必然否定的事实才能定罪，后案就被禁止。前案的陪审团必然就这一事实作出了对被告有利的认定，由被告证明。 / Under issue preclusion (collateral estoppel), a component of the Double Jeopardy Clause, when an issue of ultimate fact has once been determined by a valid and final judgment, that issue cannot again be litigated between the same parties in any future prosecution. A later prosecution, even for a different offense, is barred if conviction would require the prosecution to prevail on an issue that the first jury necessarily resolved in the defendant's favor; the defendant bears the burden of showing this.
+      [图 elements] 争点排除的条件
+    #### 与同一罪行规则的区别
+      [表] 同一罪行规则与争点排除（6 行：比较的对象、前案的结局、后案的罪名、判断的材料、证明责任、不同主权者）
+    #### 前案必然认定的事实
+      [图 columns] 前案的无罪裁决认定了什么
+      [例] 牌局抢劫案
+      [例] 无罪的理由不止一个
+      [例] 基础重罪无罪后再诉重罪谋杀
+    #### 适用的限制
+      [图 columns] 无罪判决之后：该事实还能作什么用
+      [例] 无罪行为在后案中作为证据
+      [例] 被告同意分开审理
+      [例] 部分无罪、部分悬而不决
+      [易错点] 罪名不同不代表可以再诉：后案的罪名与前案不是同一罪行，只是通过了同一罪行规则，还要检查争点排除。被害人不同、罪名不同，而后案必须证明前案无罪判决已经否定的事实的，后案仍然被禁止。
+      [易错点] 无罪不等于陪审团认定了被告主张的事实：前案判无罪，不能直接推出“陪审团认定被告不在场”。前案有两个以上可能的无罪理由的，争点排除不适用。事实写明前案“唯一的争议”是某一问题的，争点排除适用；没有这样的事实，就要看辩方在前案中提出过几项主张。
+      [易错点] 作为证据与作为要件：被告已被判无罪的行为，可以在后来的审判中作为其他行为证据提出，也可以在量刑时考虑。争点排除禁止的是检方就一项必须排除合理怀疑地证明的事实再试一次，不是禁止在法庭上提到这件事。
+      [易错点] 争点排除只约束同一主权者、保护同一被告：州法院的无罪判决不约束联邦政府。正犯的无罪判决不能由共犯援引。被告自己同意分开审理的，也不能援引前一次审判的无罪。
+      [补充] 与中国法的对照
+
+===== N-1.md =====
+# N 证明责任 | Burden of Proof
+      导语：刑事审判中，检方必须把犯罪的每一个要件证明到排除合理怀疑（beyond a reasonable doubt）的程度，这是正当程序（due process）的要求。本章只有一节，分三部分：要件与抗辩之间证明责任怎样分配，陪审团指示中的推定何时等于把责任转给被告，证据不足时法院怎样作出无罪判决。各种抗辩在各法域的实际分配见 F，提高刑罚的事实由谁认定见 L.1，无罪判决之后能否再审见 M.1，错误的指示是否导致撤销定罪见 O.1 和 O.2，民事案件中的推定见 evidence:F.4。
+      [图 columns] 证明责任的三个问题
+    #### 分析顺序
+## N.1 证明责任与证据充分性 | Burden of Proof and Sufficiency of the Evidence
+      规则：检方必须排除合理怀疑地证明被控犯罪的每一个要件。州可以要求被告证明不否定任何要件的积极抗辩，但不得借抗辩的名义或者陪审团指示中的推定，把要件的证明责任转给被告。按最有利于检方的方式看待全部证据，任何理性的事实认定者都不能排除合理怀疑地认定某一要件的，法院必须作出无罪判决。 / Due process requires the prosecution to prove every element of the charged offense beyond a reasonable doubt. A state may require the defendant to prove an affirmative defense that does not negate an element, but may not shift the burden on an element by statute or by a presumption in the jury instructions. If the evidence, viewed in the light most favorable to the prosecution, would not permit any rational trier of fact to find each element beyond a reasonable doubt, the court must enter a judgment of acquittal.
+    #### 证明责任的两层含义
+      [表] 要件与抗辩的证明责任（4 行：提出证据责任、说服责任、证明标准、责任未履行的后果）
+    #### 三种证明标准
+      [图 ladder] 刑事程序中的三种证明标准
+      [例] 收受赃物罪中的“明知”
+  ### N.1(a) 检方的证明责任 | The Prosecution's Burden of Proof
+      规则：正当程序要求检方排除合理怀疑地证明构成被控犯罪所必需的每一项事实。被告的主张只是否认某一要件的，证明责任仍在检方，被告只需引起合理怀疑。不否定任何要件的积极抗辩，州可以要求被告证明。 / The Due Process Clause protects the accused against conviction except upon proof beyond a reasonable doubt of every fact necessary to constitute the crime charged. A state may require the defendant to prove an affirmative defense, but only if the defense does not negate an element of the offense; when the defendant's claim negates an element, the prosecution retains the burden of proving that element beyond a reasonable doubt.
+      [图 flow] 被告的主张由谁证明
+    #### 正当程序的要求
+    #### 无罪推定
+    #### 合理怀疑的含义
+      [例] 合理怀疑的错误定义
+    #### 要件与积极抗辩的界限
+      [图 columns] 两种谋杀罪立法的对比
+      [例] 谋杀定义中的“没有激情”
+      [例] 情绪困扰作为积极抗辩
+      [例] 被告自证精神失常与正当防卫
+    #### 否定要件的主张
+      [例] “宪法允许的最大限度”
+      [例] 同意、身份与对同意的误信
+    #### 独立的积极抗辩
+      [表] 常见主张的性质与说服责任（9 行：不在场证明、事实认识错误、自愿醉态、同意（法条含“未经同意”）、激情、极端情绪困扰、精神失常、正当防卫、胁迫、警察圈套、退出共谋）
+    #### 不在场证明
+      [例] 不在场证明的陪审团指示
+      [例] 没有对等开示的通知规则
+      [易错点] 审前通知义务与庭审证明责任：通知规则合宪，不说明被告要证明不在场。前者只管开庭前披露什么，后者管开庭后由谁说服陪审团。选择题中常见的错误选项有两种：以“不在场证明是被告提出的抗辩”为由，认为可以要求被告以优势证据证明；或者以“证明责任在检方”为由，认为审前通知规则一概违宪。
+    #### 精神状态的三个时点
+      [图 timeline] 精神状态的三个时点
+      [易错点] 积极抗辩的名称：法条把某一事由称为“积极抗辩”，不当然说明可以让被告证明。要看的是这一事由与罪名定义的关系：它的反面写在定义之内的，责任在检方；它在定义之外、只是免除或者减轻责任的，才可以交给被告。同一类事由在不同的州可以有不同的结论：激情在 Mullaney 的缅因州是要件的反面，极端情绪困扰在 Patterso
+      [易错点] 提出证据责任与说服责任：要求被告先提出证据，法官才就某项抗辩指示陪审团，这不违反正当程序。违宪的是把要件的说服责任交给被告。“州法要求被告就正当防卫提出证据，所以违宪”的选项是错的；要求被告以优势证据证明否定犯意的事实认识错误，这样的规定才违宪。
+      [加州] 加州：合理怀疑的定义与抗辩的分配：加州以成文法规定无罪推定和合理怀疑的定义（Cal. Penal Code § 1096）：合理怀疑不是单纯可能的怀疑；陪审员比较和考虑全部证据之后，不能说自己对指控的真实性有持久的确信（abiding conviction）的，就存在合理怀疑。法官照条文指示的，不必另作解释（§ 1096a）。Vic
+  ### N.1(b) 陪审团指示中的推定 | Presumptions in Jury Instructions
+      规则：陪审团可以从已经证明的事实作出合理的推论。法官指示陪审团，某一事实得到证明后必须认定犯罪的某一要件成立，或者必须这样认定、除非被告反驳的，是强制性推定，它减轻了检方对该要件的说服责任，违反正当程序。只许可而不要求陪审团作出推论的指示，在已证事实与推论事实之间有合理联系时合宪。 / A jury instruction that creates a mandatory presumption on an element of the offense, whether conclusive or rebuttable, violates due process because it relieves the prosecution of its burden of persuasion on that element. A permissive inference, which the jury is free to accept or reject, is valid if there is a rational connection between the fact proved and the fact inferred, that is, if the inferred fact is more likely than not to flow from the proved fact.
+      [图 flow] 判断一项指示是否合宪
+    #### 推定与推论
+      [表] 三种指示的比较（3 行：结论性推定conclusive presumption、可反驳的强制性推定mandatory rebuttable presumption、允许性推论permissive inference）
+    #### 强制性推定
+      [例] 五十克毒品与贩卖意图
+      [例] 自愿行为的通常后果
+    #### 允许性推论
+      [图 columns] 允许性推论：合理联系的有无
+      [例] 失窃不到两小时的手机
+      [例] 车内露出的手枪
+      [例] 持有大麻与明知走私
+    #### 指示的解读
+    #### 错误指示的后果
+      [易错点] 指示中的关键词：英文指示中出现 presumes、is presumed、shall find、must find，并且指向犯罪要件的，是强制性推定，几乎都违宪；加上 unless rebutted、may be rebutted 也不改变结论。出现 may infer, but are not required 
+      [易错点] 概括的证明责任指示：法官在指示的其他部分正确说明了无罪推定和检方的证明责任，不能使强制性推定变得合宪。陪审团可能把两者理解为：检方原则上负证明责任，但在故意这一项上可以借助推定来完成。与错误指示只是相互矛盾、没有加以解释的话，不能消除错误；只有明确说明该推定仅是许可性的才可以（Francis v. Franklin）。
+      [加州] 加州刑事案件中的推定：Cal. Evid. Code § 607 规定，影响证明责任的推定在刑事案件中用来认定定罪所必需的事实时，只有基础事实已经排除合理怀疑地得到证明才适用，被告只需就推定事实引起合理怀疑（见 evidence:F.4）。 / 即使如此，以“应当推定”的形式就犯罪要件指示陪审团，仍受 Sandstrom
+  ### N.1(c) 证据不足与无罪判决 | Insufficient Evidence and Judgment of Acquittal
+      规则：按最有利于检方的方式看待全部证据，任何理性的事实认定者都不能排除合理怀疑地认定犯罪的某一要件的，证据不足，法院必须就该罪作出无罪判决。法官不得以证人不可信为由判决无罪。因证据不足而作出的无罪判决和撤销定罪，都禁止检方就同一罪行再审。 / On a motion for judgment of acquittal, and on review of the sufficiency of the evidence, the question is whether, after viewing the evidence in the light most favorable to the prosecution, any rational trier of fact could have found the essential elements of the crime beyond a reasonable doubt. If not, the court must enter a judgment of acquittal, and the Double Jeopardy Clause bars retrial for the same offense.
+      [图 flow] 证据是否足以支持定罪
+    #### 审查标准
+    #### 证据的范围
+      [例] 没有证明“进入”的入室盗窃
+      [例] 只有间接证据的定罪
+    #### 证人可信度的判断
+      [例] 法官不相信的目击证人
+    #### 提出动议的时点
+      [图 timeline] 提出无罪判决动议的三个时点
+    #### 证据不足、证明力不足与审判错误
+      [图 columns] 推翻有罪裁决的三种理由
+      [例] 被错误采纳的供述
+    #### 无罪判决的终局性
+      [表] 无罪判决作出的时间与后果（6 行：陪审团裁决之前，法官以证据不足判决无罪、陪审团作出有罪裁决之后，法官改判无罪、陪审团悬而不决被解散之后，法官判决无罪、陪审团悬而不决，法官宣告审判无效，没有判决无罪、上诉法院以证据不足撤销定罪、上诉法院以审判错误或者证明力撤销定罪）
+      [例] 有罪裁决之后的无罪判决
+    #### 补强要求
+      [例] 没有补强的庭外供述
+    #### 与较轻罪名指示的区别
+      [例] 谋杀指控中的激情证据
+      [易错点] 错误的无罪判决与检方上诉：“法官的无罪判决适用了错误的标准，所以检方可以上诉、可以再审”是常见的错误选项。陪审团裁决之前作出的无罪判决，只要实质上是认定检方的证据不足以定罪，不论错在事实还是法律，都不得上诉和再审。只有陪审团已经作出有罪裁决、上诉成功后不需要再审的，检方才可以上诉。
+      [易错点] 审查标准的两种误述：把标准说得过低或者过高的选项都不对。“只要有任何证据支持定罪就应当维持”过低，Jackson 要求证据足以使理性的事实认定者排除合理怀疑。“法官本人确信被告有罪才可以驳回动议”“上诉法院应当重新权衡证据”则弄错了法官的角色，法官和上诉法院都不重新认定事实。
+      [易错点] 证据不足与证据采纳错误：上诉法院撤销定罪的理由决定能否再审。理由是证据不足的，不得再审；理由是某项证据不应采纳的，即使剔除该证据后其余证据不足，也可以再审。“定罪因证据问题被撤销，所以一律不得再审”的选项混淆了这两种理由。
+      [加州] 加州的无罪判决动议：加州陪审团审理的案件适用 Cal. Penal Code § 1118.1：任何一方的证据提出完毕之后、案件交陪审团之前，当时的证据不足以在上诉中支持定罪的，法院应当依被告的动议或者主动就该罪判决无罪。法官审理的案件适用 § 1118。标准与 Jackson 相同，加州称为实质证据标准。依这两条作出
+      [补充] 与中国法的对照
+
+===== O-1.md =====
+# O 上诉与审判错误 | Appeals and Trial Errors
+      导语：审判中出了错，定罪并不因此一概撤销。上诉法院要回答三个问题：初审法院是否确实出错；被告有没有在审判中及时提出异议；错误属于哪一类，对裁决有没有影响。本章先讲已经保全的错误适用的无害错误（harmless error）规则，再讲不问影响即撤销定罪的结构性错误和没有异议时适用的显见错误规则，最后讲上诉法院审查法律结论、事实认定、陪审团裁决和裁量决定的四种标准。被违反的各项权利本身见 G 至 N 各章，证据裁定的异议与保全见 evidence:F.8。
+      [图 tree] 本章的结构
+    #### 刑事上诉的基本框架
+      [图 timeline] 从异议到上诉审查
+    #### 分析顺序
+      [图 flow] 审判错误在上诉中的处理
+## O.1 无害错误规则 | Harmless Error Rule
+      规则：审判中的错误没有影响被告实质权利（substantial rights）的，上诉法院不予理会，定罪维持。被告及时提出异议的，由检方证明错误无害：宪法性错误（constitutional error），检方必须排除合理怀疑地证明它没有促成有罪裁决；非宪法性错误（nonconstitutional error），只有对裁决产生了实质而有害的影响才导致撤销。结构性错误不适用这一规则（见 O.2）。 / An error that does not affect substantial rights must be disregarded. If the defendant preserved the objection, the government bears the burden of showing that the error was harmless. A constitutional trial error requires reversal unless the government proves beyond a reasonable doubt that the error did not contribute to the verdict. A nonconstitutional error requires reversal only if it had a substantial and injurious effect or influence in determining the verdict.
+      [图 columns] 无害错误的两种标准
+    #### 规则的依据
+    #### 宪法性错误
+      [图 balance] 错误是否无害的衡量
+      [例] 压倒性证据与未经警告的供述
+      [例] 唯一的定罪依据
+      [例] 检方评论被告不作证
+    #### 非宪法性错误
+      [例] 误采的传闻证据
+    #### 包含不利影响要件的主张
+    #### 累积错误
+      [易错点] 证据充分与错误无害：无害错误审查问的是错误有没有促成裁决，不是其余证据够不够定罪。选项说“其余证据足以支持有罪裁决，所以错误无害”的，用的是证据充分性的标准，表述不准确。其余证据的强弱是最重要的考虑因素，但结论必须落在错误对裁决的影响上：检方要证明的是陪审团没有依赖受污染的证据，仅仅证明陪审团本来可以不依赖它是不够的。
+      [易错点] 宪法性错误与当然撤销：违反宪法不等于当然撤销定罪。违反 Miranda 规则的供述、违反对质条款的陈述、对被告沉默的评论，乃至强迫取得的供述，都是审判错误，都适用无害错误审查。事实强调其余证据压倒性地充分的，先确认错误不在结构性错误之列（见 O.2），再按 Chapman 标准判断。选项说“错误涉及宪法权利，所以必须重新
+      [易错点] 证明责任的归属：错误已经保全的，由检方证明无害，被告不必证明错误影响了结果。把证明责任放在被告身上的表述，只在两种场合正确：没有及时异议而适用显见错误规则的（见 O.2），以及主张本身包含不利影响要件的，如无效的律师帮助。
+      [补充] 人身保护令程序中的标准
+      [加州] 加州的两种无害错误标准：加州法院按错误的来源适用两种标准。违反联邦宪法的错误适用 Chapman 标准。只违反州法的错误适用 People v. Watson 标准：州宪法规定，只有错误造成审判不公（miscarriage of justice）时才能撤销判决（Cal. Const. art. VI, § 13）；按 Wa
+## O.2 结构性错误与显见错误 | Structural Error and Plain Error
+      规则：结构性错误（structural error）出在审判的基本框架上，不是审判过程中某一项证据或裁定的错误。它的影响无从衡量，不适用无害错误审查；被告已经保全并在直接上诉中提出的，定罪撤销，不问其余证据是否充分。被告没有及时异议的，只能依显见错误（plain error）规则请求救济，并须证明：存在错误；错误明显；错误影响了他的实质权利；错误严重损害司法程序的公正、廉正或公众声誉。 / A structural error affects the framework within which the trial proceeds rather than the trial process itself; it defies harmless-error analysis and, if preserved, requires automatic reversal. An unpreserved error is reviewed only for plain error: the defendant must show (1) an error (2) that is plain and (3) that affects substantial rights; the court may then correct it if (4) it seriously affects the fairness, integrity, or public reputation of judicial proceedings.
+      [图 nest] 三类错误的包含关系
+    #### 审判错误与结构性错误
+      [图 columns] 认定结构性错误的三种理由
+      [表] 结构性错误一览（12 行：完全剥夺律师、剥夺自选的律师、律师不顾反对承认有罪、剥夺自行辩护权、法官有偏私、大陪审团选任中的种族歧视、陪审团选任中的歧视、剥夺公开审判、剥夺陪审团审判、错误定义排除合理怀疑、死刑案件中错误排除陪审员、有偏见的陪审员参加裁决）
+      [例] 不顾被告反对承认有罪
+    #### 法官不得指示有罪裁决
+      [图 columns] 法官代替陪审团裁判的权限
+      [例] 法官指示陪审团裁决有罪
+    #### 适用无害错误审查的宪法性错误
+      [例] 错误定义排除合理怀疑
+      [例] 遗漏要件而已经异议
+      [例] 强迫取得的供述与完整的录像
+    #### 异议的保全
+      [图 ladder] 异议的三种状态与审查的程度
+    #### 显见错误的四项条件
+      [图 flow] 显见错误审查的四步
+      [图 timeline] 审判之后法律改变
+      [例] 遗漏要件而没有异议
+      [例] 律师没有异议的庭外陈述
+      [例] 审判之后才明确的法律
+    #### 没有保全的结构性错误
+      [例] 遴选陪审员时不许旁听
+    #### 四类错误的比较
+      [表] 四类错误的处理（4 行：结构性错误，如完全剥夺律师、法官有偏私、宪法性审判错误，如违反对质条款、非宪法性错误，如普通的传闻、没有保全的错误）
+      [易错点] 结构性错误的范围：一项错误是不是结构性错误，看它出在哪里，不看它有多严重。强迫取得的供述严重侵害被告的权利，但它只是一项证据，属于审判错误。错误定义排除合理怀疑、法官有偏私、完全没有律师、剥夺陪审团审判，才是审判框架上的缺陷。选择题常把“错误定义排除合理怀疑”与“遗漏一项要件”“误采强迫取得的供述”并列：前者撤销定罪
+      [易错点] 没有异议的后果：辩护律师没有异议，不等于问题已经放弃，也不等于被告只能主张律师无效。直接上诉中仍然可以请求显见错误审查，只是证明责任转到被告身上，条件也更严。选项说“被告没有异议，上诉法院不得审查”或者“唯一的救济是无效帮助的主张”的，都不正确。选项对没有保全的错误适用“检方须排除合理怀疑地证明无害”的，同样不正确
+      [易错点] 当然撤销的条件：“结构性错误当然撤销定罪”只在错误已经保全并在直接上诉中提出时成立。没有异议的，要满足显见错误的四项条件；经由无效帮助主张提出的，要证明不利影响。救济的范围也以错误的范围为限：死刑案件中错误排除陪审员的，只撤销死刑判决；只有排除证据听证没有公开的，重新举行听证即可。
+      [加州] 加州对未保全错误的处理：加州没有与联邦 Rule 52(b) 对应的一般性显见错误规则。没有及时而具体地异议的证据错误，原则上不得作为撤销判决的理由（Cal. Evid. Code § 353）。陪审团指示是例外：指示影响被告实质权利的，上诉法院可以在没有异议的情况下审查（Cal. Penal Code § 1259）。上
+## O.3 上诉审查标准 | Standards of Appellate Review
+      规则：上诉法院对初审法院的不同判断给予不同程度的尊重。法律结论重新审查（de novo），不受初审结论的约束。法官认定的事实，只有存在明显错误（clear error）时才推翻。陪审团的有罪裁决，只要以最有利于检方的方式看待证据，任何理性的事实认定者都可以排除合理怀疑地认定犯罪的各项要件，就予以维持。裁量性的决定，只有滥用裁量权（abuse of discretion）时才推翻。 / Questions of law are reviewed de novo, a trial judge's findings of fact for clear error, and discretionary rulings for abuse of discretion. A jury's guilty verdict stands if, viewing the evidence in the light most favorable to the prosecution, any rational trier of fact could have found the essential elements of the crime beyond a reasonable doubt. On a suppression ruling, findings of historical fact are reviewed for clear error and the ultimate legal conclusion de novo.
+      [图 flow] 选用审查标准的步骤
+    #### 四种标准
+      [表] 四种上诉审查标准（4 行：重新审查、明显错误、证据充分性、滥用裁量权）
+    #### 重新审查
+    #### 明显错误
+    #### 陪审团的有罪裁决
+      [例] 只有一名证人的指认
+    #### 滥用裁量权
+      [例] 拒绝延期开庭
+    #### 排除证据动议的分别审查
+      [图 columns] 排除证据动议裁定的审查
+      [例] 点头同意搜车
+    #### 认罪答辩之后的上诉
+      [图 flow] 认罪答辩之后能否上诉
+      [例] 无条件认罪之后的上诉
+      [例] 认罪之后主张法律违宪
+      [易错点] 事实认定与法律结论：题目同时问到初审法官的事实认定和法律结论时，两者的审查标准不同：历史事实按明显错误审查，法律结论重新审查。把整个排除证据裁定说成“按滥用裁量权审查”或者“全部重新审查”的选项都不正确。采信哪一位证人属于事实认定；上诉法院认为被告的说法更可信，不是推翻的理由。
+      [易错点] 证据不足的主张：上诉法院审查证据是否充分时，不问自己是否排除合理怀疑地相信被告有罪，只问理性的陪审团能否这样认定。证人之间有矛盾、检方证人有前科、只有间接证据，都不足以推翻裁决。这一主张一旦成立，后果比其他上诉理由都重：被告不得再审。
+      [易错点] 滥用裁量权与法律错误：滥用裁量权标准并不使裁量决定免受审查。法官排除证据的理由是对证据规则的错误理解的，例如误以为某一类陈述一概属于传闻，上诉法院对这一法律问题独立判断，理解有误即构成滥用裁量权。只有法官在正确的法律框架内所作的权衡，才受到高度尊重。
+      [加州] 加州的审查标准与认罪后的上诉：加州的审查标准与联邦大体相同。排除证据动议的裁定中，法官明示或默示认定的事实有实质证据支持的，上诉法院予以尊重；在这些事实之上，搜查或扣押是否合理，由上诉法院独立判断。证据是否足以支持定罪，适用与 Jackson v. Virginia 相同的实质证据标准。 / 认罪之后的上诉有两条特别规则。被告提
+      [补充] 与中国法的对照

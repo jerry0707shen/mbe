@@ -5,3 +5,4 @@ run-property
 run-contracts
 run-evidence
 run-conlaw
+run-criminal

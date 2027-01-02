@@ -1,0 +1,476 @@
+{
+ "H-2": [
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "咨询师/个案工作者与被害人特权（官方提纲 II.E.4.d Counselor/caseworker and victim）",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "官方提纲把它列为一项具体特权，全科没有任何表述。现有各节放不进去，需要在 H 章章末新增一节 H.8（建议与商业秘密、投票、新闻工作者合为“加州法典规定的其他特权 | Other California Privileges”，各设小标题），并在 H 章导言的特权一览表（H-1.md:78–88）和章首加州框的对比表（H-1.md:260–267）各补一行，outline 同步增加 H.8。应写入的内容：\n\n规则：加州证据法典规定了三项结构相同的特权，联邦法没有对应规定。\n\n1. 性侵害咨询师与被害人特权（sexual assault counselor–victim privilege，`Cal. Evid. Code §§ 1035–1036.2`）\n- 规则（`§ 1035.8`）：性侵害的被害人，不论是否为当事人，有权拒绝披露并阻止他人披露其与性侵害咨询师之间的秘密交流。\n- 咨询师（`§ 1035.2`）：在强奸危机中心（rape crisis center）等以帮助性侵害被害人为主要目的的机构工作、受过规定的咨询培训并符合学历、经验或受督导条件的人，以及符合条件的被害人援助项目人员；不要求是持照的心理治疗师。\n- 秘密交流（`§ 1035.4`）：在咨询关系中以保密方式传递的信息；为促进被害人利益而在场的人，以及为传递信息或实现咨询目的合理必要而知悉的人，不破坏保密性。包括有关性侵害事实经过的全部信息，以及被害人此前或此后的性行为、对其性行为的意见和名声。\n- 持有人（`§ 1035.6`）：被害人；有监护人或财产管理人的由其持有；被害人死亡的由遗产代理人持有。可以主张的人：持有人、持有人授权的人、交流当时的咨询师；咨询师在场并有权主张时必须代为主张（`§ 1036`）。\n- 限制（`§ 1035.4`）：咨询师得到的信息是被害人所控告的性侵害事实经过的相关证据、该性侵害又是刑事程序的标的的，法院认定其证明价值超过强制披露对被害人、治疗关系和治疗服务的影响时，可以强制披露；与虐待儿童有关的程序中同样可以。程序上，法官先在法官室内不公开审查，再在陪审团不在场时听证，裁定哪些内容可以披露；被害人性行为的证据仍受 `§§ 352, 782, 1103` 限制。\n- 性侵害的范围（`§ 1036.2`）：强奸、与未成年人非法性交、鸡奸、口交、异物插入、对儿童的猥亵行为等及其未遂。\n\n2. 家庭暴力咨询师与被害人特权（domestic violence counselor–victim privilege，`§§ 1037–1037.8`）\n- 规则（`§ 1037.5`）：家庭暴力的被害人，不论是否为当事人，有权在任何程序中拒绝披露并阻止他人披露其与家庭暴力咨询师之间的秘密交流；可以主张的人与上一项相同，咨询师在场时须代为主张（`§ 1037.6`）。\n- 咨询师（`§ 1037.1`）：受雇于家庭暴力被害人服务机构（为被害人及其子女提供庇护、项目或服务的非政府机构等），为被害人提供建议或帮助，并受过至少 ==40 小时==规定培训的人，有无报酬不论。\n- 秘密交流（`§ 1037.2(a)`）：包括有关历次家庭暴力的事实经过、被害人或施暴人的子女、被害人与施暴人关系的全部信息。\n- 限制（`§ 1037.2(b)`）：信息是针对被害人或其他家庭成员的犯罪的相关证据、该犯罪又是刑事程序的标的的，法院认定证明价值超过披露对被害人、咨询关系和咨询服务的影响时，可以强制披露；被害人已经死亡，或者不是对施暴人的刑事诉讼中的控告证人的，法院可以强制披露；与虐待儿童有关的程序同上。法官同样先作不公开审查。\n- 咨询师须把保密的限制告知被害人（`§ 1037.8`）；家庭暴力的定义依 `Cal. Fam. Code § 6211`（`§ 1037.7`）。\n\n3. 人口贩运个案工作者与被害人特权（human trafficking caseworker–victim privilege，`§§ 1038–1038.2`）\n- 规则（`§ 1038`）：人口贩运的被害人，不论是否为当事人，有权拒绝披露并阻止他人披露其与人口贩运个案工作者之间的秘密交流；持有人、持有人授权的人和交流当时的个案工作者可以主张，个案工作者在场并有权主张时必须主张，并须把保密的限制告知被害人。\n- 限制（`§ 1038.1`）：信息是针对被害人的犯罪的相关证据、该犯罪又是刑事程序的标的的，法院认定证明价值超过披露对被害人、咨询关系和咨询服务的影响时，经不公开审查可以强制披露。\n- 被害人的定义依 `Cal. Penal Code § 236.1`（`§ 1038.2`）。\n\n共同规则：三项特权都列在 `§ 912`（持有人未受强制而披露交流的重要部分或同意披露的，放弃；为实现咨询目的合理必要的秘密披露不构成放弃）和 `§ 917`（这些关系中的交流推定为秘密，由反对特权的一方证明不保密）之内；第八号提案保留特权的制定法规则，刑事案件中照常适用。\n\n联邦对比：联邦普通法没有对应的特权。心理治疗师特权只及于精神科医师、心理学家和持照的临床社会工作者（*Jaffee v. Redmond*，见 [[H.5]]），不具执照的危机中心咨询师不在其内；适用州法的民事案件依 `FRE 501` 适用加州的特权。\n\n与心理治疗师特权的区别（易错点）：咨询师不必持照；这三项特权不是绝对的，刑事程序和虐待儿童程序中法院可以权衡后强制披露。答题顺序：咨询师和机构是否符合定义 → 交流是否保密 → 谁在主张 → 是否已放弃 → 是否属于法院可以权衡强制披露的程序。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 1035|§ 1037|§ 1038|咨询师|个案工作者|counselor|caseworker|人口贩运`，无一命中（提交前再次确认，H-1.md、H-2.md 计数均为 0）。H-2.md 各节标题只有 H.3–H.7；H-1.md:78–88 的特权一览表、H-1.md:249–268 的章首加州框、H-2.md:442–646 的 H.5 都没有提到。提要 digest.txt 中也没有。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "新闻工作者庇护法（官方提纲 II.E.4.j Newspersons）",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "官方提纲把它列为一项具体特权。证据法一科只在 H.4 说联邦普通法不承认记者特权（H-2.md:288、301），加州的规则没有写；需要写入章末新增的 H.8（小标题“新闻工作者的豁免 | Newsperson's Shield Law”）。宪法一科 P.2“记者的作证义务与搜查”（conlaw/P-1.md:798–800）有四句概要，可以交叉引用 [[conlaw:P.2]]，但本科要有能答题的完整表述：\n\n规则（`Cal. Evid. Code § 1070`；`Cal. Const. art. I, § 2(b)`，1980 年写入州宪法）：报纸、杂志等定期出版物、通讯社的出版人、编辑、记者和其他受雇或有关联的人，广播电视台的新闻记者和其他受雇或有关联的人，包括曾经担任这些职务的人，拒绝披露下列两类信息的，司法、立法、行政机关以及其他有权签发传唤令的机构不得判其藐视：\n- 为发表而取得的信息的来源（source）；\n- 在为向公众传播而采集、接收、处理信息的过程中取得或准备的未发表信息（unpublished information），包括没有向公众传播的笔记、剪余片段（outtakes）、照片、录音录像等一切资料，即使依据这些资料写成的报道已经发表（`§ 1070(c)`）。\n\n要件和范围：\n- 主张的人须证明自己属于条文列举的人，信息是在新闻采集过程中取得的，并且没有由其本人向公众传播。判例已把网络新闻出版者包括在内（*O'Grady v. Superior Court*）。\n- 未发表信息不以保密为条件：没有保密约定的信息、记者在公共场所的亲眼所见都在其内（*Delaney v. Superior Court*）。\n- 性质是免于藐视处罚的豁免（immunity from contempt），不是证据特权。记者或媒体本身是诉讼当事人的，拒绝披露仍可能受到藐视以外的制裁，例如发现程序上的制裁。记者是民事诉讼当事人（典型的是诽谤案被告）时，另有第一修正案和州宪法上有条件的记者特权，法院权衡五项因素：记者是否为当事人；信息是否触及原告请求的核心；原告是否已穷尽其他来源；保密对信息来源的重要性；原告是否已初步证明报道不实（*Mitchell v. Superior Court*）。\n\n强度（按要求披露的一方区分）：\n- 民事案件中针对非当事人的记者：豁免是绝对的，民事当事人没有足以压倒它的宪法权利（*New York Times Co. v. Superior Court*）。\n- 检方要求披露：同样不能突破，人民依州宪法享有的正当程序权不足以压倒庇护法（*Miller v. Superior Court*）。\n- 刑事被告要求披露：可以凭联邦宪法上的公平审判权突破。被告先证明有合理的可能性（reasonable possibility）表明该信息对辩护有实质帮助，不必证明它触及案件的核心；然后法院权衡四项因素：未发表信息是否保密或敏感；庇护法所要保护的利益；信息对被告的重要性；有无其他来源（*Delaney*）。\n\n第八号提案：证据求真条款明文规定不影响新闻界既有的制定法和宪法权利（`Cal. Const. art. I, § 28(f)(2)`），[[A.1(a)]] 的保留项清单宜一并列出这一项。\n\n联邦对比：没有联邦庇护法，联邦证据规则也没有条文；第一修正案不给记者拒绝向大陪审团作证的特权（*Branzburg v. Hayes*），部分上诉法院在其他场合承认有条件的保护（H.4 已写）。适用州法的民事案件依 `FRE 501` 适用州的保护。联邦题按没有特权作答，加州论述题按庇护法分析。\n\n答题顺序：是否属于受保护的人 → 要求披露的是来源还是未发表信息 → 记者是当事人还是第三人 → 谁要求披露（民事当事人或检方：绝对；刑事被告：*Delaney* 的门槛加权衡）→ 后果只是不得判藐视。易错点：把庇护法说成“特权”；以为只保护保密的消息来源；以为刑事案件中一律让步。\n\n另：章首加州框“加州的特权全部规定在《加州证据法典》中”（H-1.md:250）一句宜相应调整，庇护法同时规定在州宪法。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 1070|庇护法|shield law|newsperson|新闻工作者|Delaney`，无命中（`shield` 只命中 D-1.md:732 的 rape shield rule）；`记者` 只命中 H-2.md:288（图中“记者与消息来源”列在联邦普通法不承认的特权之下）和 H-2.md:301（*Branzburg* 一条）。加州规则只出现在另一科 conlaw/P-1.md:798–800。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "商业秘密特权（官方提纲 II.E.4.g Trade secrets）",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "官方提纲把它列为一项具体特权，证据法一科没有规则表述，需要写入章末新增的 H.8（小标题“商业秘密特权 | Trade Secret Privilege”）。民事诉讼一科就联邦法写的是“商业秘密不是特权”（civpro/J-2.md:251–256），只读本科的读者不知道加州有制定法上的特权。应写入：\n\n加州规则（`Cal. Evid. Code § 1060`）：商业秘密的所有人（owner of a trade secret）有权拒绝披露该秘密，并阻止他人披露；由所有人或其代理人、雇员主张；条件是承认特权不会掩盖欺诈，也不会以其他方式造成不公正（if the allowance of the privilege will not tend to conceal fraud or otherwise work injustice）。\n\n要件与判断标准：\n- 商业秘密的定义依 `Cal. Civ. Code § 3426.1(d)`：配方、模式、汇编、程序、装置、方法、技术、工艺等信息，因不为公众或可从其披露、使用中获得经济价值的人所普遍知悉而具有独立的经济价值，并且持有人采取了合理的保密措施。刑事案件另见 `Cal. Penal Code § 499c(a)(9)`。\n- 这是有条件的特权，不是绝对的。举证分三步（*Bridgestone/Firestone, Inc. v. Superior Court*）：主张特权的一方先证明所涉信息是商业秘密；请求披露的一方须作出具体的初步说明，表明该信息对证明或抗辩本案诉因的某一实质要件相关而且必要，是公正解决案件所必需的；此后由特权持有人说明保护令（protective order）为什么不足以保护其利益。法院通常的处理是附保护令披露（限定可以查阅的人和用途、封存记录），而不是一概拒绝披露。\n- 裁定方式：法官可以在法官室内不公开审查（`§ 915(b)`），这是 `§ 915(a)` 的例外（F.8 已提到）。\n- 例外：承认特权会掩盖欺诈或造成不公正的，特权不成立。\n\n刑事案件的程序（`§§ 1061–1063`）：所有人（或经其同意的检方）可以申请保护令，须提交基于亲身知识的宣誓书，在不泄露内容的前提下指明所称的商业秘密；申请人以优势证据证明签发保护令适当的，法院限制该秘密的使用和传播（`§ 1061`）。申请方证明公开审理有使商业秘密泄露的实质可能、泄露会给所有人造成严重损害，并且没有压倒性的公开审理利益的，法院可以就相关部分不公开审理，但不得因此侵害被告的宪法权利（`§ 1062`）；有关物品可以封存（`§ 1063`）。\n\n相关规则：商业秘密侵害诉讼中，法院须以保护令、不公开听证、封存记录等合理手段保守所称的商业秘密（`Cal. Civ. Code § 3426.5`）；原告须在就该秘密开始发现之前，以合理的具体程度指明所称的商业秘密（`Cal. Code Civ. Proc. § 2019.210`）。\n\n联邦对比：联邦证据规则没有商业秘密特权（拟议的 FRE 508 未被采纳），商业秘密不当然免于发现（*Federal Open Market Committee v. Merrill*）。持有人只能依 `Fed. R. Civ. P. 26(c)(1)(G)` 申请保护令，或者依 `Rule 45(d)(3)(B)(i)` 申请撤销、修改传唤令，法院权衡披露的必要与造成的损害，通常附条件准许披露（可交叉引用民事诉讼一科相应小节）。适用州法的民事案件依 `FRE 501` 适用州特权法，`§ 1060` 可以适用。\n\n易错点：在加州论述题中写“商业秘密不是特权”是错的；但加州的特权也不是绝对的，典型结果是附保护令披露，掩盖欺诈或造成不公正时不适用。H 章导言的特权一览表（H-1.md:78–88）同步补一行。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 1060|商业秘密|trade secret`，只有 F-3.md:758 在讲 `§ 915(a)` 的例外时顺带列举“官方信息、线人身份、商业秘密”几个字，没有规则。H-1.md:78–88 一览表、H-1.md:249–268 章首加州框、H-2.md 各节都没有。civpro/J-2.md:251 只写了联邦法下商业秘密不是特权。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-2",
+   "code": "H.7",
+   "topic": "官方信息特权（政府秘密）（官方提纲 II.E.4.k Official information (governmental secrets) and identity of informer 的前半项）",
+   "kind": "missing",
+   "severity": "high",
+   "detail": "官方提纲把“官方信息（政府秘密）”与“线人身份”并列。H.7 只写了线人身份（`§§ 1041–1042`），官方信息特权没有规则表述；联邦的国家秘密特权只有 H.4 中一句话。建议在 H.7“政府线人特权的范围”之前增设小标题“官方信息特权 | Official Information Privilege”（`§§ 1040–1042` 在法典中同属一个条目），节名和 outline 相应改为“官方信息、线人与神职人员特权”；如编排上更方便，也可并入章末新增的 H.8。应写入：\n\n一、加州（`Cal. Evid. Code § 1040`）\n1. 定义（`§ 1040(a)`）：**官方信息**（official information）指公职人员在履行职务中秘密取得（acquired in confidence）、在主张特权之前没有向公众公开或正式披露的信息。\n2. 持有人和主张：特权属于公共机构（public entity），由其授权的人主张；可以拒绝披露，也可以阻止他人披露。私人当事人和提供信息的人不能主张。\n3. 两种情形（`§ 1040(b)`）：(1) 绝对的：联邦国会的法律或加州制定法禁止披露的，法院不作权衡；(2) 有条件的：披露违背公共利益，即为信息保密的必要超过为司法公正而披露的必要（the necessity for preserving the confidentiality of the information outweighs the necessity for disclosure in the interest of justice）。权衡时不得考虑公共机构作为当事人对诉讼结果的利益；有权同意的人已同意在该程序中披露的，不得依第 (2) 项主张。\n4. 裁定方式：法官不了解信息内容就无法裁定的，可以要求在法官室内、只有有权主张特权的人在场时披露；认定特权成立的，不得对外披露（`§ 915(b)`）。这是 `§ 915(a)`“不得为裁定特权而要求披露”的例外。\n5. 主张成立的后果（`§ 1042(a)`）：刑事案件中，州或公共机构依本条目（官方信息或线人身份）主张特权获得支持的，法院须就该信息具有实质意义（material）的争点，作出法律所要求的、对提起程序的公共机构不利的命令或事实认定，例如删除有关证言、驳回指控；联邦法律禁止披露的除外。依表面有效的令状搜查的，检方不必为证明搜查合法而披露官方信息（`§ 1042(b)`）。民事案件没有这种后果，信息只是不得强制披露。\n6. 与相邻规则的关系：`§ 1041` 是同一结构下针对线人身份的特别规定（本节已写）。警察人事档案的披露另有 Pitchess 动议程序（`§§ 1043–1045`），刑事程序一科已写，可交叉引用。\n\n二、联邦\n联邦证据规则没有条文（拟议的 FRE 509 未被国会采纳），依 `FRE 501` 适用普通法：\n1. **国家秘密特权**（state secrets privilege）：保护披露后有危及国家安全的合理危险的军事、外交、情报秘密。特权属于政府，私人当事人不能主张也不能放弃；须由主管该事项的部门首长亲自考虑之后正式提出。法院自行判断主张是否成立，但不得为此强迫披露特权所要保护的内容；对方的需要越大，法院审查越仔细，但特权一旦成立就是绝对的，再大的需要也不能突破（*United States v. Reynolds*）。后果是该证据退出案件，诉讼照常进行；诉讼标的本身就是国家秘密的，驳回起诉（*Totten v. United States*；*Tenet v. Doe*）。\n2. 其他政府信息的普通法特权是有条件的：审议过程特权（deliberative process privilege）保护作出决定之前的、属于审议性质的意见和建议，不保护事实和最终决定；执法调查档案也有类似的有条件保护。法院权衡披露的需要与保密的利益。总统通讯的行政特权见 [[conlaw:D.4]]。\n\n三、对比要点：加州是制定法上的一般特权，覆盖各级公共机构秘密取得的信息，除法律禁止披露的以外一律权衡，并明文规定刑事案件中的不利裁定；联邦只有国家秘密特权是绝对的，其余靠普通法逐项权衡。答题顺序：信息是否由公职人员在履职中秘密取得且未公开 → 是否由公共机构授权的人主张 → 有无法律禁止披露（绝对）→ 否则权衡保密与披露的必要 → 刑事案件中适用 `§ 1042(a)`。H 章导言的特权一览表（H-1.md:78–88）在“政府线人特权”一行之前补一行。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 1040|官方信息|official information`，只有 F-3.md:758 在讲 `§ 915(a)` 的例外时顺带列举；Grep `国家秘密|state secrets|Reynolds|审议过程|deliberative` 只命中 H-2.md:284（图中“政府线人、国家秘密”一格）和 H-2.md:304（“政府一方另有国家秘密特权（*United States v. Reynolds*）”一句）。通读 H-2.md:885–1068 的 H.7，正文和加州框（1054–1060 行）只有线人身份和神职人员两项。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "投票内容的特权（官方提纲 II.E.4.i Vote disclosure）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "官方提纲把它列为一项具体特权，全科没有表述，需要写入章末新增的 H.8（小标题“投票特权 | Privilege to Protect Secrecy of Vote”）。内容不多，可以直接照此写：\n\n加州规则（`Cal. Evid. Code § 1050`）：在以秘密投票（secret ballot）方式举行的公共选举（public election）中投票的人，本人主张时，有权拒绝披露其投票的内容（the tenor of his vote），即投给了谁、赞成还是反对。\n\n两项例外：\n- 该人是非法投票的（voted illegally），例如没有投票资格或者重复投票。是否非法投票是特权的前提事实，由法官认定；认定为非法投票的，可以强制其说明投给了谁。\n- 该人此前已经就投票内容作过不受特权保护的披露（previously made an unprivileged disclosure）。\n\n范围：持有人是投票人本人，只有本人可以主张。特权只保护投票的内容，不保护是否投过票、在哪里投票等事实。依据是投票秘密原则（`Cal. Const. art. II, § 7`）。典型场景是选举争议诉讼中要求选民说明投给了谁：合法选民可以拒绝，非法投票的人不能。非法投票的人虽然没有这项特权，回答可能使其入罪的，仍可以主张不自证其罪特权（`§ 940`，见 [[H.6]]）。\n\n联邦对比：联邦证据规则没有条文。1972 年的规则草案有内容相同的一条（拟议的 FRE 507：秘密投票的政治选举中有权拒绝披露投票内容，非法投票的除外），未被国会采纳；联邦法院依 `FRE 501` 按普通法承认这一特权，适用州法的民事案件适用州特权法。\n\nH 章导言的特权一览表（H-1.md:78–88）同步补一行。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 1050|投票|选票|vote`，命中的都是陪审员投票、陪审团裁决等无关语境，没有关于选民投票特权的内容；H-1.md、H-2.md 中 `§ 1050` 计数为 0。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "加州特有的制定法特权：辅导员/个案工作者与被害人、官方信息、商业秘密、投票内容、新闻工作者",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "官方考试大纲在 Particular privileges 下列有 d. Counselor/caseworker and victim、g. Trade secrets、i. Vote disclosure、j. Newspersons、k. Official information (governmental secrets) and identity of informer，教材 H 章只讲了其中的线人身份。这几项联邦证据规则都没有对应条文，正属于大纲要求比较的“加州有而联邦没有”的内容。需要在 H 章末尾新增一节 H.8“加州的其他制定法特权”（官方信息也可以并入 H.7 的加州线人特权框），每项写明持有人、保护对象、例外和联邦对照；H 章章首加州框的对比表和 H.4“联邦不承认的特权”一段各加一句指引。应写内容如下。\n\n1. 辅导员、个案工作者与被害人。\n（1）性侵害辅导员与被害人特权（Cal. Evid. Code §§ 1035–1036.2）：性侵害的被害人不论是不是当事人，都有权拒绝披露并阻止他人披露自己与性侵害辅导员（sexual assault counselor）之间的秘密交流（§ 1035.8）。持有人是被害人；有监护人的由监护人持有，被害人死亡的由遗产代理人持有（§ 1035.6）。辅导员在场并且有权主张时必须代为主张（§ 1036）。例外：在追诉该性侵害的刑事程序以及涉及虐待儿童的程序中，法院认定信息的证明价值超过披露对被害人、治疗关系和治疗服务的影响的，可以命令披露，法院可以先在不公开的程序中审查（§ 1035.4）。\n（2）家庭暴力辅导员与被害人特权（§§ 1037–1037.8）：结构相同（§ 1037.5）；法院在有关的刑事程序中可以按同样的权衡命令披露（§ 1037.2）。\n（3）人口贩运个案工作者与被害人特权（§§ 1038–1038.2）：结构相同。\n联邦对照：联邦普通法没有这类特权；辅导员本身是持证心理治疗师或临床社会工作者的，才可能适用 Jaffee 的心理治疗师特权。\n英文表述：In California, a victim of sexual assault, domestic violence, or human trafficking has a privilege to refuse to disclose, and to prevent another from disclosing, a confidential communication with a sexual assault counselor, domestic violence counselor, or human trafficking caseworker. The court may compel disclosure in a related criminal proceeding if the probative value of the information outweighs the effect of disclosure on the victim and the counseling relationship. The Federal Rules have no counterpart.\n\n2. 官方信息特权（official information，§ 1040）。官方信息指公职人员在履行职务过程中秘密取得、在主张特权之前没有向公众公开的信息。公共机构有权拒绝披露并阻止他人披露，条件是下列之一：（a）联邦国会的法律或加州的制定法禁止披露，这时特权是绝对的；（b）保密的必要超过为实现公正而披露的必要，由法院权衡，权衡时不得考虑公共机构作为当事人对诉讼结果的利害。法院为裁定这项主张可以要求在不公开的程序中向法官披露（§ 915(b)）。刑事案件中法院支持了特权主张的，须就该信息对之有实质意义的争点作出对检方不利的裁定或认定（§ 1042(a)），与线人特权共用这一后果。联邦对照：相近的是国家秘密特权（United States v. Reynolds）等普通法上的政府特权。\n英文表述：A public entity has a privilege to refuse to disclose official information, that is, information acquired in confidence by a public employee in the course of duty and not open to the public, if disclosure is forbidden by a federal or California statute, or if the necessity for preserving confidentiality outweighs the necessity for disclosure in the interest of justice. If the privilege is sustained in a criminal case, the court must make an order or finding adverse to the prosecution on any issue to which the information is material.\n\n3. 商业秘密特权（§ 1060）。商业秘密的所有人（可由其代理人或雇员代为主张）有权拒绝披露并阻止他人披露该秘密，条件是准许特权不会有助于掩盖欺诈或者以其他方式造成不公正。这是有条件的特权：对方证明该信息为证明或抗辩所必需的，法院通常命令披露并附保护令；刑事案件中的保护令、不公开审理和封存程序见 §§ 1061–1063。联邦对照：联邦法没有这项证据特权，靠发现程序中的保护令处理（FRCP 26(c)(1)(G)）。\n英文表述：The owner of a trade secret has a privilege to refuse to disclose the secret, and to prevent another from disclosing it, if allowing the privilege will not tend to conceal fraud or otherwise work injustice.\n\n4. 投票内容特权（§ 1050）。在以秘密投票方式进行的公共选举中，任何人有权拒绝披露自己投票的内容，除非他的投票是违法的，或者他此前已经在不受特权保护的情况下披露过。\n英文表述：A person has a privilege to refuse to disclose the tenor of his or her vote at a public election by secret ballot, unless the person voted illegally or previously made an unprivileged disclosure of the vote.\n\n5. 新闻工作者的保护（newsperson's shield law，§ 1070；Cal. Const. art. I, § 2(b)）。报纸、期刊、通讯社、广播电视的发行人、编辑、记者以及与其有工作关系的人，拒绝披露消息来源，或者拒绝披露为向公众传播而采集、接收、加工信息过程中取得的未发表信息（包括笔记、未播出的录像、照片等）的，不得被认定为藐视法庭。要点：（a）它是免于藐视处罚的豁免，不是严格意义上的特权；新闻工作者本人是民事诉讼当事人的，法院仍可以施加藐视以外的制裁，这时另有基于第一修正案的有条件保护（Mitchell v. Superior Court）。（b）刑事被告依联邦宪法享有的公正审判权可以压倒它：被告先证明有合理的可能该信息对辩护有实质帮助，法院再权衡信息是否秘密或敏感、保护法所维护的利益、信息对被告的重要性、有无其他来源（Delaney v. Superior Court）。（c）检方不能以自己的正当程序权利突破这一保护（Miller v. Superior Court）。联邦对照：Branzburg v. Hayes，联邦普通法不承认记者特权（H.4 已写）。\n英文表述：Under California's shield law, a newsperson may not be held in contempt for refusing to disclose a source or unpublished information obtained in gathering news for the public. The protection is an immunity from contempt rather than a privilege, and it yields to a criminal defendant's federal constitutional right to a fair trial when the defendant shows a reasonable possibility that the information will materially assist the defense.",
+   "evidence": "在 H-1.md、H-2.md 中检索 § 1035、§ 1037、§ 1038、§ 1040、§ 1050、§ 1060、§ 1070、trade secret、newsperson、counselor、caseworker、官方信息、商业秘密、投票、辅导员，均无命中。H.7 的两个加州框（H-2 第 1054、1062 行起）只有 §§ 1041–1042（线人）和 §§ 1032–1034（神职人员）。记者只在 H-2 第 301 行的联邦部分出现（Branzburg）。F-3 第 758 行在 § 915 的例外里顺带提到“官方信息、线人身份、商业秘密”，全书没有解释。官方大纲 content/scope/evidence.txt 第 95–109 行列有这几项。",
+   "lens": "essay"
+  },
+  {
+   "file": "H-2",
+   "code": "H.5",
+   "topic": "加州心理治疗师特权的例外清单缺犯罪或侵权例外（§ 1018）等",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H.5 加州框列了病人诉讼例外（§ 1016）、法院指定的治疗师（§ 1017）和危险病人例外（§ 1024）。H.4 的医师特权框写了对应的犯罪或侵权例外（§ 997），心理治疗师一侧却没有，读者容易以为这项特权没有这一例外。建议补一项“其他例外”：\n- 为使人实施或计划实施犯罪、侵权，或者为在犯罪、侵权之后逃避发现或抓捕而寻求或取得治疗师服务的，特权不适用（Cal. Evid. Code § 1018）。注意加州的例外包括侵权，范围比通常所说的犯罪欺诈例外宽。\n- 治疗师与病人之间关于违反因这一关系产生的义务的争议（§ 1020）。\n- 病人是未满 16 岁的儿童，治疗师有合理理由相信其是犯罪的被害人，并且披露符合儿童的最大利益的（§ 1027）。\n英文表述：There is no psychotherapist-patient privilege in California if the therapist's services were sought or obtained to enable or aid anyone to commit or plan a crime or a tort, or to escape detection or apprehension after a crime or a tort (CEC § 1018).",
+   "evidence": "H-2 第 636–645 行的加州框只有 §§ 1010、1014、1015、1016、1017、1024 和 Tarasoff；在 H-2 检索 § 1018、§ 1020、§ 1027 无命中；同文件第 433 行的医师特权框写了 § 997。",
+   "lens": "essay"
+  },
+  {
+   "file": "H-2",
+   "code": "H.5",
+   "topic": "wrongful death 译“不当致死”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“特权的确立与依据”讲 Jaffee 案处（约第 468 行）写“同时依据联邦民权法和州的不当致死法”。D-1:908、G-2（499、638）、G-4（531、709、713、721）都用“不法致死”。应改为“州的不法致死法”。",
+   "evidence": "Grep“不当致死|不法致死”：H-2:468 是唯一的“不当致死”，其余 8 处均为“不法致死”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "H.6",
+   "topic": "corroborating circumstances 译“补强情况”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“与传闻规则的关系”下例题“主张特权的朋友”（约第 828 行）两次写“有补强情况清楚地表明……可信”（FRE 804(b)(3)(B)）。G-4 的 G.3(h) 把同一要件定义为“**佐证情况**（corroborating circumstances）”，小标题是“刑事案件中的佐证要求”，G-2 总表、E-1:294、G-6:495 也都用“佐证”。应改为“条件是有佐证情况清楚地表明乙的话可信”“FRE 804(b)(3)(B) 要求有佐证情况清楚地表明其可信”。",
+   "evidence": "Grep“补强”只见 H-2:828（2 次）；“佐证”见 G-4（21 处）、G-2、G-3、G-5、G-6、E-1、D-2。实体内容（2024 年修订后综合全部情况判断）与 G-4:586 一致。",
+   "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "H.6",
+   "topic": "H.6 章节标题与章节编号总表不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "H-2 的 H.6 标题是“不自证其罪特权 | Privilege Against Self-Incrimination”，与术语译名表一致；但章节编号总表 content/outline/evidence.txt 第 92 行写的是“H.6 反对自证其罪特权”。全科 89 个节标题中只有这一处与总表不符。以术语表为准时，H-2 的标题和正文不必改，应把总表的 H.6 同步为“不自证其罪特权”；正文第 655 行的“又译反对自证其罪特权”可以保留。E-1、E-2、F-1、F-3、G-3 中残留的“反对自证其罪特权”已另条分别报告。",
+   "evidence": "用脚本逐条比对 content/outline/evidence.txt 与各文件的 ##/### 标题，仅 H.6 不同；glossary/evidence.tsv：Privilege Against Self-Incrimination→不自证其罪特权；content/outline/criminal.txt H 章“供述与不自证其罪特权”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "H.7",
+   "topic": "probable cause 译“合理根据”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "加州框“加州的线人特权”（约第 1058 行）写“争点是逮捕或搜查有无合理根据的，法官确信线人可靠，也可以不要求披露（§ 1042(c)）”。同一节正文（约第 963、972、973、1047 行）以及 G-1、G-5 都用“相当理由”，刑法科术语表 Probable Cause→相当理由。应改为“有无相当理由”。",
+   "evidence": "Grep“合理根据|相当理由”：H-2:1058 与同节 H-2:963/972/973/1047 不一致；G-1:785/796/823/825、G-5:432/436/443 用“相当理由”。",
+   "lens": "consistency"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H",
+   "topic": "加州关于特权放弃与主张的总则：§ 912、§ 916、§§ 918–919（官方提纲 II.E.2 Assertion and waiver of privileges）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H 章导言讲了持有人、放弃和例外的一般原理，章首加州框（H-1.md:249–268）列了 `§§ 911, 901, 910, 917, 915, 913`，但加州关于放弃的总则 `§ 912` 只在 H.2 的加州框里有一句（H-1.md:1357，且只针对律师与当事人特权的意外披露），`§ 912(b)` 只在 H.1(b) 提到（H-1.md:632）。用加州法分析任何一项交流特权（医师、心理治疗师、神职、咨询师）的放弃都要引这一条。建议在章首加州框补一项“放弃与主张”：\n\n- `§ 912(a)`：律师与当事人（`§ 954`）、婚内秘密交流（`§ 980`）、医师与病人（`§ 994`）、心理治疗师与病人（`§ 1014`）、神职（`§§ 1033, 1034`）以及咨询师、个案工作者与被害人（`§§ 1035.8, 1037.5, 1038`）等交流特权，在任何一名持有人未受强制（without coercion）而披露了交流的重要部分（a significant part of the communication），或者同意他人披露时，就该交流放弃。同意可以用言词或行为表示，包括在有资格并有机会主张特权的程序中没有主张。\n- `§ 912(b)`：共同持有人之一放弃，不影响其他共同持有人主张；婚内秘密交流特权中一方配偶放弃，不影响另一方。\n- `§ 912(c)`：本身受特权保护的披露不构成放弃，例如当事人把律师的意见告诉配偶或者自己的心理治疗师。\n- `§ 912(d)`：为实现咨询律师、医师、心理治疗师或咨询师的目的而合理必要的秘密披露，不构成放弃，例如律师把交流内容告诉协助办案的专家。\n- `§ 916`：持有人不在场，被要求提供信息的人和诉讼各方中又没有有权主张特权的人时，法官须依职权或经任何一方申请排除受特权保护的信息；有权准许披露的人另有指示，或者提出方证明已经不存在有权主张的人的，除外。\n- `§ 918`：只有特权的持有人可以就驳回特权主张的裁定主张错误，配偶依 `§§ 970–971` 主张的特权除外；不是持有人的当事人不能以此为由上诉。\n- `§ 919`：有权主张的人已经主张特权而仍被错误地强制披露的，或者法官没有依 `§ 916` 排除的，该披露不得用来对持有人不利，也不构成放弃。\n\n联邦对比一句即可：联邦依普通法，自愿向第三人披露即放弃，`FRE 502` 只规范律师与当事人特权和工作成果的披露；加州以 `§ 912` 成文规定统一处理各项交流特权，没有与 `FRE 502` 对应的条文（后半句 H-1.md:1357 已写，可改为引用章首）。",
+   "evidence": "在 content/evidence 全目录 Grep `§ 912|§ 916|§ 918|§ 919|§ 914`，只命中 H-1.md:632（`§ 912(b)`）和 H-1.md:1357（`§ 912` 一句）；提交前再次确认。读过 H-1.md:214–268（“特权的主张与裁定”和章首加州框），其中没有 `§ 912`。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-1",
+   "code": "H.2",
+   "topic": "加州的公司当事人标准（Chadbourne）只有一句，写不出可用的规则",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H.2 加州框“公司雇员”一项只写“加州没有采用 Upjohn 的表述，法院依 D.I. Chadbourne, Inc. v. Superior Court 列举的原则判断，着眼于雇员是否按雇主的要求陈述、陈述的主要目的是不是传达给律师”。联邦一侧对 Upjohn 有完整的要件和例题，加州一侧据此写不出结论，也漏掉了最容易考到的“雇员只是目击证人”的情形。建议把这一项改写为三种情形：\n（1）雇员本人也是被告或者可能承担责任的人：他就有关事实向雇主所作、并转交给代理雇主或雇员的律师的陈述，受特权保护。\n（2）雇员与事件的联系来自其职务，属于公司在通常业务中要求作出的报告：他是代表公司说话的自然人选（the natural person to speak for the corporation），陈述视为公司的陈述；是否受保护看公司要求报告的主要目的（dominant purpose），主要目的是秘密转交律师以取得法律意见的，受保护；主要目的是日常经营管理的，不受保护。\n（3）雇员只是碰巧目击了事件、与事件没有职务上的联系：他是独立的证人（independent witness），即使雇主要求他写下陈述并转交律师，陈述也不受特权保护。\n与联邦的区别：Upjohn 看交流是否涉及雇员职责范围内的事项、是否为使公司取得法律意见而按上级的要求作出；加州按上述情形区分，纯粹的目击雇员不在保护之内。\n英文表述：California does not follow Upjohn. Under D.I. Chadbourne, Inc. v. Superior Court, an employee's communication to the corporation's lawyer is privileged if the employee is the natural person to speak for the corporation on the matter and the dominant purpose of the report is confidential transmittal to the lawyer, or if the employee may personally be charged with liability and reports to the lawyer at the employer's direction. A statement by an employee who is merely an independent witness is not privileged, even if the employer required it.",
+   "evidence": "H-1 第 1358 行是全书唯一提到 Chadbourne 的地方（检索 Chadbourne 只此一处）；H.2 正文对 Upjohn 有专段和例题（H-1 第 978–1006 行）。",
+   "lens": "essay"
+  }
+ ],
+ "G-6": [
+  {
+   "file": "G-6",
+   "code": "G.5",
+   "topic": "刑事被告提出辩护的宪法权利对证据排除规则的限制（Chambers v. Mississippi、Holmes v. South Carolina、Washington v. Texas 等）",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "证据法各章只讲了宪法对检方证据的限制（G.4 对质条款），没有讲宪法对“排除辩方证据”的限制。Rock（F.6）、Scheffer（F.7）、Crane（F.8）、Olden（D.2(d)）、Davis v. Alaska（E.2、E.6）各有一句，但全科没有一处给出统一的规则和判断标准；Chambers v. Mississippi、Holmes v. South Carolina、Washington v. Texas、Taylor v. Illinois、Green v. Georgia 完全没有出现。这是完整主题，现有各节放不进去，需在 G 章末尾新增一节 G.5「被告提出辩护的宪法权利 | Right to Present a Defense」，并在 G.3(h)、G.3(n)、D.2(d)、F.6、F.7、F.8 加交叉引用，跨科引 [[criminal:L.1]]。应写入的内容如下。\n（1）规则。刑事被告有获得“有意义的机会提出完整辩护”（a meaningful opportunity to present a complete defense）的宪法权利，依据是第十四修正案正当程序条款，以及第六修正案的强制程序条款和对质条款（Crane v. Kentucky；Holmes v. South Carolina）。州和联邦在制定排除证据的规则上有宽泛的余地，被告提出相关证据的权利要受合理限制；但排除规则侵害了被告的重大利益（weighty interest），并且“任意”（arbitrary）或“与其所要达到的目的不相称”（disproportionate to the purposes they are designed to serve）的，用它排除辩方证据即违宪（Rock v. Arkansas；United States v. Scheffer；Holmes）。英文规则句可写：A criminal defendant has a constitutional right to a meaningful opportunity to present a complete defense; a rule of evidence may not be applied to exclude defense evidence when it infringes a weighty interest of the accused and is arbitrary or disproportionate to the purposes it is designed to serve.\n（2）主导判例。① Washington v. Texas（1967）：强制程序条款经第十四修正案适用于各州；州法规定因同一犯罪被控或被定罪的共同参与人不得为彼此作证、却可以为检方作证，这种按类别预先认定证人不可信的规则任意地剥夺了被告传唤有利证人的权利。② Chambers v. Mississippi（1973）：被告被控枪杀警察。案外人 McDonald 曾作出经宣誓的书面供认（后翻供），又三次私下向熟人承认是自己开的枪。州的“担保规则”（传唤方不得弹劾己方证人）使被告无法交叉询问自己传唤的 McDonald；州的传闻规则只承认违背金钱利益的陈述，三名熟人的证言被排除。最高法院认定两者合起来剥夺了公平审判：这些供认对辩护至关重要，又有充分的可信性保证（事发后不久自发地对熟人说出，各有其他证据佐证，次数多，确实违背陈述人自己的刑事利益，陈述人本人在庭、可以接受交叉询问），“传闻规则不得机械适用以致妨碍正义”。判决同时说明没有确立新的宪法原则，结论限于该案的事实和情节。③ Green v. Georgia（1979）：死刑案的量刑阶段，同案犯曾私下对好友承认是自己开枪打死被害人，州以传闻为由排除；该陈述与量刑的关键争点高度相关，又有充分理由认为可靠（自发地对好友说、违背利益、有佐证，州自己曾用同一证言指控该同案犯并据以判处死刑），排除违反正当程序。④ Crane v. Kentucky（1986）：法官认定供述自愿之后，仍不得一概排除辩方关于讯问环境的证据，被告有权用它向陪审团质疑供述的可信性（与 F.8 现有一句衔接）；这类错误适用无害错误审查。⑤ Rock v. Arkansas（1987）：一概排除被告本人经催眠恢复的证言的规则违宪（F.6 已有）。⑥ Taylor v. Illinois（1988）与 Michigan v. Lucas（1991）：这一权利不是绝对的。辩方故意违反证据开示义务、意在取得战术优势的，法院可以排除未披露的辩方证人作为制裁；强奸盾牌法的通知和听证要求服务于正当利益，被告不遵守而被排除证据并不当然违宪。⑦ United States v. Scheffer（1998）：一概排除测谎证据的规则不违宪。测谎的可靠性没有共识，规则服务于只让可靠证据进入审判的正当利益；它也没有妨碍被告陈述自己所说的事实，只是不许他用专家意见为自己的可信性担保（F.7 已有结论，应补上标准和理由）。⑧ Holmes v. South Carolina（2006，全体一致）：州规则规定，检方的法医证据有力地证明被告有罪时，被告不得提出第三人作案的证据。该规则只看检方证据的强弱，不考察辩方证据本身的证明价值，是任意的，违宪。判决同时确认：证明价值被不公平偏见、混淆争点、误导陪审团的危险超过时排除证据的普通规则仍然有效；第三人作案的证据只引起单纯怀疑或出于臆测的，法院可以排除。⑨ 对质条款一侧的同类判例是 Davis v. Alaska 和 Olden v. Kentucky（E.6、D.2(d) 已有）；FRE 412(b)(1)(C) 把这一限制写进了条文。\n（3）与联邦证据规则的关系。Chambers 的两个问题在联邦规则下大多已由规则本身解决：FRE 607 废除了担保规则；FRE 804(b)(3) 承认违背刑事利益的陈述，但要求陈述人不能出庭，刑事案件中还要求有补强情况清楚表明其可信（见 G.3(h)）；FRE 807 的剩余例外可以接纳有充分可信性保证的陈述（见 G.3(n)）。因此宪法只在两种情形下起作用：规则被机械适用，排除了对辩护至关重要而又可靠的证据；或者规则本身按类别一概排除某一类辩方证据，不问个案的证明价值。相关性、FRE 403、传闻、特权、品格证据等普通规则照常适用于被告。\n（4）后果。属于宪法错误，适用无害错误审查，检方须证明该错误排除合理怀疑地无害（Chapman 标准，见 F.8）。\n（5）易错点（trap）。选项“可采，因为被告有提出辩护的宪法权利”通常是错误的：被告不能凭这一权利使普通规则排除的证据可采。只有题干显示规则被机械适用、排除了关键而且有充分可信性保证的辩方证据（典型是案外人多次、自发、有佐证的供认），或者规则按类别一概排除辩方证据时，才选宪法理由。还要与对质条款区分：对质条款限制检方提出证言性传闻，本节的权利限制法院排除辩方证据；两者都只适用于刑事案件，主张权利的都是被告。",
+   "evidence": "对 content/evidence/*.md 全文 Grep：Chambers v.、Holmes v. South Carolina、Washington v. Texas、Taylor v. Illinois、Green v. Georgia、Michigan v. Lucas、compulsory process、完整辩护，均为 0 命中；“提出辩护”只在 F-2.md 第 1102 行（Scheffer 一句）出现。Rock 仅见 F-2.md 第 376 行，Crane 仅见 F-3.md 第 645 行，Olden 见 D-1.md 第 801 行。全书只有 criminal/L-1.md 第 101 行的一格表格提到 Chambers、Holmes、Washington v. Texas，证据法各章没有引到它（证据法中唯一的 [[criminal:L.1]] 引用在 F-2.md 第 626 行，指 Peña-Rodriguez）。通读了 G-6（G.4 全部小节）、G-3、G-4、G-5、F-2、F-3、D-1、E-2，确认没有相应段落。判例内容已在 Cornell LII 逐一核对：/supremecourt/text/410/284（Chambers）、388/14（Washington v. Texas）、442/95（Green）、476/683（Crane）、483/44（Rock）、484/400（Taylor）、500/145（Lucas）、523/303（Scheffer），以及 /supct/html/04-1327.ZS.html（Holmes，547 U.S. 319）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "G-6",
+   "code": "G.4(c)",
+   "topic": "Miranda 规则写成“米兰达规则”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“紧急情况的结束”一段（约第 714 行）写“Davis 援引米兰达规则的**公共安全例外**（public safety exception，见 [[criminal:H.2(d)]]）”。全科其他各处一律保留原文写“Miranda 规则”“Miranda 警告”（B-1、E-1、F-3、G-2、H-2），刑法科术语表和章节标题也是“Miranda警告/Miranda权利”。应改为“Miranda 规则的公共安全例外”。",
+   "evidence": "Grep“米兰达”只见 G-6:714；Grep“Miranda”见 B-1:660/678、E-1:328、F-3:495/641、G-2:364/568/801、H-2:657/747；glossary/criminal.tsv。",
+   "lens": "consistency"
+  }
+ ],
+ "F-1": [
+  {
+   "file": "F-1",
+   "code": "F.2",
+   "topic": "Villarreal v. Texas（2026）：被告作证中途隔夜休庭时，法院可以只禁止律师与被告讨论证言本身",
+   "kind": "outdated",
+   "severity": "medium",
+   "detail": "F.2「证人退庭」小节末尾的要点（F-1.md 第 666 行）现在只写：禁止刑事被告在隔夜休庭期间与律师交谈违宪（Geders v. United States），被告作证过程中 15 分钟的短暂休庭不在此限（Perry v. Leeke）。最高法院 2026 年 2 月 25 日判决的 Villarreal v. Texas（No. 24–557，Jackson 大法官主笔）补上了两案之间的第三种情形。按现有表述，读者会以为隔夜休庭期间对律师与被告的交流不得作任何限制，这已经不准确。应补写：\n（1）事实与结论。谋杀案被告的直接询问被 24 小时的隔夜休庭打断。法官没有禁止被告与律师见面，只命令律师不得“管理”（manage）被告正在进行的证言，其他事项照常可以商量。最高法院维持定罪：被告作证中途的隔夜休庭期间，法院可以作出有限制的命令（qualified conferral order），只禁止就证言本身进行讨论（discussion of testimony for its own sake），这不侵犯第六修正案获得律师帮助的权利。\n（2）划线标准。Geders 与 Perry 之间的界线是内容上的，不只是时间上的（substantive, not merely temporal）。被告坐上证人席之后、作证结束之前，与律师排练、复盘、调整证言这类针对证言本身的商量不受宪法保护；开始作证之前和全部作证结束之后，这类商量受保护。\n（3）仍受保护的内容。审判策略和战术；有无其他证人可以传唤；作证中新出现的证人或证据；怎样遵守法院的证据裁定；是否以及为什么考虑认罪答辩，包括正在进行的证言对案件前景的影响。为商量这些事项而附带谈到证言的，法院不得禁止。\n（4）三种情形并列。隔夜休庭时全面禁止被告与律师交谈，违宪（Geders）；作证过程中白天的短暂休庭，可以全面禁止（Perry）；隔夜休庭时只禁止讨论证言本身、其余照常，合宪（Villarreal）。最高法院没有采纳“隔夜休庭不得有任何限制”的明线规则。判决只涉及法院命令的合宪性；没有法院命令时律师可以与被告讨论什么，不受影响。\n（5）与本节的关系。判决把这类命令看作证人隔离这一传统做法的延伸：被告不能被命令退庭，但法院可以防止他在作证中途根据已经说过的话调整后面的证言。可与本小节已有的 Brooks v. Tennessee、Portuondo v. Agard 并列。\n建议把第 666 行改写为：“法院可以命令非当事人的证人在休庭期间不与他人讨论证言。刑事被告有获得律师帮助的权利，界限分三种情形：隔夜休庭期间全面禁止被告与律师交谈的，违宪（*Geders v. United States*）；被告作证过程中的短暂休庭，可以全面禁止（*Perry v. Leeke*，该案为 15 分钟）；被告作证中途的隔夜休庭，法院可以只禁止讨论证言本身，即不许律师指导或调整被告尚未作完的证言，审判策略、其他证人、认罪答辩等事项仍可商量（*Villarreal v. Texas*，2026）。”",
+   "evidence": "在 Cornell LII /supremecourt/text/24-557 读了判决全文：2025 年 10 月 6 日辩论，2026 年 2 月 25 日判决，维持 707 S.W.3d 138；Jackson 主笔，Roberts、Alito、Sotomayor、Kagan、Kavanaugh、Barrett 加入；Alito 另写协同意见；Thomas 协同判决结果，Gorsuch 加入。Grep “Villarreal” 在 content 下全部科目 0 命中；F-1.md 第 666 行仍只有 Geders 和 Perry v. Leeke。criminal/I-1.md 第 592 行有同一句旧表述，也没有 Villarreal；它不在本科范围内，修订时宜一并处理。",
+   "lens": "mbe"
+  },
+  {
+   "file": "F-1",
+   "code": "F.2",
+   "topic": "加州：答非所问的回答任何一方都可以动议删除（§ 766）；提问形式异议表缺“含糊不清”一项",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "（1）F.2 的加州框“加州的询问规则”缺一条与联邦做法相反的明文规定。Cal. Evid. Code § 766 的原文是：A witness must give responsive answers to questions, and answers that are not responsive shall be stricken on motion of any party. 即证人必须针对问题作答；答非所问的回答，经任何一方动议即应删除。联邦证据规则没有对应条文，联邦实务（教材正文所写）认为“答非所问”这一理由只属于发问方，对方必须另有传闻、相关性等实体理由。加州论述题常用庭审笔录体，要求逐个问答判断异议和删除动议是否成立，这是一处标准的比较点：对方律师提出的 move to strike as nonresponsive，按联邦规则不成立，按加州法成立。\n应当补写：在 F.2 加州框加一项“答非所问的回答：§ 766，任何一方都可以动议删除，不限于发问方”。并在三处只写了联邦做法的正文后各加一句指引：F-1“证人的回答也可能有毛病……发问方可以提出删除动议”一段；F-3（F.8）“‘回答与问题无关’这一异议只属于提问的一方”一段；A-1（A.1(b)）例题“诱导性问题与答非所问”的分析（“发问的律师可以以答非所问为由请求删除”）。F.8 的加州框（§ 353 要求记录上有及时的异议或删除动议）也加一句互见。\n英文表述：Under the FRE, only the examining party may move to strike an answer as nonresponsive. Under Cal. Evid. Code § 766, a witness must give responsive answers, and a nonresponsive answer shall be stricken on motion of any party.\n\n（2）F.2“常见的提问形式异议”表列了七项（争辩性问题、假定了未经证明的事实、复合问题、已经问过并回答过、要求猜测或不当的结论、要求叙述、歪曲证据），缺庭审笔录题里常见的一项：含糊、有歧义或无法理解（vague, ambiguous, or unintelligible）。含义：问题的用语不明确，证人和陪审团无法确定问的是什么，或者可以作两种以上的理解。例：“那件事之后情况怎么样？”处理：法院要求发问方改述。\n加州框里可以顺带写明这些形式异议在加州的条文依据：法院对询问方式的控制权，目的是使询问迅速、清楚、有效，并保护证人不受不当的骚扰和难堪（§ 765(a)）；同一事项未经法院许可不得重复询问（§ 774，对应“已经问过并回答过”）。",
+   "evidence": "全书检索 § 766、nonresponsive、答非所问：F-1 第 556 行、F-3 第 208 行、A-1 第 635–638 行的例题都只写联邦做法。F.2 加州框（F-1 第 690 行起）列了 §§ 765、767、773、775、776、777，F.8 加州框（F-3 第 458 行起）列了 §§ 353、354，都没有 § 766。提问形式异议表在 F-1 第 544–554 行，没有 vague/ambiguous 一行；在 F-1 检索“含糊、歧义、vague、ambiguous”，只有第 566 行讲法官发问的一句。",
+   "lens": "essay"
+  },
+  {
+   "file": "F-1",
+   "code": "F.2",
+   "topic": "不自证其罪特权的译名（粗体定义与 H.6 标题、术语表不一致）；collateral matters 的译名",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) F.2“交叉询问的范围”一段（约第 456 行）把术语首次定义为“**反对自证其罪特权**（privilege against self-incrimination）”，“证人退庭”一段（约第 664 行）又写“侵犯了反对自证其罪特权”。全科的标准译名是“不自证其罪特权”：术语译名表 evidence.tsv 如此，H-2 的 H.6 标题如此，A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2 正文都如此（共 30 余处）。两处都应改为“不自证其罪特权”，第 456 行的粗体定义改为“**不自证其罪特权**（privilege against self-incrimination）”。(2) 同节“询问的四个阶段”（约第 423 行）“拒绝回答的问题只涉及附带事项的，法院可以保留证言”，这里说的是 collateral matters，术语表定为“枝节问题”，E-1、E-2 共用了 40 余次，应改为“拒绝回答的问题只涉及枝节问题的”。",
+   "evidence": "Grep“反对自证其罪”：现存于 E-1:294、E-2:117、F-1:456/664、F-3:745/849、G-3:85（H-2:655 只是注明“又译”）；“不自证其罪”见 A-1、C-1、G-2、G-4、G-5、G-6、H-1、H-2。content/glossary/evidence.tsv：Privilege Against Self-Incrimination→不自证其罪特权；Collateral Matter→枝节问题。刑法科章节总表 H 章标题也是“供述与不自证其罪特权”。",
+   "lens": "consistency"
+  }
+ ],
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A.1(a)",
+   "topic": "第八号提案：缺英文规则表述；保留清单缺次要证据规则；缺“被提案改变的规则”一览",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "A.1(a) 的加州框“有争议的事实与第八号提案”和其后的流程图已经讲清条款内容、保留的规则和最后经 § 352 权衡的顺序。从写论述题的角度还差三处。\n\n（1）没有可以直接写进答卷的英文表述。加州刑事题几乎每题都要先写这一段，建议在框内加一条引文：\nUnder the 'Truth-in-Evidence' provision of Proposition 8 (Cal. Const. art. I, § 28(f)(2)), relevant evidence shall not be excluded in any criminal proceeding in California, even if a provision of the Evidence Code would otherwise exclude it. Proposition 8 does not apply in civil cases, and it does not affect (1) exclusionary rules required by the U.S. Constitution, such as the Confrontation Clause; (2) the hearsay rule; (3) privileges; (4) the limits on character evidence offered to prove the conduct of the defendant or the victim (CEC §§ 1101, 1103) and the rape shield statute (CEC § 782); (5) the secondary evidence rule; and (6) the court's discretion to exclude evidence under CEC § 352. Evidence made admissible by Proposition 8 must still survive § 352 balancing.\n条款的适用范围也可以写全：刑事程序包括审前和定罪后的动议与听证，以及少年犯罪案件的审理。\n\n（2）保留清单与 C.2 不一致。C.2 的加州框写明“通说认为，次要证据规则在刑事案件中照常适用，不因第八号提案而失效”，考试通行的清单也把 secondary evidence rule 单列一项；A.1(a) 的五项清单和流程图第二个节点的注（联邦宪法；传闻和特权规则；§ 782、§ 1103；此后以三分之二多数通过的法律）都没有这一项。应当补上并互见 [[C.2]]。\n\n（3）缺一张“哪些规则被第八号提案改变”的一览。流程图终点只写“州法上的其他排除规则在刑事案件中不再适用”，具体是哪些规则分散在 B、D、E 各章的加州框里。论述题要求当场指出具体规则，建议在框内或图后加一张汇总表，内容各章已有，只需汇总并互见：\n- 被改变（刑事案件中不再适用，改由 § 352 权衡）：§ 787，未定罪的具体行为可以用于弹劾，限于涉及道德败坏的行为（People v. Wheeler，见 [[E.3]]）；轻罪所涉的道德败坏行为可以用于弹劾（Wheeler，见 [[E.2]]）；§ 790，支持证人诚实品格的证据不以先受攻击为条件（People v. Harris，见 [[E.4]]、[[D.2(a)]]）；重罪前科的使用只受道德败坏和 § 352 两道限制（People v. Castro，见 [[E.2]]）；§ 1153 对认罪协商中陈述的保护在刑事案件中并不确定（People v. Crow，见 [[B.3]]）。\n- 不受影响：传闻规则（[[G.1]]）；特权（[[H]]）；§ 1101、§ 1102、§ 1103 的品格证据规则和 § 782（People v. Ewoldt，见 [[D.1]]、[[D.2(d)]]）；次要证据规则（[[C.2]]）；§ 352；§ 351.1 的测谎规定；凯利-弗莱标准（[[F.7]]）；联邦宪法上的排除规则，如对质条款（[[G.4]]）。\n- 民事案件：条款一律不适用，§ 787、§ 790 等照常适用。",
+   "evidence": "A-1 现行文本：加州框在第 345 行起，保留清单五项，没有次要证据规则，也没有英文引文行（该文件 4 个加州框都没有英文）；流程图终点节点只有概括的一句。在 A-1 检索“次要证据、Secondary Evidence”无命中；C-1 次要证据规则加州框末段写明该规则不因第八号提案失效。提案的具体影响分散在 D-1（D.1、D.2(a) 加州框）、E-1（E 章首、E.2 加州框）、E-2（E.3、E.4、E.7 加州框）、B-1（B.3 加州框）、F-2（F.7 加州框）。文件正在被其他编辑修改，以上为提交前最后一次读取的状态。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-1",
+   "code": "A.1",
+   "topic": "discovery 译“开示”（加州调解保密）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "A.1 加州框“政策性排除规则的加州规定”中“调解保密”一项（约第 154 行）写“调解中所说的话和所作的承认在民事程序中不可采、不可开示”。应与全科的“发现程序/发现”一致，改为“在民事程序中不可采，也不得成为发现的对象”（Cal. Evid. Code § 1119 的用语是 not admissible or subject to discovery）。",
+   "evidence": "同上一条的 Grep 结果；H-1:231 “在民事案件的**发现程序**（discovery）中……可以发现的信息限于不受特权保护的事项”；H-2 加州工作成果表用“不得发现”。",
+   "lens": "consistency"
+  }
+ ],
+ "P1-1": [
+  {
+   "file": "P1-1",
+   "code": "章首",
+   "topic": "加州区别缺英文表述：88 个加州框中 79 个没有英文；缺一张中英对照的加州区别一览",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "论述题用英文作答，并要求写出加州法与联邦法的区别。教材的规则框都有英文，但加州框只有 F-3（3 个）和 G-5（6 个）带英文引文行，其余 79 个没有，读者无法直接写出加州规则的英文表述。最小的补法是在 P1-1 的加州框“论述题中的两套规则”之后（或科目导读里）加一张“加州区别一览”，一行一条英文表述并注明节号；同样的句子可以用作各节加州框的英文引文行，做法与 F-3、G-5 一致。下面各句按教材现有的中文内容写成，可以直接使用（第八号提案一句见 A-1 的条目）。\n\n[A.1(a)] Under the CEC, evidence is relevant only if it has a tendency in reason to prove or disprove a disputed fact that is of consequence to the determination of the action (CEC § 210); the FRE do not require that the fact be disputed.\n[B.1] CEC § 1151 excludes subsequent remedial measures only when offered to prove negligence or culpable conduct. Unlike FRE 407, it does not apply in strict products liability actions, so a later design change is admissible to prove a defect.\n[B.2] In California, anything said, and any writing prepared, for the purpose of, in the course of, or pursuant to a mediation is inadmissible and not discoverable in any later noncriminal proceeding (CEC § 1119). The FRE have no mediation rule.\n[B.4] CEC § 1152 excludes offers to pay medical expenses made from humanitarian motives, together with any conduct or statements made in negotiating them; under FRE 409, accompanying admissions of fact are admissible. In a California civil action, expressions of sympathy are inadmissible to prove liability, but statements of fault remain admissible (CEC § 1160).\n[C.2] California has replaced the best evidence rule with the Secondary Evidence Rule (CEC §§ 1520–1523). The content of a writing may be proved by the original or by otherwise admissible secondary evidence, such as a copy. The court must exclude secondary evidence if a genuine dispute exists concerning material terms of the writing and justice requires exclusion, or if admitting it would be unfair. Oral testimony of the content is generally inadmissible.\n[D.2(b)、D.2(c)] Under CEC § 1103, a criminal defendant may prove the victim's character by opinion, reputation, or specific instances of conduct. The prosecution may prove the defendant's character for violence only after the defendant has offered evidence of the victim's character for violence. California has no counterpart to the federal homicide rule that lets the prosecution prove the victim's peacefulness whenever the defendant claims the victim was the first aggressor.\n[D.6] In a California criminal case charging a sexual offense, domestic violence, or elder or child abuse, evidence of the defendant's other such acts is admissible to prove propensity, subject to CEC § 352 (CEC §§ 1108, 1109). Unlike FRE 415, these rules do not apply in civil cases.\n[E.2] In California, a witness may be impeached with a felony conviction only if the crime involves moral turpitude, and admission is always subject to § 352 balancing; there is no rule of automatic admission for crimes of dishonesty and no ten-year limit. A misdemeanor conviction may not be used in a civil case; in a criminal case, Proposition 8 allows impeachment with the underlying misconduct if it involves moral turpitude, subject to § 352.\n[E.3] In a California civil case, specific instances of conduct not resulting in a felony conviction are inadmissible to attack or support a witness's credibility, even on cross-examination (CEC § 787). In a criminal case, Proposition 8 makes acts of moral turpitude admissible to impeach, subject to § 352.\n[E.4] In a California civil case, evidence of a witness's good character for truthfulness is inadmissible until that character has been attacked (CEC § 790). In a criminal case, Proposition 8 removes that requirement, subject to § 352.\n[F.1] Under CEC § 771, a writing used to refresh a witness's recollection, whether before or while testifying, must be produced at the hearing at the adverse party's request, or the testimony on that matter must be stricken. Under FRE 612, production of a writing used before testifying is within the court's discretion.\n[F.3] In California, the court instructs the jury to accept a judicially noticed fact in criminal as well as civil cases (CEC § 457); under FRE 201(f), a criminal jury may, but need not, accept it.\n[F.4] California classifies rebuttable presumptions into those affecting the burden of producing evidence, which disappear when contrary evidence is introduced, and those affecting the burden of proof, which shift the burden of persuasion (CEC §§ 603–606).\n[F.6] In California, a person is disqualified as a witness if he or she is incapable of expressing himself or herself so as to be understood, or incapable of understanding the duty to tell the truth (CEC § 701).\n[F.7] For a new scientific technique, California applies the Kelly (Kelly-Frye) test of general acceptance in the relevant scientific community rather than Daubert; for all expert opinion the court acts as a gatekeeper under Sargon, excluding opinion that is speculative or rests on matter on which an expert may not reasonably rely.\n[G.2] Under the CEC, an opposing party's statement and a witness's prior statement are hearsay admitted under exceptions (CEC §§ 1220–1223, 1235, 1236, 1238); under the FRE they are excluded from the definition of hearsay.\n[G.2(a)] California has no counterpart to FRE 801(d)(2)(D). An employee's statement is admissible against the employer only if the employee was authorized to speak on the subject (CEC § 1222), or if the employer's liability is based on the employee's own liability, as under respondeat superior (CEC § 1224).\n[G.2(b)] Under CEC § 1238, a prior identification is admissible only if it was made while the crime or other occurrence was fresh in the witness's memory and the witness testifies that he or she made the identification and that it was a true reflection of his or her opinion at that time.\n[G.3(a)] California has no general present sense impression exception. Its exception for contemporaneous statements (CEC § 1241) covers only a statement offered to explain, qualify, or make understandable the declarant's own conduct, made while the declarant was engaged in that conduct.\n[G.3(d)] California has no general exception for statements made for medical diagnosis or treatment. CEC § 1253 applies only to a statement by a child abuse victim, made when the victim was under 12, describing an act of child abuse or neglect.\n[G.3(e)] Under CEC § 1251, a statement of the declarant's past state of mind, emotion, or physical sensation is admissible if the declarant is unavailable and that state is itself an issue in the action. Under CEC § 1370, a statement narrating, describing, or explaining the infliction or threat of physical injury on the declarant is admissible if the declarant is unavailable, the statement was made at or near the time of the injury or threat under circumstances indicating trustworthiness, and it was made in writing, was electronically recorded, or was made to a physician, nurse, paramedic, or law enforcement official.\n[G.3(f)] Under CEC § 1242, a dying declaration is admissible in any civil or criminal case, but only if the declarant has died; under FRE 804(b)(2) it is admissible only in homicide prosecutions and civil cases, and the declarant need only be unavailable.\n[G.3(h)] California's exception for declarations against interest (CEC § 1230) also covers a statement that risks making the declarant an object of hatred, ridicule, or social disgrace in the community.\n[H.1] In California, the privilege not to testify against a spouse applies in civil as well as criminal proceedings, and a married person whose spouse is a party also has a privilege not to be called as a witness by an adverse party (CEC §§ 970–971). Both spouses hold the privilege for confidential marital communications (CEC § 980).\n[H.2] In California, the attorney-client privilege ends when the deceased client's estate has been distributed and the personal representative discharged. There is no privilege if the lawyer reasonably believes that disclosure is necessary to prevent a criminal act likely to result in death or substantial bodily harm (CEC § 956.5).\n[H.4] California recognizes a physician-patient privilege, but it does not apply in criminal proceedings (CEC § 998) or where the patient has put his or her condition in issue (CEC § 996). Federal common law recognizes no such privilege.\n[H.5] Under CEC § 1024, there is no psychotherapist-patient privilege if the therapist has reasonable cause to believe that the patient is dangerous to himself or herself or to the person or property of another and that disclosure is necessary to prevent the threatened danger.\n[H.6] Under CEC § 913, neither the court nor counsel may comment on the exercise of a privilege, and the trier of fact may draw no inference from it, even in a civil case.",
+   "evidence": "用脚本统计各文件加州框内带英文的引文行：F-3 为 3/3，G-5 为 6/6，其余 17 个文件共 79 个加州框均为 0（A-1 0/4、B-1 0/6、C-1 0/3、D-1 0/8、D-2 0/4、E-1 0/6、E-2 0/6、F-1 0/5、F-2 0/3、G-1 0/5、G-2 0/4、G-3 0/5、G-4 0/5、G-6 0/2、H-1 0/5、H-2 0/6、P1-1 0/2）。各章章首各有一个“加州的主要差异”框，但全科没有汇总的一览，P1-1 的加州框（第 82 行）只有一段说明。各句对应的中文内容已逐框核对，条文号与教材一致。",
+   "lens": "essay"
+  },
+  {
+   "file": "P1-1",
+   "code": "P1",
+   "topic": "FRE 407 的 culpable conduct 译“有过错的行为”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“有限可采性”下表“常见的有限可采证据”中事后补救措施一行（约第 319 行）写“证明过失、有过错的行为、产品或设计缺陷、需要警示”。该行指向的 B.1（B-1）以及 A-1 都用“可归责的行为”。应改为“证明过失、可归责的行为、产品或设计缺陷、需要警示”。",
+   "evidence": "同上一条 Grep 结果；B-1 B.1 规则框：“不得用来证明过失、可归责的行为、产品或其设计的缺陷、需要警示”。",
+   "lens": "consistency"
+  }
+ ],
+ "G-4": [
+  {
+   "file": "G-4",
+   "code": "G.3(e)",
+   "topic": "意图陈述用于证明第三人的行为：缺加州的立场（People v. Alcalde）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "G.3(e)“意图与此后的行为”一段说明了联邦法院在“我今晚要和乙在仓库见面”能否用来证明乙也到场这一问题上的分歧，并说 MBE 通常只考陈述人自己的行为。加州框“加州的心理状态例外”没有交代加州的立场，而被害人说“今晚去见被告”是加州刑事论述题常见的事实。建议在加州框加一项：\n加州法院沿用 People v. Alcalde 的做法。被害人说当晚要和 Frank 出去，这句话依 Cal. Evid. Code § 1250(a)(2) 可以用来证明陈述人照此行事，即她当晚确实同 Frank 出去了，并由此间接支持被告当时与她在一起；此后的判例（如 People v. Majors）继续采纳这类陈述。条件是：陈述表达的是陈述人自己的意图，不是第三人的意图；陈述作出时的情况没有显示其不可信（§ 1252）；通过 § 352 的权衡。论述题的写法：先写可以用来证明陈述人本人的行为；再指出涉及第三人时联邦法院有分歧，加州依 Alcalde 采纳，证明力由陪审团判断。\n英文表述：In California, a declarant's statement of intent to do something with another person is admissible under CEC § 1250 to prove that the declarant did it (People v. Alcalde), even though it also tends to show the other person's conduct, provided the statement was made under trustworthy circumstances (CEC § 1252) and survives § 352 balancing.",
+   "evidence": "G-4 第 80 行只讲联邦法院的三种做法和众议院司法委员会的报告；加州框（第 151 行起）列了 §§ 1250、1251、1252、1260、1370，没有涉及第三人行为的内容；在 G-4 检索 Alcalde 无命中。",
+   "lens": "essay"
+  },
+  {
+   "file": "G-4",
+   "code": "G.3(g)",
+   "topic": "clear and convincing 的译名",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“因不法行为而失权”下（约第 412 行）“也不要求排除合理怀疑或者清楚而有说服力的证据”，加州框“加州的不能出庭与失权规则”（约第 474 行）“须有清楚而有说服力的证据证明”（Cal. Evid. Code § 1350）。应统一为 P1-1 定义的“清楚且令人信服的证据”（C-1、F-1 同）。",
+   "evidence": "Grep“清楚而有说服力”见 G-4:412、474；P1-1 证明标准段及图“清楚且令人信服”；F-1:1101/1137 等。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-4",
+   "code": "G.3(h)",
+   "topic": "joint trial 译“共同审判”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“同伙的庭外陈述”末段（约第 653 行）写“共同审判中，一名共同被告对警察的供述牵涉另一名被告……（见 [[criminal:L.4]]）”。G-6 G.4(a) 定义为“合并审判（joint trial）”，G-2（266、1158）和 P1-1 也用“合并审判”。应改为“合并审判中”。",
+   "evidence": "Grep“共同审判|合并审判”：G-4:653 对 G-2:266/1158、G-6:327/332/347、P1-1:376/379。",
+   "lens": "consistency"
+  }
+ ],
+ "F-3": [
+  {
+   "file": "F-3",
+   "code": "F.8",
+   "topic": "特权相关术语：in camera review、不自证其罪特权",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1)“法官认定的前提问题”一段（约第 486 行）写“请求法官对该交流进行**不公开审查**（in camera review）”（Zolin 案）。同一个 in camera review，F-1:302、H-1（H 章首、H.2 及加州框，5 处）、H-2:961 都译“（法官）私下审阅”，民诉术语表也是“法官私下审阅”。应改为“**私下审阅**（in camera review）”。(2) 易错点“就前提问题作证与放弃特权”（约第 745 行）“放弃了反对自证其罪的特权”、易错点“不适用证据规则与不适用特权”（约第 849 行）“配偶特权（spousal privilege）和反对自证其罪的特权”，应统一为“不自证其罪特权”（术语表和 H.6 标题）。",
+   "evidence": "Grep“不公开审查|私下审阅|in camera”：只有 F-3:486 用“不公开审查”；H-1:1355 写明“不能像联邦法官依 Zolin 那样私下审阅”。Grep“反对自证其罪”见 F-3:745、849。glossary/civpro.tsv：In Camera Review→法官私下审阅；evidence.tsv：Privilege Against Self-Incrimination→不自证其罪特权。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-3",
+   "code": "F.8",
+   "topic": "多个术语与其他各章及术语表不一致：实体证据、作证资格、相当理由、推进共谋、法官审理",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.8 内以下用语与全科其他各章不同，应逐一统一：(1) 约第 674 行（例题“排除证据听证中的驾驶经过”，Simmons 规则）“不能用作证明其有罪的实质证据”→“实体证据”（substantive evidence；术语表、P1-1、E-1、G-2 均作“实体证据”）。(2) 约第 163 行“对证人资格、相关性等实体问题的异议”、约第 551 行图中“证人资格、专家资格（FRE 601、FRE 702）”→“作证资格”（F.6 标题为“作证资格 | Witness Competency”，术语表 Competency→作证资格）。(3) 约第 784 行“是否有合理根据起诉、逮捕或搜查”、约第 805 行表内“合理根据 probable cause 可以建立在传闻之上”、约第 860 行加州框“法官可以据此认定合理根据”→“相当理由”（G-1 四处、G-5 三处、H-2 H.7 四处均作“相当理由”，刑法科术语表 Probable Cause→相当理由）。(4) 约第 494 行“陈述是否在共谋期间为促进共谋而作”→“为推进共谋而作”（G.2(c) 小标题即“为推进共谋”，全科其余 40 余处都用“推进共谋”）。(5) 约第 370 行“法官审判（bench trial）中”、约第 770 行“法官审判与陪审团审判适用同样的规则”、约第 802 行表内“法官审判同样适用”→“法官审理”（A-1:450、F-1:834 都定义为“**法官审理**（bench trial）”，P1-1 也用“法官审理”，民诉、刑法术语表 Bench Trial→法官审理）。",
+   "evidence": "逐词 Grep 全科 19 个文件：“实质证据”只见 F-3:674；“证人资格”只见 F-3:163、551；“合理根据”只见 F-3:784/805/860 和 H-2:1058；“为促进”只见 F-3:494；“法官审判”只见 F-3:370/770/802。对照 content/glossary/evidence.tsv、civpro.tsv、criminal.tsv 相应条目。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-3",
+   "code": "F.8",
+   "topic": "confession 译“自白”，与其他各章和刑法科章节标题的“供述”不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "F.8“陪审团不在场的听证”等处把 confession 定义为“**自白**（confession）”（约第 601 行），全节约 28 处用“自白”（第 495、554、622、639–668、697–756 行等，如“自白是否自愿”“自白的听证”）。其他各章一律用“供述”：B-1（4 处）、G-2（11 处）、G-3、G-4、G-6（16 处，“共同被告的供述”）、E-1、E-2、H-2，P1-1 的 Bruton 部分现也已统一为“供述”；本节引用的 [[criminal:H.1]] 标题是“正当程序与供述的自愿性”，[[criminal:L.4]] 是“共同被告供述（Bruton）”。应把 F.8 中的“自白”统一改为“供述”，粗体定义改为“**供述**（confession）”；加州框中 § 402(b) 的“被告的自白或承认”相应改为“被告的供述或承认”。",
+   "evidence": "Grep“自白”：F-3 共 28 处、G-2:266 一处，其余文件为 0；Grep“供述”：B-1、E-1、E-2、G-2、G-3、G-4、G-6、H-2、P1-1。content/outline/criminal.txt：H“供述与不自证其罪特权”、H.1“正当程序与供述的自愿性”、L.4“对质权、共同被告供述（Bruton）与出庭在场权”。",
+   "lens": "consistency"
+  }
+ ],
+ "F-2": [
+  {
+   "file": "F-2",
+   "code": "F.6",
+   "topic": "diversity jurisdiction 译“异籍管辖权”；personal representative 在同一小节内两种译法",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1)“州法的适用”一段（约第 392 行）“联邦法院依异籍管辖权审理州法上的请求（见 [[civpro:E.1]]）”，以及例题“联邦法院里的死者证言法”（约第 455 行）“依异籍管辖权起诉”。同一概念 F-1:1063 定义为“**分散管辖**（diversity jurisdiction）”，H-1:96 同，P1-1、H-1、H-2 各处都用“分散管辖”，民诉科 A.3 的标题也是“分散管辖”。两处应改为“依分散管辖”。(2) 死者证言法部分，正文和图（约第 425、434、450 行）用“遗产代表人”，紧接的例题（约第 455 行）却用“遗产管理人”，指的是同一个人。财产法、侵权法术语表把 Personal Representative 定为“遗产代理人”，G-1（645、677、964）、H-1（6 处）、H-2（365、520）都用“遗产代理人”。建议本小节统一为“遗产代理人”。",
+   "evidence": "Grep“异籍”只见 F-2:392、455；“分散管辖”见 F-1、H-1、H-2、P1-1；glossary/civpro.tsv：Diversity Jurisdiction→分散管辖；content/outline/civpro.txt A.3。Grep“遗产代表人|遗产管理人|遗产代理人”：“遗产代表人”只见 F-2；glossary/property.tsv、torts.tsv：Personal Representative→遗产代理人（G-2、G-4、G-5、H-2:468 另有“遗产管理人”，用于 administrator，可一并斟酌）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-2",
+   "code": "F.6",
+   "topic": "Cal. Evid. Code § 710 的年龄界限写成“10 岁以下”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "F.6 加州对照表“宣誓”一行（约第 672 行）写“`§ 710`：==10 岁==以下的儿童，以及有严重认知障碍的受扶养人，法院可以只要求其承诺说真话”。§ 710 的用语是 a child under the age of 10，即未满 10 岁，不含 10 岁；中文“以下”含本数。应改为“未满 ==10 岁==的儿童”。F-1 的 F.2 加州框讲 § 767(b)（同样是 under 10）时写的就是“未满==10 岁==的儿童”，D-2 对 FRE 414 也写“未满 ==14 岁==”，全科其他年龄、期限界限都用“未满/超过”。",
+   "evidence": "Grep 全科高亮数字（==…==）共 84 处逐一比对：年龄界限只有 F-2:672 用“以下”；F-1:696 “未满==10 岁==”“未满==14 岁==”，D-1:933、D-2:621/637/693 “未满 ==14 岁==”，G-2:156、G-3:1180、G-5:1132 “未满 ==12 岁==”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "F-2",
+   "code": "F.7",
+   "topic": "discovery 译“证据开示”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“对专家的交叉询问与弹劾”一段（约第 1120 行）写“没有被传唤出庭的**咨询专家**（consulting expert）的意见，对方原则上不能通过证据开示取得（见 [[civpro:J.12]]）”。所引的民诉科 J.12 标题是“专家的发现”，全科把 discovery 定为“发现程序”（H-1:231 粗体定义，H-1、H-2、D-1 共 20 处）。应改为“对方原则上不能通过发现程序取得”。",
+   "evidence": "Grep“证据开示|开示”：A-1:154、B-1:586、D-2:588/772、F-2:1120；“发现程序”：H-1（15）、H-2（4）、D-1（1）。content/outline/civpro.txt：J.1“可发现的信息”、J.12“专家的发现”；glossary/civpro.tsv：Discovery→发现程序。",
+   "lens": "consistency"
+  }
+ ],
+ "B-1": [
+  {
+   "file": "B-1",
+   "code": "B.2",
+   "topic": "discovery 译“证据开示”（加州调解保密）",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.2 加州框“加州的和解规则与调解保密”（约第 586 行）写“在民事诉讼、仲裁、行政裁决等非刑事程序中既不得采纳，也不得成为证据开示的对象”。应改为“也不得成为发现的对象”，与 H-1、H-2、D-1 的“发现程序”以及民诉术语表一致。",
+   "evidence": "Grep“证据开示”见 B-1:586；“发现程序”见 H-1、H-2、D-1；glossary/civpro.tsv：Discovery→发现程序。",
+   "lens": "consistency"
+  }
+ ],
+ "D-2": [
+  {
+   "file": "D-2",
+   "code": "D.5",
+   "topic": "clear and convincing evidence 的译名；刑事 discovery 译“刑事证据开示”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1) 易错点“由法官认定行为确实发生”（约第 567 行）写“必须有清楚而有说服力的证据”。P1-1 把这一证明标准定义为“清楚且令人信服的证据（clear and convincing evidence）”，证明标准图、C-1、F-1（3 处）都用这一译名，其他科目术语表也是“清楚且令人信服的证据”。应改为“必须有清楚且令人信服的证据”。(2) 加州框“加州的其他行为证据”（约第 588 行）“检方的披露义务由刑事证据开示规则调整”，应改为“由刑事发现规则调整”，与全科“发现程序”一致。",
+   "evidence": "Grep“清楚而有说服力”：D-2:567、E-2:125/250、G-4:412/474；“清楚且令人信服”：P1-1（2）、C-1（1）、F-1（3）。术语表（其他科目）：Clear and Convincing Evidence→清楚且令人信服的证据。Grep“证据开示”见 D-2:588、772。",
+   "lens": "consistency"
+  },
+  {
+   "file": "D-2",
+   "code": "D.6",
+   "topic": "刑事 discovery 译“刑事证据开示”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "D.6 加州框“加州：性犯罪与家庭暴力的倾向证据”（约第 772 行）写“披露按刑事证据开示的期限进行，通常为审判前至少 ==30 天==（Cal. Penal Code § 1054.7）”。应改为“披露按刑事发现的期限进行”，与 H-2 H.3 讲 Cal. Penal Code § 1054.6 时用的“发现”以及全科“发现程序”一致。",
+   "evidence": "Grep“证据开示”见 D-2:772；H-2:228 “刑事案件中，只有绝对保护的那一类工作成果不在发现的范围内（Cal. Penal Code § 1054.6）”。",
+   "lens": "consistency"
+  }
+ ],
+ "E-1": [
+  {
+   "file": "E-1",
+   "code": "E.1",
+   "topic": "不自证其罪特权的译名",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "例题“揽下全部责任的陈述”的分析（约第 294 行）写“假如女子主张反对自证其罪特权、法院认定特权适用，她就属于不能出庭”。应改为“主张不自证其罪特权”，与术语表、H.6 标题及该句所指向的 G.3(g)、G.3(h)（G-4 用“不自证其罪特权”）一致。",
+   "evidence": "Grep“反对自证其罪”见 E-1:294；G-4:336 “最常见的是不自证其罪特权（见 [[H.6]]）”；glossary/evidence.tsv。",
+   "lens": "consistency"
+  }
+ ],
+ "E-2": [
+  {
+   "file": "E-2",
+   "code": "E.3",
+   "topic": "不自证其罪特权的译名；clear and convincing 的译名",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "(1)“善意的事实根据与法院的裁量”末段（约第 117 行）“证人就其他事项作证，并不因此放弃反对自证其罪特权……（见 [[H.6]]）”，应改为“不自证其罪特权”（所引 H.6 的标题即此）。(2)“外部证据的禁止”（约第 125 行）“即使造假的证据达到清楚而有说服力的程度”、易错点“以证人已经否认为由采纳外部证据”（约第 250 行）“可采，因为证据清楚而有说服力”，应统一为 P1-1 定义的“清楚且令人信服”。",
+   "evidence": "Grep“反对自证其罪”见 E-2:117；H-2:718 对同一规则（FRE 608(b) 末句）用“特权/不自证其罪特权”。Grep“清楚而有说服力”见 E-2:125、250；P1-1“清楚且令人信服的证据（clear and convincing evidence）”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "E-2",
+   "code": "E.6",
+   "topic": "FRE 407 的 culpable conduct 译“有责行为”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "E.6 表“按用途决定可采性的四条规则”中 FRE 407 一行（约第 778 行）写“过失、有责行为、产品缺陷、警示的必要”。B-1 的 B.1 规则框和正文（8 处）以及 A-1 的政策性排除概览（2 处）都把 culpable conduct 译为“可归责的行为”。应改为“过失、可归责的行为、产品或设计缺陷、警示的必要”。",
+   "evidence": "Grep“可归责的行为|有责行为|有过错的行为”：A-1:122/151、B-1:121/145/164/203/262/335/354/1105 用“可归责的行为”；E-2:778“有责行为”；P1-1:319“有过错的行为”。",
+   "lens": "consistency"
+  }
+ ],
+ "C-1": [
+  {
+   "file": "C-1",
+   "code": "C.1",
+   "topic": "requests for admission 译“承认请求”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“需要鉴真的对象”下（约第 139 行）写“在对承认请求（requests for admission）的答复中，承认了文书的真实性（见 [[civpro:J.4]]）”。F-2:114 和 G-2:306 对同一制度（Rule 36）都写“自认请求”，民诉术语表 Request for Admission→自认请求。应改为“在对自认请求（requests for admission）的答复中”。",
+   "evidence": "Grep“承认请求|自认请求”：C-1:139 用“承认请求”；F-2:114“对自认请求作出承认（见 [[civpro:J.4]]）”，G-2:306“对自认请求的答复（Rule 36，见 [[civpro:J.4]]）”；glossary/civpro.tsv。",
+   "lens": "consistency"
+  },
+  {
+   "file": "C-1",
+   "code": "C.2",
+   "topic": "adverse inference 译“不利推断”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“可以用其他证据证明内容的情形”下刑事案件一段（约第 803 行）写“这种要求会使陪审团从被告的拒绝中作出不利推断，与不自证其罪特权相抵触（见 [[H.6]]）”。所引的 H.6 把这一概念定义为“**不利推论**（adverse inference）”，H-2 用了 20 余处，H-1 概览表也是“不利的推论”。应改为“作出不利推论”。",
+   "evidence": "Grep“不利推断”只见 C-1:803；“不利推论”H-2 19 处，“不利的推论”H-1 2 处、H-2 2 处。",
+   "lens": "consistency"
+  }
+ ],
+ "G-1": [
+  {
+   "file": "G-1",
+   "code": "G",
+   "topic": "FRE 801(d)(2)(C) 的名称与 G.2(a) 小标题不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G 章首表“不属于传闻的两类陈述”中（约第 121 行）一行标为“获授权者的陈述 801(d)(2)(C)”，加州框“加州证据法典的体例与主要差异”（约第 167 行）也写“获授权者的陈述（§ 1222）”。G-2 的 G.2(a) 对同一类陈述的小标题是“授权的陈述”，图、表和正文共 8 处都用“授权的陈述”。两处应改为“授权的陈述”。",
+   "evidence": "Grep“获授权者的陈述|授权的陈述”：G-1:121、167 对 G-2:42、235、372（小标题）、385、434、624、636、640。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-1",
+   "code": "G.1(c)",
+   "topic": "privity 的译名与 G.3(k) 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "G.1(c) 讲权利前手的陈述处（约第 964 行）写“不承认普通法上基于权利继受关系（privity）的承认”。G-5 的 G.3(k) 把同一英文词定义为“**法定利害关系**（privity）”（约第 414 行），民诉术语表 Privity→法定利害关系。建议改为“基于法定利害关系（privity）的承认”，或与 G-5 统一为同一个译名。",
+   "evidence": "Grep“privity”：G-1:964“权利继受关系（privity）”；G-5:414“有**法定利害关系**（privity）的前手”；glossary/civpro.tsv。",
+   "lens": "consistency"
+  }
+ ],
+ "G-2": [
+  {
+   "file": "G-2",
+   "code": "G.2(a)",
+   "topic": "Bruton 处 confession 用“自白”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "“由对方提出”末段（约第 266 行）写“刑事案件合并审判时，不出庭作证的共同被告的自白点名指认了另一名被告的，限制性指示不足以保护后者的对质权（Bruton v. United States，见 [[criminal:L.4]]）”。本文件其余 11 处、G-6 的“共同被告的供述”小节、P1-1 的 Bruton 段以及所引刑法科 L.4 的标题都用“供述”。应改为“共同被告的供述”。",
+   "evidence": "Grep“自白”：G-2 只此一处；G-2:1158 同一规则写“供述”；G-6:327–350；content/outline/criminal.txt L.4“共同被告供述（Bruton）”。",
+   "lens": "consistency"
+  },
+  {
+   "file": "G-2",
+   "code": "G.2(c)",
+   "topic": "severance 相关用语“分案审理”",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "例题“审讯室里的供述”（约第 1074 行）写“甲和乙被分案审理”。G-6 G.4(a) 定义为“**分开审理**（severance）”，P1-1 也写“把两名被告分开审理”，刑法科术语表 Severance→分开审理。应改为“甲和乙被分开审理”。",
+   "evidence": "Grep“分案审理|分开审理”：G-2:1074 对 G-6:345、P1-1:376；glossary/criminal.tsv。",
+   "lens": "consistency"
+  }
+ ],
+ "G-3": [
+  {
+   "file": "G-3",
+   "code": "G.3",
+   "topic": "不自证其罪特权的译名",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "例题“坐在旁听席上的同伙”的分析（约第 85 行）写“他如果在证人席上主张反对自证其罪特权并得到法院认可”。应改为“主张不自证其罪特权”，与术语表、H.6 标题以及 G-4 G.3(g)“五种情形”第 1 项的用语一致。",
+   "evidence": "Grep“反对自证其罪”见 G-3:85；G-4:336、342 用“不自证其罪特权”。",
+   "lens": "consistency"
+  }
+ ]
+}

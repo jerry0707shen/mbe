@@ -1,0 +1,432 @@
+{
+ "A-1": [
+  {
+   "file": "A-1",
+   "code": "A.2",
+   "topic": "UCC 第九编：附着物上的担保权益（提纲 I.C.1.a “UCC Articles 1, 2, and 9 (fixtures only)”）",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "合同法一科对第九编附着物规则只有 A-1 第 72 行 :::ca 框里的一句话（“第九编只限于有关附着物的部分”），没有任何规则，也没有指向本书已经写好的 [[property:F.1]]（该节“附着物上的担保权益”“担保权益优先的情形”“担保权人的拆除与赔偿”三小节已完整讲了 § 9-334、§ 9-604）。只读合同法的读者既不知道规则，也不知道去哪里找。\n建议：(1) 在 :::ca 框那句话后加“（规则见 [[A.2]] 和 [[property:F.1]]）”；(2) 在 A.2“附着于土地的物”小节之后加一个短小节“附着物上的担保权益（UCC 第九编）”，写提要并链接 [[property:F.1]]，不必重复例题（如编者希望独立成节，也可在章末新增 A.3）。应写入的规则（数字与 property F.1 保持一致）：\n① 与第二编的衔接：§ 2-107 决定附着于土地之物的买卖是不是货物买卖；卖方赊销设备并“保留所有权”的，效力只相当于保留担保权益（§ 2-401(1)），该权益的设立、完善和顺位归第九编。\n② 定义：附着物是与特定不动产的联系已密切到依不动产法在其上产生权益的货物（§ 9-102(a)(41)），是否成为附着物按不动产法的标准判断；第九编的担保权益可以设立于附着物，也可以在货物成为附着物后继续存在，但并入建筑的普通建筑材料上不成立（§ 9-334(a)）。\n③ 附着物登记（fixture filing）：在登记该不动产按揭的机关登记融资声明书，须表明涵盖附着物、表明在不动产登记簿登记、描述所涉不动产；债务人对不动产没有登记在册权益的，还须写明登记所有人的姓名（§ 9-102(a)(40)、§ 9-501(a)(1)(B)、§ 9-502(b)）。\n④ 一般规则：附着物上的担保权益劣后于不动产的所有人或负担权利人（债务人本人除外）的冲突权益（§ 9-334(c)）。\n⑤ 担保权益优先的例外：(a) 购置款担保权益（PMSI）：对方的不动产权益产生于货物成为附着物之前，担保权人在货物成为附着物之前或之后 20 天内作附着物登记，且债务人对不动产有登记在册的权益或占有该不动产（§ 9-334(d)）；(b) 先登记：附着物登记早于对方权益的登记，并优先于对方前手的权益，债务人有登记权益或占有（§ 9-334(e)(1)）；(c) 易于拆除的工厂或办公机器、主要不用于不动产运营的设备、属于消费品的替换家用电器：成为附着物之前以第九编允许的任何方式完善即可（§ 9-334(e)(2)）；(d) 对方的权益是担保权益完善之后才经司法程序取得的不动产留置权（§ 9-334(e)(3)）；(e) 不论是否完善：不动产权利人以经认证的记录同意或声明放弃，或者债务人对该权利人享有拆除权（§ 9-334(f)；拆除权消灭后优先地位延续合理期间，§ 9-334(g)）。\n⑥ 例外的例外：建筑贷款按揭（construction mortgage）在货物成为附着物之前登记、货物又在竣工之前成为附着物的，优先于购置款担保权益（§ 9-334(h)）。\n⑦ 违约后的救济：优先于不动产上全部所有人和负担权利人的担保权人可以拆走附着物，但须及时向债务人以外的所有人或负担权利人赔偿修复拆除所致物理损害的费用，不赔不动产因缺少该物而减少的价值；有权受偿的人在得到充分保证之前可以拒绝其拆除（§ 9-604(c)、(d)）。",
+   "evidence": "Grep content/contracts/*.md 查 fixture、9-334、9-102、9-604、第九编、附着物、property:F：第九编附着物只在 A-1.md:72 出现一句；其余命中是 § 2-107（A-1:294–411、C-3:350）、A-1:421“担保交易由第九编调整”、G-2 关于 § 9-406(d)/§ 9-109/§ 9-322 的转让注释。全科没有 § 9-334、fixture filing、PMSI 顺位的内容，也没有指向 property F.1 的交叉引用。已读 content/property/F-1.md 第 437–554 行，确认本书在不动产法一科有完整论述。输出前（06:23 UTC）再次 Grep 确认。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-1",
+   "code": "A.2",
+   "topic": "UCC 第一编（提纲 I.C.1.a：Article 1 目录）中全书未讲到的条文",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "第一编的主要条文分散在各章已经讲到（§ 1-103(b)、§ 1-201 的若干定义、§ 1-205、§ 1-302、§ 1-303、§ 1-304、§ 1-305(a)、§ 1-306、§ 1-308(b)、§ 1-309）。下列条文全书没有出现，考试很少单独考，建议在 A.2“普通法的补充适用”之后加一张“第一编的一般规定”简表（已讲过的只列条文号和交叉引用：§ 1-303 见 [[D.3]]，§ 1-304 见 [[E.5]]，§ 1-305 见 [[H.1]]，§ 1-306 见 [[E.13]]，§ 1-308 见 [[E.11]]），新增内容如下：\n① § 1-301 法律适用：交易与本州、又与另一州或另一国有合理联系（reasonable relation）的，当事人可以约定适用其中任何一地的法律；没有约定的，UCC 适用于与本州有适当联系（appropriate relation）的交易；个别条文另有强制性的法律适用规则（如 § 2-402、第九编 §§ 9-301–9-307）。\n② § 1-103(a) 解释原则：UCC 应作宽松的解释和适用，以实现其目的：简化、明确并更新商事交易法；允许商业实践通过习惯、惯例和当事人的协议继续发展；统一各法域的法律。\n③ § 1-202 知道与通知：“知道”（knowledge）指实际知道；“得到通知”（notice）包括实际知道、收到通知，或者根据当时所知的全部事实和情况有理由知道；“发出通知”指采取通常情况下足以使对方知悉的合理步骤，不论对方是否实际知悉；“收到通知”指通知引起其注意，或者以合理的形式送达订约所经的营业地或其对外表明的收件地点；对组织而言，自通知送交经办该交易的个人时起生效，至迟自组织尽到合理注意（due diligence）本应送达该人时起生效。（现在只有 F-1:273 引了 § 1-202(b) 一次。）\n④ § 1-204 有偿（value）：以下列之一换取权利的即为给付了价值：有约束力的授信承诺或即时可用的信贷；作为既存债权的担保或者全部、部分清偿；依既存的买卖合同受领交付；任何足以支持简单合同的对价。可与 § 2-403 的善意有偿买受人（[[F.1]]）互相引用。\n⑤ § 1-206 推定：UCC 规定“推定”某一事实的，事实认定者必须认定该事实存在，除非有证据足以支持相反的认定。\n⑥ § 1-308(a) 保留权利的履行：一方明示保留权利而履行、允诺履行或者同意按对方要求的方式履行的，不因此损害所保留的权利，写明 without prejudice、under protest 之类的字样即可；(b) 这一规则不适用于替代清偿。全书只在 E-3:831 讲了 (b) 的例外，没有讲 (a) 的一般规则。\n⑦ § 1-305(b)：UCC 宣示的权利或义务都可以通过诉讼执行，除非该条另有限定。\n⑧ 其余一句带过：§ 1-102（第一编适用于受 UCC 其他各编调整的交易）、§ 1-105（可分性）、§ 1-203（租赁与担保权益的区分）、§ 1-307（提单、保险单、检验证书等第三人出具的单据是其真实性和所载事实的初步证据）、§ 1-310（劣后债务）。",
+   "evidence": "按条文号逐一 Grep 全科：§ 1-301、§ 1-204、§ 1-206、§ 1-203、§ 1-307、§ 1-310、§ 1-101、§ 1-102、§ 1-105、§ 1-108 均为 0 次；§ 1-202 仅 F-1:273 一次（只引 (b) 款）；§ 1-308 仅 E-3:831 一次（只讲 (b) 款）；Grep “choice of law|法律选择|准据法|reasonable relation|under protest|without prejudice” 无相关命中。§ 1-302(b)、§ 1-205、§ 1-309 已在 E-2:101、D-1:924/1127、E-2:245 讲到，不在此列。",
+   "lens": "scope"
+  },
+  {
+   "file": "A-1",
+   "code": "A",
+   "topic": "UCC 第九编（仅附着物）在加州大纲之内，合同法全科没有讲也没有指向讲解处",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "A 章章首的加州框“论述题中适用法律的写法”写明加州大纲列出的规则来源包括“第九编只限于有关附着物的部分”，但合同法全科没有一处讲这部分内容，也没有交叉引用；序章还写着“合同法科目只涉及第一编的一般规定和第二编”（P1-1.md），两处说法不一致。这部分规则实际写在财产法 [[property:F.1]]（“附着物上的担保权益”“担保权益优先的情形”“担保权人的拆除与赔偿”三个小标题）。建议在这个加州框里加两三句并给链接，P1-1 那一句补上“加州大纲另列第九编中有关附着物的部分，见 [[property:F.1]]”：\n- 附着物（fixtures）是与特定不动产的联系已经密切到依不动产法在其上产生权益的货物；其上的担保权益原则上劣后于不动产的所有人和按揭权人等负担权利人（债务人除外）的权益（`UCC § 9-334(c)`）。\n- 主要的例外是购置款担保权益（purchase-money security interest）：在物品成为附着物之前或者之后 20 天内办理附着物登记（fixture filing）的，优先于在先的不动产权益（`§ 9-334(d)`），但不优先于建筑贷款按揭（`§ 9-334(h)`）。附着物登记早于对方权益登记的，以及易于拆除的工厂或办公机器、替换用家用电器在成为附着物之前已经完善的，也优先（`§ 9-334(e)`）。\n- 担保权人优先的，债务人违约后可以拆除附着物，但须赔偿拆除给不动产造成的物理损害（`§ 9-604(c)–(d)`）。\n> A security interest in fixtures is subordinate to a conflicting interest of an owner or encumbrancer of the real property, except that a purchase-money security interest perfected by a fixture filing before the goods become fixtures or within 20 days afterward has priority over an earlier real property interest other than a construction mortgage (UCC § 9-334(c), (d), (h)).",
+   "evidence": "A-1.md 第 71–77 行（第 72 行）；P1-1.md 第 125 行。对 content/contracts/*.md 做 grep：9-334、fixture、property:F 均为 0 处，“附着物”只出现在货物定义里（A-1.md 第 309、372、393、564 行，C-3.md 第 350 行）。property/F-1.md 第 437–555 行已按 `UCC § 9-334` 讲了顺位、20 天的附着物登记、建筑贷款按揭例外和拆除权，property/J-1.md 第 296 行有一句呼应。content/scope/contracts.txt 的 I.C.1.a 列有 UCC Articles 1, 2, and 9 (fixtures only)。",
+   "lens": "essay"
+  },
+  {
+   "file": "A-1",
+   "code": "A.2",
+   "topic": "付款时间的补缺规则写“买方受领货物的时间和地点”，应为“收到货物”（UCC § 2-310(a)）",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "A-1.md 第 521 行：“付款时间未定的，在买方受领货物的时间和地点付款（§ 2-310）。”§ 2-310(a) 的用语是买方 receive 货物的时间和地点。全书“受领”专指 acceptance of goods（译名表“货物的受领”；E.3(a)、H.18 反复强调收到货物、签收不等于受领，买方在付款和受领之前有权检验）。D.3 的补缺规则表写“买方收货的时间和地点”，正文写“价款在买方收到货物（加粗）的时间和地点到期”；B.6、E.7 同。A-1 应改为“付款时间未定的，在买方收到货物的时间和地点付款（§ 2-310）”。",
+   "evidence": "A-1.md 第 521 行；D-1.md 第 862、928 行；B-3.md 第 897 行；E-2.md 第 954 行；E-1.md 第 985、1069 行；H-3.md 第 869、940 行。全科 grep“2-310”核对。",
+   "lens": "consistency"
+  }
+ ],
+ "P1-1": [
+  {
+   "file": "P1-1",
+   "code": "P1",
+   "topic": "章首对 UCC 范围的表述与加州提纲、A.1 不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "P1-1 第 125 行写“UCC 共有十余编，合同法科目只涉及第一编的一般规定和第二编”。加州官方提纲 I.C.1.a 列的是第一编、第二编和第九编（限于附着物），A-1 第 72 行也是这样写的，两处说法不一致。建议改为：“合同法科目主要涉及第一编的一般规定和第二编；加州的提纲另列入第九编中有关附着物的规定（见 [[A.2]]、[[property:F.1]]）。”第 137 行关于 MBE 假定采纳第二编和修订后第一编的说明不必改。",
+   "evidence": "P1-1.md:125 与 A-1.md:72 对照；scope/contracts.txt 第 19–20 行。输出前再次读取 P1-1.md:125 确认原句仍在。",
+   "lens": "scope"
+  }
+ ],
+ "B-4": [
+  {
+   "file": "B-4",
+   "code": "B.7",
+   "topic": "提纲 II.C.1.d “Mutuality of consideration”与 II.C.4 “Sufficiency of consideration”：内容有，提纲用语没有对上",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "(1) 相互性。全节只有第 200 行一句“法律也不要求双方的义务对等，即所谓义务的相互性（mutuality of obligation）”，而且只从反面说。“虚幻的允诺”小节其实已经讲了相互性的内容（一方的允诺虚幻，对方的允诺也失去对价，双方都不受约束），但没有点明这就是提纲所说的 mutuality。建议在“虚幻的允诺”小节补一段：对价的相互性（mutuality of consideration，也称 mutuality of obligation）指双务合同中双方的允诺互为对价，每一方都必须真正受约束，“要么双方都受约束，要么都不受约束”（both parties must be bound or neither is bound）；一方的允诺是虚幻的，就是欠缺相互性（lack of mutuality），对方的允诺因此没有对价。限度有四点：① 只针对以允诺换允诺的双务合同；单务合同以履行为对价，不发生相互性问题。② 要求的是双方各有对价，不要求义务对等或价值相当，也不要求救济对等（mutuality of remedy 是特定履行的问题，见 [[H.11]]）。③ 可撤销或不能强制执行的允诺（未成年人的允诺、不合反欺诈法的口头允诺）仍然满足相互性（Restatement (Second) § 78）。④ 附条件的允诺、须提前通知的终止权、需求合同与产量合同、独家交易、满意条款都不欠缺相互性（即现有表格所列各项）。重述的立场是：对价要件已经满足的，不另外要求“义务的相互性”（§ 79(c)），所以论述题写“允诺虚幻、欠缺对价”并点出 lack of mutuality 即可。\n(2) 充分性。小标题“对价的充分性”下只给了英文 adequacy of consideration。英文里 sufficiency 与 adequacy 是两个术语，惯用的说法是 consideration must be legally sufficient but need not be adequate。建议补两句：法律上的充分（legal sufficiency / sufficient consideration）问的是所给付的东西在法律上能否构成对价，即是否有经过交易的法律上的不利益或利益；既存义务、过去的对价、虚幻的允诺、名义对价都因此不“充分”。价值相当（adequacy）问的是双方给付的价值是否对等，法院不审查（§ 79(b)：不另外要求交换的价值相等）。现有正文把 adequacy 译作“充分”，与提纲的 sufficiency 共用一个中文词，可考虑把“法院不审查对价是否充分（adequacy of consideration）”改为“是否相当”，由编者决定。",
+   "evidence": "Grep -i “mutuality|相互性” 全科：B-4.md:200（一句）、D-2.md:817（陷阱提示里一句）、H-2.md:474/515（讲的是 mutuality of remedy）。Grep -i “sufficien|legally sufficient” 于 B-4.md 无命中；B-4.md:83–85 小标题“对价的充分性”下只有 adequacy of consideration。已读 B-4.md 第 28–237 行确认。",
+   "lens": "scope"
+  },
+  {
+   "file": "B-4",
+   "code": "B.8",
+   "topic": "既存义务规则在任意雇佣中的适用：留任作为对价；在职雇员签竞业限制的对价（多数与少数）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "「既存义务规则」小节的例子都是有固定期限或固定工作内容的合同（*Alaska Packers* 的渔工、盖到一半的承包商）。任意雇佣下的修改是同一规则的常见变体，选择题常用它设陷阱；B.8 以及讲任意雇佣的 [[B.6]]、[[E.5]] 都没有涉及。建议在既存义务对象的表格之后补一段：（1）任意雇佣（at-will employment）的雇员没有继续工作的义务，可以随时辞职。雇主允诺加薪、奖金或其他待遇以换取他留任的，雇员留下来工作就是对价，既存义务规则不适用。这类允诺通常是单务合同的要约，雇员以留任到约定的时点来承诺，开始履行之后雇主不得撤销（见 [[B.2(d)]]）。订有固定期限合同的雇员在期限内要求加薪而不增加任何义务的，才落入既存义务规则。（2）反方向同理：雇主可以随时解雇任意雇佣的雇员，所以雇主以继续雇用换取在职雇员的新允诺（例如入职之后才签的竞业限制协议）的，多数州认为继续雇用是足够的对价，其中一部分州要求事后确实继续雇用了相当长的期间；少数州要求另有对价，例如加薪、升职或奖金。竞业限制本身是否合理另行审查（见 [[C.8]]）。（3）例：公司对任意雇佣的工程师说：“留到年底项目上线，另付 2 万美元奖金。”工程师留到年底，公司以他本来就在领工资上班为由拒付。分析：公司应当支付。工程师本可以随时离职，留任不是既存义务，而是奖金允诺的对价。假如工程师订有到年底的固定期限合同，留任是他本来的义务，奖金的允诺没有对价，除非符合 `Restatement (Second) § 89` 或另有对价。",
+   "evidence": "Grep 合同法 21 个文件：继续雇用、继续受雇、continued employment、留任、留下来、不辞职、不离职、奖金，以及 任意雇佣/at-will 与 对价、修改、竞业 的组合，均无相关内容。任意雇佣只出现在 B-3.md 第 974–1010 行（期限不定的合同）和 E-2.md 第 224–231 行（为剥夺佣金而解雇）；C-2.md 第 982 行只比较出售企业与雇员的竞业限制。通读 B-4.md 第 725–882 行（既存义务规则、普通法下使修改有约束力的途径），例子限于承包商、渔工、修理工和保险调查员。",
+   "lens": "mbe"
+  },
+  {
+   "file": "B-4",
+   "code": "B.7",
+   "topic": "两处“见某节”指向的小节不是讲这一内容的小节",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "(1) B-4.md 第 197 行：“满意条款。……涉及商业价值或机械性能时按合理人的标准判断（见 [[E.6]]）。”应改为 [[E.5]]。满意条款的主观标准、客观标准和第三人满意的规则写在 E.5“诚信与公平交易义务”的“满意条款”小标题下（含三种标准的图、肖像和包装机两组例题、易错点）；E.6 只在条件类型的图里出现一句“本人诚信地满意”，没有展开。(2) 第 39 行：“不知道有悬赏而归还失物的人，不能请求赏金（见 [[B.2(f)]]）。”应改为 [[B.2(a)]]。受要约人须知道要约、不知道悬赏不能领赏的多数规则和两道例题在 B.2(a)；B.2(f) 只在“有效承诺的要件”图里列了“知道要约”，并写明“前三项已在 [[B.2(a)]] 和 [[B.2(b)]] 说明”。",
+   "evidence": "E-2.md 第 123–190、259–260 行（E.5 满意条款），第 425 行（E.6 图中仅一句）；B-2.md 第 236–276 行（B.2(a)“受要约人须知道要约”及例题），第 1052–1066 行（B.2(f) 要件图和“前三项已在 B.2(a)、B.2(b) 说明”）。P2-1.md 引同一规则时指向 B.2(a)。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-4",
+   "code": "B.8",
+   "topic": "表中“提示交付”应为“提交交付”（tender of delivery）",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B-4.md 第 1021 行表格：“卖方是商人的，买方收到货物时转移；卖方不是商人的，提示交付时转移”。译名表 Tender of Delivery=提交交付，Tender=提交；D.5(b) 的规则和加粗定义、序章商人规则表、F 章、H 章全部写“提交交付”，全科只有这一处写“提示交付”。改为“卖方不是商人的，提交交付时转移”。",
+   "evidence": "glossary/contracts.tsv 第 280–281 行；D-2.md 第 54、155、158–160 行；P1-1.md 第 374 行；全科 grep“提示交付”仅 B-4.md 第 1021 行一处，“提交交付”共 43 处。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-4",
+   "code": "B.8",
+   "topic": "“以商人身份为条件的规则”表只列 6 项，与序章同名表的 11 项不一致",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B-4.md 第 1011 行写“以商人（merchant）身份为条件的规则是少数，见下表”，其下的表“UCC 第二编中以商人身份为条件的规则”只有 6 行：商人的确定要约、以确认书满足书面要求、附加条款自动成为合同内容、适销性默示担保、不经承运人交付时风险的转移、格式文本中的禁止口头修改条款。序章的表“以商人身份为条件的规则”列 11 项，多出五项：不侵权担保（UCC § 2-312(3)，卖方是经营该类货物的商人）、委托占有（§ 2-403(2)）、拒收后的处置（§ 2-603，商人买方须遵从卖方的合理指示、代售易腐货物）、列明缺陷（§ 2-605(1)(b)，商人之间卖方书面要求列明全部缺陷）、充分保证（§ 2-609(2)，商人之间按商业标准判断）。A.2 也把拒收后的义务列为受商人身份影响的规则。读者会把 B.8 的表当作完整清单。应补上这五项（各注明“详见”[[F.1]]、[[E.4]]、[[E.10(a)]] 等），或者把引导句和表题改为“主要的几项见下表，完整清单见 [[P1]]”。",
+   "evidence": "B-4.md 第 1011–1022 行；P1-1.md 第 363–377 行（11 行的表）；A-1.md 第 436–448 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-4",
+   "code": "B.8",
+   "topic": "UCC § 3-311 的 conspicuous 写作“醒目”，译名表和 E.11 作“显著”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B-4.md 第 985 行（“债务的减免与延期”）：“……并在支票上或者随附的书面中醒目地注明‘全额清偿’，债权人兑现支票的，债务消灭（UCC § 3-311）。”译名表 Conspicuous=显著；E.11 讲同一条文时写“支票上或者随附的书面上有显著（conspicuous，加粗）的声明”，例题也用“显著”。改为“显著地注明‘全额清偿’”。",
+   "evidence": "glossary/contracts.tsv 第 55 行；E-3.md 第 828、852、869、879、883 行；B-4.md 第 985 行。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-4",
+   "code": "B.7",
+   "topic": "unreasonably disproportionate 写作“不合理地不相称”，D.6 的定义是“不合理地不成比例”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B-4.md 第 195 行（“虚幻的允诺”下需求合同与产量合同一项）两处写“不合理地不相称”（UCC § 2-306(1)）。D.6 的加粗定义是“不合理地不成比例（unreasonably disproportionate）”，E.5、G.4(a) 引同一条文也写“不合理地不成比例”。改为：“……并且不得与约定的估计数量不合理地不成比例；没有估计数量的，不得与以往正常的数量不合理地不成比例”。",
+   "evidence": "B-4.md 第 195 行；D-2.md 第 517、612（加粗定义）、619、624、649、689 行；E-2.md 第 196 行；G-2.md 第 284 行。全科 grep“不合理地不相称”仅 B-4 一处。",
+   "lens": "consistency"
+  }
+ ],
+ "E-2": [
+  {
+   "file": "E-2",
+   "code": "E.6",
+   "topic": "提纲 V.A.1 Covenants、V.A.4 Maturation of duties、V.A.5 Express/constructive performance：内容已讲，提纲用语未出现",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "三个条目在 E.6/E.7 里内容都讲到了可以答题的程度，但提纲的英文用语没有出现，读者按提纲找不到对应位置，论述题也写不出这几个词。补几句即可：\n(1) Covenants。E.6“条件与允诺”只用“允诺（promise）”。加州提纲和论述题把设定义务的条款称为 covenant，题目常问 covenant or condition；全科只有 D.4（D-1 第 1206 行）用过“约定义务（covenant）”。建议在“条件与允诺”第一段加一句：设定义务的条款也称约定义务（covenant），与这里的允诺同义；违反 covenant 是违约，对方可以请求赔偿，但只有违约重大时才可以不履行自己的义务；条件不成就不是违约，却使对方的义务不到期；条款性质有疑问时解释为 covenant 而不是条件（Restatement (Second) § 227）。表格“允诺 promise”一栏的英文可写成 promise / covenant。\n(2) Maturation of duties。正文说“义务到期”，没有给英文。建议在“条件问题的分析步骤”图后或“条件与允诺”处加一句：附条件的义务在全部条件成就或者被免除时才成为无条件的到期义务（the duty matures / becomes absolute），此后不履行才构成违约（§ 225(1)、§ 235(2)）；条件确定不能成就又未被免除的，义务解除（§ 225(2)）。\n(3) Express/constructive performance。对应“明示条件须严格成就（strict / literal performance），推定条件以实质履行成就（substantial performance）”，E.6“条件的分类”“明示条件须严格成就”和 E.7 已经讲了，在“条件的分类”处加一句说明提纲的这一用语指的就是这组区分即可。",
+   "evidence": "Grep -i “covenant” 全科：E-2 的 E.6/E.7（第 281–1047 行）除第 992 行提到不起诉约定外没有命中；其余是 E.5 的 implied covenant of good faith、C-2 的 covenant not to compete、E-3 的 covenant not to sue、D-1:1206（D.4）。Grep -i “matur|absolute duty|成熟|绝对义务|constructive performance|推定履行” 全科无学理命中。已读 E-2.md 第 281–470、817–830 行确认内容本身完整。",
+   "lens": "scope"
+  },
+  {
+   "file": "E-2",
+   "code": "E.8(a)",
+   "topic": "executor 写作“遗产管理人”，C.10(a) 的定义是“遗嘱执行人”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "E-2.md 第 1271 行例题：“遗产管理人（executor）主张合同因收藏家死亡而解除。”C.10(a) 的加粗定义是“遗嘱执行人（executor）或遗产管理人（administrator）”，B.7 的两道例题和 F.1 也按“遗嘱执行人／遗产管理人”区分。改为“遗嘱执行人（executor）”；如果要保留“遗产管理人”，括注应改为 administrator。",
+   "evidence": "E-2.md 第 1271 行；C-3.md 第 206–208、369–374 行；B-4.md 第 42、293 行；F-1.md 第 288 行。",
+   "lens": "consistency"
+  }
+ ],
+ "D-2": [
+  {
+   "file": "D-2",
+   "code": "D.5",
+   "topic": "UCC 第二编目录中全书未讲到的条文（交付、单据、所有权部分）：§ 2-505、§ 2-506、§ 2-514、§ 2-323、§ 2-325、§ 2-326(2)、§ 2-402、§ 2-722",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "第二编绝大多数条文书中都有论述，下列条文全书没有出现。考试极少涉及，各用一两句带过即可：\n① § 2-505 保留担保权益的发运（shipment under reservation）：卖方取得以自己为指示人的可转让提单，即对货物保留担保权益；取得以自己或其指定人为收货人的不可转让提单，是保留对货物的占有作为担保；以买方为收货人的不可转让提单不保留担保权益（§ 2-507(2) 附条件交付的情形除外）。卖方违反买卖合同而保留担保权益发运的，构成运输合同订立不当（§ 2-504），但不影响买方因发运和特定化取得的权利。D.5(a) 第 278 行只有“以提单保留担保权益而发运不影响风险转移”一句，可在该处展开。\n② 单据与付款：§ 2-506（融资机构支付或购买与发运有关的汇票的，在其支付的范围内取得发货人对货物的权利，包括停止交付和要求买方承兑汇票的权利）；§ 2-514（跟单汇票在提示后三日以上付款的，承兑时交单，否则付款时交单）；§ 2-323（海外运输采用 CIF、C&F 或 FOB 船名条款的，卖方须取得已装船的可转让提单，CIF、C&F 条款下可以是收货待运提单）；§ 2-325（买方不及时开立约定的信用证是违约；向卖方交付适当的信用证使买方的付款义务中止，信用证被拒付的，卖方经及时通知可以直接向买方请求付款；“信用证”指信誉良好的融资机构开立的不可撤销信用证）。可在“贸易术语”小节后列一句说明。\n③ § 2-326(2) 债权人的权利：试用买卖的货物在买方受领之前不受买方债权人的追索；可退货买卖的货物在买方占有期间受买方债权人的追索。放在“试用买卖与可退货买卖”小节。\n④ § 2-402 卖方的债权人：卖方的无担保债权人对已特定化于合同的货物的权利，劣后于买方依 § 2-502、§ 2-716 取回货物的权利；卖方出售后继续占有货物、依货物所在地法构成欺诈的，债权人可以主张买卖或特定化对其无效，但商人卖方出于诚信、在正常交易过程中为商业上合理的期间继续占有的，不构成欺诈。放在“特定化、所有权与风险”小节。\n⑤ § 2-722 第三人损害货物时的起诉权：第三人对已特定化于合同的货物造成可诉损害的，对货物有所有权、担保权益、特别财产权或可保利益的买卖任何一方都可以起诉；货物灭失或被侵占的，承担灭失风险的一方也可以起诉。起诉的一方在损害发生时不承担风险、双方又没有约定赔偿款如何处置的，所得赔偿在扣除自己的利益后为对方受托持有；任何一方经对方同意可以为有利害关系的人的利益起诉。放在“特定化、所有权与风险”或“途中损失与请求权的放弃”小节。",
+   "evidence": "按条文号 Grep 全科：2-505、2-506、2-514、2-323、2-325、2-402、2-722 均为 0 次（输出前再次确认）。Grep “under reservation|信用证|letter of credit|financing agency|卖方的债权人” 只有 D-2:278（保留担保权益发运不影响风险转移，引 § 2-509(1)(a)）和 E-3:587（充分保证可以是银行信用证）。D-2 第 174–186 行“试用买卖与可退货买卖”已读，未提债权人；Grep “债权人” 于 D-2 无命中。§ 2-321 已被 D-2:336“§ 2-319 至 § 2-322”的范围引用覆盖，不在此列。",
+   "lens": "scope"
+  }
+ ],
+ "H-3": [
+  {
+   "file": "H-3",
+   "code": "H.17",
+   "topic": "UCC 第二编目录中全书未讲到的条文（救济部分）：§ 2-707、§ 2-724、§ 2-701",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "下列条文全书没有出现，考试极少涉及，各一句带过即可：\n① § 2-707 “处于卖方地位的人”（person in the position of a seller）：包括代本人支付了货款或者对货款负责的代理人（相对于其本人而言），以及对货物享有担保权益或类似于卖方权利的其他人；他可以像卖方那样扣留货物、停止交付（§ 2-705）、转售（§ 2-706）并请求附带损害（§ 2-710）。可放在 H.17“适用的情形”小节末尾。\n② § 2-724 市场行情的可采性：货物在既有的商品市场上经常买卖、其现行价格或价值成为争点的，官方出版物、行业刊物或者普遍发行的报刊所载的该市场行情报道可以作为证据采纳；报道的编制情况只影响证明力，不影响可采性。可接在 H.17“市价差额”小节“市价的证明”（§ 2-723(2)）之后。\n③ § 2-701：买卖合同的附属或从属义务（collateral or ancillary obligations）被违反时的救济，不受第二编的影响。",
+   "evidence": "按条文号 Grep 全科：2-707、2-724、2-701 均为 0 次（输出前再次确认）。Grep “person in the position of a seller|处于卖方地位|market quotation” 无命中；H-3:373–374 只讲了 § 2-723(1)、(2)。",
+   "lens": "scope"
+  },
+  {
+   "file": "H-3",
+   "code": "H.17",
+   "topic": "cancellation 加粗定义为“解除合同”，与 E.13 的“因违约解除”不一致；§ 2-720 的引语各章写法不同",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H-3.md 第 276 行：“解除合同（cancellation，加粗）是指一方因对方违约而终止合同……（UCC § 2-106(4)）。”E.13（小标题“终止与因违约解除”）对同一条文的加粗定义是“因违约解除（cancellation）”，并与“终止（termination）”对举：终止专指不是因为对方违约而结束合同。H.12 又把它写作“取消”。同一英文术语三章三个译名，译名表没有收录。建议以 E.13 为准，H-3 改为：“因违约解除（cancellation，加粗；下文简称解除合同）是指一方因对方违约而结束合同：双方尚未履行的义务解除，解除方就违约请求救济的权利保留下来（UCC § 2-106(4)）。”不要用“终止”来解释它。同一行转述 UCC § 2-720（原文 expressions of “cancellation” or “rescission”）写的是“‘解除’‘撤销’之类的字眼”，E.13 写“‘解除’‘取消’”，H.12 写“‘取消’或‘撤销’”，三处应统一为“‘因违约解除’（cancellation）或‘撤销’（rescission）之类的用语”。",
+   "evidence": "H-3.md 第 276 行；E-3.md 第 1180–1182 行（加粗定义 终止 termination／因违约解除 cancellation）、第 1142 行；H-2.md 第 799、819 行。全科 grep“cancellation”只有这三处带英文括注。",
+   "lens": "consistency"
+  },
+  {
+   "file": "H-3",
+   "code": "H.17(a)",
+   "topic": "buyer in ordinary course of business 写作“正常经营中的买受人”，F.1 和序章作“正常经营过程中的买受人”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H-3.md 第 619 行（规则框）、第 683 行（图）、第 728 行（加粗定义）、第 738 行（图）、第 785 行写“正常经营中的买受人”。F.1 的加粗定义是“正常经营过程中的买受人（buyer in ordinary course of business）”，序章商人规则表的委托占有一行同。同一术语两处加粗定义译名不同，译名表未收录。H-3 这五处统一改为“正常经营过程中的买受人”。",
+   "evidence": "H-3.md 第 619、683、728、738、785 行；F-1.md 第 261、263（加粗定义）、268 行；P1-1.md 第 373 行。",
+   "lens": "consistency"
+  }
+ ],
+ "E-1": [
+  {
+   "file": "E-1",
+   "code": "E.3(a)",
+   "topic": "UCC § 2-515 保全争议货物的证据（第二编目录中全书未讲到）",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "建议在 E.3(a)“检验的机会”小节末尾加一句：为便于处理索赔或争议，任何一方经合理通知对方，有权为查明事实、保全证据而检验、测试货物并取样，包括在对方占有或控制之下的货物；双方也可以约定由第三人检验或鉴定（third-party inspection or survey）以确定货物是否相符及其状况，并可以约定其结论在此后的诉讼或协商中对双方有约束力（UCC § 2-515）。考试极少涉及，一句即可。",
+   "evidence": "Grep “2-515” 全科 0 次；Grep “取样|sample|第三方检验|third-party inspection|survey” 于 E-1.md 无命中。E-1.md 第 987–993 行“检验的机会”只讲 § 2-513、§ 2-512。",
+   "lens": "scope"
+  },
+  {
+   "file": "E-1",
+   "code": "E.1",
+   "topic": "重大违约的判断标准没有英文表述（§ 241 五项因素只有中文）",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "重大违约还是轻微违约，几乎每一道加州合同法论述题都要写。E.1 的规则框（中英文）只写了两种违约各自的后果，没有写“重大”怎样判断；定义和 `Restatement (Second) § 241` 的五项因素在正文里只有中文。内容不缺，缺的是答卷上要写的那句英文，补英文时处理即可：\n(1) 在“判断违约是否重大的五项因素”的列表之后加：\n> A breach is material when it deprives the injured party of a substantial part of the benefit that party reasonably expected from the exchange. Courts weigh (1) the extent to which the injured party is deprived of the expected benefit, (2) the extent to which damages can adequately compensate for that loss, (3) the extent to which the breaching party will suffer forfeiture, (4) the likelihood that the breaching party will cure, and (5) whether the breaching party's conduct comports with good faith and fair dealing (Restatement (Second) of Contracts § 241).\n(2) 在“违约与实质履行”一段之后加：\n> Substantial performance is the converse of material breach: a party who has substantially performed may recover the contract price less damages for the defects, and the other party must still perform.\n(3) 规则框的英文在 A material breach 处点明标准，例如 A material breach, one that deprives the other party of the substantial benefit of the bargain, suspends the other party's remaining duties。",
+   "evidence": "E-1.md 第 125–129 行规则框；第 160 行中文定义；第 185–193 行五项因素（仅中文）。grep：substantial benefit 为 0 处；benefit of the bargain 只在 E.1(a) 规则框（第 362 行）讲迟延时出现一次；E-1.md 除 9 个规则框外没有以 > 开头的英文规则句。",
+   "lens": "essay"
+  }
+ ],
+ "H-2": [
+  {
+   "file": "H-2",
+   "code": "H.11",
+   "topic": "确认判决（declaratory judgment）作为合同救济：NCBE 大纲 V.F 的第三项，合同法各章完全没有",
+   "kind": "missing",
+   "severity": "medium",
+   "detail": "NCBE 的 MBE Subject Matter Outline 合同法 V.F 一项是 Specific performance; injunction against breach; declaratory judgment。H.11 讲了特定履行和消极禁令，确认判决在合同法全部文件中没有出现；全书只在 [[conlaw:B.2]]、[[civpro:A.2]]、[[civpro:A.10]]、[[civpro:K.2]]、[[civpro:N.1]] 从可诉性、管辖、回避、陪审权、既判力的角度讲过（术语已统一为“确认判决”）。建议在 H.11「抗辩」小节之后、各 trap 之前增设小标题「确认判决」，规则框末尾中英文各加一句，不必改节名。应写入：（1）定义和依据。确认判决（declaratory judgment）由法院宣告当事人在合同下的权利、义务和其他法律关系，不命令任何一方给付或作为。联邦依据是 `28 U.S.C. § 2201(a)`：在其管辖范围内的现实争议案件（a case of actual controversy）中，法院可以宣告请求宣告的利害关系人的权利和其他法律关系，不论是否请求或能否请求进一步的救济；宣告具有终局判决的效力。各州大多采用《统一确认判决法》（Uniform Declaratory Judgments Act），合同可以在违约之前或之后请求法院解释。（2）要点。① 须有现实争议：利益对立的当事人之间有实质的、足够紧迫和现实的争议（*Maryland Casualty Co. v. Pacific Coal & Oil Co.*；*Aetna Life Ins. Co. v. Haworth*）；双方尚无分歧而请法院预先审阅合同的，属于咨询意见（见 [[conlaw:B.2]]）。② 不要求已经违约或已有损害：*MedImmune, Inc. v. Genentech, Inc.*（2007 年）中，被许可人照付许可费，同时请求确认自己不欠许可费，法院认定存在现实争议，当事人不必先违约或先解除合同。③ 不要求普通法救济不足，这与特定履行和禁令不同：`FRCP 57` 规定，另有充分的救济不妨碍作出本来适当的确认判决，法院可以命令尽快开庭。④ 是否宣告由法院裁量（条文用 may；*Wilton v. Seven Falls Co.*，见 [[civpro:A.10]]）；确认判决本身既不是普通法救济也不是衡平法救济，陪审权看基础争议的性质（见 [[civpro:K.2]]）。⑤ 可以单独请求，也可以与损害赔偿、特定履行、禁令一并或择一请求；宣告之后对方仍不履行的，法院可以经合理通知和听审给予进一步的必要或适当的救济（`28 U.S.C. § 2202`）；只请求确认的判决不妨碍日后另行请求赔偿或禁令（见 [[civpro:N.1]]）。（3）合同纠纷中的用途：合同是否成立、有效、可否强制执行（例如竞业禁止条款，见 [[C.8]]）；条款的解释（典型是保险人请求确认保单不承保某一事故、自己没有抗辩义务）；拟采取的行为是否违约，一方是否有权中止履行或解除合同（对方的违约是否重大、条件是否成就、不可抗力条款是否适用）；义务是否已因履行不可行、目的落空或清偿而解除。（4）与本科其他规则的衔接：一方认定对方重大违约或预期违约而自行停止履行，判断错了，自己就成了违约方（见 [[E.1]]、[[E.10]]、[[E.10(a)]]）；确认判决让他一边继续履行，一边取得有拘束力的答案。（5）例题：供货合同订有不可抗力条款，港口罢工后卖方认为可以停止发货，买方来函称停发即索赔；卖方继续发货，同时起诉请求确认罢工属于条款所列事由。分析：双方立场对立，争议现实而紧迫，法院可以受理并宣告；卖方不必先停发货，也不必证明金钱赔偿不足。对照：双方没有任何分歧，一方只想请法院确认合同整体有效的，没有现实争议，法院不受理。（6）trap：选项说对方尚未违约或原告尚未受损所以法院不能受理，是错的，有现实争议即可；说须证明普通法救济不足，也是错的，那是特定履行和禁令的要件；确认判决只宣告权利，本身不命令给付。（7）规则框英文可用：A court may also declare the parties' rights and obligations under a contract when an actual controversy exists, whether or not a breach has occurred or further relief is sought (28 U.S.C. § 2201; Uniform Declaratory Judgments Act). （8）加州框可加一句：`Cal. Code Civ. Proc. § 1060` 允许合同当事人在义务被违反之前请求宣告权利义务，`§ 1061` 允许法院在宣告并非必要或适当时拒绝（加州条文和《统一确认判决法》的条号无法在 LII 核对，补写时请对照原文）。",
+   "evidence": "Grep 合同法全部 21 个文件：declaratory、确认判决、确认之诉、宣告判决、宣告性、确认性救济、§ 2201、Rule 57 均 0 处（2027-01-02 06:27 UTC 复查）。通读 H-2.md 第 438–672 行（H.11），只有特定履行、消极禁令和衡平法抗辩。本书其他科目已有的位置：conlaw/B-1.md 第 674–683 行，civpro/A-1.md 第 542–577 行，civpro/A-3.md 第 701 行，civpro/K-1.md 第 638 行，civpro/N-1.md 第 441 行。已在 Cornell LII 核对：/uscode/text/28/2201、/uscode/text/28/2202、/rules/frcp/rule_57（现行文本为 2007 年 12 月 1 日生效的重述版，此后没有修订；1937 年咨询委员会注释写明书面文件可以在违约之前或之后请求解释）、/supremecourt/text/515/277（Wilton）、/300/227（Aetna）、/312/270（Maryland Casualty）、/supremecourt/text/05-608（MedImmune）。",
+   "lens": "mbe"
+  },
+  {
+   "file": "H-2",
+   "code": "H.11",
+   "topic": "特定履行：要件没有可以直接写进答卷的英文表述",
+   "kind": "thin",
+   "severity": "medium",
+   "detail": "特定履行是加州 Contracts/Remedies 论述题里最公式化的一段，答卷要逐项过要件。H.11 的内容本身完整（“六项条件”、三类合同、两类抗辩、加州条文都在），但规则框的中英文都只写了一般原则（赔偿充分则不判令；土地、独特货物、个人服务），没有列要件；六项条件只有中文，英文只零星给了 inadequate legal remedy、ready, willing, and able、mutuality of remedy 三个词，feasibility of enforcement、definite and certain terms、undue hardship 这些答卷用语全科都没有。需要补的是英文要件句：\n(1) 在“六项条件”的列表之后加一条（顺序与中文六项一致；规则框的英文也可相应补足）：\n> Specific performance requires that (1) the contract is valid and its terms are definite and certain enough for the court to frame an order; (2) the plaintiff has performed, or is ready, willing, and able to perform, and every condition of the defendant's duty has occurred or been excused; (3) the remedy at law is inadequate; (4) enforcement is feasible; (5) no defense applies; and (6) the defendant's receipt of the agreed exchange can be secured (the modern form of mutuality of remedy). The remedy is discretionary.\n(2) 在相应段落之后各补一句：\n- 确定性：> Specific performance will not be granted unless the terms of the contract are sufficiently certain to provide a basis for an appropriate order (Restatement (Second) § 362).\n- 普通法救济不足：> Damages are inadequate when the loss cannot be proved with reasonable certainty, when a money award could not procure a suitable substitute, or when an award of damages could not be collected (Restatement (Second) § 360). Land is always treated as unique.\n- 执行可行：> A court will refuse specific performance if enforcement or supervision would impose burdens disproportionate to the advantages gained (Restatement (Second) § 366), as with construction or other long-continuing performance; the court must also have jurisdiction over the defendant or over the land.\n- 对待履行有保障：> Under the older rule of mutuality of remedy, a plaintiff could obtain specific performance only if the defendant could have obtained it against the plaintiff. Modern courts ask instead whether the defendant's receipt of the agreed exchange can be secured, as by conditioning the order on the plaintiff's payment (Restatement (Second) § 363).\n- 抗辩：> Unclean hands, laches, and unfairness or undue hardship (Restatement (Second) § 364) bar only equitable relief, so the plaintiff may still recover damages; contract defenses such as the statute of frauds, mistake, or misrepresentation bar any enforcement of the contract.\n(3) 可选：加州框现有 §§ 3387、3390、3391、3423 和 Lab. Code § 2855，可以补上与第 1、2、6 项条件对应的条文，使六项条件都有加州出处：`Cal. Civ. Code § 3390` 所列不得强制履行的情形包括条款不够确定；`§ 3392`（请求方须已充分、公平地履行己方的先决条件，欠缺轻微并且可以补偿的除外）；`§ 3386`（对待履行本身不能强制执行的，只要已经实质履行或者其履行有保障，仍可判令特定履行，即现代的相互性规则）。这三条是按通说转述的，本环境查不到加州法典原文，补写时再核对。",
+   "evidence": "通读 H-2.md 第 438–671 行：规则框英文（第 443 行）只有一般原则；第 465–474 行六项条件、第 598–638 行抗辩都只有中文。对 content/contracts/*.md 做 grep：feasib、definite and certain、security of performance、undue hardship 均为 0 处；mutuality 只有 H-2.md 第 474 行一处括注；hardship 只出现在 B-3.md 第 199 行（§ 2-207 的 surprise or hardship）和 E-2.md 第 1446 行的小标题，与特定履行无关。H-2.md 除 8 个规则框外没有任何以 > 开头的英文规则句。",
+   "lens": "essay"
+  },
+  {
+   "file": "H-2",
+   "code": "H.11",
+   "topic": "诉讼期间的临时救济（临时限制令、初步禁令）和以禁令执行不作为约定：合同法全科没有，也没有指向 civpro F.1–F.3 的链接",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "加州的合同题常与救济合出：卖方准备把土地或独特货物转卖给第三人，或者对方正在违反竞业、保密、独家约定，题目问原告在判决之前和判决时能得到什么衡平法救济。H.11 只讲终局的特定履行和个人服务合同的消极禁令；C.8 讲竞业约定是否有效，救济只有图里一句“通常以禁令执行”。全科没有临时限制令和初步禁令，也没有指向民事诉讼 F 章的链接。不需要重讲程序，建议在 H.11“抗辩”小标题前后加一个小标题“诉讼期间的临时救济 | Provisional Relief Pending Suit”，四五句并附链接：\n1. 判决之前，原告可以先申请临时限制令（temporary restraining order），再申请初步禁令（preliminary injunction），禁止被告在诉讼期间处分标的或者继续违反不作为约定，把现状保持到判决（条件、通知、担保和期限见 [[civpro:F.1]]、[[civpro:F.2]]）。土地买卖的买方还可以登记未决诉讼通知（lis pendens，见 [[property:H.7]]）。\n2. 初步禁令的四项条件放到合同案件里：实体上很可能胜诉，即合同有效、被告已经违约或者即将违约；不发禁令很可能受不可弥补的损害，这与特定履行的“普通法救济不足”是同一个问题（标的独特，或者商誉、客户关系的损失无法计算）；双方困难权衡对原告有利；禁令符合公共利益。\n> Pending trial, a party seeking specific performance or an injunction may obtain a temporary restraining order and then a preliminary injunction to preserve the status quo, on a showing of likely success on the merits, likely irreparable harm, a favorable balance of hardships, and consistency with the public interest.\n3. 终局的禁令：被违反的是不作为义务（竞业禁止、保密、独家约定）的，法院可以发禁令禁止违约，条件与特定履行平行：约定有效（竞业约定的合理性见 [[C.8]]）、金钱赔偿不足、执行可行（禁止性的命令比强制履行容易监督）、没有衡平法抗辩（`Restatement (Second) § 357(2)`；永久禁令的一般条件见 [[civpro:F.3]]）。\n> An injunction against breach of a contract duty may be granted when the duty is one of forbearance, or when the duty is one to act and specific performance would be denied only for reasons that do not apply to an injunction (Restatement (Second) § 357(2)).\n4. C.8 图注“通常以禁令执行”处加“见 [[H.11]]”。",
+   "evidence": "对 content/contracts/*.md 做 grep：preliminary injunction、temporary restraining、初步禁令、临时限制令、civpro:F 均为 0 处；“禁令”在合同法里只用于 H.11 的消极禁令（H-2.md 第 548–554、650–651、663 行）、H.10（第 357 行）和 C-2.md 第 973 行的图注。civpro/F-1.md 已有 F.1 初步禁令（第 71 行）、F.2 临时限制令（第 329 行）、F.3 永久禁令（第 625 行）及各自的加州框；torts/A-2.md 第 1203、1225 行有指向它们的链接；property/H-2.md 第 412 行（H.7）只讲登记合同、占有和 lis pendens 三种防止卖方另卖的办法。",
+   "lens": "essay"
+  },
+  {
+   "file": "H-2",
+   "code": "H.12",
+   "topic": "cancellation 写作“取消”，与 E.13“因违约解除”、H.17“解除合同”不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H-2.md 第 819 行：“UCC 用的词是‘取消’（cancellation）：一方因对方违约而终止合同，并保留就违约请求赔偿的权利（UCC § 2-106(4)）。买方正当地拒收或者撤销受领之后，就可以取消合同。”第 799 行：“可以取消合同、取回已付的价款……‘取消’或‘撤销’合同的表示……（§ 2-720）”。E.13 把 cancellation 定为“因违约解除”（加粗），并把 termination 定为“终止”（不是因为对方违约而结束合同）；H.17 写“解除合同（cancellation）”；E.3(b) 讲同一项买方救济写“他可以解除合同，取回已付的价款”。应把第 799、819 行的“取消”统一为“因违约解除”（行文中可简称“解除合同”），例如：“UCC 用的词是‘因违约解除’（cancellation）：一方因对方违约而结束合同，并保留就违约请求赔偿的权利”；“买方正当地拒收或者撤销受领之后，可以解除合同、取回已付的价款，并同时请求损害赔偿”；§ 2-720 的引语改为“‘因违约解除’或‘撤销’合同的表示”。“一方因对方违约而终止合同”中的“终止”也应换成“结束”，避免与 E.13 的 termination 混淆。",
+   "evidence": "H-2.md 第 799、819 行；E-3.md 第 1182 行；H-3.md 第 276 行；E-1.md 第 761、1169 行（“解除合同”）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "H-2",
+   "code": "H.8",
+   "topic": "forfeiture 写作“没收”，E.6 的加粗定义是“丧失”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "H-2.md 第 15 行：“UCC § 2-718(2) 的出发点是防止没收（forfeiture）”。E.6 的加粗定义是“丧失（forfeiture）”。两处都带英文括注而译名不同。与 C.7 一并统一，建议改为“防止丧失（forfeiture）”，即防止违约的买方丧失全部预付款。",
+   "evidence": "H-2.md 第 15 行；E-2.md 第 471 行（加粗定义）。全科 grep“forfeiture|没收”核对。",
+   "lens": "consistency"
+  }
+ ],
+ "E-3": [
+  {
+   "file": "E-3",
+   "code": "E.13",
+   "topic": "账目确认（account stated，Restatement (Second) § 282）没有列入义务解除的方式",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "E.13 的四种方式（免除、合意解除、替代合同、不起诉约定）和节末「义务消灭的各种途径」都没有账目确认（account stated）。它是传统合同法和各家 MBE 备考提纲在义务的解除项下固定列出的一种方式，Restatement (Second) of Contracts § 282 有专条。建议在「不起诉约定」之后加小标题「账目确认」，并在节末的途径图和列表中加一项。应写入：（1）定义（`§ 282(1)`）：债务人和债权人对一个列明的数额表示同意，承认它是对债务人欠款的正确计算。前提是双方此前有过交易、已经存在债权债务关系（通常是多笔往来）；账目确认不能凭空创设债务。（2）同意可以默示：一方收到对方寄来的账单或对账单，在不合理的长时间内保留而不提出异议的，视为同意（`§ 282(1)` 第二句）。（3）效力。按重述（`§ 282(2)`），账目确认本身不解除任何义务；它是双方对账单所载事实的自认，也是债务人按所列数额付款的允诺。债权人因此可以直接依确认的余额起诉，不必逐笔证明原来的交易；债务人可以证明计算错误或欺诈来推翻它。传统判例和不少备考提纲的说法更强：确认的余额构成一项新的合同，原来各笔交易上的请求权并入其中而消灭。两种说法在选择题中的结论相同：债权人可以按确认的余额请求，债务人不能事后再逐笔争执，除非证明错误或欺诈。（4）形式：原则上不要求书面；原交易中有属于反欺诈法范围的，传统规则要求账目确认也有书面。（5）与相邻制度的区别：替代清偿协议与清偿（见 [[E.11]]）是债权人同意接受不同于原债务的履行，以较小的数额了结债务时须有真实争议或其他对价；账目确认不改变债务，只把已有债务的数额固定下来，不以存在争议为前提。替代合同是以新合同取代旧债务；按重述，账目确认不消灭旧债务。（6）例题：批发商与零售店全年有十几笔赊销往来，年底批发商寄出对账单，列明余额 18,400 美元；零售店收到后四个月没有任何表示，之后拒绝付款，要求批发商逐笔证明交货。分析：零售店长期保留对账单而不提出异议，构成同意；批发商可以依账目确认请求 18,400 美元，零售店除非证明账目有计算错误或欺诈，不能再逐笔争执。（7）英文可用：An account stated is a manifestation of assent by debtor and creditor to a stated sum as an accurate computation of an amount due the creditor; retaining a statement of account without objection for an unreasonably long time manifests assent. It operates as an admission and as the debtor's promise to pay (Restatement (Second) § 282).",
+   "evidence": "Grep 合同法 21 个文件：account stated、账目确认、结算确认、对账单、结算单、§ 282 均 0 处（06:27 UTC 复查）。通读 E-3.md 第 1042–1240 行（E.13）：四种方式、节末的途径图和五类列表、破产免责与时效届满的补充说明，都没有这一项。Cornell LII 的 /wex/account_stated 与上述内容一致（寄出账单后合理期间内不提异议即默示同意；可以欺诈、错误推翻）。LII 不收录重述，§ 282 的条文是凭记忆转述的，补写时请对照原文。content/scope/contracts.txt 的加州范围在 Discharge 项下也没有列这一项，所以定为 low。",
+   "lens": "mbe"
+  },
+  {
+   "file": "E-3",
+   "code": "E.10(a)",
+   "topic": "UCC § 2-702(1) 的 insolvent 写作“资不抵债”，与 H.17(a) 的“无力清偿”不一致，范围被写窄",
+   "kind": "wrong",
+   "severity": "medium",
+   "detail": "E-3.md 第 551 行写：“对方资不抵债。卖方发现买方资不抵债的，可以拒绝交货，除非买方支付现款（UCC § 2-702(1)，见 [[H.17(a)]]）。”第 230 行（E.10）写“破产或者资不抵债本身也不是拒绝履行”。H.17(a) 对同一条文的 insolvent 定为“无力清偿”（加粗定义），列出 UCC § 1-201(b)(23) 的三种情形（停止在通常业务中清偿债务；到期债务无力清偿；破产法意义上的资不抵债），并明言“这一概念比资不抵债宽。资产大于负债但现金流断裂、付不出到期债务的买方，同样无力清偿”。H.17(a) 对 § 2-702(1) 的表述也更完整：“可以拒绝交货，除非买方支付现款，并付清该合同项下此前已经交付的货物的价款；货物在途的，可以停止交付”。E-3 应改为：“对方无力清偿。卖方发现买方无力清偿的，可以拒绝交货，除非买方支付现款并付清该合同项下此前已交付货物的价款（UCC § 2-702(1)，见 [[H.17(a)]]）。”第 230 行相应改为“破产或者无力清偿本身也不是拒绝履行”（Restatement (Second) § 252 对 insolvency 的定义同为上述三种情形）。",
+   "evidence": "E-3.md 第 230、551 行；H-3.md 第 624 行（加粗定义）、第 639–647 行（三种情形及“比资不抵债宽”）、第 651 行（§ 2-702(1) 的完整表述）；H-1.md 第 64 行章首图也用“无力清偿”。译名表未收录 insolvent。全科 grep“资不抵债|无力清偿”核对。",
+   "lens": "consistency"
+  },
+  {
+   "file": "E-3",
+   "code": "E.13",
+   "topic": "UCC § 2-720 的引语“‘解除’‘取消’”与同节 cancellation=因违约解除的定义及 H.12、H.17 的转述不一致",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "E-3.md 第 1142 行：“货物买卖中，‘解除’‘取消’之类的用语，除非明确表示了相反的意思，不解释为放弃此前违约所产生的赔偿请求（UCC § 2-720）。”§ 2-720 的原文是 expressions of “cancellation” or “rescission”。同一节第 1182 行把 cancellation 定为“因违约解除”；全书把 rescission 译为“撤销合同”（译名表）或“合意解除”（mutual rescission）。H.17 转述同一条写“‘解除’‘撤销’”，H.12 写“‘取消’或‘撤销’”。三处说法各不相同，应统一。建议本行改为：“货物买卖中，‘因违约解除’（cancellation）、‘撤销’或‘合意解除’（rescission）之类的用语，除非明确表示了相反的意思，不解释为放弃此前违约所产生的赔偿请求（UCC § 2-720）。”",
+   "evidence": "E-3.md 第 1142、1182 行；H-3.md 第 276 行；H-2.md 第 799 行；glossary/contracts.tsv 第 186 行（Mutual Rescission=合意解除）、第 249 行（Rescission=撤销合同）。",
+   "lens": "consistency"
+  }
+ ],
+ "B-2": [
+  {
+   "file": "B-2",
+   "code": "B.2(a)",
+   "topic": "拍卖中卖方出价（shill bidding）的规则 UCC § 2-328(4) 缺失",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "B.2(a)「拍卖」讲了 `UCC § 2-328` 第 (2)、(3) 款（落槌成交、落槌同时的出价、附保留与无保留、竞买人撤回出价），没有第 (4) 款卖方出价的规则。建议在「竞买人撤回出价，不使此前的出价恢复效力……」一段之后补一段：（1）`§ 2-328(4)`：拍卖师明知而接受代表卖方的出价，或者卖方自己出价、安排他人出价（shill bidding），而事先没有通知保留了这种出价的自由的，买受人可以选择撤销这笔买卖，或者按成交之前最后一个善意出价（last good faith bid）的价格取得货物。卖方事先声明保留出价权的，出价合法。这一款不适用于强制出售（forced sale，例如司法拍卖）中的出价。条文原文：If the auctioneer knowingly receives a bid on the seller's behalf or the seller makes or procures such a bid, and notice has not been given that liberty for such bidding is reserved, the buyer may at his option avoid the sale or take the goods at the price of the last good faith bid prior to the completion of the sale. This subsection shall not apply to any bid at a forced sale. （2）例：拍卖没有声明卖方可以出价。甲出价 800 美元，卖方安排的人抬到 1,000 美元，甲再出 1,100 美元后落槌。甲事后得知实情，可以撤销买卖，也可以按 800 美元买下，即卖方一侧的出价介入之前最后一个善意出价。（3）货物以外的财产的拍卖，普通法的结论相近：卖方暗中安排抬价是对竞买人的欺诈，*Veazie v. Williams*（1850 年）撤销了被虚假出价抬到 40,000 美元的成交，让买受人按自己最后一个真实出价 20,000 美元保留财产。（4）可顺带一句第 (1) 款：货物分批（lot）拍卖的，每一批是一笔独立的买卖。",
+   "evidence": "Grep 合同法 21 个文件：2-328(4)、shill、托儿、卖方出价/竞买/抬价、forced sale、强制拍卖均 0 处（06:27 UTC 复查）；B-2.md 第 192–232 行（拍卖）以及 B-1.md 第 99 行、P1-1.md 第 215 行提到拍卖之处只涉及第 (2)、(3) 款。条文已在 Cornell LII /ucc/2/2-328 逐字核对；*Veazie v. Williams* 的判决主文在 /supremecourt/text/49/134 核对。",
+   "lens": "mbe"
+  },
+  {
+   "file": "B-2",
+   "code": "B.2(d)",
+   "topic": "加州框称要约与承诺的“其余规则”与通行规则一致，与 B.4 加州框所说的撤销发出生效相矛盾",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "B.2(d) 末尾的加州框在讲完选择权的行使时点之后写：“要约与承诺的其余规则，加州民法典的规定与通行规则一致：要约在承诺传达给要约人之前可以随时撤销（`Cal. Civ. Code § 1586`）……”。B.4 的加州框却写“加州有两点与多数规则不同”，第二点是 `Cal. Civ. Code § 1587` 规定撤销通知按 `§ 1583` 的方式传达，通说据此认为撤销在发出时生效；通行规则（B.2(c) 规则框）是到达时生效。B.4 的说法是对的，B.2(d) 这一句说得过满。应当把这一段改为“除撤销的生效时点外，其余规则与通行规则一致”，并写明：按 §§ 1587、1583 的通说，加州的撤销通知发出时生效，通行规则是到达时生效（见 [[B.4]]）；论述题仍按到达生效作答。框末的英文可以写：\n> California follows the general rules of offer and acceptance with two exceptions: notice exercising an option is effective on dispatch (*Palo Alto Town & Country Village, Inc. v. BBTC Co.*), and Cal. Civ. Code §§ 1583 and 1587 are read to make a revocation effective on dispatch rather than on receipt.\nB.2(c) 讲撤销到达生效的段落之后也可以加一句“加州的不同规定见 [[B.4]] 的加州框”。",
+   "evidence": "B-2.md 第 864–872 行（第 871 行为该句）；B-3.md 第 502–504 行（第 503 行）；B.2(c) 规则框英文为 A revocation takes effect when the offeree receives it。两处今天都重新 grep 确认过。",
+   "lens": "essay"
+  },
+  {
+   "file": "B-2",
+   "code": "B.2(d)",
+   "topic": "加州块称要约与承诺的其余规则与通行规则一致，与 B.4 加州块（撤销发出时生效）矛盾",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "B-2.md 第 871 行（B.2(d) 的 :::ca 块末段）写：“要约与承诺的其余规则，加州民法典的规定与通行规则一致：要约在承诺传达给要约人之前可以随时撤销（Cal. Civ. Code § 1586）……”即除选择权的行使时点外加州没有差别。B.4 的 :::ca 块（B-3.md 第 503 行）却写“加州有两点与多数规则不同”，第二点是 Cal. Civ. Code § 1587 规定撤销要约的通知按 § 1583 的方式传达，“通说据此认为撤销在发出时生效，而不是到达时生效”。两处对加州撤销生效时点的说法相反。应以 B.4 的具体表述为准改 B-2：把“其余规则……一致”改为“加州另有一点不同：撤销要约的通知依 Cal. Civ. Code § 1587、§ 1583 在发出时生效，通行规则是到达时生效（见 [[B.4]]）。此外的规则与通行规则一致：要约在承诺传达给要约人之前可以随时撤销（§ 1586）；承诺必须是绝对的、不附保留的，附保留的承诺是一项新要约（§ 1585）。”“论述题按通行规则作答”一句保留。",
+   "evidence": "B-2.md 第 864–872 行；B-3.md 第 502–504 行；B-2.md 第 449 行（B.2(c) 规则框：撤销在通知到达受要约人时生效）、B-3.md 第 334、354 行（通行规则）。全科 grep“1586|1587”只有这两处。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-2",
+   "code": "B.2(f)",
+   "topic": "交叉引用 [[B.7]] 应为 [[B.8]]（到期后少还没有对价）",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B-2.md 第 1074 行例题“含糊的答复”分析末句：“到期日当天或者之后才少还的，则没有对价（见 [[B.7]]）。”这条规则（已到期、数额确定、没有争议的债务，部分清偿不构成免除余额的对价；提前清偿才有对价；Foakes v. Beer）写在 B.8 的“债务的减免与延期”；B.7“不构成对价的情形”明言“既存的法律义务留到 [[B.8]] 讨论”。应改为“见 [[B.8]]”。",
+   "evidence": "B-2.md 第 1074 行；B-4.md 第 113、126 行（B.7 把既存义务留到 B.8），第 883–900 行（B.8“债务的减免与延期”，含“提前清偿，哪怕只提前一天”）。",
+   "lens": "consistency"
+  },
+  {
+   "file": "B-2",
+   "code": "B.2(c)",
+   "topic": "general offer 在 B.2(c) 写作“公开要约”，译名表和 B.2(a) 作“一般要约”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "B-2.md 第 488 行（图中标签“公开要约”）、第 554 行（小标题“公开要约的撤销”）、第 563 行（图题“公开要约的撤销方式与效力”）。这里讲的是 Restatement (Second) § 46（Revocation of General Offer）和 Shuey v. United States。译名表 General Offer=一般要约；同一文件的 B.2(a)（第 142 行加粗定义、第 169 行）和 B 章概览都写“一般要约”。三处改为“一般要约”（小标题“一般要约的撤销”，图题“一般要约的撤销方式与效力”）。",
+   "evidence": "glossary/contracts.tsv 第 116 行；B-2.md 第 142、169、488、554–556、563 行；B-1.md 第 99 行。",
+   "lens": "consistency"
+  }
+ ],
+ "B-3": [
+  {
+   "file": "B-3",
+   "code": "B.5",
+   "topic": "员工手册和雇主做法构成事实默示合同：B.6 指向 B.5，B.5 却没有相应内容",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "B.6「期限不定的合同」写明任意雇佣的推定可以被员工手册或者雇主的一贯做法构成的事实默示约定推翻，并指向 [[B.5]]；但 B.5 全节没有员工手册或雇主做法的内容，指引落空（“手册”一词全科只出现这一次）。这是 NCBE 大纲 I.A.3（implied-in-fact contract）在雇佣关系中的典型适用。建议在 B.5 补一小段和一个例子：（1）多数州承认，员工手册或人事制度中足够确定的承诺（例如只因正当理由解雇、解雇前须经过几级处分程序），发给雇员之后可以成为雇佣合同的内容。通行的解释是单务合同：手册是要约，雇员知悉后继续工作既是承诺也是对价（*Pine River State Bank v. Mettille*；*Woolley v. Hoffmann-La Roche, Inc.*；*Toussaint v. Blue Cross & Blue Shield of Michigan*）。（2）限制：泛泛的政策宣示、愿景式的表述不够确定，不构成允诺；手册以醒目的方式声明本手册不构成合同、雇佣仍为任意雇佣的，通常不产生合同上的约束（*Woolley*）；双方签有写明可以随时解雇的书面合同的，不能用默示约定推翻。少数州不承认手册的合同效力。（3）例：公司手册写明，试用期满的员工非因正当理由不被解雇，解雇前须经书面警告和复核；手册没有免责声明。工作五年的仓库主管未经任何程序被解雇。分析：在多数州，主管可以主张公司违反了事实默示的合同条款；手册首页如有醒目的免责声明，结论相反。（4）加州框可加一句：*Foley v. Interactive Data Corp.* 承认可以用雇主的人事制度和做法、雇员的工作年限、雇主对继续雇用的保证、行业惯例来证明只因正当理由解雇的事实默示约定；*Guz v. Bechtel National, Inc.* 认为单凭工作年限、加薪和升迁不够，签字的书面任意雇佣条款不能被默示约定推翻（E.5 的加州框已引 *Guz*）。判例名称凭记忆给出，LII 不收录州法院判决，补写时请核对。",
+   "evidence": "Grep 合同法 21 个文件：手册 只有 B-3.md 第 991 行一处；handbook、personnel、employee manual、Pine River、Toussaint、Woolley 均 0 处；在 B-3.md 第 598–777 行（B.5）检索 雇、解雇、正当理由、一贯、惯常、政策，与雇佣有关的只有合同到期后照常上班的续订例子和 *Feinberg* 的表格条目。",
+   "lens": "mbe"
+  }
+ ],
+ "H-1": [
+  {
+   "file": "H-1",
+   "code": "H.1",
+   "topic": "土地卖方违约的损害赔偿：卖方善意时的英国规则与美国规则没有提示，也没有指向 property:H.4",
+   "kind": "thin",
+   "severity": "low",
+   "detail": "H.1 各类合同的期待损害表中，「土地的卖方违约」一行只写“违约时的市场价值 − 合同价款，并返还已付款项”，没有卖方善意时的多数与少数分歧，也没有指向不动产法；同表「土地的买方违约」一行已经指向 [[property:H.8]]。这一分歧本书在 [[property:H.4]] 已经讲清楚，合同法这里只需在该行的说明栏补一句并加交叉引用，不必展开：卖方因产权瑕疵不能过户而本人善意的，约半数州采英国规则（English rule，*Flureau v. Thornhill*），买方只能取回已付价款和利息，另加查阅产权等费用，不赔差价；其余州采美国规则（American rule），不问卖方是否善意都赔差价；卖方恶意（明知瑕疵而签约、能补正而不补正）的，两种规则下都赔差价（见 [[property:H.4]]）。题目没有交代卖方善意的，按差价公式作答。表述与 property/H-1.md 第 882–907 行保持一致。",
+   "evidence": "Grep 合同法 21 个文件：Flureau、property:H.4 均 0 处；英国规则/English rule 只出现在 G-2.md 第 858、879 行（重复转让）、H-1.md 第 446 行（出租人交付占有）和 H-3.md（律师费的美国规则）。H-1.md 第 269–270 行是该表的两行。property/H-1.md 第 882–912 行（H.4）已有完整说明和例题。",
+   "lens": "mbe"
+  },
+  {
+   "file": "H-1",
+   "code": "H",
+   "topic": "章首加州框称本章加州的特别规定“集中在两处”，与本章其余九个加州框不符",
+   "kind": "contradiction",
+   "severity": "low",
+   "detail": "H 章章首（H.1 之前）的加州框题为“本章涉及加州法的两处”，正文说“加州的特别规定集中在两处”（保险人恶意拒赔的惩罚性赔偿、诉讼时效）。但本章另有九个加州框，其中几处恰恰是加州与通行规则不同、论述题可能用到的：H.10（`Cal. Civ. Code § 1671(b)` 条款推定有效、由主张无效的一方举证并以订约时为准；`§ 1671(c)–(d)` 消费者合同和住宅租赁中的违约金原则上无效；`§§ 1675–1677` 住宅买卖定金 3%）、H.11（`§ 3387` 自住独户住宅的不可推翻推定；`§ 3423` 和 `Cal. Code Civ. Proc. § 526` 消极禁令须有书面合同并达到法定最低报酬；`Cal. Lab. Code § 2855` 七年上限）、H.12（`§ 1692` 撤销与损害赔偿不必二选一）、H.13（`§ 3399` 明列对方知道或怀疑的单方错误）、H.16（`§ 1717` 律师费条款一律双向适用）。章首框应当改成与各节一致的索引，标题去掉“两处”，例如：“本章按通行规则作答。加州有成文规定或者与通行规则不同、论述题值得一提的有：约定违约金（[[H.10]]）、特定履行和消极禁令（[[H.11]]）、撤销与赔偿可以并用（[[H.12]]）、更正（[[H.13]]）、律师费条款的双向适用（[[H.16]]）、保险人恶意拒赔的侵权责任和惩罚性赔偿（[[H.9]]）、诉讼时效（[[H.20]]）；[[H.3]]、[[H.6]]、[[H.7]] 的加州框是与通行规则一致的条文和判例出处。”原有的时效数字（书面 4 年、口头 2 年、货物买卖 4 年）保留。框末英文可以写：\n> California generally follows the common-law rules of contract remedies and codifies many of them; it differs most notably on liquidated damages in consumer contracts (Cal. Civ. Code § 1671), specific performance of land contracts (§ 3387), reciprocal attorney's fee clauses (§ 1717), and tort liability for an insurer's bad-faith denial of benefits.",
+   "evidence": "H-1.md 第 151–153 行（第 152 行“加州的特别规定集中在两处”）。grep ':::ca'：H-1.md 4 个（章首、H.3 第 720 行、H.6 第 1220 行、H.7 第 1435 行），H-2.md 5 个（H.9 第 236 行、H.10 第 423 行、H.11 第 658 行、H.12 第 833 行、H.13 第 1071 行），H-3.md 2 个（H.16 第 209 行、H.20 第 1469 行）；逐一读过，各框的条文和判例本身无误。",
+   "lens": "essay"
+  },
+  {
+   "file": "H-1",
+   "code": "H.6",
+   "topic": "衡平法上的返还（推定信托、衡平留置权）合同法里完全没有",
+   "kind": "missing",
+   "severity": "low",
+   "detail": "H.6、H.7 讲的都是金钱形式的返还（准合同、按劳计酬），只有一句“给付的是特定财产的，法院在适当的情形可以判令返还原物”。加州的合同/救济交叉题在“返还”项下有时要求区分普通法上的返还和衡平法上的返还；全书没有单独的救济科目，推定信托只在财产法和宪法里各有一句带过。官方合同法大纲在返还项下只列了 quantum meruit，所以这不是高频争点，建议只在 H.6 末尾加一个短的小标题“衡平法上的返还 | Equitable Restitution”，三四句即可：\n- 推定信托（constructive trust）：被告以欺诈、胁迫、错误、违反信义义务等不当方式取得或者保有特定财产，原告能够指认该财产或者追及（tracing）到它的替代物的，法院宣告被告为原告持有该财产，命令移转给原告。财产的增值归原告；原告优先于被告的无担保债权人；对善意有偿买受人不能主张。\n- 衡平留置权（equitable lien）：同样的前提下，法院在被告的财产上为原告的金钱请求设定担保，变卖所得不足的部分可以另取得不足额判决（deficiency judgment）。原告的钱物被用来改良被告原有的财产、不能追及为独立财产的，或者财产已经贬值的，用它而不用推定信托。\n- 在合同案件中的位置：单纯违约通常不成立推定信托，原告只是一般债权人，得到的是损害赔偿或者金钱返还。用得上的情形是：合同因欺诈、错误、胁迫被撤销后请求返还已经移转的特定财产（见 [[H.12]]）；土地的卖方签约后又把土地卖给善意有偿买受人的，有的法院允许买方对卖方取得的价款主张推定信托（衡平转换见 [[property:H.5]]，特定履行见 [[property:H.7]]）；卖方违约时买方以土地担保返还定金的留置权（见 [[property:H.8]]）。\n> A constructive trust requires the defendant to convey to the plaintiff specific property, or its traceable product, that the defendant acquired or retains wrongfully; the plaintiff captures any increase in value and has priority over the defendant's unsecured creditors, but not over a bona fide purchaser for value.\n> An equitable lien is a charge on the defendant's property securing the amount of the plaintiff's claim; it is used when the plaintiff's property improved property the defendant already owned or when the property has fallen in value, and any shortfall may be recovered by a deficiency judgment.\n加州出处可以带一句：`Cal. Civ. Code §§ 2223–2224` 把不当扣留他人之物的人，以及以欺诈、错误、不当影响或其他不当行为取得某物的人，规定为非自愿受托人（involuntary trustee）；条文按通说转述，补写时核对。",
+   "evidence": "对 content/contracts/*.md 做 grep：constructive trust、推定信托、equitable lien、tracing、追及、disgorge 均为 0 处；H-1.md 第 1016–1022 行（H.6“含义”）只提到判令返还原物，第 1385 行（H.7）提到 `Restatement (Third) of Restitution § 39`。“推定信托”全书只在 property/I-2.md 第 862、886 行和 conlaw/O-3.md 第 348 行出现；property/H-2.md 第 634–635 行（H.8）讲了买方留置权和卖方衡平留置权。content/scope/contracts.txt VII.B.1 只列 Restitution: Quantum meruit。",
+   "lens": "essay"
+  }
+ ],
+ "C-3": [
+  {
+   "file": "C-3",
+   "code": "C.10(a)",
+   "topic": "货物买卖合同修改的书面要求（UCC § 2-209(3)）：C.10(a) 的说法与 B.8 相反",
+   "kind": "contradiction",
+   "severity": "medium",
+   "detail": "C-3.md 第 480 行（小标题“合同的修改与解除”）写：“原合同在范围之内、修改后仍在范围之内的，修改同样须有书面。”没有任何限定。B.8“修改的书面要求”对同一条 § 2-209(3) 的说法是：该款有两种读法；增加数量必须有新的书面；只改交货日期或付款时间、数量不变的，“MBE 题目的答案通常采第二种读法，认定口头修改有效”（原书面已载明数量，仍满足 § 2-201）；价款的修改“稳妥的答案是需要”。B.8 的例题（4 万美元钢笔买卖口头推迟付款）认定口头修改有效，按 C-3 现在的写法结论正好相反。应以 B.8 为准改写 C-3 这一句：普通法合同（土地、一年条款、保证等）修改后仍在范围之内的，修改须有书面（Restatement (Second) § 149）；货物买卖依 UCC § 2-209(3)，修改后价款达到 500 美元的，增加数量的修改必须有新的书面，否则只能按原书面所载数量执行；只改交货日期、付款时间而数量不变的，考试答案通常认定口头修改有效；改价款的，稳妥的答案是须有书面；详见 [[B.8]]。450→600 美元、600→450 美元两个例子与 B.8 的表一致，可以保留。",
+   "evidence": "C-3.md 第 478–484 行原文；B-4.md 第 1030–1046 行（两种读法和“货物买卖合同的修改是否需要新的书面”表）、第 1048–1052 行例题“口头推迟付款的钢笔买卖”、第 1197–1199 行易错点。另查 D-1.md 第 144、155 行（只说“可能不生效”，并指向 B.8，不矛盾），全科 grep“口头修改”“2-209(3)”无其他绝对化表述。",
+   "lens": "consistency"
+  }
+ ],
+ "G-2": [
+  {
+   "file": "G-2",
+   "code": "G.4(c)",
+   "topic": "转让通知后的修改须 in good faith：写作“善意地”，译名表 Good Faith=诚信",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "G-2.md 第 678 行：“转让人与债务人善意地按照合理的商业标准所作的修改或者替代，对受让人仍然有效”；第 686 行例题分析：“业主与承包商善意地按商业上合理的方式修改合同”。这里对应 Restatement (Second) § 338(2) 和 UCC § 9-405(a) 的 good faith，是 UCC 的定义用语（事实上诚实并遵守公平交易的合理商业标准）。译名表 Good Faith=诚信；B.8 讲货物买卖合同的修改时写“出于诚信的修改”。本章其他地方的“善意”指受让人不知情（bona fide），可以不动；这两处应改为“诚信地并按照合理的商业标准所作的修改或者替代”“诚信地按商业上合理的方式修改合同”。",
+   "evidence": "G-2.md 第 678、686 行；glossary/contracts.tsv 第 117 行；B-4.md 第 989 行；D-2.md 第 604 行（诚信的定义）。",
+   "lens": "consistency"
+  }
+ ],
+ "C-2": [
+  {
+   "file": "C-2",
+   "code": "C.7",
+   "topic": "forfeiture 写作“没收”，E.6 的加粗定义是“丧失／不成比例的丧失”",
+   "kind": "wrong",
+   "severity": "low",
+   "detail": "C-2.md 第 838 行（图：“拒绝返还将造成不成比例的没收”）、第 851 行（“不成比例的没收。拒绝返还造成的损失与违法的程度极不相称的，法院也可以准许返还”，对应 Restatement § 197 的 disproportionate forfeiture）、第 909 行（C.8 图：“不执行将造成的没收”，对应 § 178(2)(b)）。E.6 把同一英文术语加粗定义为“丧失（forfeiture）”“不成比例的丧失（disproportionate forfeiture）”，E-1、E-2、H-1 的加州部分也写“丧失”。同一术语全书应只用一个译名；译名表未收录，建议以 E.6 的定义为准，把这三处改为“不成比例的丧失”“不执行将造成的丧失”。",
+   "evidence": "C-2.md 第 838、851、909 行；E-2.md 第 313、469–484、519–520、740–741、778 行；E-1.md 第 471 行；H-1.md 第 1436 行。",
+   "lens": "consistency"
+  }
+ ]
+}
