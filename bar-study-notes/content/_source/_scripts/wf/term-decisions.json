@@ -1,0 +1,2015 @@
+[
+ {
+  "en": "original jurisdiction",
+  "zh": "初审管辖",
+  "deprecated": [
+   "原审管辖"
+  ],
+  "find": [
+   "原审管辖"
+  ],
+  "subjects": [
+   "conlaw"
+  ],
+  "reason": "既定译名。conlaw A-1、B-1、E-1 还留有旧写法“原审管辖”，全部改为“初审管辖”。"
+ },
+ {
+  "en": "recklessness / recklessly",
+  "zh": "鲁莽",
+  "deprecated": [
+   "轻率"
+  ],
+  "find": [
+   "轻率"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "既定译名。criminal 正文里的“轻率”经逐章抽查都是 reckless 义（包括 Franks 案的“轻率地不顾真相”），统一改“鲁莽”；术语表 Recklessly、Reckless Crime 两行相应改。只在 criminal 里查找：civpro 的“轻率”是 frivolous，torts C-4“轻率、鲁莽的程度”是普通用语，都不改。"
+ },
+ {
+  "en": "reckless disregard (for the truth)",
+  "zh": "鲁莽漠视",
+  "deprecated": [
+   "轻率漠视"
+  ],
+  "find": [
+   "轻率漠视",
+   "只有轻率的人才会传播"
+  ],
+  "subjects": [
+   "conlaw",
+   "criminal",
+   "torts"
+  ],
+  "reason": "reckless 既定为“鲁莽”，actual malice 里的 reckless disregard 随之改“鲁莽漠视”（“对真假的鲁莽漠视”）；“只有轻率的人才会传播”改“只有鲁莽的人才会传播”。conlaw 术语表 Reckless Disregard for the Truth 一行相应改。"
+ },
+ {
+  "en": "initial aggressor / first aggressor",
+  "zh": "最初侵害人",
+  "deprecated": [
+   "最初的挑衅者",
+   "挑衅者（指 aggressor 时）",
+   "先动手的一方"
+  ],
+  "find": [
+   "最初的挑衅者",
+   "挑衅者须先恢复防卫权",
+   "非致命武力的挑衅者",
+   "不是挑衅者，按一般规则判断",
+   "没有人成为挑衅者",
+   "没有人是挑衅者",
+   "把挑衅者规则绝对化",
+   "所以对方是挑衅者",
+   "言语不构成挑衅者意义上的侵害",
+   "住宅推定与挑衅者",
+   "丙其实是挑衅者",
+   "先动手的一方**（first aggressor）",
+   "被害人先动手（first aggressor）",
+   "被害人先动手 first aggressor 的证据"
+  ],
+  "subjects": [
+   "criminal",
+   "evidence",
+   "torts"
+  ],
+  "reason": "采纳两位审稿人的意见。aggressor 是先使用或威胁使用不法武力的人，不是“挑衅”的人；“挑衅”在本书专指 provocation（充分挑衅、激情杀人），criminal B-1 里这个意义上的“挑衅者”不动。“侵害人”与中文刑法“不法侵害人”相应，含义准确。criminal F-1 里单用的“挑衅者”指 aggressor 的（已列出）一并改；evidence 里 FRE 404(a)(2)(C) 的 first aggressor 是同一概念，术语处写“最初侵害人”，叙事中的“先动手”可以保留。criminal、torts 术语表相应改。"
+ },
+ {
+  "en": "self-defense",
+  "zh": "自卫",
+  "deprecated": [
+   "正当防卫"
+  ],
+  "find": [
+   "正当防卫"
+  ],
+  "subjects": [
+   "criminal",
+   "evidence"
+  ],
+  "reason": "中国刑法的“正当防卫”包括为他人、为财产和为公共利益的防卫，范围比美国法的 self-defense 宽，用它会与固有术语混淆；torts 和 criminal 的 Imperfect Self-Defense（不完全自卫）已经用“自卫”。criminal、evidence 正文的“正当防卫”改“自卫”，criminal 术语表相应改，标题 F.1 等同步。例外：讲中国法的几处保留“正当防卫”——criminal A-1 和 N-1“被告人主张正当防卫、精神病等事由”、F-1“属于正当防卫，不负刑事责任（《刑法》第 20 条）”，以及 torts B-1 的中国法对照。"
+ },
+ {
+  "en": "defense of others",
+  "zh": "为他人防卫",
+  "deprecated": [
+   "保护他人"
+  ],
+  "find": [
+   "自卫、保护他人",
+   "自卫和保护他人",
+   "自卫或保护他人",
+   "#### 保护他人",
+   "保护他人**（defense of others）",
+   "| 保护他人 |",
+   "也可以保护他人。",
+   "酒吧里的保护他人",
+   "保护他人（defense of others）"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "与 criminal 统一为“为他人防卫”。torts 里作为特权名称的“保护他人”都在所列写法之内；C-1、C-4、F-1 里讲“保护他人的义务”的普通用法和中国法对照不改，所以不用“保护他人”作查找串。torts 术语表相应改，标题 B.2(a) 同步。"
+ },
+ {
+  "en": "defense of property",
+  "zh": "防卫财产",
+  "deprecated": [
+   "保护财产"
+  ],
+  "find": [
+   "保护财产"
+  ],
+  "subjects": [
+   "criminal",
+   "torts"
+  ],
+  "reason": "与 criminal 术语表统一为“防卫财产”。torts 41 处、criminal F-1 9 处“保护财产”全部是这一特权的名称，直接替换；torts 术语表相应改。"
+ },
+ {
+  "en": "prevention of crime",
+  "zh": "防止犯罪",
+  "deprecated": [
+   "制止犯罪"
+  ],
+  "find": [
+   "制止犯罪"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "与 criminal 术语表 Crime Prevention“防止犯罪”统一（criminal 15 处、torts B-1 8 处）。torts 术语表相应改。"
+ },
+ {
+  "en": "tender",
+  "zh": "提出",
+  "deprecated": [
+   "提交",
+   "提交交付",
+   "提交履行",
+   "提交付款"
+  ],
+  "find": [
+   "提交交付",
+   "提交履行",
+   "提交付款",
+   "提交后的",
+   "提交价",
+   "提交须",
+   "。卖方提交",
+   "的提交。",
+   "提交货",
+   "一次提交",
+   "这样提交",
+   "的提交，",
+   "方的提交",
+   "提交不符",
+   "善提交",
+   "提交相符",
+   "地提交时",
+   "并提交时",
+   "并提交\"",
+   "提交或交",
+   "则：提交",
+   "后的提交",
+   "者提交。",
+   "中的提交",
+   "提交即告",
+   "提交的一",
+   "点提交",
+   "险在提交",
+   "地并提交",
+   "提交。货",
+   "。提交或",
+   "提交是",
+   "提交会被",
+   "延提交",
+   "提交的货",
+   "物或提交",
+   "次提交\"",
+   "符的提交",
+   "提交在两",
+   "符提交",
+   "次提交合",
+   "提交；买",
+   "次提交的",
+   "提交符合合",
+   "先行提交",
+   "提交了相",
+   "提交 5",
+   "然提交",
+   "已提交，",
+   "行与提交",
+   "*提交*",
+   "就是提交",
+   "提交而",
+   "提交，就",
+   "提交显",
+   "作提交",
+   "有提交自",
+   "提交的，谁",
+   "提交，对",
+   "仍可提交",
+   "提交后对",
+   "提交，谁",
+   "提交，经",
+   "提交仍",
+   "提交、买",
+   "务人提交",
+   "提交了约",
+   "提交时的",
+   "提交的地",
+   "提交未",
+   "提交尚",
+   "提交余",
+   "提交所邀"
+  ],
+  "subjects": [
+   "contracts",
+   "torts"
+  ],
+  "reason": "tender 是向对方提出给付、使对方可以受领，货物或价款未必已经易手；中文民法理论称“履行的提出”“提出给付”，《元照》和 UCC 的中译本也用“提出”“提示”一类的词，property H-2、J-3 和 civpro L-2 已经写“提出履行”“提出清偿”“提出交付”。“提交”在中文里指把文件、材料交上去，用在这里不准确，所以虽然 contracts 用得多，仍统一为“提出”：tender of delivery 提出交付，tender of performance 提出履行，tender of payment 提出付款；动词写“提出交付（货物）”“提出价款”，名词写“提出”或“交付的提出”。contracts 里单用的“提交”凡指 tender 的都要改，查找串已按上下文逐一列出（只匹配 tender 义，前三个复合词之后的都是带前后文的片段）；提交申请、提交法院备案、提交保函、提交单据（交单）、提交支票等通常用语不改。contracts 术语表 Tender、Tender of Delivery 两行相应改。"
+ },
+ {
+  "en": "perfect tender rule",
+  "zh": "完美履行规则",
+  "deprecated": [
+   "完美提交规则"
+  ],
+  "find": [
+   "完美提交"
+  ],
+  "subjects": [
+   "contracts",
+   "property"
+  ],
+  "reason": "采纳审稿人一的意见。tender 改“提出”之后“完美提出规则”不通，中文教材通行的是“完美履行规则”；与 Full Performance“完全履行”也不重名。contracts 34 处、property H-2 2 处“完美提交”一并改，contracts 术语表相应改，涉及的标题同步。"
+ },
+ {
+  "en": "modification",
+  "zh": "修改",
+  "deprecated": [
+   "变更"
+  ],
+  "find": [
+   "订立、变更与解除",
+   "订立、变更、解除合同",
+   "| 变更合同 |",
+   "变更后的合同",
+   "口头变更",
+   "变更**（modification）",
+   "是对书面合同的变更",
+   "不得变更或解除",
+   "那是变更，",
+   "J.6；变更、劣后约定、代位",
+   "未来垫款、变更、劣后约定和代位",
+   "变更债务",
+   "顺位的变动：变更、劣后约定与代位",
+   "先顺位按揭事后变更",
+   "在变更实质损害",
+   "\"title\": \"变更\"",
+   "本节的变更、劣后约定和代位",
+   "先顺位按揭的变更",
+   "变更在双方之间有效",
+   "变更不需要后顺位权利人同意",
+   "变更后的按揭",
+   "只有变更对后顺位权益",
+   "| 变更的内容 |",
+   "变更权",
+   "所作的变更，或依原合同",
+   "在保留的范围内，变更不问",
+   "这一变更未经自己同意",
+   "变更仍然有效",
+   "先顺位贷款的变更",
+   "变更贷款条件",
+   "变更贷款的条件",
+   "即使变更只是延期",
+   "在变更给他造成损失的限度内",
+   "可以变更或解除承担约定",
+   "展期或变更的条款",
+   "变更了债务的条件",
+   "变更或解除对",
+   "变更或解除的通知",
+   "的变更或解除",
+   "达成变更或解除",
+   "变更或解除无效",
+   "变更或解除有效",
+   "例如变更或解除合同",
+   "合意变更或解除合同",
+   "不得再变更或解除",
+   "义务不得变更",
+   "变更、解除和免除",
+   "事后的变更",
+   "同意变更，此后按变更后的内容",
+   "贷款条件的变更",
+   "变更对银行有效",
+   "变更或者解除承担协议",
+   "请求变更合同",
+   "只是请求变更",
+   "禁止变更的条款同其他条款一样可以变更",
+   "- 变更。先顺位",
+   "先顺位按揭变更的规则",
+   "协议变更履行的内容",
+   "变更或解除就须经受益人",
+   "合同既然写明可以变更",
+   "事后变更或解除的",
+   "有约束力的变更",
+   "还款日的变更"
+  ],
+  "subjects": [
+   "contracts",
+   "property"
+  ],
+  "reason": "contracts 以“修改”为 modification 的译名（术语表 Contract Modification、No-Oral-Modification Clause，正文 350 余处），property 术语表却作“变更”，同一概念两个名字。统一为“修改”：property H-1（土地买卖合同的修改）、J-1 和 J-2（按揭的修改，含 J.6 的标题）改“修改”，contracts G-1、G-2、E-3、B-4 里指 modify 的“变更”也改。不改的：讲中国法的“合同变更”（《民法典》第 543 条）、“情势变更”“实质性变更”，保险例题里的“变更受益人”及其“变更有效”，“工程变更”，以及 property K-1 分区规划的“变更”、D-1“情势变更”（changed conditions）。property 术语表 Modification 改“修改”，contracts 术语表 Modification 由“合同的修改”改“修改”（Contract Modification 一行不动）；J.6 标题在 skeleton 和 outline 里同步。"
+ },
+ {
+  "en": "waiver",
+  "zh": "弃权",
+  "deprecated": [
+   "放弃（作名词指 waiver 时）"
+  ],
+  "find": [
+   "放弃（waiver）",
+   "放弃**（waiver）",
+   "主题放弃",
+   "默示放弃",
+   "有效的放弃",
+   "签了放弃书",
+   "签署的放弃书",
+   "在放弃书上签字",
+   "未签字的放弃书",
+   "取得有效放弃",
+   "取得了有效放弃",
+   "和有效放弃 waiver",
+   "有效放弃的要件",
+   "或有效放弃，否则",
+   "的有效放弃（",
+   "不能证明有效放弃",
+   "有意舍弃是放弃",
+   "放弃是明知而有意地舍弃权利"
+  ],
+  "subjects": [
+   "civpro",
+   "criminal",
+   "evidence",
+   "property"
+  ],
+  "reason": "waiver 作为术语全书用“弃权”（正文约 200 处，contracts、property、criminal 都以它为主），civpro、evidence 术语表的“放弃”改“弃权”。行文中“放弃某项权利”“放弃陪审”这类动宾用法是通常用语，不改；带英文注的几处（放弃（waiver））照 contracts D-2 的写法改为“……，即**弃权**（waiver）”；subject-matter waiver 改“主题弃权”，implied waiver 改“默示弃权”，Miranda 的 waiver 名词改“弃权”“弃权书”。既有的复合条目 Waiver of Service（放弃送达）、Waiver of Defenses（抗辩放弃）、Waiver of Counsel（放弃律师）、Waiver of Miranda Rights 不在争议之列，不动；civpro C-1 的“放弃书”是放弃送达的表格，property E-2 的“放弃书”是 release，也不动。注意 criminal D-1“有效放弃”指未遂的 abandonment，不属此项。"
+ },
+ {
+  "en": "non-waiver clause (anti-waiver clause)",
+  "zh": "不弃权条款",
+  "deprecated": [
+   "反弃权条款"
+  ],
+  "find": [
+   "反弃权条款"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "property C-1 作“不弃权条款”，civpro 有“不弃权令”，contracts E-2 的“反弃权条款”改从之。"
+ },
+ {
+  "en": "forfeiture",
+  "zh": "失权",
+  "deprecated": [
+   "丧失（forfeiture）",
+   "没收（指丧失权利或权益时）",
+   "丧失型限制"
+  ],
+  "find": [
+   "丧失（forfeiture）",
+   "丧失**（forfeiture",
+   "是丧失，丧失之后",
+   "\"label\": \"丧失\"",
+   "丧失与放弃",
+   "丧失与**放弃**",
+   "丧失是没有及时主张权利",
+   "异议丧失 forfeited",
+   "丧失型限制",
+   "没收地产",
+   "也不被没收",
+   "不因此被没收或终止",
+   "因滥用被没收",
+   "违约而被没收（forfeiture）",
+   "拆除权随没收而消灭"
+  ],
+  "subjects": [
+   "civpro",
+   "criminal",
+   "evidence",
+   "property"
+  ],
+  "reason": "forfeiture 按所失去的东西分两个译名。因自己的不作为或不当行为而失去一项权利或权益的，用“失权”：程序上没有及时主张而失权（与 waiver“弃权”相对）、forfeiture by wrongdoing（evidence 术语表已作“因不法行为而失权”）、合同条件造成的失权（contracts C-2、E-2 已用）、地产权、地役权、租约因违反条件而失权，forfeiture restraint 作“失权型限制”。钱或物被收走的，用“没收”：定金、押金、分期付款买卖的已付价款、担保物、民事没收。“丧失”是通常的动词（丧失权利、丧失对质权），不再作 forfeiture 的译名。property 术语表 Forfeiture 改“没收；失权”，Forfeiture Restraint 改“失权型限制”。",
+  "senses": [
+   {
+    "zh": "失权",
+    "where": "civpro、criminal、evidence 的程序性 forfeiture 和 forfeiture by wrongdoing；contracts 的条件与失权（不成比例的失权）；property 的地产权、地役权、租约失权和 forfeiture restraint"
+   },
+   {
+    "zh": "没收",
+    "where": "contracts、property 里定金、押金、已付价款、担保物被没收的情形，以及 conlaw、criminal 的民事没收、刑事没收"
+   }
+  ]
+ },
+ {
+  "en": "preliminary hearing (preliminary examination)",
+  "zh": "预审听证",
+  "deprecated": [
+   "预审"
+  ],
+  "find": [
+   "官预审",
+   "预审法",
+   "开预审",
+   "预审（",
+   "e 预审",
+   "言、预审",
+   "预审、",
+   "预审<",
+   "预审，",
+   "预审：",
+   "预审中",
+   "预审或",
+   "预审与",
+   "预审*",
+   "预审证",
+   "预审只",
+   "预审等",
+   "预审时"
+  ],
+  "subjects": [
+   "conlaw",
+   "criminal",
+   "evidence"
+  ],
+  "reason": "采纳两位审稿人的意见。“预审”在中国刑事诉讼里指公安机关对犯罪嫌疑人的预审讯问，与法官主持的 preliminary hearing 不是一回事；criminal、conlaw 已有 42 处“预审听证”。evidence（37 处）、conlaw H-1 和 O-3、criminal M-1 里单用的“预审”改“预审听证”，加州的 preliminary examination 同此；evidence 术语表相应改。查找串是带前后文的片段，只匹配后面不跟“听证”的“预审”，civpro B-1“贷款预审申请表”不在其内。"
+ },
+ {
+  "en": "jury trial",
+  "zh": "陪审团审理",
+  "deprecated": [
+   "陪审团审判"
+  ],
+  "find": [
+   "陪审团审判"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "contracts",
+   "criminal",
+   "evidence"
+  ],
+  "reason": "Bench Trial 既定为“法官审理”，jury trial 与之对称作“陪审团审理”（正文已有 90 处）；right to (a) jury trial 用 civpro 术语表的“陪审权”（正文 134 处）。所以“陪审团审判权”改“陪审权”，其余“陪审团审判”改“陪审团审理”。criminal 术语表 Jury Trial、Right to Trial by Jury 两行相应改，标题 L.1 同步。",
+  "senses": [
+   {
+    "zh": "陪审团审理",
+    "where": "jury trial，各科"
+   },
+   {
+    "zh": "陪审权",
+    "where": "right to (a) jury trial / right to trial by jury，各科"
+   }
+  ]
+ },
+ {
+  "en": "subpoena（conlaw 正文）",
+  "zh": "传唤令",
+  "deprecated": [
+   "传票"
+  ],
+  "find": [
+   "传票"
+  ],
+  "subjects": [
+   "conlaw"
+  ],
+  "reason": "civpro、evidence 术语表以“传唤令”译 subpoena，“传票”留给 summons。conlaw 正文 70 余处“传票”除一处外都指 subpoena（国会调查、大陪审团、州检察长的 subpoena），改“传唤令”，subpoena duces tecum 作“文件传唤令”。例外：M-1“收到传票后没有出庭”指 summons，不改。"
+ },
+ {
+  "en": "subpoena（criminal 正文）",
+  "zh": "传唤令",
+  "deprecated": [
+   "传票"
+  ],
+  "find": [
+   "用传票",
+   "仅有传票或者",
+   "凭传票即可调取",
+   "传票（subpoena）",
+   "传票要求交出",
+   "是传票所要的文件",
+   "传票强制提交",
+   "范围宽泛的传票",
+   "传票则要求",
+   "搜查令与传票下的",
+   "发出传票",
+   "文件传票",
+   "针对公司的传票",
+   "一名会计收到传票"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "同上。criminal 里指 subpoena 的“传票”改“传唤令”（G-1、G-2、H-1、I-1，所列写法已覆盖全部）。G-1、K-1“开传票”是 citation，L-1“送达传票”是 summons，不改，所以只列具体写法。"
+ },
+ {
+  "en": "burden of proof（conlaw、contracts、property、torts 正文）",
+  "zh": "证明责任",
+  "deprecated": [
+   "举证责任"
+  ],
+  "find": [
+   "举证责任"
+  ],
+  "subjects": [
+   "conlaw",
+   "contracts",
+   "property",
+   "torts"
+  ],
+  "reason": "各科术语表和绝大多数正文用“证明责任”；它包括提出证据的责任和说服责任两层，“举证责任”只相当于前者。这四科里的“举证责任”都在讲美国法，直接替换。"
+ },
+ {
+  "en": "burden of proof（civpro 正文）",
+  "zh": "证明责任",
+  "deprecated": [
+   "举证责任"
+  ],
+  "find": [
+   "举证责任、正当理由和附条件命令"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "同上。civpro 只有 J-2 这一处讲美国法的“举证责任”要改；civpro J-1、J-2、N-1 以及 criminal A-1、N-1、evidence G-2、H-2 里的“举证责任”在讲中国法，保留。"
+ },
+ {
+  "en": "discovery",
+  "zh": "发现程序",
+  "deprecated": [
+   "证据开示（指民事 discovery 时）"
+  ],
+  "find": [
+   "可以在证据开示中就编辑过程",
+   "诉讼中的证据开示是另一个例子",
+   "与开示得来的材料不同",
+   "限制开示材料的使用",
+   "民事诉讼的庭审和证据开示",
+   "证据开示充分"
+  ],
+  "subjects": [
+   "conlaw",
+   "contracts",
+   "criminal"
+  ],
+  "reason": "民事诉讼的 discovery 是当事人之间索取信息的整个审前阶段，civpro 术语表作“发现程序”；刑事诉讼的 discovery 是控辩双方依规则和 Brady 案互相交出证据，中文通称“证据开示”，criminal L-1、N-1 和 evidence D-2 已这样用。两者内容不同，分别定名。conlaw P-1、criminal H-1、contracts C-2 所列各处讲的是民事诉讼，改“发现程序”；conlaw K-1、evidence D-2 的刑事证据开示不动。criminal 术语表新增 Discovery“证据开示”，并请在 criminal L-1 首次出现处注明与民事“发现程序”同为 discovery。",
+  "senses": [
+   {
+    "zh": "发现程序",
+    "where": "民事诉讼的 discovery：civpro 全科，conlaw、contracts、evidence、criminal 里提到民事诉讼时"
+   },
+   {
+    "zh": "证据开示",
+    "where": "刑事诉讼的 discovery：criminal L-1、N-1，conlaw K-1，evidence D-2"
+   }
+  ]
+ },
+ {
+  "en": "mortgage",
+  "zh": "按揭",
+  "deprecated": [
+   "抵押",
+   "抵押权",
+   "抵押权人",
+   "抵押贷款"
+  ],
+  "find": [
+   "抵押贷款",
+   "抵押权人",
+   "抵押文件",
+   "抵押合同",
+   "没有抵押",
+   "抵押登记",
+   "地役权、抵押",
+   "抵押权的转让",
+   "抵押权随",
+   "接受抵押",
+   "抵押权、留置权",
+   "抵押文书",
+   "抵押权和留置权",
+   "农地抵押",
+   "抵押延期法",
+   "抵押的房屋",
+   "第一顺位抵押权",
+   "第二顺位抵押权",
+   "同一处房产上的抵押权",
+   "出售或抵押住宅",
+   "抵押权的实现",
+   "抵押权已经转卖",
+   "注销的抵押",
+   "注销了抵押",
+   "抵押物拍卖"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "contracts",
+   "evidence",
+   "torts"
+  ],
+  "reason": "property 全科以“按揭”译 mortgage（按揭权人、按揭人、止赎）；它在产权理论州移转产权，止赎、衡平赎回权等制度也与中国法的“抵押权”不同，所以不用“抵押”。其他各科提到不动产 mortgage 的地方一并改：抵押（权）改“按揭”，抵押权人改“按揭权人”，抵押贷款改“按揭贷款”，“抵押权的实现”“实现抵押权”改“止赎”，“抵押物拍卖”改“止赎出售”。不改的：contracts F-1 机器、车辆上的动产担保，criminal C-1“卖掉、花掉、送人、抵押”，以及 property J-1、J-2、J-3 讲中国法抵押权的对照段落（所以 property 不在查找范围内）。"
+ },
+ {
+  "en": "foreclosure sale",
+  "zh": "止赎出售",
+  "deprecated": [
+   "止赎拍卖"
+  ],
+  "find": [
+   "止赎拍卖"
+  ],
+  "subjects": [
+   "property"
+  ],
+  "reason": "采纳审稿人二的意见。property J-2、J-3 用“止赎出售”（29 处），A-2、B-1、I-2、J-1 用“止赎拍卖”（17 处）；foreclosure sale 既有司法出售也有依出售权条款的非司法出售，“出售”更贴切，统一为“止赎出售”。“欠税拍卖”“执行拍卖”是别的术语，不动。"
+ },
+ {
+  "en": "principal",
+  "zh": "被代理人",
+  "deprecated": [
+   "被代理的本人",
+   "本人（principal）"
+  ],
+  "find": [],
+  "subjects": [
+   "property",
+   "torts"
+  ],
+  "reason": "principal 有三个含义，分别定名。property I-1 原来写“被代理的本人（principal）”，核对时已经改成“被代理人（principal）”，正文没有待替换的写法，所以 find 为空。torts 术语表 Principal 写“委托人；被代理人”，property 术语表新增 Principal“被代理人”；请在 torts F 首次出现“委托人（principal）”处注明它就是代理法上的被代理人。criminal 的“正犯”不动。",
+  "senses": [
+   {
+    "zh": "被代理人",
+    "where": "代理关系中与 agent 相对的一方：contracts、evidence、civpro、criminal C-1、property I-1"
+   },
+   {
+    "zh": "委托人",
+    "where": "torts F（替代责任）里与独立承揽人、非雇员代理人相对的一方，不限于严格意义的代理"
+   },
+   {
+    "zh": "正犯",
+    "where": "criminal E（共同犯罪）的 principal，含一级正犯、二级正犯"
+   }
+  ]
+ },
+ {
+  "en": "apparent authority",
+  "zh": "表见权限",
+  "deprecated": [
+   "表见授权"
+  ],
+  "find": [
+   "表见授权"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "采纳审稿人二的意见。criminal 术语表作“表见权限”（与“实际权限”成对），torts F-1 作“表见授权”；authority 是代理人的权限，不是授权行为，统一为“表见权限”。torts 的“表见代理”（apparent agency）是另一条目，不动。torts 术语表相应改，F-1 的小标题同步。"
+ },
+ {
+  "en": "actual authority",
+  "zh": "实际权限",
+  "deprecated": [
+   "实际权力"
+  ],
+  "find": [
+   "实际权力"
+  ],
+  "subjects": [
+   "conlaw"
+  ],
+  "reason": "与 criminal 术语表“实际权限”统一。conlaw I-1（Lindke 案：官员有无代表政府发言的 actual authority）两处“实际权力”改“实际权限”。"
+ },
+ {
+  "en": "latent defect（不动产）",
+  "zh": "潜在瑕疵",
+  "deprecated": [
+   "潜在缺陷",
+   "隐蔽缺陷"
+  ],
+  "find": [
+   "没有披露的潜在缺陷",
+   "已知的潜在缺陷",
+   "潜在缺陷**（latent defect）",
+   "无法发现的潜在缺陷",
+   "比潜在缺陷的例外严格",
+   "严重的隐蔽缺陷",
+   "重大隐蔽缺陷",
+   "明知的潜在缺陷"
+  ],
+  "subjects": [
+   "contracts",
+   "torts"
+  ],
+  "reason": "土地、房屋上卖方或出租人须披露的 latent defect，property 作“潜在瑕疵”（30 处），中文里不动产的毛病也称“瑕疵”。torts C-3、H-2 和 contracts C-2 讲不动产的几处改“潜在瑕疵”，同段里相应的“缺陷”一并改“瑕疵”。torts 术语表写“潜在瑕疵；潜在缺陷”。",
+  "senses": [
+   {
+    "zh": "潜在瑕疵",
+    "where": "不动产买卖、租赁中的 latent defect：property，torts C-3、H-2，contracts C-2"
+   },
+   {
+    "zh": "潜在缺陷",
+    "where": "货物和产品的 latent defect：torts G（产品责任）、D-1，contracts E-1、F-1"
+   }
+  ]
+ },
+ {
+  "en": "latent defect（货物、产品）",
+  "zh": "潜在缺陷",
+  "deprecated": [
+   "隐蔽缺陷",
+   "隐蔽的缺陷"
+  ],
+  "find": [
+   "产品隐蔽缺陷",
+   "凳腿的隐蔽缺陷",
+   "变速箱的隐蔽缺陷",
+   "隐蔽缺陷，以后仍可主张",
+   "发现不了的隐蔽缺陷",
+   "无法发现的隐蔽缺陷",
+   "隐蔽缺陷仍有担保",
+   "隐蔽的缺陷，以及"
+  ],
+  "subjects": [
+   "contracts",
+   "torts"
+  ],
+  "reason": "产品责任和货物担保里 defect 全书作“缺陷”，latent defect 用 torts 术语表的“潜在缺陷”；contracts E-1、F-1 和 torts D-1 的“隐蔽缺陷”“隐蔽的缺陷”改从之。torts G-1 已有的“潜在缺陷”不动。"
+ },
+ {
+  "en": "contribution",
+  "zh": "分担",
+  "deprecated": [
+   "费用补偿"
+  ],
+  "find": [
+   "费用补偿"
+  ],
+  "subjects": [
+   "property"
+  ],
+  "reason": "共有人之间、共同按揭人之间的 contribution 与 torts 的“分担”是同一概念（多付的人向其他人追偿各自应负的份额），“费用补偿”只说了一半。property 5 处改“分担”（“费用分担”“分担请求权”），术语表相应改，B.5 的标题在 skeleton 和 outline 里同步。"
+ },
+ {
+  "en": "risk of loss",
+  "zh": "风险负担",
+  "deprecated": [
+   "风险转移（作 risk of loss 的译名时）"
+  ],
+  "find": [
+   "风险转移**（risk of loss）",
+   "风险转移（risk of loss"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "risk of loss 是损失由谁负担的问题，中文民法称“风险负担”，property 术语表已用；“风险转移”说的是负担从卖方移到买方这一变动。contracts D-2 的术语定义处改“**风险负担**（risk of loss）”，E-2 那一句改为“毁损发生在风险（risk of loss，见 [[D.5]]）转移给买方之前”；行文里“风险何时转移”“风险转移给买方”是通常的说法，不改。contracts 术语表相应改。"
+ },
+ {
+  "en": "title",
+  "zh": "产权",
+  "deprecated": [],
+  "find": [
+   "小偷没有产权可以转让",
+   "出让人的产权只是可撤销的",
+   "取得完好的产权",
+   "普通法以产权链为准",
+   "产权争议"
+  ],
+  "subjects": [
+   "contracts",
+   "torts"
+  ],
+  "reason": "维持按标的分别翻译：不动产的 title 作“产权”（产权链、适销产权、产权保险），动产的 title 作“所有权”（UCC 的 warranty of title“所有权担保”，criminal 盗窃罪里的 title）。torts A-2 讲动产侵占、contracts F-1 讲货物的所有权担保，所列几处误用了“产权”，改“所有权”（“取得完好的产权”只改 torts A-2 的两处，property I-2 的不动）。property 的 Covenant of Seisin 与 contracts 的 Warranty of Title 中文同为“所有权担保”，请在 property 首次出现处加一句说明两者不同，术语表不改。",
+  "senses": [
+   {
+    "zh": "产权",
+    "where": "不动产的 title：property 全科，以及其他各科讲土地、房屋时"
+   },
+   {
+    "zh": "所有权",
+    "where": "动产的 title：contracts（UCC 第 2 编）、criminal C（财产犯罪）、torts A-2（动产侵占）"
+   }
+  ]
+ },
+ {
+  "en": "slander of title",
+  "zh": "产权诋毁",
+  "deprecated": [
+   "所有权诋毁"
+  ],
+  "find": [
+   "所有权诋毁"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "采纳审稿人的意见。这一侵权针对的通常是土地的 title（虚假的留置权登记、否认原告产权的声明），本书不动产的 title 作“产权”，H-2 的例题也写“请法院确认产权归自己”，所以改“产权诋毁”。torts 术语表相应改，H-2 的小标题同步。"
+ },
+ {
+  "en": "penalty（合同法）",
+  "zh": "惩罚性违约金",
+  "deprecated": [
+   "罚金"
+  ],
+  "find": [
+   "罚金"
+  ],
+  "subjects": [
+   "contracts",
+   "property"
+  ],
+  "reason": "采纳审稿人的意见。“罚金”在中国法里是刑罚，用来译合同里不可执行的 penalty 会混淆；它相对于 liquidated damages“约定违约金”，指数额过高、意在惩罚的违约金，译“惩罚性违约金”。contracts 28 处、property C-2、H-2 的“罚金”改从之；property J-2、J-3 的 prepayment penalty 改“提前还款违约金”（简称处写“违约金”）。合同条款自己写明“罚金”字样的例题（contracts H-2）可保留引号里的原文。例外：property J-2“第八修正案的过度罚金条款”是 fines，不改；conlaw、criminal、civpro 的“罚金”指刑事或法定罚金，不在此列。contracts、property 术语表 Penalty 相应改，property 新增 Prepayment Penalty；标题 contracts H.10 同步。"
+ },
+ {
+  "en": "as is / as is clause",
+  "zh": "按现状出售",
+  "deprecated": [
+   "“as is”条款"
+  ],
+  "find": [
+   "“as is”条款",
+   "笼统的“as is”"
+  ],
+  "subjects": [
+   "property"
+  ],
+  "reason": "contracts、torts 术语表作“按现状出售”（正文 45 处），property 直接写英文“as is”。统一为“按现状出售”“按现状出售条款”，property 术语表相应改，H.10 的标题同步（“卖方的披露义务与按现状出售条款”）。"
+ },
+ {
+  "en": "seller / vendor",
+  "zh": "卖方",
+  "deprecated": [
+   "出卖人"
+  ],
+  "find": [
+   "出卖人",
+   "买受人（buyer or vendee"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "contracts",
+   "property",
+   "torts"
+  ],
+  "reason": "采纳审稿人的意见。全书讲美国法时用“卖方”“买方”（3000 余处），torts C-3 土地出卖人责任一节等处却写“出卖人”，统一为“卖方”；torts C-3 同一节的“买受人（buyer or vendee）”及其后的“买受人”相应改“买方”。例外：讲中国法的对照段落照《民法典》用“出卖人”“买受人”，保留（contracts D-2、E-1、F-1、H-3，property H-1、H-2、I-1、I-2、J-2、M-1，torts J-2）；property 里作 purchaser 译名的“买受人”（善意买受人等）不动。"
+ },
+ {
+  "en": "landlord / tenant",
+  "zh": "出租人",
+  "deprecated": [
+   "房东",
+   "租户"
+  ],
+  "find": [
+   "房东（landlord",
+   "房东对租户的义务",
+   "房东对土地外之人的责任",
+   "房东责任的原则与例外",
+   "房东六种例外责任",
+   "房东对第三人犯罪的责任",
+   "房东负一般的合理注意义务"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "采纳审稿人的意见。property 术语表 Landlord“出租人”、Tenant“承租人”，torts 其他章也这样用，只有 torts C-3 讲出租人责任的两节（含标题 C.13）和 I-1 的一处注写“房东”“租户”。这两节里的“房东”“租户”全部改“出租人”“承租人”，标题同步。各科例题叙事中的“房东”“租客”是日常称呼，不改，所以查找串只列这两节的标题、图表题和带英文注的写法。",
+  "senses": [
+   {
+    "zh": "出租人",
+    "where": "landlord / lessor"
+   },
+   {
+    "zh": "承租人",
+    "where": "tenant / lessee"
+   }
+  ]
+ },
+ {
+  "en": "reasonable suspicion",
+  "zh": "合理嫌疑",
+  "deprecated": [
+   "合理怀疑（指 reasonable suspicion 时）"
+  ],
+  "find": [
+   "合理怀疑\" }",
+   "或合理怀疑",
+   "l\": \"合理怀疑",
+   "*合理怀疑",
+   "] | 合理怀疑",
+   "：合理怀疑对",
+   "合理怀疑）",
+   "没有合理怀疑",
+   "合理怀疑或",
+   "合理怀疑和",
+   "的合理怀疑",
+   "另有合理怀疑",
+   "合理怀疑对方涉",
+   "须合理怀疑",
+   "有合理怀疑\"",
+   "否合理怀疑",
+   "须有合理怀疑",
+   "合理怀疑：",
+   "。合理怀疑的",
+   "成合理怀疑",
+   "截有合理怀疑",
+   "有合理怀疑（",
+   "持合理怀疑",
+   "与合理怀疑\"",
+   "合理怀疑旅",
+   "合理怀疑即",
+   "有合理怀疑，",
+   "。合理怀疑只",
+   "察有合理怀疑",
+   "以合理怀疑",
+   "合理怀疑，即",
+   "为合理怀疑",
+   "e\": \"合理怀疑",
+   "要合理怀疑",
+   "合理怀疑有",
+   "要有合理怀疑",
+   "合理怀疑不够",
+   "由，合理怀疑",
+   "只有合理怀疑",
+   "合理怀疑车",
+   "| 合理怀疑（",
+   "合理怀疑相",
+   "合理怀疑持",
+   ">合理怀疑",
+   "并有合理怀疑",
+   "求合理怀疑",
+   "合理怀疑判"
+  ],
+  "subjects": [
+   "criminal",
+   "evidence"
+  ],
+  "reason": "采纳审稿人的意见。“合理怀疑”在中文刑事诉讼法里是证明标准（排除合理怀疑，reasonable doubt）的固有用语；criminal 里 Terry 拦停的 reasonable suspicion 也写“合理怀疑”，同一科一个词指两个标准，N-1、O-1 两种用法并存。suspicion 是对某人涉嫌犯罪的怀疑，译“合理嫌疑”，与“相当理由”“排除合理怀疑”三级分明。criminal G-1、G-2 里不带“排除”的“合理怀疑”（含 G-1 的小标题“#### 合理怀疑”，它单独占一行，没有列入查找串）以及 K-1、O-1、evidence F-3 里指拦停标准的几处改“合理嫌疑”；查找串是带前后文的片段，已逐一核对，只匹配 reasonable suspicion 义。不改的：“排除合理怀疑”和 N-1、F-1、F-2、I-1 等处指 reasonable doubt 的“合理怀疑”，civpro K-1“公正性可能受到合理怀疑”，torts B-1“合理怀疑对方偷窃”一类的动词用法。criminal 术语表相应改。"
+ },
+ {
+  "en": "retrial",
+  "zh": "重新审判",
+  "deprecated": [
+   "再审"
+  ],
+  "find": [
+   "再审；这",
+   "名再审",
+   "以再审",
+   "许再审",
+   "与再审",
+   "\"不得再审",
+   "为再审",
+   "再审定",
+   "再审见",
+   "得再审。",
+   "能否再审",
+   "行再审",
+   "着再审",
+   "再审（*",
+   "再审，不",
+   "再审必",
+   "求再审",
+   "罪之后的再审",
+   "再审时",
+   "功后再审",
+   "再审以",
+   "形再审",
+   "再审中",
+   "对再审",
+   "\"再审",
+   "再审之",
+   "得再审；",
+   "再审”",
+   "再审的情",
+   "得再审（",
+   "再审较",
+   "再审悬",
+   "再审内",
+   "止再审",
+   "再审\"]",
+   "窃再审",
+   "能再审",
+   "、再审",
+   "再审；上",
+   "再审。只",
+   "要再审的",
+   "再审判"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "采纳审稿人的意见。“再审”在中国法里专指对生效裁判的审判监督程序，criminal M-1 的中国法对照正是在这个意义上用它；美国法的 retrial 是审判无效或者定罪被撤销之后重新开庭，译“重新审判”（正文已有 34 处，图表等处可简作“重审”）。criminal 里指 retrial 的“再审”（主要在 M-1，约 140 处，如“可以再审”“不得再审”“能否再审”）改“重新审判”，标题 M.1(a) 同步；查找串是带前后文的片段，只匹配这一含义。不改的：M-1、N-1 中国法对照里的“再审”，以及“不再审理”这类普通用语；其他各科的“再审”多是“不再审查”“再审理一次”或中国法的再审，不在此列。criminal 术语表新增 Retrial。"
+ },
+ {
+  "en": "nonparty",
+  "zh": "案外人",
+  "deprecated": [
+   "非当事人",
+   "本案当事人以外的人"
+  ],
+  "find": [
+   "非当事人",
+   "本案当事人以外的人（nonparty）"
+  ],
+  "subjects": [
+   "civpro",
+   "evidence"
+  ],
+  "reason": "采纳审稿人的意见。civpro 里同一概念两种写法各占一半：J-1、J-2 等写“非当事人”（111 处），I-1、N-1 等写“案外人”（104 处）。“案外人”是中文民事诉讼法的固有用语，含义相当，按原则 3 取“案外人”；evidence 同此。civpro 术语表相应改。"
+ },
+ {
+  "en": "personal representative",
+  "zh": "遗产代理人",
+  "deprecated": [
+   "遗产代表人"
+  ],
+  "find": [
+   "遗产代表人"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw"
+  ],
+  "reason": "property、torts 术语表和多数正文作“遗产代理人”（executor 与 administrator 的统称）；civpro D-1、conlaw B-1 的“遗产代表人”改从之。专指 administrator 的“遗产管理人”不动。"
+ },
+ {
+  "en": "executor",
+  "zh": "遗嘱执行人",
+  "deprecated": [
+   "遗产执行人"
+  ],
+  "find": [
+   "遗产执行人"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw"
+  ],
+  "reason": "executor 是遗嘱指定的执行人，contracts、property 作“遗嘱执行人”（17 处）；civpro A-2、E-1 和 conlaw J-1 的“遗产执行人”改从之。“遗产管理人”只用来译 administrator（contracts E-2 原来的“遗产管理人（executor）”核对时已经改掉）。"
+ },
+ {
+  "en": "national origin（conlaw 正文）",
+  "zh": "原国籍",
+  "deprecated": [
+   "原籍国"
+  ],
+  "find": [
+   "原籍国"
+  ],
+  "subjects": [
+   "conlaw"
+  ],
+  "reason": "property 术语表和 conlaw C-1、M-1 作“原国籍”，是民权立法中译的通行写法；conlaw I-1、K-1 的“原籍国”指的是一国而不是个人的出身，改“原国籍”，并请在 K-1 首次出现处说明它指本人或祖先来自的国家。conlaw 术语表新增 National Origin。criminal I-1 的“原籍国”指遣返的目的国，不属此项。"
+ },
+ {
+  "en": "national origin（civpro、criminal 正文）",
+  "zh": "原国籍",
+  "deprecated": [
+   "民族血统",
+   "民族出身"
+  ],
+  "find": [
+   "民族血统",
+   "民族出身"
+  ],
+  "subjects": [
+   "civpro",
+   "criminal"
+  ],
+  "reason": "同上。civpro K-1、I-2 和 criminal L-1 列举禁止歧视的事由时写“民族血统”“民族出身”，改“原国籍”。"
+ },
+ {
+  "en": "consent decree",
+  "zh": "合意判决",
+  "deprecated": [
+   "同意令",
+   "同意判决"
+  ],
+  "find": [
+   "同意令",
+   "同意判决"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw"
+  ],
+  "reason": "civpro、conlaw 已有 12 处“合意判决”；conlaw K-1“同意令”、civpro O-1“同意判决”改从之。"
+ },
+ {
+  "en": "civil commitment",
+  "zh": "民事收治",
+  "deprecated": [
+   "民事收容"
+  ],
+  "find": [
+   "民事收容"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "criminal",
+   "evidence"
+  ],
+  "reason": "采纳审稿人的意见。civil commitment 是把精神病人或有性侵危险的人送入医疗机构，“收容”使人想到中国已经废止的收容制度，conlaw J-1 的“民事收治”更贴切；两种写法各约 10 处，统一为“民事收治”。“强制收治”是对措施的描述，可以保留。"
+ },
+ {
+  "en": "shocks the conscience",
+  "zh": "震惊良知",
+  "deprecated": [
+   "令良心震惊",
+   "震撼良知",
+   "良知震惊"
+  ],
+  "find": [
+   "令良心震惊",
+   "震撼良知",
+   "良知震惊"
+  ],
+  "subjects": [
+   "civpro",
+   "contracts",
+   "criminal",
+   "property"
+  ],
+  "reason": "四种写法并存：conlaw J-1 和 criminal G-2“震惊良知”（8 处），civpro、contracts“令良心震惊”（7 处），criminal L-1“震撼良知”，property J-2“良知震惊”。取用得最多、审稿人二也主张的“震惊良知”；句子相应调整（如“高到震惊良知的程度”）。civpro、contracts 术语表相应改。"
+ },
+ {
+  "en": "clear and convincing evidence",
+  "zh": "清楚且令人信服的证据",
+  "deprecated": [
+   "清楚而有说服力的证据"
+  ],
+  "find": [
+   "清楚而有说服力"
+  ],
+  "subjects": [
+   "civpro",
+   "contracts",
+   "property"
+  ],
+  "reason": "conlaw、criminal、torts 术语表和正文 96 处作“清楚且令人信服”，civpro、contracts、property 另有 20 余处“清楚而有说服力”，改从前者。"
+ },
+ {
+  "en": "probable cause",
+  "zh": "相当理由",
+  "deprecated": [
+   "合理根据（指 probable cause 时）"
+  ],
+  "find": [
+   "没有合理根据的情况下逮捕",
+   "适用合理根据、特定性"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw"
+  ],
+  "reason": "probable cause 全书作“相当理由”。civpro E-1（Bivens 案的无令状逮捕）和 conlaw P-1（Zurcher 案的搜查令要件）两处“合理根据”指的就是它，改“相当理由”。其余的“合理根据”是别的标准（《存储通信法》的 reasonable grounds、HUD 的 reasonable cause、UCC 的 reasonable grounds for insecurity）或普通用语，不改。"
+ },
+ {
+  "en": "venue",
+  "zh": "地区管辖",
+  "deprecated": [
+   "审判地",
+   "审判地点"
+  ],
+  "find": [
+   "审判地"
+  ],
+  "subjects": [
+   "civpro",
+   "conlaw",
+   "criminal"
+  ],
+  "reason": "采纳审稿人的意见。civpro 以“地区管辖”译 venue（地区不当、地区移转，正文约 200 处），其他科还有 17 处“审判地”“审判地点”：conlaw M-1“审判地不当”改“地区不当”；civpro O-1、T-1、conlaw O-3、P-1、M-1、criminal L-1“变更/改变审判地点”改“地区移转”（必要时补一句“把案件移到别的地区审理”）；criminal A-2、M-1 和 conlaw H-1 的“审判地（点）”改“地区管辖”。"
+ },
+ {
+  "en": "voluntary / involuntary intoxication",
+  "zh": "自愿醉态",
+  "deprecated": [
+   "自愿醉酒",
+   "非自愿醉酒"
+  ],
+  "find": [
+   "自愿醉酒"
+  ],
+  "subjects": [
+   "criminal",
+   "torts"
+  ],
+  "reason": "criminal 术语表作“自愿醉态”“非自愿醉态”（正文 175 处“醉态”）：intoxication 包括酒精以外的药物。criminal A-1、F-1、F-2 和 torts C-1、C-4、D-1 的“自愿醉酒”“非自愿醉酒”改从之（查找串同时匹配“非自愿醉酒”）。叙事里的“醉酒驾车”“喝醉”不改。",
+  "senses": [
+   {
+    "zh": "自愿醉态",
+    "where": "voluntary intoxication"
+   },
+   {
+    "zh": "非自愿醉态",
+    "where": "involuntary intoxication"
+   }
+  ]
+ },
+ {
+  "en": "contributory negligence",
+  "zh": "与有过失",
+  "deprecated": [
+   "助成过失"
+  ],
+  "find": [
+   "助成过失"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "torts 术语表和正文 130 处作“与有过失”，civpro K-1 一处“助成过失”改从之。"
+ },
+ {
+  "en": "independent contractor",
+  "zh": "独立承揽人",
+  "deprecated": [
+   "独立承包商",
+   "独立承包人"
+  ],
+  "find": [
+   "独立承包商",
+   "独立承包人"
+  ],
+  "subjects": [
+   "conlaw",
+   "evidence"
+  ],
+  "reason": "torts 术语表和正文 48 处作“独立承揽人”；conlaw F-1、O-2 和 evidence B-1 的“独立承包商”“独立承包人”改从之。"
+ },
+ {
+  "en": "bailee（contracts 正文）",
+  "zh": "受寄人",
+  "deprecated": [
+   "保管人"
+  ],
+  "find": [
+   "保管人"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "torts 术语表 Bailment“寄托”、Bailee“受寄人”（《元照》同），bailment 的范围比中国法的保管合同宽，包括租赁、借用、承运、修理等。contracts 37 处“保管人”全部指 bailee（UCC § 2-509(2)、§ 2-705 的仓库等第三人，以及拒收后占有货物的买方），改“受寄人”；D-2“**保管人**（bailee，即侵权法部分所说的受寄人）”相应改写。"
+ },
+ {
+  "en": "bailee（criminal、evidence 正文）",
+  "zh": "受寄人",
+  "deprecated": [
+   "受托保管人",
+   "保管人（指 bailee 时）"
+  ],
+  "find": [
+   "受托保管人",
+   "承运人或保管人打开",
+   "保管人、承租人、借用人",
+   "物品完好地交给保管人",
+   "保管人有过失"
+  ],
+  "subjects": [
+   "criminal",
+   "evidence"
+  ],
+  "reason": "同上。criminal C-1（盗窃、侵占中的 bailee）和 evidence F-1（受寄人过失的推定）所列各处改“受寄人”。criminal H-1、evidence G-3 等处的“保管人”是 custodian（记录保管人），torts C-1“无偿保管人”“有偿保管人”是加州民法典的 depositary，都不改。"
+ },
+ {
+  "en": "arson",
+  "zh": "放火罪",
+  "deprecated": [
+   "纵火",
+   "纵火罪"
+  ],
+  "find": [
+   "纵火"
+  ],
+  "subjects": [
+   "conlaw",
+   "contracts",
+   "criminal",
+   "evidence",
+   "torts"
+  ],
+  "reason": "criminal 术语表 Arson“放火罪”，正文 165 处“放火”，与中国刑法的罪名相同；另有 28 处“纵火”（纵火案、纵火罪、有人纵火），统一改“放火”。"
+ },
+ {
+  "en": "breach of the peace",
+  "zh": "扰乱治安",
+  "deprecated": [
+   "破坏治安"
+  ],
+  "find": [
+   "破坏治安"
+  ],
+  "subjects": [
+   "conlaw",
+   "torts"
+  ],
+  "reason": "conlaw、criminal、evidence 作“扰乱治安”（17 处，criminal F-1 带英文注），torts B-1、H-3 和 conlaw O-2 另有 16 处“破坏治安”。两者都说得通，“扰乱治安”与中文里“扰乱公共秩序”的说法相近，用得也略多，统一为“扰乱治安”。torts 术语表相应改。"
+ },
+ {
+  "en": "sexual assault",
+  "zh": "性侵",
+  "deprecated": [
+   "性侵害"
+  ],
+  "find": [
+   "性侵害"
+  ],
+  "subjects": [
+   "contracts",
+   "criminal",
+   "evidence",
+   "torts"
+  ],
+  "reason": "正文 86 处作“性侵”，13 处作“性侵害”，取多数；criminal C-2 作为罪名处写“性侵罪”。"
+ },
+ {
+  "en": "Daubert standard / Kelly-Frye standard / Miranda",
+  "zh": "Daubert 标准",
+  "deprecated": [
+   "道伯特标准",
+   "凯利-弗莱标准",
+   "米兰达"
+  ],
+  "find": [
+   "道伯特",
+   "凯利-弗莱",
+   "米兰达"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "本书的体例是案名保留英文（Miranda、Erie、Blockburger），evidence 里却音译成“道伯特”“凯利-弗莱”“米兰达”，与同章的“Daubert”“Kelly-Frye”并存。统一写英文：Daubert 标准、Kelly-Frye 标准、Miranda。evidence 术语表两行相应改。",
+  "senses": [
+   {
+    "zh": "Daubert 标准",
+    "where": "Daubert standard"
+   },
+   {
+    "zh": "Kelly-Frye 标准",
+    "where": "Kelly-Frye standard"
+   }
+  ]
+ },
+ {
+  "en": "Erie doctrine",
+  "zh": "Erie 原则",
+  "deprecated": [
+   "联邦法院适用的法律（作译名）"
+  ],
+  "find": [],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "civpro 术语表把 Erie Doctrine 写成“联邦法院适用的法律”，那是章节标题，不是译名；正文 15 处都写“Erie 原则”。只改术语表，正文不动，所以 find 为空。"
+ },
+ {
+  "en": "collateral estoppel",
+  "zh": "间接禁反言",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "collateral estoppel 是 issue preclusion“争点排除”的旧称。civpro 术语表给旧称单独的译名“间接禁反言”（N-1：“争点排除，又称间接禁反言”），criminal 术语表却把它译成“争点排除”。criminal 术语表改与 civpro 一致；正文以“争点排除”为正式名称，不用改（find 为空），criminal M-1“又称 collateral estoppel”处可补上“间接禁反言”。"
+ },
+ {
+  "en": "inadequate legal remedy / inadequacy of legal remedies",
+  "zh": "普通法救济不足",
+  "deprecated": [
+   "普通法救济不充分"
+  ],
+  "find": [
+   "普通法救济不充分"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "contracts 术语表和 contracts、torts 正文 11 处作“普通法救济不足”，civpro F-1 4 处“普通法救济不充分”改从之，civpro 术语表相应改。"
+ },
+ {
+  "en": "malicious prosecution",
+  "zh": "恶意控告",
+  "deprecated": [
+   "恶意诉讼（指 malicious prosecution 时）"
+  ],
+  "find": [
+   "恶意诉讼（malicious prosecution）",
+   "为依据的恶意诉讼请求"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "torts 作“恶意控告”（54 处），civpro L-1 也已采用；civpro H-1、G-2 两处“恶意诉讼”指这一侵权，改“恶意控告”。civpro E-1“恶意诉讼行为”（bad-faith litigation conduct）和 A-3“恶意追诉”（Younger 的例外）是别的概念，不改。"
+ },
+ {
+  "en": "quiet title action",
+  "zh": "确权之诉",
+  "deprecated": [
+   "确认产权之诉"
+  ],
+  "find": [
+   "确认产权之诉"
+  ],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "property 术语表“确权之诉”（正文 14 处），torts H-2“确认产权之诉”改从之；叙事里“请求确认产权”是普通说法，不改。"
+ },
+ {
+  "en": "civil docket",
+  "zh": "民事案卷登记表",
+  "deprecated": [
+   "民事案卷"
+  ],
+  "find": [
+   "记入民事案卷、",
+   "并记入民事案卷<br>"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "docket 是书记官记载各案诉讼事项的登记表，不是案卷本身；civpro O-1 作“民事案卷登记表”，M-1、T-1 两处“记入民事案卷”改从之（L-3 的一处核对时已改）。"
+ },
+ {
+  "en": "conservator",
+  "zh": "财产管理人",
+  "deprecated": [
+   "财产监管人"
+  ],
+  "find": [
+   "财产监管人"
+  ],
+  "subjects": [
+   "civpro"
+  ],
+  "reason": "civpro M-1 和 property I-2 作“财产管理人”（9 处），civpro I-1 一处“财产监管人”改从之。"
+ },
+ {
+  "en": "indictment",
+  "zh": "大陪审团起诉书",
+  "deprecated": [
+   "大陪审团起诉（作 indictment 的译名时）"
+  ],
+  "find": [
+   "大陪审团起诉（indictment）"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "indictment 是大陪审团签发的起诉书，conlaw、criminal、torts 带英文注处多作“大陪审团起诉书”；criminal I-1 一处注成“大陪审团起诉（indictment）”，改从之。行文中“经大陪审团起诉”是动词用法，conlaw 术语表 Grand Jury Indictment“大陪审团起诉”指这一程序，都不改。"
+ },
+ {
+  "en": "cancellation",
+  "zh": "因违约解除",
+  "deprecated": [
+   "解除合同（cancellation）"
+  ],
+  "find": [
+   "解除合同**（cancellation）"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "UCC 的 cancellation 是一方因对方违约而终止合同，contracts E-3 作“因违约解除”，以区别于 termination“终止”和合意解除；H-2、H-3 两处注成“解除合同（cancellation）”，改从 E-3。"
+ },
+ {
+  "en": "in camera review",
+  "zh": "法官私下审阅",
+  "deprecated": [
+   "不公开审查",
+   "不公开地审查"
+  ],
+  "find": [
+   "不公开地审查录音（in camera）",
+   "不公开审查"
+  ],
+  "subjects": [
+   "conlaw",
+   "criminal"
+  ],
+  "reason": "civpro 术语表和 civpro、evidence 正文作“法官私下审阅”；conlaw D-1、criminal L-1 三处改从之。evidence D-1“不公开听证（in camera hearing）”是另一术语，不动。"
+ },
+ {
+  "en": "abandoned property",
+  "zh": "抛弃物",
+  "deprecated": [
+   "遗弃的财物",
+   "遗弃"
+  ],
+  "find": [
+   "遗弃"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "property 术语表 Abandonment“抛弃”，criminal C-1 作“抛弃物”；criminal G-1（第四修正案：对抛弃物没有合理隐私期待）13 处“遗弃”全部指这一含义，改“抛弃”“抛弃物”。“遗弃”在中文刑法里另指遗弃罪，更不宜用。"
+ },
+ {
+  "en": "recoupment",
+  "zh": "扣减",
+  "deprecated": [
+   "抵减"
+  ],
+  "find": [
+   "抵减"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "civpro G-2 作“扣减”，《元照》同；contracts G-2 6 处“抵减”改从之。property C-2“所得抵减承租人的欠租”是普通动词，不在此列。"
+ },
+ {
+  "en": "intent to deprive",
+  "zh": "剥夺使用的故意",
+  "deprecated": [
+   "剥夺……的意图"
+  ],
+  "find": [
+   "使用该信息的意图（intent to deprive）"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "FRCP 37(e)(2) 的 intent to deprive，civpro 术语表作“剥夺使用的故意”；evidence H-2 一处描述成“……的意图”，改用同一术语。"
+ },
+ {
+  "en": "confession",
+  "zh": "供述",
+  "deprecated": [
+   "认罪陈述",
+   "认罪供述"
+  ],
+  "find": [
+   "认罪陈述（confession）",
+   "认罪供述（confession）"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "criminal 和 evidence 正文作“供述”（450 余处），evidence C-1、G-4 两处带英文注的“认罪陈述”“认罪供述”改从之。"
+ },
+ {
+  "en": "admission（诉讼中的自认）",
+  "zh": "自认",
+  "deprecated": [
+   "诉讼中的承认"
+  ],
+  "find": [
+   "诉讼中的承认（admission in court）"
+  ],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "contracts 术语表 Judicial Admission“司法自认”，civpro 也用“自认”；contracts P2-1 一处“诉讼中的承认（admission in court）”改“诉讼中的自认”。"
+ },
+ {
+  "en": "analyst",
+  "zh": "分析员",
+  "deprecated": [
+   "鉴定人（analyst）"
+  ],
+  "find": [
+   "鉴定人（analyst）"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "采纳审稿人的意见。Melendez-Diaz、Bullcoming 案里出具检验报告的 analyst，evidence G-6 和 criminal L-1 作“分析员”（25 处），evidence G-4 一处注成“鉴定人”，改从之。"
+ },
+ {
+  "en": "perception",
+  "zh": "感知",
+  "deprecated": [
+   "观察（perception）"
+  ],
+  "find": [
+   "观察（perception）"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "证言的四项要素 perception、memory、narration、sincerity，evidence G-1 作“感知”；G-4 一处注成“观察”，改从之。"
+ },
+ {
+  "en": "general cause",
+  "zh": "一般原因",
+  "deprecated": [
+   "起因（general cause）"
+  ],
+  "find": [
+   "合理相关的起因（general cause）"
+  ],
+  "subjects": [
+   "evidence"
+  ],
+  "reason": "FRE 803(4) 的 general cause，evidence G-3 作“一般原因”；G-4 一处注成“起因”，改从之。"
+ },
+ {
+  "en": "substantial step test",
+  "zh": "实质步骤检验",
+  "deprecated": [
+   "实质步骤标准"
+  ],
+  "find": [
+   "实质步骤标准"
+  ],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "criminal D-1 未遂各项 test 已统一作“检验”（接近检验、实质步骤检验等），E-1 还有一处“实质步骤标准”，改从之。审稿人建议把 civpro“逻辑关联标准”、evidence“控制集团标准”也改“检验”，不采纳：test 不是独立术语，全书“……标准（… test）”的写法远多于“……检验”，各条目本身没有不一致。"
+ },
+ {
+  "en": "reformation",
+  "zh": "更正",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "civpro",
+   "contracts"
+  ],
+  "reason": "civpro、contracts 术语表作“合同更正”，property 作“更正”；reformation 更正的是书面文件，也包括契据，统一以“更正”为译名。只改 civpro、contracts 术语表，正文里“合同更正”在讲合同时可以照用，所以 find 为空。"
+ },
+ {
+  "en": "assignment",
+  "zh": "转让",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "contracts"
+  ],
+  "reason": "property 作“转让”，contracts 术语表作“权利转让”。contracts 里 assignment 既泛指合同的转让，又专指权利的转让（与 delegation 相对），术语表改写“转让；权利转让”；正文不改，find 为空。",
+  "senses": [
+   {
+    "zh": "转让",
+    "where": "property（租约、按揭等的转让）和 contracts 里泛指的 assignment"
+   },
+   {
+    "zh": "权利转让",
+    "where": "contracts G 里与义务转托（delegation）相对的 assignment of rights"
+   }
+  ]
+ },
+ {
+  "en": "constructive possession",
+  "zh": "推定占有",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "criminal"
+  ],
+  "reason": "两个含义：property 和 criminal C-1 盗窃罪里的 constructive possession 是“推定占有”；criminal 持有型犯罪里是“推定持有”（possession 在那里作“持有”）。criminal 术语表改写“推定持有；推定占有”，正文不改，find 为空。",
+  "senses": [
+   {
+    "zh": "推定占有",
+    "where": "property；criminal C-1（盗窃罪中对财物的占有）"
+   },
+   {
+    "zh": "推定持有",
+    "where": "criminal 的持有型犯罪（possession offenses）"
+   }
+  ]
+ },
+ {
+  "en": "release",
+  "zh": "免除",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "property"
+  ],
+  "reason": "两个含义：债权人免除债务人的责任，civpro、contracts 作“免除”，property C-2（出租人免除原承租人）、J-2（贷款人免除原按揭人）也这样用；地役权、契据限制的 release 是权益人以书面放弃权益，property 作“书面放弃”。property 术语表改写“书面放弃；免除”，正文不改，find 为空。",
+  "senses": [
+   {
+    "zh": "免除",
+    "where": "免除债务或责任：civpro、contracts，property C-2、J-2"
+   },
+   {
+    "zh": "书面放弃",
+    "where": "property D-1、E-1、E-2：以书面放弃地役权或契据限制"
+   }
+  ]
+ },
+ {
+  "en": "assault",
+  "zh": "威吓",
+  "deprecated": [],
+  "find": [],
+  "subjects": [
+   "torts"
+  ],
+  "reason": "维持分别翻译。torts A-1 有一处提到刑法上的攻击罪（assault），torts 术语表改写“威吓；攻击罪”，正文不改，find 为空。",
+  "senses": [
+   {
+    "zh": "威吓",
+    "where": "torts：使人预期即将受到有害或冒犯性接触的侵权"
+   },
+   {
+    "zh": "攻击罪",
+    "where": "criminal：殴击未遂或使人预期受害的犯罪；torts A-1 提到刑法时"
+   }
+  ]
+ },
+ {
+  "en": "abandonment",
+  "zh": "放弃",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同，分别翻译；术语表已分列。",
+  "senses": [
+   {
+    "zh": "放弃",
+    "where": "criminal：未遂、共谋中的中止（abandonment / renunciation）"
+   },
+   {
+    "zh": "抛弃",
+    "where": "property：抛弃地役权、抛弃财物；criminal 的抛弃物"
+   },
+   {
+    "zh": "弃租",
+    "where": "property C-2：承租人弃租（Abandonment (by Tenant)）"
+   }
+  ]
+ },
+ {
+  "en": "acceptance",
+  "zh": "承诺",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同，分别翻译。",
+  "senses": [
+   {
+    "zh": "承诺",
+    "where": "contracts：对要约的 acceptance"
+   },
+   {
+    "zh": "接受",
+    "where": "contracts 货物买卖中对货物的 acceptance（接受货物）；property 受赠人、受让人接受契据的交付"
+   }
+  ]
+ },
+ {
+  "en": "assumption",
+  "zh": "承担",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。都是“承担”，各科的全称不同。",
+  "senses": [
+   {
+    "zh": "义务承担",
+    "where": "contracts：受让人承担义务（assumption of duties）"
+   },
+   {
+    "zh": "承担按揭",
+    "where": "property J：买受人承担按揭债务（assumption of the mortgage）"
+   }
+  ]
+ },
+ {
+  "en": "attachment",
+  "zh": "财产扣押",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同。",
+  "senses": [
+   {
+    "zh": "财产扣押",
+    "where": "civpro：判决前的财产扣押"
+   },
+   {
+    "zh": "附着",
+    "where": "criminal：危险附着、律师帮助权的附着"
+   }
+  ]
+ },
+ {
+  "en": "battery",
+  "zh": "殴击",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。同一个词，刑法上是罪名。",
+  "senses": [
+   {
+    "zh": "殴击",
+    "where": "torts"
+   },
+   {
+    "zh": "殴击罪",
+    "where": "criminal"
+   }
+  ]
+ },
+ {
+  "en": "constructive notice",
+  "zh": "推定通知",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。property 的 notice 体系整体作“通知”，torts 讲的是占有人应当知道危险，语境不同。",
+  "senses": [
+   {
+    "zh": "推定通知",
+    "where": "property：登记法上的 notice"
+   },
+   {
+    "zh": "推定知道",
+    "where": "torts：对场所危险状况的推定知道"
+   }
+  ]
+ },
+ {
+  "en": "continuing trespass",
+  "zh": "持续侵入",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同。",
+  "senses": [
+   {
+    "zh": "持续侵入",
+    "where": "torts：对土地的持续侵入"
+   },
+   {
+    "zh": "持续侵夺",
+    "where": "criminal：盗窃罪的 continuing trespass 规则"
+   }
+  ]
+ },
+ {
+  "en": "conversion",
+  "zh": "侵占",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。criminal 的 embezzlement 已作“侵占罪”，其行为要件另用“据为己有”以免重名。",
+  "senses": [
+   {
+    "zh": "侵占",
+    "where": "torts：对动产的侵占"
+   },
+   {
+    "zh": "据为己有",
+    "where": "criminal：侵占罪的行为要件"
+   }
+  ]
+ },
+ {
+  "en": "dual intent",
+  "zh": "双重故意",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。",
+  "senses": [
+   {
+    "zh": "双重故意",
+    "where": "criminal：帮助犯的双重故意"
+   },
+   {
+    "zh": "双重故意说",
+    "where": "torts：殴击故意的一种学说"
+   }
+  ]
+ },
+ {
+  "en": "impossibility",
+  "zh": "履行不能",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同。",
+  "senses": [
+   {
+    "zh": "履行不能",
+    "where": "contracts"
+   },
+   {
+    "zh": "不能犯",
+    "where": "criminal：未遂的不能犯"
+   }
+  ]
+ },
+ {
+  "en": "intent",
+  "zh": "故意",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同。",
+  "senses": [
+   {
+    "zh": "故意",
+    "where": "criminal、torts"
+   },
+   {
+    "zh": "意思",
+    "where": "property：契据、附着物等处当事人的意思"
+   }
+  ]
+ },
+ {
+  "en": "privity",
+  "zh": "相对性",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同，术语表已分列。",
+  "senses": [
+   {
+    "zh": "相对性",
+    "where": "property：财产相对性、合同相对性"
+   },
+   {
+    "zh": "合同相对性",
+    "where": "torts：产品责任中的 privity of contract"
+   },
+   {
+    "zh": "承继关系",
+    "where": "property G-1：时效占有合并计算所需的 privity"
+   },
+   {
+    "zh": "法定利害关系",
+    "where": "civpro：判决效力所及的 privity"
+   }
+  ]
+ },
+ {
+  "en": "severance",
+  "zh": "分离",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。含义不同。",
+  "senses": [
+   {
+    "zh": "分离",
+    "where": "civpro：把请求或当事人分出另案；property：附着物、作物与土地分离"
+   },
+   {
+    "zh": "分开审理",
+    "where": "criminal：共同被告或数罪分开审理"
+   },
+   {
+    "zh": "切断",
+    "where": "property B-1：联合共有的切断"
+   }
+  ]
+ },
+ {
+  "en": "standing",
+  "zh": "起诉资格",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。criminal 里不是起诉，而是被告提出排除申请的资格。",
+  "senses": [
+   {
+    "zh": "起诉资格",
+    "where": "civpro、conlaw"
+   },
+   {
+    "zh": "申请资格",
+    "where": "criminal：申请排除证据的资格"
+   }
+  ]
+ },
+ {
+  "en": "statute of limitations",
+  "zh": "诉讼时效",
+  "deprecated": [],
+  "find": [],
+  "subjects": [],
+  "reason": "不改。与中国法民事、刑事的用语一致。",
+  "senses": [
+   {
+    "zh": "诉讼时效",
+    "where": "民事：civpro、contracts、torts、property"
+   },
+   {
+    "zh": "追诉时效",
+    "where": "criminal"
+   }
+  ]
+ }
+]

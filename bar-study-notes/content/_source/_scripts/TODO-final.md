@@ -30,3 +30,14 @@
 - 视觉体系：用户选定后把 design/themes/<id>.css 合入 reader.css（不是叠加），含封面、目录、搜索、设置面板、术语表、附录页；D 方案还要改 tools/lib/render.mjs 输出配对结构。之后：全书 figshots 重新量图；test-reader.js、qa-pages.js；AUTHORING.md 里涉及外观的描述同步；design/ 目录保留 BRIEF 与选定方案的说明，其余清理。
 - 小标题自动编号（CSS counter）可作为“层级更严格”的附加选项向用户提出。
 - complete-evidence-p 的 open question：AUTHORING.md 第 198 行 ladder 示例和 exemplar-en.md 第 148 行的“清楚而有说服力”按术语决定统一。
+
+## 2027-01-02 09:00 UTC 追加：每科收尾的顺序与脚本（都在 wf/ 下，仓库副本在 content/_source/_scripts/wf/）
+每科在“补缺＋英文”（complete-*）全部跑完之后，依次：
+1. `node content/_source/_scripts/syncoutline.mjs <s> --write`（新增的节写进 skeleton.json、outline、units.json）→ `node content/_source/_scripts/digest.mjs <s>` → `node tools/build.mjs <s> --english` → 提交推送。
+2. 并行启动：科目导读 `python3 wf/mkcomplete.py complete <s> wf/gaps-<s>.json --like units: --overview --tag ov`（只含 0-1）；期限表 `python3 wf/mkappendix.py <s>`（民诉已在跑）。
+3. 统稿：`python3 wf/mkunify.py <s> --notes <附录流程返回的 chapterProblems 等> --tag u1` → 手工处理 unify-manual-<s>.json（术语表）→ 跑 unify-<s>-u1.js。之前先把 terms-decide 的 decisions 存成 wf/term-decisions.json。
+4. 提交 → 核对记录：`python3 wf/mkrecord.py <s> --tag v1` → record-<s>-v1.js（逐文件处理遗留的未决问题，返回仍未核对的条目 record[]；州判例删卷页号等写法规则在脚本里）。干跑：`node wf/_run11.mjs <脚本>`。
+5. 提交 → 终审通读：`python3 wf/mkaccept.py <s> --tag a1 --chunk 6` → accept-<s>-a1*.js（每章一位考生、一位文字编辑通读，逐文件修改并独立核对）。干跑：`node wf/_run12.mjs <脚本>`。
+6. `node tools/numbers.mjs <s> --check`；全科 build --strict --english；提交推送。
+全书最后：核对记录页（各科 record[] 汇总成附录“核对记录”，或写入仓库文档）；视觉方案落地（wf/design-apply.js，见上）；README 维护说明；清理；加州法条官方数据的核对申请（update_environment）。
+collect.py 现在也收 unify（apply/confirm）阶段的 open_questions；record 流程的复核标签是 countercheck，避免与 unify 的 confirm 混淆。

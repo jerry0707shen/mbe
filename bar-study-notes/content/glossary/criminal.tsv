@@ -61,7 +61,7 @@ Claim of Right	权利主张
 Clear and Convincing Evidence	清楚且令人信服的证据
 Clear Error	明显错误
 Closely Regulated Industry	高度受监管行业
-Collateral Estoppel	争点排除
+Collateral Estoppel	间接禁反言
 Collective Entity Doctrine	集体实体原则
 Common Law	普通法
 Community Caretaking Exception	社区照护例外
@@ -75,7 +75,7 @@ Consolidated Theft	合并盗窃罪
 Conspiracy	共谋
 Constitutional Error	宪法性错误
 Constructive Breaking	推定破门
-Constructive Possession	推定持有
+Constructive Possession	推定持有；推定占有
 Continuing Trespass	持续侵夺
 Conversion	据为己有
 Crime Prevention	防止犯罪
@@ -103,6 +103,7 @@ Deportation	驱逐出境
 Deportation Proceeding	驱逐出境程序
 Depraved Heart	极端漠视人命
 Depraved-Heart Murder	极端漠视人命的谋杀
+Discovery	证据开示
 Double Jeopardy	一事不再理
 Double Jeopardy Clause	一事不再理条款
 Dual Intent	双重故意
@@ -184,7 +185,7 @@ Ineffective Assistance of Counsel	无效的律师帮助
 Inevitable Discovery	必然发现
 Infancy	未成年
 Inherently Dangerous Felony	固有危险重罪
-Initial Aggressor	最初的挑衅者
+Initial Aggressor	最初侵害人
 Innocent Agent Rule	无辜代理人规则
 Insanity	精神失常
 Insanity Defense	精神失常抗辩
@@ -205,7 +206,7 @@ Irresistible Impulse Test	不可抗拒冲动检验
 Issue Preclusion	争点排除
 Joint Possession	共同持有
 Judgment of Acquittal	无罪判决
-Jury Trial	陪审团审判
+Jury Trial	陪审团审理
 Justification	正当化事由
 Katz Test	合理隐私期待检验
 Kidnapping	绑架
@@ -297,19 +298,20 @@ Rape	强奸罪
 Reasonable Apprehension	合理预期
 Reasonable Expectation of Privacy	合理隐私期待
 Reasonable Probability	合理可能性
-Reasonable Suspicion	合理怀疑
+Reasonable Suspicion	合理嫌疑
 Receiving Stolen Property	收受赃物罪
-Reckless Crime	轻率犯罪
-Recklessly	轻率
+Reckless Crime	鲁莽犯罪
+Recklessly	鲁莽
 Redaction	删改
 Renunciation	放弃
+Retrial	重新审判
 Right to Be Present	出庭在场权
 Right to Confrontation	对质权
 Right to Counsel	律师权
 Right to Remain Silent	沉默权
 Right to Self-Representation	自行辩护权
 Right to the Assistance of Counsel	获得律师帮助的权利
-Right to Trial by Jury	陪审团审判权
+Right to Trial by Jury	陪审权
 Robbery	抢劫罪
 School Search	学校搜查
 Search	搜查
@@ -317,7 +319,7 @@ Search Incident to Arrest	逮捕附带搜查
 Search Warrant	搜查令
 Second-Degree Murder	二级谋杀
 Seizure	扣押
-Self-Defense	正当防卫
+Self-Defense	自卫
 Severance	分开审理
 Show of Authority	权威展示
 Showup	单人辨认

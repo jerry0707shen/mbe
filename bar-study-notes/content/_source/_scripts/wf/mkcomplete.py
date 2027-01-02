@@ -25,6 +25,27 @@ for u in units:
             nxt=f"{pre}.{max(int(c.rsplit('.',1)[1]) for c in tops)+1}"
     files.append({"name":u['name'],"codes":u['codes'],"title":u['title'],"next":nxt})
 args={"subject":s,"subjectName":NAMES[s],"caRequired":s in('civpro','evidence'),"files":files}
+FILLONLY='--fill-only' in sys.argv
+CONDONLY='--condense-only' in sys.argv          # units that already have their English: strip first (stripen.py), then inventory → condense → check
+CONDENSE=CONDONLY or '--condense' in sys.argv   # --condense alone: condense, then add English by the revised guide (ENGLISH2.md), review, fix, verify
+EN2=CONDENSE or '--en2' in sys.argv
+if FILLONLY: args["fillOnly"]=True
+if CONDENSE: args["condense"]=True
+if CONDONLY: args["condenseOnly"]=True
+if EN2 and not CONDONLY: args["en2"]=True
+if EN2 and '--no-tool-check' not in sys.argv:
+    assert 'en2' in open(ROOT+'../tools/lib/lint.mjs',encoding='utf8').read(), 'tools do not support --en2 yet'
+PREFIX='fill' if FILLONLY else 'condense' if CONDONLY else 'finish' if CONDENSE else 'complete'
+sys.path.insert(0,WF)
+from hanzi import measure, count
+import os
+def budget(name):
+    cur=measure(ROOT+f'{s}/{name}.md')['total']
+    old=sum(count(open(p,encoding='utf8').read()) for p in (ROOT+f'_source/{s}/{name}.old.txt',ROOT+f'_source/{s}/{name}.drills.txt') if os.path.exists(p))
+    keep=0.60 if not old else min(0.78,max(0.48,0.886*(cur/old)**-0.4))
+    tgt=int(round(cur*keep/100.0))*100
+    return {"cur":cur,"old":old,"target":tgt,"lo":int(tgt*0.93/100)*100,"hi":int(round(tgt*1.06/100))*100}
+
 if mode=='audit':
     t=open(WF+'audit-subject.js',encoding='utf8').read()
     assert "/*ARGS*/{}" in t
@@ -32,14 +53,15 @@ if mode=='audit':
     open(WF+f'audit-{s}.js','w',encoding='utf8').write(t)
     print(f'audit-{s}.js', len(files), 'files')
 else:
-    gaps=json.load(open(sys.argv[3],encoding='utf8'))
+    gaps={} if sys.argv[3]=='-' else json.load(open(sys.argv[3],encoding='utf8'))
     like=sys.argv[sys.argv.index('--like')+1] if '--like' in sys.argv else ''
     plus=[x for x in (sys.argv[sys.argv.index('--plus')+1].split(',') if '--plus' in sys.argv else []) if x]
     parts=1 if like else int(sys.argv[4])
     nextof={f['name']:f['next'] for f in files}
     def mk(u):
         return {"subject":s,"subjectName":NAMES[s],"name":u['name'],"chapter":u['chapter'],"code":u['code'],"title":u['title'],"en":u['en'],
-                "part":u['part'],"parts":u['parts'],"codes":u['codes'],"next":nextof.get(u['name'],''),"overview":u['chapter']=='0'}
+                "part":u['part'],"parts":u['parts'],"codes":u['codes'],"next":nextof.get(u['name'],''),"overview":u['chapter']=='0',
+                **(budget(u['name']) if CONDENSE and u['chapter']!='0' and os.path.exists(ROOT+f"{s}/{u['name']}.md") else {})}
     todo=[mk(u) for u in allu if u['chapter']!='0']
     ov=[mk(u) for u in allu if u['chapter']=='0']
     # files with gaps take longer; spread them evenly, and put the overview in the first group
@@ -78,9 +100,9 @@ else:
     for k,g in enumerate(groups):
         names={u['name'] for u in g}
         t=base.replace("/*ARGS*/{}",json.dumps(args,ensure_ascii=False)).replace("/*UNITS*/[]",json.dumps(g,ensure_ascii=False)) \
-              .replace("/*ADDING*/[]",json.dumps(adding,ensure_ascii=False) if any(u['overview'] for u in g) else '[]').replace("/*GAPS*/{}",json.dumps({n:v for n,v in gaps.items() if n in names},ensure_ascii=False)).replace("name: 'complete-units'",f"name: 'complete-{s}-{tags[k]}'")
+              .replace("/*ADDING*/[]",json.dumps(adding,ensure_ascii=False) if any(u['overview'] for u in g) else '[]').replace("/*GAPS*/{}",json.dumps({n:v for n,v in gaps.items() if n in names},ensure_ascii=False)).replace("name: 'complete-units'",f"name: '{PREFIX}-{s}-{tags[k]}'")
         if '--detail' in sys.argv: t=t.replace("const detail = false","const detail = true")
-        open(WF+f'complete-{s}-{tags[k]}.js','w',encoding='utf8').write(t)
-        print(f'complete-{s}-{tags[k]}.js', len(g), ' '.join(u['name']+(f"({len(gaps.get(u['name'],[]))})" if gaps.get(u['name']) else '') for u in g))
+        open(WF+f'{PREFIX}-{s}-{tags[k]}.js','w',encoding='utf8').write(t)
+        print(f'{PREFIX}-{s}-{tags[k]}.js', *( [' '.join(f"{u['name']}:{u['cur']}→{u['target']}" for u in g if 'cur' in u)] if CONDENSE else [] ), len(g), ' '.join(u['name']+(f"({len(gaps.get(u['name'],[]))})" if gaps.get(u['name']) else '') for u in g))
     unknown=[n for n in gaps if n not in {u['name'] for u in todo}]
     if unknown: print('!! gaps for unknown files:', unknown)
