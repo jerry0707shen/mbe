@@ -89,14 +89,14 @@
    "name": "侵权法",
    "en": "Torts",
    "short": "侵权",
-   "v": "30a138d1bfcd",
+   "v": "32fb785e62ce",
    "chapters": 10,
-   "done": 0,
-   "sections": 0,
-   "figures": 0,
-   "tables": 0,
-   "examples": 0,
-   "chars": 0
+   "done": 1,
+   "sections": 2,
+   "figures": 5,
+   "tables": 1,
+   "examples": 12,
+   "chars": 4263
   }
  ]
 }

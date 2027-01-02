@@ -111,7 +111,7 @@
 
   function buildChapterList(meta) {
     for (const old of tocNav.querySelectorAll('.toc-chapters')) old.remove();
-    for (const li of tocNav.querySelectorAll('.toc-subject')) li.classList.toggle('current', li.dataset.key === meta?.key);
+    for (const li of tocNav.querySelectorAll('.toc-subject')) li.classList.toggle('current', meta ? li.dataset.key === meta.key : li.classList.contains('toc-home'));
     if (!meta) return;
     const host = tocNav.querySelector(`.toc-subject[data-key="${meta.key}"]`);
     const chapters = el('ul', { class: 'toc-chapters' });
@@ -279,7 +279,8 @@
   }
 
   // ---------- navigation ----------
-  const pad = () => parseFloat(getComputedStyle(root).scrollPaddingTop) || 58;
+  const topbar = document.querySelector('.topbar');
+  const pad = () => topbar.getBoundingClientRect().height + 12;
   function jump(node, offset = 0) {
     scrollTo({ top: Math.max(0, node.getBoundingClientRect().top + scrollY - pad() + offset), behavior: 'instant' });
     onScroll();
@@ -392,7 +393,7 @@
     if (!indexes.has(key)) {
       const v = manifest.subjects.find((s) => s.key === key).v;
       indexes.set(key, fetch(`search/${key}.json?v=${v}`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
-        .then((rows) => rows.map((r) => ({ ...r, key, lc: (r.p + ' ' + r.t).toLowerCase() })))
+        .then((groups) => groups.flatMap((g) => g.b.map(([k, t]) => ({ i: g.i, p: g.p, k, t, key, lc: (g.p + ' ' + t).toLowerCase() }))))
         .catch((e) => { indexes.delete(key); throw e; }));
     }
     return indexes.get(key);

@@ -128,7 +128,13 @@ for (const { subject, chapters } of built.values()) {
   const body = `<!-- 由 tools/build.mjs 生成。请修改 content/${subject.key}/ 下的源文件后重新构建，不要直接改这个文件。 -->\n` +
     `<script type="application/json" id="bookMeta">${JSON.stringify(meta).replace(/</g, '\\u003c')}</script>\n` +
     `<article id="bookContent" data-subject="${subject.key}">\n${html}\n</article>\n`;
-  const searchJson = JSON.stringify(search);
+  // Search records are grouped by the section they belong to: [{ i: id, p: path, b: [[kind, text], …] }].
+  const grouped = [];
+  for (const r of search) {
+    const last = grouped[grouped.length - 1];
+    if (last && last.i === r.i) last.b.push([r.k, r.t]); else grouped.push({ i: r.i, p: r.p, b: [[r.k, r.t]] });
+  }
+  const searchJson = JSON.stringify(grouped);
   const hash = createHash('sha256').update(body).update(searchJson).digest('hex').slice(0, 12);
   if (!only.length || only.includes(subject.key)) {
     writeFileSync(join(ROOT, 'subjects', `${subject.key}.html`), body);

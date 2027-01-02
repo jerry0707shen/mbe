@@ -66,7 +66,9 @@
 
 /* ---------- 2. Page frame ---------- */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html { font-size: var(--font-size); -webkit-text-size-adjust: 100%; background: var(--bg); scroll-padding-top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px) + 12px); }
+html { font-size: var(--font-size); -webkit-text-size-adjust: 100%; background: var(--bg); }
+/* Anchors stop below the sticky bar. (scroll-padding on the page would make focusing a bar button scroll the text.) */
+.chapter, .sec, .sub, .fig, .tbl { scroll-margin-top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px) + 12px); }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--read-font); line-height: 1.75; overflow-wrap: break-word; }
 button, input, select { font: inherit; color: inherit; }
 a { color: var(--accent); }
