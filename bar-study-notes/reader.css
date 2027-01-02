@@ -320,6 +320,9 @@ a.xref:hover { border-bottom-color: var(--accent); }
 /* "只看要点": rules, figures, tables, pitfalls and California boxes under their headings. */
 :root[data-examples="core"] :is(.chapter, .sec, .sub) > :is(p:not(.enl), ul, ol), :root[data-examples="core"] .box.note { display: none; }
 :root[data-examples="core"] .topic { margin: .7rem 0 .4rem; font-size: 1rem; }
+/* Figures only: the headings of each section, its diagrams and its tables. */
+:root[data-examples="figs"] :is(.chapter, .sec, .sub) > :is(p, ul, ol, .box, .topic, .ch-intro) { display: none; }
+:root[data-examples="figs"] :is(.fig, .tbl) { margin: 1rem 0 1.4rem; }
 
 .fig, .tbl { margin: 1.3rem 0 1.5rem; }
 .fig figcaption, .tbl figcaption { font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--strong); margin-bottom: .45rem; }

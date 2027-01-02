@@ -15,7 +15,7 @@ started={}; results={}; other=[]
 for line in open(run if run.endswith('.jsonl') else RUNS+run+'/journal.jsonl',encoding='utf8'):
     o=json.loads(line)
     if o.get('type')=='started':
-        started[o['key']]=o['label']
+        started[o['key']]=o.get('label') or started.get(o['key'],'?')
     elif o.get('type')=='result':
         results[started.get(o['key'],'?')]=o.get('result')
 writes={}
@@ -71,6 +71,10 @@ for k in range(parts):
     sub=[u for i,u in enumerate(units) if i % parts == k]
     sid=[f"{u['subject']}/{u['name']}" for u in sub]
     s2=src.replace(old_stage,new_stage).replace(old2,new2).replace(old3,new3).replace(old4,new4).replace("    { title: 'Write', detail: 'one writer per unit' },\n","")
+    # A reviewer that had already finished in the stopped run is not repeated either.
+    for k1,k2 in (("      () => agent(lawPrompt(u), {","      () => d.law ? Promise.resolve(d.law) : agent(lawPrompt(u), {"),("      () => agent(coverPrompt(u), {","      () => d.cover ? Promise.resolve(d.cover) : agent(coverPrompt(u), {")):
+        assert s2.count(k1)==1, k1
+        s2=s2.replace(k1,k2)
     dn={i:done(i) for i in sid}
     dn={i:d for i,d in dn.items() if d}
     s2=s2.replace(m.group(0), "const units = "+json.dumps(sub,ensure_ascii=False)+"\nconst WRITES = "+json.dumps({i:writes[i] for i in sid},ensure_ascii=False)+"\nconst DONE = "+json.dumps(dn,ensure_ascii=False))
