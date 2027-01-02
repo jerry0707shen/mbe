@@ -199,6 +199,7 @@ dialog.search::backdrop { background: rgb(10 14 20 / 42%); }
 .book .en { font-family: var(--en-font); }
 mark.num { background: none; color: var(--num); font-weight: 700; font-variant-numeric: tabular-nums; }
 .cite { font-family: var(--en-font); font-size: .96em; white-space: nowrap; color: var(--strong); }
+.cite.long { white-space: normal; overflow-wrap: anywhere; }
 a.xref { text-decoration: none; border-bottom: 1px solid var(--accent-line); }
 a.xref:hover { border-bottom-color: var(--accent); }
 .book ol, .book ul { margin: .5em 0 .7em; padding-left: 1.7em; }
@@ -329,7 +330,7 @@ a.xref:hover { border-bottom-color: var(--accent); }
 /* ---------- 5. Diagrams ---------- */
 .dg { container-type: inline-size; padding: 1.1rem 1rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--fig-bg); font-family: var(--sans); font-size: .92rem; line-height: 1.45; }
 .dg b { color: var(--strong); font-weight: 700; }
-.dg .cite { font-family: inherit; font-size: inherit; color: inherit; }
+.dg .cite { font-family: inherit; font-size: inherit; color: inherit; white-space: normal; }
 .dg mark.num { font-weight: inherit; }
 .tone-accent { --t: var(--accent); --tb: var(--accent-soft); }
 .tone-ok { --t: var(--ok); --tb: var(--ok-bg); }
@@ -565,6 +566,7 @@ svg.rl { width: 100%; height: auto; font-family: var(--sans); }
   .tbl table { font-size: .86rem; line-height: 1.5; }
   .tbl th, .tbl td { padding: .42em .5em; }
   .tbl thead th { white-space: normal; }
+  .tbl .cite { white-space: normal; }
   .tbl td { min-width: 4.6em; }
   .tbl tbody th { min-width: 3.6em; }
   .tbl.cols-5 table, .tbl.cols-6 table { min-width: 36rem; }

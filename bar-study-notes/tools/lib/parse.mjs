@@ -14,7 +14,12 @@ export function inline(src, ctx = {}) {
   const stash = (html) => { slots.push(html); return `\u0001${slots.length - 1}\u0002`; };
 
   // Citations and cross references are opaque to the other rules.
-  text = text.replace(/`([^`\n]+)`/g, (_, body) => stash(`<span class="cite">${esc(body)}</span>`));
+  // A long citation may wrap; a short one (FRE 403, 28 U.S.C. § 1332) stays on one line.
+  text = text.replace(/`([^`\n]+)`/g, (_, body) => {
+    let w = 0;
+    for (const ch of body) w += ch.charCodeAt(0) < 0x250 ? 0.5 : 1;
+    return stash(`<span class="cite${w > 12 ? ' long' : ''}">${esc(body)}</span>`);
+  });
   text = text.replace(/\[\[([^\]\n]+)\]\]/g, (_, ref) => {
     ctx.refs?.push(ref.trim());
     return stash(`<a class="xref" data-ref="${esc(ref.trim())}"></a>`);
