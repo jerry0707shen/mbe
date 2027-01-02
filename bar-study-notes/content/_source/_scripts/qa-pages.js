@@ -23,6 +23,8 @@ const ALL = ['civpro', 'conlaw', 'contracts', 'criminal', 'evidence', 'property'
       await page.goto(BASE + '#' + key + '-overview', { waitUntil: 'networkidle' });
       await page.waitForSelector('#book .chapter', { timeout: 20000 });
       await page.waitForTimeout(400);
+      // The reader shows one chapter at a time; lay out all of them for the checks.
+      await page.evaluate(() => { for (const c of document.querySelectorAll('#book > .chapter')) c.hidden = false; });
       const r = await page.evaluate(() => {
         const vw = document.documentElement.clientWidth;
         const out = { vw, scrollW: document.documentElement.scrollWidth, wide: [], clipped: [], deadLinks: [], figs: 0, tbls: 0, scrollTbls: 0, scrollRel: 0, scrollTree: 0, emptyFig: 0 };
@@ -70,7 +72,8 @@ const ALL = ['civpro', 'conlaw', 'contracts', 'criminal', 'evidence', 'property'
         const figs = await page.$$('#book figure.fig');
         const step = Math.max(1, Math.floor(figs.length / shots));
         for (let k = 0, n = 0; k < figs.length && n < shots; k += step, n++) {
-          await figs[k].scrollIntoViewIfNeeded();
+          // Only the figure's own chapter is laid out while it is photographed.
+          await figs[k].evaluate((f) => { for (const c of document.querySelectorAll('#book > .chapter')) c.hidden = c !== f.closest('.chapter'); f.scrollIntoView({ block: 'start' }); });
           await figs[k].screenshot({ path: `${dir}/${width}-${String(k + 1).padStart(3, '0')}.png` });
         }
       }

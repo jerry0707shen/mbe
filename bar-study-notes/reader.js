@@ -1,7 +1,7 @@
 // Reader for the seven-subject notes. The book is built by tools/build.mjs into
 // subjects/<key>.html (one file per subject), search/<key>.json and book.json;
-// this script loads one subject at a time and handles contents, position,
-// search and reading preferences.
+// this script loads one subject at a time, shows one chapter of it at a time,
+// and handles contents, position, search and reading preferences.
 (() => {
   'use strict';
 
@@ -25,7 +25,7 @@
 
   const ESSAY = /^essay(-|$)/;
   let manifest = null;            // book.json
-  let current = null;             // { key, meta, anchors, labels }
+  let current = null;             // { key, meta, labels, chapters, chapter, anchors }
   let loadSeq = 0;
   const narrow = matchMedia('(max-width: 860px)');
 
@@ -73,6 +73,7 @@
       }
       savePrefs();
       applyPrefs();
+      markWide();
     });
   });
   const prefPanel = $('prefPanel'), prefBtn = $('prefBtn');
@@ -212,9 +213,13 @@
       }
     }
     addChapterLinks(article, meta);
+    addChapterIndex(article, meta);
+    // One chapter is shown at a time; the others stay in the document, hidden.
+    const chapters = [...article.querySelectorAll(':scope > .chapter')];
+    for (const node of chapters) node.hidden = true;
     say('');
     book.replaceChildren(...article.childNodes);
-    current = { key, meta, labels, anchors: [...book.querySelectorAll('.chapter, .sec, .sub')].map((node) => ({ id: node.id, el: node })) };
+    current = { key, meta, labels, chapters, chapter: null, anchors: [] };
     buildChapterList(meta);
     store.set('barnotes_last', key);
     document.title = `${info.name} · CA Bar 七科合订本笔记`;
@@ -237,6 +242,42 @@
       else if (manifest.subjects[at + 1]) nav.append(link('next', '下一科', `#${manifest.subjects[at + 1].key}-overview`, manifest.subjects[at + 1].name));
       if (nav.children.length) node.append(nav);
     });
+  }
+
+  // The list of chapters on the first page of a subject.
+  function addChapterIndex(article, meta) {
+    const first = article.querySelector('.chapter.overview');
+    const rows = meta.toc.filter((ch) => !ch.id.endsWith('-overview'));
+    if (!first || !rows.length) return;
+    const list = el('ol', { class: 'sub-toc' });
+    for (const ch of rows) {
+      const count = ch.pending ? '正在改写' : ch.sections.length ? `${ch.sections.length} 节` : '';
+      list.append(el('li', { class: ch.pending ? 'pending' : null }, el('a', { href: `#${ch.id}` },
+        el('span', { class: 'code', text: ch.code }),
+        el('span', { class: 'tt' }, ch.title, ch.en ? el('span', { class: 'en', lang: 'en', text: ch.en }) : null),
+        el('span', { class: 'n', text: count }))));
+    }
+    const box = el('nav', { class: 'sub-toc-box', 'aria-label': '本科目各章' }, el('h2', { text: '本科目各章' }), list);
+    first.insertBefore(box, first.querySelector('.ch-nav'));
+  }
+
+  // Show the chapter that contains `node` (or the first chapter) and hide the rest.
+  function showChapter(node) {
+    if (!current) return;
+    const chapter = node?.closest?.('.chapter') || current.chapters[0];
+    if (!chapter || chapter === current.chapter) return;
+    for (const ch of current.chapters) ch.hidden = ch !== chapter;
+    current.chapter = chapter;
+    current.anchors = [chapter, ...chapter.querySelectorAll('.sec, .sub')].map((x) => ({ id: x.id, el: x }));
+    markWide();
+  }
+
+  // Figures and tables wider than the column scroll sideways; mark them so that they can say so.
+  function markWide() {
+    if (!current?.chapter) return;
+    const wide = [];
+    for (const box of current.chapter.querySelectorAll('.rl-wrap, .tbl-scroll, .tree')) wide.push([box.closest('figure'), box.scrollWidth > box.clientWidth + 4]);
+    for (const [fig, on] of wide) fig?.toggleAttribute('data-scroll', on);
   }
 
   function showHome() {
@@ -298,7 +339,8 @@
       if (manifest.subjects.some((s) => s.key === last) && place?.id) {
         if (await openSubject(last)) {
           const node = document.getElementById(place.id);
-          if (node) jump(node, place.off || 0);
+          showChapter(node);
+          if (node) jump(node, place.off || 0); else { scrollTo(0, 0); onScroll(); }
         }
         return;
       }
@@ -311,7 +353,10 @@
     const target = current.meta.alias?.[id] || id;
     const node = document.getElementById(target) || document.getElementById(`${subject.key}-overview`) || book.firstElementChild;
     if (target !== id) history.replaceState(null, '', '#' + target);
-    if (node) jump(node);
+    showChapter(node);
+    // The top of a chapter is the top of the page, so that its heading is not pushed under the bar.
+    if (node && node === current.chapter) { scrollTo({ top: 0, behavior: 'instant' }); onScroll(); }
+    else if (node) jump(node);
     if (opts.term && node) flash(node, opts.term);
   }
   addEventListener('hashchange', () => route());
@@ -346,7 +391,10 @@
   let ticking = false, saveTimer = 0, hashTimer = 0, lastId = '';
   function onScroll() {
     const max = document.documentElement.scrollHeight - innerHeight;
-    $('progress').style.width = (max > 0 ? Math.min(100, (scrollY / max) * 100) : 0) + '%';
+    const part = max > 0 ? Math.min(1, scrollY / max) : 0;
+    // Within a subject the bar shows how far through the whole subject the reader is.
+    const n = current?.chapters.length || 1, k = current ? Math.max(0, current.chapters.indexOf(current.chapter)) : 0;
+    $('progress').style.width = ((k + part) / n) * 100 + '%';
     if (!current) { markActive([]); return; }
     const at = currentAnchor();
     if (!at) return;
@@ -367,7 +415,8 @@
     ticking = true;
     requestAnimationFrame(() => { ticking = false; onScroll(); });
   }, { passive: true });
-  addEventListener('resize', () => onScroll());
+  let wideTimer = 0;
+  addEventListener('resize', () => { onScroll(); clearTimeout(wideTimer); wideTimer = setTimeout(markWide, 150); });
 
   function savePlace() {
     if (!current) return;
@@ -380,13 +429,23 @@
 
   function step(dir) {
     if (!current) return;
-    const secs = current.anchors.filter((a) => a.el.matches('.chapter, .sec'));
+    const list = () => current.anchors.filter((a) => a.el.matches('.chapter, .sec'));
+    let secs = list();
     const at = currentAnchor();
     const here = at ? secs.findIndex((a) => a.el === (at.el.closest('.sec') || at.el.closest('.chapter'))) : -1;
     let next = secs[here + dir];
     // Going back first returns to the top of the section being read.
     if (dir < 0 && here >= 0 && secs[here].el.getBoundingClientRect().top < pad() - 40) next = secs[here];
-    if (next) { history.replaceState(null, '', '#' + next.id); jump(next.el); }
+    if (!next) {
+      // Past the end of this chapter: the first section of the next one, or the last of the previous one.
+      const other = current.chapters[current.chapters.indexOf(current.chapter) + dir];
+      if (!other) return;
+      showChapter(other);
+      secs = list();
+      next = dir > 0 ? secs[0] : secs[secs.length - 1];
+    }
+    history.replaceState(null, '', '#' + next.id);
+    if (next.el === current.chapter) { scrollTo({ top: 0, behavior: 'instant' }); onScroll(); } else jump(next.el);
   }
 
   // ---------- search ----------

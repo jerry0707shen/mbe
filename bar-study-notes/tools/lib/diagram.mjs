@@ -360,7 +360,7 @@ function relationSvg(spec, uid) {
       b.note.map((l, k) => `<text class="rl-note" x="${b.cx}" y="${(b.y + 8 + b.lines.length * LH + (k + 1) * 15 - 4).toFixed(1)}" text-anchor="middle">${x(l)}</text>`).join('') + '</g>';
   }
   const label = x(plain(spec.title));
-  return `<svg class="rl" viewBox="0 0 ${W} ${H}" style="max-width:${W}px;min-width:${Math.round(W * 0.8)}px" role="img" aria-label="${label}">` +
+  return `<svg class="rl" viewBox="0 0 ${W} ${H}" style="--w:${W}px" role="img" aria-label="${label}">` +
     `<defs><marker id="${uid}-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="rl-head" d="M0 1 10 5 0 9z"/></marker></defs>` +
     edges + nodes + labels + '</svg>';
 }
