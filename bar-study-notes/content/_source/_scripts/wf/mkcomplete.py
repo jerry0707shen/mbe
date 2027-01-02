@@ -39,6 +39,7 @@ PREFIX='fill' if FILLONLY else 'condense' if CONDONLY else 'finish' if CONDENSE 
 sys.path.insert(0,WF)
 from hanzi import measure, count
 import os
+CNOTES=json.load(open(WF+'cond-notes.json',encoding='utf8')) if os.path.exists(WF+'cond-notes.json') else {}
 def budget(name):
     cur=measure(ROOT+f'{s}/{name}.md')['total']
     old=sum(count(open(p,encoding='utf8').read()) for p in (ROOT+f'_source/{s}/{name}.old.txt',ROOT+f'_source/{s}/{name}.drills.txt') if os.path.exists(p))
@@ -61,7 +62,8 @@ else:
     def mk(u):
         return {"subject":s,"subjectName":NAMES[s],"name":u['name'],"chapter":u['chapter'],"code":u['code'],"title":u['title'],"en":u['en'],
                 "part":u['part'],"parts":u['parts'],"codes":u['codes'],"next":nextof.get(u['name'],''),"overview":u['chapter']=='0',
-                **(budget(u['name']) if CONDENSE and u['chapter']!='0' and os.path.exists(ROOT+f"{s}/{u['name']}.md") else {})}
+                **(budget(u['name']) if CONDENSE and u['chapter']!='0' and os.path.exists(ROOT+f"{s}/{u['name']}.md") else {}),
+                **({"note":CNOTES[f"{s}/{u['name']}"]} if f"{s}/{u['name']}" in CNOTES else {})}
     todo=[mk(u) for u in allu if u['chapter']!='0']
     ov=[mk(u) for u in allu if u['chapter']=='0']
     # files with gaps take longer; spread them evenly, and put the overview in the first group

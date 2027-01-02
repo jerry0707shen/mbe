@@ -13,7 +13,7 @@ const units = /*UNITS*/[]
 const S = cfg.subject
 const NAME = cfg.subjectName
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
-const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。`
+const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。下载的网页、自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、bin、work 等）里写，也不要改动里面的文件：别的编辑正在用。`
 
 const APPLY = {
   type: 'object',
@@ -61,6 +61,8 @@ const results = await pipeline(
 - note：统稿人另外指出的问题。
 
 处理规则：
+- 清单里的行号和引用的原句出自精简之前的版本：行号多半已经变了，用原句里的关键词在文件里找。那句话如果在精简时已经删掉、文件里不再讲这件事，这一条就不用处理，在报告的不采纳里写“原句已删”；规则还在、只是措辞变了的，按意思改。
+- other 一类的意见是各章编辑各自提的，提的时候全书的译名决定可能还没有作出。两者抵触的（例如有人建议把刑事案件的“证据开示”改成“发现”，而译名决定是民事用“发现程序”、刑事用“证据开示”），以 decision 一类的译名决定为准；清单里没有对应的 decision 的，查 content/glossary/ 下本科的术语表。
 - 每一条先核实。涉及法律对错的，判断哪一种说法正确，必要时核对原始资料，不要照单全收。${NET} 涉及术语的，看上下文是不是同一个法律概念：是，就改成统一的译名；是作普通词语使用，或者有意换一种说法解释这个术语，就不改。
 - 成立的就改，并且改全：同一处涉及的规则框中英文、正文、例题、易错点、图表、表格一起改，前后一致。术语第一次出现处仍写成“**译名**（English）”。
 - 改动要小。只改与清单有关的句子，不重写段落，不调整结构，不删减任何法律内容，不改动与清单无关的地方。

@@ -102,9 +102,9 @@ a.xref { color: inherit; border-bottom-color: var(--line-strong); }
 a.xref:hover { color: var(--accent); }
 
 /* 行首小标题：略重的字，下面一条朱红线 */
-.lead { font-weight: 600; color: var(--strong); text-decoration: underline 1.5px var(--accent); text-underline-offset: .24em; }
-/* 行尾：正文栏一行排得下 42 个字以上时两端对齐；再窄（手机、字号调大的小屏）只左对齐，免得字距被拉得忽松忽紧。图表里不两端对齐 */
-@container book (min-width: 47rem) {
+.lead { font-weight: 600; color: var(--strong); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: .24em; }
+/* 行尾：正文栏一行排得下 48 个字以上（电脑上默认的版心）时两端对齐；再窄（手机、平板竖屏、窄版心、字号调得很大）只左对齐，免得字距被拉得忽松忽紧。图表里不两端对齐 */
+@container book (min-width: 53rem) {
   .book :is(.chapter, .sec, .sub, .ch-intro) > :is(p, ul, ol), .box { text-align: justify; }
   .fig, .tbl { text-align: start; }
 }

@@ -1,17 +1,32 @@
 {
  "0-1": {
-  "stages": [],
+  "stages": [
+   "overview",
+   "overview-review"
+  ],
   "open_zh": [],
   "fill_open": [],
   "fill_rejected": [],
   "other_files": [],
   "recheck_open": [],
+  "unify_open": [],
   "en_unsure": [],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": null,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "P1-1": {
   "stages": [
@@ -21,7 +36,13 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "加州法的条文和判例在 www.law.cornell.edu 上没有原文，无法逐条核对：`Cal. Evid. Code §§ 110, 115, 300, 310, 312, 403, 405, 500, 550`、`CALCRIM No. 224` 和 *People v. Yrigoyen*（检方主要依靠间接证据时法院须主动指示）。本轮只移动、压缩了这些内容，没有改实质。`§ 355`、`§ 1235` 和 *People v. Aranda* 只有间接印证：`FRE 105` 的咨询委员会注释称 `§ 355` 是 similar provision，并说联邦条文措辞略有不同；`FRE 801` 的注释引了 `§ 1235`；*Bruton* 判决引了 *Aranda*。文字编辑把 `§ 355` 一条压缩成“内容与 `FRE 105` 相同”，是否改成“基本相同”请人工决定。",
@@ -29,16 +50,105 @@
    "“特权由主张特权的一方证明”只核对到 LII 的 Wex 条目（原文是 typically bears the burden）和本书 F.8，没有逐案核对。*Bourjaily* 的脚注对证明责任何时可以放在非提出方没有表态。",
    "跨章一致性（不在本文件内，未改）：/home/user/mbe/bar-study-notes/content/evidence/F-3.md（F.8）“法官认定的前提问题”一段写“证明责任在提出证据的一方”，没有限定；而 `FRE 803(6)(E)`、`803(8)(B)` 把“不可信”的证明放在反对方。本章已写成“一般由提出方证明”，F.8 是否相应加限定，请复核。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
-  "en_unsure": [],
+  "fill_open": [
+   "G-2 对 *Labis v. Stopper* 的叙述与检索摘要相反（见 other_files 第 1 项）。我只看到检索摘要，打不开判决原文，需要有人对照原文确认后再改 G-2；G-1 第 738 行“判例上的争议见 [[G.2(a)]]”的说法不受影响。",
+   "AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日签署）修改了 Evid. Code §§ 782 和 1103，取消监狱、看守设施内发生的性犯罪不适用被害人性行为证据限制的例外。检索没有找到写明生效日期的来源；法案不是紧急立法，按常规应自 2027 年 1 月 1 日生效。它不涉及 § 1103(a)(b)，P1-1 对照表不受影响；D-1 的 D.2(d) 加州框没有提到这项例外，是否补一句由 D-1 的编辑决定。",
+   "加州法条原文在这个环境里打不开。对照表的中文和英文按教材各节加州框和通说转述，没有加引号；2025、2026 年的修正只通过检索摘要查过，除 AB 2556 外没有发现涉及表中条文的修正。",
+   "对照表的英文写成了整句，与 content/ENGLISH.md 第 6 点“单元格里的英文只标术语，不写成句子”不一致。这是按审稿意见“一行一条英文表述并注明节号”有意这样做的，每格不超过 240 字，检查没有报错；在手机上每行会比较高。如果要严格按规范，可以改成“一条中文要点加一行 > 英文”的列表，但“只看要点”模式下会看不到节号。",
+   "位置和篇幅：对照表放在序章，本文件从约 1.05 万字增加到约 3.07 万字。证据法的科目导读（0-1.md）写出来以后，可以考虑把五张表移过去，序章只留一句交叉引用。",
+   "对照表里标了四处 ==数字==（第 100 行三分之二、第 154 行 12 岁、第 164 行 30 年和 1998 年 1 月 1 日），tools/numbers.mjs 会把它们记在“序”下面，与 A.1(a)、G.3(d)、G.3(m) 原有的标记重复。证据法附录做两向核对时，其中两处期限会出现在“没有哪一行把出处指向这一节”的清单里，出处应当指向 G.3(m)。",
+   "加 --english 的严格检查本文件仍然不通过，原因都在原有部分：另外 10 个 #### 小标题没有英文名，“> ”英文句只有 3 条（要求不少于小标题数 11），图、表和易错点缺英文。新加的小标题有英文名，但下面没有单独的“> ”句，它的英文都在表格里。这些留给英文补写环节。",
+   "对照表只收各章最主要的区别。没有收的加州框内容有：A.1(b)、A.2、B.5、D.1、D.2(a)、D.2(d)、D.3 至 D.5、D.7、E.2(b)、E.5 至 E.8、F.5、G.1、G.3(j)、G.4、H.1(b)，以及 H.7 的线人特权和官方信息特权。是否再扩充由统稿决定。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "beyond a reasonable doubt 的译法（terms，low）",
+    "reason": "核实后本文件不需要改。全科 Grep：括注这个术语的地方中文都是“排除合理怀疑”（证据法的 G-4、G-6、P1-1，其他科目也一样），刑法术语表的译名也是“排除合理怀疑”。工具报的“…除合理怀疑地”不是另一种译法，是 F-3 当时把“地”写在了括号前面，工具取括号前的字时把它算了进去。本文件“**排除合理怀疑**（beyond a reasonable doubt）地证明”（现第 332 行前后，原第 241 行）和“三种证明标准”图里的写法已经是统一的写法。F-3 那一处在我复查时已被改成“排除合理怀疑（beyond a reasonable doubt）地证明”（现 F-3 第 758 行），tools/terms.mjs evidence 不再报这一项，所以 other_files 里不再列 F-3。"
+   },
+   {
+    "topic": "审稿人给的英文句子没有逐字照用的几处",
+    "reason": "这些句子按条文和教材加州框改过后才收入对照表。[B.4] § 1152 不限于医疗费，原句写成 offers to pay medical expenses。[E.3] § 787 只针对“仅用来证明品格特点”的具体行为事例，原句写成凡没有定重罪的行为都不得用来攻击可信性。[F.3] § 457 是法院可以指示、经请求必须指示，原句写成一律指示。[F.4] § 604 的标准是足以支持相反认定的证据，不是任何相反证据。[F.7] Sargon 排除三类意见，原句只写了两类。[G.2(a)] § 1224 适用于替代责任的说法，教材 G-2 自己写明判例上有争议，表中写成 as commonly stated。[G.3(d)] § 1253 还要求陈述人在诉讼进行时仍是未成年人。[G.3(e)] § 1251 还要求不用来证明其他事实；§ 1370 另有五年期限和事先通知的条件，表中概括为 conditions of timing, trustworthiness, form, and advance notice。[H.1] “夫妻双方都持有婚内秘密交流特权”与联邦多数规则相同，不是区别，表中改收 § 981 的犯罪欺诈例外（H.1(c)）。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "G-2",
+    "change": "“:::ca 加州的当事人自认”框（现约第 635–651 行）。原文：“第二种情形判例并不支持。加州最高法院在 *Markley v. Beagle* 中表示，`§ 1224` 不适用于单纯的替代责任案件，上诉法院其后照此裁判（*Labis v. Stopper*）；……按判例，雇员的话要作为自认用来对雇主不利，只有授权的陈述一条途径”；同框列表里还有“判例认为单纯的替代责任不在其内，见下文”。三次检索的摘要（所据是该判决的全文页面和加州法律修订委员会 2003 年的工作备忘录）都显示 *Labis v. Stopper*（1970）11 Cal.App.3d 1003 的结论相反：上诉法院依 § 1224 采纳了雇员对调查警察所作的陈述，用来对雇主不利，并把 *Markley* 限于其事实（*Markley* 的审判在证据法典生效之前，陈述作于事故约一年之后、雇员离职以后）。我打不开判决原文，请对照原文核实后改写，例如：“第二种情形判例上有分歧。加州最高法院在 *Markley v. Beagle* 中表示 `§ 1224` 不适用于单纯的替代责任案件；上诉法院在 *Labis v. Stopper* 中则依该条采纳了雇员的陈述，并把 *Markley* 限于其事实。论述题先检验 `§ 1222`，再写明 `§ 1224` 的通行表述和 *Markley* 的限制，结论上指出加州比联邦规则窄。”列表里那一句相应改为“判例对单纯的替代责任是否在其内有分歧，见下文”。这个框补英文时，§ 1224 不要写成确定的规则。P1-1 对照表 G.2(a) 行写的是“通行的表述……判例上有争议”，两种读法下都成立。"
+   },
+   {
+    "file": "glossary/evidence.tsv",
+    "change": "术语表没有下面三条，而 P1-1、B-1 等已经用“中文（English）”标注。建议补上：“Beyond a Reasonable Doubt → 排除合理怀疑”“Clear and Convincing Evidence → 清楚且令人信服的证据”（与 criminal.tsv 相同）“Culpable Conduct → 可归责的行为”。"
+   },
+   {
+    "file": "B-1",
+    "change": "“:::ca 人道给付与同情表示”框还没有英文。补“> ”行时不要照用审稿意见 [B.4] 的原句（把 § 1152 写成只管医疗费的给付）；可以用 P1-1 对照表 B.4 两行的句子，条文号写全称 `Cal. Evid. Code § 1152`、`§ 1160`。"
+   },
+   {
+    "file": "E-2",
+    "change": "“:::ca 未定罪的不良行为”“:::ca 诚实品格证据”两框还没有英文。补英文时 § 787 写成 specific instances of conduct relevant only to prove a trait of character（重罪定罪除外），不要写成凡没有定重罪的行为都不得用来攻击可信性；§ 790 的民事规则与 `FRE 608(a)` 相同，区别只在刑事案件（第八号提案）。可以用 P1-1 对照表 E.3、E.4 两行。"
+   },
+   {
+    "file": "F-1",
+    "change": "“:::ca 加州的司法认知”“:::ca 加州的两种推定”“:::ca 唤起记忆的书面材料”三框还没有英文。补英文时：§ 457 写 the court may, and on request must, instruct the jury to accept the noticed matter as a fact；§ 604 写推定在对方提出足以支持相反认定的证据后消失，不要写成任何相反证据；§ 771 要写出无法合理取得的除外。可以用 P1-1 对照表 F.1、F.3、F.4 三行。"
+   },
+   {
+    "file": "F-2",
+    "change": "“:::ca 加州的专家证言”“:::ca 加州的作证资格”两框还没有英文。补英文时 *Sargon* 排除的三类意见要写全（speculative；reasons unsupported by the material relied on；matter on which an expert may not reasonably rely），凯利-弗莱标准只用于新的科学技术。可以用 P1-1 对照表 F.6、F.7 各行。"
+   },
+   {
+    "file": "G-3",
+    "change": "“:::ca 加州没有为诊疗所作陈述的一般例外”框还没有英文。补英文时 § 1253 的条件写全：陈述时未满 12 岁，并且诉讼进行时仍是未成年人（a minor at the time of the proceedings）。可以用 P1-1 对照表 G.3(a) 至 G.3(d) 四行。"
+   },
+   {
+    "file": "H-1",
+    "change": "“:::ca 加州的婚内秘密交流特权”框的中文已经写明 § 980 与联邦多数规则基本一致。补英文时不要把审稿意见 [H.1] 的“Both spouses hold the privilege”写成加州区别；区别在 §§ 970–971（一切程序适用、有权不被传唤）和 § 981（犯罪欺诈例外不要求配偶参与），可以用 P1-1 对照表 H.1(a)、H.1(c) 两行。"
+   },
+   {
+    "file": "其余还有加州框没有英文的各章（A-1、B-1、D-1、D-2、E-1、E-2、F-1、F-2、G-1、G-2、G-3、G-6、H-1、H-2）",
+    "change": "这些框补“> ”英文行时，与 P1-1 对照表同一事项的句子保持一致（可以直接取用，条文号改成全称 `Cal. Evid. Code § …`）；如果定稿时改了某一节的加州规则，P1-1 对照表的对应行要同步改。已经有英文的框（A-1、B-1、C-1、D-1、F-3、G-4、G-5 的一部分）我逐条比过，与对照表没有出入。"
+   }
+  ],
+  "recheck_open": [
+   "核对方式和没有查到原文的部分：联邦规则一侧逐条对照了 LII 现行条文（含 FRE 801(d)(1)(A) 2026 年 12 月 1 日生效的修正、2024 年的 FRE 613(b)、2023 年的 FRE 106 和 615）。加州一侧，WebSearch 前半段因全体共用的额度用完不可用，恢复后补查了 §§ 240、457、771、777、956.5、1024、1108、1109、1150、1224、1253、1370、1390、1560–1562，Penal Code § 1016，CCP § 2018.030，HLC Properties、Sargon、Sanchez、CALCRIM No. 224 和州律师公会的考试范围说明，都与表中写法一致（§ 1390 原有的 2016 年日落条款已由 2015 年 AB 593 删除；§ 1108 最近一次修正是 2018 年，§ 1109 是 2005 年）。其余条文（如 §§ 356、403、701、703、704、791、913、970、971、981、1033、1034、1271、1280、1341、1521、1523）没有逐条检索，依据是 LII 上咨询委员会注释和最高法院判决对加州条文的引述、本书各章的加州提示框和通说。",
+   "AB 2556（2026 年第 50 章，2026-06-30 公布）修改了 Evidence Code §§ 782 和 1103，取消强奸盾牌规则中监狱、看守所内性犯罪的例外；检索结果没有给出生效日期（没有紧急条款的话是 2027-01-01）。它不涉及本文件引用的 § 1103(a)、(b)，D-1 章 [[D.2(d)]] 的加州部分也没有写这项例外，所以没有改动；建议 D 章复核时确认一次。",
+   "SB 303（2025 年第 216 章）：据法院系统的立法摘要，公职人员接受消除偏见培训的证据在特定民事诉讼中不得提出。只有一个来源，没有查到条文号和内容，表中没有收。",
+   "content/_source/evidence/G-2.pre-en.md 里 § 1224 还是旧说法（“判例并不支持……上诉法院其后照此裁判（Labis v. Stopper）”），与 G-2 章现行正文和本表相反；该目录如果还会被当作底稿使用，需要同步。",
+   "统稿事项，未改：术语表 content/glossary/evidence.tsv 写“Kelly-Frye 标准”，本表和各章写“凯利-弗莱标准”；“CCP § …”（本文件、H-2、civpro J-3）与“Cal. Code Civ. Proc. § …”（F-2、G-5）两种引法并存。",
+   "五张表的“英文表述”一栏是整句，与 ENGLISH.md 第 6 节“单元格里的英文只标术语，不写成句子”不一致，按本次任务的设计保留。[[H]]、[[H.5]] 两行的英文只写了加州规则，联邦一侧的对比只在中文栏里（240 字符的上限放不下）。",
+   "node tools/check.mjs content/evidence/P1-1.md --english 仍报 11 处错误（另外 10 个小标题没有英文名；正文英文规则句 3 条、小标题 11 个）和 13 条提示，都在本次改动范围之外，是本文件还没做的英文专项；任务要求的默认检查通过。",
+   "复核期间其他证据法章节正在被并行修改（G-2 的 § 1224、H-1 的措辞、各章加英文句）。表中各行已按 2027-01-02 09:30 UTC 前后的章节内容对齐；之后章节再改，这五张表需要再对一遍。",
+   "临时文件：LII 页面下载时写进了多个并行任务共用的 /tmp/claude-0/s/947319725202/scratchpad/lii/（同名文件被同一来源的页面覆盖，内容相同）；其余临时文件都在 /tmp/claude-0/s/947319725202/scratchpad/evp1-review-k9d3/。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州框“间接证据的陪审团指示”的英文句：“relies substantially on circumstantial evidence ... must instruct sua sponte”“the only reasonable conclusion it supports”是按 CALCRIM No. 224 及其使用说明的通行表述转述的，原文打不开，没有逐字核对；*People v. Yrigoyen* 照中文引用。",
+   "加州框“加州的对应规定”的英文句：“has no provision freeing the court from the rules of evidence ..., so those rules are generally understood to apply”对应中文“通说认为证据规则照常适用”；Cal. Evid. Code §§ 403、405、310、312、355、110、115、500、550 都是转述，条文原文没有核对。原有英文里“§ 403 把共谋者陈述的基础事实交陪审团”这个例子，本框中文没有写，已从这一句里拿掉（表格 F.8、G.2(c) 两行仍然有）。",
+   "表格 G.3(g)“不能出庭的情形”：“(total memory loss falls under illness or infirmity)”按中文和通说（记忆中出自 *People v. Alcala*）写，§ 240 原文没有核对。",
+   "表格 E.4：“Proposition 8 removes that condition, subject to § 352 (*People v. Harris*)”，判例名照中文补上，未能核对。",
+   "表格 G.3(d)、G.3(m)、H.1(a)、H.7 的英文按中文补了条件（“such a statement”“even if based on a nolo contendere plea”“if the spouse is a party”“may refuse to disclose it even if the penitent consents”），§§ 1253、1300、971、1033–1034 原文没有核对。",
+   "受单元格 240 字的限制，四处英文比中文少一个分句：H 行没有“联邦法官可以私下审阅”，H.5 行没有“联邦法院对这一例外有分歧”，E.3 行没有“重罪定罪除外”，F.4 行末句是省略写法 “FRE 301 shifts only production.”。试过几种写法都超长，保留了原有英文。",
+   "第八号提案一句 “relevant evidence generally may not be excluded in a criminal proceeding” 是转述，加州宪法 art. I, § 28(f)(2) 原文没有核对。",
+   "句长：“可采性”下 FRE 104(a) 那一句约 40 词（分号连接的两个分句），另有四句 36 词，略超“一般不超过 35 词”；内容删不掉，没有再压。",
+   "四个易错点里错误选项的英文（如 “inadmissible, because it is a subsequent remedial measure”“goes to weight, not admissibility”“the court should give a limiting instruction”）是按选择题选项的通行写法拟的，不是引自真题。",
+   "自拟的译法，术语表里没有：采信（credited / evidence credited）、政策性排除（policy-based exclusions）、拿不定主意（in equipoise）、一般性采纳（admitted generally）；小标题英文名 “Order of Analysis”“Weight of the Evidence”“Admissibility, Weight, and Sufficiency Compared”。",
+   "“jurors are presumed to follow their instructions（*Richardson v. Marsh*）”是对判决原话的通行转述，没有加引号。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 43,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "A-1": {
   "stages": [
@@ -50,7 +160,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Cal. Evid. Code § 766（答非所问的回答经任何一方动议即应删除）的条文原文本轮无法联网核对，law.cornell.edu 不收加州法典。A.1(b) 例题“诱导性问题与答非所问”新加的加州限定，依据的是法律核对意见引用的条文和本书 F.2 的既有表述（/home/user/mbe/bar-study-notes/content/evidence/F-1.md 第 575、763 行）；联邦一侧已在 law.cornell.edu 核对，FRE 611 的条文和注释中没有答非所问异议的归属规则。需人工对照 § 766 原文确认。",
@@ -98,12 +214,78 @@
    "新例题的分析一段有 327 字，是本文件最长的一段分析（规范说一般不超过两百字，检查脚本到 420 字才提示）。内容是两项证据加民事案件的对照，没有拆。",
    "核对过程中 A-1.md 被一次检查点提交（75b1b90）收了进去，其中已包含我对第四段的修改；其余修改在工作区，没有提交。"
   ],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文看不到原文，英文句都是按通说转述、没有加引号：Cal. Evid. Code §§ 210、350、351、351.1、352、352.2、355、403、766、1119、1151、1152、1160，Cal. Penal Code §§ 632(d)、1016、1019，Cal. Const. art. I, § 28(f)(2)、(f)(4)。其中 § 352（undue consumption of time；substantial danger of undue prejudice, of confusing the issues, or of misleading the jury）、§ 351.1（any reference to an offer to take, failure to take, or taking of a polygraph examination；unless all parties stipulate）和 § 352.2（minimal probative value for its literal truth；created near in time；factual detail not publicly available；propensity for violence or crime；racial bias）的英文贴近条文用语，建议对照原文复核。",
+   "加州判例的英文概括按通说写，没有查到判决原文：People v. Wheeler、People v. Harris、People v. Castro、People v. Ewoldt、In re Lance W.、People v. Guzman、People v. Bonin、People v. Duenas（后两件有检索摘要印证）。“the courts have held that it did not abrogate the Kelly-Frye standard” 一句中文没有给判例名，英文也没有写。",
+   "“承认”按语境对应了两个英文词：A.1(a)“对方已经承认的事实（a conceded fact）”，A.1(b) Old Chief 部分“一项承认（stipulation）”“愿意承认（offered to stipulate）”，A.2“正式承认（stipulated to）”。Old Chief 原文是 stipulate or admit his way out。统稿时确认是否接受这种按语境的对应。",
+   "自拟的小标题英文名（没有现成的通行名称）：The Three-Step Admissibility Analysis（三道审查的关系）、Alternative Explanations（另有解释的证据）、May, Substantially Outweighed, and Unfair（三个限定词）、Real and Demonstrative Evidence, Summaries, and Aids（材料的分类）、Foundation for Admission（采纳的基础）、Gruesome Photographs and Videos（照片和录像的冲击力）。",
+   "自拟的英文说法：conduct after the event（事后行为）、actual guilt（推论链末端“实施被控的罪行”）、preserved rules（第八号提案保留的规则）、Merely Damaging（图中“正当的不利”）、trial within a trial（案中之案）、a different tilt（权衡的方向不同）。",
+   "“其他规则中的权衡标准”图后的英文句，对 FRE 609(b)、703、412(b)(2) 只写了条文号和标准（probative value substantially outweighs the prejudice or harm），各条的适用对象（超过十年的定罪、专家依据的不可采资料、民事案件中被害人的性行为）留在图里；写全会超过检查脚本的长度上限。",
+   "易错点“把另案的民事判决当作证据”的中文没有引述错误选项，只标了术语英文（offered to prove the facts it determined、final judgment of conviction、offensive nonmutual issue preclusion），没有另编错误选项的英文说法。",
+   "“Advisory Committee's Note” 用来指 FRE 107、FRE 1006 的 2024 年注释（LII 的标题是 Committee Notes on Rules—2024）。LII 上 FRE 107(a) 的条文有一处排印错误（is not substantially outweigh by），规则框英文按 outweighed 写，未加引号。全文件唯一加引号的条文引文是 FRE 403 注释对 unfair prejudice 的定义，已与 LII 原文逐字核对。",
+   "未决线索（没有据以改正文，与本文件的表述不冲突）：2026 年加州 AB 2556 修正了 Evid. Code §§ 782、1103，只见到检索摘要，生效日期未能确认；本文件只把这两条列为第八号提案保留的规则，不受影响，D 章需要核对。",
+   "本步按任务要求依 ENGLISH.md 和 --english 处理。仓库里另有 content/ENGLISH2.md（正文的 `> ` 行以后删除，只留规则框英文）。届时“政策性排除规则的加州规定”框里为了放两行英文而拆成 3+2 的列表要并回一个列表；图、表、术语标注和中文更正不受影响。",
+   "“承认”与 stipulation、conceded 的对应，只按意见改了 Old Chief 段的首句。图 A-9“采用承认 stipulation”、案情段“愿意承认（offered to stipulate）”、A.2“正式承认（stipulated to）”、A.1(a)“已经承认的事实（a conceded fact）”没有动，等统稿定下 stipulation 的译名后统一。",
+   "content/_source/_scripts/wf/term-decisions.json 的全书译名决定有两条命中本文件，我没有改，留给统稿统一替换：“凯利-弗莱标准”（第 453、1104 行）改“Kelly-Frye 标准”（术语表已改）；“纵火”（第 171、178 行）改“放火”。另外第 133 行“被告明知且自愿的放弃（knowing and voluntary waiver）”是 waiver 的名词用法，按该决定应作“弃权”，但不在它的查找串里。",
+   "加州法条和判例仍按通说转述，原文打不开。`Cal. Evid. Code §§ 210、350、351、351.1、352、352.2、355、403、766、1119、1152、1160`，`Cal. Penal Code §§ 1016、1019`，`Cal. Const. art. I, § 28(f)(2)、(f)(4)` 的英文与我所知的条文用语一致；`§ 1019` 的前科例外有 Justia、FindLaw 两个来源印证，SB 35（2025–26）对该条的技术性修改是否通过没有查到。*People v. Crow*、*People v. Harris*、*People v. Muniz* 的概括没有读到判决原文。“the courts have held that it did not abrogate the Kelly-Frye standard” 一句的判例，我记得是 *People v. Harris* (1989)，未核实，中英文都没有加案名。",
+   "AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日签署，LegiScan 和 CalMatters 两处印证）修正 `Cal. Evid. Code §§ 782、1103`，取消监所内犯罪不适用强奸盾牌规则的例外；生效日期没有见到原文，按常规推定为 2027 年 1 月 1 日。本文件只把这两条列为第八号提案保留的规则，D-1 也没有写监所例外，正文不受影响；D 章统稿时确认是否要提。检索没有发现 2025、2026 年修正 `§§ 351.1、352.2、1119、1152、1153、1160` 的法案，但检索摘要不能算穷尽。",
+   "联邦规则方面：本文件引用的各条在 Cornell LII 上都没有 2026 年 12 月 1 日生效的修正（该日生效的只有 `FRE 801(d)(1)(A)`，E-1、E-2 已写入，与本文件无关）。凭记忆、未能核实：2025 年 8 月公开征求意见的草案拟把 `FRE 609(a)(1)(B)` 的 outweighs 改为 substantially outweighs，如获通过最早 2027 年 12 月 1 日生效，届时图 A-10 第三级要并入第四级。",
+   "“其他规则中的权衡标准”图后的英文句，对 `FRE 609(b)`、`703`、`412(b)(2)` 仍只写条文号和标准，各条的适用对象留在图里（全行已 518 字符，写不下）。",
+   "样式问题，内容改不掉，请在图表渲染的共性毛病里处理：(1) 图内均衡折行把中文词拆开，如图 A-1 电脑版“证明价/值”“实质相/似”，图 A-10 电脑版“由提/出方”，图 A-13 电脑版“对裁/判”“公/允”；(2) 阶梯图标签栏在手机上只容五个字（图 A-5“排除合/理怀疑”“足以支/持认定”，图 A-10“危险明显超/过才排除”），图表编辑建议把 reader.css 里 .ladder li 标签栏的最小宽度从 6.5em 调到 7.6em 左右；(3) 三列表的第一列基本按最小宽度分配，中文行名超过四个字就在词中间断开，这次是用 <br> 和短行名绕开的。figshots 对图 A-5（约 69）和图 A-10（约 84）仍报“文字过长”，都在 AUTHORING.md 的长度限制之内。",
+   "表 A-1（第一张政策性排除表）与 B-1.md 的“五条规则排除的证据”表内容重复，按图表编辑的意见没有删，等统稿删重复时决定。如果 A 章只留第二张表，或者样式改好以后第一列放得下，第二张表的短行名可以换回全称。"
+  ],
+  "en_open": [
+   "加州法条和判例的原文在本环境打不开。本文件引用的 Cal. Evid. Code §§ 210、350、351、351.1、352、352.2、355、403、766、787、788、790、1119、1151–1153、1160，Cal. Penal Code §§ 632(d)、1016、1019，Cal. Const. art. I, § 28(f)(2)、(f)(4)，英文与我所知的条文用语一致；此前的检索摘要没有发现 2025、2026 年对 §§ 351.1、352.2、1119、1152、1153、1160 的修正，但摘要不能算穷尽。People v. Crow、People v. Muniz、People v. Guzman 的概括没有读到判决原文；本轮 WebSearch 的共用额度已用完，Crow 和 Muniz 两条检索没有执行。正文按通说，未改。",
+   "第 453–455 行“判例认定该条款没有废除 Kelly-Frye 标准”没有写案名。我记得出处是 People v. Harris (1989) 47 Cal.3d 1047；本次检索只印证了 Wheeler 引用 Harris 说明第八号提案的效力范围，没有查到 Harris 关于 Kelly-Frye 和 § 790 的原话。结论是通说，中英文都没有加案名。",
+   "Cal. Penal Code § 1019：SB 35（2025–26）对该条的技术性修改是否通过、何时生效没有查到。现行文字（须另行答辩的前科指控除外）此前有两个来源印证。",
+   "AB 2556（Stats. 2026, ch. 50）修正 Cal. Evid. Code §§ 782、1103，生效日期没有见到原文，推定为 2027 年 1 月 1 日。本文件只把这两条列为第八号提案保留的规则，不受影响；D 章统稿时确认是否要写。",
+   "联邦规则：2025 年 8 月公开征求意见的草案拟把 FRE 609(a)(1)(B) 的 outweighs 改为 substantially outweighs（凭记忆；Cornell LII 上该条没有 2011 年以后的修正）。如获通过最早 2027 年 12 月 1 日生效，届时图 A-10 第三级要并入第四级，第 745 行英文同步改。",
+   "译名留给统稿：（1）“纵火”改“放火”（第 171 行例题标题、第 178 行；第 172 行已写“放火（arson）”）。证据法术语表没有这一条，又涉及例题标题，本步没有改。（2）stipulation 的译名：图 A-9“采用承认 stipulation”、第 686 行“愿意承认（offered to stipulate）”、第 944 行“正式承认（stipulated to）”和小标题“替代证据与被告的承认”仍用“承认”，术语表补上这一条后统一。",
+   "ENGLISH2.md（正文的英文行以后删除，只留规则框英文）落实时，“政策性排除规则的加州规定”框里为放两行英文而拆成 3+2 的列表要并回一个列表。",
+   "第 745 行英文对 FRE 609(b)、703、412(b)(2) 只写条文号和标准，各条的适用对象留在图 A-10 里（全行已 518 字符，写不下）。",
+   "figshots 仍有两条警告：图 A-5（约 69 个汉字宽）和图 A-10（约 84 个汉字宽）各有一级“文字过长”。我打开了电脑和手机截图：没有截断、重叠或挤成一团，阶梯结构清楚，各级文字都在 AUTHORING.md 的限制内（text 64、note 70）。要压到 44 以下，只能删掉条文号或英文，或者把阶梯图改成表格；图表审稿人对图 A-10 的意见是“只改写法，不删内容”，对图 A-5 是内容不改。所以没有改，请决定是否接受。",
+   "样式问题改内容解决不了，归入图表渲染的共性毛病：阶梯图标签栏在手机上只容五个字（“排除合/理怀疑”“危险明显超/过才排除”）；图内均衡折行把中文词拆开（图 A-10 电脑版“由提/出方”）；三列表第一列过窄。",
+   "表 A-1 与 B-1.md 的“五条规则排除的证据”表内容重复，留给统稿删重复时决定。"
+  ],
+  "glossary": [
+   {
+    "zh": "实物证据",
+    "old": "Physical Evidence",
+    "en": "Real Evidence（并注明 also called physical evidence）",
+    "reason": "A.2 把实物证据与示范性证据（demonstrative evidence）对举，这时通行的术语是 real evidence；C-1 写 physical evidence。本文件现写“实物证据（real evidence，也称 physical evidence）”。术语表这一条以 Real Evidence 为主并保留 physical evidence，或者另立一条 Real Evidence → 实物证据，C-1 照此统一。"
+   },
+   {
+    "zh": "约定（民诉术语表作“当事人约定”）",
+    "en": "Stipulation",
+    "reason": "证据法术语表没有这一条，需要新增。本文件 Old Chief 部分原来把 stipulation 写成“承认”，C-1、G-2 写“约定（stipulation）”，C-1 还有“承认或约定 admission or stipulation”；本文件第 665 行现写“承认或约定某一事实（stipulate or admit）”。定下译名以后，图 A-9、Old Chief 案情段和 A.2 的“正式承认（stipulated to）”照此统一。"
+   },
+   {
+    "zh": "实物证据",
+    "en": "Real Evidence（并注明 also called physical evidence）",
+    "old": "Physical Evidence",
+    "reason": "A.2 把实物证据与示范性证据（demonstrative evidence）对举，这时通行的说法是 real evidence，NCBE 考纲的标题也是 Real, demonstrative, and experimental evidence。本文件写“实物证据（real evidence，也称 physical evidence）”，图 A-12 写 real evidence；C-1 写 physical evidence。术语表以 Real Evidence 为主并保留 physical evidence，C-1 统稿时照此统一。"
+   },
+   {
+    "zh": "约定",
+    "en": "Stipulation",
+    "reason": "证据法术语表没有这一条，需要新增（民诉术语表作“当事人约定”）。C-1、G-2 写“约定（stipulation）”；本文件 Old Chief 部分的图 A-9、第 686 行、第 944 行和小标题仍把 stipulate 写成“承认”。定下译名后这几处照此统一。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 87,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "B-1": {
   "stages": [
@@ -115,7 +297,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Cal. Evid. Code § 1118(a)–(d)（口头协议的四项条件，含 72 小时内整理成书面并由各方签字）和 § 1122(a)(1)：第二轮法律意见与我的记忆一致，已按四项条件改写。但意见和我的核对都凭记忆，www.law.cornell.edu 不收录加州法典，原文未能联网核对，请人工对照条文，尤其是（c）项“可以执行或有约束力”和（d）项 72 小时的要求。这个数字已按意见加了 ==72 小时== 标记，是否收入期限与数字附录可在编附录时决定。",
@@ -142,12 +330,54 @@
    "其他文件仍把 discovery 写作“证据开示/开示”，与术语表不一致，本次只能改 B-1，未动（行号为当前工作区，约数）：evidence/D-2.md 661、882（“刑事证据开示”）；conlaw/P-1.md 421、681、683、1029、1041，conlaw/K-1.md 228；contracts/C-2.md 1403；criminal/H-1.md 1259、I-1.md 502、N-1.md 321、340（“对等开示（reciprocal discovery）”）、L-1.md 1408–1433。各科术语表里只有 civpro.tsv 收了 Discovery，刑事程序中的 discovery 是否保留“证据开示”需要全书统一决定。",
    "同科另有几处首次使用“发现程序”时标注不全，属于其他文件：evidence/A-1.md 第 154 行、D-1.md 第 1014 行没有附英文，G-5.md 第 613 行附了英文但没有加粗。"
   ],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "B.2、B.4 加州部分：\"`§ 1152` does not apply in criminal cases (*People v. Muniz*)\"。只有一个检索来源印证（判决称把该条适用于刑事案件没有判例支持），没有读到判决原文；按中文原文写。",
+   "B.3 加州部分：\"one Court of Appeal decision allowed them to impeach a testifying defendant (*People v. Crow*)\"。检索额度用尽，没能核对判决内容，按中文原文转述。",
+   "加州条文的英文全部是转述，没有加引号：Evid. Code §§ 1118、1119–1123、1126、1151–1155、1160、1300、703.5，Penal Code §§ 1016、1192.4。原文打不开，只凭检索摘要和通说核对；其中 § 1118 “72 小时内整理成书面并签字”只有一个来源印证，Penal Code § 1016 的检索摘要前后不一致。没有查到这些条文 2025、2026 年的修正。",
+   "B.4 加州部分：\"under the prevailing view, excludes admissions of fact made along with the offer\"（§ 1152 人道给付时附带的承认一并排除）。这是备考资料的通说，没有找到直接的加州判例。",
+   "B.3：\"put the defendant to the dilemma of taking the stand to explain the plea (*Kercheval v. United States*)\"。*Kercheval* 原文只说 dilemma，“被迫出庭解释”出自咨询委员会说明引用的 *People v. Spitaleri*。中文把这层意思归在 *Kercheval* 名下，没有改中文，英文用 dilemma 折中。",
+   "B.3：*United States v. Robertson* 两步检验的英文（actually expected to negotiate a plea / objectively reasonable）是凭记忆转述，Cornell 上没有这份第五巡回法院判决，未核对原文。",
+   "多数、少数的定性都照中文原文译出，没有逐一核对判例：\"most lower courts have since enforced such broader waivers\"（*Mezzanatto* 之后举证阶段的放弃）；\"Most courts hold that FRE 410 excludes the plea, not the conviction\"（不争辩答辩的定罪可按 FRE 609 弹劾）；B.1 \"Most courts ... nonparty\" 和 \"Some courts ... measures that a government agency required\"。",
+   "B.1：\"destruction or concealment of evidence\" 作为 FRE 407 的其他用途。条文和咨询委员会说明都没有这个例子，按中文原文译出。",
+   "B.2 加州部分：\"may yield to a minor's due process right to confront and impeach witnesses in a juvenile delinquency proceeding (*Rinaker v. Superior Court*)\" 凭记忆转述，未核对判决原文。",
+   "People v. Muniz（213 Cal.App.3d 1508）：这次检索到两个来源印证“§ 1152 不适用于刑事案件”（hallapproved.com/ca/cases/appeals/1989/2172168 的判决摘录；佛罗里达上诉法院 1993 年判决的转引，hallapproved.com/fl/cases/appeals/1993/7738949/）。但摘录显示判决同时认定该异议没有保全，这一点是判决理由还是附带说明、是否如正文所说以“loss or damage”的文字为据，没有读到全文，正文未改。",
+   "People v. Crow（28 Cal.App.4th 440）：只印证了被告作出相反证言后检方用协商中的陈述弹劾他这一结果（law.justia.com/cases/california/court-of-appeal/4th/28/440.html 的开头部分和一份二手摘要）；判决的依据是第八号提案还是弃权没有确认。正文没有写明依据，未改。",
+   "§ 1121 还有“全体当事人明示同意的除外”一款，正文没有写（下面的限制清单已有 § 1122 的明示同意）。是否补上，请统稿人决定。",
+   "加州条文（Evid. Code §§ 1115–1129、1151–1155、1160、1300、703.5，Penal Code §§ 1016、1192.4）的英文都是转述。检索没有发现 2025、2026 年对这些条文的修正（调解一章最近一次是 2019 年 1 月 1 日生效的 SB 954），但没有对照官方法典核对。Penal Code § 1016 轻罪部分的现行文字只见到判例的转述。",
+   "§ 1152 下人道给付时顺带的认错“一并排除”，英文仍写 under the prevailing view，没有找到判例核对。",
+   "United States v. Robertson 的两步检验、Mezzanatto 之后下级法院多数承认范围更宽的放弃、不争辩答辩产生的定罪可按 FRE 609 弹劾、第三人或政府强制的措施不适用 FRE 407，这些“多数法院”“有的法院”的说法，LII 上没有下级法院判决，没有逐一核对，按通说保留。",
+   "FRE 407 其他用途里的“毁灭或掩盖证据”（destruction or concealment of evidence）不见于条文和咨询委员会说明，是备考资料的通行说法，保留。",
+   "“弃权”与“放弃”：本文件只在术语标注处改成“弃权（waiver）”，小标题“放弃保护”、“放弃协议（waiver agreement）”等未动；F-3、G-6 仍写“放弃（waiver）”。请统稿人统一，或者改术语表第 212 行的中文。",
+   "B.2 加州框“保密有下列限制”的列表被中间的英文块分成两段（前两项一块、后两项一块），是为了容纳 § 1118 的四个条件而恢复的润色前排法。如果要求列表不断开，需要把英文压缩成一块两句。",
+   "图 B-6 的图注 110 字宽，正好在上限。两个标题“有效性或金额有争议”“和解要约或谈判言行”缩短为“请求有争议”“要约或谈判言行”，原意在图注和框内英文里；图注里“不算有争议”缩成了“不算”。",
+   "表 B-1 拆成两张以后，本章的表从 3 张变成 4 张，后面的表号顺延一位。"
+  ],
+  "en_open": [
+   "加州条文只能通过搜索摘要核对（本环境只能访问 www.law.cornell.edu，那里没有加州法典）：Cal. Evid. Code §§ 210、352、355、703.5、1115–1129（重点是 1118–1123、1126）、1151–1155、1160、1300，Cal. Penal Code §§ 1016、1192.4。正文按通行表述写，§ 1121、§ 1152、§ 1154、§ 1155、§ 1160、Penal Code § 1016 的关键措辞各有两个以上来源的摘要印证；没有发现 2025、2026 年通过并在 2026 年或 2027 年 1 月 1 日生效的修订。但没有对照过官方现行条文，定稿前建议在能访问加州立法信息网站的环境里核对一次。",
+   "People v. Muniz（1989）213 Cal.App.3d 1508：两个来源的摘要印证“§ 1152 不适用于刑事案件，被告提出付被害人医疗费的证据可以采纳”这一结论，但没有读到判决全文。正文说的理由（条文只针对“损失或损害”的责任）是否就是该判决的理由，是否另以第八号提案为据，未能核实。",
+   "People v. Crow（1994）28 Cal.App.4th 440：摘要印证“被告出庭作相反证言后，检方可以用认罪协商中的陈述弹劾”，判决的依据未能从全文核实。正文只写“并不确定”“有上诉法院判决允许”，表述留有余地，未改。",
+   "B.4 加州部分“通说认为表示付医疗费时顺带承认的事实在加州同样不可采纳”：依据是 § 1152 的文字（as well as any conduct or statements made in negotiation thereof）和备考资料的一致说法，没有找到可以引用的判例。",
+   "下列关于下级法院多数立场的说法是通行表述，LII 上只能核到规则和咨询委员会说明，法院的分布未能逐一核实：FRE 407 不适用于非当事人采取的措施（多数法院）和政府强制要求的措施（有的法院）；事故后的调查报告本身不是补救措施（多数法院）；United States v. Robertson 的两步检验为不少联邦法院沿用；Mezzanatto 之后下级法院大多承认允许在举证阶段使用的放弃；基于不争辩答辩的定罪可以依 FRE 609 用于弹劾（多数法院）。",
+   "B.1“其他用途”中的“证明对方在事故后毁灭或掩盖证据（destruction or concealment of evidence）”不见于 FRE 407 条文和咨询委员会说明，应是备考资料的归纳。按条文结构（不属于四种禁止用途就不受本条禁止）成立，予以保留。",
+   "B.3 对不争辩答辩的描述“不构成对事实的承认（not an admission of the facts charged）”和英文 does not admit the facts charged 保留未改。就证据法的意义（不能在其他案件中当作承认使用）而言成立；但 Hudson v. United States、Lott v. United States 称这种答辩就本案而言等于承认指控，North Carolina v. Alford 的说法是“不明示承认有罪”，criminal/L-1.md 第 1502 行的表述更精确（本案中效果与认罪答辩相同，区别只在以后不能当作承认使用）。是否把 B.3 的中英文改得与之一致，请统稿人决定。",
+   "术语“放弃/弃权”：术语表是 Waiver＝弃权，本章在该词首次出现处已写“弃权（waiver）”，但“放弃协议（waiver agreement）”“放弃保护”等仍用“放弃”，evidence 的 F-3、G-6 等章也写“放弃（waiver）”。名词用“弃权”、动词用“放弃”是否可以接受，留待统稿时统一。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 101,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "C-1": {
   "stages": [
@@ -160,7 +390,12 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "公司抬头信纸是否属于 FRE 902(7) 的商业标识：例题“四份没有证人的文件”和易错点“公司抬头信纸”按律师考试通行的答案写成“不自我鉴真”。咨询委员会注释只谈商品上的标签和商标，但印象中联邦下级法院裁判不一，有的认定带公司抬头或标志的文件自我鉴真。LII 查不到下级法院判例，本轮未改，建议人工确认是否加一句说明分歧。",
@@ -185,12 +420,53 @@
    "spoliation 的译名两科不同，两科术语表都没有收：证据法写“毁灭证据”（C-1.md 第 599、900 行，H.6 的小标题“毁灭证据的不利推论”），民诉 J.1、J.6(a)（/home/user/mbe/bar-study-notes/content/civpro/J-1.md、J-2.md）写“毁弃证据”。证据法一科内部是一致的，是否跨科统一由协调方决定。",
    "证据法术语表和 H.6 的标题用“不自证其罪特权”，C-1.md 第 775 行与之一致；但 /home/user/mbe/bar-study-notes/content/evidence/E-1.md 约第 311 行、/home/user/mbe/bar-study-notes/content/evidence/G-3.md 约第 88 行仍写“反对自证其罪特权”，/home/user/mbe/bar-study-notes/content/outline/evidence.txt 和 skeleton.json 里 H.6 的标题也是后一种译法。不属于本文件，未改。"
   ],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文的原文在这个环境里打不开，下列英文都是不加引号的转述，依据是记忆和此前搜索摘要的相互印证，需对照官方文本复核：C.1 加州框（Cal. Evid. Code §§ 1400–1401 的 evidence sufficient to sustain a finding；§ 1414 的 admitted its authenticity or acted upon it as authentic；§§ 1417–1418 的 found by the court to be genuine；§§ 1552–1553 的 presumption affecting the burden of producing evidence；§ 643 的 30 年及 generally acted upon as authentic；§§ 1560–1562 限于非当事人记录）。",
+   "C.2 加州框（次要证据规则）：§ 1521 的 genuine dispute concerning material terms / justice requires exclusion / unfair，§ 1522 的 reasonably available for inspection，§ 1523 四种情形的 without fraudulent intent、not reasonably procurable、inexpedient to require production、general result of the whole，都是转述；框内两条英文规则句（§ 1523 一条、末尾 § 1521 一条）请对照原文。",
+   "C.3 加州框：§ 356 的 act, declaration, conversation, or writing / the whole on the same subject / the answer may be given 是凭记忆转述；“彼此有关联”标注为 some bearing on the part introduced，来自加州判例的通行表述（have some bearing upon, or connection with），未能核对判例原文；“California courts hold that such matter is not excluded by the hearsay rule”照中文写，判例依据未核对。",
+   "易错点“公司抬头信纸”的英文规则句 Company letterhead is not a trade inscription under FRE 902(7) 照中文（也是 MBE 的通行答案）写；但有联邦法院把信纸抬头、邮件签名栏认作 trade inscription，这句话是否要加限定语，请复核。",
+   "C.1“实物与保管链”：把“推定他们依常规履行了职责”标注为 presumption of regularity，英文句写成 officials are ordinarily presumed to have handled the item properly，是概括性的转述。",
+   "C.2 用了几处教科书用语而非条文用语：inscribed chattel（带文字的实物）、no degrees of secondary evidence（FRE 1004 不分等级）、silent witness theory（C.1）。",
+   "“对方”没有统一标注英文：英文规则句按各条规则自己的用语分别写 adverse party（FRE 106、902(11)）、opposing party（FRE 801(d)(2)、1004(c) 的转述）、opponent（咨询委员会注释的用语）。如果要求全文件只用一个词，需要统一。",
+   "术语表相关：(1) “枝节问题规则”按术语表和 E-2 写 collateral-evidence rule，通行的叫法更多是 collateral matter rule；(2) 术语表 Burden of Production 对应“提出证据责任”，C.1 加州框里用的是加州法典的说法 burden of producing evidence；(3) “惯常做法”在本章指 FRE 803(6)(C) 的 regular practice，与术语表的 Routine Practice（FRE 406）不是一回事，所以没有标注；(4) “唤起证人的记忆”按术语表标注为 present recollection refreshed，英文规则句里写 refresh recollection。",
+   "C.2 和 C.3 的加州框各有两条英文规则句（框中间一条、末尾一条），因为框内内容较长；如果规范要求每个加州框只能有一条，需要合并。",
+   "“与中国法的对照”里的中国法条文序号（《民事诉讼法》第 73 条、《民诉法解释》第 111 条、《民事证据规定》第 90 条）无法联网核对，没有改动。",
+   "有几条英文规则句是三要件式的条文转述，单句 37–39 个词，略超过“一般不超过 35 词”：C.1 声音辨认（FRE 901(b)(5)）、古旧文书（FRE 901(b)(8)）、Crawford 一句，C.2 对方控制而不提出（FRE 1004(c)）。C.3 规则框是 FRE 106 原文。",
+   "易错点“公司抬头信纸”（第 618–622 行）没有改，仍按备考通说写“信纸抬头不是 FRE 902(7) 的商业标识”。补英文的编辑提到有联邦法院把信纸抬头、邮件签名栏认作 trade inscription，这一点在能访问的来源里既没能印证也没能排除；是否加“按多数看法”一类的限定语，留待统稿决定。",
+   "加州法条看不到官方文本，只用检索摘要核对。§§ 1417–1418、§ 1522、§ 1523、§ 1560(b) 有两家以上法律出版机构的条文页互相印证；§§ 1552–1553、§ 643、§ 1402、§ 1414 的英文是凭通说的转述，都没有加引号。没有发现 2025、2026 年的修正，但不能完全排除。C.1 加州框把 §§ 1530–1532 的认证副本也归在 presumptions of genuineness 之下，是照中文“推定为真”写的，条文本身的用语是 prima facie evidence。",
+   "C.3 加州框里 California courts hold that such matter is not excluded by the hearsay rule 和 some bearing on the part introduced 两处，依据是加州判例的通行表述，只有二手摘要印证，没能核对判例原文。",
+   "术语：collateral-evidence rule 按术语表保留（D-2、E-1、E-2 也用这个词）。两位同事都提到备考资料里 collateral matter rule 更常见，我没能核实哪个更通行，所以没有列入 glossary，请在术语表层面统一决定。“惯常做法”在本章指 FRE 803(6)(C) 的 regular practice，为避免与术语表的 Routine Practice（FRE 406）冲突，仍然没有标英文。",
+   "四处样式表层面的问题没有处理，需要转给 reader.css 的负责人：阶梯图标签栏的最小宽度（手机上图 C-4 的“足以支持认定”仍折成两行）；图内引注不拆行（图 C-3、C-9、C-19 的引注在手机上仍可能在行尾拆开）；题注里引注的字体；题注的 text-wrap。",
+   "有几条英文规则句超过 35 词，都是条文要件的转述，按审稿人建议的写法保留：FRE 1004(c) 一句 45 词，FRE 106 补充范围一句 42 词，FRE 902(11) 通知一句 42 词，Smith v. Arizona 一句 40 词，§ 1523 两句约 40 和 38 词，C.1 加州框各句 35 至 38 词。要严格压到 35 词以内，就得拆成三句或者删掉例示。",
+   "“与中国法的对照”里的条文序号（《民事诉讼法》第 73 条、《民诉法解释》第 111 条、《民事证据规定》第 90 条）无法联网核对，凭记忆与现行文本相符，没有改动。",
+   "协调人的任务清单里有一项进行中的“英文改为只留规则框里的一句，正文里的英文段逐科删除”，而磁盘上的 ENGLISH.md 和检查脚本仍然要求正文有英文规则句。本次按现行的 ENGLISH.md 处理；规范如果随后改变，本文件正文里的英文行需要按新规范再过一遍。"
+  ],
+  "en_open": [
+   "第 609、619–621 行（易错点“公司抬头信纸”）：正文和英文都断言信纸抬头不属于 FRE 902(7) 的商业标识。这是备考资料的通说，但有些联邦法院把信纸抬头或电子邮件签名栏当作 trade inscription 处理。在 LII 上找不到两个可以相互印证的来源，按通说保留，没有改。",
+   "加州条文打不开原文，只能靠搜索摘要和记忆核对（Cal. Evid. Code §§ 643、1402、1414、1417–1418、1521–1523、1552–1553、1560–1562）。文中都是转述，没有加引号。没有查到 2025、2026 年通过的修正（关于 AI 证据的 SB 11 在 2025 年 10 月被否决），但不能完全排除；其中 § 1402 搜索没有返回结果，是凭记忆核对的。",
+   "第 1314–1325 行关于 § 356 的两个说法：依该条提出的内容不因传闻规则被排除；只要求属于同一主题并与已提出的部分有关联，不要求纠正误导。依据是判例摘要（People v. Arias、Zapien、Vines、Parrish），没有读到判决全文。",
+   "“枝节问题规则（collateral-evidence rule）”按术语表保留，D-2、E-1、E-2 也这样用。collateral matter rule 同样常见，LII 的 Wex 两个词条都没有，统稿时全书统一即可，术语表不必改。",
+   "图表渲染里有几处属于样式层面，在 C-1.md 里改不了：图 C-4 在手机上档位标签“足以支持认定”折成两行；手机上中文词被拆行（如图 C-19 的“口头陈/述”“异议阻/止”）；图题里的条文引用用了衬线字体；表 C-1 的表头在手机上偏挤。",
+   "183 句英文里有 20 句超过 35 个词（最长 45 个词，在第 337、954 行；其余在第 280、316、330、391、437、443、489、535、589、597、630、636、1125、1134、1193、1316 行和 C.3 规则框）。都是对条文的转述，拆开或压缩会丢要件，检查脚本也没有提示，保留。",
+   "“与中国法的对照”里的条文序号（《民事诉讼法》第 73 条、《民诉法解释》第 111 条、《民事证据规定》第 90 条）无法联网核对，凭记忆判断是对的。",
+   "跨章译名差异，留给统稿：authenticated specimen 本章作“样本”，A-1 第 584 行作“样品”；confession 本章第 1271 行作“认罪陈述”，F-3、G-2、G-4 作“供述”；pleadings 本章作“诉状”（与 civpro 术语表一致），A-1 第 249 行作“诉答”。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": 89
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 89,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "D-1": {
   "stages": [
@@ -201,7 +477,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "D.3(b) 加州框末项（Cal. Evid. Code § 783、§ 1106，SB 1386，Caballero，Stats. 2024，印象中 ch. 993，2025-01-01 生效）：本环境打不开 leginfo，未见原文。正文没有采用审稿意见里“见不到原文就只加一句‘进一步限制了这一用途’”的保守写法，而是按记忆写了具体规则：2025 年起，原告的性行为证据不得用来攻击原告就同意或者没有受到伤害所作证言的可信性，损害属于配偶权损失的除外；为攻击其他方面的可信性而提出的，仍走 § 783 的书面动议和听证程序。对修订的存在和方向把握约八成，具体措辞没有把握，正文因此没有写法案号。请对照现行条文核对四点：(a) 修订是否存在、内容是否如此；(b) 配偶权损失的除外是否也适用于这条新禁令；(c) 原告与被指称加害人之间的性行为（§ 1106(b)）是否不受这条新禁令限制；(d) § 1106(c)“只能依 § 783 用来攻击可信性”一句是否同时修改（正文在该项加了“限度见末项”）。核对不符的，须改这一项和上面 § 1106(c) 一项。",
@@ -225,12 +507,76 @@
    }
   ],
   "recheck_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文都打不开原文，英文一律按中文和通说转述、没有加引号，需要有人对照法典复核：`Cal. Evid. Code § 782`（written motion, offer of proof, hearing）、`§ 783`、`§ 1103(a)`/`(b)`、`§ 1104`（care or skill）、`§ 1108`/`§ 1109` 只适用于刑事案件、`§ 1100`/`§ 1101`/`§ 1102`。",
+   "`§ 1103(c)(2)` 衣着方式（manner of dress）：检索摘要对修法的法案和生效时间说法不一（AB 939，2021 年通过；另一处归到 SB 1493）。中文写的是“2022 年起”，我没有改；英文句只写 no party may offer the victim's manner of dress for that purpose，没有写年份。",
+   "`§ 1106` 2025 年起的修改（SB 1386，Stats. 2024, ch. 993）：英文句 “Since 2025 the same limit applies to attacks on the credibility of the plaintiff's testimony on those points” 照中文写，依据只有检索摘要，没有核对条文。",
+   "D.1 加州框 “`§ 1101`, reenacted in 1986 by a two-thirds vote of each house, and `§ 1102` still apply”：照中文写。检索到的 *People v. Felix* 摘要只印证 `§ 1102` 限于意见和名声，没有直接说明它和第八号提案的关系。",
+   "加州警察圈套一句 “California's objective test of entrapment looks only at police conduct” 对应中文“只看执法人员的行为”；*Barraza* 的通行表述是 focuses on whether police conduct was likely to induce a normally law-abiding person，是否改成 focuses on 可再斟酌。",
+   "“reverse balancing (test)” 对应“反向权衡”：不是条文用语（`FRE 412(b)(2)` 和咨询委员会注释只说 balancing test，并说它 reverses the usual procedure of Rule 403）。用在图 D-13 标题、图 D-12、表 D-7、表 D-10 和 D.3 正文里。",
+   "“the prosecutor must take the witness's answer”（D.2(a) 交叉询问品格证人）是考试辅导材料的通行说法，不是条文用语。",
+   "诚实的两种英文：作为与指控相关的品格特点写 honesty（表 D-4 写 honesty, truthfulness），作为证人的品格写 character for truthfulness。两处都对应中文“诚实”，是有意区分，但不完全符合“一个中文说法只对应一个英文词”。",
+   "“具体行为”多数地方写 specific instances of conduct，D.2(b) 的小标题、表 D-5 和一个例题里写 specific acts（specific acts of violence / of fraud）。",
+   "仁慈规则一句的理由 “whose liberty is at stake and who faces the government's investigative and prosecutorial resources” 是对中文的意译，不是判例原话。",
+   "*Wiggins v. Utah* 一句 “held a deceased's uncommunicated threats admissible where the identity of the first aggressor was in dispute” 是依 LII 上的判决全文概括的，没有加引号。",
+   "自拟的小标题英文名：Three Non-Propensity Routes、Two Routes for Evidence of Truthfulness、Conduct That Does Not Open the Door、General Rule Distinguished、Rules 413–415 Distinguished、Reverse Balancing Test 等。",
+   "长度：列举多项条件的规则句有若干句超过 35 个词（D.2(d)、D.3 规则框，`FRE 404(b)` 一句，`FRE 412(c)` 程序一句，几条加州句）；D.1 和 D.2(a) 的加州框各有两行 `>`（中间隔着中文），D.2(d)、D.3(b) 的加州句各三句。检查脚本没有提示，但比样章略长。",
+   "图 D-7（关系图）一条边的标签“不得用逮捕证明有罪”受 16 字宽限制，没有加英文；对应的英文在图后的 `>` 句里。",
+   "图 D-3 的图注按术语表给“不诚实犯罪”加了 crimen falsi；`FRE 609(a)(2)` 的条文用语是 a dishonest act or false statement，术语表这一条是否改用条文用语请统稿时决定。",
+   "加州条文的官方原文打不开。`§ 1106` 的现行内容依据的是 Justia 2025 年版、FindLaw、public.law 的检索摘要和立法摘要，请统稿时对照 leginfo 复核三点：(a)(3)“攻击原告就同意或没有受到伤害所作证言的可信性”一项没有配偶权损失的但书；(c) 原来的第二句已经删去；(e) 现在的措辞是 as to something other than consent or absence of injury as provided in Section 783。有的立法摘要把配偶权损失的但书也连到可信性一项上，与条文不一致，我按条文写。",
+   "其余加州条文的英文仍是转述、没有加引号：`§ 1104` 的用语已与检索到的条文核对；`§ 782`、`§ 783`、`§ 1100`–`§ 1103`、`§ 1108`、`§ 1109` 只按通说核对，没有逐字对照法典。",
+   "AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日签署）修改了 `§ 782` 和 `§ 1103`，删去“犯罪发生在地方羁押设施或州监狱”时不适用盾牌规定的例外。检索没有确认生效日期，按常规是 2027 年 1 月 1 日。本文件从来没有写过这一例外，所以正文不用改；如果其他章节或附录提到它，需要同步。",
+   "D.1 加州框里“`§ 1102` 对证明方法的限制在第八号提案之后仍然有效”：检索只印证 People v. Felix 认定 `§ 1102` 限于意见和名声，没有直接查到它对第八号提案的论述。按我的记忆，Felix 的理由是 1986 年重新通过的 `§ 1101(a)` 援引了 `§ 1102`。正文没有改。",
+   "保留没有改的说法，请统稿时决定：reverse balancing (test) 不是条文用语，但正文已经解释了来历；the prosecutor must take the witness's answer 是辅导材料的通行说法；“诚实”作为与指控相关的品格特点写 honesty，作为证人的品格写 character for truthfulness；specific acts of violence / of fraud 是描述性短语，带括注的术语“具体行为事例”已统一对应 specific instances of conduct；图 D-3 图注的 crimen falsi 是通行说法，`FRE 609(a)(2)` 的条文用语是 a dishonest act or false statement。",
+   "跨文件的译名，本次没有动：knowledge 在 D-1、D-2 是“知情”，F-2 第 1280 行（`FRE 704(b)` 的心理状态）是“明知”；self-defense 在 G-4 三处是“自卫”。",
+   "图表上留着没有改的地方（都是原有的，审稿人没有提）：表 D-1 有 5 列，手机上横向滚动 216px；图 D-2、图 D-13 前两栏、图 D-14 第一栏和时间线里有几处折行把中文词拆开（如“要件事/实”“其/他物证”“任/何目的”“过/失雇用”）；图 D-7 一条边的标签“不得用逮捕证明有罪”受 16 字宽限制没有英文，对应的英文在图前的 `>` 句里（they are not proof that the act occurred）。",
+   "新增两张图以后，本文件图 D-8 之后的图号顺延（新图是图 D-8 和图 D-10）。本文件和证据法其他文件里没有写死的图号、表号引用（已检索），不需要改别处。"
+  ],
+  "en_open": [
+   "Cal. Evid. Code § 1106 经 SB 1386（Stats. 2024, ch. 993，2025 年 1 月 1 日生效）修订后的官方条文在这个环境里打不开。D.3(b) 加州框（第 1263–1271 行）是按多个出版商法典页面和立法分析的一致说法写的，需要对照 leginfo 原文复核三点：配偶权损失（loss of consortium）的但书是否只挂在“没有受到伤害”一项上；(c) 款第二句（听证权衡后可用于同意以外的事项）是否已整句删去；(e) 款的措辞，以及 § 783 本身有没有同时修订（正文写的是只修订了 § 1106）。",
+   "搜索摘要显示 AB 2556（Stats. 2026, ch. 50，2027 年 1 月 1 日生效）删去了 § 782 和 § 1103(c) 里“案发地点是地方羁押设施或州监狱”的例外。这只是线索，没有两个可靠来源印证，也打不开原文。D-1 从来没有写过这一例外，所以没有改动；其他章节或附录如果提到，需要核实后同步。",
+   "加州的下列说法是按通说写的，没有对照判决或法条原文：People v. Harris (1989) 认定第八号提案使 § 787、§ 790 在刑事案件中不再适用（搜索摘要只确认了 Harris 关于具体行为弹劾的推理，没有直接确认 § 790）；People v. Felix (1999) 关于 § 1102 的方法限制仍然有效；People v. Fontana (2010) 关于物证另有来源的证据走 § 782 程序；§ 1103(c)(2) 衣着方式规则自 2022 年起没有裁量余地；§§ 1100–1104、1108、1109、782、783 的条文内容。",
+   "跨文件译名不一致，留给本科统稿：knowledge 在 D-1、D-2 是“知情”，F-2:1320 是“明知”；charged with assault 在 D-1:455 是“攻击罪”，D-2:287 是“伤害罪”；unfair surprise 在 D-1:212 是“措手不及”，A-1:701 是“突然袭击”；self-defense 见术语表一栏。"
+  ],
+  "glossary": [
+   {
+    "zh": "实物证据",
+    "en": "physical evidence",
+    "old": "Physical Evidence",
+    "reason": "英文不用改，问题在中文。本文件（D.2(d) 规则框、图 D-12、图 D-13、正文和加州框共 10 处）和证据法另外 8 个文件都把 physical evidence 写成“物证”，写“实物证据”的只有 3 个文件；FRE 412(b)(1)(A) 的 semen, injury, or other physical evidence 译“物证”更顺。建议在这一条补上“物证”的译法（或者把词条的中文改为“物证”），统稿时全科统一。本文件没有按术语表改成“实物证据”，tools/terms.mjs 因此仍会报 D-1:952。"
+   },
+   {
+    "zh": "正当防卫",
+    "en": "self-defense",
+    "reason": "evidence.tsv 没有这一条，建议新增 Self-Defense → 正当防卫。本文件现在统一为“正当防卫”，D-2、F-1、F-2、G-1、G-6 也是“正当防卫”，只有 G-4 第 144、164、169 行写“自卫”。criminal.tsv 第 322 行和 torts.tsv 第 277 行的词条是“自卫”，而刑法大纲 F.4 的标题是“正当防卫”，需要统稿时跨科统一。"
+   },
+   {
+    "zh": "实物证据",
+    "old": "Physical Evidence",
+    "en": "Physical Evidence",
+    "reason": "英文不用改，要改的是中文译名：建议写成“实物证据；物证”。FRE 412(b)(1)(A) 的 semen, injury, or other physical evidence 在 D-1 里译作“物证”（10 处），H-1、F-3、G-5 等章也单用“物证”；术语表只收“实物证据”，tools/terms.mjs 因此一直报 D-1:952 不一致。上一轮修改者没有把正文改成“实物证据”，我认为理由成立：“物证”是通行译法，改 10 处还会在 zhdiff 里多出既不是图表精简也不是改错的条目。"
+   },
+   {
+    "zh": "正当防卫",
+    "en": "Self-Defense",
+    "reason": "evidence.tsv 里没有这一条，建议新增。D-1 全文已统一为“正当防卫（self-defense）”，D-2、F-2、G-1、G-6 也用“正当防卫”，只有 G-4 第 144、164、169 行还用“自卫”，统稿时一并统一。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 80,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "D-2": {
   "stages": [
@@ -240,7 +586,14 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "*People v. Ewoldt* (1994) 7 Cal.4th 380 对共同计划的界定，以及它推翻 *People v. Tassell* (1984) 36 Cal.3d 77 关于“单一、持续的整体计划”的要求，是凭记忆按通说写进加州框的。LII 不收加州判例，未能核对原文，需要人工复核。",
@@ -248,16 +601,80 @@
    "意见之外，为了与法律意见第 1 条和删例题的改动保持一致，另改了三处，请复核：（1）易错点“另传证人证明具体劣迹”末句加了“或者依 [[D.6]] 可以提出”，原句的“只有……才”没有给 `FRE 413` 至 `FRE 415` 留出余地；（2）“品格本身是争点”一段改为“证明方法依 `FRE 405(a)` 限于名声和意见”；（3）易错点“惯常做法与业务记录”里的“主管作证说明寄信流程”改为“证人作证……”，因为“行政主管”那个例题已按文字意见删去。",
    "本文件其余的加州内容本轮没有改动，也无法联网核对，沿用上一轮的结论：`Cal. Evid. Code` §§ 1100 至 1109 和 § 352，`Cal. Penal Code § 1054.7` 的 30 天披露期限，第八号提案与 1986 年重新通过 `§ 1101`。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
-  "en_unsure": [],
+  "fill_open": [
+   "跨科目译名：“清楚而有说服力”在证据法一科已清除，但 civpro（J-2、K-1、L-1、L-2、L-3）、contracts（C-3、D-1、H-1、H-2）、property（B-1、G-1、I-2、J-2）以及 content/AUTHORING.md 第 198 行的 ladder 示例、content/exemplar-en.md 第 148 行仍在用，而 P1-1 和 conlaw、criminal、torts 术语表都是“清楚且令人信服的证据”。需要在全书层面统一。",
+   "跨科目译名：discovery 在 civpro 术语表和证据法全科作“发现程序”，criminal 科（L-1“成文法上的证据开示”一段、I-1、N-1、H-1）、conlaw（K-1、P-1）和 contracts C-2 仍作“证据开示／开示”。本文件已按证据法一科的用法改，全书是否统一需另行决定。",
+   "跨科目译名：criminal F-2 第 1176 行左右“先前的行为是证明意图的其他行为证据（FRE 404(b)(2)，见 [[evidence:D.5]]）”，与证据法 D-1“证明故意（intent）的其他行为证据”不一致，建议改为“证明故意”。",
+   "术语表：tools/terms.mjs 对 intent 仍会报告（G-4:36 的“意图”是有意区分），对 knowledge 在 D-1 改好之前也会报告。建议在 content/glossary/evidence.tsv 增加 Intent→“故意；意图”、Knowledge→“知情”、Clear and Convincing Evidence→“清楚且令人信服的证据”、Discovery→“发现程序”，检查工具以后才能直接比对。",
+   "content/_source/evidence/digest.txt 第 577 行（D.5 易错点的摘要）仍是旧译“清楚而有说服力的证据”，提要重新生成后才会更新；按要求没有改这个文件。",
+   "加州法条未能打开原文。我改动的两句只换了译名，实体内容未动：Cal. Penal Code § 1054.7 的“审判前至少 30 天”，以及 Cal. Evid. Code § 1108(b)、§ 1109(b) 援引 § 1054.7，检索摘要里 FindLaw、Justia、public.law 和 Sandeffer v. Superior Court 的说法一致，没有发现 2025、2026 年的修正；“§ 1101(b) 没有通知条款”只查到一个出处（一本比较联邦规则与加州法的专著），与通说相符。SB 441（2023–2024 年会期，拟修改 §§ 1054.1、1054.5、1054.7，内容是预审前的披露）是否成为法律未能确认，即使生效也不改变审判前 30 天的规则。建议日后对照 leginfo 原文复核。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "intent 的译名（本文件第 321 行“故意（intent）”）",
+    "reason": "本文件不改，全科定为“故意”。FRE 404(b)(2) 的 intent 指行为人的主观心理要件：D-1（两处）、D-2 全文（规则框、九项用途表、小标题“故意与知情”、各例题、加州框）、E-1（两处列举）都作“故意”，criminal 和 torts 术语表也是 Intent→故意。检查工具报的异译在 G-4:36“意图（intent）”，那是 FRE 803(3) 心理状态例外里的 intent，指陈述人打算做某事（Hillmon 规则），与 404(b) 的故意不是同一概念，G-4 全节（含小标题“意图与此后的行为”）一贯作“意图”，属于有意区分，不应改成“故意”。本文件第 321、388、390 行的“意在贩卖”“意图贩卖”“贩卖的意图”是对罪名 possession with intent to distribute 的描述，与 criminal 科 N-1、I-1 的写法一致，不是术语译名，也不改。真正的异译在 P1-1 的列举里，见 other_files。"
+   },
+   {
+    "topic": "knowledge 的译名（本文件第 324 行“知情（knowledge）”）",
+    "reason": "本文件不改，全科定为“知情”。FRE 404(b)(2) 的 knowledge 在 D-1 的规则概述、D-2 全文（规则框、用途表、小标题、例题、加州框）和 P1-1 的有限可采表里都作“知情”，torts I-1 也作“知情（knowledge）”。唯一的异译是 D-1 例题里的“明知（knowledge）”，已写入 other_files。“明知”在全书用于 knowingly 这一犯罪心理要件（criminal 术语表 Knowingly→明知），本文件第 385 行“出售明知是赃物的录像带”是这一用法，不是 404(b) 用途的译名，不改。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "D-1",
+    "change": "D.1 例题“借车人的鲁莽驾驶”的分析（现第 241 行）。原文：“车主知道的那两次事故还可以用来证明他明知（knowledge）司机危险，这是品格以外的用途。”改为：“车主知道的那两次事故还可以用来证明他知情（knowledge），即知道司机危险，这是品格以外的用途。”理由：FRE 404(b)(2) 的 knowledge 全科作“知情”（D-1 第 94 行、D-2 D.5）。"
+   },
+   {
+    "file": "P1-1",
+    "change": "表“常见的有限可采证据”中 [[D.5]] 一行的“可以用于”栏（现第 450 行左右；该文件正在被别的步骤修改，行号会变，请按表名和原文定位）。原文：“证明动机、机会、意图、准备、计划、知情、身份、没有错误或意外”。改为：“证明动机、机会、故意、准备、计划、知情、身份、不存在错误或并非意外”。理由：与 D.5 规则框和 D-1 第 94 行对 FRE 404(b)(2) 的列举一致（intent 作“故意”，absence of mistake、lack of accident 作“不存在错误”“并非意外”）。"
+   }
+  ],
+  "recheck_open": [
+   "四处改动核对无误，文件未改（审稿期间改动已随检查点 3c3a294 提交）。加州法条原文打不开，下面两处只按检索摘要核对，列为复核项：（1）/home/user/mbe/bar-study-notes/content/evidence/D-2.md 第 887 行“审判前至少 30 天（Cal. Penal Code § 1054.7）”。FindLaw、Justia、public.law 的条文和参议院公共安全委员会的分析一致：§ 1054.7 要求至迟在审判前 30 天披露，有正当理由可以拒绝、限制或推迟，30 天内才取得的材料立即披露；Cal. Evid. Code § 1108(b)、§ 1109(b) 都写明检方按 § 1054.7 披露证据。（2）第 667 行“加州证据法典没有与 FRE 404(b)(3) 对应的专门通知条款”。vLex 收录的一部加州证据法著作明言 § 1101(b) 没有通知要求，Justia 的 § 1101 条文也没有通知一款；检方的披露义务在 Cal. Penal Code § 1054.1（Izazaga v. Superior Court、People v. Tillis 印证）。没有检索到 2025、2026 年对 § 1101（最后修正 Stats. 1996, ch. 261）、§ 1108（Stats. 2018, ch. 423）、§ 1109、§ 1054.7 的修正；2025 年 AB 1036 只改 § 1054.9，2026 年 SB 1056（ch. 845）新增 § 1054.11，都不涉及 30 天的期限。",
+   "跨科目译名：证据法一科的 discovery 现已统一为“发现程序”（与 civpro 术语表一致），但刑法科讲同一批条文（Cal. Penal Code § 1054.1、§ 1054.7、30 天）时仍用“证据开示”“开示”“对等开示（reciprocal discovery）”，见 /home/user/mbe/bar-study-notes/content/criminal/L-1.md 的 L.5“成文法上的证据开示”小标题和“加州的披露规则”框，以及 criminal/N-1.md、H-1.md、I-1.md；conlaw/K-1.md、conlaw/P-1.md、contracts/C-2.md 也用“证据开示”。统稿时需要决定刑事 discovery 是否一并改为“发现程序”，否则证据法 D.5、D.6 和刑法 L.5 对同一规则用两个译名。",
+   "同类问题：“清楚而有说服力”仍出现在 civpro（J-2、K-1、L-1、L-2、L-3）、property（B-1、G-1、I-2、J-2）、contracts（C-3、D-1、H-1、H-2）的正文里；conlaw、criminal、torts 术语表和证据法一科用的是“清楚且令人信服的证据”，evidence、civpro、property、contracts 四科的术语表都没有收这一条。AUTHORING.md 第 198 行和 exemplar-en.md 第 148 行的旧译已记在 TODO-final.md，正文里的这些没有记。",
+   "检索中得到的线索，不影响本文件：AB 2556（Stats. 2026, ch. 50，2026-06-30 签署，非紧急法案，按常规自 2027-01-01 生效）修正 Cal. Evid. Code § 782 和 § 1103。据立法追踪网站和委员会分析，内容是删去“发生在州监狱或地方羁押设施内的性犯罪不适用强奸盾牌规则”的除外。D-2 的 D.4 加州框只引 § 1103(a)、(b)，不受影响；/home/user/mbe/bar-study-notes/content/evidence/D-1.md 的 D.2(d) 加州部分引 § 1103(c) 和 § 782，没有提到这一除外，复核 D-1 时可以一并确认。生效日期和修正后的条文未见原文。",
+   "/home/user/mbe/bar-study-notes/content/evidence/P1-1.md“常见的有限可采证据”表的 [[D.5]] 一行写“意图”“没有错误或意外”“推论”，D-2 的 D.5 用“故意”“不存在错误”“并非意外”“推断”。不属于这次改动，统稿对齐译名时可以一起处理。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文的措辞没有条件对照原文（本环境只能打开 Cornell），全部转述、不加引号：`Cal. Evid. Code § 1101(b)` 的 did not reasonably and in good faith believe that the victim consented（条文原文前面说的是 unlawful sexual act，这里随中文“性犯罪”写 sexual offense）；`§ 1109` 的 10 年和 in the interest of justice；`Cal. Penal Code § 1054.7` 的 at least 30 days before trial；`§ 1104` 的 character trait for care or skill；`§ 1105` 的 habit or custom、on a specified occasion；`§ 1100`、`§ 1102`、`§ 1103(a)(b)` 的概括。",
+   "D.6 加州框把 `§ 1109` 的对象写成 abuse of an elder, dependent adult, or child（随中文“老人或受抚养成年人、虐待儿童”）；条文用语据记忆是 elder or dependent person 和 child abuse。",
+   "*People v. Ewoldt* / *People v. Tassell*：a single continuing plan、a series of similar spontaneous acts 是转述，未核对判决原文（*Tassell* 的原话据记忆是 single, continuing conception or plot）；*People v. Falsetta* 的理由也是按通行概括写的。",
+   "*United States v. Keiser* 的检验（whether proof of the trait would by itself satisfy an element of the charge, claim, or defense）凭记忆转述，Cornell 上查不到第九巡回法院的判决原文。",
+   "D.6 “Every federal court of appeals to decide the question has held that the rules do not violate due process”和 D.5 “some federal courts of appeals … exclude it when offered to prove intent”都是照中文的概括写的，没有逐一核对各巡回法院的判例。",
+   "collateral-evidence rule 沿用术语表的译名；判例和教材里更常见的说法是 collateral matter rule。",
+   "reverse 404(b) evidence、guilt-assuming hypothetical questions、doctrine of chances、objective improbability 是判例和学说上的通行说法，不是条文用语。",
+   "“伤害罪”写作 assault（charged with assault）；“肇事逃逸”写作 hit-and-run；“邮件推定”沿用 F-1 的 presumption of receipt of mail（也常叫 mailbox rule）。",
+   "“时间间隔”标注为 proximity in time，以便和“年代久远”= remoteness 分开；D.7 末尾 note 的英文句里，合同法的“行业惯例”写 usage of trade，侵权法里用来说明注意标准的“行业惯例”写 industry custom（torts 术语表另有 Customary Practice 习惯做法）。",
+   "D.6 规则框英文为了不超过 520 字符用了压缩写法：“`FRE 414` does the same for child molestation”“`FRE 415` applies the same rule to a civil claim for relief based on a party's alleged sexual assault or child molestation”。",
+   "D.6 第 840 行的定义句是 `FRE 413(d)`、`FRE 414(d)` 的压缩转述（nonconsensual contact with another person's genitals or anus 等），“a person under 14”对应条文的 below the age of 14。",
+   "Ewoldt 关于第八号提案的判词（even if … abrogated section 1101, the Legislature reenacted …）和 Tassell 的原话都只见到检索摘要，没有读到判决全文。现在的写法在“曾经失效”和“未曾失效”两种理解下都成立。",
+   "AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日签署）修正了 Evid. Code § 782 和 § 1103，删去强奸盾牌规定里“州监狱、地方羁押场所”的例外。D-2 引的是 § 1103(a)、(b) 的证明方法，不受影响。生效日期（应为 2027 年 1 月 1 日）和条文原文没有看到，D-1 和 P1 涉及加州强奸盾牌的地方请统稿人核对。",
+   "§ 1101(b) 条文说的是 unlawful sexual act or attempted unlawful sexual act，正文随中文“性犯罪”写 sexual offense，是转述。",
+   "中文“受抚养成年人”对应的条文用语是 dependent person（Evid. Code § 177 不限成年人），F-2 译作“受扶养人”。D-2 和 P1-1 现在都写“受抚养成年人”，中文没有动，请统稿时统一。",
+   "枝节问题规则的英文沿用术语表的 collateral-evidence rule（C-1、E-1、E-2 同）。这个说法纽约等地的法院在用，不算错；备考资料和多数判例更常见的是 collateral matter rule，Wex 两种都没有条目。是否改术语表请统稿人定，我没有列入 glossary。",
+   "两处对联邦上诉法院的概括没有逐一核对判例，Cornell 上查不到巡回法院判决：D.6 “审理过这一问题的上诉法院都认为不违反正当程序”，D.5 “一些上诉法院不允许以证明故意的名义采纳单独一次先前殴打”。Keiser 的检验也只有二手转引。",
+   "D.7 末尾 note 里，“行业惯例”在合同法写 usage of trade，在侵权法写 industry custom，一个中文词对应两个英文。",
+   "要改 reader.css 或 render.mjs 才能解决、本文件里仍然看得到的毛病：手机上流程图旁出口与主干错位（四张图）；表格第一栏过窄（表 D-13、D-16、D-17）；图内中文词被拆行（手机上图 D-25、D-29 的“不公 / 平偏见”，电脑上图 D-30 的“动 / 议”“证 / 言”“天 / 数”，手机上多条题注）。",
+   "共用的 scratchpad 里 figs 目录在 11:32 被别的进程清空过一次。我随后重新渲染了 D-2 的全部 26 张图，现在的截图是最终版本；改之前的对照截图已经不在。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 80,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "E-1": {
   "stages": [
@@ -268,7 +685,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "加州法部分本轮无法联网核对（本环境只能访问 law.cornell.edu；联邦条文、咨询委员会注释和文中引用的 17 个联邦最高法院判例都已在该站核对，与文中表述一致）。以下内容按通行理解保留，建议人工对照原文：Cal. Evid. Code § 768、§ 769、§ 770、§ 785、§ 787、§ 788、§ 1235、§ 452.5(b)，Cal. Const. art. I, § 28(f)(2)、(f)(4)，Cal. Penal Code § 1203.4，以及 People v. Castro、People v. Wheeler、People v. Beagle、People v. Green 的表述。",
@@ -294,12 +717,51 @@
    }
   ],
   "recheck_open": [],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "2024 年修订以前 FRE 613(b) 的用语 “if justice so requires”（E.1(a) 的比较表和易错点“尚未最终免除出庭义务”里用作“公正需要”的英文）：凭 2011 年重述版条文的记忆写的，LII 只显示现行条文，没能核对原文",
+   "Cal. Evid. Code § 770 的两处用语 “unless the interests of justice otherwise require” 和 “has not been excused from giving further testimony in the action”：加州法条无法取得原文，按通说写成不加引号的括注和转述",
+   "Cal. Evid. Code § 788（“record of the judgment”、四项例外）、§ 1235、§ 352（“undue consumption of time”、“confusion of the issues”）、§ 452.5(b) 的英文都是转述，没有核对原文；People v. Duran 一句写的是 “the Court of Appeal has treated as a hearsay exception”，依据的是中文正文",
+   "“反向权衡”没有找到通行的英文名称，中文标签本身没有配英文；英文句写成 “reverses the balance of FRE 403 … outweighs, not substantially outweighs”，图里只标 outweighs",
+   "“盗窃类犯罪（theft offenses）”：中文把抢劫、入室盗窃也归在这一类，英文 theft offenses 严格说范围更窄；英文句里是逐个列出 shoplifting, larceny, robbery, and burglary",
+   "“诈骗取财（false pretenses）”：国会会议报告原文是单数 false pretense，这里用了罪名的通行写法",
+   "“重伤害罪（aggravated assault）”：也可能对应 aggravated battery，中文原文没有给出英文罪名",
+   "例题事实的括注属于自拟的常见说法，不是条文用语：反驳阶段（rebuttal）、待命（subject to recall）、证人获准离庭（the witness is excused）、放弃交叉询问（waives cross-examination）、法定最高刑（statutory maximum）",
+   "几个小标题的英文名是自拟的：The Prior Foundation Requirement（取自 2024 年咨询委员会注释的 prior foundation requirement）、Exceptions to the Prior Foundation Requirement、Effect of the Witness's Admission、The Conviction and Witness Requirements、Pardons and Annulments That Bar Impeachment",
+   "“可采不等于充分（admissibility is not sufficiency）”：取自 2026 年咨询委员会注释 “The rule governs admissibility, not sufficiency”，括注是改写不是原话",
+   "2024 年修订以前 FRE 613(b) 的原话 \"if justice so requires\"：LII 现在只登现行条文，委员会注释只能印证“旧条文不要求先后顺序、法院有裁量权”这一实质内容，这几个词本身无法在 LII 上核对。按 2011 年重述后的条文保留。",
+   "加州条文：§§ 770、788、1235、768、452.5(b)、352 和 People v. Duran 的表述有检索摘要互相印证，§ 769 的措辞只有一个来源。没有查到 §§ 770、788 在 2025–2026 年被修订的迹象，但加州立法网站在这个环境里打不开，没有直接核对条文。",
+   "加州民事案件中可用于弹劾的重罪是否也限于涉及道德败坏的重罪：按通行的备考说法写，没有改；这一点没有找到两个互相印证的一手来源。",
+   "“反向权衡”没有通行的英文名称，英文句保留描述性的 \"reverses the balance of FRE 403\"；\"reverse 403\" 只是非正式说法，没有写进正文。",
+   "“盗窃类犯罪（theft offenses）”：中文把抢劫、入室盗窃也归在这一类下，英文句已逐一列出罪名，类名没有改。\"false pretenses\"、“重伤害罪（aggravated assault）”、例题里的括注、小标题的英文名、\"admissibility is not sufficiency\"（FRE 801 的 2026 年委员会注释原话是 \"The rule governs admissibility, not sufficiency\"）核对后都保留。",
+   "术语表“和解谈判 = Settlement Negotiations”不算错，所以没有列入应改条目；但 FRE 408(a)(2) 的条文用的是 compromise negotiations，本文件和 B-1.md 都在括注里两个并写。是否在术语表里补一个别名，请统稿人决定。",
+   "图表里原来就有、图表审校人没有提出的词中断行没有动：图 E-1“枝/节”，图 E-3“作/出”“可/以”，图 E-6“被/告”“有/罪”，图 E-7 注“交/叉”，图 E-9“否/认”，表 E-2 手机上“对方当事/人的陈述”。figshots 量出的四处原有问题也没有动：表 E-1 高 1167px 且手机上横向滚动 216px，图 E-4 和图 E-16“文字过长”，表 E-4 手机上横向滚动 216px。",
+   "部分英文句在 45 到 65 个词之间（最长一行 515 字符、两句），与原稿水平相同；为了让句子单独成立必须带上限定条件，没有再压缩。另有 4 行英文是三句（现第 132、512、692、1106 行），是原稿就有、审校人没有提出的，没有动。",
+   "检索摘要显示 2025–2026 年立法会期的 AB 2556 修订 Evid. Code §§ 782、1103（只有一个来源）。与本文件无关，可能与 D 章有关，供统稿人留意。",
+   "我的一个临时文件 reviews.json 曾短暂写进另一个会话正在使用的临时目录 /tmp/claude-0/s/947319725202/scratchpad/e1fix/，发现后已移出。如果那里原来有同名文件，可能被我覆盖，无法恢复；项目文件没有受影响。"
+  ],
+  "en_open": [
+   "加州民事案件中用重罪定罪弹劾，是否也限于涉及道德败坏（moral turpitude）的重罪：*People v. Castro* 是依第八号提案处理刑事案件的判例，`Cal. Evid. Code § 788` 的条文只写“重罪”。正文（第 114、1033、1042 行）按备考资料的通行说法写成“限于涉及道德败坏的重罪，一律经 § 352 权衡”。搜索只核实到民事案件适用 § 352 权衡（*Robbins v. Wong* (1994) 27 Cal.App.4th 261），道德败坏的限制在民事案件中是否适用，没有找到两处可靠来源印证，未改正文。",
+   "加州法条（Cal. Evid. Code §§ 352、452.5(b)、768、769、770、785、787、788、1235，Cal. Const. art. I, § 28(f)(2)、(f)(4)）在这个环境里读不到原文，只能凭搜索摘要核对。摘要没有显示 §§ 770、788、1235 在 2025、2026 年被修订（2026 年的 AB 2556 只改了 §§ 782、1103）；正文按通行文本书写，定稿前最好有人对照原文再看一眼。",
+   "表 E-4“2024 年修订前的联邦规则”一行的引语 if justice so requires 是 2011 年重述后、2024 年修订前的条文用语。LII 现在只显示现行条文，2024 年咨询委员会注释只证实旧条文“不要求先后顺序”，这三个词本身无法在 LII 上逐字核对，保留原文。",
+   "跨章译名，留给统稿人：(1) 术语表和全科用 collateral-evidence rule（枝节问题规则），判例中有这一叫法（如第七巡回法院），但备考资料更常见的是 collateral matter rule，LII Wex 没有相应词条，是否改名需要全科一起定；(2) religious beliefs or opinions，本文件第 88 行作“宗教信仰或见解”，E-2.md、F-2.md 作“宗教信仰或观点”，术语表没有这一条，本次未动。",
+   "E.1 和 E.1(a) 两个规则框的英文各有三句（ENGLISH.md 写的是一到两句）。三句都是要件，后者前两句是 FRE 613(b) 的原文，并成两句会超过每句 35 词；按 E.2 规则框的办法拆成两段，zhdiff 会把中文段落的拆分列为改动（已在副本上试过），所以保留现状。E-2.md 的 E.7 规则框也是三句，是否统一处理由统稿人决定。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 90,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "E-2": {
   "stages": [
@@ -311,7 +773,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "加州法的引用在本环境无法核对（只能访问 Cornell LII）：Cal. Evid. Code §§ 352、701(a)、722(b)、780(c)(d)(f)(i)、786、787、788、789、790、1202、1203、1235、1324，Cal. Const. art. I, § 28(f)(2)，People v. Wheeler（涉及道德败坏的未定罪行为在刑事案件中可用于弹劾），People v. Harris（§§ 787、790 在刑事案件中不再适用），以及加州法律修订委员会对 § 780 的评注（取消硬性的枝节问题规则）。内容与我所知一致，本轮只把 E.3 加州框的表格改成了列表，法律内容未动；请对照法典和判决原文复核。",
@@ -356,12 +824,52 @@
    "FRE 411 的 otherwise wrongfully：E-2 第 798 行（与这次改的 FRE 407 同一张表）和 P1-1 第 352 行写“过失或其他不法行为”，A-1 第 128 行、B-1 第 45、107 行写“过失或其他不当行为”（B-1 规则框作“其他不当之处”）。两种译法都不算错，这一行也不在改动清单里，所以没有改；需要跨文件统一时再定。",
    "FRE 407 一行已对照 LII 原文（negligence; culpable conduct; a defect in a product or its design; or a need for a warning or instruction；其他用途为 impeachment or — if disputed — proving ownership, control, or the feasibility of precautionary measures），“可归责的行为”“产品或设计缺陷”和第四栏都相符。“警示的必要”省去了 instruction，A-1 第 124 行、B-1 第 103 行、P1-1 第 350 行的表格同样简写为“需要警示”，只有 B-1 规则框写全（“需要警示或说明”）。为与这三处一致没有改；要写全的话应四处一起改。"
   ],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "加州法条的英文没有打开官方原文核对，只凭 WebSearch 摘要和记忆转述（都没有加引号）：Cal. Evid. Code § 780(c)(d)(f)(i)（中文里标注的 the existence or nonexistence of a bias, interest, or other motive；the existence or nonexistence of any fact testified to by the witness，原文应为 by him）、§ 786（honesty or veracity, or their opposites）、§ 701(a)（disqualified to be a witness；the duty of a witness to tell the truth）、§ 787/§ 788/§ 790、§ 1202 的转述。§ 722(b)（compensation and expenses）和 § 1203(a)（as if under cross-examination）的用语各有一个检索来源印证。",
+   "§ 722(b) 原文是 compensation and expenses paid or to be paid，中文写“支付的”，英文按中文写成 paid，没有加 or to be paid。",
+   "道德败坏的释义 a readiness to do evil（出自 People v. Castro，凭记忆）；People v. Wheeler、People v. Harris 的结论按中文原文转述，没有核对判决原文。",
+   "United States v. Saada（第三巡回）、United States v. White（D.C. 巡回）、United States v. Friedman（第二巡回）三案的英文按中文原文和记忆转述，联网检索没有找到可印证其 FRE 806/608(b) 结论的材料；Friedman 的说法是附带意见，英文写成 has suggested。",
+   "几处自拟的英文说法，请复核是否通行：被评价的证人 principal witness；关键环节 linchpin / linchpin fact；措辞激烈的交叉询问 slashing cross-examination；笼统断言 sweeping claim；转述陈述的在庭证人 the witness who relates the statement；提问方 the examiner（与 E-1.md 一致，E.7 规则框原来写 the cross-examiner，已统一）；戒酒互助会 Alcoholics Anonymous；性情平和 character for peacefulness。",
+   "“不属于传闻的陈述”标注为 hearsay exclusions（术语表同一中文有 Hearsay Exclusion 和 Statements Excluded from Hearsay 两条）；“配偶免证特权”标注为 adverse spousal testimony privilege（术语表另有 Spousal Immunity）；“像交叉询问一样”在 FRE 806 处写 as if on cross-examination，在加州 § 1203 处写 as if under cross-examination，分别照各自条文。",
+   "E.8“可以使用的弹劾方式”下概括 FRE 609 的英文句（现第 1225 行）第二句用分号连接，约 55 个词，超过“一般不超过 35 个词”；为了把十年期限、必须采纳的一类、其他重罪的两种权衡和其他轻罪都写全，没有再拆。另有几句在 36–44 个词之间（E.3 加州框、E.4 加州框、E.5 加州框、E.6 加州框、E.8 加州框、“不要求行为不诚实”一句，以及两条原有规则框英文）。",
+   "原有规则框英文改了三处，请复核是否接受：E.5 改为 Any party may impeach a witness by showing a defect in the witness's capacity to perceive the events, to remember them, or to communicate them at trial ...（补上“任何一方”和三个时间点，句末简化为 Rule 608(b) does not apply）；E.6 首句改为 Any party may impeach a witness with evidence of bias—a relationship ..., or a self-interest, ...；E.7 末句改为 On a collateral matter, the examiner is limited to cross-examination and must take the witness's answer。",
+   "E.8 图“弹劾未出庭陈述人的两条途径”里节点“其他证人或书证”配的英文是 extrinsic evidence（表示类别，不是逐字对应）；正文同一处“书证”标注为 documentary evidence。",
+   "加州法条的英文仍然没有官方原文可核对。§ 787、§ 722(b)、§ 1202、§ 1203 的关键用语有两个以上检索来源印证；§ 780(c)(d)(f)(i)、§ 786、§ 701(a)、§ 788、§ 790 只与我记忆中的条文一致，没有第二个来源。§ 780(i) 文中写 testified to by the witness，条文原文是 by him。没有检索到这些条文 2025、2026 年的修正。",
+   "People v. Castro（a readiness to do evil）、People v. Wheeler、People v. Harris 的结论，以及 Saada、White、Friedman 三案关于 FRE 806 与 608(b) 的结论，只有二手材料印证（LII 上没有这些判决），与通说一致，没有改。",
+   "slashing cross-examination 和 linchpin fact 据我记忆是 McCormick 的用语，未能联网核对。",
+   "句长：E.8 概括 FRE 609 的一句（第 1264 行，第二句约 53 个词）没有拆。按审稿意见整行替换的几句也超过 35 个词：E.7 三层概括的第二句约 56 个词，FRE 806 易错点的第二句约 49 个词，E.3 加州框的第一句约 46 个词。E.7 规则框的英文是三句。",
+   "图表断词的根本原因在 reader.css：`.dg`、表头和行名都用了 text-wrap: balance，常把中文的最后一个字甩到英文那一行。这次只处理了审稿人点到的图和我改动过的图，换行只在截图环境的字体下验证过，换了设备字体可能不同。仍有断词的地方都是改之前就有的：图 E-18 的出口“出示定／罪记录”和图注“不得出／示文件”（电脑、手机），图 E-38 的“激动陈／述”（电脑、手机），图 E-20、E-33、E-34、E-35 的说明文字和表 E-10 的行名（手机）。",
+   "表 E-8 的行名按术语意见改成“具体行为事例”后，手机上断成“具体行／为事例”（原来“具体事例”是一行）。我保留了术语统一，没有为排版改回去；要消除只能改样式表或放弃这一格的统一。",
+   "术语表的 Collateral-Evidence Rule（枝节问题规则）全科目用法一致，没有改。考试资料里 collateral matter rule 的说法可能更常见，LII 的 Wex 两种都没有条目，无法判断哪个更通行，请统稿人决定。",
+   "“embezzlement＝侵占”只在本文件内统一。其他章仍有“挪用”：G-1 第 1007 行“挪用公款的小偷”（an embezzler and a thief），以及 D-2 第 371 行、F-1 第 700 行、H-1 第 581 行。terms.mjs 报的跨章译法不一也没有动，例如 religious beliefs or opinions（E-1 作“见解”，E-2、F-2 作“观点”）、accomplice（同案犯／同伙）、pending charges。",
+   "一条未核实的线索，与本文件无关：检索时有一处材料称 2026 年的 AB 2556（ch. 50）修改了 Cal. Evid. Code § 782 和 § 1103。只有单一来源，生效日期没有核实；D-1 讲到这两条，请 D 章核对。"
+  ],
+  "en_open": [
+   "加州条文的核对范围：§§ 701(a)、722(b)、786、787、789、790、1202、1203(a)(b) 的措辞，已用搜索在两个以上法典转载站点（public.law、Justia、FindLaw、courtrules.net）对上，与正文一致。§ 780 (c)(d)(f)(i) 各项的逐字措辞、§§ 788、1235、1324、352 只凭搜索摘要和记忆，没有对到官方文本（官方站点打不开）。",
+   "2025–2026 年的修改：搜索没有发现 §§ 780、786–790、701、722、1202、1203 被修改。只发现 AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日登记）修改了 Evid. Code §§ 782 和 1103，与本文件无关，但 D 章（性侵案被害人品格、§ 1103）应当核对。",
+   "People v. Harris (1989) 47 Cal.3d 1047：正文写的是该案认定 § 787 和 § 790 在刑事案件中不再适用。二手资料（Advocate 2022 年 6 月的文章）引该案第 1080–1082 页时把 § 786 也列在内。判决原文读不到，是否要把 § 786 加进去没法确定，正文未改。",
+   "United States v. Saada（第三巡回）、United States v. White（D.C. 巡回）、United States v. Friedman（第二巡回）关于 FRE 806 是否突破 FRE 608(b) 的分歧，与我的记忆一致，但 LII 上没有巡回法院判决，没有对到原文。",
+   "McCormick 的 “slashing cross-examination” 和 “linchpin” 两个说法，网上无从核对，保留现状。",
+   "第 292 行（易错点）的“普通证人”指“不是品格证人的证人”，而术语表里“普通证人”对应 Lay Witness。这里没有标英文，不造成英文错误；中文是原有内容，没有改。统稿时可以考虑换个说法。",
+   "跨章的事项，留给统稿：E-1 第 512、705 行的规则框里还是不带反引号的 “Rule 801(d)(2)” 和 “Rule 403”；embezzlement 本文件统一为“侵占”，G-1、D-2、F-1、H-1 有的地方还是“挪用”；accomplice 有“同案犯”和“同伙”两种；religious beliefs or opinions 在 E-1 第 88 行是“见解”，E-2、F-2 是“观点”；pending charges 在 E-1 第 968 行是“未决”，E-2 第 770 行是“待决”。",
+   "图表里还有中文词被拆行的情况（图 E-18 的“出示定/罪记录”、图 E-38 的“激动陈/述”，表 E-8、E-9、E-10 在手机上的行名）。这是 reader.css 的 text-wrap: balance 造成的全书共性问题，没有在本文件里单独处理。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 101,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "F-1": {
   "stages": [
@@ -372,7 +880,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "Cal. Evid. Code § 607 的条文和 People v. Roder (1983) 33 Cal.3d 491 的判旨无法联网核对。F.4 加州框新增的一句（推定事实是犯罪要件的，不能照 § 607 指示陪审团必须认定，只能作为允许性推论）依据的是记忆中的 Roder 判旨和 CALCRIM 使用说明对该案的引用，需要人工对照原文复核。Carella v. California, 491 U.S. 263 已在 LII 核对，该案的指示照 Vehicle Code § 10855、Penal Code § 484(b) 作出，并不含 § 607 的“引起合理怀疑”一语，引它只支持“针对犯罪要件的强制性指示违宪”。",
@@ -405,13 +919,57 @@
     "change": "content/outline/evidence.txt 第 92 行和 content/skeleton.json 第 4588 行，H.6 的标题仍是“反对自证其罪特权”；术语表（evidence.tsv）和 H-2.md 的节标题是“不自证其罪特权”。两处改为“H.6 不自证其罪特权 | Privilege Against Self-Incrimination”（skeleton.json 里是 \"title\": \"不自证其罪特权\"）。网页上 [[H.6]] 的链接文字取自 H-2 的实际标题，目前显示无误；大纲和骨架只在缺少正文标题时用作后备，但应与术语表一致。"
    }
   ],
-  "recheck_open": [],
-  "en_unsure": [],
+  "recheck_open": [
+   "“已经问过并回答过”在加州的条文依据需要复核：只有一家律师事务所的资料明确把它与 § 774 联系起来，法院系统的材料只列 § 765。正文现在两条都写。建议对照 CEB《California Trial Objections》或 Rutter Group 的实务指南确认 § 774 是否为通行的引用。",
+   "加州条文查不到 leginfo 原文。§ 765(a)、§ 766、§ 774、§ 775、§ 767 的现行文字由检索摘要中的多个站点（FindLaw、Justia、public.law 等）互相印证，没有发现 2025、2026 年的修正：§ 765 和 § 767 最后一次修正是 Stats. 2004, ch. 823，§ 766 和 § 774 自 1965 年未改，2023–2024 年拟修改 § 765 的 AB 1744 未通过。§ 777 本轮没有改动，检索额度用完前没来得及再查，现有表述与 FRE 615 咨询委员会注释对该条的描述一致。",
+   "“答非所问这一理由在联邦法院只属于发问方”没有条文可查，LII 的 Wex 也没有对应条目，正文按普通法通说（McCormick § 52 一类的论著和备考资料）写，并已用“通常做法”限定。",
+   "检索中出现一条本文件范围之外的线索：2025–2026 年会期的 AB 2556 据称已于 2026-06-30 签署成法，修改 Cal. Evid. Code § 782 和 § 1103。只有 LegiScan 一个来源，内容和生效日期都没有核实。这两条在 evidence 的 A-1.md 和 D-1.md（D.2 各节）里有论述，建议复核那些文件时查证。",
+   "跨文件用语不一致，本次不能改其他文件：criminal/I-1.md（I.2）讲同一判例时写“过夜休庭”“排练或者复盘”，本文件写“隔夜休庭”“演练、复盘”。",
+   "本文件还没有做全书的英文补写：带 --english 检查有 36 处错误，都是原有小标题、加州框缺英文一类。本轮新增的易错点“隔夜休庭期间的限制”同其余易错点一样没有英文，留给英文补写那一步统一处理。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州证据法典的条文在本环境打不开，下列英文都是按通说转述、没有加引号，需要对照原文复核：唤起记忆 `§ 771`（含“材料不在证人或传唤方的占有或控制之下、且通过法院强制程序或其他办法无法合理取得”的例外）；询问规则 `§ 765(a)`、`§ 765(b)`（未满 14 岁）、`§ 766`、`§ 767(b)`（未满 10 岁）、`§ 773(b)`、`§ 774`、`§ 776`、`§ 777`。",
+   "同上，司法认知 `§§ 451–453`、`§ 457`、`§ 459`。F.3 加州框的英文把 `§ 459` 概括为 “a reviewing court must notice what the trial court noticed or should have noticed and may notice any § 452 matter”，把 `§ 457` 写成 “the court may, and on request must, instruct the jury to accept as a fact a noticed matter that would otherwise be for the jury”。",
+   "同上，推定 `§§ 600–607`、`§ 641`、`§ 646`、`§§ 662–669`。尤其是 `§ 607` 的转述：“applies to a fact essential to guilt in a criminal case only if the basic facts are proved beyond a reasonable doubt, and the defendant need only raise a reasonable doubt as to the presumed fact”。",
+   "加州判例 *People v. Sanchez*（“bars experts from relating case-specific hearsay as true unless it is independently admissible”）和 *People v. Roder*（推定事实是犯罪要件时只能作为 permissive inference 告诉陪审团）在 Cornell LII 上查不到，按通说写。",
+   "*United States v. Jones*（第六巡回法院）不在 Cornell LII 上，未能核对原文：“After a criminal jury trial, an appellate court generally may not notice for the first time a fact adverse to the defendant, because the jury would have been free to reject it”。",
+   "“`FRE 301` adopts the bursting-bubble (Thayer) theory” 与中文原文和考试通说一致，国会没有接受最高法院草案的摩根立场也已在 LII 的立法报告里核实。但众议院报告同时说泡沫破裂理论给推定的效力太弱，会议报告说反证出现后法院仍可指示陪审团“可以推论”。统稿时如果认为“采泡沫破裂理论”说得过满，中英文要一起调整。",
+   "F.3 里 “A mandatory instruction would amount to a partial directed verdict against the defendant” 是照中文“相当于就部分事实对被告作出指示裁决”写的；LII 上众议院报告的原话只有 “contrary to the spirit of the Sixth Amendment right to a jury trial”。",
+   "交叉询问范围两种规则的名称：wide-open rule 和 restrictive rule 见于 FRE 611 的咨询委员会注释，English rule、American rule 是教科书上的叫法，照中文原文标注。",
+   "自拟的小标题英文名（不是条文标题）：Mandatory, Discretionary, and Prohibited Rulings；Items Used to Refresh Recollection；Recorded Recollection Distinguished；Parties Who Remain in the Courtroom；Claims Governed by State Law；Presumptions in Criminal Cases。",
+   "常见推定表里的英文简称是通行叫法但未逐条核对出处：receipt of mail、legitimacy、against suicide、regularity of official acts、bailee's negligence；加州表里的 owner of legal title、negligence per se。",
+   "正文没有照术语表的两处：FRE 704(b) 的“心理状态”标的是 mental state（术语表是 State of Mind，那是 803(3) 的用语）；“记录的过去回忆”标的是 recorded recollection（FRE 803(5) 的标题），并注明 also called past recollection recorded（术语表是 Past Recollection Recorded）。",
+   "加州证据法典的原文在本环境打不开。§ 453、§ 457、§ 459、§ 771、§ 777 的关键用语有多个检索来源（Justia、FindLaw 等）的摘要互相印证；§ 765、§ 766、§ 767、§ 773、§ 774、§ 776、§ 600–607、§ 641、§ 646、§§ 662–669、§ 1237 的转述与通说一致，但没有逐字对过原文，§ 771 的 testimony stricken 一语也没有检索到原文。没有检索到这些条文在 2025、2026 年有修正，但不能完全排除。",
+   "United States v. Ell（第九巡回法院，1983，已作证但可能再被传唤的证人仍须退庭）、United States v. Jones（第六巡回法院）、People v. Sanchez、People v. Roder 在 LII 上查不到，按通说写。第 758、886 行改成“必须”的依据是 FRE 615(a) 的条文和咨询委员会注释，这两项已核对。",
+   "“`FRE 301` adopts the bursting-bubble (Thayer) theory” 和 “a partial directed verdict against the defendant” 两句保留未改：前者是考试通说，正文随后已说明推定消失后陪审团仍可从基础事实作出推论；后者是解释性的说法，不是立法报告的原话。统稿时如果认为说得过满，中英文要一起调整。",
+   "统稿决定（term-decisions.json）里的几个译名在本文件中还是旧写法，审稿人没有提，留给统稿统一处理：陪审团审判（9 处）、非当事人、受托保管人和保管人、正当防卫。",
+   "personal knowledge 在本文件里对应两个中文：FRE 602 的“亲身知识”，以及司法认知一节的“法官的个人知识”“个人见闻”。两处各自通顺，但不符合 ENGLISH.md“一个英文词只对应一个中文说法”的要求，是否统一请统稿人决定。",
+   "图 F-4（拆出来的第二张“法院的权限”图）“可以裁量”栏只有一条，栏内留白较多。这是按审稿人的方案拆的，没有另加条目；如果要补齐，正文里现成的有“在诉讼的任何阶段作出司法认知（FRE 201(d)）”和“刑事案件中指示陪审团可以作出允许性推论（须有合理联系）”。",
+   "几处折行靠改文字解决不了，属于样式的共性问题：手机上表 F-3“争点自动保 / 留”；电脑上图 F-1、图 F-10 根节点的说明文字（“作 / 证”“争 / 议”“法 / 院”）；图 F-15 条目里的“上诉法 / 院”“认 / 知”。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "心理状态",
+    "en": "Mental State",
+    "reason": "建议新增一条，不是改现有条目。术语表只有 State of Mind → 心理状态，那是 FRE 803(3) 的用语；FRE 704(b) 的条文用语是 mental state or condition，F-1 和 F-2 都照条文标 mental state。两条并存（像 Past Recollection Recorded 和 Recorded Recollection 那样），以后核对时不会再把它当作与术语表不一致。编辑报告的另一处（recorded recollection）术语表里已有对应条目，不用改。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 117,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "F-2": {
   "stages": [
@@ -421,7 +979,14 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "People v. Chatman (2006) 38 Cal.4th 344, 377–384 和 People v. Melton (1988) 44 Cal.3d 713, 744：加州判例在本环境无法在线核对。F.5 加州框的写法（检方问被告其他证人是否在撒谎，加州不一概禁止；被告亲历有关事件、可能知道对方证人为何说谎或弄错的，法院可以裁量准许；提问只是争辩或只会引出无关、猜测性回答的不准许；Chatman 把 Melton 区分为不了解实情的人评价他人陈述）凭记忆写成，我的记忆与审稿意见一致，仍需人工对照判决原文。",
@@ -430,16 +995,97 @@
    "Cal. Evid. Code § 801.1（2024 年 1 月 1 日生效）：按文字意见改写了句子结构（承担证明责任一方的专家须作证说因果关系达到合理的医学可能性的，对方专家提出其他致病原因，也须能作证说每一项原因都达到这一程度；对方专家仍可作证说明某一事项达不到合理的可能性）。改写没有改变原意，与我记忆中的条文相符，但条文原文在本环境无法核对。",
    "本轮的核对范围：FRE 601、610 及其咨询委员会说明已核对原文；为改写涉及的句子另核对了 FRE 606(b) 及 2006 年修订说明、FRE 104、615、701、703、704、705、608(a) 的条文。F-2.md 其余的加州条文和判例（§ 1150、§ 795、§ 1261、Penal Code § 29、Sanchez、Sargon、Kelly、Leahy、Vang 等）以及 Smith v. Arizona、Diaz v. United States 的表述沿用前两轮的结论，本轮只改句式，没有重新核对。"
   ],
-  "fill_open": [],
+  "fill_open": [
+   "Cal. Evid. Code § 710 的年龄：leginfo 官方页面在本环境打不开。检索摘要显示现行文本仍是 under the age of 10（多个法律出版机构的 2025 年版一致）；2023–2024 会期的 AB 1742 曾提议改为 11 岁，LegiScan 和 Legiplex 均显示该法案 2024 年 2 月 1 日依 Joint Rule 56 终止，未成为法律；没有查到 2025–2026 会期修改 § 710 的法案。正文按 10 岁写，建议有条件时对照官方文本复核一次。",
+   "“遗产管理人”（administrator）与“遗产代理人”（personal representative）是否在证据法全科并存，需要统稿决定：G-4 约第 324 行和 H-2 约第 507 行确指 administrator，其余几处是泛指。跨科情况供参考：civpro、contracts 各章大量使用“遗产管理人”，civpro/D-1、conlaw/B-1 仍有“遗产代表人”。",
+   "discovery 在全书有两套译名：民事用“发现程序”（民诉术语表），刑事用“证据开示”“对等开示”（criminal/L-1、N-1）。D-2 约第 667、887 行的“刑事证据开示”指加州刑事案件的 discovery（`Cal. Penal Code § 1054` 以下），与刑事科一致，本次没有列为须改；是否全书统一为一个译名由统稿决定。",
+   "与本文件无关的线索，供负责 D 章的编辑复核：检索中看到 AB 2556（Stats. 2026, ch. 50，2026 年 6 月 30 日登记，非紧急法案，应自 2027 年 1 月 1 日生效）修改 Evid. Code § 782 和 § 1103，删去发生在羁押场所的性犯罪不适用被害人性经历限制的例外。信息来自 LegiScan 和参议院公共安全委员会分析的检索摘要，未能在官方来源核实条文。D-1 约第 977–985 行讲 § 1103(c) 和 § 782 时没有提这一例外，现有表述不因此出错。"
+  ],
   "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
-  "en_unsure": [],
+  "other_files": [
+   {
+    "file": "G-2",
+    "change": "三处把泛指的“遗产管理人”改为“遗产代理人”（指 personal representative，与 F-2、G-1、H-1、H-2 一致）。(1) 约第 297 行，原文“当事人以受托人、遗产管理人、监护人等代表身份参加诉讼的”，改为“当事人以受托人、遗产代理人、监护人等代表身份参加诉讼的”。(2) 约第 496 行，原文“死者与遗产。遗产管理人为死者生前所受的损害求偿，或者就死者生前的债务应诉。”，改为“死者与遗产。遗产代理人为死者生前所受的损害求偿，或者就死者生前的债务应诉。”(3) 约第 507 行，例题“死者生前承认的借款”，原文“债权人起诉遗产管理人……遗产管理人以传闻为由反对。”，两处都改为“遗产代理人”。"
+   },
+   {
+    "file": "G-4",
+    "change": "(1) 约第 863 行，原文“据此，遗产管理人代死者主张死者生前所受损害的赔偿时”，改为“据此，遗产代理人代死者主张死者生前所受损害的赔偿时”。(2) 约第 324 行，例题“濒死者提到的一万美元”，原文“甲的遗产管理人（administrator of the estate）起诉邻居追讨这笔借款”：这里附了英文 administrator，译“遗产管理人”本身无误，可以保留；全科只留一个译名的，改为“甲的遗产代理人（personal representative）起诉邻居追讨这笔借款”。"
+   },
+   {
+    "file": "G-5",
+    "change": "约第 418 行，原文“被继承人之于继承人或遗产管理人”，改为“被继承人之于继承人或遗产代理人”。"
+   },
+   {
+    "file": "H-2",
+    "change": "约第 507 行（*Jaffee* 案的事实），原文“死者的遗产管理人在联邦法院起诉”。判决原文是 the administrator of Allen's estate，译“遗产管理人”无误，可以保留；同一文件第 336、563 行用的是“遗产代理人”，全科只留一个译名的，这里改为“死者的遗产代理人在联邦法院起诉”。"
+   },
+   {
+    "file": "glossary/evidence.tsv",
+    "change": "证据法术语表没有收这三个跨科术语，正文各文件因此各译各的。建议补三行，译名与民诉、财产、侵权三科的术语表一致：Personal Representative→遗产代理人；Diversity Jurisdiction→分散管辖；Discovery→发现程序。Dead Man's Statute→死者证言法 也未收，可一并补上。"
+   }
+  ],
+  "recheck_open": [
+   "本轮的三处改动核对无误，没有再改：交叉引用补为 [[civpro:A.3]]、[[civpro:E.1]]（两个编号在大纲里都存在，写法与 F-1 第 1136 行一致）；“遗产代理人（personal representative）”在本文件首次出现处加粗并附英文；§ 710 改为“未满 10 岁”。FRE 601、302、501、603、605、606、701 至 705 和 28 U.S.C. § 1332 都按 Cornell LII 现行文本对过，与正文一致。",
+   "§ 710 的年龄界限只能靠检索摘要核对：Justia、FindLaw、public.law 三处都是 a child under the age of 10，最近一次修正为 Stats. 2004, ch. 823；拟把年龄提高到 11 岁的 AB 1742（2023–24 会期）已在 2024 年初失效（LegiScan）。没有查到 2025、2026 年修正 § 710 的法案，但 leginfo 官方文本在本环境打不开，没有对照原文。",
+   "dependent person 的译名全科不一：本文件 § 710 一栏写“受扶养人”，D-2 第 882 行和 P1-1 第 118 行（§ 1109）写“受抚养成年人”。Evid. Code § 177 的定义并不限于成年人（此处凭对条文的记忆，未检索），术语表也没有这一条。本次只能改 F-2，没有动，需要统稿时定一个译名。",
+   "extraneous prejudicial information 和 outside influence 的译名跨科不一：证据法 F-1、F-2 和刑法 L-1 写“外来的偏见性信息”“外部的不当影响”，glossary/civpro.tsv 和民诉 L-2 写“庭外不当信息”“外部不当影响”，evidence.tsv 没有收这两条。F-2 与同章的 F-1 一致，单改 F-2 会造成章内不一，留给统稿决定。",
+   "F.6 第 427 行和流程图说明写的是：补充管辖下的州法请求，作证资格依州法。这与 FRE 601 的文字相符；检索摘要显示第七巡回法院 Plata v. Eureka Locker（2017）也是这样适用的，但只有一处来源。H-1 的例题对特权写的是：证据同时关系到联邦请求和州法请求时，多数法院统一适用联邦普通法。两处不矛盾，但 F.6 没有交代证言同时关系到两类请求时怎样处理。是否补一句，请主编决定；优先级低。",
+   "与本文件无关的线索：检索时看到 AB 2556（Stats. 2026, ch. 50）修正了 Evid. Code § 782 和 § 1103，只有 LegiScan 一处摘要，内容和生效日期没有核实。涉及证据法 D 章（品格证据、性犯罪被害人）的审稿需要复核。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州部分的英文都是转述、没有加引号，法条原文打不开，只凭检索摘要和通说核对，需要对照原文复核：F.5 加州框（Cal. Evid. Code § 702、§ 800；People v. Chatman 允许在被告有亲身知识时问其他证人是否说谎）；F.6 加州框（§ 701 的两项丧失资格事由及由质疑方负担、法官裁定；§§ 703、704 的异议即宣告无效审判、传唤方视为同意；§ 703.5；§ 1150 只许证明外在行为、不许证明对心理过程的影响；§ 1261；§ 795 催眠的各项条件）；F.7 加州框（People v. Kelly 三点、People v. Stoll、People v. Leahy 与 Proposition 8、Sargon 依 §§ 801(b)、802 的三类排除、People v. Sanchez、Cal. Penal Code § 29、§ 801.1 及其 2024 年 1 月 1 日生效）。",
+   "第 1185 行 Smith v. Arizona 的规则句后半句“the prosecution cannot avoid the Confrontation Clause by presenting them as the basis of a substitute expert's opinion”是我的概括；第 1385 行 Melendez-Diaz/Bullcoming 的“may not be used against the defendant unless the analyst testifies”跟中文一样没有写“分析人员不能出庭且被告此前有机会交叉询问”的例外。",
+   "第 775 行 Peña-Rodriguez 的“the Court did not address other forms of bias, such as gender or religion”是按中文转述；判决本身只说其结论限于种族偏见。",
+   "voir dire 在本文件里有两个意思：F.6 的“陪审员遴选（voir dire）”“dishonesty during voir dire”，F.7 第 944 行的“就资格先行询问（voir dire on qualifications）”。两处都是通行用法，但不符合“一个英文词只对应一个中文说法”，统稿时决定是否改其一。",
+   "为避免同一英文标注两个中文说法而改用的英文：第 169 行“可靠性审查（reliability screening）”（2000 年 FRE 701 委员会说明的原话是 reliability requirements set forth in Rule 702，该词已留给 F.7 的“可靠性要求”）；第 162 行“直接套用法律术语的结论（a conclusion couched in legal terms）”（F.7 的“法律结论”用 legal conclusion）；第 61 行“猜测”不再加括注，紧随其后的规则句仍用 speculation，F.7 的“推测”标 speculation。",
+   "“和解谈判（settlement negotiations）”：FRE 408 的条文用语是 compromise negotiations，这里沿用 B-1、E-1 的写法。",
+   "第 588、590 行“回避（recusal）”“must recuse”：28 U.S.C. § 455 的条文用语是 disqualify。",
+   "第 618、757 行英文里用了 no-impeachment rule（Peña-Rodriguez 判决的用语），中文没有对应的专门名称。",
+   "第 523 行死者证言法（dead man's statute）的“典型条文”是概括性表述，各州条文差别很大。",
+   "第 1357 行专家报酬一句里的“a consulting expert who will not testify is generally shielded from discovery”是对 FRCP 26(b)(4)(D) 的概括，没有写“特殊情形”例外（中文也没有写）。",
+   "术语表与正文的出入：“不属于传闻的陈述”术语表有 Hearsay Exclusion 和 Statements Excluded from Hearsay 两条，本文件用 hearsay exclusions（与 F-3、E-2 一致）；“心理状态”术语表是 State of Mind（传闻例外的语境），F.7 按 FRE 704(b) 的条文写 mental state；术语表写“Daubert 标准 / Kelly-Frye 标准”，正文中文是“道伯特标准 / 凯利-弗莱标准”，我没有改中文，括注写 Daubert standard / Kelly-Frye standard。",
+   "“专业论著（learned treatise）”的括注放在加粗的定义处（第 1350 行），没有放在五行之前列举弹劾方法的那句话里；F.7 里“获得普遍接受”在道伯特因素列表和加州框的 Kelly 三点里各标了一次 general acceptance in the relevant scientific community，属于同一节内的重复标注，为了保持列表各项平行而保留。",
+   "若干规则句的单句超过 35 个词（多为照条文列举）：第 17、167、523、665、840、1294、1331、1353、1453 行；F.7 规则框是沿用 FRE 702 结构的一个长句（518 字符，未改）。",
+   "检查脚本通过、没有错误，但还有两条“英文规则表述过长”的提示：第 374 行 F.6 规则框（679 个字符）和第 879 行 F.7 规则框（533 个字符）。两处都是照 law 审稿人的建议稿改的（前者要写全 FRE 606(b)(2) 的三项例外，后者恢复 demonstrates to the court that）。要压到 520 字符以内，前者只能把三项例外重新缩写，后者只能去掉 (a)–(d) 的编号或删条文用语，请统稿人决定取舍。",
+   "加州法条和判例的原文在这个环境里打不开，下列内容只凭检索摘要和通说核对，需要对照原文复核：Cal. Evid. Code § 702、§ 800、§ 701、§§ 703、704、§ 703.5（四项例外和子女监护调解的排除）、§ 710、§ 1150、§ 1261、§ 795、§ 721(b)、§ 801(a)、§ 1341、§ 801.1（含 general civil case 的限定和 2024 年 1 月 1 日生效；没有检索到 2025、2026 年的修正）、Cal. Penal Code § 29；People v. Chatman、Kelly、Stoll、Leahy、Sanchez、Vang、Sargon 的要旨和 Sargon 三类排除的引文。",
+   "§ 710 的年龄：检索摘要显示现行条文仍是未满 10 岁；2023–24 年会期的 AB 1742 曾拟改为 11 岁，摘要显示该法案 2024 年 2 月未获通过。只有摘要，没有看到法案原文。",
+   "Bullcoming v. New Mexico 在 LII 上几个地址都打不开，“出庭的须是制作报告的分析人员、替代的分析人员不行”一句依据的是 Smith v. Arizona（LII）对该案的重述和 Melendez-Diaz 的判决要旨。",
+   "编辑自报、这次没有改动的几处：voir dire 在本文件有两个意思（陪审员遴选；就专家资格先行询问），都是通行用法；“回避（recusal）/ must recuse”，28 U.S.C. § 455 的条文用语是 disqualify；“和解谈判（settlement negotiations）”，FRE 408 的条文用语是 compromise negotiations（术语表是 Settlement Negotiations）；英文里的 no-impeachment rule 没有对应的中文名称；“专业论著（learned treatise）”的括注留在加粗的定义处；general acceptance in the relevant scientific community 在 Daubert 因素和 Kelly 三点里各标一次；咨询专家一句没有写 FRCP 26(b)(4)(D) 的 exceptional circumstances 例外（中英文都用了“原则上 / generally”）；死者证言法的“典型条文”是概括表述。",
+   "例题事实里第一次出现而没有括注的术语（F.5、F.6、F.7 的“异议”，F.7 的“交叉询问”“专家证人”）没有补：例题事实里的英文限两三处，这些词在同一节稍后的正文里有括注。统稿时如果要求严格按“每节第一次出现”执行，需要再过一遍。",
+   "手机上的折行：图表用了 text-wrap: balance，新加的因素图有四条在英文前留了一个汉字（“受 general acceptance”“备 developed for litigation”等），陪审员作证事项图的“另/案指控”、州法三栏图的“适/用”、两层审查图的“普/遍接受”也是这个原因。靠改文字解决不了，留给图表渲染的统一处理。两层审查图的 ⚠（约 46 个汉字宽）量的是第一层的标题加说明，这一层没有改过。",
+   "其他文件里同一术语的旧写法（不在本次修改范围）：“凯利-弗莱标准”还在 A-1 第 453、1104 行和 P1-1 第 154 行；new scientific technique(s) 在 0-1 第 309 行、F-1 第 225 行、P1-1 第 154 行写作“新的科学方法”，本文件统一为“新的科学技术”；“放弃（waiver）”还在 F-3 第 568 行、G-6 第 338 行、H-2 第 183、426 行，术语表是“弃权”。",
+   "截图里的图号比审稿意见里的图号大一号（例如意见里的图 F-27 现在显示为图 F-28），是 F 章前面的文件多了一张图所致，与本文件的改动无关；本报告按图题指称。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "不属于传闻的陈述",
+    "old": "Statements Excluded from Hearsay",
+    "en": "Statements That Are Not Hearsay",
+    "reason": "术语表里 Hearsay Exclusion 和 Statements Excluded from Hearsay 两条对应同一个中文，违反一个中文只对应一个英文的要求。FRE 801(d) 的标题是 Statements That Are Not Hearsay，通行的简称是 hearsay exclusion(s)。建议并成一条：保留 Hearsay Exclusion，另一条删除或改成条文标题。本文件用 hearsay exclusions（与 F-3、E-2 一致）。"
+   },
+   {
+    "zh": "心理状态",
+    "old": "State of Mind",
+    "en": "State of Mind（传闻例外 FRE 803(3) 的语境）；另增一条 Mental State（FRE 704(b)、Cal. Penal Code § 29 的用语）",
+    "reason": "术语表只有 State of Mind 一条。F.7 讲的是 FRE 704(b) 的 mental state or condition 和加州 Penal Code § 29 的 required mental states，条文用语不是 state of mind，正文按条文写 mental state。建议术语表增补这一条并注明各自的语境，否则统稿时会被当作与术语表不一致。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 113,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "F-3": {
   "stages": [
@@ -450,7 +1096,14 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "A.1(b) 与 F.8 的不一致尚未消除：/home/user/mbe/bar-study-notes/content/evidence/A-1.md 第 629–635 行仍把“已经异议并请求删除”“指示不足以消除偏见”写成补救性可采的适用条件，并称“有的法院”在没有及时异议时也准许反驳；F.8 写的是三项条件加两项裁量因素，且“多数法院”仍由法官裁量。两处须统一，本次因只能修改 F-3.md 未处理（建议文字见 rejected）。",
@@ -490,13 +1143,56 @@
     "change": "可选：第 317 行“当时并不相信自己即将死亡”、第 331 行表内“陈述人相信自己即将死亡”改为“相信死亡迫近”，与 G.3(f) 的用语一致。"
    }
   ],
-  "recheck_open": [],
-  "en_unsure": [],
-  "en_open": [],
+  "recheck_open": [
+   "本轮六处改动（第 179、568、583、616、645、758 行）逐一核对，没有发现需要改正的问题，文件未再改动；`node tools/check.mjs content/evidence/F-3.md --codes \"F.8\"` 通过（加 --english 也通过）。核对依据：LII 现行条文 `Fed. R. Civ. P. 32(d)(3)(A)`–`(B)`（deponent's competence；当时可补正的除外；形式问题不当场提出即放弃）、`FRE 104(a)`–`(e)`、`FRE 801(d)(2)(E)` 及末段（during and in furtherance of the conspiracy）、`FRE 804(b)(2)`（believing the declarant's death to be imminent）、`FRE 103`、`FRE 1101`；两个被改动的例题结论正确（*Colorado v. Connelly*、*Lego v. Twomey* 的优势证据标准，*Bourjaily* 的 104(a) 标准，均在 LII 判决原文核对）。清单所称“此前已改好”的各处（法官私下审阅、不自证其罪特权、实体证据、相当理由、法官审理、供述）逐行属实，全文无旧译名残留。改动在我核对期间已随检查点提交（c50904f），git diff 现为空。",
+   "其他文件里同一概念的旧写法（本步骤只许改 F-3，未动）：evidence/F-2.md 第 266 行、G-6.md 第 322、336 行仍作“相信自己即将死亡”，G-4.md 第 283 行作“相信自己马上就要死去（believing death to be imminent）”，与 F-3、G-2、G-3 及 G.3(f) 规则框的“相信死亡迫近”不一致。",
+   "civpro/J-1.md 第 1033、1199 行讲 `Fed. R. Civ. P. 32(d)(3)(A)` 时仍作“证人资格”；civpro.tsv 为 Competency→作证资格，F-3 第 179 行已改为“证人的作证资格”并引向 [[civpro:J.3(a)]]，两处说法现在不一致。",
+   "terms 工具对 F-3 仍列出的三项，不一致的一方都在别的文件：case-in-chief 在 D-1 第 337 行、B-1 第 888 行作“举证阶段”（F-3 与刑法各章作“主诉举证”）；confession 在 C-1 第 1208 行作“认罪陈述”、G-4 第 675 行作“认罪供述”（F-3 作“供述”）；believing death to be imminent 见上一条 G-4 第 283 行。另外 criminal/L-1.md 第 1106、1461 行的 in camera review 仍作“不公开审查”，与 civpro.tsv 和证据法各章的“法官私下审阅”不一致。",
+   "英文括注的位置（未改，供定夺）：改动之后，“相信死亡迫近”在本节第一次出现是第 568 行，括注（believing death to be imminent）仍在第 618 行的例题分析里（清单注明保留不动）；“作证资格”在正文第一次出现变成第 179 行，括注（competency）在第 568 行。按 ENGLISH.md 第 4 点“每节第一次出现时标注”可以把括注前移；本文件别处也有在定义处而不是首次提及处标注的做法，所以没有动。",
+   "加州法条只能凭检索摘要核对：`Cal. Evid. Code § 402(b)`（刑事案件中当事人请求时，被告的供述或承认的可采性须在陪审团不在场、听不到的情况下审理）和 `§ 915`（原则上不得为裁定特权而要求披露；官方信息、线人身份、商业秘密和一般工作成果例外）与 Justia、FindLaw、public.law 等多个来源的现行文本一致，§ 915 最近一次修正为 2004 年立法（2005 年生效），未检索到 2025–2026 年通过的修正；未能打开 leginfo 原文。F-3 其余加州引注（`§§ 353、354、403、405、766`，`Cal. Penal Code §§ 872(b)、939.6(b)` 等）本轮没有改动，也没有逐条检索。",
+   "content/outline/evidence.txt 和 skeleton.json 里 H.6 的标题仍是“反对自证其罪特权”，而 H-2.md 的节标题、evidence.tsv 和全书正文都作“不自证其罪特权”。[[H.6]] 的链接文字取自 H-2.md 的标题，网页显示不受影响，但大纲与术语表的这一处不一致需要统一。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州“前提事实”框表格第 2 行：中文写“没有相应的规定，通说认为证据规则照常适用”。英文只写了 California \"has no counterpart to the FRE 104(a) exemption from the rules of evidence\"。没有对应条文这一点有 FRE 104 咨询委员会注释印证（加州没有采纳 1962 年法律修订委员会的相应提案）；“通说认为照常适用”只有这一处线索，没有找到第二个来源，中文原样保留，建议复核。",
+   "Cal. Evid. Code § 403(c)(1)、(c)(2) 和 § 405(b) 的条文内容经检索摘要印证，但各转载网站对款项编号的标法不一致，leginfo 原文打不开。英文沿用中文的编号（§ 403(c)、§ 405(b)），没有加引号。",
+   "People v. Morris 的三项条件（specific ground / particular, identifiable evidence / made when the judge can rule in context）来自二手来源的转引，未读判决原文；检索摘要提到该案在另一问题上被 People v. Stansbury 否定，不影响此处。People v. Gambos 同样只核对到摘录（另有 People v. Williams 转引）。",
+   "加州框英文 \"California appellate decisions are stricter than the majority rule on curative admissibility\" 照中文“比多数规则严格”写。联邦和普通法部分关于补救性可采的多数、少数做法（\"In most courts a failure to object weighs against rebuttal but does not bar it; a minority of courts refuse rebuttal whenever no objection was made\"）属于教科书层面的概括，LII 上无法核对。",
+   "无害错误一句改为 \"An ordinary evidentiary error is harmless unless it had a substantial effect on the verdict, which in criminal cases means a substantial and injurious effect or influence (Kotteakos)\"，以对应中文“刑事案件中的通行表述”。民事案件各上诉法院的表述并不统一，\"substantial effect on the verdict\" 是概括。",
+   "\"many lower courts allow it\"（用排除证据听证中的证言弹劾被告）照中文“不少下级法院准许”写，只核对了 Salvucci 保留该问题这一点。",
+   "译名：“证明责任（burden of proof）”按术语表标注，Olano 原文在显见错误处用的是 burden of persuasion；“不属于传闻的陈述”标为 hearsay exclusions（术语表为 Hearsay Exclusion / Statements Excluded from Hearsay）；术语表 Waiver = 弃权，本文件和全书正文用“放弃（waiver）”，留给统稿决定。",
+   "2025、2026 年修正：检索到的说法是 2025 年加州证据法典和联邦证据规则没有修改，2026 年通过的 AB 2556 只改 Evid. Code §§ 782、1103，与本文件引用的 §§ 300、353、354、400–406、766、901、910、915 和 Penal Code §§ 872(b)、939.6(b) 无关。2026 年这部分只有检索摘要一类来源，没有看到官方汇编。",
+   "Cal. Evid. Code §§ 901、910 只核对到 § 901 的条文和法律修订委员会的注释（特权规定适用于一切可以强制作证的程序，包括行政程序、立法听证、大陪审团），§ 910 条文本身没有看到原文。英文 \"apply in every proceeding in which testimony can be compelled by law\" 是转述。",
+   "加州“前提事实”框表格第 2 行“没有相应的规定，通说认为证据规则照常适用”：没有对应条文这一点有 FRE 104 咨询委员会注释印证；“通说认为照常适用”仍然只有一个线索，没有找到第二个可靠来源。中文原样保留，英文只写 no counterpart。",
+   "加州条文（Evid. Code §§ 353、354、402(b)、403–405、915，CCP § 2018.030）的官方原文打不开，只核对到多家法律出版机构的检索摘要，彼此一致。2025、2026 年有无修正也只查到检索摘要这一层，没有看到涉及这些条文的修改。",
+   "People v. Morris 的三项条件和 People v. Gambos 的结论只核对到二手摘录。补救性可采的多数、少数做法是教科书层面的概括，LII 上无法核对。“不少下级法院准许”用听证证言弹劾被告，也只核对了 Salvucci 保留该问题这一点。",
+   "术语留给统稿人决定：显见错误处的“证明责任（burden of proof）”，Olano 原文用的是 burden of persuasion，术语表两个词都有；术语表 Waiver 对“弃权”，本文件写“放弃（waiver）”；术语表 Preliminary Hearing 对“预审听证”，本文件写“预审（preliminary examination）”。证据科术语表没有收 reasonable suspicion、probable cause、qualified work product，本文件按刑事科术语表和民诉科加州部分的写法。",
+   "显见错误图仍画成四项相加、结果“可以纠正／discretionary”，前三项与第四项的关系靠图注说明。审稿人认为可以保留，但这种画法与改后的正文并不完全对应。",
+   "图上剩下的断行问题：图 F-39 第二栏第四条在电脑上折成三行，“作证”被拆开（审稿人试排的版式就是这样）；新增时间线的小字说明里有几处词和条文号被拆行（例如 FRE 与 402 分在两行），再缩文字会丢内容，留给图表渲染的统一处理。“证据规则的适用范围”一图量测提示有一处文字约 51 字宽，改稿前就是这样，审稿人没有提，没有动。",
+   "个别英文句仍超过 35 词：§ 353、§ 354 两句各 42、43 词（条文要件多），列表后原有的 FRE 614(c) 一句 40 词。检查脚本不报错。"
+  ],
+  "en_open": [
+   "补救性可采（第 294–296、612–614 行）：“多数法院把未异议只当作不利于准许的裁量因素，少数法院一概不许”的概括只有教科书层面的依据（McCormick、Wigmore 的分类），law.cornell.edu 上没有可核对的原始资料（Wex 无此条目）。正文按通说保留，未改。",
+   "加州框（第 644–646 行）所引 People v. Gambos（未异议不产生提出其他不可采证据的权利）和第 639–642 行所引 People v. Morris（审前动议保全异议的三项条件）只核对到多家二手摘录，彼此一致，未能看到判决原文。",
+   "加州前提事实对照表第 2 行“没有相应的规定，通说认为证据规则照常适用”：只有 FRE 104 咨询委员会注释能印证加州没有采纳“不受证据规则约束”的规定，没有找到加州判例原文；英文规则句只写 no counterpart，没有写“通说”。",
+   "加州法条（Evid. Code §§ 300、353、354、402–406、766、901、910、915、1222、1223；Penal Code §§ 872(b)、939.6(b)；Cal. Const. art. I § 28(f)(2)、art. VI §§ 10、13）官方原文在本环境打不开，依据是多家法律出版机构的检索摘要，内容互相一致。没有发现 2025、2026 年通过或 2026 年、2027-01-01 生效的修正（2024 年 SB 804 被否决；2026 年 AB 2556 只改 Evid. Code §§ 782、1103），但无法用官方文本最终确认。",
+   "表 F-14 中“保释、量刑程序是否适用排除规则：最高法院没有判例，下级法院一般不适用”，以及第 885–887 行“Simmons 证言能否用于弹劾，不少下级法院准许”，是对下级法院做法的概括，未能逐一核对判例。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 101,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-1": {
   "stages": [
@@ -508,7 +1204,12 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "间接传闻（G.1(a)）：“多数法院按传闻处理”的依据是下级法院判例（United States v. Meises、Ryan v. Miller、Taylor v. Cain、Hutchins v. Wainwright）和 McCormick 关于“根据收到的信息”的说法，LII 上查不到，只能凭记忆；最高法院没有判例。例题“谈话之后逮捕被告”现在写成“多数法院会支持异议”，建议对照权威教科书复核一次。",
@@ -552,12 +1253,45 @@
    "第 1112 行提示框说修订前各法院做法不一。LII 上的委员会注释只说明修订后的规则和理由，没有提到此前的分歧；这一说法的依据是检索到的咨询委员会会议材料（称 courts are split）和 Huff v. White Motor Corp.（第七巡回法院认为 801(d)(2) 不包括基于 privity 的自认）。两个来源一致，正文保留。",
    "tools/terms.mjs 对本文件还有两条术语表以外的提示，与本轮改动无关，没有处理：context（G-1 第 1052 行“语境”，C-1 第 1188 行“上下文”）；perception（G-1 第 221 行“感知”，G-4 第 16 行“观察”）。"
   ],
-  "en_unsure": [],
+  "unify_open": [],
+  "en_unsure": [
+   "`FRE 801(d)(2)` 末段（权利前手的陈述）的生效日期：文末 note 的英文句写 \"Since December 1, 2024\"，与中文原文（导语表格、文末 note）和 G-2.md 一致；但本环境里 LII 的 Rule 801 页面沿革行写 \"Apr. 24, 2023, eff. Dec. 1, 2023\"，委员会注释标为 2023 Amendment（同一批修订的 Rule 613 页面写 Apr. 2, 2024, eff. Dec. 1, 2024）。两处来源不一致，没有改动，需要复核。",
+   "2026 年修订前 `FRE 801(d)(1)(A)` 的旧条文用语 \"given under penalty of perjury at a trial, hearing, or other proceeding or in a deposition\"：LII 现行页面已是修订后的文本，旧文本只有 2026 年委员会注释里的同一短语作旁证，正文和英文句里都没有加引号。",
+   "加州法的英文全部按通说转述，没有打开条文原文，也没有加引号：`Cal. Evid. Code § 1200`（含 `§ 160` 的 decisional law）、`§ 225`、`§ 1201`、`§ 1222`、`§ 1224`、`§ 1235`、`§ 1240`、`§ 1241`、`§ 1250`、`§ 1253`、`§ 1280`、`§ 1292`、`§ 355`、`§ 352`、`§ 667`、`§ 1552`、`§ 1553`、`Cal. Const. art. I, § 28(f)(2)`，以及 *People v. Goldsmith*、*People v. Sanchez*。其中最需要复核的三句：\"California has no counterpart to `FRE 801(d)(2)(D)`\"；\"`§ 1224` and, in civil cases, `§ 1292` may admit statements that would be excluded in federal court\"；\"`§ 1552` and `§ 1553` presume that computer printouts and printed digital images are accurate; once the opponent offers evidence of inaccuracy, the proponent must prove accuracy by a preponderance of the evidence\"。",
+   "判例的英文表述：*Davis v. Washington*、*Bullcoming v. New Mexico*、*Giles v. California*、*Smith v. Arizona* 在 LII 上打不开（404），证言性陈述的范围、因不法行为而失权须出于故意（\"wrongfully and intentionally prevents a witness from testifying\"）、专家转述鉴定人陈述（\"they support the opinion only if true\"）三句按通说转述。*Wright v. Doe d. Tatham*、*United States v. Zenni*、*Bridges v. State*、*United States v. Singer*、*Johnson v. Lutz*、*Mutual Life Insurance Co. v. Hillmon* 不在 LII 上，同样按通说转述。",
+   "凡是写 \"most courts\" 或 \"most federal courts\" 的英文句（默示主张、没有投诉、间接传闻、带姓名的物品）都是照中文的“多数法院”写的，没有另行核对各法院的分歧情况。",
+   "两句通说没有条文原话可对照：\"hearsay admitted without objection may be considered by the trier of fact for whatever weight it has\"；\"Absent a request, the failure to instruct is reviewable only for plain error\"（依据是 `FRE 103`、`105` 的通常解释）。",
+   "术语对应：证明力按术语表标 weight，但“排除传闻的理由”下的英文句写成 \"the value of the evidence depends on the credibility of the out-of-court declarant\"，没有用 weight；可信性在中文里一词两用，英文按语境分别是 trustworthiness（陈述）和 credibility（证人）；通知标 giving notice、知情标 notice，避免一个英文词对两个中文词；非传闻用途的标注统一为 nonhearsay use，英文句子里仍用 \"offered for a nonhearsay purpose\"。",
+   "术语表两处与正文不完全对应，供统稿时决定：术语表是“预审听证 Preliminary Hearing”，本文件中文作“预审”（`FRE 1101(d)` 原文是 preliminary examination）；“不属于传闻的陈述”术语表有 Statements Excluded from Hearsay 和 Hearsay Exclusion 两个英文，章节图用前者，小标题用联邦规则的标题 Statements That Are Not Hearsay。",
+   "长度超出“一到两句、每句一般不超过 35 个词”的几处：G.1(a) 规则框的英文是原有的三句（照录 `FRE 801(a)` 至 `(c)` 的定义），没有动；“分析顺序”和“非传闻用途的条件与限制”下各有一条带编号的列举句（57 词、62 词）；*Crawford* 规则一句 44 词；文末 note 照录 `FRE 801(d)(2)` 末段的一句 44 词。",
+   "FRE 801(d)(2) 末段的生效日期：LII 的 Rule 801 页面沿革行写 2023 年 12 月 1 日，但同一批修订的 Rule 613、Rule 804 页面写 Apr. 2, 2024, eff. Dec. 1, 2024。正文保留“2024 年 12 月 1 日”，与 G-2.md 一致；我判断是 LII 的 801 页面标错了，没有第三个来源可以核对。",
+   "加州法条（§ 1224、§ 1292、§ 1552、§ 1553、§ 667 等）只通过检索到的法典转载核对，打不开官方原文。没有查到 2025、2026 年对这几条的修正，但无法在官方网站确认。“加州没有与 FRE 801(d)(2)(D) 相当的规定”仍按通说。",
+   "Bullcoming v. New Mexico 在 LII 上打不开，surrogate testimony 一句依据 Smith v. Arizona 判决对它的转述。Wright v. Doe d. Tatham、Zenni、Bridges、Singer、Johnson v. Lutz、Hillmon 不在 LII 上，仍按通说。",
+   "\"Statements made to meet an ongoing emergency, to friends or family, or to a physician to obtain treatment are nontestimonial\" 照中文和审稿建议写成了绝对的说法。Ohio v. Clark 没有采用绝对规则，只说对执法人员以外的人所作的陈述远不太可能是证言性的。细节在 G.4(b)，统稿时可以考虑加 ordinarily。",
+   "G.5 还不在 content/outline/evidence.txt 和 skeleton.json 里，需要统稿时同步。构建能从 G-6.md 的标题解析 [[G.5]]，check 也通过。如果以后决定 G.5 不留在本章，G-1.md 里的三处 G.5（导语、图、Chambers 一段）和“前四节”要改回。",
+   "“预审听证”：本文件三处已按术语表改，但本科 F-3、G-2、G-5、G-6 仍写“预审”（G-5 还有小标题“预审与大陪审团”），同一章内不一致，需要统稿时统一。",
+   "“不属于传闻的陈述”的英文：章节图和导语用大纲的 Statements Excluded from Hearsay，导读小标题用联邦规则的标题 Statements That Are Not Hearsay。两种都通行，没有改。",
+   "没有做的工具和样式改动（不在本步范围）：reader.css 窄屏流程图出口错位（本文件的图 G-2、G-9、G-14 在手机上都有）；diagram.mjs 关系图标签校验；figshots.mjs 的 .ns-label 选择器（图 G-10 的 ⚠ 是误报）。",
+   "审稿人没有提、我也没有动的中文词拆行还有几处，属于共性问题：图 G-3 的 803 栏脚“古旧/文书”，图 G-4 第二格“在本/次”，图 G-9“整份证/据”“最内层陈/述”，图 G-14“请求限/制性指示”，图 G-17“另有依/据”，手机上图 G-10 标题“两层陈/述”、表 G-5 表头“法/律上的车主”。",
+   "仍超过 35 个词的英文句：四步分析的 \"Ask (1)…\" 一句（51 词，审稿人给的写法）、临终陈述一句（43 词）、§ 1552 一句（约 46 词）、文末 FRE 801(d)(2) 末段一句（44 词，原有）、Owens 第一句（约 40 词）。",
+   "操作说明：核对时我曾误在共用草稿目录 /tmp/claude-0/s/947319725202/scratchpad/lii/ 里重新生成过 fre_*.txt（同一批 HTML 转出的文本，排版不同），并把 fre_rule_* 短暂移进 /tmp/claude-0/s/947319725202/scratchpad/g1fix/lii/ 后又移回。该目录里的 fre_*.txt 后来已被其他进程重新写过，g1fix/lii 里没有留下我的文件；此后我只用自己的目录。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 94,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-2": {
   "stages": [
@@ -569,7 +1303,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "加州雇员陈述规则（法律意见第 1 条，已按意见改为“通行表述加判例限制”）：Markley v. Beagle, 66 Cal.2d 951 (1967) 和 Labis v. Stopper, 11 Cal.App.3d 1003 (1970) 的内容与我的记忆一致，但加州判例和法典在本环境无法联网查证；“授权可以从职位和职责推知”“合伙人就合伙事务所说的话通常可作为 § 1222 授权的陈述”两句同样凭记忆。请人工核对两案和 Cal. Evid. Code §§ 1222、1224。",
@@ -595,12 +1335,55 @@
    "LII 的 Rule 801 页面把 801(d)(2) 末句（权利前手）的修订记为“Apr. 24, 2023, eff. Dec. 1, 2023”，说明标为“2023 Amendment”。同一批修订的 613、1006 两页记的是“Apr. 2, 2024, eff. Dec. 1, 2024”，检索到的多家联邦地区法院公告也把 Rule 801 列在 2024 年 12 月 1 日生效的一批里。正文第 49、211、492、647 行写 2024 年是对的，没有改；以后对照 LII 这一页时不要据此改成 2023 年。",
    "第 741 行写“2027 年 2 月及其后的考试都在生效日之后，应按现行条文作答”，不在本次改动清单内，没有改。801(d)(1)(A) 的修订已在 LII 核实（2026 年 4 月 8 日通过，12 月 1 日生效）。但没有检索到 NCBE 或加州律师协会说明这项修订从哪一次考试开始考；NCBE 对最高法院新判决的一般做法是不立即考。2027 年 2 月的考试是否已按新条文出题，需要另行核实。"
   ],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "“Under the amendment effective December 1, 2024 ...”（权利前手规则的生效日期）：LII 的 Rule 801 页面把这次修订标为 2023 年 4 月 24 日通过、2023 年 12 月 1 日生效，而 LII 上同一批修订的 Rule 613、804、1006、107 页面都写 2024 年 4 月 2 日通过、2024 年 12 月 1 日生效。我判断是 LII 的 801 页面标错，保留了中文原文的 2024 年，请复核。",
+   "加州条文的英文都是转述，没有对照官方条文：Cal. Evid. Code §§ 1200、240、1220–1227、1235/770、1236/791、1238、1223、403、1152、1160、1300，Cal. Penal Code § 1016，Cal. Const. art. I § 28(f)(2)。加州法条在本环境打不开，只查了搜索摘要；摘要里没有发现这些条文在 2025、2026 年有修订，但不能完全排除。",
+   "“*Labis v. Stopper* limited *Markley* to its facts and admitted an employee's statement against the employer under `§ 1224`. On either view, California is narrower than the federal rule.”：依据是搜索摘要里的判决原文和法律修订委员会备忘录，没有通读两份判决全文。",
+   "“Unlike `FRE 409`, the rule is not limited to medical expenses and covers an accompanying admission of fault.”（§ 1152）：照中文和备考资料的通行说法写；条文本身的用语是商谈给付时的言行（conduct or statements made in negotiation thereof），随同说出的认错是否一概在内，没有查到判例。",
+   "“Whether the rule makes a decedent's statements admissible against relatives who bring a wrongful death action in their own right remains unsettled.”：照中文“尚无定论”写，没有独立核实。",
+   "“The federal courts of appeals are divided on whether the prosecution may offer it as an adoptive admission in its case-in-chief.”（逮捕后、Miranda 警告前的沉默）：照中文写，没有逐一核对各上诉法院的立场。",
+   "“The amendment governs proceedings commenced on or after December 1, 2026, and, insofar as just and practicable, proceedings then pending.”：用的是最高法院修订令的惯用措辞，没有查到 2026 年修订令的原文。",
+   "业务记录一行的“惯常做法（regular practice）”：用的是 FRE 803(6)(C) 的条文用语，术语表里“惯常做法”对应的是 Routine Practice（FRE 406 的含义），两者不一致，请统稿时定夺。",
+   "G.2(c) 第三个易错点的中文原文没有引出错误选项的原话，括号里的两句英文是我按常见出题方式拟的：admissible only if the jury finds that a conspiracy existed；the conspiracy must be proved beyond a reasonable doubt。",
+   "几个小标题没有现成的惯用英文名，是我拟的：Rationale for the Two Exclusions；Preliminary Proof of the Conspiracy；Confrontation Clause and Alternative Grounds；Statements by a Predecessor in Interest。加州 §§ 1220–1227 各项的括注用的是通行的条文标题（admission of a party、adoptive admission、authorized admission 等），未对照官方版本。",
+   "reader.css 有三处共性问题，本次按要求没有动样式，只在本文件里绕开：（1）.col-title > span 把栏标题里带反引号的条文号排成单独一行，图 G-20 只好去掉标题里的反引号，不合 AUTHORING 的写法；样式改成 .col-title > span:not(.cite) 以后可以把反引号加回去，别的文件里带反引号的栏标题也有同样的问题。（2）手机上提示框里的表只有 332px 宽，本文件因此把补充说明框改成了正文小标题，代价是多了一个自动编号的知识点，三张表会出现在“只看要点”视图里，两个易错点和加州框现在排在这个小标题下面；如果统一在样式里给 .box .tbl 加负边距，可以考虑把这一段恢复成 :::note。（3）图 G-18 根节点折成“不属于传 / 闻的陈述”，是 .tr-node.lv0 的固定宽度造成的。",
+   "权利前手一句的生效日期保留 2024 年 12 月 1 日：LII 的 Rule 801 页面把这次修订标成 2023 Amendment（Apr. 24, 2023, eff. Dec. 1, 2023），同一批修订的 Rule 613、804、1006、107 页面都是 Apr. 2, 2024, eff. Dec. 1, 2024，判断是 LII 的 801 页面标错。",
+   "加州条文的英文都是转述，原文打不开：§§ 240、770、791、1235、1236、1238 的用语有多个检索摘要互相印证；§§ 1152、1160、1220–1227、1223、1300 和 Penal Code § 1016 按通说写。没有发现 2025、2026 年的修正，但不能完全排除。",
+   "§ 1152 “covers an accompanying admission of fault”：是备考资料的通行说法，条文用语是 conduct or statements made in negotiation thereof，没有查到判例，正文未动。",
+   "“死者近亲属以自己的名义提起不法致死之诉时，死者的话能否依 FRE 801(d)(2) 末句用来对原告不利，尚无定论”：LII 上的委员会注释只举了遗产、转让人与受让人、破产受托人三个例子，没有提到不法致死之诉，这一句无法进一步核实，保留原样。",
+   "逮捕后、Miranda 警告前的沉默能否在举证阶段作为实体证据，各上诉法院意见不一：与通说相符，没有逐一核对各法院的立场。",
+   "2026 年修订的适用范围一句（proceedings commenced on or after December 1, 2026, and, insofar as just and practicable, proceedings then pending）用的是最高法院修订令的惯用措辞，修订令原文在 LII 上查不到。",
+   "“惯常做法”在本文件和 G-3、D-2 里标注 regular practice（FRE 803(6)(C) 的条文用语），术语表和 D-1、D-2 里对应 Routine Practice（FRE 406）。同一个中文对两个英文，本文件内部没有冲突，留给统稿定夺。",
+   "“证明力（weight of the evidence）”现在在同一个 ## 节里标注了两次（第 352 行和第 1067 行），后一处没有删：这个文件很长，不少术语在各 ### 小节里都重复标注。第 369 行“分量由陪审团衡量”没有英文，中文未动。",
+   "Labis v. Stopper 和 Markley v. Beagle 只看了检索摘要里的判决片段和法律修订委员会备忘录，没有通读判决全文。",
+   "不能出庭一行英文有三句（五项情形、提出方造成的除外、加州差异），超过 ENGLISH.md“一到两句”的一般要求；本文件另有四处三句的英文行，检查脚本不报。如果要严格控制，可以去掉加州一句。",
+   "检查点提交 24ca8a3 收进了本文件改到一半的状态，最终版本在工作区，还没有提交。"
+  ],
+  "en_open": [
+   "第 610–612 行：死者的近亲属以自己的名义提起不法致死之诉时，死者的陈述能否依 FRE 801(d)(2) 末句用来对原告不利，文中写“尚无定论”（remains unsettled）。LII 上的修订说明只举了遗产、转让人与受让人、债务人与破产受托人三例，没有提到不法致死之诉，这个判断无法用一手材料核实，保留原文。",
+   "第 909 行：“考试以届时有效的联邦证据规则为准，2027 年 2 月及其后的考试……应按现行条文作答”。修订自 2026 年 12 月 1 日生效已经核实（LII 条文、修订说明和最高法院命令），但 NCBE 和加州律师公会对新修订从哪一次考试开始考查的政策，在这个环境里核实不了。",
+   "第 795–797 行：Cal. Evid. Code § 1152 把随同给付表示说出的认错的话一并排除，是备考资料的通行说法；搜索摘要能核实的条文只到“conduct or statements made in negotiation thereof”。它与 § 1160“承认过错的话不受保护”的关系，文中按通说处理，未改。",
+   "加州条文都是按通说转述，原文打不开。搜索摘要没有发现 2025、2026 年通过的修订涉及本文件引用的条文（Evid. Code §§ 240、403、770、791、1152、1160、1200、1220–1227、1230、1235–1238、1240–1242、1250–1253、1271、1280、1292、1300、1331、1341、1390，Penal Code § 1016），但不能完全排除。*Markley v. Beagle* 与 *Labis v. Stopper* 的关系、§ 1390 现行有效并要求独立佐证，都只凭搜索摘要核对（各有两处以上来源）。",
+   "译名，留给统稿：（1）“惯常做法”在本文件第 196 行和 G-3 对应 regular practice（FRE 803(6)），在术语表和 D-2 对应 routine practice（FRE 406）；（2）第 921 行“预审”与术语表“预审听证”不同，G-5、G-6 也用“预审”，G-6 还把它加粗定义。我试过改成“预审听证”，电脑上行名会折行并把“先前”拆开，已恢复原样；（3）第 1243 行“普通证人”指不是当事人的证人，术语表里“普通证人”对应 lay witness；（4）“可信性”在术语表里同时用于 credibility 和 trustworthiness（“足够的可信性保证”），G-1 第 355 行、G-6 第 990 行还有“可靠性保证（persuasive assurances of trustworthiness）”。",
+   "英文句长：第 171、447、494、785、1216 行各有三句；第 21、171、801、1259 行等有超过 45 个词的列举句（规则框第 16、237、817 行照录条文，也长）。内容准确，检查通过，拆开会超过“一到两句”，没有改。",
+   "版式，本文件里解决不了：图 G-19 的根节点在电脑上折成“不属于传 / 闻的陈述”；表 G-8 和两张加州对照表在手机上第三列很窄；图里的中文词被拆行（如图 G-26“代理或雇佣关 / 系”）。需要在 reader.css 或构建工具里处理。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 123,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-3": {
   "stages": [
@@ -610,23 +1393,99 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "概述加州框新增的三条（专业论著、古旧文书、前提事实）所引 `Cal. Evid. Code §§ 721(b), 1341, 1331, 643, 403, 405, 1222, 1223`：LII 不收录加州法典，无法对照条文原文。内容凭对条文的记忆写成，并与本书 G.3(l)、G.3(m)（G-5.md）、F.8（F-3.md）、G.2(c)（G-2.md）的加州框逐项核对一致。建议人工对照法典原文复核，重点是 § 1331（文书超过 30 年，且其中的陈述此后一向被利害关系人当作真实、据以行事）和 § 643（满 30 年的财产文书推定为真实的四项条件）。",
    "同一处的两个命题出自通说和判例而不是条文文字，同样无法在 LII 核实：（1）加州没有与 `FRE 104(a)`“法官不受证据规则约束”对应的规定；（2）授权的陈述（§ 1222）的前提事实与共谋者的陈述（§ 1223）一样，须有陈述以外的独立证据，而 § 1222(b) 的文字只要求“足以支持认定授权的证据”。两点与 F.8 加州框现有表述一致；F.8 如经人工复核有改动，这里应同步。",
    "G.3(c) 加州框按文字意见第 42 条改写的一句（`Cal. Evid. Code § 1560(b)`：“保存记录的机构既不是本案当事人，诉因也不是在该机构发生的”）只改了措辞，对应条文的 “neither a party nor the place where any cause of action is alleged to have arisen”。原句在修订前就有，未能对照原文，建议顺带复核 §§ 1560–1562 的表述。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
+  "fill_open": [
+   "本文件本轮没有任何改动：两条意见核实后都不需要改 content/evidence/G-3.md（第一条所指的旧译名此前已改掉，第二条应改的是别的文件）。check 是对现行文件运行的结果：通过，没有错误和提示。",
+   "general cause 这一条术语意见同时发给了 G-4，由另一位编辑并行处理。本报告定为“一般原因”；如果 G-4 的编辑另定为“起因”并要求改 G-3，两份报告的结论会相反，需要统稿时裁决。建议以 G.3(d) 的主讲文件为准（规则框、加粗定义处和 14 处用法都作“一般原因”，并与条文中另一项 inception“起始”分得开）。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "不自证其罪特权的译名（例题“坐在旁听席上的同伙”）",
+    "reason": "意见所指的原文在现行文件里已经不存在，本轮没有可改之处。该例题分析的末句（现第 88 行）写的是“他在证人席上主张不自证其罪特权并得到法院认可的，才成为不能出庭的陈述人”，与术语表（Privilege Against Self-Incrimination 作“不自证其罪特权”）、H-2 的 H.6 标题和 G-4 G.3(g) 五种情形第 1 项一致。在 G-3.md 中 Grep“反对自证其罪”为 0 处，“自证其罪”只有这 1 处；旧译名是在此前一轮修订中改掉的（git 提交 75b1b90，该提交之前 1 处，之后 0 处）。规则本身也核对过：`FRE 804(a)(1)` 要求陈述人因法院裁定特权适用而免于作证（对照 Cornell LII 现行条文），例题的表述无误。"
+   },
+   {
+    "topic": "general cause 的译名（术语检查工具）",
+    "reason": "全科确有不一致，但应改的是别的文件，本文件不需要改动。译名定为“一般原因”，理由有三。(1) `FRE 803(4)(B)` 现行条文是 “their inception; or their general cause”（已对照 Cornell LII）；“一般原因”是直译，并且与同一项里的 inception（本文件译“起始”）分得开，“起因”容易与“起始”相混。(2) 本文件是 G.3(d) 的主讲文件，规则框、要件图、分类图、各表格和例题共 14 处一律作“一般原因”（第 645、652、658、837、843、1053、1068、1083、1093、1100、1132、1166、1225、1264 行），第 1093 行的“**一般原因**（general cause）”是全科唯一的加粗定义处，全科提要 digest.txt 也作“一般原因”。(3) 别的译法只零星出现在 G-4（“起因”3 处）、G-2（“一般起因”1 处）、G-1（“大致原因”1 处）、H-2（“病因的一般性质”1 处），改法见 other_files。本文件内没有第二种译法：第 620 行“事件的起因”讲的是激动陈述可以涉及的内容，第 1251 行“症状或其原因”是对 `Cal. Evid. Code § 1253` 的概括，第 1203 行“过去的症状和原因”是对例句内容的普通描述，都不是 general cause 的另一种译名，所以不改。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "G-4",
+    "change": "G.3(e)“与相邻例外的区别”一段，把 `FRE 803(4)` 的 general cause 由“起因”统一为“一般原因”（G.3(d) 规则框和加粗定义处的译名），共三处。(1) 表“三项相邻例外的区别”中“描述的对象”一行第四栏（约第 71 行）：原文“病史、症状及其起因<br>history, symptoms, cause”，改为“病史、症状及其一般原因<br>history, symptoms, general cause”。(2) 同表“能否证明外部原因”一行第四栏（约第 74 行）：原文“能证明与诊疗合理相关的起因，不包括过错归属”，改为“能证明与诊疗合理相关的一般原因，不包括过错归属”。(3) 例题“对朋友和对医生说的疼痛”的分析（约第 79 行）：原文“对医生说的话讲的是过去一周的症状和受伤的起因，不是当时的状态，但它是为诊疗目的而说，依 `FRE 803(4)` 采纳，可以证明过去的症状和与诊疗合理相关的起因（general cause）”，改为“对医生说的话讲的是过去一周的症状和受伤的一般原因，不是当时的状态，但它是为诊疗目的而说，依 `FRE 803(4)` 采纳，可以证明过去的症状和与诊疗合理相关的一般原因（general cause）”。术语检查工具（node tools/terms.mjs evidence）现在报的 general cause 不一致就是 G-4:79 与 G-3:1093 这一对，改后即消除。"
+   },
+   {
+    "file": "G-2",
+    "change": "G.2“陈述人是否出庭”一段的表“不问陈述人能否出庭的例外”，[[G.3(d)]] `FRE 803(4)` 一行第二栏（约第 187 行）：原文“病史、症状及其一般起因”，改为“病史、症状及其一般原因”。"
+   },
+   {
+    "file": "G-1",
+    "change": "G.1(b)“记录中转述的陈述”下的例题“病历里的‘是被告推的’”的分析（约第 597 行）：原文“受伤的大致原因和症状与诊断、治疗有合理的关联”，改为“受伤的一般原因和症状与诊断、治疗有合理的关联”。"
+   },
+   {
+    "file": "H-2",
+    "change": "H.4“特权与传闻例外”下的表“医师与病人特权和传闻例外的区别”，“陈述的内容”一行第三栏（约第 378 行）：原文“病史、症状、病因的一般性质，须与诊疗合理相关”，改为“病史、症状及其起始和一般原因，须与诊疗合理相关”，与 G.3(d) 规则框“病史、过去或现在的症状或感觉、其起始或者一般原因”一致。"
+   },
+   {
+    "file": "glossary/evidence.tsv",
+    "change": "建议增补一条：英文 General Cause，中文“一般原因”（两栏之间用制表符）。术语表现在没有这一条，补上以后术语检查工具会按这一译名核对各文件里的“（general cause）”。"
+   }
+  ],
   "recheck_open": [],
-  "en_unsure": [],
+  "unify_open": [],
+  "en_unsure": [
+   "加州法条打不开原文，下列英文都是转述，没有与官方文本逐字核对：Cal. Evid. Code § 1240、§ 1241、§ 1253（作出陈述时未满 12 岁、诉讼进行时仍是未成年人）、§ 1271 四项条件（含新加的括注 sources of information and method and time of preparation indicate trustworthiness）、§ 1272、§§ 1560–1562（presumed true）、§ 1300、§ 1331（generally acted upon as true by persons having an interest in the matter）、§ 1341（facts of general notoriety and interest）、§ 643（presumed authentic）、§ 1360、§ 1370 各项条件、§ 403（evidence sufficient to sustain a finding）、§§ 1222/1223 的独立证据要求。检索没有发现 2025–2026 年对这些条文的修正，但检索摘要不能完全排除。",
+   "下列判例的一句话概括按中文正文和通说写，没有重读判决原文（LII 上只有最高法院判决）：United States v. Napier、Houston Oxygen Co. v. Davis、Johnson v. Lutz、United States v. Iron Shell、United States v. Renville、United States v. Oates、People v. Poggi、People v. Reyes、People v. Sanchez；Davis、Hammon、Bryant、Ohio v. Clark、Crawford、Bourjaily、Williamson、Kirby、Beech Aircraft 也未重读。已在 LII 核对原文的是 Palmer v. Hoffman、Melendez-Diaz、Giles。",
+   "几个小标题的英文名不是固定术语，是按内容起的：Alternative Grounds for Admission（同一陈述的几条途径）、Scope of a Regularly Conducted Activity（业务的范围）、Timeliness and Regular Practice（记录的制作）、Steps in Applying an Exception（适用例外的步骤）。",
+   "术语表与正文不一致：术语表“惯常做法 = Routine Practice”是 FRE 406 的用语，本文件的“惯常做法”是 FRE 803(6)(C)，按条文标成 regular practice，术语表这一条需要区分两种用法。",
+   "术语表里一个中文有两个英文的，正文两个都给了：配偶免证特权（spousal immunity, or the adverse spousal testimony privilege）；不属于传闻的陈述（statements that are not hearsay, or hearsay exclusions）；唤起记忆在两处分别标了 refreshing recollection 和 present recollection refreshed。",
+   "中文定稿里同一个英文对应两个中文、没有改动的地方：“佐证”和“印证”在英文里都是 corroboration；“证明力”在规则框和图里对应 more probative（FRE 807），在括注里对应 weight of the evidence；“伤害罪”没有加括注（术语表 battery = 殴击罪），英文句里“伤害案件”写作 assault case。",
+   "表格行名用了比条文标题短的说法：absence of a business record（FRE 803(7)）、marriage, baptismal, and similar certificates（803(12)，2011 年重述前的标题）、judgments involving history or a boundary（803(23)）。",
+   "excited utterance、startling event、present sense impression 三个术语在 G.3 总论第一次出现时加了括注，而原文在各自小节开头的加粗定义处本来就有括注，同一个 ## 节里各出现了两次。",
+   "FRE 803(8) 的英文句按中文写成“刑事案件中检方不得用这两类内容指控被告，被告可以用调查所得出的事实认定对政府不利”；条文 (A)(ii) 字面上在刑事案件中一律排除执法人员观察到的事项，被告能否提出各法院做法不一，英文句没有展开（留给 G.3(i)）。",
+   "加州条文都没有看到官方原文。Cal. Evid. Code § 1370(a)(1)（upon the declarant）、§ 1360（儿童描述自己遭受的虐待或忽视）、§ 1560(b)（neither a party nor the place where any cause of action is alleged to have arisen）、§ 1562（presumed true）有多个检索来源互相印证；§ 1240、1241、1253、1271、1272、1300、1331、1341、643、403、1222、1223 仍是按通说转述。没有检索到 2025 至 2026 年对这些条文的修正，但检索摘要不能完全排除。",
+   "Houston Oxygen Co. v. Davis 是得克萨斯州判例，LII 上没有。二手资料的说法是初审法院排除了这句话、上诉审认定排除有误，现在写的“法院认定可以采纳 / was held admissible”在两种说法下都成立，但没有读到判决原文。",
+   "表 G-16（同伙的庭外陈述）：把行名里的引注挪到引出句以后，电脑上第一列变窄，“对方当事人的陈述”折成“对方当事 / 人的陈述”（手机上原来就是这样折的）。我认为每行重复一遍名称更影响阅读，所以保留了这项改动；这属于表格列被挤窄的共性渲染问题。统稿人如果介意，可以把三个行名后面的“（见 [[G.2(a)]]）”“（见 [[G.2(c)]]）”“（见 [[G.3(h)]]）”恢复，并删去引出句里加的那个括号。",
+   "“可信性”现在在本文件里对应两个英文词：第 327 行是 credibility（术语表 Credibility = 可信性），其余各处是 trustworthiness（术语表 Sufficient Guarantees of Trustworthiness = 足够的可信性保证）。这是术语表本身的一对多，第 73 行按审稿意见统一成“可信性”以后更明显。第 77 行“`FRE 803` 的例外以可靠性为依据”没有括注，未动，而第 80 行对应的英文是 circumstantial guarantees of trustworthiness；“可靠性”在别处对应 reliability。是否把第 77 行也改成“可信性”，留给统稿人决定。",
+   "第 213、228 行中文仍写“逐句判断”，英文已改为 each declaration or remark。中文的“句”在例题里指每一项陈述，我认为不必改；如果统稿人认为会被理解成语法上的句子，可以改成“逐项判断”。",
+   "几处长度正好卡在提示线上：第 94 行的段落 420 字，第 865 行英文 520 字符，第 16、1239、1464 行英文 518、517、519 字符，以后再加字就会出现提示。第 16 行规则框英文的第一句、第 865 行的两句都明显超过“每句一般不超过 35 个词”，是为了要件和三项内容齐全。",
+   "补英文的编辑自报、这次没有改动的疑点：“证明力”同时对应 more probative（FRE 807）和 weight of the evidence；“佐证”“印证”都对应 corroboration；excited utterance、startling event、present sense impression 在总论和各小节开头各标注了一次（这次按审稿意见补的自发陈述、一般原因、副本、原件、病史、合理依赖也是同样的情况，第一次出现处和后面的定义处各有一次）；几个小标题的英文名是按内容起的；FRE 803(8) 的英文句没有展开刑事被告能否提出执法人员观察到的事项（留给 G.3(i)）。这些我核对后认为可以保留。",
+   "判例的一句话概括里，Williamson、Davis、Hammon、Bryant、Melendez-Diaz、Giles、Ohio v. Clark、Palmer、Bourjaily、Kirby 这次在 LII 上核对过有关段落；Napier、Johnson v. Lutz、Iron Shell、Renville、Oates、Poggi、Reyes、Sanchez 不在 LII 上，按通说核对，没有读原文。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "惯常做法",
+    "old": "Routine Practice",
+    "en": "routine practice（FRE 406，组织的惯常做法）；另立一条或加注 regular practice（FRE 803(6)(C)，业务记录的条件）",
+    "reason": "术语表只有 FRE 406 的 Routine Practice。全书（C-1、D-2、G-2、G-3）都用“惯常做法”指 FRE 803(6)(C) 的 regular practice，G-3 按条文标成 regular practice，英文没有错；术语表需要区分这两种用法，或者由统稿人在全书统一改用另一个中文说法。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 105,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-4": {
   "stages": [
@@ -639,7 +1498,13 @@
    "final",
    "fill",
    "recheck",
-   "enrich"
+   "inventory",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "加州法无法对照官方原文（leginfo、Justia 在本环境不可达）。本轮按法律意见第 4 条把 Cal. Evid. Code § 240(c) 的“被害人”改为“证人”，依据只有检索摘录。文件中 §§ 240、1227、1230、1242、1250–1252、1260、1280、1284、1350、1370、1390 以及 People v. Monterroso、Duarte、Leach、Alcala 的表述都未核对原文，请在加州法核对轮次一并复核。",
@@ -678,12 +1543,67 @@
    "content/evidence/G-2.md 第 161 行的例外总览表里，G.3(e) 一行的“加州的主要差异”仍只写 §§ 1250、1251，没有提 § 1252 的可信性限制和 Alcalde 的立场，是否补上需要另行决定。",
    "新图没有重新截图查看：按要求没有运行 build.mjs，figshots.mjs 内部会调用它，所以也没有运行。只用渲染函数在内存里确认了这张图的 HTML 结构正常，长度检查通过；电脑和手机两种宽度下的显示效果仍以作者此前的查看为准。"
   ],
-  "en_unsure": [],
-  "en_open": [],
+  "unify_open": [],
+  "en_unsure": [
+   "加州法条的英文转述（G.3(e)–G.3(i) 五个加州框里的 “> ” 句和括注，涉及 Cal. Evid. Code §§ 240、1227、1230、1242、1250–1252、1260、1280、1284、1350、1370、1390）：LII 查不到加州法条原文，按记忆中的条文和通说转述，都没有加引号。括注里贴近条文用语的有 itself an issue in the action、acts or conduct of the declarant、sense of immediately impending death、sufficient knowledge of the subject、hatred, ridicule, or social disgrace、engaged in, or aided and abetted、held in contempt、reasonable diligence、at or near the time、official custodian、unconfronted hearsay statement，建议对照条文原文复核。",
+   "G.3(h) 加州框：*People v. Duarte* 的“足够可信”标为 sufficiently reliable to warrant admission，*People v. Leach* 标为 specifically disserving（英文句写作 specifically disserving to the declarant's interests）。两处都凭记忆中的判例用语写，未能核对判决原文。",
+   "下级联邦法院和加州判例的英文概括（*United States v. Oates*、*United States v. Sawyer*、*Nipper v. Snipes*、*United States v. Emery*、*United States v. Dhinsa*、*People v. Alcalde*、*People v. Majors*、*People v. Monterroso*、*People v. Alcala*）：LII 没有这些判决，英文按中文的概括写，没有逐案核对。",
+   "G.3(g) 因不法行为而失权：英文句 “most courts also attribute to the party a coconspirator's reasonably foreseeable acts within the scope of the conspiracy” 和 “Forfeiture is not limited to the proceeding in which the declarant was expected to testify” 是按中文对下级法院做法的概括写的。",
+   "G.3(i) 刑事案件中的限制：*Melendez-Diaz* 的英文句 “the prosecution must call the analyst as a witness” 照中文的简化表述写，没有写出“鉴定人不能出庭且被告此前有机会交叉询问”以及被告未依 notice-and-demand 程序提出要求这两种情形。",
+   "G.3(h) “合并审判”一句：在原有的交叉引用括号里加了 “*Bruton* rule” 作为这一限制的英文名称，中文原文没有点出判例名。",
+   "G.3(e) “对特定人的感情与品格证据”：英文句写 “governed by `FRE 404` and `FRE 405`”，中文只说“受品格证据规则约束”，两个条文号是英文里加的。",
+   "G.3(g) 加州框：“依法不具备作证资格”标为 disqualified from testifying for lack of competency。§ 240 的用语是 disqualified from testifying，for lack of competency 是为了对应术语表的“作证资格（competency）”加的。",
+   "G.3(h) 例题“病房里的坦白”及其后一段：配偶免证特权标为 spousal immunity, or adverse spousal testimony privilege（术语表两个译名并存）；其后的英文句只写了中文这一段说到的条件（由作证的配偶享有、涵盖婚前发生的事），没有重复例题里“只适用于刑事案件、随婚姻终止而消灭”两点。",
+   "小标题英文名里的意译：“Self-Inculpatory and Collateral Statements”（陈述中违背利益的部分）、“Related Exceptions Distinguished”（与相邻例外的区别）、“Wrongdoing by the Proponent and by the Opponent”（提出方造成与对方造成的区别）、“State of Mind Distinguished from Character Evidence”（对特定人的感情与品格证据）。",
+   "加州法条和加州判例无法联网核对，都凭记忆中的条文和通说：§ 1350 的三点修改、§ 240(a)(6) 的 found in contempt、§ 1230 与 Duarte/Leach 的用语、Alcala 对完全失忆的处理、§ 1390、§ 1370、§ 1284。建议统稿时对照原文复核。",
+   "下级联邦法院判例（Oates、Sawyer、Nipper、Emery、Dhinsa）的英文概括与我了解的一致，但 LII 上没有这些判决，未能逐案核对。",
+   "FRE 801(d)(2) “权利前手”修订的生效时间：正文写 2024 年 12 月，与我了解的一致（与 804(b)(3)、1006 的修订同批）；但 LII 的 Rule 801 页面把它标成 “Apr. 24, 2023, eff. Dec. 1, 2023”，注释标题也是 2023 Amendment。正文未改，请再核一次。",
+   "我加的 14 处 FRE 限定超出了审稿意见点名的范围，是按“同类问题一并改”处理的。如果统稿认为正文英文句不必逐句标明联邦规则，可以还原，内容不受影响。",
+   "表 G-24 在 390px 宽的手机上有 13px 余量，在 375px 宽的屏幕上仍会超出约 2px（表头 coconspirator 一词决定了第四列的最小宽度）；要在更窄的屏幕上也不滚动，只能改表头。量宽度的脚本在 /tmp/claude-0/s/947319725202/scratchpad/g4fix-7c1e/measure/tblwidth.mjs。",
+   "G-3.md 第 638 行的表“三项相邻例外的比较”，图表编辑建议改成“激动陈述与两项相邻例外”，不在本次范围，没有动。",
+   "跨文件译名不一，留给统稿：analyst 在 G-1、G-3、G-4 是“鉴定人”，G-6 是“分析员”；perception 在本文件是“观察”，G-1、E-2 是“感知”；self-defense 在本文件是“自卫”，别处多为“正当防卫”。",
+   "“可信性”在本文件既对应 credibility（证人）又对应 trustworthiness（陈述、记录），术语表本身就是这样定的（Credibility 可信性；Sufficient Guarantees of Trustworthiness 足够的可信性保证），没有改，也没有列入术语表修改项。",
+   "早些时候我把几份 LII 页面缓存写进了各环节共用的 /tmp/claude-0/s/947319725202/scratchpad/lii/，可能覆盖了同名文件（内容是同一批页面）；之后改用自己的子目录。"
+  ],
+  "en_open": [
+   "加州法条和加州判例无法联网核对，都是按条文的通行文本和通说写的，我读下来没有发现与所知条文不符之处，建议统稿时对照原文复核：`Cal. Evid. Code §§ 240、1227、1230、1242、1250–1252、1260、1280、1284、1350、1370、1390`，以及 People v. Alcalde、Majors、Monterroso、Alcala、Duarte、Leach。",
+   "下级联邦法院判例（United States v. Oates、Sawyer、Emery、Dhinsa，Nipper v. Snipes）LII 上没有，无法逐案核对；正文对它们的概括以及“多数法院”的说法与通说一致。",
+   "FRE 801(d)(2) 权利前手修订的生效时间：正文写 2024 年 12 月，我保留了。LII 的 Rule 801 页面把它标成 Apr. 24, 2023, eff. Dec. 1, 2023（注释标题 2023 Amendment），但同一批修订的 Rule 613、804(b)(3)、1006 和新增的 Rule 107 在 LII 上都标 2024，Rule 801 这一处应是 LII 的标注有误。统稿时如有其他来源可以再核一次。",
+   "“可信性”在本文件里既标注 credibility（第 132 行，证人）又标注 trustworthiness（第 219 行，陈述和记录），不符合 ENGLISH.md“一个中文说法只对应一个英文词”的要求。这是术语表本身的定法（Credibility 可信性；Sufficient Guarantees of Trustworthiness 足够的可信性保证），两条的英文都没有错，所以没有列入术语表修改项；要不要把中文分开，留给统稿决定。",
+   "跨文件译名不一，留给统稿：analyst 在本文件是“鉴定人”，G-6 是“分析员”；perception 在本文件第 16 行是“观察”，表格和 G-1、E-2 是“感知”；self-defense 在本文件是“自卫”，别处多为“正当防卫”。",
+   "表 G-24 在 figshots 的手机宽度下不滚动；按前一位编辑的测量，在 375px 宽的屏幕上仍会超出约 2px（表头 coconspirator 一词决定了第四列的最小宽度）。要在更窄的屏幕上也不滚动，只能改表头，我没有动。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": 79
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 79,
+  "cond_unsure": [],
+  "cond_notes": [
+   "清单已写到 /tmp/claude-0/s/947319725202/scratchpad/condense/evidence/G-4.inv.md（章首单列，五节各六部分，末尾有字数分配、汇总、自查记录和给编辑的提醒）。content/evidence/G-4.md 没有改动（91383 字节，与 git HEAD 一致）。",
+   "建议字数之和是 13250，超出 10800–12400 的范围，这是如实写的。我按清单把五节试排了两遍（只为量字数的草稿，在 /tmp/claude-0/s/947319725202/scratchpad/condense/evidence/_g4inv/，不是成稿）：177 条全部写入、14 个 A 例题保留、B 例题并成一两句、C 例题删掉，第一遍 13864 字，再压一遍 13278 字（五节依次 3138、1631、2918、2822、2769）。估计最低约 13000 字（12800–13300）。",
+   "超出的原因：177 条里 33 条是加州规定，另有 FRE 803(10) 通知程序、佐证四点、失权的证明标准和后果等带条文号和限定语的细则，压不到 40 字一条；五个 :::ca、五个规则框和保留的 6 张表合计约 3500 字，几乎全是条文和对照；G.3(h) 的四个 A 例题各演示一种不同的适用情形，合计 941 字。G.3(f)、G.3(h)、G.3(i) 原文本来重复就少。",
+   "如果一定要再压，只能动例题和背景，不能动条目：把“害怕老板报复”并进易错点，把“仍抱求生的希望”“酒吧里的认罪”“环保局的调查报告”改成正文里的一两句（约省 430 字），中国法对照压成一句（约省 60 字），到约 12750 字。要进 12400 还得删“造成陈述人不能出庭的两条规则”表、整段删中国法对照并把正文再压约 200 字，限定语很难保全，不建议。",
+   "本文件是续篇（continues: G.3），没有章首、:::intro 和 ##。hanzi.py 只报一行“章首 18157”；各节现有字数（4606、2265、4091、3561、3634）是用同一计数规则按 ### 分段数出来的。",
+   "13 张图全部保留（图和英文行不计字数），删的是与图重复的正文和例题分析。但规则的完整表述至少要在正文或规则框里出现一次，不要只剩在图里，尤其 G.3(h)-19 的五步次序和 G.3(i)-32 的 14 天、7 天。",
+   "目前只在例题、易错点、图或表里出现的条目，删载体前先写进正文：G.3(e)-10（表）、-15、-16（例题）、-21（易错点）；G.3(f)-09（例题）、-14、-15、-24（表）；G.3(g)-12、-21（例题）、-09 后半和“杀害”（图）、-31（易错点）；G.3(h)-09、-18（例题）、-19（图）；G.3(i)-13 的“检方可以传唤调查人员作证”、-25（例题）。FRE 404(a)(2) 这个条文号只在建议删除的那张表里，要挪进正文。",
+   "例题之间和文内的依赖：“抢劫案中的同一句话”和“与作证无关的死亡”都写着“事实同上”，分别依赖被评为 C 的“谋杀案中指认凶手”和“威胁证人致其失踪”，删前要把事实挪过去；G.3(h) 有两处文内指引（“前面‘去世前承认闯红灯’的例题中”“见下文‘死者的陈述与权利前手’”）；G.3(e)-30 的加州对比要用“把房子留给女儿”的例子。",
+   "其他文件指到本文件、不能删的内容：§ 1370 的五项条件（含 5 年）；不能出庭的五种情形和 § 240；因不法行为而失权（FRE 804(b)(6)、§ 1390、§ 1350）；Williamson 的逐句判断；三种陈述的总表；近亲属提起的不法致死之诉是否适用权利前手规则；§ 1230 的可信性要求；临终陈述与对质条款（Crawford 附带意见、Monterroso）；Beech Aircraft；FRE 803(10) 的 14 天和 7 天；FRE 803(9) 那一句。",
+   "别处主讲、本文件只留一句加交叉引用的内容（清单里逐条写了指向哪个编号）：G.1(c)、G.1(b)、G.2(a)、G.2(c)、G.3(b)、G.3(c)、G.3(d)、G.3(j)、G.3(m)、G.4(a)、G.4(b)、G.4(c)、D.2(b)、D.2(c)、D.4、H.1(a)、H.1(b)、C.1。FRE 803(7) 的完整讲解在 G-3 的 G.3(c)，本文件现在指的是 G.3(m)，可改指 G.3(c)。其他证据法文件正在同时压缩，动手前再用 Grep 核一次主讲段落还在不在、小标题名有没有变。",
+   "表共 7 张（正文 6 张加 G.3(f) 的 :::ca 里 1 张，check.mjs 报“表 6”）。建议只删“被害人的感情与被害人的品格”一张（与前一段正文重复，右栏主讲在 D 章），其余保留。",
+   "小标题建议：G.3(f) 的“陈述人不能出庭”只有三句，并入节首；G.3(e) 的“与遗嘱有关的记忆或信念”并入“记忆或信念的陈述”，用 __遗嘱例外__ 起头；G.3(i)“三类记录”里用 __法院判决__、__可信性__ 起头，不另立 ####；G.3(g)“提出方造成与对方造成的区别”和 G.3(h)“死者的陈述与权利前手”倾向保留。",
+   "格式上原样保留：front matter、五个 ### 标题、:::rule 里的 8 句英文、英文案名、==5 年==、==14 天==、==7 天== 三处标记和全部交叉引用编号。G-4.md 现在能通过 node tools/check.mjs content/evidence/G-4.md --codes 'G.3(e),G.3(f),G.3(g),G.3(h),G.3(i)'，改完再跑一次。",
+   "核对情况：写清单时把源文件 981 行重读了一遍，并在前、中、后各抽段落逐条对过（行号记在清单的“自查记录”里）；另用脚本核过，源文件里的 59 个条文号、27 个案名、3 处数字标记、33 个交叉引用在清单里都能找到，清单引用的 36 个编号都在 content/outline 里。没有发现漏列的规则。",
+   "加州条文（§ 240、§ 1227、§ 1230、§ 1242、§§ 1250–1252、§ 1260、§ 1280、§ 1284、§ 1350、§ 1370、§ 1390）这次没有联网核对，清单按原文照列；通读时没有发现法律错误。"
+  ],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-5": {
   "stages": [
@@ -695,7 +1615,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Cal. Evid. Code § 721(b)（法律意见第3条）：G.3(l) 加州框表格“用于交叉询问专家”一行已改为“✓ 具备 § 721(b) 三种情形之一即可；权威性同样可以由其他专家的证言或司法认知确立，不要求该专家承认”。依据是 § 721(b)(3)（权威可由该证人的证言或承认、其他专家的证言或司法认知确立）。LII 不收录加州法条，这一条我和审稿人都只凭记忆判断，请对照官方条文确认 § 721(b)(1)–(3) 及末句（相关段落可以宣读、不得作为证物）的文字。",
@@ -718,12 +1644,86 @@
    "本次改动核对无误，文件未作任何修改：/home/user/mbe/bar-study-notes/content/evidence/G-5.md 相对 HEAD 只有第 307 行一处差异。Cornell LII 的 FRE 804(a)(3) 原文为 testifies to not remembering the subject matter，咨询委员会注释和众议院报告都用 lack of memory；与 G.3(g)（G-4 第 420、441 行）一致；tools/terms.mjs 全科和全书运行都不再列出 memory，G-5 没有条目；check.mjs 通过。",
    "同一列表第 304–305 行的“拒绝作证（refusal）”“死亡或疾病（incapacity）”仍是 PRISM 口诀的关键词，不是这两项事由的英文名称（G.3(g) 即 G-4 第 440、442 行作 refusal to testify、death or illness）。第 301 行已说明括号里是口诀关键词，法律内容无误，全书没有别处给 refusal、incapacity 配过译名，tools/terms.mjs 也不列出，所以没有改。是否像 memory 一样改成 G.3(g) 的说法由编者决定：refusal to testify 仍含 R，death or illness 不含 I，改了口诀就对不上。"
   ],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文打不开原文，只查了检索摘要（未见 2025–2026 年修正）。下列英文按中文正文和通行表述转述，均未加引号，需对照官方文本复核：Cal. Evid. Code § 1237（authenticated as an accurate record of the statement）、§ 1290(d)（verbatim transcript）、§§ 1291–1292（right and opportunity to cross-examine with a similar interest and motive）、§ 721(b)、§ 1341（facts of general notoriety and interest）、§ 643（presumed to be authentic）、§ 1331（generally acted upon as true by persons having an interest in the matter）、§§ 1310/1311（circumstances indicating a lack of trustworthiness）、§ 1340（a statement, other than an opinion；generally used and relied upon as accurate in the course of a business）、§ 1300、§ 452.5(b)（certified official record of conviction）、§§ 1301–1302（judgment debtor / indemnity / warranty）、§ 1360（sufficient indicia of reliability）、§ 1200，以及 Cal. Code Civ. Proc. § 2025.620（150 miles）。",
+   "G.3(l)：“Under the traditional common-law rule, a treatise could be used on cross-examination only if the expert had relied on it or conceded its authority” 沿用了中文正文的概括；按 FRE 803(18) 咨询委员会注释，普通法各法院的做法并不一致（从要求专家在直接询问中明示依据，到以任何方式确立权威即可）。",
+   "G.3(k)：“Most federal courts of appeals that have addressed the question read the term [predecessor in interest] more broadly” 中的 most 沿用中文的“多数”（Lloyd v. American Export Lines 一线判例），上诉法院判例在 LII 上查不到，未核对。",
+   "G.3(k)：相似动机的表述 “a substantially similar interest in proving or disproving the same side of a substantially similar issue” 取自 United States v. DiNapoli（第二巡回法院），以及 “courts often find the motive dissimilar ... but the circuits are divided”，均未能核对判决原文。",
+   "G.3(j)：“Most courts nonetheless allow the report to be read as recorded recollection if the officer testifies” 沿用中文的“多数法院”，各巡回法院判例未能核对。",
+   "术语分译需统稿确认：词表把“可信性”只对应 credibility，本文件中用于证人的译 credibility，用于陈述或记录的（FRE 803(7)、FRE 807）译 trustworthiness；词表把“证明力”对应 weight of the evidence，G.3(n) 的“更有证明力”按 FRE 807(a)(2) 译 more probative。",
+   "G.3(m) 名声与商业出版物一句受 520 字符上限限制，是压缩转述：“Community reputation concerning land boundaries or land customs ... reputation concerning general history need not predate it” 省去了 FRE 803(20) 中 important to the community, state, or nation 的限定。",
+   "未改动中文、但建议统稿时复核的两处：G.3(k) 加州提示框只引 Wahlgren v. Coleco Industries，加州最高法院 Berroteran v. Superior Court (2022) 是 § 1291 适用于发现程序证言录取的现行权威，正文未提及；G.3(m) 与中国法对照里《民诉法解释》第 93 条、《民事证据规定》第 10 条的条文内容在本环境无法核对（英文句只写了美国法一侧）。",
+   "“更有证明力”在 G-1 第 162 行、G-3 第 14 行和第 62 行、G-6 第 943 行还没有改（不在本次可改的范围），统稿时应改为“更有证明价值”，与本文件和术语表一致。",
+   "加州条文只用检索摘要核对过，官方文本打不开。Cal. Evid. Code §§ 1291、1292、721(b)、1341、1360、1300、452.5(b)、1340、643、1331、1301、1302、1310 和 Cal. Code Civ. Proc. § 2025.620(c)(1)（150 英里）都有两个以上法典汇编来源一致。§ 1237(a)(3)–(4) 的措辞检索摘要没有返回，该框没有改动，内容与我对条文的了解一致。没有发现 2025–2026 年对这些条文的修正（拟增 § 1295 的 AB 1189 未通过）。",
+   "Berroteran v. Superior Court 的要点依据的是多个二手来源的摘要，判决原文没有读到。",
+   "几处“多数法院”的说法没有能核对上诉法院判决原文，按通说保留：警察报告可依 FRE 803(5) 宣读；predecessor in interest 从宽解释（Lloyd v. American Export Lines 一线）；预审证言可作为先前证言。第 410 行对相似动机的英文是不加引号的转述；United States v. DiNapoli 的原话，凭我的记忆是 an interest of substantially similar intensity to prove (or disprove) the same side of a substantially similar issue，没有核对，所以没有改。",
+   "与中国法对照的那一框：《民诉法解释》第 93 条、《民事证据规定》第 10 条的内容与我的了解一致，本环境无法核对原文。",
+   "截图里还有几处原来就有、审稿意见没有提的断词，没有动：表 G-29 桌面“超过 150 英 / 里”，图 G-68 结果框“提出 / 方”，图 G-78 桌面“影响财产权 / 益的文书”，图 G-79“指控被 / 告”。",
+   "本步按任务指定的 --english 规则处理。仓库的提交记录显示英文规范正在改为只在规则框里留英文（--en2），这里没有套用。",
+   "我没有提交。10:14 的检查点提交 b03bbda 收进了本文件改到一半的版本，工作区里的 /home/user/mbe/bar-study-notes/content/evidence/G-5.md 才是最终版本；最终截图在 /tmp/claude-0/s/947319725202/scratchpad/figs/evidence/G-5 。",
+   "过程说明：核对法条时，我在多个并行任务共用的临时目录 /tmp/claude-0/s/947319725202/scratchpad/lii/ 里对全部 .html 跑过一遍转文本的循环（09:50–09:51），可能覆盖过其他任务生成的同名 .txt，源 .html 没有动。这些 .txt 在 10:16 已被其他任务重新生成，那一时段的文件现在一个不剩。我下载到该目录的 13 个 LII 规则页面留在原处；放在共享目录 work/ 里的一份本文件备份已经删除。此后我的临时文件都在 /tmp/claude-0/s/947319725202/scratchpad/g5rev-k7q2/ 。"
+  ],
+  "en_open": [
+   "加州条文没有看到官方原文（本环境打不开）。本文件引用的 Cal. Evid. Code §§ 240、250、452.5(b)、643、721(b)、771、1200、1237、1272、1281、1284、1290–1292、1300–1302、1310–1316、1320–1322、1324、1330、1331、1340、1341、1360、1600，Cal. Code Civ. Proc. § 2025.620(c)(1)，Cal. Penal Code § 1016，我按通说逐条对过，与正文一致；搜索摘要没有发现 2025、2026 年对这些条文的修订，但摘要不等于原文，请在 leginfo 上核对一次。",
+   "搜索摘要里与本文件有关的两条线索（都未见原文）：加州律师协会 2026 年的证据法综述称 2025 年 Evidence Code 没有修订；2025–2026 会期的 AB 1189 原拟增设 Evid. Code § 1295（在先前证言一节之后，内容是法庭记录），LegiScan 显示该法案 2026 年 2 月已失效。",
+   "判例没有读到原文、只凭通说写的：Berroteran v. Superior Court (2022) 12 Cal.5th 867、Wahlgren v. Coleco Industries、People v. Duran、Lloyd v. American Export Lines、United States v. DiNapoli、Dallas County v. Commercial Union。LII 上读到原文或判决要旨并核对过的：Kirby、Barber v. Page、Owens、Salerno、Crawford、California v. Green、Ohio v. Roberts、Ohio v. Clark、Davis v. Washington、Michigan v. Bryant。",
+   "几处“多数法院”的说法没有逐一对照上诉法院判决：警察报告可以依 FRE 803(5) 宣读（第 238 行）；预审证言多数法院采纳（第 519 行）；审理过的联邦上诉法院多数对 predecessor in interest 从宽解释（第 445 行）；大陪审团证言针对检方时各巡回法院宽严不一（第 531 行）。都是通行教科书的说法。",
+   "第 368–370 行把“受特权保护的内容”列为后案仍可提出的异议。作为一般规则成立（加州 § 1291(b)(2) 也只排除作证当时还不存在的特权），但特权持有人在前一程序中没有主张而自愿披露的，可能已构成弃权。正文没有写这一层，是否补一句请定。",
+   "第 1190–1194 行“与中国法的对照”引的《民诉法解释》第 93 条、《民事证据规定》第 10 条，本环境无法核对现行条文序号和文字。",
+   "跨文件的译名，留给统稿：G-1 第 162 行、G-3 第 14 和 62 行、G-6 第 1108 行讲剩余例外时仍写“更有证明力”，本文件已按术语表改为“更有证明价值”（A-1 明确区分证明价值 probative value 与证明力 weight）；“预审”与“预审听证”见术语表一栏。",
+   "FRE 803(20)：现行条文里 “arising before the controversy” 按语法可以读成同时修饰地界和一般历史事件两部分。正文按咨询委员会注释写“一般历史事件的名声没有这一要求”，并注明了出处（第 1147–1149 行）。考试如果只按条文字面出题，结论可能不同。"
+  ],
+  "glossary": [
+   {
+    "zh": "预审听证",
+    "en": "Preliminary Hearing",
+    "old": "Preliminary Hearing",
+    "reason": "英文不用改，建议把中文译名改为“预审”。证据法 F-3、G-1、G-2、G-5、G-6、P1-1 都写“预审”（共 34 处），只有 E-1 第 279、317 行和 H-1 第 247 行写“预审听证”；无论按哪一个统一，这几处都要一并处理。"
+   },
+   {
+    "zh": "可信性",
+    "en": "Credibility（证人）；Trustworthiness（陈述、记录）",
+    "old": "Credibility",
+    "reason": "术语表的“可信性”只对应 Credibility，但“Sufficient Guarantees of Trustworthiness 足够的可信性保证”一条已经把 trustworthiness 也译成可信性。本文件用于证人的译 credibility，用于陈述和记录的（FRE 803(7)、807，Cal. Evid. Code §§ 1310、1311）译 trustworthiness。建议增列 Trustworthiness 一条或注明这一分工。"
+   },
+   {
+    "zh": "其他行为证据",
+    "en": "Other-Acts Evidence",
+    "reason": "术语表只有“Other Crimes, Wrongs, or Acts 其他犯罪、不法行为或行为”；D-1、D-2、E-1 和本文件正文都用“其他行为证据（other-acts evidence）”，建议增列这一条。"
+   },
+   {
+    "zh": "预审听证",
+    "en": "Preliminary Hearing",
+    "old": "Preliminary Hearing",
+    "reason": "英文不用改，问题在中文译名：证据法正文多数写“预审（preliminary hearing）”（G-6 16 处、G-5 7 处、F-3 6 处、G-1 3 处），只有 E-1、H-1 共 3 处写“预审听证”。“预审”不是错误，本文件按规定没有改动中文；建议把术语表的中文改为“预审”，或者统稿时统一正文。"
+   },
+   {
+    "zh": "可信性",
+    "en": "Credibility",
+    "old": "Credibility",
+    "reason": "术语表里“可信性”同时对应两个英文：Credibility（证人的可信性）和 Sufficient Guarantees of Trustworthiness（足够的可信性保证）里的 trustworthiness，不符合一个中文对一个英文的要求。本文件两处都照术语表写（credibility 第 741、1263 行；trustworthiness 第 1008、1170、1256 行）。建议统稿时区分两者的译名，或者在术语表里补一条 Trustworthiness 并注明用法。"
+   },
+   {
+    "zh": "其他行为证据",
+    "en": "Other-Acts Evidence",
+    "reason": "术语表没有这一条，只有 Other Crimes, Wrongs, or Acts（其他犯罪、不法行为或行为）。D-2 把“其他行为证据（other-acts evidence）”作为加粗的定义术语使用 19 处，本文件第 1340 行也用。建议补入术语表。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 98,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-6": {
   "stages": [
@@ -733,23 +1733,171 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "Maryland v. Craig 的必要性门槛（G.4“当庭对质的两项保障”）：正文沿用原有的“严重的精神伤害，而不只是紧张或者不情愿”，现写成充分条件（“法院认定……的，即属确有必要”）。判决原文只要求精神伤害 more than de minimis，没有确定最低标准，还要求伤害来自被告在场而不是法庭环境本身。是否把最低门槛和这一点写进正文，请人工决定。",
    "加州的法条和判例在本环境无法查原文，本轮没有改动其内容，仍需复核：Cal. Evid. Code §§ 240(a)(5)、1235、1291、1350、1370、1390，Cal. Const. art. I §§ 15、28(f)(2)，Cal. Penal Code § 686，People v. Sanchez（2016）、People v. Cage（2007）、People v. Monterroso。本轮只把 Cage 一句从 Sanchez 框移到“加州的对质权”第二项。",
    "（非法律事项，说明三点）一，除逐条意见外，按同一思路顺带改了三处：小标题“放弃与程序性要求”改为“放弃、丧失与程序性要求”；Street 例题的结论由“不违反对质条款”改为“宣读这份供述不受对质条款限制”，与流程图用语一致；“这项权利不是绝对的”补为“被告的这项权利”。二，为看改过的图运行了 tools/figshots.mjs evidence G-6，它在临时目录的站点副本里构建，仓库内没有直接运行 tools/build.mjs，subjects/、search/、book.json 没有变动；19 张图表没有量得出来的问题。三，核对时误把共享草稿目录里已有的 /tmp/claude-0/s/947319725202/scratchpad/kw.py 覆盖了，原内容无法恢复，已在旁边留了 /tmp/claude-0/s/947319725202/scratchpad/kw.py.OVERWRITTEN-README.txt 说明，此后只在 /tmp/claude-0/s/947319725202/scratchpad/g6final-r3-work/ 里工作。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
-  "en_unsure": [],
+  "fill_open": [
+   "加州判例只能通过检索摘要核对，看不到判决原文。People v. Hall (1986) 41 Cal.3d 826（第三人作案的证据适用相关性规则和 § 352；仅有动机或机会不够，须有证据把第三人与犯罪的实际实施联系起来）有多个来源互相印证，Holmes 的脚注也引了它（LII 已核对）。People v. Wilkinson (2004) 33 Cal.4th 821（§ 351.1 一概排除测谎证据不侵犯提出辩护的权利，援引 Scheffer）有多个二手摘要印证。People v. Fudge (1994) 7 Cal.4th 1075（适用普通证据规则一般不侵犯提出辩护的权利；在次要事项上排除辩方证据不构成宪法问题）有多个二手摘要印证，但它与 Watson 标准的直接联系没有查到原文。加州框里写的是一般规则“州法错误按 Watson、联邦宪法错误按 Chapman”，与 F.8 加州部分一致。三个判例的页码都没有写进正文，建议对照判决原文复核。",
+   "加州法条原文在本环境打不开：Cal. Const. art. I, § 15（强制有利证人到庭的权利）、Cal. Evid. Code § 785、§ 1230、§ 1235、§ 351.1 按通说并对照本书其他章节已有的表述写成，需要对照现行条文复核。",
+   "self-defense 的跨科译名不统一：content/glossary/criminal.tsv 和 torts.tsv 都写“Self-Defense 自卫”，但刑事一科 F.4 的节标题和正文用“正当防卫”，证据法各章也以“正当防卫”为主。证据法一科我定为“正当防卫”。D-1 的 D.3(a) 民事殴击例题里的“自卫（self-defense）”是跟随侵权法译名，还是在证据法全科统一为“正当防卫”，以及刑事术语表是否改为“正当防卫”，需要统稿时决定。",
+   "content/outline/evidence.txt 和 content/skeleton.json 还没有 G.5。检查脚本因此提示“新增了原大纲没有的编号：G.5”，属于预期；本章其他文件没有 G.5，不冲突。补进大纲和 skeleton 之后，G-6.md 的检查命令 --codes 应加上 G.5。",
+   "G-6.md 整个文件还没有做英文加注（#### 小标题没有英文名，规则框以外没有“> ”英文句；证据法其他文件大多已做）。G.5 按本文件现有的格式写，只有规则框带英文。轮到 G-6 做英文加注时，G.5 的七个小标题、加州框和易错点需要一并补英文。",
+   "tools/terms.mjs 对本文件还报告两处与术语表不一致，不在这次意见范围内，没有改：第 205 行“预审（preliminary hearing）”，术语表作“预审听证”；第 287 行“放弃（waiver）”，术语表作“弃权”。留待统稿处理。",
+   "G.5 的流程图和表里，Nevada v. Jackson (2013) 列为“合宪”。该案是人身保护令案件的 per curiam 判决，最高法院的原话是这类规则（相当于 FRE 608(b)）的合宪性“cannot be seriously disputed”，并说它从未认定对质条款赋予被告为弹劾而提出外部证据的权利。正文的表述与此一致，但它不是直接审查的判决，复核时留意。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "G.5 的跨科引用写 [[criminal:L.1]]",
+    "reason": "刑事诉讼一科的 L.1 是“陪审团审判权”，与本题无关。提出辩护的权利（Rock、Washington v. Texas、Chambers、Holmes）写在第 L 章章首的“其他审判保障”里，位于 L.1 之前（文件名 L-1.md 容易与编号 L.1 混淆）；Taylor v. Illinois 和 Michigan v. Lucas 写在 L.5。因此 G.5 引的是 [[criminal:L]] 和 [[criminal:L.5]]，另引 [[criminal:F.6]]（Egelhoff）、[[criminal:F.3]]（Clark v. Arizona）和 [[criminal:O.1]]（无害错误）。"
+   },
+   {
+    "topic": "意见的前提“证据法各章完全没有讲 Chambers”，以及在 G.5 重新完整展开 Chambers 的事实",
+    "reason": "这一前提已经过时。G-1.md 的 G.1“正当程序对传闻规则的限制”现有 Chambers 的规则、完整的例题“第三人的三次承认”，以及与 FRE 607、801(d)(1)(A)、804(b)(3) 的对照。按“别的章节已讲清楚的只加交叉引用”的要求，G.5 只在主导判例表、与联邦规则的对应表和易错点里概括 Chambers（四项可靠性保证、不是传闻例外），事实部分引 [[G.1]]，没有再写一个 Chambers 例题。新增 G.5 这一意见本身成立，已照办。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "G-1",
+    "change": "G.1“正当程序对传闻规则的限制 | Due Process Limits on the Hearsay Rule”第一段：原文“法院不得机械适用传闻规则予以排除（*Chambers v. Mississippi*，见 [[criminal:L]]）”，改为“法院不得机械适用传闻规则予以排除（*Chambers v. Mississippi*，见 [[G.5]]）”。本科目现在有专节，应引本科目；G.5 已写“事实见 [[G.1]]”，两处互相引用。"
+   },
+   {
+    "file": "G-1",
+    "change": "章导语 :::intro：原文“[[G.4]] 讲刑事被告的对质权（right of confrontation）。”改为“[[G.4]] 讲刑事被告的对质权（right of confrontation），[[G.5]] 讲被告提出辩护的宪法权利（right to present a defense）。”"
+   },
+   {
+    "file": "G-1",
+    "change": "图“本章各节”：在“G.4 对质权”节点（连同它的三个子节点）之后，同一层级加一个节点：{ \"text\": \"G.5 被告提出辩护的宪法权利\", \"note\": \"right to present a defense；正当程序与强制程序条款；限于刑事被告\", \"tone\": \"warn\" }。"
+   },
+   {
+    "file": "G-1",
+    "change": "analyst 统一为“分析员”：“对质条款的作用范围”下，原文“来代替鉴定人出庭（surrogate testimony；……）”改为“来代替做检验的分析员出庭（surrogate testimony；……）”；“非传闻用途与对质条款”下，原文“专家转述没有出庭的鉴定人的陈述作为意见的依据”改为“专家转述没有出庭的分析员的陈述作为意见的依据”。"
+   },
+   {
+    "file": "G-4",
+    "change": "G.3(h)“刑事案件中的佐证要求 | Corroboration in Criminal Cases”下例题“酒吧里的认罪”，分析末句“……法院可以认定佐证不足而排除。”之后加一句：“这样排除一般不侵犯被告提出辩护的宪法权利（见 [[G.5]]）。”"
+   },
+   {
+    "file": "G-4",
+    "change": "G.3(i)“刑事案件中的限制 | Restrictions in Criminal Cases”：原文“检方必须传唤鉴定人（analyst）出庭（*Melendez-Diaz v. Massachusetts*，见 [[G.4(b)]]）”，改为“检方必须传唤出具报告的分析员（analyst）出庭（……）”。"
+   },
+   {
+    "file": "G-4",
+    "change": "G.3(e) 三处“自卫”改为“正当防卫”：(1)“记忆或信念的陈述”下，原文“例如被告主张自卫（self-defense）、意外（accident）或者被害人自杀（suicide）”，改为“例如被告主张正当防卫（self-defense）、意外……”；(2)“对特定人的感情与品格证据”下例题，原文“自己出于自卫才开枪（claims self-defense）”，改为“自己是正当防卫才开枪（claims self-defense）”；(3) 其后一段，原文“包括被告自己关于自卫的证言”，改为“包括被告自己关于正当防卫的证言”。"
+   },
+   {
+    "file": "G-5",
+    "change": "G.3(n)“与对质条款的关系 | The Confrontation Clause”第一段（“传闻规则和对质条款（Confrontation Clause）是两道独立的检验。……”）末尾加一句：“被告提出的陈述不受对质条款限制；法院依传闻规则排除辩方的关键证据是否违宪，见 [[G.5]]。”对应的英文行可加：“The Clause does not restrict hearsay offered by the accused; whether excluding such evidence violates the right to present a defense is a separate question.”"
+   },
+   {
+    "file": "G-5",
+    "change": "G.3(n) 的 :::ca“加州没有剩余例外”第一段：原文“论述题用加州法分析时，不能以陈述可靠而且必要为由直接采纳。”之后加一句：“刑事被告提出的传闻是辩护的关键证据、又有相当的可靠性保证的，只能直接以正当程序为由主张采纳（见 [[G.5]]）。”"
+   },
+   {
+    "file": "D-1",
+    "change": "D.2(d)“三项例外 | The Three Exceptions”：原文“第三项例外是宪法的要求，常见的是被告依对质条款（Confrontation Clause）揭示控方证人说谎动机（motive to lie）的权利。”改为“……揭示控方证人说谎动机（motive to lie）的权利；被告提出辩护的宪法权利也在其内（见 [[G.5]]）。”英文行相应改为：“The third exception admits evidence whose exclusion would violate the defendant's constitutional rights, most often the Confrontation Clause right to cross-examine a prosecution witness about a motive to lie, and also the right to present a defense.”"
+   },
+   {
+    "file": "D-1",
+    "change": "D.2(d)“程序 | Procedure”列表的“内容和期限”一项（“动议须具体说明证据的内容和提出的目的，至少在审判前 ==14 天==提交。法院可因正当理由（good cause）另定期限……”）之后加一句：“辩方没有按规定提出动议、法院因此排除证据的，并不当然侵犯被告的第六修正案权利（*Michigan v. Lucas*，见 [[G.5]]）。”"
+   },
+   {
+    "file": "D-1",
+    "change": "D.3(a)“倾向禁令在民事案件中的适用”下的例题：原文“被告主张自卫（self-defense），传证人作证说……”和分析中的“为什么认为有必要自卫”。这是民事殴击案件，用的是侵权法的译名“自卫”。如果证据法全科统一为“正当防卫”，改为“被告主张正当防卫（self-defense）”和“为什么认为有必要防卫”；是否修改由统稿决定（见 open_questions）。"
+   },
+   {
+    "file": "F-2",
+    "change": "F.6“一般规则”：原文“*Rock v. Arkansas* 认定，州法全面禁止被告就催眠后恢复的记忆作证，侵犯了被告为自己作证的宪法权利。”句末加“（见 [[G.5]]）”。"
+   },
+   {
+    "file": "F-2",
+    "change": "F.7“关于证人可信性的专家意见”：原文“测谎结果在绝大多数法院不可采；*United States v. Scheffer* 认定，一概排除测谎证据的规则不侵犯被告提出辩护的宪法权利。”句末加“（见 [[G.5]]）”。"
+   },
+   {
+    "file": "F-2",
+    "change": "analyst 统一为“分析员”：F.7“专家意见的依据”下，原文“转述未出庭的分析人员的陈述”改为“转述未出庭的分析员的陈述”；“动物的反应与机器的读数”下，原文“化验员在鉴定报告上签字确认样本是可卡因”改为“分析员在鉴定报告上签字确认样本是可卡因”，原文“分析人员不出庭的，报告不得用来指控被告”改为“分析员不出庭的，报告不得用来指控被告”。"
+   },
+   {
+    "file": "F-3",
+    "change": "F.8“证明力与可信性 | Evidence Relevant to Weight and Credibility”：原文“供述被采纳之后，被告仍可以向陪审团提出讯问环境和经过的证据，依据是 *Crane v. Kentucky*；”改为“……依据是 *Crane v. Kentucky*（见 [[G.5]]）；”。"
+   },
+   {
+    "file": "F-3",
+    "change": "F.8“无害错误与显见错误 | Harmless Error and Plain Error”：原文“侵犯联邦宪法权利的错误，例如违反对质条款采纳传闻：受益的一方，即检方，必须证明错误排除合理怀疑地无害”，改为“侵犯联邦宪法权利的错误，例如违反对质条款采纳传闻，或者违宪排除辩方的关键证据（见 [[G.5]]）：受益的一方……”。"
+   },
+   {
+    "file": "E-2",
+    "change": "E.6“检方证人的合作协议”下：原文“对质条款保障的是交叉询问，最高法院没有认定被告有权为弹劾而提出外部证据（*Nevada v. Jackson*）。”改为“……（*Nevada v. Jackson*，见 [[G.5]]）。”"
+   },
+   {
+    "file": "G-3",
+    "change": "G.3(c)“刑事案件中的业务记录”，analyst 统一为“分析员”：正文原文“它不是传统意义上的业务记录或公共记录，鉴定人必须出庭。”改为“……，出具报告的分析员必须出庭。”；同处图的 foot 原文“*Melendez-Diaz*：鉴定人必须出庭；*Oates*：……”改为“*Melendez-Diaz*：分析员必须出庭；*Oates*：……”。"
+   },
+   {
+    "file": "C-1",
+    "change": "C.1“保管链与对质条款 | Chain of Custody and the Confrontation Clause”，analyst 统一为“分析员”：原文“检察官不传唤化验员，只提交化验员签字的化验报告的”改为“检察官不传唤分析员，只提交分析员签字的化验报告的”；原文“检察官不得用报告代替化验员的证言（*Melendez-Diaz v. Massachusetts*）”改为“……代替分析员的证言……”；原文“让另一名专家转述缺席化验员的陈述”改为“让另一名专家转述缺席分析员的陈述”。此前保管链例题里的“化验员”是对证人身份的描述，可以保留，也可以一并统一。"
+   },
+   {
+    "file": "criminal/L-1",
+    "change": "第 L 章章首“其他审判保障”：原文“证据规则不得机械适用的要求出自 *Chambers v. Mississippi* 和 *Holmes v. South Carolina*。”句末加“（见 [[evidence:G.5]]）”。另外 L.4 中，原文“专家证人转述未出庭的检验人员的陈述作为自己意见的依据”改为“……未出庭的分析员的陈述……”，与同节“须由实际做检验的分析员出庭”一致。"
+   },
+   {
+    "file": "outline/evidence.txt",
+    "change": "在“    G.4(c) 正在发生的紧急情况 | Ongoing Emergencies”一行之后、“H 特权 | Privileges（chapter: H）”之前，加一行“  G.5 被告提出辩护的宪法权利 | Right to Present a Defense”。"
+   },
+   {
+    "file": "skeleton.json",
+    "change": "evidence 科 G 章的 sections 末尾（G.4(c) 之后）加：{ \"code\": \"G.5\", \"title\": \"被告提出辩护的宪法权利\", \"en\": \"Right to Present a Defense\", \"lvl\": 2, \"legacy\": \"\", \"freq\": \"\" }。此后 G-6.md 的检查命令 --codes 加上 G.5。"
+   },
+   {
+    "file": "glossary/evidence.tsv",
+    "change": "新增词条（英文、制表符、中文）：Right to Present a Defense 提出辩护的权利；Compulsory Process Clause 强制程序条款；Third-Party Guilt Evidence 第三人作案的证据；Self-Defense 正当防卫；Analyst 分析员；Corroborating Circumstances 佐证情况；Polygraph Evidence 测谎证据。"
+   }
+  ],
+  "recheck_open": [
+   "check 只有一条提示、没有错误：“新增了原大纲没有的编号：G.5”。已确认本章其他文件没有 G.5，不冲突；但 G.5 尚未列入 content/outline/evidence.txt 和 content/skeleton.json，是否补入由统稿决定（本次只许改 G-6.md，未动）。",
+   "content/evidence/G-1.md 第 317 行左右讲 Chambers 处仍指向 [[criminal:L]]，G-6.md 的同类引用已改指 [[G.5]]；G-1.md 宜同步修改（不在本次可改范围）。",
+   "术语冲突：工作区中 content/glossary/criminal.tsv 的未提交改动把 Self-Defense 译为“自卫”，而 criminal 大纲 F.4 的标题和 evidence 科目（含本文件第 312 行）用“正当防卫”。变更清单第 4 项确认的是“正当防卫（self-defense）”，本文件未改，跨科目译名需统稿时定一个。",
+   "刑事 discovery 的译名全书不一：criminal 术语表和 L.5 用“证据开示/开示规则”（G.5 现从此），evidence D-2.md 第 887 行用“刑事案件发现程序”，civpro 用“发现程序”。evidence 术语表尚无 Compulsory Process Clause（强制程序条款）、third-party guilt evidence（第三人作案的证据）、polygraph evidence（测谎证据）、discovery（证据开示）、habeas corpus（人身保护令）等 G.5 新用术语的条目。",
+   "trustworthiness 有两种译法并存：Chambers 的 persuasive assurances of trustworthiness 作“相当的可靠性保证”（G.1、G.5），术语表 guarantees of trustworthiness（FRE 807）作“可信性保证”。两者原文不同，暂各从其旧，统稿时可考虑统一。",
+   "加州依据（Cal. Evid. Code §§ 351.1、785、1230、1235；Cal. Const. art. I, § 15；Cal. Penal Code §§ 1054.3、1054.5(c)；People v. Hall (1986)、People v. Fudge (1994)、People v. Wilkinson (2004)）打不开官方原文，只通过检索摘要核对，均有两个以上来源互相印证，未发现 2025—2026 年通过的修正，但不能完全排除。其中 § 1054.5(c) 一点是审校时新增的内容（法条文本摘要与上诉法院判例摘要互相印证），请统稿时确认是否保留。",
+   "联邦部分均已在 Cornell LII 核对原文（Holmes、Crane、Chambers、Washington v. Texas、Green、Rock、Taylor、Lucas、Scheffer、Nevada v. Jackson、Egelhoff、Clark、Chapman、Davis、Olden，以及 FRE 103、104(e)、403、412、601、607、608(b)、801(d)(1)(A)、804(b)(3)、807）。G.5 表中 FRE 801(d)(1)(A) 按 2026 年 12 月 1 日生效的修正文本表述（先前不一致陈述不再要求经宣誓作出），与本文件 G.4 部分一致；如其他章节仍按旧条文写，需统稿时对齐。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州法条打不开原文，英文一律转述、未加引号，括注里的用语未与官方条文逐字核对：Cal. Penal Code § 1054.5(c)（only if all other sanctions have been exhausted）、Cal. Evid. Code § 240(a)(5)（reasonable diligence；the court's process）、§ 1230（no corroboration requirement），以及 §§ 785、1235、1291、1350、1370、1390、351.1、352 和 Cal. Const. art. I, §§ 15、28(f)(2)。",
+   "加州判例无法在 Cornell 核对，英文照中文原文的说法写：People v. Hall（capable of raising a reasonable doubt；direct or circumstantial evidence linking the third person to the actual perpetration of the crime）、People v. Sanchez（case-specific hearsay；in general terms）、People v. Cage、People v. Monterroso、People v. Fudge、People v. Wilkinson。",
+   "Bullcoming v. New Mexico 的判决全文在 LII 上取不到；surrogate testimony 和 neither performed nor observed the test 是依 Smith v. Arizona、Melendez-Diaz 对该案的转述写的。",
+   "Pitts v. Mississippi（2025）只有 LII 一个来源；英文句“even under a mandatory screening statute ... not excused by the witness's youth or by the fact that the perpetrator's identity is uncontested”依中文原文写成，建议复核。",
+   "Montana v. Egelhoff、Clark v. Arizona、Olden v. Kentucky、Davis v. Alaska 四案的英文句按中文原文翻译，本轮没有逐一重读判决原文。",
+   "没有现成通行名称、由我拟定的小标题英文名：The Shift from Roberts to Crawford；Calls for Help and After-the-Fact Interrogation；Hearsay Categories and Testimonial Statements；Sources and Content of the Right；The Arbitrary or Disproportionate Standard；Harmless Error and Preservation。",
+   "括注的取舍：“经催眠恢复的记忆”标 hypnotically refreshed testimony（Rock 案的通行说法，中心词与“记忆”不完全对应）；G.5 流程图“适用该规则排除证据违宪”标 unconstitutional as applied；例题里“下落不明”标 cannot be located；“枝节问题”按术语表标 collateral matters（Nevada v. Jackson 原文是 mini-trials on collateral issues）。",
+   "术语表 evidence.tsv 里“不属于传闻的陈述”有两个英文条目（Hearsay Exclusion、Statements Excluded from Hearsay），正文括注写成 statements excluded from hearsay, or hearsay exclusions；术语表新定的“预审听证”“弃权”与本单元中文“预审”“放弃”不一致，按“中文不改”留给统稿处理。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 89,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "H-1": {
   "stages": [
@@ -757,31 +1905,108 @@
    "law",
    "cover",
    "fix",
-   "verify"
+   "verify",
+   "polish",
+   "final",
+   "fill",
+   "recheck",
+   "inventory"
   ],
   "open_zh": [
-   "加州法条全部凭记忆，LII 不收录加州法典，无法联网核对：Cal. Evid. Code 第 8 编的范围 §§ 900–1070；§§ 901, 910, 911, 912(a)–(d), 913, 915, 916, 917, 918, 919（其中 912 各款、916、918、919 是这次新补的）；§§ 950–962，尤其新补的 § 952（为当事人的利益而在场的配偶、父母、生意伙伴不破坏保密；律师未告知当事人的法律意见也在定义之内）；§§ 970–973（含 § 971 善意不知婚姻关系的除外和 § 972 各项例外）；§§ 980–987；§§ 994, 998, 1014, 1024, 1033–1034；§ 1035 以下、§ 1037 以下、§ 1038 以下、§§ 1040, 1050, 1060, 1070；CCP § 2018.010 以下；Cal. Const. art. I §§ 2(b), 15, 28(f)(2)；Fam. Code § 297.5；Bus. & Prof. Code § 6068(e)(2)。",
-   "加州判例凭记忆，无法联网核对：People v. Meredith（辩方取走或改动物证后，物证原来的位置和状态不受特权保护；检方提出时应避免透露来源）以及“律师取得物证后应在合理时间内交给执法机关”的通说；Wells Fargo Bank v. Superior Court 和 Dickerson v. Superior Court（加州没有信义义务例外）；HLC Properties（遗产代理人卸任后特权终止）；Costco（§ 915 禁止私下审阅）；D.I. Chadbourne（文中概括的三种情形）；加州律师无意误交“通常不构成放弃”；§ 980 的“他人”包括偷听者。",
-   "United States v. Kovel（2d Cir. 1961）的案情和规则在 LII 上查不到，凭记忆。Garner v. Wolfinbarger 的规则已用 Jicarilla Apache Nation 判决中的引述核对；Baird v. Koerner 只通过 Fisher 判决核对了引注，案情（律师代匿名委托人向国税局补缴税款）凭记忆。",
-   "多数规则与少数规则的概括无法逐一核对：共同犯罪例外为多数联邦上诉法院承认、少数法院在共同犯罪时连配偶免证特权也不承认；子女例外扩及继子女和家中其他未成年人；永久分居后的交流不受保护；婚内秘密交流特权由夫妻双方持有是多数规则；偷听者的现代规则；选择性放弃不被多数法院承认；共同利益安排对外不构成放弃；离职雇员的交流受保护的条件；主要目的标准为多数；不得就主张特权发表评论和作不利推论为多数做法。",
-   "FRE 501 之下的三点：联邦请求与州法请求并存时多数法院统一适用联邦普通法（参议院报告有此表述，已在 LII 核对；但最终文本采用的是众议院的写法，这一结论来自下级法院的判例）；适用哪个州的特权法依法院所在州的冲突规范；多数联邦法院不承认父母与子女之间的特权。",
-   "配偶免证特权“按联邦普通法只适用于刑事案件”是通说和 MBE 的口径（Trammel、Hawkins、Wyatt 都是刑事案件，草案规则 505 也限于刑事程序），最高法院没有就联邦民事案件直接判过；这次按法律审稿人的意见加了“按联邦普通法”的限定，并写明分散管辖案件依 FRE 501 适用州法。",
-   "律师为了解当事人的伤情或精神状况而安排医师检查时适用律师与当事人特权、该医师作为专家证人出庭后不得再主张：按通说写，没有核对到具体判例。",
-   "ABA Model Rule 1.6(b)(5) 的内容凭记忆；被国会删去的草案规则共十三条、规定九种特权已在 LII 的 FRE 501 立法说明中核对，但草案 503、511、513 的具体内容没有核对原文。",
-   "同性婚姻、普通法婚姻同样适用配偶特权，是依 Obergefell 之后的通说写的，没有核对到具体判例。",
-   "中国法条文序号凭记忆，未能联网核对：《刑事诉讼法》第 48、62、193 条，《民事诉讼法》第 75 条，《律师法》第 38 条。",
-   "跨文件事项：本稿章首加州框对五项加州制定法特权只作列举并引到 [[H.7]]，前提是 H-2.md 的 H.7 保留现有的两个加州框；H-2.md 写“受害人”，本稿和术语表写“被害人”；大纲把 H.6 称为“反对自证其罪特权”，两份正文都写“不自证其罪特权”；H-2.md 的 H.4 仍重复本稿章首 FRE 501 的内容。"
+   "H.1(c) 共同犯罪例外：按审稿意见，把规则框（中英文）、正文、例题、易错点和章首加州对照表统一为“双方在共同参与期间就该犯罪所作的交流”，并新增一句“一方在另一方加入之前所作的坦白也受保护，即使另一方事后参与了掩盖；加入之后的交流才落入例外（United States v. Estes）”。依据是 United States v. Estes, 793 F.2d 465 (2d Cir. 1986)，以及 Mendoza（5th Cir. 1978）、Ammar（3d Cir. 1983）、Marashi（9th Cir. 1990）、Neal（10th Cir. 1984）。上诉法院判例 LII 不收录，Wex 的配偶特权条目也没有讲这一例外，以上全凭记忆，没有联网核对。需要人工对照 Estes 原文核对新增的这一句和判例引用。另外，第九巡回等法院的表述是“in furtherance of joint criminal activity”，比现在的统一表述窄，正文是否要交代这一分歧，请人工决定。",
+   "加州条文无法联网核对（leginfo 打不开）：本轮按文字意见改写了 Cal. Evid. Code §§ 915、916、918、952、956、970–973、981 的中文表述。我对照记忆中的条文没有发现出入，但没有核对原文。其中 § 971 一条的第二句“刑事案件中，检方未经证人配偶事先明示同意，不得传唤其出庭”是原有内容，容易被读成该条只适用于刑事案件，而条文适用于配偶为诉讼一方的任何程序。建议人工对照条文后决定是否改写。",
+   "新增的时间线“律师与当事人特权的存续”把“遗产代理人卸任后，加州的特权终止”画进了图，依据是 Cal. Evid. Code §§ 953–954 和 HLC Properties, Ltd. v. Superior Court（加州最高法院，2005）。这与加州框原有的说法一致，但同样无法联网核对。",
+   "H.2“组织作为当事人”末尾的面谈记录一段和表：公司以外的目击者所作的陈述写成“普通工作成果，对方证明实质需要和不当困难的可以取得”。这是原有内容，本轮只按文字意见调整了行文。按 Hickman 和 Upjohn，律师对证人口头陈述所作的笔记和备忘录往往反映律师的取舍和判断，受到比普通工作成果更强的保护；目击者签字的书面陈述或逐字记录才是典型的普通工作成果。是否在这里加限定，或者留给 H.3 说明，请人工复核。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
+  "fill_open": [
+   "H-2.md 在本轮中新增了“## H.8 加州法典规定的其他特权”，并有三处引用 [[H.8]]，但 content/outline/evidence.txt 和 skeleton.json 里还没有 H.8。本文件第 293 行仍写“各项的内容见 [[H.7]]”，没有改，因为只能引用大纲里已有的编号。如果 H.8 最终保留，第 293 行应改为“官方信息特权见 [[H.7]]，其余各项见 [[H.8]]”，第 10 行章首导言、第 16–52 行的章首分类图和第 72 行“其余各项见 [[H.3]] 至 [[H.7]]”也要相应补上 H.8。",
+   "加州法条原文打不开。§ 912、§ 916、§ 918、§ 919 只通过检索摘要核对（Justia 2025 年版、FindLaw、public.law 互相印证；Justia 显示 § 912 最后一次修正在 2014 年，§ 918 自 1965 年未改），建议对照 leginfo 复核措辞。",
+   "AB 1109（2025–26 年会期，拟新设工会代表与被代表劳动者之间的特权，并修改 § 912、§ 917，增设 § 1048 以下）：检索到的最新记录是 2025 年 8 月 29 日在参议院拨款委员会搁置，没有查到 2026 年通过或签署的记录，也无法排除。如果已经成法，章首加州框“弃权”“推定保密”两项列举的特权要加上这一项。",
+   "Chadbourne 列了十一项原则，正文归并为三种情形（第 2 项“代表公司说话的自然人选”与第 4–6 项“通常业务中要求的报告、主要目的”并为一种）。这是编辑上的概括，与审稿人的建议一致；保险人作为雇主代理人转交陈述（第 8 项）和陈述人保密意图（第 9–10 项）没有写入。",
+   "章首加州框“推定保密”一项（§ 917）只列了五种关系，条文还包括被害人与性侵咨询员、家庭暴力咨询员、人口贩运个案工作者以及律师转介服务机构与当事人的关系。这不在本轮意见之内，没有改，建议下一轮补“以及被害人与咨询员”几个字。",
+   "“特权已经放弃”这类谓语用法（第 1044、1058、1312–1313 行）按通常用语保留。总编如果希望也统一成“已经弃权”，还需要再改这几处。",
+   "本文件由 32,680 字增至 33,371 字（约加 2%），增量都在两个加州框内；全书压缩时如需再减，可以先删“公司雇员”一项里与 Upjohn 对比的那半句，它与正文重复。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "Chadbourne 一项的英文表述",
+    "reason": "审稿人给的英文规则句没有照录。这条规则写在 :::ca 框里，按本轮规则，规则框以外不写单独成行的英文句；三个关键用语已在括号里注了英文（natural person to speak for the corporation、dominant purpose、independent witness）。"
+   },
+   {
+    "topic": "§ 912(c) 的第二个例子，以及把 H.2 加州框“意外披露”改成引用章首",
+    "reason": "§ 912(c) 只保留“把律师的意见私下告诉配偶”一个例子，这是法律修订委员会注释用的例子，再加“自己的心理治疗师”只是重复。H.2 加州框“意外披露”一项保留了半句对 § 912 的复述：结论（律师无意误交通常不构成弃权）要靠“弃权以持有人披露或同意为条件”这一前提才推得出，章首加州框又没有可引用的编号；这一项只改了译名。"
+   },
+   {
+    "topic": "作动词用的“放弃”",
+    "reason": "按总编“动宾用法是通常用语，不改”的口径保留，共 31 处，例如“放弃特权”“无权放弃”“代为放弃”“由管理层决定主张或放弃”“特权已经放弃”“就放弃了同一主题的全部交流”，以及易错点标题“特权没有成立与特权已经放弃”。H.2 规则框的“当事人放弃特权”同此。"
+   },
+   {
+    "topic": "“性侵咨询员”处的加粗和英文注",
+    "reason": "这里的“性侵”是复合名称“性侵咨询员”的一部分，与家庭暴力咨询员、人口贩运个案工作者并列，只是一句指引；H-2 里展开处已写成“**性侵咨询员**（sexual assault counselor）”。只给三项中的一项加注会破坏并列，所以只改了译名。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "evidence/H-2",
+    "change": "与 H-1 同一章，作名词的“放弃”应同样改为“弃权”（行号为当前行号，该文件正在修改，以引文为准）：第 137 行小标题“主张、放弃与例外”改“主张、弃权与例外”；第 141 行“保护因放弃或者犯罪欺诈例外而丧失”改“因弃权或者……”；第 146–148 行图标题“工作成果保护的放弃与例外”和节点“放弃”改“弃权”；第 156 行“放弃的标准……才构成放弃”改“弃权的标准……才构成弃权”；第 160、170、362、1120 行“构成/不构成放弃”改“构成/不构成弃权”；第 172 行“披露构成放弃的，放弃原则上限于……只有放弃是有意的……放弃才延及”改“披露构成弃权的，弃权原则上限于……只有弃权是有意的……弃权才延及”；第 215、217 行“放弃问题”“有意的放弃”改“弃权问题”“有意的弃权”；第 338 行小标题“例外与放弃”改“例外与弃权”；第 364、634 行“由规则规定的放弃”“规定了一种放弃”改“弃权”；第 433 行“无意披露的后果与放弃的范围”改“弃权的范围”；第 606–607 行图注“放弃”改“弃权”；第 677 行“只有放弃和例外”改“只有弃权和例外”；第 825–827 行“不是对特权的整体放弃”“放弃的范围”“放弃只在同一程序中有效”改“弃权”。“放弃特权”“放弃保护”等动宾用法不动。"
+   },
+   {
+    "file": "civpro/J-3",
+    "change": "讲 FRE 502 的部分与 evidence H-1 是同一规则，译名应一致：第 833 行“这称为**主题放弃**（subject-matter waiver）……意外披露不会导致主题放弃”改“**主题弃权**（subject-matter waiver）……主题弃权”，同段“即使构成放弃……只有在放弃出于有意……放弃才扩及”改“即使构成弃权……只有在弃权出于有意……弃权才扩及”；第 811 行小标题“误交与保护的放弃”、第 820 行图标题“意外披露不构成放弃的条件”、第 815–862 行正文、表格、两个例题里的“构成/不构成放弃”“是否放弃”和易错点标题“追回程序不回答是否放弃”改“弃权”；第 585–593 行“保护的主张与放弃”“才构成放弃”“是否构成放弃，放弃的范围”同改；第 873 行加州一栏“误交是否构成放弃……放弃以特权持有人自愿披露为前提……不构成放弃”同改。"
+   },
+   {
+    "file": "outline/evidence.txt 和 skeleton.json",
+    "change": "H-2.md 现在有“## H.8 加州法典规定的其他特权 | Other California Privileges”，大纲和 skeleton.json 的 H 章只到 H.7。要么在两处补上 H.8，要么让 H-2 把这部分并回 H.7；定下来之后 H-1 第 293 行的指引按未决问题第一条同步。"
+   },
+   {
+    "file": "glossary/evidence.tsv",
+    "change": "建议补四条，免得各文件再出现不同译法：Subject-Matter Waiver → 主题弃权；Non-Waiver Order → 不弃权令；Sexual Assault → 性侵（总编决定里有这一条，术语表里还没有）；Inadvertent Disclosure → 意外披露。"
+   },
+   {
+    "file": "_source/evidence/digest.txt",
+    "change": "全科提要里 H.2 的小标题和图表标题还是旧名（“#### 放弃”“#### 披露与放弃的范围”“[图 flow] 联邦程序中的披露与放弃”，以及易错点“意外披露的后果”里的“主题放弃”“放弃规则”）。重新生成提要时会随 H-1 更新；如果是手工维护，改为“弃权的方式”“披露与弃权的范围”“联邦程序中的披露与弃权”“主题弃权”“弃权规则”。"
+   }
+  ],
+  "recheck_open": [
+   "AB 1109（2025–2026 会期，拟修改 Cal. Evid. Code §§ 912、917 并增设 § 1048 工会代表与被代表雇员特权）：检索到的最后状态是 2025 年 8 月 29 日在参议院拨款委员会搁置，没有查到 2026 年通过或被否决的记录，但也无法从官方网站确认。正文按现行（2014 年修正）的 § 912、§ 917 写，没有列这项特权；需要在 leginfo 上确认该法案的最终结果。",
+   "加州法条和 Chadbourne 判决打不开原文，§§ 912、916、917、918、919 和 Chadbourne 的各项原则都只经检索摘要印证（多个来源一致），逐字的核对仍待对照 leginfo 和判决原文。",
+   "H.8 不在 content/outline/evidence.txt 里，是 H-2.md 在工作区新增的节（检查脚本只给提示，构建时 [[H.8]] 能解析）。本文件第 10 行和第 293 行现在依赖它：H.8 如果改号或并回 H.7，这两处要跟着改回。另外，章首的分类图（第 15–52 行）和概览表（第 76–86 行）没有收 H.8 的几项加州特权，是否补进去留待统稿决定。",
+   "两处列表的行首小标题不齐，没有改动，留给版式统一的环节：第 516–519 行（加州的配偶免证特权）前三项有小标题，第四项“例外规定在 § 972……”没有；第 1286–1288 行第一项的小标题“通过同一已故当事人主张权利的各方之间的争议”有 22 个字，与同一节表格里的名称“通过已故当事人主张权利”也不一致。按 design/sample-v2.js 里的识别规则（每项都有 2–14 字的行首短语才标记），这两个列表不会被标出小标题。",
+   "检索时见到一条与本文件无关的线索，只有一个非权威来源，未核实：SB 1056 据称 2027 年 1 月 1 日生效，规定刑事案件中作为证据的性影像如何查阅和保管。可能与证据法其他章有关，供统稿时查证。"
+  ],
+  "unify_open": [],
   "en_unsure": [],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": null,
+  "cond_unsure": [],
+  "cond_notes": [
+   "清单在 /tmp/claude-0/s/947319725202/scratchpad/condense/evidence/H-1.inv.md（631 行）；content/evidence/H-1.md 没有改动。",
+   "sections 里“H.1”一行只是节首（## H.1 到 ### H.1(a) 之前），不含三个小节；H.1 整节现有 7436 字，建议 4620 字。六行相加是现有 26589 字、建议 17470 字。",
+   "字数：190 条、全部图表和 12 个 A 例题都保留时，全文最低约 17200 字（误差三四百字），建议合计 17470，贴着上限 17500，中值 16500 达不到。原因是七张表压到关键词也要约 1900 字，五个加州框约 2900 字，五个规则框 532 字，条目又密（很多条目是一整行表格或一组清单）。不要靠删条目或表格的行凑字数；超出上限时按清单“字数分配”末尾的五步顺序处理。",
+   "例题评级从严：H.1 的综合适用表（不同证言的处理）和 H.2 的流程图已经画出的场景评 B，清单给出了并进正文的一句话。如果把评 B 的七个刷题题型也留成完整例题，最低字数约 18100，超出上限。",
+   "图 20 张、表 7 张全部保留，没有两张完全重复；第七张表在章首加州框里，没有标题。图“律师聘请的顾问与特权”只对应 A 例题“律师聘请的量刑顾问”，图“共同当事人：对外保密，对内不保密”只对应 A 例题“两名发起人的共同咨询”。表“不同证言的处理”八行要齐，它接住了 H.1 里被删去的例题。",
+   "删 B、C 例题之前先把只在例题里出现的规则搬进正文：Meredith 的“不得问被告对律师说过什么、避免透露来源”；“公司的律师面谈雇员时先说明自己代表公司”；FRE 410 半句；“遗产代理人可以主张特权”；联邦刑事案件和联邦法上的请求不适用州特权法。A 例题里的 Baird v. Koerner、Swidler & Berlin 留下的未决问题、“被告自己请来的顾问不受保护”，压缩例题时别删。",
+   "建议删去的 7 个易错点都由正文条目和某个 A 例题承担，前提逐个写在清单提醒第 4 条（例如删“由被告主张配偶免证特权”，A 例题“夫妻都反对的证言”里错误选项一句就必须留）。H.1(b) 的易错点“配偶愿意作证即予采纳”不能删，它承接了被删去的例题。",
+   "术语英文要移位：下列术语第一次出现在建议压缩或删去的段落、例题、易错点里，动它们时把英文移到保留下来的第一处：补充管辖、发现程序、附带裁定原则、执行令、藐视法庭、违背利益的陈述、证言录取、认罪协商、意见性工作成果、实质需要、不当困难、对质条款、证言性陈述、使用及派生使用豁免。心理治疗师、医师、神职人员、不自证其罪、工作成果、线人六项特权的英文名只在图“本章的特权”里，改短图中文字时保留。",
+   "加州条文号一个不能少（章首索引句里由 H.8 主讲的几个除外）。§ 971 的表述保持现在的写法，不要写成“只有刑事案件才需要同意”；法条原文无法联网核对，留给审稿人复核。",
+   "作答口径和限定词要保住：“MBE 按联邦普通法作答”“MBE 按‘任何一方都可以主张’作答”两句，以及“多数法院”“少数法院”“部分法院”“通常”等限定词（清单提醒第 7 条列了所在条目）。",
+   "跨文件依赖：本文件压成一句加引用的内容，主讲在 F-3.md 的 F.8、G-4.md 的 G.3(g)、G-6.md 的 G.4(a)、B-1.md 的 B.3、A-1.md 的 A.1(a)、H-2.md 的 H.3 到 H.8，以及民事诉讼法的 J.11(a) 和 O.1(e)。这些文件也在并行压缩，统稿时复核主讲内容没有被删。“其他特权是否适用 Mohawk 未决”一句只在本文件。反过来，FRE 501 与随州法处理的三项证据问题、FRE 502、Zolin 的审阅条件、加州总则 §§ 911–919 主讲在本文件，不能压成引用。",
+   "交叉引用 [[H.8]] 指向 H-2.md 里已有的一节，但 content/outline/evidence.txt 的 H 章只列到 H.7，引用照留，大纲是否同步留给统稿。",
+   "小标题合并三处，其余不动：章首“各项特权的内容”并入“特权的性质”（特权的性质与种类 | Nature and Types of Privileges）；H.1(a)“婚姻存续的要求”并入“保护的范围”（成立条件与保护的范围 | Requirements and Scope）；H.2“已故当事人与其他例外”并入“例外的种类”（例外的种类 | Exceptions to the Privilege）。建议新增两处交叉引用：H.1(a) 豁免一段加 [[H.6]]，章首讲联邦普通法不承认的特权处加 [[H.4]]。",
+   "核对范围：清单与原文逐项机器比对过（90 个条文引注、50 个案名、全部术语英文、28 个交叉引用、全部例题和图表标题都在清单里），并全文重读和抽段核对；但案名和条文号只核对了清单与原文一致，没有对外查证原文本身是否正确。"
+  ],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "H-2": {
   "stages": [
@@ -790,30 +2015,146 @@
    "cover",
    "fix",
    "verify",
-   "polish"
+   "polish",
+   "final",
+   "fill",
+   "recheck",
+   "enrich"
   ],
   "open_zh": [
-   "本次新增或订正的加州条文全部凭记忆，环境内无法联网核对，需要人工对一遍条文：Cal. Evid. Code § 990、§ 999（正当理由）、§ 1000、§§ 1002–1003、§ 1006（须对公众开放查阅）、§ 1007、§ 1017(a)（两种保留特权的情形）、§ 1018、§ 1020、§ 1023、§ 1027（未满 16 岁）、§ 1040 与 § 1042(a)（官方信息特权）、§ 1050（两项除外情形）、§§ 1060–1063、§ 1070 和加州宪法第 1 条第 2 款 (b) 项、§ 1250 与 § 1253（未满 12 岁）；CCP § 2018.050、§ 2018.080，以及“Cal. Evid. Code § 956 的犯罪欺诈例外不及于工作成果”。",
-   "三项受害人与咨询员／个案工作者特权（Cal. Evid. Code § 1035、§ 1037、§ 1038 以下）：条文的起止号没有把握，正文写成“以下”；“受害人持有、咨询员须代为主张、刑事程序中法院权衡后可命令披露”的表述也凭记忆。",
-   "加州记者保护：Delaney v. Superior Court 的门槛（合理的可能对辩护有实质帮助）和权衡凭记忆；“检方不能以自己的需要突破”出自 Miller v. Superior Court，正文没有引这个案名，是否补引请定。",
-   "作者原有的加州引注同样未能联网核对，内容与我所知一致、未发现错误：CCP §§ 2018.010–2018.080 与 § 2018.030(a)(b)、Coito v. Superior Court、Cal. Penal Code § 1054.6；Evid. Code §§ 992–998、1001、1004–1005、911；§§ 1010–1016、1024、In re Lifschutz、Tarasoff 与 Cal. Civ. Code § 43.92；§§ 404、413、913、930、940 与加州宪法第 1 条第 15 款；“在发现程序中主张特权的当事人可被禁止在庭审中就同一事项作证”；§§ 1041、1042(b)–(d)、§§ 1032–1034、Cal. Penal Code § 11166(d)。",
-   "下级联邦法院的规则在 law.cornell.edu 上无法逐一核对，按通说保留：“因为”标准是多数、“主要目的”标准是少数；犯罪欺诈例外适用于工作成果，律师意见成为争点时可披露意见性工作成果；同一证据兼涉联邦和州法请求时多数法院统一适用联邦特权法；父母与子女特权、记者的有条件保护；United States v. Glass、Hayes、Chase 对危险病人例外的分歧；心理治疗师特权的犯罪欺诈例外；只请求一般精神痛苦赔偿是否放弃特权的几种立场；放弃只在同一程序中有效；证人对交叉询问的核心问题主张特权时可删除其直接询问证言；检察官指出“控方证据未被反驳”一般不算评论沉默。",
-   "新增的审议过程特权：最高法院判例（NLRB v. Sears、U.S. Fish and Wildlife Service v. Sierra Club，已在 law.cornell.edu 核对）只确认它的存在和保护范围；“有条件、对方证明足够的需要时让步”是下级法院的规则，未能核对。",
-   "1972 年规则草案 Rule 504(d) 三项例外（尤其强制住院例外的条件）和 Rule 506 的内容凭记忆；“各州都以制定法承认神职人员特权”“联邦普通法下神职人员有无独立特权没有定论”未能核对。",
-   "H.4 按审稿人意见补写“事后补救措施等其余问题仍适用联邦证据规则”。这是通说，但有个别上诉法院在分散管辖案件中把事后补救措施视为实体问题而适用州法，是否加限定请定。",
-   "中国法条文序号凭记忆，与我所知一致，未能联网核对：《民诉法解释》第 112 条、《民法典》第 1226 条、《刑事诉讼法》第 52、62、64、111、120 条。",
-   "跨文件（本次只能改 H-2.md）：H-1.md 第 1358 行附近的易错点仍写“披露是否构成放弃、范围多大则一律适用 FRE 502”，与本文件订正后的表述不一致。FRE 502 只管无意披露、主题放弃的范围、州程序中的披露、法院命令和当事人协议；诉讼外自愿向第三人披露是否放弃，律师与当事人特权在州法请求上仍依州法。H-1.md 第 101、153 行已是限定后的表述。",
-   "跨文件的用语和收录：H.6 的中文标题沿用术语表的“不自证其罪特权”，outline 和 skeleton.json 写的是“反对自证其罪特权”；H-1.md 第 82、134 行用“精神科医师”“家庭医师”，本文件称人一律用“医生”；本文件新用的译名“国家秘密特权”“审议过程特权”“官方信息特权”“危险病人例外”不在 glossary/evidence.tsv 中；H.7 新增了国家秘密特权小节和两个加州框，H-1.md 章首的概览表和分类图是否相应补入，由统稿决定。"
+   "H.3 律师本人写的访谈笔记（唯一目击者已去世）：现在按刷题要点 EVI-0166、CIV-0256 给出考试结论（笔记中记录证人所述事实的部分提供，律师的印象遮去），并写明最高法院在 Upjohn 中没有表态、下级法院有的认为绝对不得取得。Upjohn、Hickman、Rule 26(b)(3) 及 1970 年咨询委员会注释已在 law.cornell.edu 核对；法律意见引用的 In re Grand Jury Investigation, 599 F.2d 1224 (3d Cir. 1979) 命令提供已去世雇员的访谈备忘录一节无法核对。“考试按这一结论作答”这个判断建议人工确认。",
+   "civpro J-3.md 的 J.11 仍写“其中概括酒保说法的部分也出自律师的取舍，法院对是否提供会十分慎重”和“律师凭记忆整理的证人访谈笔记介于两者之间”，与 H.3 现在的结论不一致。本任务不能改该文件，需要另行统一。",
+   "H.5 只请求一般精神痛苦赔偿是否放弃特权：下级法院的分歧（Schoffstall v. Henderson、Doe v. Oberweis Dairy 一派；In re Sims、Koch v. Cox 一派）和 1972 年草案 Rule 504(d)(3) 都凭记忆，在 LII 上核对不了。新加的“题目没有另作交代时按丧失特权作答”依据的是刷题要点 EVI-0155、EVI-0141，不是判例。",
+   "H.5“当事人不在场时的律师、忏悔者不在场时的神职人员，同样必须代为主张”：这是原有内容（原文为“适用同样的规则”），这次只按文字意见改了句式。律师和治疗师必须代为主张有刷题要点 EVI-0158 支持；神职人员是否“必须”没有依据可核对，1972 年草案 Rule 506(c) 的用语凭记忆是“may claim”。H-1.md 概览表写“神职人员可以代为主张”，H.7 写“神职人员代为主张”，三处说法不完全一致，建议人工统一。",
+   "H.5 危险病人例外的巡回法院分歧（United States v. Glass、Hayes、Chase）和比照犯罪欺诈例外的上诉法院判例，都凭记忆，在 LII 上核对不了。这次没有改动这部分的法律内容，只把并列图改成了表格。",
+   "加州条文这次都无法联网核对（加州网站在本环境打不开）：CCP §§ 2018.010–2018.080，Evid. Code §§ 990–1007、1010–1027、1032–1034、1040–1042、913、930、940，Penal Code §§ 1054.6、11166(d) 等。这次有文字改动的两处需要留意：§ 1042(c) 标注为“相当理由（reasonable cause）”，是凭记忆认定条文用语为 reasonable cause；§ 1042(d) 改成了肯定句式（“只有认定不披露有合理的可能使被告得不到公正的审判，法院才命令披露，或者因政府拒绝披露而驳回起诉”），没有改变法律内容，但条文原文未能核对。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
-  "en_unsure": [],
+  "fill_open": [
+   "加州法条原文在本环境打不开，以下各点只有检索摘要、审稿意见和通说互相印证，未逐字核对 2027 年 1 月的现行条文：`§ 1035.2` 性侵咨询员定义是否已把高校校园项目列入；`§ 1036.2` 的现行列举（Stats. 2021, ch. 626 修订过）；`§ 1037.2(b)`“被害人已经死亡或不是控告证人的，法院也可以命令披露”一句是否仍在；`§ 1042` 原文；`Penal Code § 1524(g)` 的现行项号。",
+   "人口贩运个案工作者特权经 AB 1735（Stats. 2019, ch. 197）修订，`§ 1038.2` 据检索又经 Stats. 2020, ch. 370 修订。现行的被害人定义（审稿人说依 `Penal Code § 236.1`，检索摘要显示已改为就人口贩运经历向个案工作者求助的人）、持有人定义（是否含遗产代理人，是否排除被控实施贩运的监护人）、`§ 1038.1` 是否还有“被害人死亡或不是控告证人”一句、`§ 1038.3` 的内容，都没有读到原文。正文只写了有两处以上来源印证的部分，其余从略。",
+   "第八号提案与三项咨询员特权：正文写“证据求真条款不影响这些特权在刑事案件中的适用”，依据是性侵咨询员特权制定在提案之前（记忆中为 Stats. 1980, ch. 917，未检索到印证）以及其后的特权规则须经三分之二多数；2019 年 AB 1735 以三分之二多数通过有检索印证，1986 年家庭暴力咨询员特权和 2005 年人口贩运特权制定时的表决情况没有核实。",
+   "*Mitchell* 的五项因素、*Delaney* 的四项因素和新闻工作者的初步证明责任、*Hines* 与 *Walker* 关于警方观察点的规则，只有检索摘要和通说印证，没有读到判决原文。",
+   "1972 年规则草案的条号（第 507 条投票、第 508 条商业秘密、第 509 条国家秘密和官方信息）：LII 的 FRE 501 注释列有这几项特权但不带条号，条号依检索摘要和通说。联邦法院是否普遍承认选民的投票特权没有核实，正文作了保守表述。",
+   "H.8 中国法对照所引《民事诉讼法》第 71 条（涉及商业秘密的证据不在公开开庭时出示）、第 137 条（涉及商业秘密的案件可以申请不公开审理）的条号凭记忆，按 2021 年修正后的条文编号，未核对 2023 年修正后的文本。",
+   "AB 1109（2025–2026 年会期，拟增 `Evid. Code § 1048` 工会代理人与被代理员工特权并修改 `§§ 912, 917`）：检索到的最新状态是 2025 年 8 月在参议院拨款委员会被搁置，2026 年是否通过没有核实。如已生效，H.8 和 H-1 的 `§ 912`、`§ 917` 列举需要补一项。",
+   "意见 4 建议把 H.7 节名改为“官方信息、线人与神职人员特权”。本文件没有改标题（要同步改 outline、skeleton.json 和各处引用）。如决定改名，H-2 第 958 行标题和 H.7 规则框可同时补入官方信息特权的中英文表述。",
+   "审稿人为官方信息特权（H.7）和 `§ 1018`（H.5）提供的英文表述，因规范只在规则框写英文而没有加入；如需要，可分别并入 H.7、H.5 的规则框。",
+   "H-2 原有文字中 H.5 加州框用“受害人”（第 699、701 行），H.8 和 H-1 用“被害人”；原有文字多用“放弃”，术语表和 H-1 用“弃权”。这些与本次意见无关的段落没有改，留待统稿时统一。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "意见 11：“合理根据”应为“相当理由”",
+    "reason": "现稿 H.7 加州线人框该句已是“争点是逮捕或搜查有无相当理由（reasonable cause）的”，全文检索已无“合理根据”，无需再改。"
+   },
+   {
+    "topic": "意见 1、6：人口贩运特权的条文范围写 §§ 1038–1038.2，被害人定义依 Penal Code § 236.1",
+    "reason": "AB 1735（Stats. 2019, ch. 197）修订了 §§ 1038–1038.2 并增加 § 1038.3，多个来源印证现行条目为 §§ 1038–1038.3，正文按此写。检索摘要显示 § 1038.2 的被害人定义在 2019、2020 年修订后已不再是单纯援引 Penal Code § 236.1，来源之间说法不一，正文只写“定义在 § 1038.2”，疑点列入未决问题。同一法案还允许被害人现在的个案工作者主张特权，已写入。"
+   },
+   {
+    "topic": "意见 2、3、5、6、7：各项附“英文表述”，小标题带英文名",
+    "reason": "规范规定英文规则表述只写在规则框里，`####` 小标题不带英文。四项保护的英文已合并写进 H.8 规则框；官方信息特权（H.7 加州框）和 § 1018（H.5 加州框）的英文表述没有加进加州框，也没有给小标题加英文名。"
+   },
+   {
+    "topic": "意见 4：在“政府线人特权的范围”之前增设“官方信息特权”小标题，并把 H.7 节名改为“官方信息、线人与神职人员特权”",
+    "reason": "官方信息特权是加州独有的制定法规则，按规范放在加州框；联邦对应的国家秘密特权等已有小标题“国家秘密特权与其他政府特权”，补在其中更顺。改节名要同时改 outline，属于别的文件，本文件没有改标题；是否改名列入未决问题。"
+   },
+   {
+    "topic": "意见 5：联邦法院依 FRE 501 按普通法承认投票特权",
+    "reason": "未能核实联邦法院是否普遍承认这一特权，正文只写“草案第 507 条规定了政治投票特权，国会没有采纳，联邦法院遇到这一问题时依 FRE 501 按普通法处理”。"
+   },
+   {
+    "topic": "意见 1、6：译名“咨询师”“辅导员”",
+    "reason": "H-1 加州框和本文件原有文字都用“咨询员”，沿用；sexual assault 按 H-1 和 D 章的主流用法译“性侵”。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "content/outline/evidence.txt",
+    "change": "第 92 行原文“  H.6 反对自证其罪特权 | Privilege Against Self-Incrimination”改为“  H.6 不自证其罪特权 | Privilege Against Self-Incrimination”。第 93 行（H.7）之后增加一行“  H.8 加州法典规定的其他特权 | Other California Privileges”。"
+   },
+   {
+    "file": "content/skeleton.json",
+    "change": "证据法 H 章 sections 中，H.6 的 \"title\": \"反对自证其罪特权\" 改为 \"不自证其罪特权\"；H.7 之后增加一项 { \"code\": \"H.8\", \"title\": \"加州法典规定的其他特权\", \"en\": \"Other California Privileges\", \"lvl\": 2 }。该文件如由脚本从 outline 生成，重新生成即可。"
+   },
+   {
+    "file": "H-1",
+    "change": "（1）第 9 行章导语，原文“……不自证其罪特权，以及政府线人特权和神职人员特权。”改为“……不自证其罪特权、政府线人特权和神职人员特权，最后是加州证据法典规定的另外几项特权和保护（见 [[H.8]]）。”（2）第 72 行，原文“其余各项见 [[H.3]] 至 [[H.7]]。”改为“其余各项见 [[H.3]] 至 [[H.8]]。”（3）“本章的特权”树图（第 16–50 行）：在“保护秘密交流”下加节点“被害人与咨询员特权”（note：加州；H.8），在“保护特定的信息”下加“官方信息特权、国家秘密特权”（note：H.7）、“商业秘密特权、投票保密特权”（note：加州；H.8）和“新闻庇护法”（note：加州；H.8；免于藐视法庭处罚的豁免，不是特权）。"
+   },
+   {
+    "file": "H-1",
+    "change": "“本章各项特权概览”表（第 76–86 行）在“神职人员特权”一行之后增加五行：①“国家秘密特权（联邦）与官方信息特权（加州）｜国防、外交秘密；加州为公职人员在职务中秘密取得、尚未公开的信息｜政府或公共机构｜国家秘密特权不因对方的需要让步；加州除法律禁止披露的以外由法院权衡，刑事案件中须作对政府不利的裁定（`§ 1042(a)`）｜[[H.7]]”；②“被害人与咨询员特权（加州）｜性侵、家庭暴力、人口贩运的被害人与咨询员或个案工作者之间的秘密交流｜被害人；咨询员在场时须代为主张｜刑事程序中法院认定证明价值超过披露的影响的，可以命令披露｜[[H.8]]”；③“商业秘密特权（加州）｜商业秘密本身｜所有人｜承认特权会掩盖欺诈或造成不公的不适用，通常在保护令之下披露｜[[H.8]]”；④“投票保密特权（加州）｜无记名公开选举中的投票内容｜选民本人｜非法投票；此前已在不受特权保护的情况下披露｜[[H.8]]”；⑤“新闻庇护法（加州）｜消息来源和未发表的信息｜新闻工作者；是免于藐视法庭处罚的豁免，不是特权｜刑事被告经 *Delaney* 的门槛和权衡可以突破，民事当事人和检方不能｜[[H.8]]”。"
+   },
+   {
+    "file": "H-1",
+    "change": "加州框“加州特权法的总体特点”：（1）第 274 行推定保密，原文“律师与当事人、医师与病人、心理治疗师与病人、神职人员与忏悔者、夫妻之间的交流，推定为秘密交流”改为“律师与当事人、医师与病人、心理治疗师与病人、神职人员与忏悔者、夫妻之间，以及被害人与性侵咨询员、家庭暴力咨询员、人口贩运个案工作者之间的交流，推定为秘密交流”。（2）第 275 行，原文“……要求披露主张受特权保护的信息（`§ 915`）；联邦法官可以私下审阅。”句末补“官方信息、线人身份、商业秘密和一般工作成果的主张除外，法官可以要求在法官室内披露（`§ 915(b)`，见 [[H.7]]、[[H.8]]）。”（3）第 293 行，原文“……以及新闻记者拒绝披露消息来源时免于藐视法庭处罚的保护（`§ 1070`；`Cal. Const. art. I, § 2(b)`）。各项的内容见 [[H.7]]。”改为“……以及新闻工作者拒绝披露消息来源或未发表的信息时免于藐视法庭处罚的豁免，即新闻庇护法（`§ 1070`；`Cal. Const. art. I, § 2(b)`）。官方信息特权见 [[H.7]]，其余各项见 [[H.8]]。”同一句中的“`§ 1038` 以下”可保持不变。"
+   },
+   {
+    "file": "A-1",
+    "change": "第 436 行（A.1(a) 加州框，第八号提案保留项），原文“加州对记者的保护见 [[H.7]]。”改为“加州对记者的保护见 [[H.8]]。”"
+   },
+   {
+    "file": "P1-1",
+    "change": "表“加州法与联邦规则的主要区别：特权”（第 171–184 行）在 [[H.7]] 一行之后增加两行。①“[[H.7]]<br>官方信息｜公共机构对公职人员在职务中秘密取得、尚未公开的信息享有特权：法律禁止披露的是绝对的，其余由法院权衡保密与披露的必要（`§ 1040`）；刑事案件中特权成立的，须就该信息具有重要性的争点作出对政府不利的裁定（`§ 1042(a)`）；联邦只有判例法上的国家秘密特权和有条件的政府特权”，英文栏可用“A public entity may refuse to disclose official information if disclosure is forbidden by statute or if the necessity for confidentiality outweighs the necessity for disclosure in the interest of justice (`§ 1040`); if the privilege is sustained in a criminal case, the court must make a finding adverse to the prosecution on any issue to which the information is material (`§ 1042(a)`).”②“[[H.8]]｜加州另有被害人与咨询员特权（`§§ 1035–1038.3`）、商业秘密特权（`§ 1060`）、投票保密特权（`§ 1050`），以及新闻工作者免于藐视法庭处罚的豁免（`§ 1070`）；联邦普通法都没有对应的特权”，英文栏可用“California also recognizes victim-counselor privileges, a conditional trade secret privilege, a privilege for the tenor of a vote, and a newsperson's immunity from contempt; federal common law has no counterpart.”"
+   },
+   {
+    "file": "F-3",
+    "change": "第 929 行加州与联邦对比表“为裁定特权而要求披露”一行的加州栏，原文“……只对官方信息 official information、线人身份 identity of informer、商业秘密 trade secret 等少数特权和一般工作成果 work product 设有例外”句末加“（`§ 915(b)`，见 [[H.7]]、[[H.8]]）”。"
+   },
+   {
+    "file": "content/glossary/evidence.tsv",
+    "change": "增加 H.7、H.8 新出现的术语：Official Information Privilege 官方信息特权；State Secrets Privilege 国家秘密特权；Deliberative Process Privilege 审议过程特权；Law Enforcement Investigatory Privilege 执法调查特权；Sexual Assault Counselor 性侵咨询员；Domestic Violence Counselor 家庭暴力咨询员；Human Trafficking Caseworker 人口贩运个案工作者；Rape Crisis Center 强奸危机中心；Trade Secret Privilege 商业秘密特权；Political Vote Privilege 投票保密特权；Shield Law 新闻庇护法；Newsperson 新闻工作者；Unpublished Information 未发表的信息；Complaining Witness 控告证人。"
+   },
+   {
+    "file": "civpro/J-1、civpro/J-2",
+    "change": "J-1 第 430 行讲加州商业秘密特权一段（“加州把商业秘密规定为附条件的特权……”）句末可加“证据法上的规定见 [[evidence:H.8]]”。J-2 第 270 行原文“（`Cal. Evid. Code § 1060`，见 [[J.1]]）”可改为“（`Cal. Evid. Code § 1060`，见 [[J.1]] 和 [[evidence:H.8]]）”。"
+   },
+   {
+    "file": "conlaw/P-1",
+    "change": "P.2 第 825 行讲加州新闻庇护法一段（“联邦宪法不给记者拒绝向大陪审团作证的特权（*Branzburg*）。加州在州宪法和证据法典中都规定了保护……”）句末可加“在诉讼中如何适用见 [[evidence:H.8]]”。"
+   },
+   {
+    "file": "criminal/L-1",
+    "change": "L.5 第 1461 行 Pitchess 动议一项（“……`Cal. Evid. Code §§ 1043–1045`）”）之后可加“官方信息特权见 [[evidence:H.7]]”。"
+   },
+   {
+    "file": "content/_source/evidence/digest.txt",
+    "change": "全科提要 H 章部分增加 H.8 的条目（被害人与咨询员特权、商业秘密特权、投票保密特权、新闻庇护法），H.7 条目补官方信息特权和国家秘密特权的要点；如提要由脚本生成，重新生成。"
+   }
+  ],
+  "recheck_open": [
+   "加州条文打不开原文，只凭检索摘要核对。仍没有出处的有两点：§ 1038 的告知义务在 2019 年修订后是否还在 § 1038（2013 年文本在 (b) 款；已确认 § 1038.3 是“不限制虐待儿童的报告义务”，不是告知义务）；性侵咨询员特权和人口贩运特权的制定年份（通说是 1980 年和 2005 年，正文没有写这两个年份，只写了家庭暴力特权的 1986 年）。建议有条件时对照 leginfo 原文复核 §§ 1035–1038.3、1040–1042、1050、1060–1063、1070。",
+   "Delaney 四项因素的后两项和 Mitchell 五项因素的第 2 至 5 项，检索摘要没有给出原文，只印证了门槛标准（合理的可能、实质帮助、不能只是猜测）和前两项因素；正文按通说写，与 conlaw P.2 的加州框一致。People v. Walker 的引用只得到 Justia、FindLaw 和 CourtListener 上后案转述的印证，没有读到判决原文。",
+   "2025、2026 年立法：没有查到修改 §§ 1035–1038.3、1040–1042、1050、1060–1063、1070 的法案（AB 1109 工会代表特权没有通过），也没有查到联邦庇护法通过。AB 2556（2026 年，两个来源给的章号不同：ch. 50 和 ch. 466）修改了 Evid. Code §§ 782、1103；SB 1056（2026 年，只有一个新闻来源）涉及刑事案件中性影像证据的处理，2027-01-01 生效。两者不影响本文件的文字，但 D.2(d)（content/evidence/D-1.md）的强奸盾牌规则可能需要更新，本步骤没有改其他文件。",
+   "H.8 还没有写进 content/outline/evidence.txt 和 content/skeleton.json（检查脚本因此提示“新增了原大纲没有的编号”），需要目录同步的步骤处理。H-1.md 第 293 行已经有指向 H.8 的句子。",
+   "加 --en2 检查时本文件有 43 处错误：全部 43 个 #### 小标题（其中 H.8 有 7 个）没有英文名，另有 23 处图表没有英文术语的提示。同科的 G-6、H-1 也是这样，应由加英文的步骤整个文件处理；任务指定的检查命令不带 --en2，本步骤没有动。",
+   "AUTHORING.md 新增的 __小标题__ 写法在本文件还没有套用（全书目前只有 conlaw/Q-1 和 property/C-1 两个文件用了）。H.8 的列表已经整理成“每项都有小标题”或“都没有”，以后统一转换时不需要再调整结构。",
+   "qualified privilege 的译名各科不一致：本文件用“有条件的特权”，civpro J.1 用“有限制的特权”，conlaw P.2 用“有限特权”，torts 词表是“有条件特权”。留给统稿步骤统一。",
+   "H.5 的 Tarasoff 部分还有 4 行 6 处“受害人”（侵权法上保护义务的语境），没有改；是否全书统一为“被害人”由统稿决定。",
+   "没有写进正文、可以考虑是否补充的内容：三项咨询员特权都不限制依 Penal Code § 11166 报告虐待儿童的义务（§ 1038.3 已由两个来源印证，§ 1037.3 只凭记忆）。考试价值不高，所以没有加。"
+  ],
+  "unify_open": [],
+  "en_unsure": [
+   "加州条文和加州判例的英文都没有原文可对（这个环境只能打开 LII），全部按中文正文和条文的通行内容转述，没有加引号。涉及：H.3 的 CCP §§ 2018.030、2018.050、2018.080 和 Coito；H.4 的 Cal. Evid. Code §§ 990–1007；H.5 的 §§ 1010–1027、Cal. Civ. Code § 43.92、In re Lifschutz；H.6 的 §§ 404、413、913、930、940；H.7 的 §§ 1032–1034、1040–1042、915(b)、Cal. Penal Code § 11166(d)、Hines、People v. Walker；H.8 的 §§ 1035–1038.3、1050、1060–1063、1070、Cal. Civ. Code §§ 3426.1(d)、3426.5、CCP § 2019.210、Cal. Penal Code § 1524(g)、Cal. Const. art. I §§ 2(b)、28(f)(2)、29，以及 Delaney、Miller、New York Times Co.、Mitchell v. Superior Court、O'Grady、Bridgestone/Firestone。贴近条文措辞、最值得对原文的几句：§ 404（cannot possibly have that tendency）、§ 913、§ 1040(b)(2)（necessity for confidentiality outweighs the necessity for disclosure in the interest of justice）、§ 1042(d)（reasonable possibility that nondisclosure might deprive the defendant of a fair trial）、§ 1032、§ 1060（will not tend to conceal fraud or otherwise work injustice）、§ 1070、CCP § 2018.030。",
+   "H.8 被害人与咨询员特权的权衡对象：英文对三项特权都写 the counseling relationship, and the counseling services（随中文“咨询关系和咨询服务”，规则框原有英文也是这样写的）。凭记忆，§ 1035.4（性侵咨询员）条文用的是 treatment relationship / treatment services，§§ 1037.2、1038.1 才用 counseling。无法核对原文，所以没有改，也没有加引号；如果以后要贴条文原话，这一处需要区分。",
+   "H.8 规则框第一句原有英文把“被控犯罪事实和情况的有关证据”压缩成 relevant evidence of the charged offense。正文对应的一句已经写全（relevant evidence of the facts and circumstances of the charged offense）。规则框那一句已有 504 个字符，补全会超过检查脚本的长度上限，所以没有动。",
+   "中文没有给出英文、由我选定的术语：fact work product（普通工作成果的别称）、Jencks Act（18 U.S.C. § 3500）、collective entity（Braswell 的用语）、merely supplied a tip（只提供线索的线人）、commitment and competency proceedings（强制住院和行为能力认定的程序）、victim-counselor privileges（三项特权的统称，不是条文用语）、political vote privilege、newsperson's shield law / immunity from contempt、law enforcement investigatory privilege、official information privilege。",
+   "小标题英文名里有几个是意译而不是直译，需要确认是否合用：Three Settings Compared（三种情形的比较）、When the Court May Compel Disclosure（法院命令披露的条件）、Strength of the Shield Law（庇护法的强度）、Comparison with Federal Law and Order of Analysis（与联邦法的比较和分析顺序）、The Dangerous Patient（危险病人）。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 205,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  }
 }

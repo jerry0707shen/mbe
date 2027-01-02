@@ -13,7 +13,7 @@ const units = /*UNITS*/[]
 const S = cfg.subject
 const NAME = cfg.subjectName
 const FIGS = '/tmp/claude-0/s/947319725202/scratchpad/figs'
-const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则及咨询委员会注释 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 、/rules/frap/rule_4 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。加州法典、加州判例、各州判例、Restatement 条文在这个环境里都查不到原文：不要尝试打开别的网站，也不要用搜索结果的摘要当作原文。`
+const NET = `联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl -s）：联邦规则及咨询委员会注释 /rules/fre/rule_803 、/rules/frcp/rule_12 、/rules/frcrmp/rule_11 、/rules/frap/rule_4 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。加州法典、加州判例、各州判例、Restatement 条文在这个环境里都查不到原文：不要尝试打开别的网站，也不要用搜索结果的摘要当作原文。下载的网页、自己写的脚本和临时文件一律放在你自己新建的目录里（mktemp -d -p /tmp/claude-0/s/947319725202/scratchpad），不要往那个目录下已有的子目录（lii、dl、scripts、bin、work 等）里写，也不要改动里面的文件：别的编辑正在用。`
 
 const KINDS = ['ca-statute', 'ca-case', 'ca-instruction', 'ca-rule', 'state-law', 'lower-federal', 'restatement', 'exam', 'foreign', 'other']
 const TRIAGE = {

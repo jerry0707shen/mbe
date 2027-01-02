@@ -27,9 +27,9 @@ for u in units:
         continue
     r = col.get(n, {})
     seen, qs = set(), []
-    for k in ('open_zh', 'fill_open', 'recheck_open', 'en_unsure', 'en_open', 'unify_open'):
+    for k in ('open_zh', 'fill_open', 'recheck_open', 'en_unsure', 'en_open', 'cond_unsure', 'cond_open', 'overview_open', 'unify_open'):
         for q in r.get(k) or []:
-            q = str(q).strip()
+            q = (json.dumps(q, ensure_ascii=False) if isinstance(q, (dict, list)) else str(q)).strip()
             if q and norm(q) not in seen:
                 seen.add(norm(q)); qs.append(q)
     todo.append({'name': n, 'codes': u['codes'], 'open': qs})

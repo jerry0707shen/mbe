@@ -42,7 +42,7 @@ def stage(label):
     m = re.match(r'^(write|law|cover|fix|verify|polish|final|fill|recheck) ([a-z]+)/(\S+)$', label)
     if m and m.group(2) == s:
         return m.group(1), m.group(3)
-    m = re.match(r'^(enrich|law|integrity|fix|verify):([a-z]+)/(\S+)$', label)
+    m = re.match(r'^(enrich|law|integrity|figure|fix|verify|inventory|condense|ccheck):([a-z]+)/(\S+)$', label)
     if m and m.group(2) == s:
         return {'law': 'law-en', 'fix': 'fix-en', 'verify': 'verify-en'}.get(m.group(1), m.group(1)), m.group(3)
     m = re.match(r'^(apply|confirm) ([a-z]+)/(\S+)$', label)
@@ -69,7 +69,7 @@ for run, rname in runs:
                 data[name][st] = o['result']          # later runs overwrite earlier ones
 
 ORDER = ['write', 'law', 'cover', 'fix', 'verify', 'polish', 'final', 'fill', 'recheck', 'overview', 'overview-review', 'overview-fix',
-         'enrich', 'law-en', 'integrity', 'fix-en', 'verify-en', 'unify-apply', 'unify-confirm']
+         'inventory', 'condense', 'ccheck', 'enrich', 'law-en', 'integrity', 'figure', 'fix-en', 'verify-en', 'unify-apply', 'unify-confirm']
 res = {}
 for n in names:
     d = data[n]
@@ -88,6 +88,14 @@ for n in names:
         'verdict': (d.get('verify-en') or {}).get('verdict'),
         'en_check': (d.get('verify-en') or {}).get('checkPassed'),
         'en_lines': (d.get('enrich') or {}).get('enLines'),
+        'cond_unsure': (d.get('condense') or {}).get('unsure') or [],
+        'cond_notes': ((d.get('inventory') or {}).get('notes') or []) + ((d.get('condense') or {}).get('notes') or []),
+        'cond_open': (d.get('ccheck') or {}).get('open') or [],
+        'cond_altered': (d.get('ccheck') or {}).get('altered') or [],
+        'cond_restored': len((d.get('ccheck') or {}).get('restored') or []),
+        'cond_verdict': (d.get('ccheck') or {}).get('verdict'),
+        'cond_size': [(d.get('condense') or {}).get('before'), (d.get('ccheck') or {}).get('after') or (d.get('condense') or {}).get('after')],
+        'overview_open': ((d.get('overview') or {}).get('open_questions') or []) + ((d.get('overview-fix') or {}).get('open_questions') or []) if isinstance(d.get('overview'), dict) else [],
     }
     res[n] = r
 json.dump(res, open(out, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
@@ -98,7 +106,23 @@ if not quiet:
         print(f"{n:<6} {' '.join(r['stages']) or '-'}")
     tot = collections.Counter()
     for r in res.values():
-        for k in ('open_zh', 'fill_open', 'other_files', 'en_unsure', 'en_open', 'glossary'):
+        for k in ('open_zh', 'fill_open', 'other_files', 'en_unsure', 'en_open', 'glossary', 'cond_unsure', 'cond_open', 'cond_altered', 'overview_open'):
             tot[k] += len(r[k])
-    ca = sum(1 for r in res.values() for q in r['open_zh'] + r['en_open'] + r['en_unsure'] + r['fill_open'] if re.search(r'加州|Cal\.|CCP|CEC|Evid\. Code|Civ\. Code|leginfo', q))
+    ca = sum(1 for r in res.values() for q in r['open_zh'] + r['en_open'] + r['en_unsure'] + r['fill_open'] + r['cond_open'] + r['overview_open'] if re.search(r'加州|Cal\.|CCP|CEC|Evid\. Code|Civ\. Code|leginfo', q))
     print(f"{s}: units {len(names)}; totals {dict(tot)}; California-related open items {ca}; wrote {out}")
+
+# the subject's appendix workflow (its final result is in the task output)
+TASKS = '/tmp/claude-0/-home-user-mbe/31a79d45-63c4-58eb-99aa-00c2f75ad03d/tasks/'
+app = None
+for line in open(WF + 'runs.tsv', encoding='utf8'):
+    p = line.rstrip('\n').split('\t')
+    if len(p) >= 3 and p[1] == f'appendix-{s}' and os.path.exists(TASKS + p[2] + '.output') and os.path.getsize(TASKS + p[2] + '.output') > 0:
+        try:
+            o = json.load(open(TASKS + p[2] + '.output', encoding='utf8'))
+            app = o.get('result') if isinstance(o, dict) else None
+        except Exception as e:
+            app = {'error': str(e)}
+if app is not None:
+    json.dump(app, open(WF + f'collected-{s}-appendix.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    if not quiet:
+        print(f"appendix: written={app.get('written')} chapterProblems={len(app.get('chapterProblems') or [])} open={len(app.get('open') or [])}")

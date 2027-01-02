@@ -1,6 +1,9 @@
 {
  "0-1": {
-  "stages": [],
+  "stages": [
+   "overview",
+   "overview-review"
+  ],
   "open_zh": [],
   "fill_open": [],
   "fill_rejected": [],
@@ -12,7 +15,18 @@
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": null,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "A-1": {
   "stages": [
@@ -23,7 +37,14 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Restatement 条文本轮仍凭记忆：Second §§ 13、18、19、21、27、35、36、46、48、674、682，以及第三次重述关于单一故意说和“明知原告格外反感”的条文，LII 都不收录。只用 LII Wex 的 battery、assault、false imprisonment 条目核对了殴击和威吓的故意表述、冒犯性的客观标准，结论与两条法律意见一致。",
@@ -88,14 +109,78 @@
     "change": "术语表里没有这一部分的术语，建议补上，译名按 A-1 现在的用法：Malicious Prosecution 恶意控告；Abuse of Process 滥用程序；Wrongful Use of Civil Proceedings 不当使用民事程序；Favorable Termination 有利终结；Probable Cause 相当理由（刑法术语表已有，译名相同）；Advice of Counsel 律师意见；Ulterior Purpose 别有目的；Litigation Privilege 诉讼特权（H-1 已在用）；Interim Adverse Judgment Rule 中间不利判决规则。"
    }
   ],
-  "recheck_open": [],
+  "recheck_open": [
+   "检查结果：node tools/check.mjs content/torts/A-1.md --codes \"A.1,A.2,A.3,A.4,A.4(a)\" 通过，无错误无提示。只改了 content/torts/A-1.md（相对 checkpoint 提交 c50904f 共 11 行），没有运行 build。核对期间该 checkpoint 把原改动提交了，我的修改是其后的工作区改动。",
+   "重述原文查不到（LII 不收）。已由判决引文印证的：§ 660 评注 a（Thompson v. Clark，LII）；§ 659–661（纽约上诉法院 Smith-Hunter、Cantalino，LII）；§ 653 评注 g、§ 657、§ 663–664、§ 667(1)、§ 682 评注 b（检索摘要中的州法院判决）。只凭通说、未见原文的：§ 669A 的条号，以及 § 654、655、656、658、662、666、668、669、670、671、673、675、676、681 的条号和 § 667 关于无罪判决一款的原话。规则本身是通说，需要时请对照重述复核条号。",
+   "已在 LII 原文核对并无误：Wallace v. Kato（非法拘禁到法律程序启动为止）、Heck v. Humphrey（有利终结的理由、诉因成立时间、脚注 5 关于滥用程序的赔偿范围）、Thompson v. Clark（2022）、Imbler v. Pachtman。未发现 2025、2026 年联邦最高法院有改变第四修正案恶意控告请求规则的判决。",
+   "CCP § 425.16：检索摘要显示最近一次修正是 Stats. 2024, ch. 444（SB 577，2025-01-01 生效，是一部保险法案，改了什么摘要里看不到）；另有一条摘要写“last amended by Stats. 2026, ch.”，章号、内容、生效日期都看不到，而 2026 年 9 月的一份法条汇编仍标 2024 年修正，来源不一致。本文件只用到动议的适用范围、胜诉可能和费用三点，没有据此修改；civpro L.2 应一并复核。",
+   "Cal. Civ. Code § 47(b)、Gov. Code § 821.6、§ 820.4 各检索一次，未见 2025、2026 年的修正，原文打不开。加州判例（Bertero、Sheldon Appel、Wilson、Parrish、Crowley、Lackner、Zamos、Hardy v. Vial、Jarrow、Oren Royal Oaks、Rusheen）的表述与通说一致，未能逐案看原文；检索未见 2025、2026 年加州最高法院改变恶意控告要件的判决。",
+   "WebSearch 的额度在核对中途用完。滥用程序中“程序”范围的分歧没有再检索印证，正文因此写成不判断多数少数的说法（“不少法院……也有法院……”）。",
+   "译名跨科不一致（本步骤只许改 A-1，未动）：侵权法各章用“恶意控告”，civpro/H-1.md 第 530 行和 G-2.md 第 278 行用“恶意诉讼（malicious prosecution）”。content/glossary/torts.tsv 没有 malicious prosecution、abuse of process、favorable termination、probable cause、advice of counsel 等条目，建议补上并统一。改动清单提到的 F-1 中 9 处“旅店”也还在。",
+   "「三种诉因的区别」下的对照表没有英文（--english 模式下列为提示）。同一小标题下的英文规则句已给出三个诉因和两项要件的英文，按 ENGLISH.md 第 6 点行名可以只写中文；我不能运行 build 看表格版面，所以没有改表。",
+   "--english 模式下本文件仍报 34 处错误，全部在本次改动以外的段落（其余 29 个小标题没有英文名、三个旧加州框没有英文句、英文规则句 19 条不足 36 条、英文占比 28%）。新增段落的七个小标题、两个易错点和三个加州框都合规。",
+   "民事程序的英文规则句（§ 674）第一句约 69 个词，超过“一般不超过 35 个词”的指引。它几乎逐字沿用重述条文，拆开容易走样，我保留了原句；如要便于背诵，可以另行精简。",
+   "本步骤只做了 A-1.md 的法律内容核对。工作流转述的用户请求是“给我4种视觉体系供选择”，与本步骤的内容无直接关系；视觉方案不在本步骤范围内，我没有做。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "A.3「相当理由与恶意」：中文写治安法官释放被追诉人或大陪审团无说明地拒绝起诉“在没有其他证据表明存在相当理由时，足以认定被告没有相当理由”（§ 663、§ 664）。重述条文原文没有核对到（law.cornell.edu 不收重述；检索只见到 Prosser 的概括“至少是没有相当理由的证据”，以及交付审判、起诉只是证据而非终局证明）。中文未动，英文照中文写成 is sufficient, absent other evidence, to show；需要对照重述原文确认证明效力的强度。",
+   "A.4(a) :::note「第三次重述的立场」的英文句照中文写（评注把旁观者限于同时目睹的近亲属；以使原告痛苦为目的时不适用在场和亲属关系的限制），Restatement (Third) § 46 的评注原文没有核对。",
+   "A.3 :::ca「不要求原告当时知情」：加州对非法拘禁的定义用自己的话转述为 for an appreciable time, however brief，没有加引号；判例原文有 “for an appreciable length of time, however short”（Molko）和 “for an appreciable period of time, however brief”（Easton）两种写法，未逐字核对。Scofield 的结论（不要求当时知情、可判名义赔偿）只经检索摘要和 CACI 材料印证，未读判决全文。",
+   "A.4(a) :::ca「加州的表述」：英文句贴近 Christensen v. Superior Court 的原句（检索确认该段出现在判决和 CACI 1600 的引文里），但没有逐字核对，所以没有加引号；Taylor v. Vallelunga 的事实照中文写，未核对判决原文。",
+   "A.3「有利终结」英文里对纽约州规则的概括（final termination not inconsistent with innocence）照中文写，Smith-Hunter v. Harvey 的原文未核对。",
+   "各节对《侵权法第二次重述》的英文转述（§ 27、§ 30、§ 31、§§ 35–45A、§ 46 评注 d/g/h/i/j、§ 48、§§ 654–682）凭对条文的了解写成，这个环境里无法对照原文，全部没有加引号。",
+   "几个英文括注是描述性的说法，不是重述里的固定术语：目的例外（purpose exception）、旁观者规则（bystander rule，用在故意造成精神痛苦）、扣住贵重物品迫使其留下（duress of goods）、假借法律权力（asserted legal authority）、言词否定即时动手（words negating the threat）。统稿时可以统一取舍。",
+   "“实际损害”全文写 actual harm（与术语表、A-2、C-1 一致），样章 exemplar-en.md 在同一处写的是 actual damages；两者需要在统稿时定一个。",
+   "术语表与正文中文不一致、本步骤不能改的三处：Defense of Property 术语表作“防卫财产”，正文作“保护财产”（A-1:1454）；Defense of Others 术语表作“为他人防卫”，正文作“保护他人”（A-1:74）；mistake 在 A-1 作“误认”、在 B-1 作“错误”。",
+   "A.3 相当理由：检索摘要里有两份判决引了第二次重述的条文。Cummings v. Fire Ins. Exchange（Cal. Ct. App. 1988）引 § 663(1)：“In the absence of evidence of probable cause, a discharge of the accused by a magistrate upon a preliminary hearing … is conclusive of the lack of probable cause unless it appears that the discharge was (a) not upon the merits, or (b) based upon testimony offered by the accused at the hearing, or (c) due to the misconduct of the magistrate”；Reams v. City of Tucson（Ariz. Ct. App. 1985）引 § 664(1)：“In the absence of evidence of probable cause, the refusal of a grand jury to indict the accused, if unexplained, is conclusive of the lack of probable cause”。正文的“在没有其他证据表明存在相当理由时，足以认定”和英文 is sufficient, absent other evidence 与此实质一致，所以没有改；每一款只有一个来源，没有看到重述原文，是否改成 conclusive、是否补上 § 663(1) 的三项例外，请统稿时定。新加的图 A-17 最下一级用的也是“足以认定／无相反证据时”。",
+   "A.2 附条件的威胁：第二次重述 § 30 的原文没有查到，中英文按通说写（被告有特权以所威胁的武力强制对方服从时才不成立）。土地占有人对拒不离开的侵入者说“再不走就把你推出去”一例是我加的，依据是以合理武力驱逐侵入者的特权（B.2(a)）。",
+   "仍未对照原文、没有加引号的转述：Restatement (Third) § 46 评注（A.4(a) 提示框）；Scofield、Molko、Easton 的加州非法拘禁表述；Christensen v. Superior Court 和 Taylor v. Vallelunga；Bertero、Sheldon Appel、Lackner、Zamos、Crowley、Rusheen 的要点；以及各节对第二次重述条文的英文转述。这些在本环境里打不开原文。",
+   "表 A-1 在手机上仍要横向滚动 37px，第四列表头只露出“transfe”，“不适用”只露出“不适”。图表编辑认为可以接受，并把三列版（第四列并回“转移故意”的正文，手机不滚动）留给主编定，我没有采用。另试过一种较轻的办法：把行名“非法拘禁<br>false imprisonment”改成只写中文（ENGLISH.md 第 6 点允许），滚动降到 19px，第四列的单元格全部露出。没有采用，因为按 ENGLISH2.md 删掉正文英文句以后，这个小标题下就没有 false imprisonment 了。",
+   "样章 content/exemplar-en.md 本步骤不能改，有两处与本次改动同源的问题：第 240 行 carry out the contact 应为 carry out the threat；第 300 行附条件威胁的例外写的是 has no privilege to impose the condition，应改为以“能否以所威胁的武力强制对方服从”为标准（privileged to enforce the demand by the threatened force）。另外样章把“实际损害”写成 actual damages，A-1、A-2、C-1 和术语表都是 actual harm，需要统一。",
+   "图 A-15 用的是只动本文件的改法（结果框改成图注）。如果以后按图表编辑的改法（2）在 reader.css 里让五项、六项的 elements 图的等号独占一行，可以把结果框恢复回来。",
+   "统稿时要定的译名：“纯粹的言语羞辱（verbal abuse）”与“单纯的侮辱（mere insults）”现在是两个词，术语表里都没有；描述性的英文括注 purpose exception、bystander rule（用于故意造成精神痛苦）、duress of goods、asserted legal authority、words negating the threat 是否保留；术语表中文与正文、大纲不一致的两条（Defense of Others 术语表作“为他人防卫”，正文作“保护他人”；Defense of Property 术语表作“防卫财产”，正文作“保护财产”）；mistake 在 A-1 作“误认”、在 B-1 作“错误”。",
+   "仍有 8 条英文是三句（第 771、862、929、1016、1060、1078、1459 行，以及 A.4(a) 规则框第 1538 行），都在 520 字符以内，写的都是规则，没有翻译举例的句子。合并成两句会出现六七十个词的长句，所以没有动。",
+   "手机上图里的中文词被拆行是渲染器两行均分造成的，本次只在改到的图里顺手避开。没有改的还有图 A-13 的“有义务释放而拒不释／放 refusal to release”，以及图 A-15 电脑版各要件框里 note 的折行，这些要在渲染器里统一解决。"
+  ],
+  "en_open": [
+   "第 1082、1088 行和图 A-17 最下一层：预审后释放、大陪审团无理由拒绝起诉“在没有其他证据时足以认定没有相当理由”（sufficient, absent other evidence）。第二次重述 § 663(1)、§ 664(1) 的原文在这个环境里查不到。只找到一个二手来源（新罕布什尔州最高法院 1975 年判决，引 Prosser 和第一次重述 § 663(1)），说法是“没有其他相当理由的证据时，释放终局地证明没有相当理由”（conclusive）。实质与现稿一致，措辞强弱不同；§ 663(1) 的例外情形现稿也没有列。只有一个来源，没有改，留待有重述原文时核对。",
+   "第 619 至 621 行附条件的威胁：按通说写成“被告依法可以用所威胁的武力强制对方服从时才不成立威吓”，与我记得的 Restatement (Second) § 30 一致，但 § 30 的原文没能逐字核对。正文没有加引号。",
+   "加州部分（6 个加州框）的判例和法条都是转述，这个环境里只能打开 Cornell，没有对照原文。CCP § 425.16：两个来源（Justia 2024 年法典、FindLaw 标注“截至 2026 年 1 月 1 日”）都显示最近一次修改是 Stats. 2024 ch. 444（SB 577，2025 年 1 月 1 日生效，是一部保险方面的法案），没有查到 2025、2026 年通过的修改；SB 577 具体改了哪一款没有看到原文。现稿关于反 SLAPP 动议适用于恶意控告之诉、败诉原告负担律师费的表述没有改。",
+   "表 A-1：非法拘禁的行名现在只有中文，依据是同一小标题下第 131 行的英文句。以后按 ENGLISH2.md 删掉正文的英文句时，这个行名在本小标题下就没有英文了，需要那时一并处理。另外手机上第四列只有 5em 宽，“✗ 不适用”折成两行、表头“转移故意”折成“转移／故意”，可读但不好看，属于表格列被挤窄的共性问题；要不要改成三列由主编决定。",
+   "术语表的中文与全书不一致（英文不用改）：Defense of Others 术语表作“为他人防卫”，Defense of Property 作“防卫财产”，A-1、B-1、D-1、I-1 正文都写“保护他人”“保护财产”。留给统稿决定改术语表还是改正文。",
+   "修订人报告里提到的样章 content/exemplar-en.md 的几处问题（威吓一节 carry out the contact 的说法、附条件威胁的标准、actual damages 与 actual harm 混用）不在这一步允许修改的范围内，仍然存在。",
+   "修订人保留的几个译名取舍仍待统稿确认：verbal abuse（纯粹的言语羞辱）与 mere insults（单纯的侮辱）作为两个术语并存；purpose exception（目的例外）、bystander rule（旁观者规则）、duress of goods、asserted legal authority、words negating the threat 是教学上的叫法；mistake 在 A-1 译“误认”，B-1 有一处译“错误”。",
+   "图 A-15（恶意控告的五个要件）的结论框按图审意见改成了图注。要恢复成结论框需要改 reader.css，不在这一步范围内。"
+  ],
+  "glossary": [
+   {
+    "zh": "同时目睹",
+    "old": "Contemporaneous Witness",
+    "en": "Contemporaneous Perception",
+    "reason": "判例和重述里通行的说法是 contemporaneous perception，ENGLISH.md 第 4 点也以这一条为例；A-1 正文和 E-1 都已用 contemporaneous perception。"
+   },
+   {
+    "zh": "同时目睹",
+    "old": "Contemporaneous Witness",
+    "en": "Contemporaneous Perception",
+    "reason": "判例和重述的通行说法是 contemporaneous perception（第三次重述 § 48：contemporaneously perceives the event）。A-1 第 1561、1596、1680 行和 E-1 都用 contemporaneous perception，ENGLISH.md 一.4 也以这一条为例。正文不改，术语表应改。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 122,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "A-2": {
   "stages": [
@@ -105,7 +190,12 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "A.7 电锯例题和易错点“善意与好意”：Restatement (Second) of Torts § 263（为动产所有人本人的利益、合理必要地取用其动产享有特权，且不赔由此造成的损害）凭记忆，LII 没有原文；例题末尾的界线句和易错点新增的紧急避险限定以此条和本书 B.2 为据，需人工核对原文。例题按 TOR-0034 的答案认定侵占成立、按拿走时的市价赔偿；电锯是在替乙锯迫近屋顶的危枝时损坏的，这第二次使用本身能否主张避险特权，题库解析没有讨论，正文按“此前的无权取用不因此免责”处理。",
@@ -114,17 +204,109 @@
    "A.7：CompuServe Inc. v. Cyber Promotions, Inc.（本轮由加州框移入正文）和 Intel Corp. v. Hamidi 的判旨凭记忆，LII 不收录这两个判例。",
    "本轮改写涉及的其他重述条文（Restatement (Second) of Torts § 162、§ 218、§ 222A、§ 909）均凭记忆，LII 没有原文；这些改写只调整措辞和位置，没有改变规则，但条文编号和表述建议人工抽查。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
+  "fill_open": [
+   "加州 claim and delivery 的条文（Cal. Code Civ. Proc. §§ 512.010、512.060、515.010、515.020）只通过检索摘要核对，来源是 Justia、FindLaw 的条文页和 2024 年圣巴巴拉高等法院的一份暂定裁定；条文页多数是 2007 至 2011 年的版本，看不出 2025、2026 年有无修正。加州框只写了这些来源互相印证的内容：起诉时或起诉后申请占有令，法院经听审认定占有请求很可能成立、原告已提供担保的签发，被告可以提供担保保留或取回动产。§ 512.020 关于须经通知的听审和不经通知的例外没有核对到（本轮的检索额度在最后用完），正文没有写，定稿前请对照现行条文。",
+   "Cal. Civ. Code §§ 2223、2224（非自愿信托）的条文由检索摘要和判例 Strausburg v. Connor 印证，同样看不出生效日期；条文多年未变，仍建议对照现行文本。A.9 加州框里的 Cal. Fam. Code § 6600、Cal. Civ. Code § 41 是此前已有的内容，检索到的条文与正文一致。",
+   "《返还与不当得利法第三次重述》的条号：§ 51（明知而为的侵权人交出净利润）已由 Kokesh v. SEC、Liu v. SEC 的引述印证；§ 59（混同资金的追踪和最低中间余额）只印证了规则的文字，条号凭记忆，这个环境里查不到重述原文。§ 4(2)（请求衡平法上的返还不必再证明普通法救济不足）找不到可以印证的来源，正文没有写，只保留了传统要件；核实之后可以在「推定信托」第四项补一句。",
+   "四个判例不在 law.cornell.edu 上，无法在本环境里复核：Olwell v. Nye & Nissen Co.（华盛顿州，1946 年）、Edwards v. Lee's Administrator（肯塔基州，1936 年）、In re Hallett's Estate、In re Oatway（英国）。正文只在原则层面引用（返还节省的人工费；按比例交出净利润；推定先花自己的钱；可以主张所买的财产），请在核对记录里复核案名和要旨。如果本书只保留核对过的判例，可以删去案名而保留规则。",
+   "译名待统稿确认，术语表里都没有：mesne profits 译“中间收益”，tracing 译“追踪”，lowest intermediate balance rule 译“最低中间余额规则”，claim and delivery 译“请求与交付”，involuntary trust 译“非自愿信托”，equitable lien 译“衡平留置权”（物权法一科有“卖方衡平留置权”）。另外 H-3 的 H.6 把 equitable remedy 写作“衡平救济”，与术语表的“衡平法救济”不一致。",
+   "A.11 超出官方侵权法范围表：救济在加州是单独的论述题科目，本书没有这一科，所以按审稿意见放在 A 章末尾。放在这里还是将来单列，以及这一节要不要标考频，需要主编决定。",
+   "A-2 的 A.5 至 A.10 还没有做英文一遍：带 --english 检查时有 45 处错误，都在旧内容里。A.11 和 A.10 新增的表已按英文规范写好，带 --english 时 A.11 没有任何错误或提示。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "A.9 把“持枪打猎”列为成人活动（范围意见第 2 点）",
+    "reason": "进入本轮时正文已经改过，现为“持枪打猎是否属于成人活动，各法院看法不一（见 [[C.7]]）”，与 C.7 一致，不需要再改。"
+   },
+   {
+    "topic": "A.9 增加加州框 Cal. Fam. Code § 6600、Cal. Civ. Code § 41（范围意见末段）",
+    "reason": "A.9 已有 `:::ca 未成年人与精神障碍者的惩罚性赔偿`，写的就是这两条：未成年人和精神不健全的人对自己的不法行为承担民事责任，行为时没有能力知道行为不法的不承担惩罚性赔偿。本轮检索到的条文与正文一致，不重复添加。"
+   },
+   {
+    "topic": "B.4 增加指向 A.9、C.7 的交叉引用（范围意见第 3 点）",
+    "reason": "属于 B-1 文件，本文件不能改。B-1 的 B.4 末尾现在已有 `:::note 因年龄而缺乏判断能力`，指向 [[C.7]] 和 [[A.9]]，年龄一项已经有了着落；精神障碍一项是否补一句，见 other_files。"
+   },
+   {
+    "topic": "A.11 的标题用“衡平救济”",
+    "reason": "术语表（contracts.tsv、property.tsv 的 Equitable Relief）和本文件 A.10 都写“衡平法救济”，标题按术语表写成“侵权的返还性救济与衡平法救济”，英文标题照审稿意见。"
+   },
+   {
+    "topic": "禁令框架第四步写“故意侵权的被告不享受权衡”",
+    "reason": "这个说法过宽，与 A.10 已有的正确规则相抵：善意越界的邻居也是故意侵入的被告，法院恰恰要为他权衡双方的困难。表里写成“明知而为的被告不得主张负担过重”，与 A.10“明知越界而建的，通常责令拆除，不论代价”一致。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "outline/torts.txt 与 skeleton.json",
+    "change": "content/outline/torts.txt 第 15 行“  A.10 侵权的赔偿种类与禁令 | Tort Damages and Injunctions”之后加一行“  A.11 侵权的返还性救济与衡平法救济 | Restitutionary and Equitable Remedies in Tort”。content/skeleton.json 里 torts 的 A 章 sections 在 A.10（约第 5829 行）之后加一项：code 为 A.11，title 为“侵权的返还性救济与衡平法救济”，en 为“Restitutionary and Equitable Remedies in Tort”，lvl 为 2。content/_source/torts/digest.txt 里 A.9「父母的责任」的易错点仍是“只有两种”，A.10 之后没有 A.11，需要重新生成。"
+   },
+   {
+    "file": "glossary/torts.tsv",
+    "change": "补充词条（英文、制表符、中文）：Restitution 返还；Restitutionary Remedies 返还性救济；Unjust Enrichment 不当得利；Quasi-Contract 准合同；Replevin 返还原物之诉；Ejectment 收回不动产之诉；Mesne Profits 中间收益；Constructive Trust 推定信托；Equitable Lien 衡平留置权；Deficiency Judgment 差额判决；Tracing 追踪；Lowest Intermediate Balance Rule 最低中间余额规则；Laches 懈怠；Unclean Hands 不洁之手；Bond 担保金；Bona Fide Purchaser for Value 善意有偿买受人；Reckless Disregard of the Truth 对真假轻率漠视。前几项与 contracts.tsv、civpro.tsv、property.tsv 的现有译名一致。"
+   },
+   {
+    "file": "A-1",
+    "change": "三处提到 A 章的救济，需要带上 A.11。(1) 第 10 行章首导语，原文“再讲转移故意、未成年人和精神障碍者的责任，最后是赔偿种类与禁令。”改为“再讲转移故意、未成年人和精神障碍者的责任，最后是赔偿种类与禁令，以及返还性救济和衡平法救济。”(2) 第 56 行章结构图“各种侵权共通的规则”一支，在 { \"text\": \"赔偿种类与禁令\", \"note\": \"A.10\" } 之后加 { \"text\": \"返还性救济与衡平法救济\", \"note\": \"A.11\" }。(3) 第 117 行起的「救济」小节，原文“故意侵权成立后，原告可以请求的救济有四种，详见 [[A.10]]：”及其后四项不动，在列表之后加一句“被告因侵权获利的，原告还可以改为请求返还；要取回原物，或者要对被告名下的特定财产主张权利的，见 [[A.11]]。”"
+   },
+   {
+    "file": "C-2",
+    "change": "C.7「父母的责任」（约第 126 行）只列了成文法和父母自己的过失两种依据，原文“普通法上，父母不因亲子关系为子女的侵权负替代责任；不少州以成文法规定，父母在限额内为未成年子女的故意侵权负责（见 [[F.3]]）。父母明知子女有危险倾向而不加管束，或者把危险物品交给不能安全使用的子女，承担的是父母自己的过失责任（见 [[C.4]]）。”建议在末尾补一句，与 A.9、C.4、F.3 的三种依据一致：“子女受父母指派办事、作为父母的代理人行事时侵权的，父母依代理关系负责（见 [[F.3]]）。”"
+   },
+   {
+    "file": "H-2",
+    "change": "可选的两处引用。(1) H.5 开头部分（约第 1374 行），原文“受害人可以撤销合同、取回价款，也可以保留交易、请求侵权赔偿，但不能就同一损失两次受偿。”之后加“骗得的款项、财产或其替代物还在被告名下的，可以请求推定信托或衡平留置权（见 [[A.11]]）。”(2) H.3 的救济一段（约第 379 行），原文末句“侵害持续或者可能重复的，法院可以发出禁令（见 [[A.10]]）。”之后加“盗用姓名或肖像使被告获利的，原告也可以改为请求返还被告因使用所得的利益（见 [[A.11]]）。”"
+   },
+   {
+    "file": "H-3",
+    "change": "H.6 的禁令一段（约第 819 行），原文“干扰仍在继续，金钱赔偿不足以救济（damages are an inadequate remedy）的，原告可以请求禁令。禁令是衡平救济（equitable remedy）……”。建议把“衡平救济”改为术语表的“衡平法救济”，并在这一段末尾加“论述题检验禁令的五步顺序见 [[A.10]]。”"
+   },
+   {
+    "file": "B-1",
+    "change": "B.4 末尾的 `:::note 因年龄而缺乏判断能力`（约第 1636 行）只讲了年龄。审稿意见还要求写明精神障碍本身不产生豁免，可以在该 note 末尾加一句：“精神障碍同样不是豁免：故意侵权只问能否形成故意（见 [[A.9]]），过失中不降低注意标准（见 [[C.5]]）。”"
+   }
+  ],
+  "recheck_open": [
+   "加州法条只凭检索摘要（Justia、FindLaw、法院裁定等多个来源互相印证）和通说核对，没有读到官方原文，也无法确认有没有 2026 年或 2027-01-01 生效的修正。涉及 A.11 加州框的 `Cal. Code Civ. Proc. §§ 512.010, 512.060, 515.010, 515.020`（起诉时或之后申请占有令；听审认定占有请求很可能成立且已按 § 515.010 提供担保的签发；被告提供担保可以保留或取回）和 `Cal. Civ. Code §§ 2223, 2224`（非自愿信托的条文措辞）；以及本文件原有的 `Cal. Fam. Code § 6600`、`Cal. Civ. Code § 41`（A.9）、`Cal. Civ. Code § 3294`、`Cal. Gov. Code § 818`（A.10）。",
+   "LII 没有重述和州、英国判例的原文，以下只按通说核对，内容与通说一致：`Restatement (Third) of Restitution and Unjust Enrichment § 51`（明知的不法行为人交出净利润）、`§ 59`（混同资金：先花自己的钱、最低中间余额、事后存入不恢复原告份额，除非有归还的意思）；*Olwell v. Nye & Nissen Co.*、*Edwards v. Lee's Administrator*、*In re Hallett's Estate*、*In re Oatway*。",
+   "术语（统稿时处理）：term-decisions.json 把 reckless disregard 定为“鲁莽漠视”，废弃“轻率漠视”，conlaw 术语表也写“对真假的鲁莽漠视”。改动清单第 2 项把 A.5 统一成“对其真假轻率漠视”（第 10、87 行共 3 处），与 H-1、H-2、J-2 现有写法一致。本次没有改，以免 A.5 与 H.1(b) 脱节，应在统稿时与 torts 其他文件一并替换。",
+   "术语（统稿时处理）：A.11 推定信托部分泛指各类财产的 title 仍作“产权”（规则框、“被告享有产权”“产权在小偷名下”等），同一条目里与动产的“所有权”并用，是否另定写法请统稿决定。torts 术语表没有 Title、Restitution、Constructive Trust、Equitable Lien、Replevin、Ejectment、Tracing、Mesne Profits 等条目。",
+   "跨科译名不一致，term-decisions.json 未涉及：ejectment 在 property 作“收回占有之诉”，在 torts、civpro 作“收回不动产之诉”；tracing 在 torts A.11 和 contracts H.6 作“追踪”，property I-1 另有“追及”。",
+   "其他文件：torts A-1 的本章导言和“本章的结构”图只列到 A.10，“救济有四种，详见 [[A.10]]”一句没有指向 A.11；content/outline/torts.txt 和 skeleton.json 还没有 A.11，需要在 syncoutline 时写入。",
+   "体例：A.11 按 ENGLISH.md 带正文英文句和小标题英文名，规则框里有两段英文；A.5–A.10 只有规则框英文（加 --english 的检查只在 A.5–A.10 报错，A.11 没有）。英文规范调整时，这一节需要一并处理。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "加州法条都打不开官方原文，英文只凭检索摘要和通说转述，一律没有加引号，需对照原文复核：Cal. Civ. Code § 3294（雇主承担惩罚性赔偿的三种情形、公司雇主须出自 officer, director, or managing agent、malice 的定义 despicable conduct / conscious disregard）。检索没有发现 2025、2026 年的修正，摘要显示最后一次修正是 Stats. 1992，但没有官方文本印证。",
+   "Cal. Fam. Code § 6600 和 Cal. Civ. Code § 41：英文写成 not liable for punitive damages, which the statutes call exemplary damages, unless capable of knowing that the act was wrongful。检索摘要与此一致，但各镜像站版本不一，未见官方现行文本。",
+   "Cal. Code Civ. Proc. §§ 512.010、512.060、515.010、515.020（claim and delivery、writ of possession、probable validity of the claim to possession、undertaking）和 Cal. Gov. Code § 818：用语凭记忆和摘要，未核对原文。",
+   "Cal. Civ. Code §§ 2223–2224（involuntary trust）：A.11 加州框里的英文几乎是逐字转述（one who gains a thing by fraud, accident, mistake, undue influence, the violation of a trust, or other wrongful act ... involuntary trustee ... for the benefit of the person who would otherwise have had it），没有加引号，需对照原文确认措辞。",
+   "加州判例 Intel Corp. v. Hamidi（an electronic communication that neither damages the recipient computer system nor impairs its functioning）和 Adams v. Murakami（原告须提出被告财务状况的证据）：英文凭记忆转述，未核对判决原文。",
+   "重述条文在 Cornell 上查不到原文，英文按通行表述转述、未加引号：Restatement (Second) of Torts §§ 157、159、162、164、165、217–218、222A（六项因素）、228、237、244、895I–895J、908–909、927；Restatement (Third) of Restitution and Unjust Enrichment §§ 51、59。",
+   "州法院判例的英文概括按通说写，没有逐一核对判决原文：Dougherty v. Stepp、Rogers v. Board of Road Commissioners、Jacque v. Steenberg Homes、Wyant v. Crouse、Ranson v. Kitner、Glidden v. Szybiak、CompuServe v. Cyber Promotions、Talmage v. Smith、Garratt v. Dailey、McGuire v. Almy（capable of entertaining that intent and in fact entertained it）、White v. Muniz、Olwell v. Nye & Nissen、Edwards v. Lee's Administrator、In re Hallett's Estate、In re Oatway、Boomer v. Atlantic Cement。",
+   "“The Restatement (Third) of Torts adopts the single-intent rule and treats it as the majority position”（A.9）照中文原意翻译，没有核对第三次重述原文。",
+   "与术语表不一致的译名（有意为之，请统稿时定夺）：新闻价值注为 legitimate news interest（Snyder v. Phelps 的用语；术语表是 Newsworthiness）；出版物注为 publication（术语表里 Publication 对应“传播”）；A.6 树状图里“不作为”旁写的是 failure to leave or remove，没有用术语表的 Nonfeasance；A.9 加州框里惩罚性赔偿注为 punitive damages, called exemplary damages in the statutes。",
+   "公职人员的定义英文用了 Rosenblatt v. Baer 的通行表述 substantial responsibility for or control over the conduct of governmental affairs，比中文“负有实质责任”多出 or control over。",
+   "A.6 无人机一句写成 it is unsettled whether substantial interference with the use of the land is also required，是照中文“判例尚少，没有定论”翻译的，没有找到可以印证的权威来源。",
+   "A.7 善意买受人一句把 UCC § 2-403(2) 写成 takes the entruster's rights（条文原意），中文是“取得所有人的全部权利”；两者在所有人自己委托占有时相同。金钱和无记名票据一项写成 a holder in due course or other good-faith taker for value ... takes free of the owner's claim。",
+   "A.10 惩罚性赔偿六点列表后的英文受 520 字符上限所限，只写了要点：没有写“另一些州要求先有补偿性赔偿”和“确定数额时可以考虑行为的性质、损害的程度和被告的财力”。禁令列表里的临时限制令和初步禁令、事前限制两点只有括号里的术语，没有单独的英文规则句。",
+   "句长：全文 177 条英文里仍有二十条左右含有超过 45 个词的句子（最长 55 个词），多是重述或判例的列举式表述（A.5 规则框、A.6 § 157 三种占有人、A.7 六项因素和赔偿规则、A.10 Gore 三项指标、加州 § 3294 和 § 2224）。为了不丢条件没有再拆；A.6 和 A.8（原有）规则框是三句。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 168,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "B-1": {
   "stages": [
@@ -136,7 +318,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Restatement (Second) of Torts § 143(2)（“…or involving the breaking and entry of a dwelling place”）：B.3 新补的一句以它为据，审稿人和我都只能凭记忆引用，LII 不收录重述原文，请对照原文确认；并请确认“侵权题仍以闯入者是否危及人身为准、题目没有另行交代的按 B.3 的规则作答”这一口径。",
@@ -189,12 +377,125 @@
    "本文件正文还没有按 ENGLISH.md 补英文（小标题的英文名、正文的英文规则句、图表和提示框里的英文），这次新增的段落、两张图和提示框同样没有；加 --english 运行检查会逐条提示。留给全书补英文的那一轮统一处理。「加州的行政索赔程序」框里的对照表沿用原状，没有“表：标题”一行。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "B.2(c) 加州框 `Cal. Penal Code § 490.5(f)`：中文写“正在或已经非法拿走店内商品”，英文按检索摘要（CACI 1409 与两家律所页面互相印证）写成 attempting to unlawfully take or has unlawfully taken merchandise from the premises。“正在”与 attempting 略有出入，没有当作错误改中文；官方条文在本环境打不开，需对照原文复核。",
+   "B.4 三个加州框里《政府索赔法》各条（`Cal. Gov. Code §§ 815, 815.2, 815.6, 818, 820, 820.2, 820.4, 820.8, 821.6, 825, 830, 835, 835.2, 845, 945.4, 950.2, 995, 995.2`）的英文都是转述，没有加引号，也没能对照官方原文。dangerous condition 四要件（含 proximately caused）、mandatory duty 与 reasonable diligence、discretion ... whether or not abused、even maliciously and without probable cause、actual fraud, corruption, or actual malice 这几处贴近条文用语，建议复核。",
+   "加州行政索赔期限（`§ 911.2` 6 个月和 1 年、`§ 912.4` 45 天、`§ 945.6` 6 个月和 2 年）：检索摘要显示 2025–26 会期的 AB 614（拟把期限统一为 1 年）已在 2026 年 2 月失效，没有成为法律，现行期限与中文一致；没有查到 2026 年另有修正，但依据只有检索摘要。另外 `§ 911.2` 的 6 个月一档还包括 growing crops，中文没有写，英文也就没有写。",
+   "B.3 加州框 `Cal. Penal Code § 837`：三种情形按条文大意转述（a public offense committed or attempted in his presence；a felony, although not in his presence；a felony has in fact been committed and reasonable cause），没有对照官方原文。",
+   "B.4 加州框 *Gibson v. Gibson* 的标准 ordinarily reasonable and prudent parent ... in similar circumstances 按通行引述写出，没有核对判决原文。",
+   "《第二次重述》各条的英文（同意 §§ 892–892D，紧急避险 §§ 196–197，自卫与保护他人 §§ 63–76，保护财产与机械装置 §§ 77–85，取回动产 §§ 100–106，店主特权 § 120A，逮捕与制止犯罪，管教 §§ 147–150）在 LII 上查不到原文，都是按通行表述转述，没有加引号。B.1(a) 规则框第一句和 B.2(c) 规则框与重述原文很接近，可以顺带核对。",
+   "B.1(a) 注释框关于《第三次重述》的一句（presumed consent 对应合乎社会习惯的接触；紧急情况另按 emergency doctrine 处理）是按对 Restatement (Third) of Torts: Intentional Torts to Persons 的了解写的，没能核对原文。",
+   "术语：实际损害一律写 actual harm（依术语表）；样章 exemplar-en.md 用的是 actual damages，统稿时需要定一个。",
+   "术语：侵入者在正文里标注为 trespasser（依术语表），但保护财产部分的英文规则句里用的是 intruder（重述的说法）。两个词在这里指同一类人，是否统一请复核。",
+   "术语：合理怀疑写 reasonable suspicion / reasonably suspects（店主特权的条件、私人逮捕）。B.2(c) 规则框的中文是“合理地相信”，英文相应写 reasonably believes（也是重述 § 120A 的用语），正文条件处写 reasonable suspicion，两处不同是跟着中文走的。",
+   "术语一一对应有两处不够严格，因为中文已定稿没有动：“合理的拘禁”（B.2(a)）和“合理的拘束”（B.3 管教）都标注 reasonable confinement；书店流程图里“核对收据”一步标的是 investigation（正文里 investigation 对应“调查”）。",
+   "术语表 Breach of the Peace 的译名是“扰乱治安的行为”，本章中文用的是“破坏治安的行为”。英文一致，中文译名留给统稿处理。",
+   "B.4 末尾注释框“因年龄而缺乏判断能力”：加州考纲这一项的正式英文名称没有核对到，所以只写了一行规则句（Age is not an independent immunity ...），没有给这个名称配英文。",
+   "句长：B.2、B.2(a)、B.4 第一条这三个规则框的英文是三句，沿用原有规则框的三句结构（对应中文的三句），没有压成两句。另有几条列举式的英文句单句在 45 到 66 个词之间（FTCA 四项例外、加州雇员四项豁免、危险状况四要件、武力上限、警察逮捕、店主特权五个条件），都在检查脚本 520 字符的上限以内，若嫌长可以再拆。",
+   "《第二次重述》各条（§§ 892–892D、63–85、100–106、119–121、120A、143、147、196–197）和《第三次重述》presumed consent、emergency doctrine 的表述在 LII 上查不到原文，只能凭记忆核对。内容与通行表述一致，英文都没有加引号。",
+   "加州法条只能靠检索摘要核对。有两处以上来源印证并据以改动正文的是：Penal Code § 490.5(f)(1)、Gov. Code § 820.8 第二句、§ 821.6（within the scope of his employment）、§ 911.2（growing crops）。其余各条（Gov. Code §§ 815、815.2、815.6、818、820、820.2、820.4、825、830、835、835.2、845、912.4、945.4、945.6、950.2、995、995.2，Penal Code § 837）与通说一致，没有对照官方原文。",
+   "近年修正：AB 614（2025–26 会期，拟把索赔期限统一为 1 年）在 LegiScan 上显示 2026 年 2 月 2 日 Failed；§ 911.2 最近一次修正仍是 Stats. 2016, ch. 31；2024 年零售盗窃一揽子立法（2025 年 1 月 1 日生效）没有改 § 490.5。没有查到 2026 年通过、2027 年 1 月 1 日生效的修正，但依据都是二手来源，建议在 leginfo 上复核一次。",
+   "Gibson v. Gibson 的标准（ordinarily reasonable and prudent parent ... in similar circumstances）与通行引述一致，没有核对判决原文。",
+   "第 64–66 行新加的一句只说原告须使请求落在放弃主权豁免的范围之内。FTCA 各项例外（尤其裁量性职能例外）由哪一方证明，各巡回法院不一致，正文没有表态。",
+   "店主特权的第一个条件保留“合理怀疑 / reasonable suspicion”并加了衔接句。统稿如果决定统一为“合理相信 / reasonable belief”或“合理嫌疑”，要改的位置（现行号）：图 B-20 第一项（1292）、第 1304 行列表项、第 1310 行英文、图 B-21 起点（1341）、第 1366 行英文、表 B-5 两格（1372–1373）、第 1380 行英文。",
+   "实际损害：本章按术语表写 actual harm，样章 exemplar-en.md 用 actual damages，统稿时定一个。",
+   "侵入者：标注按术语表写 trespasser；保护财产部分的英文规则句沿用重述的 intrusion / intruder，没有改成 trespasser。两个词在这里指同一类人。",
+   "图表：figshots 仍对图 B-24（FTCA 四层规则）报“文字过长”。字数在 AUTHORING 的限制以内，电脑上一行排下，手机正常，图表编辑也没有提，没有改。另外，5 项条件的 elements 图结论框掉到第二行，个别说明在电脑上把词拆到两行（图 B-8 的说明、图 B-13 的“内不 / 必退避”、表 B-7 的“非法拘 / 禁”），属于阅读器排版的共性问题，在内容文件里改不掉。",
+   "句数：B.1、B.2、B.2(a)、B.4 规则框的英文仍是三句，对应中文的三句。店主特权条件句（约 62 词）和加州雇员豁免句（80 词）是带编号的列举句，都在 520 字符以内。要严格按“一到两句”“每句不超过 35 词”，需要统稿人决定怎样取舍。"
+  ],
+  "en_open": [
+   "加州法条只按检索摘要核对，没有看到 leginfo 官方原文。摘要引到原文、与正文一致的有：Gov. Code §§ 815.2(a)(b)、815.6、818、820.4、820.8、821.6、825、830(a)、835、835.2、845、911.2、912.4、945.6、995.2，Penal Code §§ 490.5(f)、837（§ 837 另有 LII Wex 的引文）。只有概括性印证的有：§§ 815、820、820.2、945.4、950.2、995。没有发现不一致。",
+   "2026 年新法：AB 2529（Stats. 2026, ch. 618，2026 年 9 月 27 日入册）修改 Gov. Code § 910.2，要求索赔书附一份“内容属实”的声明（多个来源一致；生效日没有查到，按常规应为 2027 年 1 月 1 日；一个来源说它还改了《民事诉讼法典》，未能证实）。本章没有讲索赔书的内容，现有表述不受影响，所以没有动正文。是否在“加州的行政索赔程序”框里补一句，请后续核对环节决定。",
+   "其他近年修正：AB 614（拟把索赔期限统一为 1 年）2026 年 1 月 31 日失效，§§ 911.2、945.6 的期限未变；Penal Code § 837 没有查到修正；§ 490.5 的修正沿革没有查到，(f) 款的表述与多个二手来源一致；AB 2943（2024）改的是 § 836（警察对店内行窃的无令状逮捕），本章没有讲加州的 § 836。",
+   "《第二次重述》各条（§§ 892–892D、63–85、100–106、116、119–121、120A、131、140–143、147–155、196–198、895D）和《第三次重述》的 presumed consent、emergency doctrine 在 LII 上没有原文，只能凭记忆核对，英文都没有加引号。",
+   "加州判例：Self、Klein、Gibson（废除豁免）、Malloy、Caldwell（§ 820.2 及于基本政策决定）、Leon（§ 821.6 限于恶意控告）有检索摘要印证；Gibson 的标准原话 ordinarily reasonable and prudent parent 和 Johnson v. State of California 的案情没有查到原文，凭记忆认为无误。",
+   "imminent 在本章标注了两个中文：第 74 行“迫在眉睫（imminent）”，第 820 行“即将发生（imminent）”（术语表是“即将发生”）。第 74 行的写法是 integrity 审稿人指定的改法，而且改它要动中文原文，我没有动，留给统稿。",
+   "店主特权里“合理怀疑（reasonable suspicion）”与规则框“合理地相信（reasonably believes）”并用，上一轮在第 1304 行加了一句说明两者指同一条件。我认为可以保留，译名见术语表第 7 条。",
+   "长度：B.1、B.2、B.2(a)、B.4 规则框的英文各有三句（ENGLISH.md 写“一到两句”），另有约 23 个列举句超过 35 个词。都在 520 字符以内，拆开或删减会丢要件，我没有动；第 1847 行 518 字符，已到上限。",
+   "FTCA 各项例外由哪一方证明，各巡回法院有分歧。第 66、68 行只说原告须使请求落在放弃豁免的范围之内，没有表态，我认为这个概括程度可以接受。",
+   "图表渲染的共性问题不在本文件里能改的范围：窄框里两个字的词被拆行（图 B-8、B-13、B-20、表 B-7），五项的 elements 图在电脑上结论框掉到第二行（图 B-20）。"
+  ],
+  "glossary": [
+   {
+    "zh": "公职人员",
+    "old": "Public Official",
+    "en": "Public Officer（新增一条，与 Public Official 并存）",
+    "reason": "术语表只有 Public Official，是诽谤里的公职人员。本章 B.4 讲官员个人豁免，用的是 Restatement (Second) § 895D 的 public officer，I-1 也写 public officer or employee。建议增加 Public Officer 一条并注明用于豁免，统稿时不要把 B.4 改成 public official。"
+   },
+   {
+    "zh": "私人逮捕",
+    "en": "Citizen's Arrest",
+    "reason": "术语表没有这一条。本章原来有 private arrest、citizen's arrest、arrest by a private person 三种写法，已统一为 citizen's arrest，建议新增以固定下来。"
+   },
+   {
+    "zh": "拘禁",
+    "en": "Confinement",
+    "reason": "术语表只有 False Imprisonment 非法拘禁，没有 confinement。本章原来“拘禁”“拘束”并用，已按 A-1 统一为“拘禁”，建议新增。"
+   },
+   {
+    "zh": "合理怀疑",
+    "en": "Reasonable Suspicion",
+    "reason": "torts.tsv 没有这一条。criminal.tsv 把 Reasonable Suspicion 定为“合理嫌疑”，全书“合理怀疑”又多用于 beyond a reasonable doubt（排除合理怀疑）。本章店主特权和逮捕部分把 reasonable suspicion / reasonably suspects 写作“合理怀疑”。请统稿人决定侵权法里的译名并增补术语表。"
+   },
+   {
+    "zh": "为他人防卫",
+    "old": "Defense of Others",
+    "en": "Defense of Others",
+    "reason": "英文不用改，要改的是中文。大纲固定标题和本章全文用“保护他人”（B.2(a)“自卫、保护他人与保护财产”），torts.tsv 是“为他人防卫”（criminal.tsv 和刑法 F-1 沿用）。侵权法术语表的中文建议改为“保护他人”，或由统稿人决定两科是否统一。"
+   },
+   {
+    "zh": "防卫财产",
+    "old": "Defense of Property",
+    "en": "Defense of Property",
+    "reason": "同上：英文不变，中文与大纲标题“保护财产”不一致，建议术语表改为“保护财产”。"
+   },
+   {
+    "zh": "防止犯罪",
+    "old": "Prevention of Crime",
+    "en": "Prevention of Crime",
+    "reason": "同上：英文不变，大纲 B.3 标题和本章全文用“制止犯罪”，建议术语表改为“制止犯罪”。"
+   },
+   {
+    "zh": "公职人员",
+    "old": "Public Official",
+    "en": "Public Officer",
+    "reason": "是新增一条，不是替换。B.4 讲官员个人豁免，用 Restatement (Second) § 895D 的 public officer，本章 6 处一致；术语表的 Public Official 是诽谤法上的术语（A-1、A-2、H-1、H-2 在用），应保留。两个英文现在共用“公职人员”一个中文，统稿时决定是否区分中文，不要把 B.4 改成 public official。沿用上一轮修订人的意见，我同意。"
+   },
+   {
+    "zh": "私人逮捕",
+    "en": "Citizen's Arrest",
+    "reason": "术语表没有这一条。本章已统一为 citizen's arrest（小标题、表、易错点、英文句），建议新增固定下来。"
+   },
+   {
+    "zh": "拘禁",
+    "en": "Confinement",
+    "reason": "术语表只有 False Imprisonment 非法拘禁，没有 confinement。本章已把“拘束”统一为“拘禁”（管教、保护他人），建议新增。"
+   },
+   {
+    "zh": "合理怀疑",
+    "en": "Reasonable Suspicion",
+    "reason": "torts.tsv 没有这一条，criminal.tsv 把 Reasonable Suspicion 定为“合理嫌疑”，“合理怀疑”在全书又多用于 beyond a reasonable doubt。本章店主特权和逮捕部分写作“合理怀疑（reasonable suspicion / reasonably suspects）”。请统稿人决定侵权法里的译名并增补。"
+   },
+   {
+    "zh": "紧追",
+    "en": "Fresh Pursuit",
+    "reason": "术语表没有这一条。它是取回动产的时间要件，本章正文、图 B-18、图 B-19 和英文句都用 fresh pursuit，建议新增。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 132,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "C-1": {
   "stages": [
@@ -205,7 +506,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "C.3 加州框新增的半句：承运人防范其他乘客的袭击，适用 Cal. Civ. Code § 2100 的最大限度注意（Lopez v. Southern California Rapid Transit District, 1985）。这是按法律意见第 2 条的依据补的，审稿人和我都是凭记忆，LII 没有加州法原文，请对照原文确认。",
@@ -258,14 +565,62 @@
     "change": "术语表现有 Bailee 受寄人、Bailment 寄托，没有寄托人一侧的条目。建议新增四行（制表符分隔）：“Bailor\t寄托人”“Gratuitous Bailor\t无偿寄托人”“Bailor for Hire\t有偿寄托人”“Commercial Lessor\t商业出租人”。C-1 的 C.6 和 F-1 的 F.3、J-1 的 J.1(d) 已按这些译名使用，terms.mjs 未报不一致。"
    }
   ],
-  "recheck_open": [],
+  "recheck_open": [
+   "检索额度在核对中途用完，下面两项没能做最后一步确认。`CACI No. 1224`：检索摘要（Justia、CrowdSourceLawyers）印证了两段可选文字，即有偿出租的须检查、使其安全并警告已知危险，无偿出借的只须就已知缺陷警告；但 Justia 页面是 2020 年 5 月的修订本，没有对照 2026 年版司法委员会的正式文本确认编号和措辞未变。",
+   "`Cal. Civ. Code §§ 1893、1955`：没有发现 2025、2026 年的修正（§ 1955 列出的最近一次修正是 1982 年，一个来源标注 2025 年 10 月核对；§ 1893 一个来源标注 2026 年现行），但没能专门检索 2026 年通过、2027 年 1 月 1 日生效的修正，建议到 leginfo 复核一次。",
+   "`Restatement (Second) of Torts § 392` 的例子“船东把吊具交给前来卸货的装卸工使用”：§ 392 的条文内容已由判例引文印证，但没有查到重述的评注或示例来印证这个例子本身。它与联邦最高法院 *Scindia Steam Navigation Co. v. De los Santos*（451 U.S. 156，已在 Cornell LII 核对）所说的船东交付船舶设备时的合理注意义务一致，所以保留。如果担心读者联想到海事法的特别规则，可以换成陆上的例子，例如总承包商把脚手架交给分包商的工人使用。",
+   "`Restatement (Second) of Torts § 12` 对 reason to know 与 should know 的区分，以及 § 405 的条文，只查到判例引文和二手资料，评注原文没有查到；正文的表述与通说一致，未改。",
+   "术语表 content/glossary/torts.tsv 只有 Bailee、Bailment，没有 Bailor（寄托人）、gratuitous bailor（无偿寄托人）、bailor for hire（有偿寄托人）、commercial lessor（商业出租人）。本次只能改 C-1.md，没有补；F-1.md、D-1.md、J-1.md 里这几个词的译名与本文件一致。",
+   "C.6 的规则框仍只写承运人、搭乘者和受寄人三项，没有寄托人一侧的义务。节标题和英文名都没有变，规则框又限一两句，所以没有加；是否在规则框里补一句，由统稿时决定。",
+   "本文件还没有做英文补全：加上 --english 检查有 43 处错误，都是原有的小标题缺英文名、加州框缺英文句之类。新增的小标题“寄托人的义务”同样没有英文名，与本文件其他小标题一致，留给全书补英文时一并处理。",
+   "核对期间有别的进程在做提交（检查点），所以 git diff 先后只显示我的部分改动；文件里七处改动都在，最后一次检查通过。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "C.2「未出生的孩子」：\"Most states allow the action only if the fetus was viable when injured; a minority require live birth and allow no action for a stillbirth\" 是照中文原文写的。现在另有一些州不论有无生存能力都允许就胎儿死亡提起不法致死之诉，中文没有提到，“多数州”这一概括未能核对。",
+   "C.3「自愿着手的救助」：Restatement (Third) § 44 的用语 \"imminent peril of serious physical harm\"、\"reasonable care with regard to that peril\" 凭记忆转述（未加引号），LII 和搜索都查不到原文。此处中文“人身伤害”对应 physical harm，而全文其他地方“人身伤害”标注为 personal injury。",
+   "Restatement 各条的英文（R2 Torts §§ 314A、316–319、321–324A、388、390、392、405、408、869，R2 Agency § 214）都是凭记忆按通说转述，未加引号，没有读到原文；只有 R3 § 3 的三个因素在 Cornell Wex 上核对过。",
+   "C.2 Palsgraf：\"the risk reasonably to be perceived defines the duty\"（Cardozo）和 \"a duty to the world at large\"（Andrews）是两份意见的常见表述，LII 没有该案原文，未加引号。",
+   "C.4：Tarasoff 义务的标注 \"a serious danger of violence to an identifiable victim\" 是按中文转述，不是判决或 Cal. Civ. Code § 43.92 的原话。",
+   "同一中文“恣意、故意的不当行为”有两种英文：C.6 搭乘者法处写 willful and wanton misconduct（沿用原规则框，与 Wex 的 guest statute 条目一致），C.3 加州好撒玛利亚人法处写 willful or wanton misconduct（§ 1799.102 的用语）。统稿时需要定一个。",
+   "“最高注意”全文写 highest degree of care，加州 § 2100 的“最大限度注意”写 utmost care。其他文件如果把“最高注意”标成 utmost care，需要统稿。",
+   "章导语「题目没有说明时的默认规则」：NCBE 大纲的表述（principles of general applicability；joint and several liability, with pure comparative negligence）凭记忆转述，没有核对大纲原文。",
+   "加州判例（Brown v. USA Taekwondo、Regents、Lopez、Ann M.、Sharon P.、Delgado、Morris、Castaneda、Cabral、Bashi、Gregory v. Cott、Gomez、Brown v. Merlo、McNeal v. Greenberg）和 CACI No. 1224 的英文规则句都是按中文原文转述，没有读到判决原文；Gomez、Justus、Bashi 的结论和 CACI 1224 的标题只在搜索摘要里得到印证。",
+   "加州法条原文打不开。Civ. Code §§ 41、43.1、1846、1852、1886、1893、1928、1955、2096、2100，Health & Safety Code § 1799.102，Evid. Code §§ 646、669 的关键用语（utmost care and diligence、slight care、great care、person of unsound mind、deemed an existing person、gross negligence or willful or wanton misconduct、term of more than 20 days 等）与 WebSearch 摘要里两个以上来源一致，正文一律转述、未加引号。§ 1714(a) 的转述和 § 1955 里 \"fit for the purpose\" 一句没有查到摘要，凭记忆写。",
+   "C.6「越权使用与误交付」：\"strictly liable\"（越权使用）、\"liable to the bailor for conversion\"、\"involuntary bailee ... only if negligent\" 按通说写成，没有找到可以核对的一手来源。",
+   "译法选择需要统稿确认：“疏于管束”写 negligent failure to control（为与“过失监督 negligent supervision”区分）；“普通过失”“一般过失”都写 ordinary negligence；“住客”写 guest（innkeeper and guest），与搭乘者法里的 guest（免费搭乘者 nonpaying guest）是同一个英文词；不法致死处的“近亲属”没有用术语表的 immediate family。",
+   "C.6 标题的英文只在 C-1.md 里改了。content/outline/torts.txt 和 content/skeleton.json 里仍是 Passengers；syncoutline.mjs torts 的试运行已列出这一处差异，需统稿人加 --write 同步。",
+   "图 C-1（章首结构图）第三个子节点的说明加了 seller of real property 之后，电脑上折成两行，断在“不动 / 产出卖人”中间。试过把三个中文放前、英文放后，结果拆成“房 / 东”，更差；把英文缩成 seller of land 可以断在顿号处，但与 C.12 标题 Sellers of Real Property 不一致，没有采用。留给渲染器统一处理中文词拆行时解决。",
+   "content/torts/C-4.md 的 C.18(a) 加州框（第 582–587 行附近）仍写“按一般规则……交给陪审团 / Unlike the general approach”，与本文件第 721 行改后的说法不一致，需统稿时一并改。",
+   "第 721 行“不少其他州”和第 341 行“多数州……其中一些州……少数州”都没有可靠的各州统计可核对，正文没有写数字。",
+   "extraordinary care 作为寄托最高一档的术语按通说写，LII 的 Wex 没有相应词条。图 C-17 最高一档仍把承运人和仅受寄人受益的寄托并在“最高注意 highest degree of care”之下。",
+   "Restatement 各条（R2 Torts §§ 314A、316–319、321–324A、388、390、392、405、408、869，R2 Agency § 214，R3 §§ 3、7、40、41、44）、Palsgraf 的两句、Tarasoff 的括注都是转述、未加引号；我逐条对过，没有发现出入，但原文在这个环境里打不开。§ 44 的 serious physical harm 对应“严重人身伤害”，而别处“人身伤害”标注 personal injury，保留未动。",
+   "加州法条（Civ. Code §§ 41、43.1、1714、1846、1852、1886、1893、1928、1955、2096、2100，H&S § 1799.102，Evid. §§ 646、669）和加州判例的转述没有发现出入，也没有发现 2025–2026 年修正的线索，但都没有读到原文。CACI No. 1224 同时包含有偿出租和无偿出借两项标准这一点没有核对。",
+   "需统稿决定的译名：（1）willful and wanton misconduct（搭乘者法）与 willful or wanton misconduct（§ 1799.102）对应同一个中文“恣意、故意的不当行为”；（2）本文件“最高注意”是 highest degree of care、“最大限度注意”是 utmost care，而 I-1.md 写“最高注意（utmost care）”；（3）guest 同时对应“住客”和“搭乘者”；（4）“疏于管束 negligent failure to control”与 A-2.md 的“过失监督 negligent supervision”；（5）A-1.md 仍用“推断”；（6）术语表没有 ordinary negligence（普通过失）、slight care（低度注意）、extraordinary care 的条目。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "通行说法是 reasonably prudent person；本文件规则框和正文、本科目 A-2、D-1、H-1、J-2 都这样写，正文里已没有 reasonable prudent person（content/glossary/torts.tsv 第 260 行）。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 112,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "C-2": {
   "stages": [
@@ -276,7 +631,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "加州不当怀孕三案的判旨归属已按法律意见改正，但只能凭记忆核对：Custodio v. Bauer (1967) 251 Cal.App.2d 303 认定抚养费属于可以请求的损害；Stills v. Gratton (1976) 55 Cal.App.3d 698 和 Morris v. Frudenfeld (1982) 135 Cal.App.3d 23 适用利益抵扣。Cornell 不收录加州上诉法院判例，建议对照判决原文复核。",
@@ -318,14 +679,57 @@
     "change": "提要是脚本生成的（content/_source/_scripts/digest.mjs），C.8 一段已经过时：规则一行应为「专业人员和行业技工提供服务时，须具备并运用……」及新的英文；「[图 tree] 专业人员适用的注意标准」应为「专业人员与行业技工适用的注意标准」；「律师等其他专业人员」之后多了小标题「行业技工」和例题「更换配电箱的电工」。重新生成即可。"
    }
   ],
-  "recheck_open": [],
+  "recheck_open": [
+   "核对的依据和限度：其余改动（规则框中文、开头一句、树状图、自称技能更高的规则、专家证言取决于是否超出陪审团常识、例题“更换配电箱的电工”的结论和理由、易错点末句）核对后没有发现错误，与 C-1.md 的 C.5（新手不降低标准、The T.J. Hooper、三种外部标准的表）一致；树状图重新渲染过，电脑和手机两种宽度都没有量得出来的问题。`Restatement (Second) of Torts § 299A` 的原文和评注 LII 不收录，无法打开。条文标题和评注 b 列举的行业（airplane pilot, precision machinist, electrician, carpenter, blacksmith, plumber）由检索摘要里多份判决的引文印证，与正文一致：[Dakter v. Cavallino](https://www.courtlistener.com/opinion/2815199/ronald-j-dakter-v-dale-l-cavallino/)、[Invacare Corp. v. Sperry Corp.](https://law.justia.com/cases/federal/district-courts/FSupp/612/448/1575495/)、[George B. Gilmore Co. v. Garrett](https://law.justia.com/cases/mississippi/supreme-court/1991/07-ca-59155-1.html)、[Evans v. Hood Corp.](https://www.courtlistener.com/opinion/5813426/evans-v-hood-corp/)、[OpenCasebook § 299A](https://opencasebook.org/casebooks/4643-tobia-torts-2022/resources/4.3.5-restatement-2d-299a-undertaking-in-profession-or-trade/)。“表明技能较高或较低”的规则和“不是行业平均水平”的评注没有看到原文，按通说核对。这些页面本身打不开，只看了检索摘要。",
+   "行业技工同行的习惯做法“一般只是合理注意的证据”（“行业技工”第四段和易错点末句）：没有查到直接针对行业技工的来源，本轮的检索额度中途用完，没有能再查。正文保留原写法和“一般”的限定，依据是一般规则：习惯做法不决定结论（The T.J. Hooper，第二次重述关于习惯做法的规则把行业也包括在内），习惯做法即标准是法院对医疗等专业的特别处理。检索摘要只印证了一般规则、医疗过失的例外，以及电气工程这类技术性行业通常需要专家证言、明显的疏失适用常识例外：[Statistics, Not Experts](https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=12463&context=journal_articles)、[The T.J. Hooper 案例摘要](https://www.casebriefs.com/blog/law/torts/torts-keyed-to-dobbs/negligence-the-breach-or-negligence-element-of-the-negligence-case/the-t-j-hooper/)、[堪萨斯州上诉法院电气承包商案](https://law.justia.com/cases/kansas/court-of-appeals/2000/84528.html)、[IRMI 关于常识例外的文章](https://www.irmi.com/articles/expert-commentary/expert-required-unless-common-knowledge-exception-applies)。建议终审时对照 Dobbs 或 Prosser & Keeton 关于习惯做法和专业标准的章节再核一次。",
+   "本节原有的“专业过失中，本行业公认的做法一般就是注意标准”是传统规则，新增的第四段和易错点以它为前提。检索摘要显示，美国法学会 2024 年通过的《侵权法第三次重述：医疗过失》§ 5 改以合格的医疗为标准，习惯做法只是重要参考、不再当然决定结论：[UNLV 卫生法教材第 4.B.1 章](https://law.unlv.edu/book/health-law/10th-edition/chapter-4b1-custom-based-standard-care)、[Peters, Southwestern Law Review](https://www.swlaw.edu/sites/default/files/2024-05/Article%209_Peters.pdf)。只看到这两处二手来源的摘要，没有看到重述原文，重述也不等于各州现行法，正文没有改。是否在 C.8 加一条说明，需要决定。",
+   "只许修改本文件，下面几处相关内容没有动：content/glossary/torts.tsv 没有“行业技工 tradesperson”和 skilled trade 的条目；C-1.md 的分析顺序（列举“专业人员”的一句）和 C.5 的“以专业身份执业的人适用 C.8 的标准”没有提到行业技工。content/_source/torts/digest.txt 和已生成的 subjects/torts.html、search/torts.json 里还是旧的规则框文字，要等重新生成。",
+   "英文层：新小标题“行业技工”没有英文名，新增段落和易错点没有英文规则句，与本文件尚未补英文的现状一致，留给补英文环节。届时正文英文的用语应与规则框一致（a profession or skilled trade；normally possessed by members of that profession or trade in good standing）。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "加州法条只凭检索摘要核对，没有看到官方原文，正文一律转述、不加引号：Cal. Civ. Code § 43.92（“a serious threat of physical violence against a reasonably identifiable victim”；合理努力通知受害人和执法机关即履行义务）、Cal. Evid. Code § 1024（“reasonable cause to believe … dangerous to himself or to the person or property of another … disclosure is necessary to prevent the danger”）、Cal. Civ. Code § 43.6、§ 846（“willful or malicious failure to guard or warn against a danger”）、§ 1714。检索没有发现 2025/2026 年的修订，但不能完全排除。",
+   "加州判例的英文表述凭通说转述，未能核对判决原文（LII 上没有）：Cobbs v. Grant（reasonable patient standard；客观因果关系）、Truman v. Thomas（the risks of refusing a recommended test or treatment）、Moore v. Regents（personal research or economic interest）、Turpin v. Sortini（extraordinary expenses, no general damages）、Custodio v. Bauer / Stills v. Gratton / Morris v. Frudenfeld、Ewing v. Goldstein、Thompson v. County of Alameda、Ortega v. Kmart（failure to inspect within a reasonable time 可推断 constructive notice）、Rowland v. Christian 七项因素（英文作了压缩：closeness of connection, moral blame, the burden of a duty 等）。",
+   "Tarasoff 的名句 “the protective privilege ends where the public peril begins” 凭记忆写入（C.8(a) 正文括注和英文规则句），未加引号，建议对照判决原文；C.8(a) 规则框把原句的 “the intended victim” 改为 “the identifiable potential victim”，以对应中文“可以识别的潜在受害人”。",
+   "重述条文均为转述，未逐字核对：Restatement (Second) of Torts §§ 283A、299A、316、329–343B、382–384、339（§ 339 五项要件已在 LII Wex 核对）；Restatement (Third) § 10（5 岁）和 §§ 51–52。公然的侵入者一句写作 “not to injure them willfully or wantonly”，重述原文是 “intentional, willful, or wanton”，中文是“故意或恣意”。",
+   "七岁规则的英文界线 “a child under 7 … between 7 and 14 … 14 or older” 与 “rebuttably presumed incapable / presumed capable” 按中文写，各州对 14 岁本身归哪一档说法不一。",
+   "行业技工一节（C.8）关于习惯做法的规则句：“whether a practice common in the trade is safe enough is generally governed by the ordinary negligence rule … as in The T.J. Hooper” 按中文定稿转述；这一区分（专业人员的公认做法即标准，技工的习惯做法只是证据）是概括性说法，建议复核。",
+   "术语的英文选择需要复核是否为最通行的说法：“two schools of thought doctrine”（两种学派规则）、“decision causation / injury causation”、“case within a case”、“members … in good standing”、“Partial Abolition / Full Abolition”（图中两栏标题）、“status-based rules”、“others who enter under public authority”（其他因公进入的人）、“foreign substance”（地面异物）、“allurement requirement”（吸引的要求）、“child-rearing costs”、“fail to control the child”（不加管束）。",
+   "ABA Model Rule 1.6(b)(1) 的用语 “reasonably certain death or substantial bodily harm” 凭记忆写入括注，LII 上无法核对。",
+   "Anjou v. Boston Elevated Railway Co. 的香蕉皮描述 “black, dry, gritty, and flattened … for a considerable time”、Stout 案 “unlocked turntable” 按中文和通行案例摘要写；Stout（6 岁、维持原告胜诉判决）和 Britt（进入之后才到毒水池）已在 LII 判决原文核对，Anjou 未能核对原文。",
+   "应试提示类英文句按中文照写，属于对出题习惯的概括：“On the MBE, a specialist is always held to the national standard”、“On the MBE, apply the Tarasoff rule”、“pure comparative negligence … the MBE default”、“the Third Restatement, which the MBE generally follows”（5 岁）。",
+   "不当怀孕的英文句补上了中文里的“有的法院把终止妊娠的手术失败、孩子健康出生的案件也归入这一诉讼”（some courts include a failed abortion followed by the birth of a healthy child）；先天缺陷与绝育过失无关时额外费用的处理（“outside the risk created by the negligent sterilization, unless the physician knew …”）各州不一，按中文转述。",
+   "content/torts/A-2.md 第 1317 行的英文规则句里也写着 under the minority rule of sevens a child under 7 is conclusively incapable，与本文件改正前的说法相同，应改为 conclusively presumed incapable。这次只能改 C-2.md，那一处没有动。",
+   "加州法条（Civ. Code § 43.92、§ 43.6、§ 846、§ 1714，Evid. Code § 1024）只凭检索摘要核对，看不到官方原文；没有发现 2025、2026 年的修正，但不能完全排除。正文仍是转述，不加引号。",
+   "加州判例（Cobbs、Truman、Moore、Turpin、Custodio、Stills、Morris、Ewing、Thompson、Ortega、Rowland）和 Anjou 的表述与通说一致，但 LII 上没有原文，未能逐字核对。Tarasoff 的名句 the protective privilege ends where the public peril begins 和 ABA Model Rule 1.6(b)(1) 的用语 reasonably certain death or substantial bodily harm 与我记得的原文一致，同样未能对照原文。",
+   "重述条文都是转述。公然的侵入者一句英文写作 willfully or wantonly（中文是“故意或恣意”），Restatement (Third) § 52 的原文是 intentional, willful, or wanton；为了中英文项数一致没有改。",
+   "七岁规则里 14 岁本身归哪一档，各州说法不一；正文和新图按“7 岁至 14 岁、14 岁以上”写。",
+   "“专业人员的公认做法就是标准，行业技工的习惯做法只是证据”是概括性的说法，各州对技工案件的处理不完全一致；它现在又画进了新图“习惯做法的分量”，图里保留了“一般”的限定。",
+   "英文句长：integrity 列出的其余二十多条含 40 词以上句子的英文行，按其意见没有动；如果全章要向样章的长度靠拢，需要另行逐条压缩。规则框里不当出生一句仍有 42 词（要件齐全，没有再拆）。",
+   "下列问题出在渲染器，稿子解决不了：手机上流程图的出口框和主干分不清；text-wrap: balance 把中文词拆开（多张图的标题，以及“保护义务的判断顺序”第四个节点灰字里的“受害/人”）；elements 图的“=”挂在行末；tree 图根节点的英文在电脑上折成短行。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "医生标准",
+    "en": "Reasonable Physician Standard",
+    "reason": "术语表里现在没有这一条，建议新增。知情同意中披露范围的这一标准，通行的名称是 reasonable physician standard（与 reasonable patient standard 成对），professional standard 只作别称。本文件原来用 professional standard 同时标注 C.8 的“专业标准”和 C.9 的“医生标准”，现在 C.9 统一写作“医生标准（reasonable physician standard，又称 professional standard）”，professional standard 只对应“专业标准”。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 135,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "C-3": {
   "stages": [
@@ -337,7 +741,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "C.13 加州框（/home/user/mbe/bar-study-notes/content/torts/C-3.md）：改后按占有和控制区分两种标准，租户占有和控制的部分适用“实际知道危险，并且有权利和能力排除”（Uccello v. Laudenslayer），房东自己控制的部分适用“知道或应当知道”（CACI No. 1006）。指示的编号和内容、判例的适用范围都凭记忆；LII 不收录加州陪审团指示和加州判例，没有联网核对。",
@@ -367,12 +777,63 @@
    "Restatement 的条文编号（第二次重述 §§ 288、288A、328D、353、357–359、363、373、377–379A、483、496F；第三次重述 §§ 14、15、17、27、29、30、40、54）在 Cornell 上查不到原文，只能凭通说核对，未发现出入。联邦最高法院三个判例（Sweeney v. Erving、Jesionowski v. Boston & Maine Railroad、Milwaukee & St. Paul Railway Co. v. Kellogg）已对照 Cornell 上的判决原文，正文的概括准确。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "C.16 加州框：检索摘要显示 CACI No. 430 的现行文字是 remote or trivial factor；中文“微不足道或者纯属理论上的影响”对应的是判例（Rutherford v. Owens-Illinois）的 more than negligible or theoretical。英文按中文写成 more than negligible or theoretical，没有加引号，引注位置与中文相同。是否改用 CACI 原文的说法，需要复核。",
+   "加州法条和陪审团指示都没能核对原文，全部是不加引号的转述：Evid. Code §§ 646、660、669（C.14、C.15 加州框）；Civ. Code § 1714(b)–(d) 和 Bus. & Prof. Code § 25602.1（C.16 加州框的供酒规则，obviously intoxicated minor、knows or should have known to be under 21）；CACI No. 1006（C.13）。检索摘要没有发现 § 1714、§ 25602.1 在 2025–2026 年有修正（§ 1714 最近一次是 2011 年 AB 1407），但依据只有摘要。",
+   "Restatement 条文按通说转述，没有核对原文：Restatement (Second) §§ 288、288A、328D、353、357、358、359、362、363、373、377–379A、483、496F；Restatement (Third) PEH §§ 14、15、17、27、29、30、40、54。其中 C.12 房东对土地外之人的三种情形（出租时已有的状况、约定修缮、租户的活动）与 §§ 377–379A 各条的对应，请复核。",
+   "判例的规则和事实凭记忆转述，没有加引号：Martin v. Herzog（negligence in itself）；Ybarra v. Spangard 的规则表述；Haft v. Lone Palm Hotel（neither the statutorily required lifeguard nor a warning sign；two unwitnessed drownings）；Hughes v. Lord Advocate（lit lamps beside an unattended manhole）；Reynolds 和 Zuchowicz 的因果推论；Anderson（natural force for which no one is responsible）。",
+   "译名选择：出卖人、买受人用 seller、buyer，房东、租户用 landlord、tenant，只在首次出现处注 seller or vendor、buyer or vendee、landlord or lessor、tenant or lessee，没有用重述的 vendor/vendee、lessor/lessee。“习惯做法”用 customary practice（重述用 custom）。C.12 图里 R3 § 54 的标签 Intermediate Rule 是自拟的。“同类犯罪”注 prior similar incidents，“相当因果关系”注 adequate causation，“百年不遇的特大洪水”注 a once-in-a-century flood。",
+   "术语表和跨文件的不一致，留待统稿：术语表 Zone of Foreseeable Harm 对应“可预见危险范围”，本文写“可预见的危险范围”，所以只在英文句里用了 zone of foreseeable harm，中文处没有括注。professional rescuers 在本文对应“职业救助者”，C-4、D-1 写“职业救援人员”。prior similar incidents 在 C-4 对应“同类事件”。",
+   "密度偏高的地方：C.15“多名被告”一个小标题下有 6 条正文英文句（该小标题近百行，含 Ybarra、先后控制、与选择责任的比较）。多段的加州框每段后各有一条（C.13、C.14 各 4 条，C.15、C.16 各 3 条）。如果要求每个加州框只留一条，需要合并。",
+   "超过 35 词的列举句：C.12 规则框第二句（519 字符，一句列两种情形）、C.12 房东对土地外之人的三种情形、C.13 规则框（六种例外）、C.13 为接纳公众而出租的三项条件、C.14 § 288 的三种目的、§ 288A 的五种免责事由、§ 669 的四项事实、C.15 规则框（三个要件）。C.15 引 Sweeney v. Erving 的一句和 C.16 加州框第一句也在 47–48 词。",
+   "图题在手机上断在汉字中间（审稿时的图 C-43、C-46、C-49、C-54、C-55、C-58；第 C 章其他文件改动后，这些图号现在各加 4）：要改渲染器，本文件没有动。figure 意见给的改法是 tools/lib/render.mjs 生成图题处用 capTitle 把中文标题和英文名各包一层 span，reader.css 加 .fig figcaption :is(.cap-zh, .cap-en) { display: inline-block; }。",
+   "表格孤字的样式改法（reader.css 加 .tbl td { text-wrap: pretty; }，以及三列表行名列加宽 .tbl.cols-3 tbody th { min-width: 9.6em; }）同样不在本文件范围内，留给统稿人决定。",
+   "figshots 仍有 4 张图带提示。图“事实自证的三种效力”是这次新出现的：加了 preponderance of the evidence 以后一格合计约 56 字宽（见第 1020 行的处理）。另外三张是原有的，图表审稿人没有提出，没有改：图“事实自证的三个要件”（约 50 字宽）、图“全麻烧伤案”（手机横向滚动 182px）、图“失语老人骨折案”（一个框过窄）。",
+   "加州资料只能靠检索摘要。B&P § 25602.1 的文字、CACI No. 430 的 remote or trivial、Haft 案法规“配备救生员或张贴告示”各有两个以上来源一致。Civ. Code § 1714(d) 的逐字条文和 Rutherford 一案 more than negligible or theoretical 的原文没有见到一手文本。Evid. Code §§ 646、660、669 和 CACI No. 1006 没有重新核对。没有发现 § 1714、§ 25602.1 在 2025–2026 年的修正，依据只有摘要。",
+   "Restatement 条文打不开原文，凭记忆核对：Second §§ 288(c)、288A、353(1)(b)、373、377–379A、451，Third §§ 15(d)、54。房东对土地外之人的三种情形与条文的对应（§ 379 出租时已有的状况、§ 378 约定修缮、§ 379A 租户的活动）与记忆一致。Sweeney v. Erving 和 Milwaukee & St. Paul Ry. v. Kellogg 的两处引文、Jesionowski 的规则已在 Cornell LII 上核对无误。",
+   "跨文件的不一致，留待统稿：（1）C.20（C-4.md）的英文还是 a licensee who sells or furnishes alcohol，本文件现在写 a person licensed or required to be licensed，建议把 C-4 对齐；（2）“职业救助者”（本文件）与“职业救援人员”（C-4、D-1、J-1、J-2），术语表没有 professional rescuer 一条；（3）prior similar incidents 在本文件对应“同类犯罪”，在 C-4 对应“同类事件”；（4）术语表“可预见危险范围”与 C-1、C-3 正文“可预见的危险范围”差一个“的”字。",
+   "仍有超过 35 词的列举句没有动：C.13 规则框（六种例外）、§ 288 的三种目的、§ 288A 的五种事由、§ 669 的四项事实、C.15 规则框等。这次新写的两句也偏长：C.16 三条特别规则那一行的第二句（55 词）和加州供酒例外一句（54 词）。要再拆短就得突破“一处一到两句”。",
+   "C.12 图里 Restatement (Third) § 54 的栏名 Intermediate Rule 是补英文的编辑自拟的描述，不是通行术语，保留未改。"
+  ],
+  "en_open": [
+   "免责事由的证明责任（第 654、662 行）：中文是“由违反法规的一方主张并举证”，英文现在写 raise the excuse and come forward with evidence of it，没有写说服责任。说服责任由谁承担各法域不一（加州 Evid. Code § 669(b) 由违反者以优势证据证明），多数规则在 Cornell LII 上查不到依据，没有猜。",
+   "Restatement 条文在 Cornell LII 上没有原文，只能凭记忆核对：Second §§ 288、288A、328D、353、357–363、365、368、371、373、377–379A、448–449、451、483、496F；Third §§ 14、15、17、27、29、30、40、54。§ 14（过失本身）、§ 15（免责事由）和事实自证传统三要件与 LII 的 Wex 条目一致；其余与记忆一致，未见原文。",
+   "加州资料只有检索摘要：Civ. Code § 1714(d)、B&P § 25602.1、Evid. Code §§ 646、660、669、CACI Nos. 430、1006、Haft v. Lone Palm Hotel、Rutherford v. Owens-Illinois（more than negligible or theoretical 的页码有 977、978 两种说法，正文没有写页码）。没有发现这些条文在 2025–2026 年的修正，依据只有摘要。",
+   "figshots 还有 3 张图带 ⚠，截图都看过，没有改。图 C-56“事实自证的三种效力”（文字过长，约 56 字宽）：text 和 note 各自在 AUTHORING 的上限之内，电脑上各占一行，手机上五行，没有截断或重叠；要消除提示只能把 preponderance of the evidence 挪出这一格，修改者把它放在 note 里的理由成立。图 C-57“全麻烧伤案”（手机横向滚动 182px）：relation 图，属于允许的例外。图 C-58“失语老人骨折案”（1 个框过窄）：电脑上五个事件都是一行，属误报。",
+   "手机上图题断在汉字中间、标签把词拆开（例如图 C-56 的“转移说／服责任”）是渲染器的共性问题（图题用了 text-wrap: balance），改本文件解决不了。修改者不采纳这条 figure 意见的理由成立；改法（tools/lib/render.mjs、reader.css）留给统稿人。",
+   "跨文件的不一致，留待统稿：（1）C-4.md C.20 加州框的英文还是 a licensee who sells or furnishes alcohol，本文件按 § 25602.1 写 a person licensed or required to be licensed；（2）“职业救助者”（本文件）与“职业救援人员”（C-4、D-1、J-1），术语表没有 professional rescuer 一条；（3）prior similar incidents 在本文件对应“同类犯罪”，在 C-4 对应“同类事件”；（4）本文件第 1262 行和 B-1 写“政府豁免（governmental immunity）”，术语表和 C.24 的标题是“政府侵权豁免 Governmental Tort Immunity”，两种英文都通行，本文件没有改；（5）术语表“可预见危险范围”与 C-1、C-3 正文“可预见的危险范围”差一个“的”字。",
+   "第 1321 行三条特别规则的英文是压缩的概括（519 字符）：市场份额责任没有写“被告须占相当份额”和“能证明自己没有销售致害产品的免责”，完整规则在 G.6。再补就超过“一处一到两句”和 520 字符的提示线，没有动。",
+   "仍有超过 35 词的列举句：C.13 规则框第二句（六种例外，57 词）、C.15 规则框（78 词）、§ 288 的三种目的、§ 288A 的五种事由、§ 669 的四项事实、第 1540 行加州供酒例外（61 词）。都是列举，再拆就要突破“一处一到两句”，保留。",
+   "图“自然状况致土地外之人损害的三种规则”里 Restatement (Third) § 54 的栏名 Intermediate Rule 是描述性的说法，不是通行术语；正文英文句已统一为 takes an intermediate position，栏名保留。"
+  ],
+  "glossary": [
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "通行的说法是 reasonably prudent person；C-1、D-1、H-1 正文都写“合理谨慎的人（reasonably prudent person）”，术语表与正文不一致。本文件只在 C.14 加州框用到这个中文词，对应的英文是 Evid. Code § 669(b)(1) 的 a person of ordinary prudence，没有用术语表的写法。"
+   },
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "通行的说法是 reasonably prudent person；C-1、D-1、H-1 正文都写“合理谨慎的人（reasonably prudent person）”，术语表与正文不一致。本文件只在 C.14 加州框用到这个中文词，对应的是 Evid. Code § 669(b)(1) 的 a person of ordinary prudence，正文没有用术语表的写法，保留。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 125,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "C-4": {
   "stages": [
@@ -384,7 +845,10 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity"
   ],
   "open_zh": [
    "CCP § 377.34（C.23 加州框）：2025 年 SB 29 把生存之诉中死者疼痛、痛苦和毁容赔偿的截止日期延长到 2030 年 1 月 1 日时，是否把 2026 年 1 月 1 日以后提起的、以医疗服务提供者为被告的职业过失之诉（MICRA 案件）排除在外。需要人工对照现行条文；属实的话，在该句末尾补上排除，并与 C.22 加州框的 MICRA 内容对照。SB 447 条文中“不改变 Civ. Code § 3333.2”的保留同样未核对。",
@@ -462,12 +926,31 @@
    "审稿过程中仓库有一次自动检查点提交（c50904f），把我前半部分的修改提交了进去。要看本次审稿的全部改动，请用 git diff 75b1b90 -- content/torts/C-4.md。"
   ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "Cal. Civ. Code § 3333.9（2026 年 SB 623，C.22 加州框）：检索到的多个来源一致的只有三点——条文存在、适用于 2027 年 1 月 1 日以后发生的事故、被告限于 network company（B&P § 7463）及其司机；“以法定的收费基准为上限”的具体算法各来源说法不一，也没有核对到法条原文。中文未改，英文规则句没有写这一项，只标了 network company、lien-based provider 两个词。",
+   "CCP § 377.34 / 2021 年 SB 447 / SB 29（C.23 加州框）：多个二手来源一致（2022 年 1 月 1 日以后、2026 年 1 月 1 日以前起诉的生存之诉可请求疼痛、痛苦和毁容的赔偿；SB 29 在 2025 年 9 月被搁置未表决），但没有核对到法条原文。中文未改；英文规则句只写了起诉期间，没有写“2022 年 1 月 1 日以前已获准优先审理（trial preference）”这一支。",
+   "其余加州法条和判例的英文按通说转述，没有找到原文核对：Civ. Code §§ 1714(b)(d)、1714.9、3333.1–3333.4、1431.2、43.5，B&P §§ 25602、25602.1，CCP §§ 377.20–377.61、335.1、340.5、366.1，MICRA（AB 35）各年数额（英文句里的 $350,000 / $500,000 / $750,000 / $1,000,000 和 2 percent 照中文换算）；判例 Walters v. Sloan、Neighbarger、Helfend、Howell、Rodriguez、Elden、Borer、Baxter、Lantis、J'Aire（六项因素的英文是转述，未加引号）、Southern California Gas Leak Cases、Krouse、Blackwell、Earley、Horwich、Ann M.、Sharon P.、Castaneda、Delgado、Dumas、Bromme。",
+   "Restatement 的英文凭记忆转述、未加引号，需要对原文：Restatement (Third) § 34（C.18 提示框末尾的英文句措辞很接近条文）、§ 32 的 a risk that inheres in the rescue effort；Restatement (Second) §§ 323、449、451、452、455、457、460、461、693、703、707A、912、913(2)。",
+   "没有统一通行名称、由我选定的英文标签：subsequent injury rule（后续伤害规则）、efforts to escape the danger（避险反应）、consequential economic loss（C.22 流程图里“由此产生的收入和营业损失”）、several liability only（按各自过错比例分别负担）。",
+   "判例事实的英文描述凭通说写、未对原文：Vosburg v. Putney（C.21 英文句写了教室里轻踢小腿、旧伤加重、腿失去功能）、Baker v. Bolton、Lord Campbell's Act 1846、Dalehite v. United States（只经 Laird v. Nelms 的引述间接印证）。Kelly v. Gwinnell、Rappaport v. Nichols、Robins Dry Dock、Wagner v. International Railway 只在中文里出现案名，英文句没有另加事实。",
+   "C.19 规则框和正文里用了 himself or herself / his or her own（救助原则的惯用句式“places himself or herself in peril”），没有全部改成身份名词；蛋壳原告规则的格言 takes the plaintiff as he finds him 保留原样。如全书要求一律不用代词，这几处需要统稿时再定。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 122,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "D-1": {
   "stages": [
@@ -479,7 +962,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "最后明显机会规则“被告不能用它来对抗原告”（D.1(c)，按文字意见第 30 条并入小节首句）：LII 的 Wex 条目 last clear chance 写的是“A defendant may also use the doctrine as a defense by showing that the plaintiff had the last clear chance to avoid the accident”，与正文相反。正文按 Restatement (Second) of Torts §§ 479–480 的结构（只规定有过失的原告何时仍可获赔）和通行的备考口径保留。请人工确认是保留原句，还是改成“通常只为原告所用”一类较弱的说法。",
@@ -536,12 +1025,63 @@
    "同科其他文件仍有本次统一掉的旧译名，不在本文件范围内，未动：“旅店”见 /home/user/mbe/bar-study-notes/content/torts/F-1.md（6 行）和 A-1.md（1 行）；“举证责任”见 H-1.md（2 处）、J-1.md、J-2.md（各 1 处）。其中 F-1、H-1、J-1、J-2 核对时有未提交的修改，可能已在处理。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "D.1 加州框“安全带抗辩”的英文行：`Cal. Veh. Code § 27315` 被 AB 435（Stats. 2025, ch. 434）重新制定，新版本 2027-01-01 起施行。只从搜索摘要看到民事诉讼条款（does not establish negligence as a matter of law or negligence per se for comparative fault purposes, but negligence may be proven as a fact）在新旧版本中都保留，未能对照法条原文；英文为不加引号的转述，中文未改。需对照现行条文复核。",
+   "同一加州框引用的 `CACI No. 712`：司法委员会 CACI 26-02 征求意见稿把 712 列为 2027 年版修订项。中文所列四项要件与我能看到的版本一致，但未能核对修订后的定稿。",
+   "D.2 加州框英文行：“unlike most states, does not impute an injured spouse's negligence to the other spouse's loss-of-consortium claim”以及 § 1431.2 对非经济损害按份负责的表述，依据中文正文（Lantis、Craddock、Fam. Code § 783）和通说写成，加州原文打不开，未核对。",
+   "D.3 加州框英文行：“Unlike most states, it enforces a parent's pre-injury release ...”“no release reaches gross negligence, fraud, willful injury, or a violation of law”（转述 Civ. Code § 1668 和 City of Santa Barbara）“void in a transaction affecting the public interest (Tunkl)”，均为不加引号的转述，未对照原文。",
+   "主要自甘风险的英文句“conduct so reckless as to be totally outside the range of ordinary activity in the sport”是凭记忆对 Knight v. Jewett 判词的贴近转述（未加引号）；Hackbart 一句“a blow struck in reckless disregard of another player's safety is actionable”同样凭记忆转述，判决原文在 LII 上查不到。",
+   "重述条文的英文转述凭记忆写成，LII 不收重述，未能逐字核对：Restatement (Second) of Torts § 463（原告过失的定义）、§§ 479–480（最后明显机会）、§ 496E（自愿要件：no reasonable alternative ...）；Restatement (Third) Apportionment § 5（车主例外）、§ 8（确定比例的两项因素）。都没有加引号。",
+   "修正比较过失的俗称：“50 percent bar / 51 percent bar”已在 LII Wex 的 comparative negligence 词条核对；“49 percent rule / 50 percent rule”是备考资料的通行叫法，未找到可核对的权威出处。",
+   "术语取舍：全国性规则一律写 comparative negligence（D.3 规则框和易错点原用 comparative fault，已统一）；三处加州框的英文行保留加州判例和 CACI 的用语 comparative fault。如全书要求只用一种，需要统稿时决定。",
+   "表格“多名被告时各种规则下的结果”的行名英文 modified, combined comparison / individual comparison 沿用正文原有的术语标注（合计比较 combined comparison、逐个比较 individual comparison）；判例和教科书里也常称 unit (aggregate) rule 和 individual (Wisconsin) rule，可考虑是否补充。",
+   "两张关系图（“两名被告：对外连带，对内分担”“打电话的父亲”）的节点和连线放不下英文，我各加了一条纯英文的图注（solid lines: joint and several liability; dashed line: contribution；the father's negligence is not imputed to the child; the driver may seek contribution from the father）。没有运行构建，图注的实际排版效果未看，需要看图验收。",
+   "`Cal. Veh. Code § 27315`：AB 435（Stats. 2025, ch. 434）的新条文 2027-01-01 起施行。检索摘要显示民事诉讼条款（违反不当然构成过失，也不构成 negligence per se，但可作为事实证明）保留；正文不引款号，表述未改。没能对照官方条文全文。",
+   "`CACI No. 712`：检索摘要印证四项要件与中文一致。CACI 26-02 把它列为修订项，修订后的定稿没有查到。",
+   "重述各条、Knight、Hackbart、Li 的英文转述在 LII 上仍无法逐字核对，均未加引号。",
+   "“49 percent rule / 50 percent rule”仍没有权威出处（LII Wex 只有 50 / 51 percent bar rule）。正文已提示看条文用语、不看俗称。",
+   "comparative negligence 与 comparative fault：通则用前者，加州框保留后者并已交代是同一制度。术语表里 Pure Comparative Fault 和 Pure Comparative Negligence 两条都对“纯粹比较过失”，是否只留一条由统稿人定。",
+   "C-4.md 的 C.19 仍写“只有施救的方式不合理才构成”与有过失，与本章按 § 472 改后的表述不一致，需要统稿时同步。",
+   "图题折行的根治办法在 reader.css 第 337 行（text-wrap: balance 改 pretty），本次只缩短了本文件的五个标题。",
+   "“比较过失法域不再适用最后明显机会规则”在 D.1(a)“被比较过失吸收的规则”和 D.1(c) 的易错点里仍是不带“多数”的通则（重述第三版 § 3 和考试通说）。佐治亚州仍适用，只在加州框英文里写了 Like most。通则处要不要加限定，请统稿人定。",
+   "表 D-3 行名没有补 unit rule、Wisconsin rule 等别称：考题给的是条文用语，加了会撑宽表格。",
+   "术语统一：第 692 行“保护他人（defense of others，见 [[B.2(a)]]）”不在 term-decisions.json 所列的查找串里，统稿把“保护他人”替换为“为他人防卫”时会漏掉这一处。",
+   "本次按任务要求依 ENGLISH.md 和 --english 处理。仓库里已有 ENGLISH2.md（正文英文行取消）：D.2 规则框的英文没有 bar or reduce the plaintiff's recovery 这层意思，现在由第 713 行后新加的英文行承担，日后删行时要并回规则框。"
+  ],
+  "en_open": [
+   "Cal. Veh. Code § 27315（第 257–262 行加州框）：AB 435（Stats. 2025, ch. 434）修改了该条，properly restrained by a seat belt 的新定义（5-Step test）自 2027-01-01 起适用。检索摘要显示已签署的法案文本仍保留民事诉讼条款（does not establish negligence as a matter of law or negligence per se for comparative fault purposes），2026 年新法摘要也只提到定义的修改；但没有读到 2027-01-01 起施行的全文，也无法确认该款是否仍是 (i) 款。正文没有引用款号，按原有规则写，未改。定稿前请对照 leginfo 的现行条文。",
+   "CACI No. 712（第 259 行）：Judicial Council 的 CACI 26-02 征求意见稿把 712 列为 Revise，没有查到最终通过的文本和生效日期。正文的四点按现行公开版本（Justia 标注 2026 edition）写，未改。定稿前请对照 courts.ca.gov 的正式文本，确认四项要件（working seat belt was available、reasonably careful person 等）的措辞是否有变。",
+   "逐字核对的范围有限：在 LII 上核对到原文的只有 FRCP 8(c)(1)、45 U.S.C. §§ 53–54、Tiller v. Atlantic Coast Line R. Co.（1943）、United States v. Reliable Transfer Co.（1975）和几条 Wex 词条。Restatement (Second) of Torts §§ 463–496G、Restatement (Third) Apportionment §§ 2–8、Restatement (Second) of Contracts § 195，以及 Knight、Kahn、Nalwa、Li、American Motorcycle、DaFonte、Lantis、Craddock、Horwich、Hohe、Aaris、City of Santa Barbara、Tunkl、Hackbart、Murphy、Butterfield、Davies 等判例在这个环境里打不开原文；英文都是转述，没有加引号，内容与通说一致，但没有逐字核对。",
+   "第 439、443 行的俗称 49 percent rule / 50 percent rule 没有权威出处，Wex 只用 50 percent bar rule / 51 percent bar rule。正文现在两组名称并列，未改；50 percent rule 在不同教材里指的规则不一致，统稿时可以考虑只保留 50 percent bar / 51 percent bar。",
+   "最后明显机会规则的主体：Wex 的词条说被告也可以援引这一规则；正文（第 602–604 行）按 Restatement (Second) §§ 479–480 和通行的考试教材写成“原告的规则，被告不能援引”，未改。",
+   "第 360–364 行和第 702–704 行把“比较过失法域不再适用最后明显机会规则”写成没有例外的规则（Restatement (Third) Apportionment § 3 的立场，也是考试的通说）；个别州（如佐治亚州）在比较过失之下仍保留这一规则的某些形式，加州框第 710 行写的是 Like most。是否在正文加“绝大多数法域”的限定，留待统稿决定。",
+   "跨章不一致：C-4.md 的 C.19（第 688、692 行）仍写“只有施救的方式不合理才构成与有过失”（carried out rashly or recklessly）；本章第 194–197 行已按 Restatement (Second) § 472 改为“救助的尝试本身不合理，或者施救的方式不合理”。统稿时应同步 C-4。",
+   "译名统一：术语表已改为“为他人防卫 / 防卫财产”，本章第 81 行和第 692 行仍写“保护他人 / 保护财产”，与 B-1 和目录现状一致，留待每科统稿一并替换；第 692 行的写法“保护他人（defense of others，见 [[B.2(a)]]）”与 term-decisions.json 里的查找串不匹配，替换时要单独处理。",
+   "D.2 规则框（第 718 行）的英文没有写 bar or reduce the plaintiff's recovery，这半句现在由正文第 723 行承担。以后如果按新规范删除正文里的英文句，要把这半句并回规则框。",
+   "表 D-2（6 列）和表 D-5（5 列）在手机上要横向滚动 216px。原因是 reader.css 给 5、6 列的表格设了最小宽度（36rem），页面上有“可左右滑动”的提示；加英文之前就是这样，A-2、C-2、H-1、I-1、J-1 的 5 列表也一样。不拆表或删列就消不掉，AUTHORING.md 允许最多六列，所以没有改。图 D-10 的图题在手机上折成两行、手机上中文词被拆行，属于全书共性的渲染问题。"
+  ],
+  "glossary": [
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "判例和教科书通行的写法是 reasonably prudent person；torts 各章正文（A-2 第 107 行，C-1 第 956、989、991 行，D-1 第 167 行，H-1 第 831、858 行）都写 reasonably prudent person，只有术语表写成 Reasonable Prudent Person。正文不动，应改术语表。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 86,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "E-1": {
   "stages": [
@@ -552,7 +1092,12 @@
    "verify",
    "polish",
    "final",
-   "enrich"
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "旁观者请求是否要求身体症状的多数与少数划分（E.1 规则框、要件比较表、E.1(b) 规则框和“严重程度与身体症状”）沿用备考提纲的通说，LII 上无从核对。Gottshall 判决脚注（1994 年）的说法是，采用危险区域规则或旁观者规则的法域中有许多还要求 physical manifestation。建议对照 Restatement (Third) § 48 的报告人注释复核“承认旁观者请求的州多数不要求”这一表述。",
@@ -579,13 +1124,67 @@
    "### E.1(c) 标题原有的英文名是 Preexisting Relationships and Special Circumstances，而正文和图表把“特殊情形”标作 special situations。标题是原有内容，没有改动，两处用词不完全一致，是否把标题改成 Special Situations 请定夺。",
    "Tarasoff 保护义务的英文（a duty to protect an identifiable third person against a serious danger of violence；a reasonably identifiable victim）按通说转述，未核对判决和 Cal. Civ. Code § 43.92 原文。",
    "Carlisle 案的理由在括号里写作 too much—not too dangerous—work to do，没有加引号；LII 上 512 U.S. 532 的原文破折号两侧有空格，排印上不完全相同。Gottshall、Buckley（521 U.S. 424）、Ayers（538 U.S. 135）的其余表述已在 LII 上核对过。",
-   "规则框和加州框里列举要件的句子超过 35 个词：E.1 规则框第一句 60 词，E.1(b) 规则框第一句 60 词，E.1(c) 规则框第一句 52 词，加州旁观者规则（Thing 三要件）一句约 71 词，加州直接受害人一句 41 词。正文里的英文规则句已经压到 36 词以内。这几句是完整的要件列举，拆开会超过“一到两句”，保留原样，是否要再拆请定夺。"
+   "规则框和加州框里列举要件的句子超过 35 个词：E.1 规则框第一句 60 词，E.1(b) 规则框第一句 60 词，E.1(c) 规则框第一句 52 词，加州旁观者规则（Thing 三要件）一句约 71 词，加州直接受害人一句 41 词。正文里的英文规则句已经压到 36 词以内。这几句是完整的要件列举，拆开会超过“一到两句”，保留原样，是否要再拆请定夺。",
+   "1. E.1 规则框的英文现在 596 个字符，检查脚本提示“英文规则表述过长”（第 141 行，提示不是错误）。法律审稿人要求的三点都保留时，忠实的压缩最短也有 530 到 556 个字符；压到 520 以内只能放松“被告的过失造成危险和伤亡”这层因果，例如（516 个字符）：Absent bodily harm, a negligent defendant is liable for serious emotional distress only to a plaintiff who (1) was placed in immediate danger of bodily harm, (2) was present and contemporaneously perceived the death or serious injury of an immediate family member, or (3) was harmed in a relationship or undertaking in which negligence is especially likely to cause serious emotional harm. Most states require physical symptoms for (1) but not for (2), an erroneous report of a death, or the mishandling of a corpse. 我保留了审稿人的完整文字，是否换成短的请定夺。",
+   "2. “险些受害一类，多数州至今仍要求身体症状”（Most states still require physical symptoms for near-miss claims）没有动。它是备考资料的通说，但现在是否仍是多数，核对不出来：Gottshall（1994）脚注 11 只说 many jurisdictions；检索到的来源说法不一，有的说 most states，有的说 a significant but decreasing number of states。",
+   "3. 加州 Potter v. Firestone 的恶意例外，正文只写“恐惧严重、真实而且合理即可”。检索摘要印证了 more likely than not 的门槛、oppression, fraud, or malice 的例外和 genuinely, seriously and reasonably 的说法；但例外情形是否还要求可靠的医学意见证明风险显著增加（CACI 1623 似乎有这一项），摘要里看不到指引全文，没有改。CACI 1621 在 Downey 之后修订过，也没有看到全文。",
+   "4. 加州恐癌框的 Unlike most states：Buckley 的综述是多数普通法法院不支持没有发病也没有症状的恐病请求，但它引 Potter 时把 Potter 当作限制赔偿的例子。这一句的意思是加州在“患癌可能性大于不患”时允许、多数州一概不允许，与上一个提示框的中文一致；如果觉得对比说得太强，可以改回 In California, …。",
+   "5. 加州判例的英文仍然都是转述、没有引号，判决原文打不开：Thing 三项要件和脚注 10、Marlene F. 的三种义务来源、Burgess 和 Marlene F. 的 traditional elements 一句，以及 Molien、Christensen、Huggins、Ko、Ochoa、Bird 各案要点。Tarasoff 和 `Cal. Civ. Code § 43.92` 的用语（a serious danger of violence、a reasonably identifiable victim）也只凭通说，没有核对条文。",
+   "6. 两处全书层面的用词没有动，请统稿时定：本文件统一写 immediate danger of bodily harm，第三次重述 § 47(a) 的原话大致是 danger of immediate bodily harm；近亲属统一标 immediate family，第三次重述用 close family member，加州 Thing 用 closely related。",
+   "7. 要转给样式表的三处，源文件解决不了：梯级图手机上的标签栏只有 6.5em，“危险区域规则”六个字折成两行；reader.css 手机断点里 .tbl .mk 的 margin-right 从 .3em 减到 .15em（表 E-2 的“✗ 不要求”差 1.5px 折行）；表 E-1（五列，本次没有改）在手机上要横向滚动 216px，是 figshots 现在唯一的提示，审稿人没有提。",
+   "8. 本次按任务要求依 content/ENGLISH.md 处理，用 --english 检查，正文和提示框里的 61 句英文都保留。工作期间仓库里新增了 content/ENGLISH2.md 和 --en2 检查（英文句只留在规则框里）：用 --en2 检查本文件，这 61 句全部报错，这是新规则本身的要求，我没有删。以后删的时候，本次改过的正文英文句会一起删掉，其中只在英文句里出现、中文括号里没有的说法（如 unable to cope with it、lies only if、chiefly）需要先决定要不要写进中文。AUTHORING.md 新增的 `__…__` 列表小标题写法也还没有用到本文件（三类请求的列表、精神科医生义务对象的列表、加州直接受害人框里的三个判例是这种结构）。",
+   "9. 术语表没有收 parasitic damages（寄生性损害）、direct victim（直接受害人）、derivative claim（派生请求）、special situations（特殊情形）、serious emotional harm（严重的精神损害）；“事实原因”在术语表里对应三个英文（Actual Cause、Cause in Fact、Factual Cause），本文件用 actual cause。是否补收和统一由统稿人定。",
+   "10. 任务指定的截图目录 /tmp/claude-0/s/947319725202/scratchpad/figs/torts/E-1 在我核对期间两次被别的进程清空（整个 figs 目录被重建）。最后一轮截图已在 10:05 重新生成在这个目录里，共 19 张图表；另有一份相同内容的截图在 /tmp/claude-0/s/947319725202/scratchpad/e1work/figs-final，可以对照。"
   ],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": 61
+  "en_open": [
+   "“险些受害一类多数州至今仍要求身体症状”（第 139/141、266/268、309、333–337、373/375、384、390 行）：这是备考资料的通行说法，正文照此保留。但 Gottshall（1994）正文只说 some States、脚注 11 只说 many jurisdictions 要求身体症状，二手资料称这样的州“为数可观但在减少”，第三次重述 § 47 已不设这一要求。现在是否仍是“多数”，没有找到两个以上可靠来源可以确认或推翻。",
+   "E.1 规则框的英文（第 141 行）596 字符，超过检查脚本 520 字符的提示线，是唯一剩下的提示（不是错误）。我试过压缩：保留 in negligence、三类情形各自的因果联系、以及“第三类里只有误报死讯和处理遗体两种情形多数不要求身体症状”这一限定，最短也要 550 字符上下；压到 520 以内就得丢掉其中一项（例如写成 only under (1)，会把其他特殊情形“各州不一”说成“多数不要求”）。所以保留原句，是否为了字数接受这种损失由统稿决定。",
+   "加州判例的转述没有能对照判决全文核对，只有 WebSearch 摘要和一个法院来源（Moon v. Guardian Postacute Services 对 Thing 脚注 10 的引用）：Thing 三项要件和脚注 10 的亲属范围、Marlene F. 的三种义务来源、Burgess、Molien、Christensen、Huggins、Ochoa、Bird、Ko、Downey、Elden 的要点，以及 Potter 的措辞（serious, genuine, and reasonable）。正文对这些都没有加引号当作原话，内容与多个摘要一致。",
+   "第 363 行以 Unlike most states 开头。依据是 Buckley 对普通法的概括（除少数例外，法院不支持没有发病也没有症状的人请求）和本章第 353 行的中文，站得住；但各州对恐癌请求的具体做法差别较大，统稿时如果想更稳妥，可以改成 In California 而不作对比。",
+   "需要全书统一的几处用语，本章内部一致，没有改：immediate danger of bodily harm（第三次重述 § 47(a) 的原文是 danger of immediate bodily harm）；immediate family（第三次重述 § 48 用 close family member，Thing 用 closely related，正文已分别注明）；E.1(c) 标题用 Special Circumstances，图 E-14 和正文用 special situations（第 729 行已写明两种说法并用）。",
+   "样式表层面的毛病，不能在本文件里解决：手机上阶梯图的标签栏太窄，“危险区域规则”被拆成“危险区/域规则”（图 E-3）；表 E-2 手机上“不要求”被拆行；表 E-1、表 E-4 在电脑上第一列被自动布局挤窄，行名折成三四行。内容都完整可读，figshots 量不出问题。",
+   "本次按任务指定的 ENGLISH.md 和 --english 检查。仓库里另有 content/ENGLISH2.md（英文句子只留规则框里的一句，对应 --en2）。如果本章之后按新规范删掉正文和提示框里的 61 句英文，要先确认只出现在这些英文句子里的说法不会丢；第 361 行新加的一句中文带有两处括号英文，不受影响。"
+  ],
+  "glossary": [
+   {
+    "zh": "同时目睹",
+    "old": "Contemporaneous Witness",
+    "en": "Contemporaneous Perception",
+    "reason": "判例、第三次重述 § 48（perceives the event contemporaneously）和备考资料通行的说法是 contemporaneous perception，ENGLISH.md 也举了这个例子。正文和图表已统一用这一说法。"
+   },
+   {
+    "zh": "严重的精神痛苦",
+    "old": "Severe Emotional Distress",
+    "en": "Serious Emotional Distress",
+    "reason": "过失造成精神痛苦的通行用语是 serious emotional distress（Thing、Molien；第三次重述作 serious emotional harm）；severe emotional distress 是故意造成精神痛苦的用语（Restatement (Second) § 46）。术语表现在只有 severe 一条，建议新增 serious 一条对应 NIED，原有一条留给 IIED。本文件 NIED 部分一律用 serious。"
+   },
+   {
+    "zh": "同时目睹",
+    "old": "Contemporaneous Witness",
+    "en": "Contemporaneous Perception",
+    "reason": "contemporaneous witness 不是通行说法。Restatement (Third) of Torts § 48 的表述是 perceives the event contemporaneously，判例和备考资料通称 contemporaneous perception（Dillon v. Legg 的原话是 sensory and contemporaneous observance）。ENGLISH.md 第 59 行也点名这一条要改。正文全章用 contemporaneous perception，没有改。"
+   },
+   {
+    "zh": "严重的精神痛苦",
+    "old": "Severe Emotional Distress",
+    "en": "Serious Emotional Distress（过失造成精神痛苦一章用；建议在术语表里增加这一条，Severe Emotional Distress 留给故意造成精神痛苦）",
+    "reason": "severe emotional distress 是故意造成精神痛苦的要件用语（Restatement (Second) § 46），用在 A 章是对的。过失造成精神痛苦的通行用语是 serious：Restatement (Third) §§ 47–48 用 serious emotional harm，Thing v. La Chusa、Molien 和加州陪审团指示 CACI 用 serious emotional distress。本章全部用 serious emotional distress，没有改。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 61,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "F-1": {
   "stages": [
@@ -596,7 +1195,13 @@
    "verify",
    "polish",
    "final",
-   "fill"
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "Restatement 的条文只能凭记忆核对，Cornell 上没有 Restatement 全文。涉及本次修改的有：Restatement (Second) of Torts § 317（已改为“知道或者应当知道自己有能力控制、并且有必要也有机会加以控制”）、§§ 388、405、408（寄托人的告知义务）、§ 426（附带过失）；Restatement (Second) of Agency § 239（雇主禁用某一类工具）；Restatement (Third) of Agency §§ 7.07、7.08。建议对照原文复核措辞。联邦法条 28 U.S.C. § 2679(b)(1) 和 49 U.S.C. § 30106 已在 Cornell 核对，与正文一致。",
@@ -634,14 +1239,63 @@
     "change": "跨科、可选：「默示的宪法损害赔偿诉讼」例题“一名联邦边境巡逻人员进入旅店老板的院子盘查住客”，“旅店老板”改为“旅馆老板”；这是全书现在唯一剩下的“旅店”。"
    }
   ],
-  "recheck_open": [],
+  "recheck_open": [
+   "术语表在本次核对期间变了：content/glossary/torts.tsv 在 08:57 UTC 被术语统一流程改为 Apparent Authority → 表见权限（原为“表见授权”）。F-1.md 全文 13 处仍写“表见授权”（第 28、494、517、551、732、759、871、873、886、889、891、893、920 行，含三张图、一张表和 F.2 的一个小标题），node tools/terms.mjs torts 因此新报 F-1:494 和 F-1:873。这不是本轮改动造成的，又涉及图表和小标题，我没有改，留给统稿阶段按决定清单统一替换并看图核对。全书正文只有这一个文件用“表见授权”。",
+   "F.1(b) 列表后的英文第二句有 39 个词，略超 ENGLISH.md“每句一般不超过 35 个词”。为保留“不问自己有无过失、不问受雇范围”两个条件，没有压缩。",
+   "C-1（C.3）“机构对雇员侵害的三条责任路径”一表的表头（第 453 行）仍写“不可委托的保护义务”。它没有英文注释，工具不报；本次只能改 F-1，是否统一为“不可委托的义务”由统稿决定。",
+   "`Restatement (Second) of Agency § 214`，以及 F.2“一些州已经放弃这一特别规则（如纽约）”所依据的 Adams v. New York City Transit Authority，在 Cornell LII 上查不到原文，未能核对，按通说保留。这两处本轮只改了“旅馆”的译名。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "引言加州框（Prop 51 与善意和解）：\"A good faith settlement bars the other defendants' claims against the settling defendant for contribution or comparative indemnity, and it reduces the plaintiff's claim against them only by the part of the settlement attributable to economic damages.\" 按 Cal. Civ. Code § 1431.2、Cal. Code Civ. Proc. §§ 877, 877.6 的通说转述，法条原文打不开，未核对。",
+   "引言：\"Unless the question states otherwise, defendants who independently cause an indivisible harm ... are jointly and severally liable\" 是对“题目没有另作说明的，考试默认适用连带责任”的直译，带有应试口吻；写进论述题时宜换成 \"Under the traditional rule\"，是否改写请复核。",
+   "F.1 惩罚性赔偿一句：\"many allow them against the employer only if it authorized or ratified the act, it was reckless in employing the employee, or the employee held a managerial position\"，按 Restatement (Second) of Torts § 909 的通说转述，原文未核对。",
+   "F.1(a)、F.1(c) 中依 Restatement (Second) of Agency 转述的几句（原文打不开，未加引号）：§ 229 \"of the same general nature as the authorized work or incidental to it\"；§ 230 \"even though it is forbidden or done in a forbidden manner\"；§ 239 \"an instrumentality substantially different in kind from the one authorized\"；§ 237 \"again reasonably near the authorized time and space limits and is acting with the intention of serving the employer\"。§ 219(2) 和 § 228(1)(c) 已经由 Burlington Industries v. Ellerth 判决书的引文核对。",
+   "F.1(b) 加州框：\"a tort that stems from personal malice or desire not engendered by the employment remains outside the scope\" 中 \"not engendered by the employment\" 凭记忆取自 Carr v. Wm. C. Crowell Co.；第二句 \"reasonably related to the kinds of tasks the employee was employed to perform or reasonably foreseeable in light of the employer's business or the employee's job responsibilities\" 按 CACI 3720 的措辞转述（只在 Cornell Wex 页面上看到过），未加引号。",
+   "F.2：控制义务一句 \"if it knows or should know of its ability, and of the need and opportunity, to exercise control\"（Restatement (Second) of Torts § 317）；追认 \"knowing the material facts, approved it expressly or accepted and retained its benefits\"（Restatement (Third) of Agency §§ 4.01–4.06）；表见授权 \"uses it to commit a tort or to conceal one\"（§ 7.08）。都是转述，原文未核对。",
+   "F.2 过失雇用：\"the harm must be connected to the employment: the danger that made the hiring negligent must have materialized through the job\" 是对“使雇用成为过失的那种危险，正是通过这份工作实现的”的意译，请复核是否自然。",
+   "F.3 家庭用车原则：英文写的是 \"a family member driving it with permission for a family purpose\"（随正文和多数州的通说）；Cornell Wex 的 family purpose doctrine 词条称车主无须给予许可，各州不一，正文未改。",
+   "F.3 合伙：\"in a limited liability partnership, a partner is personally liable only for his own torts\" 及 RUPA §§ 305, 306 的转述，原文未核对。",
+   "F.3 加州框：Cal. Veh. Code §§ 17150–17151、17707–17709 的限额数额以及近年修法（SB 1107）是否连带调整无法核对，英文只写 \"up to a fixed limit\"、\"also within a limit\"，没有写数字。",
+   "F.3 加州框：Cal. Civ. Code § 1714.1 沿用正文的 25,000 美元基数，写作 \"up to $25,000 for each tort as adjusted for the cost of living\"；检索线索显示司法委员会自 2025 年 7 月 1 日起调整后的上限约为 56,400 美元，没有两个可靠来源印证，正文未改，需复核是否写明现行数额。",
+   "F.3 加州框：Cal. Civ. Code § 1714.3 写作 \"a minor's discharge of a firearm the parent made available\"、\"within a separate limit\"，条文原文未核对。",
+   "F.4(a) 加州框：Cal. Lab. Code § 2775 三项要件的括注凭记忆转述，第三项缩写为 \"customarily engaged in an independently established trade\"（条文是 trade, occupation, or business）；规则句 \"California's statutory ABC test presumes that a worker is an employee unless the hiring entity proves all three of its parts\" 也是转述。",
+   "F.5 术语：委托人在 F.2、F.4 的英文里是 principal，在 F.5 的英文规则句里用 hirer（规则框写 \"A principal who hires an independent contractor (the hirer)\"，正文括注 \"principal or hirer\"）。全书是否统一，需统稿时决定。",
+   "F.5 固有危险活动：\"A hirer who knows or should know of that danger\" 随中文“知道或者应当知道”；Restatement (Second) of Torts § 427 的用语是 knows or has reason to know，§ 416 是 should recognize，两者含义略有差别。",
+   "F.5 其他依 Restatement (Second) of Torts 转述的句子（原文未核对）：附带过失 \"a risk not inherent in the work and that the hirer had no reason to contemplate when the contract was made\"（§ 426）；保留控制权 \"A right merely to inspect progress, make suggestions, or stop the work is not retained control\"（§ 414）；§§ 410、411、416、427A、429 各句；“高度危险”的括注 ultrahazardous。",
+   "F.5 加州框：\"its exercise of retained control over safety affirmatively contributed to the injury\"（Hooker）和 \"a concealed hazard that it knew or should have known of and the contractor could not reasonably discover\"（Kinsman）按判例通说转述，未引原文；Cal. Civ. Code §§ 2300, 2334 只引条号，没有转述条文内容。",
+   "术语表 content/glossary/torts.tsv 把 Apparent Authority 译作“表见权限”，本章中文通篇用“表见授权”（中文未改），需统稿时统一。",
+   "F.1 节内“殴击（battery）”的括注出现两次（机上醉酒乘客例题和 F.1(b) 首段并列列举各故意侵权英文名处），后者为保持列举完整而保留。",
+   "图：relation 图的节点说明和连线标签里加了英文（如“分担 6 万 contribution”“对内：依合同补偿 indemnity”“指定做法的土地占有人 land possessor”），宽度检查通过，但按要求没有运行构建，未看过实际渲染效果。",
+   "句长：116 条英文规则句共 218 句，42 句超过 35 个词，其中 8 句列举型规则为 46–50 个词（F.1(a)、F.2、F.4(a)、F.5 的规则框，寄托人一句，加州父母责任一句，不可委托义务的列举一句，Privette 例外一句）；都控制在两句以内，是否再压缩请复核。",
+   "Restatement (Second) of Agency § 239 和 § 228(2) 的用语：LII 上没有重述原文，依据是法院判决的检索摘要和记忆。其余依重述转述的句子（Agency §§ 214、220、229、230、237；Torts §§ 316、317、409–429；Third Agency §§ 4.01–4.06、7.07、7.08；RUPA §§ 305、306）只凭记忆核对，未发现出入，都没有加引号。统稿时手头有重述原文的话请再对一遍。",
+   "Cal. Civ. Code § 1714.1 的 56,400 美元：来源是司法委员会附录 B（只看到检索摘要，没有打开原文）加一家律所的综述，严格说只有一个官方来源。条文要求每逢单数年 7 月 1 日前重新公布，2027 年 7 月 1 日前会再调整。T-1 附录只列 25,000 美元基数，这次不能改 T-1，是否在附录加注由统稿决定；如认为正文不宜写会变动的数额，删掉中英文各一处括注即可。",
+   "Cal. Veh. Code §§ 17151、17709 的限额：检索摘要显示 § 17151 仍是 15,000 / 30,000 / 5,000 美元；SB 1107（[legiscan](https://www.legiscan.com/CA/text/SB1107/2021)）修改的是 Veh. Code §§ 16056、16430、16435、16451、16500，没有列 § 17151，这是从法案所列条文推断的；§ 17709 没有查到现行文本。正文没有写数字，未改。",
+   "家庭用车原则是否要求车主许可：正文按采用州的通说写“经他明示或默示许可”（英文 with permission）；Cornell Wex 词条说车主不必给予许可。未改。",
+   "F.5 固有危险活动一句的 knows or should know 随中文“知道或者应当知道”；Restatement (Second) of Torts § 427 是 knows or has reason to know，§ 416 是 should recognize。未改。",
+   "委托人在 F.2、F.4 的英文里是 principal，F.5 用 hirer（规则框写 A principal who hires an independent contractor (the hirer)）。未动，全书是否统一由统稿决定。",
+   "F.5 不可委托义务列表里的“房东（landlord）”与 term-decisions.json 中 landlord → “出租人”的决定不一致，terms.mjs 也把它列在“译法不一”里。这属于统稿的译名统一，没有审稿意见要求，未改。",
+   "CACI 3720 第二项（reasonably foreseeable in light of the employer's business or the employee's job responsibilities）、Kinsman 的 could not reasonably discover、Lab. Code § 2775 三项括注的逐字用语：检索摘要只印证了结构和部分用语，正文都是转述，没有加引号。",
+   "句长：仍有十来句超过 45 个词，都是列举型或用分号连接的（F.1(a)、F.2、F.5 规则框，寄托人，父母，特殊关系，不可委托义务的列举，§ 220 因素，Privette 例外，加州父母责任）。每条不超过两句、不超过 520 字符；是否再压缩请统稿时决定。",
+   "手机上仍有几处没有改动的节点拆词：图 F-13 第一框 note 的“不称 / 职”、图 F-12 子节点 note 的“受 / 托人”、图 F-15 栏头的“控 / 制”。审稿意见没有提到，属于渲染的共性问题，没有为此改中文。relation 图在手机上要横向滚动 182px、图 F-18 的“文字过长”提示，都是原有情况（后者是误报）。",
+   "F.1 节内“殴击（battery）”括注两次（机上醉酒乘客例题、F.1(b) 首段的并列列举），为保持列举完整保留。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 107,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "G-1": {
   "stages": [
@@ -653,7 +1307,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "G.1“协同侵权与替代责任”下新增的一段和英文行（协同行动、替代责任的连带只及于参与者之间、替代责任人与实际侵权人之间，只针对其造成的损害；与独立侵权人是否连带仍看损害能否分割），依据 Restatement (Second) of Torts § 876、§ 881 和 Restatement (Third) of Torts: Apportionment of Liability § 13、§ 15 的通说写成。重述原文在本环境无法联网查证，只有 § 433A、§ 433B、§ 881 的内容通过 Burlington Northern & Santa Fe Railway Co. v. United States（556 U.S. 599）在 law.cornell.edu 上的判决原文得到印证。建议人工对照重述原文复核这段表述。",
@@ -684,12 +1344,56 @@
    "git diff 现在没有输出：检查点提交 c50904f 已经包含本文件的当前内容，包括上面两处修正。我没有做任何提交；要看这一轮的全部改动，可以用 git diff 75b1b90 -- content/torts/G-1.md。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
+  "en_unsure": [
+   "加州 CCP § 875、§ 876、§ 877 的现行文字以及 2025–2026 年有无修正没有查到：WebSearch 只成功两次就用完了额度。那两次查的是 Civ. Code § 1431.2（未见 1986 年 Prop 51 之后的修正）和 CCP § 877.6（最近一次修正是 2017 年），都只看到搜索摘要，没有达到两个可靠来源互相印证。G.1 和 G.3 两个加州框的英文按通说转述，没有加引号。",
+   "G.3 加州框里 Tech-Bilt 善意标准的括注 within the reasonable range of the settling tortfeasor's proportionate share 是凭记忆转述的，没有对照判决原文，所以没有加引号。",
+   "G.3 加州框的英文规则句写的是 the contribution statute divides a joint judgment pro rata（对应 CCP § 875、§ 876 按人数平均），条文原文没有核对。",
+   "章首的 NCBE 默认规则（Unless the question states otherwise, assume ... pure comparative negligence and joint and several liability）以及括注 unless otherwise indicated 是凭记忆写的，NCBE 网站不在可访问范围内。",
+   "易错点和例题里的题干用语是按 MBE 常见写法拟的，不是从真题摘录，例如 the jurisdiction has abolished joint and several liability、each defendant is liable only in proportion to its fault、because he was also speeding、shared the cost of gas。",
+   "G.1 加州框里用 pain and suffering 注“疼痛”，用 loss of earnings 注“收入损失”。§ 1431.2(b) 的列举用语只凭记忆和搜索摘要，未逐字核对。",
+   "各处对重述条文的英文转述都没有原文可核对（LII 不收重述），均未加引号：Restatement (Second) of Torts §§ 433A、433B、875、876、879–881、885、886A、886B、491 评注 c；Restatement (Third) Apportionment of Liability §§ 12–15、22；Products Liability § 15 评注 c（六项因素中原文用 generic，我为了与“可互相替代”一致写成 fungible）。",
+   "州法院和联邦地区法院判例的英文概括凭记忆，LII 上没有这些判决：Summers v. Tice、Ybarra v. Spangard、Sindell、Brown v. Superior Court（按份责任；欺诈和违反担保不适用）、Hymowitz（全国市场、不许举证免责）、Hall v. E.I. du Pont（我把“连带负责”写成 jointly and severally liable，判决原文多说 joint liability）、Bierczynski v. Rogers、American Motorcycle。",
+   "G.1 加州框英文里 Prop 51 的三项限制（替代责任人、故意侵权人、同一缺陷产品分销链上的严格责任被告之间不适用）依据的是我记忆中的 Miller v. Stouffer、B.B. v. County of Los Angeles（2020）、Wimberly v. Derby Cycle，未能联网复核。",
+   "G.6 新加的一句 Under the California version of the theory, liability is several and a defendant may exculpate itself 对应中文“按加州的规则作答”。中文里“考试按加州规则作答”这一应试建议本身我无从核实，英文只写了规则部分。",
+   "SB 577 对 § 1431.2 的修正只看到检索摘要，州议会网站上的定稿条文打不开。没有核对的有：条文的逐字用语和款项编号（有来源引作 § 1431.2(a)(2)(A)、(B)）；“economic damages, as defined”的定义；这一款是否同样以 based upon principles of comparative fault 为前提；有没有其他除外情形。有一条摘要提到各网站对“适用于全部公共机构还是一部分”说法不一。正文按立法顾问摘要的口径写，请统稿人对照条文原文。",
+   "同一修正涉及本章以外的内容，我只能改 G-1.md。torts 里提到 § 1431.2 而没有同步的有：F-1.md 第 154 行，D-1.md 第 384、912–916 行，C-4.md 第 1432、1461 行，J-1.md 第 574–576 行；B-1.md 第 1784–1837 行讲公共机构责任的几个加州框也没有提。SB 577 对儿童性侵害之诉的其他修改（证明标准、时效、三倍赔偿）各来源说法不一，没有写。",
+   "SB 577 同时修正了若干 CCP 条文，摘要没有列出条号。从报道看是儿童性侵害之诉的条文，但不能排除涉及 §§ 875–877.6。除此以外没有查到 2025、2026 年对 §§ 875、876、877、877.6 的修正。",
+   "CCP § 877(a) 按约定金额与实际对价中较高者扣减（whichever is the greater）一句，检索没有显示出来，正文仍写“按和解金额扣减”。",
+   "Tech-Bilt 的标准句只见于后来判决的引文，Ybarra 的判旨用语只见于检索摘要，都没有读到判决全文，所以都没有加引号。",
+   "Espinoza v. Machonga：Rashidi v. Moser 和 2025、2026 年的实务文章仍在适用。有一条摘要说某个后来的判决持相反看法（§ 877 的抵扣同时适用于两类损害），没能查到是哪一个判决，也没有做引证检查。",
+   "“Ybarra 只有部分法院采纳”“故意侵权人无分担请求权仍是多数州的规则”“派生请求计入直接受害人的过失是多数规则”依据的是通说和本书其他章的写法，没有逐州核对。",
+   "NCBE 考纲的原文没有看到，章首的默认规则按加州律师协会的考纲说明和通行教材核对。",
+   "重述的英文转述仍无原文可核对（LII 不收重述），均未加引号：Restatement (Second) of Torts §§ 433A、433B、875–881、885、886A、886B、876、491 评注 c；Restatement (Third) Apportionment §§ 12–15、22；Products Liability § 15 评注 c（原文用 generic，正文写 fungible）。",
+   "州法院和联邦地区法院判例的概括没有对照判决原文：Summers、Sindell、Brown、Hymowitz、Hall v. du Pont、Bierczynski、American Motorcycle、DaFonte、Wimberly、Bostick、B.B.、Weidenfeller。",
+   "易错点和例题里的英文题干用语是编辑按 MBE 的常见写法拟的，不是真题原文。G.6“考试按加州规则作答”的建议无从核实。",
+   "F-1.md 写 non-economic damages，本章和 D-1、C-4 写 noneconomic（条文原文带连字符），统稿时统一。",
+   "图 G-3、图 G-4、图 G-16 三张关系图在手机上仍要横向滑动 182px。审稿人没有提，规范允许关系图滑动，没有动。",
+   "几处英文句超过 35 个词：第 1156 行第一句 47 个词，G.3 加州框末行第一句 38 个词，第 1004 行 Ybarra 一句 41 个词。"
+  ],
+  "en_open": [
+   "SB 577（Stats. 2026, ch. 971）对 Cal. Civ. Code § 1431.2 的修正（第 398–400 行，修订者所加）只能通过检索摘要核对。立法顾问摘要（LegiScan、CalMatters Digital Democracy 收录）、CSAC、Daily Journal、CAOC《Advocate》杂志互相印证三点：2026-09-30 成章；适用于 2027-01-01 以后起诉的案件；公共机构的过错超过 15% 才对经济损害负连带责任。据此保留正文。成章后的条文原文、款项编号、“economic damages, as defined”的定义、有无其他除外情形都没有读到；另有摘要提到可能出现针对“立法修改选民提案”的诉讼。建议有条件时对照 leginfo 上的条文原文复核。",
+   "本科其他文件提到 § 1431.2 的地方没有写 SB 577 的公共机构规则：F-1 第 155 行一带、D-1 第 384/387/912–916 行、C-4 第 1432/1461 行、J-1 第 574–576 行。T-1 附录第 160 行已经写了，说法与本章一致。这些文件不在本次任务范围内，没有改，留待统稿时决定是否同步。",
+   "CCP § 877(a) 规定的扣减数额是“约定数额与实际支付对价中较高者”（whichever is the greater），正文第 847 行只写“按和解金额扣减”。加州条文打不开，无法核对原文，按通说的概括写法保留。",
+   "部分 Restatement 条文在 LII 上查不到原文，只按通说转述、未加引号：R2d § 886B、§ 491 评注 c；R3d Apportionment §§ 12–15、§ 22；R3d Products Liability § 15 评注 c。其余各条（R2d §§ 433A、433B、875、879、880、881、885、886A、876(b)）已用 LII 上联邦最高法院判决的引文印证。",
+   "州法院判例只凭通说和检索摘要核对，没有读判决全文：Summers、Ybarra、Sindell、Brown、Hymowitz、Hall v. du Pont、Bierczynski、Anderson、Smith v. Eli Lilly、Zafft、Li、American Motorcycle、DaFonte、Wimberly、Bostick、B.B. v. County of Los Angeles、Weidenfeller、Tech-Bilt、Espinoza。Espinoza v. Machonga 按现行有效处理，没有做引证检索。Tech-Bilt 的标准用语（第 848 行）有检索结果印证出自 38 Cal.3d 488, 499。",
+   "三处“多数／部分法院”的判断依据通说，没有逐州统计：Ybarra 只有部分法院采纳（第 1009–1016 行）；故意侵权人不得请求分担仍是多数规则（第 666–669 行）；派生请求计入直接受害人的过失是多数规则（第 282–284、369–371 行）。",
+   "跨章用词不一致，留待统稿：F-1 写 non-economic 和 comparative indemnity；本章与 D-1、C-4、J-1 写 noneconomic，本章写 comparative equitable indemnity。§ 1431.2 条文本身用 non-economic，加州判例多用 noneconomic。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 95,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "H-1": {
   "stages": [
@@ -701,7 +1405,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "H.1(d) 加州框：§ 47(c) 的恶意写作“出于仇恨或敌意，或者没有合理根据相信陈述属实、因而轻率漠视原告的权利；单纯过失不够”，依据是 Sanborn v. Chronicle Publishing Co. (1976) 18 Cal.3d 406, 413、Taus v. Loftus (2007) 40 Cal.4th 683, 721、Noel v. River Hills Wilsons, Inc. (2003) 113 Cal.App.4th 1363 和 CACI 1723。本环境只能访问 Cornell LII，查不到加州判例和 CACI 原文；这一条是按审稿意见和我自己的记忆改的，两者一致，但引文和页码需要人工对照原文。本文件其他加州条文和判例本轮没有改动，同样无法联网核对。",
@@ -734,12 +1444,83 @@
    "跨文件的两点，都不在本文件内，未改。其一，B.4（content/torts/B-1.md 第 1397 行）和 C.24（content/torts/C-4.md 第 1306 行）的“被告”一项都没有写 `§ 2679(d)` 的替换被告和 *United States v. Smith*，现在全书只有 H.1(c) 提到。其二，F.1（content/torts/F-1.md 第 310 行）和 I.2（content/torts/I-1.md 第 1124 行）把 United States 写作“美国”，B.4、C.24 和 H.1(c) 写作“联邦政府”，译名不统一。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "“关于死者的陈述”英文句和加州框英文句里的 most states exclude defamation (from their survival statutes)：照中文“多数州把诽谤排除在外”写成 most states。Cornell LII 上查不到各州统计（Wex 的 survival statute 词条没有提诽谤），依据只是考试大纲的通行说法，没有逐州核对。",
+   "加州框 A defamation claim that arose before the plaintiff's death survives（CCP § 377.20）：WebSearch 有一条执业者摘要援引 1930 年的 Singley v. Bigelow，说加州的诽谤请求不随死亡存续，与本文相反。该案早于现行的一般生存条款，而且只有这一处来源，所以没有改动，建议复核。",
+   "Barr v. Matteo 的用语 within the outer perimeter of the line of duty：LII 上该案页面打不开（404），没能核对原文。中文括号里的英文没有加引号，英文规则句写作 acting within the outer perimeter of their duties。",
+   "加州条文和判例都是按通说转述、没有加引号（Cornell 查不到加州法典）：Civ. Code §§ 45, 45a, 46, 47(b), 47(b)(5), 47(c), 47(d), 48a（20 days / 3 weeks）, 48.5(4), 3294, 3425.3；CCP §§ 340(c), 377.20, 425.16；Silberg, Hagberg, Lundquist, Brown v. Kelly Broadcasting, Khawar, McKinney, Balboa Island。WebSearch 没有发现 2025–2026 年对这些条文的修订；§ 47(b)(5)（2021 年生效）和 § 48a 的 20 天、3 周有多处摘要印证。中文括号里的条文用语 fair and true report、public journal、oppression, fraud, or malice、libel on its face 以及英文句里的 impotence or want of chastity 是凭记忆写的，没有对照原文。",
+   "加州 § 47(c) 恶意的英文表述 hatred or ill will, or a lack of reasonable grounds to believe the statement true amounting to reckless disregard of the plaintiff's rights：按加州判例的通行表述转述，没有核对判决原文。",
+   "《侵权法第二次重述》的表述凭记忆转述、没有加引号（LII 没有重述原文）：a substantial and respectable minority（§ 559 评注）；群体诽谤的 25 人（§ 564A 评注）；the area of dissemination, the persistence of the medium, and the deliberate and premeditated character of the publication（§ 568）；the loss of something of economic or pecuniary value（§ 575 评注）；within generally accepted standards of decent conduct（§ 595 一带）；inferior state officers（§ 598A）；公正报道特权 not lost even if the reporter knows the reported statement to be false（§ 611 评注）。",
+   "涉及各州分布的英文措辞完全跟随中文，没有独立核实比例：A minority of states recognize compelled self-publication；a minority of states classify it (a broadcast) as slander by statute；A number of states require special damages for libel per quod；actual malice in a few other states；The statute of limitations, which is one to two years in most states；Most courts that have decided the question ... (Barrett v. Rosenthal)；recognized by only a small minority of courts（中立报道特权）。",
+   "最高法院没有正面裁决的两处，英文按中文的保留态度写：Hepps 句里的 (at least where the defendant is a media defendant)，以及 the constitutional fault rules are generally applied without regard to whether the defendant is a member of the media。",
+   "术语选择，请在全科统稿时确认：私人原告写作 private figure / private-figure plaintiff；特别损害一律写 special damages（重述用 special harm）；有条件特权一律写 qualified privilege（重述用 conditional privilege）；Gertz 的“实际损害”写作 actual injury，而术语表是 Actual Harm → 实际损害；“合理谨慎的人”写作 reasonably prudent person（St. Amant 的用语），术语表是 Reasonable Prudent Person；“盗用姓名或肖像”写作 appropriation of name or likeness，术语表另有 Misappropriation of Name or Likeness 一条。",
+   "“多数州把诽谤排除在生存之诉法之外”（正文、英文句和加州框）：沿用考试辅导材料的通说，与 C-4.md（C.23）的写法一致，没有逐州统计，LII 上也查不到统计。",
+   "加州诽谤请求随死亡存续（CCP § 377.20）：一般生存条款支持正文，与 C-4.md 第 1619 行一致。检索中只有一篇执业者文章援引 1930 年的 Singley v. Bigelow 持相反说法，来源单一且早于现行条文，所以没有改，建议统稿时复核。",
+   "Barr v. Matteo 在 LII 上打不开（360 U.S. 564 的页面是 404），the outer perimeter of the line of duty 是通过 Butz v. Economou 的引述间接核对的。",
+   "加州条文和判例：§ 46（actual damage、impotence or a want of chastity）和 § 48a（20 天、3 周、substantially as conspicuous、daily or weekly news publication）有两处以上检索摘要印证。§ 46(5) 的 actual damage 按特别损害处理，依据的是检索摘要所引的 Regalia v. Nethercutt Collection (2009) 172 Cal.App.4th 361 和 CACI 的说明，没有读到判决原文。其余（Civ. Code §§ 45, 45a, 47(b)-(d), 48.5(4), 3294, 3425.3；CCP §§ 340(c), 425.16；Silberg、Hagberg、Lundquist、Brown、Khawar、McKinney、Balboa Island）仍是按通说转述，未能对照原文；没有发现 2025 至 2026 年对这些条文的修正。",
+   "2024 年 1 月 1 日生效的 Civ. Code § 47.1（AB 933，就性侵害、骚扰、歧视所作的无恶意陈述受特权保护）本文件没有提到。审稿意见没有涉及，我也只凭记忆和检索摘要，所以没有加；是否写进加州框请统稿决定。",
+   "《侵权法第二次重述》的各处转述（§§ 559, 564A, 568, 575, 595, 598A, 603, 611）在 LII 上没有原文可查，只能凭记忆核对，与我记得的条文和评注一致。",
+   "各州分布的措辞没有独立统计：这次新写的 which many states now follow（重述的恶意标准）和 which some states retain（传统规则），以及编辑原先列出的几处（compelled self-publication、广播的归类、libel per quod、时效、Barrett v. Rosenthal、中立报道特权）。",
+   "Hepps 一句的保留（at least where the defendant is a media defendant）已对照 LII 上的判决原文（at least where a newspaper publishes speech of public concern），两处保留态度的写法没有改。",
+   "术语留给统稿确认：术语表里 Misappropriation of Name or Likeness 和 Appropriation of Name or Likeness 两条都对应“盗用姓名或肖像”，torts 正文只用后者；qualified privilege、special damages 与重述的 conditional privilege、special harm 的取舍；private figure / private-figure plaintiff 的写法。",
+   "全书译名决定（term-decisions.json）里还有三条涉及本文件，这次没有动，留给统稿替换：轻率漠视改鲁莽漠视（18 处，另有“只有轻率的人才会传播”一处）、举证责任改证明责任（2 处，其中一处这次刚加了 burden of proof 的标注）、纵火改放火（3 处）。",
+   "本文件按任务指定的 ENGLISH.md 和 --english 处理，检查通过。仓库里后来新增了 /home/user/mbe/bar-study-notes/content/ENGLISH2.md 和 --en2（英文句只留在规则框里）：按 --en2，本文件规则框以外的 111 行英文都算错误，需要后续环节处理。删除前请留意只出现在英文句里的用语，例如 some relation to the proceeding、seriously contemplated in good faith、superior executive officers、hatred or ill will、out-of-pocket loss。",
+   "加州诉讼特权框的第二个列表项（起诉前的沟通）没有写进框内的英文句；通则部分的英文句里已有 pending or seriously contemplated in good faith。",
+   "图表编辑没有提出、这次也没有改的版面问题：表 H-1 和表 H-4 都是五列，手机上仍要横向滑动 216px；图 H-9 仍有“文字过长”的测量提示；图 H-1 的 H.5 叶子说明在电脑上断成“过失虚假陈/述”。"
+  ],
+  "en_open": [
+   "“多数州把诽谤排除在生存之诉法之外”（第 260、263 行和第 527 行的 Unlike in most states）：按考试辅导材料的通说写，与 C-4（C.23）一致。没有逐州统计，LII 的 Wex 条目也不给数字；有的资料说现在不少州已允许诽谤请求存续。正文没有改，统稿时和 C-4 一起复核。",
+   "加州诽谤请求在原告死后存续（第 522 行，CCP § 377.20）：条文原文打不开。检索摘要显示一般生存条款不排除诽谤，与正文一致；相反的说法只有一篇援引 1930 年 Singley v. Bigelow 的文章，早于现行条文。正文没有改。",
+   "Cal. Civ. Code § 47.1（AB 933，2024 年 1 月 1 日生效）本文件没有提到。检索中 Justia、FindLaw、LegiScan 三处摘要一致：个人没有恶意地就性侵害、骚扰或歧视事件所作的沟通受 § 47 的特权保护，以陈述人有合理根据提出投诉为限；被告胜诉的可以获得律师费和三倍赔偿。这不是现有文字的错误，是否在 H.1(d) 的加州框里加一条，请查漏补缺或统稿环节决定。",
+   "《侵权法第二次重述》的条文和评注在 LII 上没有原文，§ 564A 评注的 25 人、§§ 577、583、592A、595、598A、600 至 605、611、613 都只能凭记忆和通行教材核对，没有发现不一致。Barr v. Matteo（360 U.S. 564）在 LII 上是 404，outer perimeter of the line of duty 是通过 Butz v. Economou（438 U.S. 478）的引述核对的。",
+   "各州分布的说法没有独立统计，按通说保留：重述的恶意标准 which many states now follow 和传统规则 which some states retain（第 1365、1369 行）；libel per quod 的 a number of states（第 650 行）；广播归为口头诽谤的 a minority of states（第 594 行）；对私人原告要求实际恶意的 a few other states（第 947 行）；表 H-3 里“两人里有一个偷了钱：许多法院允许两人各自起诉”（第 243 行，只有中文）。",
+   "加州条文（Civ. Code §§ 45、45a、46、47、48a、48.5、3294、3425.3；CCP §§ 340(c)、425.16）原文都打不开。§ 48a 的 20 天、3 周，§ 46 的 actual damage 按特别损害处理（Regalia v. Nethercutt Collection、CACI），§ 47(b)(5)（2021 年起），Hagberg、Lundquist、McKinney 都有两处以上检索摘要印证；检索没有发现 2025、2026 年通过并在 2026 年或 2027 年 1 月 1 日生效、改动这些规则的新法，但无法对照现行条文逐字确认。"
+  ],
+  "glossary": [
+   {
+    "zh": "合理谨慎的人",
+    "en": "Reasonably Prudent Person",
+    "old": "Reasonable Prudent Person",
+    "reason": "通行写法是 reasonably prudent person（St. Amant v. Thompson 的用语是 reasonably prudent man）。torts 各文件正文 9 处都写 reasonably prudent（7 处 person、2 处 man），没有一处用术语表现在的写法。"
+   },
+   {
+    "zh": "实际损害",
+    "en": "Actual Injury",
+    "reason": "建议增列一条，不是替换：Gertz 案对只证明过失的私人原告所用的术语是 actual injury，H-1 通篇这样写（11 处），中文同为“实际损害”。术语表现有的 Actual Harm → 实际损害 一条保留不动。"
+   },
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "通行写法是 reasonably prudent person；St. Amant v. Thompson 的原文是 reasonably prudent man（已在 LII 核对）。本文件第 831、858 行都写 reasonably prudent person，正文保留通行写法。术语表这一条至今没有改。"
+   },
+   {
+    "zh": "实际损害",
+    "old": "Actual Harm",
+    "en": "Actual Injury",
+    "reason": "建议增列一行，不是替换。Gertz 案对只证明过失的私人原告所用的术语是 actual injury（已在 LII 核对 418 U.S. 323），本文件通篇这样标注“实际损害”，没有用 actual harm。原有的 Actual Harm → 实际损害 保留给过失一章。"
+   },
+   {
+    "zh": "第二次重述",
+    "old": "Restatement Second",
+    "en": "Restatement (Second) of Torts",
+    "reason": "可改可不改。通行的引用形式是 Restatement (Second) of Torts，本文件第 371 行和 torts 其他文件都这样写，没有一处写 Restatement Second。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 108,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "H-2": {
   "stages": [
@@ -749,7 +1530,13 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "H.3(b) 加州框“过错”一项（/home/user/mbe/bar-study-notes/content/torts/H-2.md 第 717 行）：CACI No. 1802 现行文本及其 Directions for Use 未能联网核对（LII 不收 CACI，其他网站在本环境打不开）。“私人原告、非公共关切事项备有过失选项”和“私人原告、事项涉及公共关切时加州没有定论”都凭记忆，请对照 CACI 原文确认。定稿在审稿人建议的基础上把“公众人物”写成“公职人员或公众人物”，并把答题指引写成“论述题按 Time, Inc. v. Hill 的标准作答”。Time, Inc. v. Hill 和 Cantrell 的原文已在 LII 核对。",
@@ -758,17 +1545,46 @@
    "H.5(a)“不查车史的二手车商”一例按编辑意见新增“两种算法在本例中结果相同”。这句话的前提是乙所付的“无事故车的价格”等于车如甲所说时应有的价值，是从例题事实推出来的，请确认是否保留。",
    "Restatement (Second) of Torts 的条文在 LII 上查不到。本轮改写涉及的 § 611（公正报道特权的条件）、§ 768（正当竞争流程图改问法后的三个条件）、§ 769、§ 649、§ 633、§ 647 都凭记忆，与既有正文核对一致，未能对照原文。"
   ],
-  "fill_open": [],
+  "fill_open": [
+   "§ 402B 的条文写的是 physical harm to a consumer of the chattel，没有像 § 402A 那样明写 or to his property；把财产损害包括在内，依据是该重述对 physical harm 的一般定义（§ 7(3)）和《第三次重述：产品责任》§ 9 的 harm to persons or property（§ 21 把产品自身的损害排除在外）。检索到的一份科罗拉多州实务专著一方面说该州的陪审团指示把 § 402B 理解为也包括财产损害，另一方面说 § 9 与 § 402B 不同、是“明确”适用于财产损害。只有这一个来源提到这一差别，重述原文又打不开，正文因此按通说和 J.5 的现有写法处理。如果要更精确，可以在 J-2 的 J.5 里点明财产损害的依据；J-2 第 1133 行“§ 9 沿用”也略嫌简化（§ 9 还包括欺诈和过失的虚假陈述，也不要求陈述面向公众）。这两点不在本条意见范围内，没有列入 other_files，留待复核。",
+   "审稿人引用的 J-2 小节标题是「物理损害与因果关系」、句子是“可以请求的是物理损害：人身伤害，以及……”，而 J-2 现在的标题是「可赔损害与因果关系」、句子是“可以请求的是人身伤害，以及产品以外的财产所受的损害”，实质相同。content/_source/torts/digest.txt 里 J.5 的小标题（物理损害与因果关系、重要事实、不以产品有缺陷为前提）仍是旧的，全科提要可能需要重新生成。",
+   "本文件相对 HEAD 还有一处未提交的改动（第 839 行，H.3(c) 关于 Bartnicki v. Vopper 保护范围的一段），是此前的步骤留下的，不是这次改的，这次也没有动它。"
+  ],
   "fill_rejected": [],
   "other_files": [],
-  "recheck_open": [],
+  "recheck_open": [
+   "§ 402B 是否包括财产损害，检索到的来源说法不一，正文未据此改动。§ 402B 原文只写 physical harm to a consumer of the chattel，没有像 § 402A 那样另写 or to his property。检索摘要显示：科罗拉多州律师协会的实务专著称《第三次重述》§ 9 与 § 402B 的不同之一是 § 9 明确适用于财产损害；另一份评论称 § 402B 没有提到财产损害，但科罗拉多民事陪审团指示按包括财产损害处理；《第二次重述》§ 7(3) 对 physical harm 的一般定义则包括土地和动产的有形损害。H.5 这一句没有直接援引 § 402B，按《第三次重述》§ 9 的 harm to persons or property 和备考讲义通行的写法（损害范围与严格产品责任相同）保留“人身伤害或者产品以外的财产损害”。J-2 的 J.5 写“规定在 § 402B，§ 9 沿用”，是否要点明财产损害的明文依据在 § 9、§ 402B 本身的用语是 physical harm to a consumer，请 J-2 的审稿人决定（本轮只能改 H-2）。",
+   "重述原文在 Cornell LII 上查不到，本句涉及的条文只凭检索摘要核对。§ 402B 的“material fact concerning the character or quality”“physical harm to a consumer”“justifiable reliance”有 LSU 法学院转载页、科罗拉多州律师协会专著以及 American Safety Equipment Corp. v. Winkler、Klages v. General Ordnance 等判例的摘要互相印证；《第三次重述》§ 9 的全文和 § 552C 第 (2) 款赔偿限额的逐字用语没有从摘要中得到确认，正文这两处按通说保留，建议有条件时对照重述原文复核。LII 上的 East River Steamship Corp. v. Transamerica Delaval Inc., 476 U.S. 858 原文已核对，印证“其他财产”的损害与人身伤害同等对待、产品自身的损害归担保法这一分界。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "术语表与正文不一致（建议改术语表）：Slander of Title 在术语表作“产权诋毁”，正文和大纲作“所有权诋毁”；术语表作 Misappropriation of Name or Likeness，正文、大纲和 Restatement § 652C 用 appropriation of name or likeness；术语表 Principal 对应“委托人”，H.5(b) 里评估、审计的“委托人”按语境标为 client。",
+   "H.3(d) 第 1124 行英文句用 Daily Mail 判决原话 matter of public significance（与 conlaw P.2 一致），而同一节“公共关切事项”的括注是 matter of public concern。",
+   "中文两种说法对应同一个英文（中文是定稿，没有动）：substantially certain 对应“几乎必然”（H.3 向公众公开）和“实质上确定”（H.4 故意）；limited group 对应“有限群体”和“有限范围的人”；reasonable care 对应“合理注意”和“合理的谨慎”；customs of the trade 对应“行业惯例”（括注）和“交易惯例”（易错点英文句）；nondisclosure 对应“不披露”（括注）和“单纯沉默”（小标题、图中一栏）。",
+   "同一个中文对应两种英文：“具体写明”对应 specifically stated（FRCP 9(g)）和 state with particularity（FRCP 9(b)），都是条文原词；“可随意解除”对应 at-will（原有括注）和 terminable at will；“正当竞争”对应 legitimate competitive activity（原有括注）和 competition（§ 768 的用法，用在小标题和图里）；“公众的正当关切”对应 legitimate concern to the public（原有括注，§ 652D）和 legitimate public concern（小标题、图表）；“实际损害”对应 actual harm（H.5(a) 括注，依术语表）和 actual damages（加州框英文句里 Civ. Code § 3344、Penal Code § 637.2 的法定赔偿用语）；“明知”对应 scienter（H.5）、knowingly（§ 3344）和 knowledge（H.4 被告知情）。",
+   "同一个 ## 节里重复括注：我在首次出现处补了英文，后面原有的加粗括注按“只加不减”保留，因此重复的有 newsworthiness、estate（H.3），duty to disclose、fiduciary relationship、concealment、active concealment、nondisclosure（H.5）。",
+   "H.3(d) 加州框：“合理的联系”括注为 logical relationship（Shulman 案的用语，搜索摘要有印证；中文写的是“合理”）。同框英文句里的 clearly disproportionate 是照中文“明显不相称”转述的，判决原话我记得是 greatly disproportionate，没有核实到。",
+   "凭记忆转述、没有加引号、在 LII 上无法核对的内容：Restatement (Second) of Torts 各条的表述（§§ 623A、633、647、649、652A–652I、766–774A、525–552C、311）；加州判例和法条（Hill v. NCAA、Eastwood 的 unconsented, injurious use ... commercially or otherwise、Comedy III、Fellows、Kapellas、Shulman、Sanders、Gates、PG&E v. Bear Stearns、Della Penna、Korea Supply、Reeves、Ixchel、J'Aire、Lazar、Liodas、Bily、Apollo、Tarmann、LiMandri、Lingsch；Civ. Code §§ 45a、48a、1102、1709–1710、3294、3343、3344、3344.1；CCP § 377.20；Penal Code §§ 632、637.2；CACI 1802）。",
+   "不是固定术语、由我选定的英文：reasonable license fee（对应“正常授权使用应得的报酬”，也可写 fair market value of the use 或 reasonable royalty；只在第 446 行英文句里，没有作括注）；图里的 foreseeable users、known user、important interest、proper defendant；near-privity 标在 Ultramares 一级说明的末尾（严格说 near-privity 是纽约州后来对 Ultramares 的发展）；小标题英文名 Who May Sue、Superior Knowledge of Value、News Footage Taken in a Public Place 等。",
+   "H.5 阶梯图最后一级写成“innocent misrepresentation：侵权法上原则上不承担责任”，英文在中文前面（放在后面会被读成那句中文的译文），与 text 里“中文在前”的惯例略有出入。",
+   "拒绝承认虚假形象的州（北卡罗来纳、得克萨斯、科罗拉多、佛罗里达）照中文写进英文，没有另行核实。加州 § 3344、§ 3344.1 近年的修订（AB 1836、SB 683）只见于搜索摘要，中文没有写，英文也没有写，没有当作错误处理。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 170,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "H-3": {
   "stages": [
@@ -780,7 +1596,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "H.6 新增的“微粒沉积”一句（传统做法归入妨害，一些现代判例按侵入土地处理，但要求实际而且实质的损害）依据 Martin v. Reynolds Metals Co.、Bradley v. American Smelting & Refining Co.、Borland v. Sanders Lead Co.，均凭记忆，LII 上查不到这些州法院判例。正文没有写 MBE 按哪一种作答（A.6 也没有写）：碎石机例题的事实特意排除了“粉尘落入土地”，我对“MBE 一律把微粒归入妨害”没有把握，是否补一句请人工决定。",
@@ -810,12 +1632,50 @@
    "A-1（第 916 行）、D-1（第 880 行）、F-1（第 524 行等处）在核对时仍作“旅店”。本步只改 H-3，没有动这些文件；清单说明它们各有一条同样的意见。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
+  "en_unsure": [
+   "Cal. Civ. Code § 3480：有一个第三方数据库显示该条被 Stats. 2025, ch. 67（法典维护性法案，2026-01-01 生效）修订过，估计只是文字性修改，但我没有看到修订后的条文。英文是转述、没有加引号：\"a public nuisance in California is one that affects at the same time an entire community or neighborhood, or any considerable number of persons\"。",
+   "Cal. Civ. Code § 3493、§ 3495：2024 年有法案提议把条文里的代词改成中性表述，是否通过没有查实。英文避开了代词，写作 \"specially injurious to that person\"。",
+   "Cal. Civ. Code § 3482：\"Nothing done or maintained under the express authority of a statute is a nuisance\" 是凭记忆转述，没有找到条文原文逐字核对，所以没有加引号。",
+   "Cal. Code Civ. Proc. § 731a、§ 338(b)，Civ. Code § 841.4、§ 3483、§ 3484、§ 3490、§ 3482.5 的英文只根据搜索摘要核对过（law.cornell.edu 上没有加州法典原文），都是转述、没有加引号。其中 § 3482.5 写得比条文概括：\"A commercial farm that follows accepted local practice, was not a nuisance when it began, and has operated for more than 3 years does not become one because conditions in the locality change\"。",
+   "Restatement (Second) of Torts §§ 821B、821C、821F、825–831、837–840E 的英文都是凭记忆转述，没有对照原文（law.cornell.edu 上没有）。用作括注的短语同样没有逐字核对：\"definitely offensive, seriously annoying, or intolerable\"、\"severe and greater than the other should be required to bear without compensation\"、\"for the sole purpose of causing harm\"、\"contrary to common standards of decency\"、\"without undue hardship\"、\"proscribed by a statute, ordinance, or administrative regulation\"、\"a permanent or long-lasting effect\"。",
+   "出租人责任（§ 837）一句为了不超过检查的长度上限，把“知道或有理由知道承租人将从事这一活动”压缩成 \"knew or had reason to know of it\"；更完整的说法是 \"knew or had reason to know that it would be carried on\"。",
+   "特殊损害小节的 \"The plaintiff's harm need not be suffered while exercising that right; damage to the plaintiff's own land caused by the public nuisance is an example.\" 照中文译出，没有对照 § 821C 的评注核实。",
+   "州法院判例的英文概括照中文和记忆写成，law.cornell.edu 上查不到原文：Spur、Boomer、Whitesell、Sprecher、Varjabedian、Booska、Mangini、Spaulding、Baker、San Diego Gas & Electric、Acuna、Wilson v. Interlake Steel、Prah、Fontainebleau、Foster v. Preston Mill、Amphitheaters、Rogers v. Elliott。",
+   "几个术语是我自己选的译法，术语表里没有：\"anticipatory nuisance\"（尚未开始的活动）、\"compensated injunction\"（Spur 案附补偿的禁令）、\"conditional injunction\"（Boomer 案附条件的禁令）、\"successive owner\"（后手）、\"other contributors\"（抗辩表里“他人也在造成干扰”一行）、\"loss of access\"（自己土地的出入口被堵死）。",
+   "公共权利小节括号里的 \"an act that unreasonably interferes with the health, safety, or property rights of the community\" 是备考资料里常见的简要表述，用来对应中文引号里的那句话，不是出自判例或条文的引文。",
+   "英文规范有了新版本：仓库里已有 content/ENGLISH2.md（英文句只留在规则框里），tools/check.mjs 也加了 --en2。本步骤按任务要求仍以 ENGLISH.md 和 --english 为准，正文、易错点和加州框里的 88 行英文都保留并按意见改了。按新规范这些行都要删，--en2 现在报 88 处错误。本次改动里不受删行影响的有：H.6(b) 规则框的英文、各处中文和括注、九张图表。",
+   "检查通过，还剩两处长度提示：第 808 行（657 个字符）和第 1101 行（559 个字符），原因见 law 780、law 1073 的说明。",
+   "加州法条都没有看到原文。§ 3480 被 AB 1170（Stats. 2025, ch. 67，法典维护性法案，2026-01-01 生效）修订过，两处检索结果都显示是文字性修改，但修订后的条文没有看到。§ 3493、§ 3495 是否改过代词没有查实。§ 3482、§ 3483、§ 3482.5、§ 841.4、§ 3490 和 Code Civ. Proc. § 731a 都是转述，没有加引号。CACI No. 2020 的要件也没能对照原文。",
+   "Restatement (Second) of Torts 的用语都凭记忆，law.cornell.edu 上没有原文：§ 821F 评注的 definitely offensive, seriously annoying, or intolerable，§§ 837–840A 的各项条件，以及 § 821C 评注里“原告不必是在行使公共权利时受害”一句。州法院判例（Spur、Boomer、Gallo v. Acuna、Sprecher 等）同样没有原文可核。",
+   "“公共卫生”和“公共健康”：本文件已统一为“公共卫生”，但全书两种都在用（现在约 17 处“公共健康”、15 处“公共卫生”），术语表和全书译名决定里都没有这一条，留给统稿决定。",
+   "torts/B-1.md 里还有 9 处“破坏治安”，与全书译名决定（扰乱治安）不一致，不在本步骤的范围内。",
+   "表 H-22 是四列表，手机上每列只有五个字左右，仍有“气/味”“过/失”“进/入”这样的拆行，改文字解决不了。",
+   "补英文的编辑自选的几个说法（anticipatory nuisance、compensated injunction、conditional injunction、successive owner、other contributors、loss of access）都是通行或可以接受的说法，没有改。an act that unreasonably interferes with the health, safety, or property rights of the community 是备考资料的通行表述，文中没有当作引文，保留。",
+   "截图目录 /tmp/claude-0/s/947319725202/scratchpad/figs/torts/H-3 中途被别的进程清空过一次，已重新生成；最后一次截图的副本在 /tmp/claude-0/s/947319725202/scratchpad/h3fix/after2。"
+  ],
+  "en_open": [
+   "加州 Civ. Code § 3480：检索摘要显示该条被 Stats. 2025, ch. 67, § 36（AB 1170，每年一次的法典文字整理法案）修改，2026-01-01 生效，但我没有看到修改后的条文原文。这类法案按惯例不作实质修改，本文对 § 3480 是转述、没有加引号，所以正文没有动。请能打开加州立法信息网的人核对 § 3480 现行文字，并顺带看一下 §§ 3493、3495、3502 是否也被同一法案改过措辞。",
+   "加州 Civ. Code § 3482.5（农业活动满三年不构成妨害）和 CACI No. 2020（公共妨害的要件）只有二手来源印证，没有看到现行官方文本。正文按通说写，第 1101 行的英文是转述，不是引文。",
+   "Restatement (Second) of Torts 的条文和评注（§ 821B、§ 821C、§ 821F comment d 的“definitely offensive, seriously annoying, or intolerable”、§§ 826–831、§ 837、§§ 840A–840E）以及州法院判例（Spur Industries v. Del E. Webb、Boomer v. Atlantic Cement、People ex rel. Gallo v. Acuna、Sprecher v. Adamson、Varjabedian v. City of Madera、Booska v. Patel、Mangini v. Aerojet、Prah v. Maretti、Fontainebleau v. Forty-Five Twenty-Five、Rogers v. Elliott 等）在这个环境里打不开原文，只能对照 Cornell LII 的 Wex 词条和本书其他章节核对，没有发现矛盾。文中凡是带引号的引文我都在 LII 上逐字核对过（Euclid v. Ambler 的“pig in the parlor”一句）；其余都是转述。",
+   "表 H-22 是四列表，在 362px 的手机上仍有五处中文词被拆在两行（气/味、营业损/失可赔、活/动、人/身、异常危/险活动）。这是四列表在窄屏上的通病，靠在单元格里强行换行会破坏电脑端的版面，应当在渲染层统一解决（主流程的任务清单里已有这一项）。figshots 没有把它列为量得出来的问题。",
+   "全书用词统一（不在这一步的范围内）：本文件已把“公共健康”统一成“公共卫生”，把“破坏治安”统一成术语表的“扰乱治安”；content/torts/B-1.md 里还有 9 处“破坏治安”，其他章节是否还有“公共健康”没有查。请在全书统一用词时一并处理。",
+   "检查工具对第 808 行和第 1101 行给了“英文规则表述过长”的提示（不是错误）。第 808 行写了 Restatement § 837 和 § 840A 两条规则各自的两个条件，第 1101 行保留了法律审读要求的成文法条件，删短会丢掉审读意见要求补上的内容，所以保留。如果之后按 ENGLISH2.md 只留规则框里的英文，这两行会随正文的 88 句英文一起删掉，问题自然消失。"
+  ],
   "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 87,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "I-1": {
   "stages": [
@@ -827,7 +1687,13 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en",
+   "verify-en"
   ],
   "open_zh": [
    "Cal. Civ. Code § 3342 的条文凭记忆，LII 不收加州法典，未能核对原文。涉及三处：(a) 款第二句“合法在场”的法定定义只针对狗的所有人自己的房产，其他私人场所按通常含义判断；(c) 款的措辞是受害人“既未参与、也没有参与嫌疑”，正文和流程图按这一措辞写，比审稿意见的“与引起用犬的行为无关”多一层；(d) 款以机构订有书面用犬政策为警犬、军犬例外的前提。",
@@ -856,12 +1722,73 @@
    "不在本次清单内，未改：I-1 对异常危险活动的 highly significant risk 有两种译法。I.2 规则框（第 612 行）和第 692 行写“极为显著”，流程图、要件图、时间线和第 692、713 行写“重大风险”或“重大的损害风险”。第 692 行把两者连在了一起，读者不会误解；但 ENGLISH.md 要求同一个英文词在全文件只对应一个中文说法，给本文件补英文时需要定一个。"
   ],
   "unify_open": [],
-  "en_unsure": [],
-  "en_open": [],
-  "glossary": [],
-  "verdict": null,
-  "en_check": null,
-  "en_lines": null
+  "en_unsure": [
+   "重述条文的英文都是凭记忆转述、没有加引号（LII 上查不到重述原文）：Restatement (Second) §§ 504、506–511、513–515、517–524A、427A，Restatement (Third) §§ 20–25。其中 §§ 504(3)、510、522 原文用的是 unexpectable，我为了与中文“不可预见”一致写成 unforeseeable。",
+   "中文“饲养人所知道的”那种倾向（§ 507(2)、§ 509(2)），英文按重述写成 knows or has reason to know，比中文字面多了“有理由知道”；中文没有改。",
+   "加州《食品与农业法典》：§ 16904 的 no presumption or inference（以及它排除事实自证，Pepper v. Bishop、Shively v. Dye Creek Cattle Co.）和 §§ 17121–17124 的 lawful fence、devoted chiefly to grazing（Trinity、Shasta、Siskiyou、Lassen、Modoc 等县）有多个法条网站的搜索摘要互相印证，但官方网站打不开，没有读到原文。“土地占有人没有合格围栏就不能就侵入请求赔偿”是对 § 17122 的通行概括，条文本身说的是不得扣留走失牲畜、不享有留置权。§ 16902 的 willfully or negligently 和“两侧设有围栏等隔离物的公路”（我写成 a highway set off by fences or similar barriers）是凭记忆写的。",
+   "Cal. Civ. Code § 3342：2027 年 1 月检索到的各版本都显示最后一次修正是 1988 年；2025–2026 年会期的 AB 2574 讲的是危险犬听证程序，2026 年 5 月在州众议院拨款委员会被搁置，看不出涉及 § 3342。官方 leginfo 打不开，该法案的最终结果没有核实。英文对 § 3342(a)–(d) 是转述，没有加引号。",
+   "Priebe v. Nelson：判决摘要证实兽医规则挡住的是 § 3342 的请求，所有人知道或有理由知道恶性倾向时普通法严格责任的请求仍然可以提出，所有人是否向寄养机构充分告知是事实问题；英文里的 failed to disclose them 是我的转述。CACI 460 的要件（of the kind to be anticipated from the risk the activity creates、substantial factor）也是据搜索摘要转述。",
+   "“委托人”按术语表和 F-1 标注为 principal，但小标题和英文规则句用的是 hirer（Hirers and Independent Contractors；One who hires an independent contractor），与 F-1 的英文句一致；Restatement (Second) § 427A 原文用的是 employer。统稿时可以决定是否把术语表改成 hirer。",
+   "“收留人（harborer）”一句按中文写成 not the owner but harbors the animal, giving it shelter and care in his own household；Restatement (Second) § 514 的说法是 although not in possession。",
+   "中文把“沿公路合法驱赶的牲畜偏离路面，只在没有尽到合理注意时负责”注在 § 504(3) 下。§ 504(3) 确实排除了这种情形的严格责任，但按我的记忆，过失责任的标准写在 § 505，没有查到原文，中文引注没有动。",
+   "小标题英文名和图表里的英文标签有一部分是我自拟的描述性说法，不是固定术语：Utmost Care and Intervening Forces No Defense、Six Factors Under the Second Restatement、Care and Compliance No Defense、Plaintiffs Who Seek a Benefit from the Animal or Activity、Defendants Acting Under an Obligation Imposed by Law；表头的 source of the danger、knowing and voluntary encounter、pure comparative negligence (MBE default)；例题里的警示牌英文（Danger: Blasting, Flying Rock, Keep Out 等）。",
+   "判例事实的英文概括是凭记忆写的：Marshall v. Ranne（不面对邻居的公猪就出不了家门）、Yukon Equipment（窃贼引爆炸药库）、Indiana Harbor Belt（罐车泄漏，托运人不负严格责任）、Foster v. Preston Mill、Luthringer v. Moore、Spano、Siegler、Koos。Rylands v. Fletcher 只有 keep it in at his peril 一句在 LII 的 Wex 上核对过。",
+   "术语表相关：“保护财产（defense of property）”与术语表的“防卫财产”不一致（terms.mjs 报出，B-1、D-1 同样如此），中文是定稿没有改。“遵守法规”按术语表标为 statutory compliance，但本章里它还包括行政法规和许可，图里另写了 compliance with regulations。",
+   "句长：规范要求每条英文一到两句、每句一般不超过 35 个词。压缩之后，正文里只有“加州关于牲畜的成文法”一条是三句（三条法条各一句）；I.2、I.3 两个规则框的英文是三句，对应中文的三句。另有 44 条里含超过 35 个词的句子，多数是照重述或法条列举的（§ 520 六项因素两句共 93 个词，§ 3342(b)–(d) 两句共 94 个词），没有再拆。",
+   "重述原文在 LII 上查不到，本次改动涉及的条文都是凭记忆转述、没有加引号：§ 514 及其评注（收留人；仅允许动物留在房产上不构成收留）、§§ 507(2)、509(2)、510、522、第三次重述 § 24(a)。§§ 504(3)、510、522 原文用 unexpectable，英文仍按中文“不可预见”写 unforeseeable。",
+   "第 632 行把“沿公路合法驱赶的牲畜偏离路面，只在没有尽到合理注意时负责”注在 § 504(3) 下。按我的记忆，§ 504(3) 只是把这种情形排除在严格责任之外，过失标准在 § 505。没有读到原文，中文引注未动，统稿时可核对后改为 §§ 504(3)、505。",
+   "第 649–651 行“MBE 按可以适用事实自证处理”在可访问的来源上核实不了。英文已加上“题目没有给出相反成文法”的条件，判断本身未动。",
+   "加州法条只读到检索摘要，官方网站打不开。§ 3342(a)–(d) 的用语有 FindLaw 等多处摘要互相印证，各处都显示最后一次修正是 1988 年；2025–2026 年会期检索到的法案（AB 793、AB 2574）讲的是危险犬的认定程序，看不出涉及 § 3342，最终结果没有核实。Food & Agric. Code §§ 16902、16904、17121 以下同样只有摘要印证；“没有合格围栏就不能就侵入请求赔偿”是对 § 17122 的通行概括，条文本身讲的是不得扣留走失牲畜。",
+   "Priebe v. Nelson：兽医规则挡住 § 3342 的请求有摘要印证；“所有人知道或有理由知道恶性倾向而没有告知的，仍可依普通法请求”里的“没有告知”是凭记忆的概括，没有核对判决原文。",
+   "空中喷洒农药（crop dusting）按图和通行的备考资料写进“通常也被认定”一类。各州判例并不一致，有的州按过失或专门的成文法处理；如果统稿认为应归入“法院有分歧”，图和正文要一起改。",
+   "术语：“保护财产（defense of property）”与术语表的中文“防卫财产”不一致（terms.mjs 报出，B-1、D-1 同），中文是定稿，未动。“遵守法规（statutory compliance）”按术语表标注，本章里它还包括行政法规和许可。术语表里 Pure Comparative Fault 与 Pure Comparative Negligence 并存，本章统一用后者。",
+   "图表：figshots 仍报一张，表 I-1 是五列表，手机上横向滚动 216px，是五列表的既定排法，审稿意见没有涉及，未改。手机上仍有中文词被拆行（图 I-2 标题“证 / 明”、表 I-2 表头“异常危 / 险所在”、图 I-17 标题“严格 / 责任”），电脑上图 I-18 有一处“行业标 / 准”，都是 text-wrap: balance 的共性问题，改本文件消不掉。",
+   "句长：§ 3342(b) 一条是 62 个词的一句（照条文列举）；加州牲畜一条三句共 519 字符，贴着 520 的上限，再加内容就会触发提示。"
+  ],
+  "en_open": [
+   "重述条文无法在 LII 上核对（LII 不收录）：全章对 Restatement (Second) §§ 504–524A、427A、197 和 Restatement (Third) §§ 20–25 的英文表述都是凭通行文本转述，均未加引号，我逐条对照后没有发现出入；第二次重述 §§ 510、522 原文用 unexpectable，正文统一写 unforeseeable。",
+   "第 632 行：沿公路合法驱赶的牲畜偏离路面一项引的是 § 504(3)，这是排除严格责任的条款，引用本身不错；“只在没有尽到合理注意时负责”的过失标准印象中在 § 505，检索没有找到条文原文，未改。统稿时如能查到原文，可改引 §§ 504(3), 505。",
+   "第 649–651 行“MBE 按可以适用事实自证处理”（牲畜出现在公路上）：这是加英文之前就有的中文判断，找不到可核对的出处；各州确有分歧（检索到华盛顿州允许推论，另有法院明确不允许）。中英文一致，保留原样，请统稿时与 C.15“跑上公路的牛”一例一并确认。",
+   "加州法条只能看到检索摘要：Civ. Code § 3342(a)–(d) 的内容有 FindLaw、public.law 和判决转引互相印证；多个来源显示最后一次修订是 Stats. 1988 ch. 298，public.law 标注截至 2026 年 12 月 10 日现行，法院系统的 2026 年立法摘要里没有见到修改本条的法案，即没有发现 2025–2026 年的修订，但未能在 leginfo 上直接确认。Food & Agric. Code §§ 16902、16904、17121–17124 与摘要一致；其中“放牧县的土地占有人没有合格围栏就不能就侵入请求赔偿”是通说的概括，§ 17122 条文本身讲的是扣留走失牲畜和留置权。",
+   "第 1367–1369 行 Priebe v. Nelson：兽医规则适用于寄养机构工作人员、排除 § 3342 请求，已由多个来源印证；末句“所有人知道或有理由知道恶性倾向而没有告知的，仍可依普通法严格责任请求”只见于二手资料的概括（与 Nelson v. Hall 的说法一致），没能从判决原文的摘要中直接确认“没有告知”这一条件，未改。",
+   "第 412–414 行：§ 3342 之下受害人挑逗或有其他过失“按比较过失减少赔偿”。CACI 463 援引 Johnson v. McMahan 称自甘风险和与有过失的抗辩仍可主张，Gomes v. Byrne 确认自甘风险可以对抗本条；但没有查到 Li v. Yellow Cab 之后明确把比较过失适用于 § 3342 请求的判决，正文是按 Li、Daly 的一般规则写的。",
+   "几处“通常”“一般”的归类无法逐一核实，均为加英文之前的中文判断，英文与之一致：空中喷洒农药列在“通常认定为异常危险”一栏（各州法院并不一致）；“MBE 的题目一般以第二次重述 § 510、§ 522 为准”；第 1284–1286 行写比较过失法域“同样适用”于严格责任（第三次重述 § 25 的立场，Barbri 的说法是多数比较过失州如此）。",
+   "第 1345–1347 行与 C-4 第 1788–1790 行都写依 FTCA 起诉时原告“必须证明联邦雇员有过失”。条文是 negligent or wrongful act or omission，Laird v. Nelms 的说法是 negligence or other form of misfeasance or nonfeasance（已在 LII 核对）。两章的简写一致，我没有单改 I-1；如要写得更准（“过失或其他不法行为”），应两章一起改。"
+  ],
+  "glossary": [
+   {
+    "zh": "委托人；被代理人",
+    "old": "Principal",
+    "en": "Principal; Hirer",
+    "reason": "独立承揽人语境下通行的说法是 hirer（第三次重述和加州判例的用语；第二次重述 § 427A 用 employer），principal 是代理法的说法。F-1.md 和 I-1.md 的括注都写“委托人（principal or hirer）”，英文规则句和小标题用 hirer，术语表里只有 Principal。建议给这一条补上 Hirer，或另立“Hirer 委托人”一条，两章的写法才有依据。"
+   },
+   {
+    "zh": "防卫财产",
+    "old": "Defense of Property",
+    "en": "Defense of Property",
+    "reason": "英文不必改，要改的是中文译名：应改为“保护财产”。固定提纲 B.2(a) 的标题是“自卫、保护他人与保护财产 | Self-Defense, Defense of Others, and Defense of Property”，正文 B-1:12、B-1:977、D-1:81、I-1:180 四处也都写“保护财产（defense of property）”，术语表是唯一用“防卫财产”的地方（tools/terms.mjs torts 报出的不一致）。I-1:180 因此保留“保护财产”，没有改成术语表的写法。"
+   },
+   {
+    "zh": "委托人；被代理人",
+    "old": "Principal",
+    "en": "Principal; Hirer",
+    "reason": "独立承揽人语境下通行的英文是 hirer（第三次重述和加州判例的用语；第二次重述 § 427A 用 employer）。F-1:1286、F-1:1330 和 I-1:89、1079、1081 都写“委托人（principal or hirer）”，I-1 的小标题是 Hirers and Independent Contractors，术语表里却查不到 hirer。建议在该条补上 Hirer；正文保持现状。"
+   }
+  ],
+  "verdict": "ok",
+  "en_check": true,
+  "en_lines": 104,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "J-1": {
   "stages": [
@@ -871,7 +1798,13 @@
    "fix",
    "verify",
    "polish",
-   "final"
+   "final",
+   "fill",
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure"
   ],
   "open_zh": [
    "《第三次重述》§ 20 评注 d 的原文没有查到（LII 不收录重述）。现稿写的是：在服务中消耗掉的材料（染发剂）即使没有单独计价也可以认定为出售，没有消耗掉也没有交给顾客的工具（理发剪）通常不算出售；图 J-23 写“《第三次重述》倾向于按出售处理”。请对照原文确认措辞和两个例子。",
@@ -881,17 +1814,72 @@
    "J.1(d)“兼有商品与服务的交易”开头仍把一般标准写成主要目的检验。《第三次重述》§ 20(c) 的写法是整笔交易或者其中的产品部分符合出售或分销的标准即可，两种说法在美容院这类案件上可能得出不同结论。这一句是原稿内容，本轮只加粗了术语，建议复核。",
    "刷题要点 TOR-0196 的对比注“多数州认主导为服务”在题库官方解析里没有依据（解析只说仅在服务中使用缺陷产品的人不负严格责任）。正文没有采用，但 /home/user/mbe/bar-study-notes/content/_source/torts/J-1.drills.txt 里这句话还在，需要在源头更正。"
   ],
-  "fill_open": [],
-  "fill_rejected": [],
-  "other_files": [],
-  "recheck_open": [],
+  "fill_open": [
+   "两件 2026 年的判决只按 LII 上的判决原文（slip opinion）核对过，尚无 U.S. Reports 卷页：Monsanto Co. v. Durnell（No. 24-1068，2026 年 6 月 25 日）和 Hencely v. Fluor Corp.（No. 24-924，2026 年 4 月 22 日）。正文按本书惯例只写案名和年份。",
+   "Bates 的“平行要求”规则（州法要求与联邦标签要求等同的，不被 `§ 136v(b)` 排除）没有写进正文。Durnell 的多数意见认定，环保署在登记时就标签应有何种警示所作的决定本身就是 FIFRA 之下的联邦要求，并驳回了“州法警示义务与 FIFRA 的错误标示禁令平行”的主张，这条规则对安全警示类请求留下的余地已经很窄，写进去容易让读者以为警示缺陷请求仍普遍可行。是否补一句，请定稿时决定。",
+   "“装备偏离规格属于制造缺陷、抗辩不适用”是从 Boyle 的第二个条件（装备符合规格）推出的通说，也是下级法院的一贯做法，不是联邦最高法院的直接判示。Boyle 抗辩能否延及非军用的政府采购和警示缺陷请求，各巡回法院有分歧；正文仍限于原有的“军用装备的设计缺陷”，没有展开。",
+   "“结论取决于两点（有无明示排除条款；制造商能否自行修改标签）”是本书对 Riegel、Wyeth、PLIVA、Durnell 的归纳，Durnell 的多数意见本身没有与 Wyeth 作对比，脚注 8 还说明没有处理默示排除。归纳与各判决的判示一致，但不是判决原话。",
+   "跨科目用语差异，本次未改，供统一时参考：conlaw G.3 写“原研药厂商（brand-name drug manufacturer）”，本文件沿用原有的“品牌药”；civpro E.2 写“合理精确的设计规格”，本文件原文是“相当精确的规格”；civpro E.2 写“《联邦侵权索赔法》”带书名号，侵权法各章都不带。",
+   "workers' compensation：本文件第 759 行与 F-1 现行写法“工伤赔偿制度（workers' compensation）”一致。F-1 如果在定稿时改用别的写法，本文件第 759 行需要同步。",
+   "加州方面：Durnell 判决列举的分歧中，加州上诉法院的 Pilliod v. Monsanto Co.（2021 年）和 Dennis v. Monsanto Co.（2025 年）认定 FIFRA 不排除这类警示缺陷请求，在这一点上已被最高法院的判决取代。本文件的加州框和全书其他章节都没有引用这些判决，无需修改；日后如在加州论述题材料中写到除草剂案件，应按 Durnell 处理。",
+   "J-1 目前只有规则框带英文，正文没有英文规则句（尚未做英文那一遍），所以本次新增的段落也没有配英文句子，留给英文那一遍统一处理。"
+  ],
+  "fill_rejected": [
+   {
+    "topic": "workers' compensation 译法不一（术语工具）：查证后本文件无需改动",
+    "reason": "Grep 全科目后确认几处指的是同一制度，统一写法定为“工伤赔偿制度（workers' compensation）”，英文括注紧跟完整的中文名。意见提出时的实质差异是 F-1 写“工伤赔偿（workers' compensation）”而 J-1 写“工伤赔偿制度（workers' compensation）”；前面多出的“经受”“因在”只是工具截取连续汉字时带进来的。F-1 的两处（F.1 现第 313 行“依**工伤赔偿制度**（workers' compensation）领取的赔偿……”，F.5 现第 1481 行“已经受工伤赔偿制度（workers' compensation）的保护”）已由并行的编辑统一成这一写法，本文件 J.1(b) 讲工作场所设备的一段（现第 759 行，意见所说的第 705 行）原文“原因在工伤赔偿制度（workers' compensation）：……”本来就是这一写法。`node tools/terms.mjs torts` 现在不再报告这一项，也没有任何关于 J-1 的条目。如果把本文件改成别的写法，反而会与 F-1 重新不一致，所以不改。"
+   }
+  ],
+  "other_files": [
+   {
+    "file": "J-2",
+    "change": "J.2「最新技术水平与政府标准」讲联邦法优先适用之后的一句（现第 233 行）。原文：“军用装备的设计缺陷请求在一定条件下同样被联邦法排除，称为**政府承包商抗辩**（government contractor defense），条件见 [[J.1]]。”建议改为：“军用装备的设计缺陷请求在一定条件下同样被联邦法排除，称为**政府承包商抗辩**（government contractor defense），条件和限度见 [[J.1]]。”J.1 现已写入 Hencely v. Fluor Corp.（2026 年）划出的限度，J-2 不必重复内容，只需把互见的说法补全。这是措辞上的配合，不改也不构成矛盾。"
+   },
+   {
+    "file": "H-1",
+    "change": "与 J-1 第 4 项是同一问题（举证责任应作证明责任），全科目只剩这两处。(1) 现第 1201 行，原文：“有条件特权按下图的顺序分析，举证责任先在被告，后在原告。”改为：“有条件特权按下图的顺序分析，证明责任先在被告，后在原告。”(2) 现第 1368 行，原文：“举证责任的分配见本小节开头的图：场合受保护由被告证明，特权被滥用由原告证明。”改为：“证明责任的分配见本小节开头的图：场合受保护由被告证明，特权被滥用由原告证明。”H-1 正在被并行修改，行号可能变动，以原文为准。"
+   },
+   {
+    "file": "glossary/torts.tsv",
+    "change": "侵权法术语表目前没有下列四条，建议补上，使术语工具今后能直接校验：“Workers' Compensation　工伤赔偿制度”（F-1 第 313、1481 行和 J-1 第 759 行的现行写法）；“Government Contractor Defense　政府承包商抗辩”（civpro 术语表已有同一条，J-1、J-2 都在用）；“Preemption　联邦法优先适用”（conlaw、civpro 术语表已有）；“Burden of Proof　证明责任”（civpro、criminal、evidence 术语表已有）。格式同表内其他行：英文、制表符、中文。"
+   }
+  ],
+  "recheck_open": [
+   "跨科目译名未统一（本次只能改 J-1，未动）：conlaw G.3（content/conlaw/G-2.md 第 255 行）用“原研药厂商（brand-name drug manufacturer）”，torts J.1(b)、J.1(c) 用“品牌药”（正文四处、图一处，其中三处是原有的）；“different from, or in addition to”在 conlaw G.3 译作“不同于或多于”，J.1(b) 对 FIFRA 的“in addition to or different from”译作“超出或不同于”。留给统稿时定一个译法。",
+   "conlaw G.3 还没有写 Durnell。其易错点“内容一致的州法”说明示条款只排除不同于或多于联邦要求的州法；Durnell 之后宜补一句：是否“相同”要与联邦机关批准的具体内容（如环保署批准的标签）比较，不能只与成文法的一般标准比较。",
+   "torts C.24（content/torts/C-4.md）和 B.4（content/torts/B-1.md）列举联邦侵权索赔法的例外时都没有战斗活动例外（§ 2680(j)），J.1 的互见 [[C.24]] 只能指向该法的一般介绍。本次已在 J.1 正文写明例外的内容；C.24 或 B.4 是否补一句，由负责这两个文件的一步决定。",
+   "体例差异：civpro E.2 写“《联邦侵权索赔法》”“合众国”，torts 各章写“联邦侵权索赔法”（不带书名号）“联邦政府”。J-1 按 torts 的写法，未动。",
+   "结构建议（未改）：政府承包商抗辩现在占“按他人的图纸生产”小标题下的大半篇幅（两段限度、一个例题、三段 Hencely、一张流程图）。补英文时可以考虑单列一个小标题“政府承包商抗辩 | Government Contractor Defense”。",
+   "Durnell 只裁判了明示排除，默示排除没有裁判（脚注 8）；Bates 中针对药效陈述的标签请求在 Durnell 之后的地位，判决只在区分 Bates 时带过一句。正文没有展开这两点，图的“不被排除”一栏也没有列入药效陈述，如需写入请另行决定。",
+   "search/torts.json 等生成文件里还是旧文字，要等下一次 build 才会更新（按要求没有运行 tools/build.mjs）。"
+  ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "《第三次重述》（Restatement (Third) of Torts: Products Liability）§§ 1、2(a)–(c)、3、4、5、6(c)、6(d)、7、10、11、14、16、18、19、20、21，以及 § 2 评注 i、§ 20 评注 d：ALI 原文在 law.cornell.edu 上查不到，规则框和正文里的英文都是按通行表述转述，没有加引号。其中 J.1(a) 的“偏离预定设计”（departs from its intended design）紧跟在带引号的中文后面，读起来像条文原文，只有检索结果作旁证，建议对照 ALI 原文复核。",
+   "Restatement (Second) of Torts § 402A 评注 i、j、n 的转述没有核对到评注原文：消费者期待检验一句（dangerous to an extent beyond that contemplated by the ordinary consumer with the ordinary knowledge common to the community）、过敏反应一句（an ingredient to which a substantial number of people are allergic）、自甘风险一句。§ 402A 正文的 in a defective condition unreasonably dangerous to the user or consumer、has exercised all possible care in the preparation and sale of the product，以及评注 k 的 unavoidably unsafe products，已在 LII 上 Mutual Pharmaceutical Co. v. Bartlett 和 Bruesewitz v. Wyeth LLC 的引文里逐字核对。",
+   "加州判例和法条的英文（Greenman、Vandermark、Elmore、Cronin、Daly、Wimberly、Bostick、Cal. Civ. Code § 1431.2、Mexicali Rose、Barker、Soule、Brown、Ault、Cal. Evid. Code § 1151、Anderson、Carlin、Johnson、Webb、Price、Murphy、Cal. Health & Safety Code § 1606、Bolger、Seely、Jimenez、Robinson Helicopter、Rattagan）：原文打不开，全部按中文定稿转述，没有加引号。最需要复核的四处措辞：Barker 一句的 was a substantial factor in causing the injury（按中文“实质因素”写；Barker 判决本身的用语是 proximately caused）；Anderson 一句的 known or knowable in light of the generally recognized scientific and medical knowledge；Robinson Helicopter 一句的 exposed it to liability for personal damages；Rattagan 一句的两项条件。",
+   "LII 上没有的判例，英文概括按中文写，没有核对判决原文：Newmark v. Gimbel's Inc.、Sea-Land Service, Inc. v. General Electric Co.、Webster v. Blue Ship Tea Room、Donoghue v. Stevenson、The T.J. Hooper。",
+   "几处术语表里没有现成译名的英文：行业的习惯做法 = industry custom（H-3 的中文是“行业惯例”）；松手即停的刹车手柄 = dead-man control；干烧断电装置 = boil-dry shutoff；交易标的 = object of the bargain；只为交易提供融资的出租人 = finance lessor；灾难性自损 = sudden and calamitous damage；没有过错的零售商 = innocent retailer；对州法的排除 = displacement of state law（Boyle 判决用语；没有用 preemption，是为了不让 preemption 在本科目对应两种中文）。",
+   "Hencely v. Fluor Corp.（2026 年）和 Monsanto Co. v. Durnell（2026 年）：英文按 LII 上的判决文本核对过，与中文一致；两案很新，终审时建议再对一次正式刊载文本。Hencely 一句的后半句（not authorized by the military or was contrary to its instructions）是按中文转述，不是判决原话。",
+   "几条英文句贴近 520 字符的上限，内容没有疑问，嫌长可以拆：§ 10 售后警示义务（两句，四项条件编号列举，519）、Boyle 三项条件（518）、UCC § 2-314(1) 餐馆一句（517）、联邦法优先适用的判例列举（517）、专业中间人规则（517）、Robinson Helicopter 与 Rattagan（513）。",
+   "工伤赔偿一句的 exclusive remedy 只出现在英文规则句里：中文是“一般只能向雇主领取法定的工伤赔偿”，没有可以挂括注的名词短语，所以没有写进中文的括号。"
+  ],
   "en_open": [],
   "glossary": [],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 125,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  },
  "J-2": {
   "stages": [
@@ -903,7 +1891,12 @@
    "polish",
    "final",
    "fill",
-   "recheck"
+   "recheck",
+   "enrich",
+   "law-en",
+   "integrity",
+   "figure",
+   "fix-en"
   ],
   "open_zh": [
    "J.4“通知、时效与原告的行为”：传统与有过失法域中担保之诉如何处理原告的行为。定稿按法律意见补了一句，并标明是“备考讲义通行的表述”（比照严格产品责任：没有发现或没有防备不是抗辩，明知不符仍不合理地使用则阻却请求），与 J.5 已有的写法一致。UCC § 2-715 条文已在 LII 核对，但官方评注（§ 2-715 评注 5、§ 2-314 评注 13）把买方明知后继续使用、不合理地未加检查当作近因问题处理，各州做法不一；官方评注和 Restatement (Second) § 402A 评注 n 在 LII 上查不到，请对照所用的备考提纲复核这一句。",
@@ -954,11 +1947,51 @@
    "J.2“误用和改动由哪一方举证”保留了动词“举证”。C 章、G 章都这样用（如“被告可以举证推翻”），上一轮统一的只是名词“举证责任”。"
   ],
   "unify_open": [],
-  "en_unsure": [],
+  "en_unsure": [
+   "J.2 加州框（约第 320 行）：“Misuse or modification is a complete defense only when it is so highly extraordinary as to be unforeseeable and should be treated as the sole cause of the harm” 是按 CACI 1245 的通行表述凭记忆转述的；*Daly v. General Motors Corp.*、*Westlye v. Look Sports, Inc.* 的判旨也未能在 LII 核对。",
+   "J.3 加州框（约第 475 行）：“Under California's risk-benefit (risk-utility) test (*Barker v. Lull Engineering Co.*) ... the defendant must prove that the design's benefits outweigh its risks” 以及过失召回或改装规则（CACI 1223）的英文，按通说转述，未核对原文。",
+   "J.4 加州框（约第 954 行）：“Unlike most states, California has not enacted `UCC § 2-318` ...” 和 Song-Beverly 的三点（制造商与零售商的适销性默示担保；as is 须有附在货物上的显著书面；出具明示担保者不得排除默示担保）。WebSearch 只得到一个来源印证 Cal. Civ. Code § 1792.4，检索额度用尽后没有取得第二个来源；2025、2026 年的修正是否涉及 §§ 1792–1793 未能核对。英文行里把法名简写成 Song-Beverly Act（全称在中文括注里）。",
+   "J.5 加州框（*Hauter v. Zogarts*）：包装上的原话没有核对，英文用转述（completely safe; the ball will not hit the player），没有加引号。",
+   "重述条文的英文都是转述，LII 上查不到原文：Restatement (Second) of Torts § 402A comment n、Restatement (Third) Products Liability §§ 17、18（J.2）；Restatement (Second) §§ 388、400、402（J.3(a)）；§ 402B 及其 caveat 和 comment j（a substantial factor、indifferent to it、购买者的信赖即可）以及 Third § 9（J.5）。",
+   "判例转述凭记忆：*MacPherson v. Buick Motor Co.*（reasonably certain to endanger life and limb when negligently made ... without further inspection）、*Winterbottom v. Wright*、*Escola*、*Henningsen*、*Greenman*、*Baxter v. Ford Motor Co.*。",
+   "J.4：把中文的“联邦法”括注为 Magnuson-Moss Warranty Act 并写进英文行。15 U.S.C. § 2308 的内容已在 LII 核对，但中文原文没有写法名；条文用语是 supplier，英文按中文写成 seller。",
+   "J.4 关于 conspicuous 的一句按 LII 上 UCC § 1-201(b)(10) 的文本写（含 capitals、contrasting type 等例示）。2022 年 UCC 修正案把定义改为 based on the totality of the circumstances 并把例示移入评注；已采纳修正案的州的现行条文没有核对。句子在两种文本下都成立。",
+   "术语取舍留给统稿确认：J.3 的要件图和英文句用 actual harm（术语表）而不用 damages；“事实原因”沿用规则框原有的 actual cause（术语表是 Cause in Fact / Factual Cause，同科其他文件两种都有）；“救济限制”统一为 limitation of remedies（术语表），因此把 J.4 规则框原有的 limitations of remedy 改成了 limitations of remedies，标题写作 Disclaimers and Limitation of Remedies。",
+   "J.4 和 J.5 里“备考讲义通行的表述”两处（传统与有过失法域比照严格产品责任处理），英文写作 traditional contributory negligence jurisdictions follow the strict products liability rules 和 bar review outlines apply the strict products liability rules，没有可核对的一手出处。",
+   "例题事实和易错点里的英文是按题干常见写法拟的，不是固定说法：spill-proof（防溢）、practically foolproof（几乎万无一失）、force 10 winds（10 级大风），以及各易错点里 “Yes/No, because ...” 式的错误选项。",
+   "J-1 第 417 行仍是“可预见的不当使用（foreseeable misuse）”，与本文件和术语表的“误用”不一致；本任务不能改 J-1，需要统稿时改。",
+   "纵向相对性：中文“绝大多数州已经不再要求”、英文 the great majority of states，州数在 LII 上核对不了；合同法 F-1 第 229 行写的是 Most states。两章说法宽严不一，建议统稿时统一，稳妥的通说是 most states。",
+   "fungible goods 按侵权法术语表写成“可互相替代的货物”，合同法 F-1 第 817 行是“可替代货物”；“extends to future performance”本文件作“延及货物将来的表现”，合同法作“及于货物将来的性能”。跨科译名留给统稿。",
+   "加州：CACI 1245（误用或改动须 so highly extraordinary、应视为 sole cause）和 CACI 1223（过失召回或改装）的内容，只有法律出版机构网页的检索摘要互相印证，没有看到司法委员会的原文；Daly、Westlye、Barker、Hauter 的判旨同样只经检索摘要印证，正文都是转述，没有加引号。",
+   "Song-Beverly：Civ. Code §§ 1792、1792.4、1793 的内容有多个来源印证。检索到的近年立法（AB 1755、SB 26）只涉及柠檬法的诉讼程序，没有发现对这三条的修正，但无法正面排除 2027 年 1 月 1 日生效的修正。另外 § 1793 的主体是 manufacturer, distributor, or retailer，加州框里写的是“卖方 / a seller”，未改。",
+   "重述和判例的英文都是转述，LII 上查不到原文：Restatement (Second) § 402A comment n、§§ 328D、388、400、402、402B 及其 caveat 和 comment j、§ 448，Restatement (Third) Products Liability §§ 9、17、18；MacPherson 的两处用语（reasonably certain to place life and limb in peril、without new tests）按通行引文，Winterbottom、Escola、Henningsen、Greenman、Baxter 同。",
+   "conspicuous 一句按 LII 上 UCC § 1-201(b)(10) 的文本写；2022 年 UCC 修正案改了这一定义，已采纳修正案的州的现行条文没有核对。",
+   "“备考讲义通行的表述”两处（担保之诉和 § 402B 在传统与有过失法域比照严格产品责任处理）没有一手出处，英文保留了 bar review outlines 的限定。",
+   "figshots 仍提示两张要件图文字略长：图 J-30 第四个要件（约 47 个汉字宽）和图 J-45 第一个要件（约 51 个汉字宽，审稿人没有提）。长度都在 AUTHORING.md 的限制之内，截图上排得下，没有为此删减内容。",
+   "“合同关系”在作为 not in privity with 的中文说法（原第 308、1399、1508 行一带）和没有括注英文的地方保留未改，只改了直接括注 privity 的两处和图注一处。"
+  ],
   "en_open": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "zh": "合理谨慎的人",
+    "old": "Reasonable Prudent Person",
+    "en": "Reasonably Prudent Person",
+    "reason": "通行的说法是 reasonably prudent person；侵权法各文件正文用的都是 reasonably prudent（person / supplier / manufacturer），没有一处用 reasonable prudent，术语表与正文不一致。"
+   }
+  ],
   "verdict": null,
   "en_check": null,
-  "en_lines": null
+  "en_lines": 117,
+  "cond_unsure": [],
+  "cond_notes": [],
+  "cond_open": [],
+  "cond_altered": [],
+  "cond_restored": 0,
+  "cond_verdict": null,
+  "cond_size": [
+   null,
+   null
+  ],
+  "overview_open": []
  }
 }
