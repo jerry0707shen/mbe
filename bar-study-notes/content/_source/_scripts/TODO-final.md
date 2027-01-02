@@ -21,3 +21,17 @@
 - 收尾时：exemplar-en.md 覆盖 exemplar.md；AUTHORING.md 里与 ENGLISH.md 冲突的三处改掉
   （“之后只用中文”“#### 不带编号和英文”“### 后面可以有 :::rule，也可以没有”）
 - build --strict 加上对英文的全书检查；删除 content/_source（含 _trial、*.pre-en.md）
+
+## 流程（2027-01-02 05:20 UTC 更新）
+- 各科 rewrite 流程在“全部初稿写完”时停掉（TaskStop），改用 wf/mkpost.py 生成 post-<科>-<k>.js（3 组并行，复用已有结果）跑审查/修改/复核。
+  `python3 wf/postcheck.py` 看哪一科 READY；`wf/waitready.sh` 等第一个 READY。
+- 同时跑全科审查：`node content/_source/_scripts/digest.mjs <科>`；`python3 wf/mkcomplete.py audit <科>` → audit-<科>.js（四个角度，只报告）。
+- post 和 audit 都完成后：把 audit 结果里的 byFile 存成 gaps-<科>.json，`python3 wf/mkcomplete.py complete <科> gaps-<科>.json 3`
+  → complete-<科>-<k>.js（补缺 → 复核 → 补英文 → 英文法律审查 ‖ 完整性审查 → 修改 → 终审；第 1 组含科目导读 0-1）。
+- 每个脚本先用 _run5.mjs（post）/ _run6.mjs（audit、complete）空跑。
+- 完成后：`node tools/build.mjs <科> --english`，提交推送。
+
+## 阅读器（已做）
+- 一次只显示一章（其余 hidden），科目首页有“本科目各章”；打印时全部显示。qa-pages.js 检查时会先全部展开。
+- 关系图在手机上按原大小横向滚动，图题右侧提示“可左右滑动”。
+- 长引注（`…` 超过 12 个汉字宽）允许换行。
