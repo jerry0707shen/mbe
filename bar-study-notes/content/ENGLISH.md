@@ -56,7 +56,8 @@
 - 英文除专有名词和缩写外用小写。缩写第一次出现时给全称，如“故意造成精神痛苦（intentional infliction of emotional distress，简称 IIED）”。
 - 不只是名词。规则里起决定作用的词句也给英文：判断标准（“合理相信（reasonably believes）”）、证明标准（“优势证据（preponderance of the evidence）”）、法条用语（“当前审判或听证中（at the current trial or hearing）”）、程序上的动作（“申请撤销（move to set aside）”）。
 - 同一节里不重复标注同一个术语；日常用语不标。
-- `content/glossary/<科目>.tsv` 里的术语，凡是本文件讲到的，在本文件里至少出现一次英文。译名以术语表为准。
+- `content/glossary/<科目>.tsv` 里的术语，凡是本文件讲到的，在本文件里至少出现一次英文。译名以术语表为准。术语表里的英文不是判例、重述和规则里通行的说法时（例如把“同时目睹”写成 contemporaneous witness，通行的说法是 contemporaneous perception），正文用通行的说法，并在报告里指出术语表的这一条要改。
+- 同一个英文词在全文件里只对应一个中文说法，反过来也一样。例如 physical impact 对应“身体冲击”，就不要在别处再拿它标注“身体接触”。
 
 ### 5. 图
 
@@ -67,6 +68,12 @@
 ### 6. 表格
 
 表头和行名里的法律概念写成“中文 English”，较长的用 `<br>` 分成两行（`保护的利益<br>interest protected`）。单元格里出现的审查标准、证明标准、救济方式等术语，第一次出现时附英文（`严格审查 strict scrutiny`）。
+
+表格不能因为加了英文而变宽。表头在电脑上不折行，一个英文长词在手机上也不折行，所以：
+
+- 四列以上的表，表头的英文用最短的通行说法（`zone of danger`，不写 `within the zone of danger`），两个词以上的用 `<br>` 再分一行（`contemporaneous<br>perception`）。
+- 第一列的行名英文很长（如 negligent misrepresentation），而同一小标题下的正文或英文规则句已经给过这个词的，行名可以只写中文。
+- 单元格里的英文只标术语，不写成句子。
 
 ### 7. 提示框
 
@@ -83,10 +90,10 @@
 
 英文是给读者背下来写进答卷的，要求和中文规则一样严格。
 
-1. **准确**。英文和它对应的中文说的是同一件事：条件、例外、主体、时间一个不多、一个不少。发现中文有错或者不完整，中英文一起改，并在报告里说明。
+1. **准确**。英文和它对应的中文说的是同一件事：条件、例外、主体、时间一个不多、一个不少。中文说“可以”，英文不写 `must`；中文说“通常”“多数州”，英文不写 `always`、`no state`。英文句单独背下来也必须成立：一条只适用于某一类请求的规则，句子里要写明适用范围。发现中文有错、不完整或者说得过满，中英文一起改，并在报告里说明。
 2. **用法律英语的通行说法**。用 Restatement、联邦规则、UCC 和判例里的术语和句式，如 `A defendant commits battery when ...`、`Hearsay is an out-of-court statement offered to prove the truth of the matter asserted.`、`The burden is on the party asserting ...`。不要按中文语序硬译，不用 `shall be deemed`、`in respect of` 之类的生硬套话，不用缩略形式（`doesn't`），不用 `etc.`。
 3. **引用条文要核对**。联邦规则、法典、UCC 和宪法条文的用语，可以在 Cornell LII（`www.law.cornell.edu`，地址格式见 `AUTHORING.md`）上核对后照录关键短语。加引号的文字必须与原文一字不差；没有核对过的，用自己的话转述，不加引号。加州法条查不到原文，按通说转述。
-4. **前后一致**。同一条规则在规则框、正文英文句、图表和易错点里的英文术语保持一致。美式拼写（`defense`、`judgment`）。指代当事人用 `the defendant`、`the plaintiff`、`the declarant` 等身份名词。
+4. **前后一致**。同一条规则在规则框、正文英文句、图表和易错点里的英文术语保持一致；中文列了三项，英文也列三项。美式拼写（`defense`、`judgment`）。指代当事人用 `the defendant`、`the plaintiff`、`the declarant` 等身份名词。
 5. **只加不减**。补英文时不删改已有的中文内容，不把中文讲解换成英文，不整段翻译。中文里每一条规则、例题、数字、图表都原样保留；唯一的例外是为了放进英文而精简图表里的说明文字，以及改正发现的错误。
 
 ## 三、分量
