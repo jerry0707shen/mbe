@@ -1479,17 +1479,17 @@
  },
  {
   "en": "cancellation",
-  "zh": "因违约解除",
+  "zh": "解除合同",
   "deprecated": [
-   "解除合同（cancellation）"
+   "因违约解除"
   ],
   "find": [
-   "解除合同**（cancellation）"
+   "因违约解除"
   ],
   "subjects": [
    "contracts"
   ],
-  "reason": "UCC 的 cancellation 是一方因对方违约而终止合同，contracts E-3 作“因违约解除”，以区别于 termination“终止”和合意解除；H-2、H-3 两处注成“解除合同（cancellation）”，改从 E-3。"
+  "reason": "UCC § 2-106(4) 的 cancellation 是一方因对方违约而结束合同。contracts 全科（D-2、E-3、H-2、H-3）现在都写“解除合同（cancellation）”，与 termination“终止”（§ 2-106(3)，原因不是对方违约）和 rescission“撤销合同”区分；此前 E-3 的“因违约解除”已改从多数。解释这个词时可以说“因对方违约而解除合同”，但术语本身写“解除合同”。contracts 术语表补 Cancellation→解除合同、Termination→终止。"
  },
  {
   "en": "in camera review",
@@ -2171,5 +2171,28 @@
    "property"
   ],
   "reason": "property 术语表 Easement Implied by Plat→依分块平面图默示的地役权，正文 36 处作“分块平面图”；K-1 等处的“分割图”改从之。"
+ },
+ {
+  "en": "deterrence",
+  "zh": "威慑",
+  "deprecated": [
+   "遏制"
+  ],
+  "find": [
+   "遏制（deterrence）",
+   "遏制**（deterrence）",
+   "遏制警方",
+   "遏制作用",
+   "遏制效果",
+   "遏制的收益",
+   "遏制价值",
+   "遏制 deter",
+   "遏制（deter）"
+  ],
+  "subjects": [
+   "criminal",
+   "conlaw"
+  ],
+  "reason": "刑罚的根据里 deterrence 作“威慑”（criminal A、L，以及侵权法、民诉法各章）；criminal K-1 讲排除规则的目的时写“遏制（deterrence）警方违法”。同一个英文词全书用一个译名：排除规则的 deterrence 也作“威慑”（“威慑警方违法”“威慑作用”“威慑的收益”）。“遏制”作普通动词、不是 deterrence 的译名时不改。"
  }
 ]

@@ -7,6 +7,9 @@
  "evidence": {
   "B-1": [
    "B.3 对 nolo contendere（不抗辩答辩）的描述与 criminal L-1（L.5 有罪答辩部分）对齐：打开 content/criminal/L-1.md 找到讲 nolo contendere 的一段，两处说的效果要一致（答辩本身在其后的民事诉讼中不得用作对事实的承认；但据此作出的有罪判决仍可按 FRE 803(22) 以外的途径处理的限度，以 FRE 410、803(22) 的条文为准）。两处有出入的，查条文后改正本文件；对方错了的写进 open_questions。"
+  ],
+  "D-2": [
+   "discovery 的译名按全书的决定分两种：民事诉讼的 discovery 写“发现程序”；刑事案件里检方、辩方的披露（Cal. Penal Code § 1054.1、§ 1054.7 的 30 天，FRE 404(b)(3) 的通知，对等披露 reciprocal discovery）写“证据开示”，与刑法科 L.5 一致。本文件上一轮把刑事的几处也改成了“发现程序”，请改回“证据开示”，第一次出现写成“证据开示（discovery）”。"
   ]
  },
  "torts": {
