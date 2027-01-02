@@ -78,6 +78,9 @@ body { line-height: 1.5334; }               /* 15px 字、23px 行 */
 .topic { font-size: 1rem; line-height: 1.4; margin: .8rem 0 .15rem !important; padding-left: .95em; gap: 0 .55em; }
 .topic::before { top: .5em; width: .4em; height: .4em; border-radius: 0; background: var(--strong); }
 .topic .en { font-size: .88em; }
+/* 附录（期限与数字对照表）不分节，只有分组的小标题和表：分组是这一章的第一级划分，小标题上方加一条同小节一样的细线 */
+.chapter.appendix > .topic { margin-top: 1.2rem !important; padding-top: .35rem; border-top: 1px solid var(--rule); }
+.chapter.appendix > .topic::before { top: calc(.35rem + .5em); }
 
 /* ---------- 4. 正文与英文 ---------- */
 .book p { margin: 0 0 .4em; }

@@ -45,6 +45,9 @@ def stage(label):
     m = re.match(r'^(enrich|law|integrity|fix|verify):([a-z]+)/(\S+)$', label)
     if m and m.group(2) == s:
         return {'law': 'law-en', 'fix': 'fix-en', 'verify': 'verify-en'}.get(m.group(1), m.group(1)), m.group(3)
+    m = re.match(r'^(apply|confirm) ([a-z]+)/(\S+)$', label)
+    if m and m.group(2) == s:
+        return 'unify-' + m.group(1), m.group(3)
     m = re.match(r'^(overview|overview-review|overview-fix) ([a-z]+)$', label)
     if m and m.group(2) == s:
         return m.group(1), '0-1'
@@ -66,7 +69,7 @@ for run, rname in runs:
                 data[name][st] = o['result']          # later runs overwrite earlier ones
 
 ORDER = ['write', 'law', 'cover', 'fix', 'verify', 'polish', 'final', 'fill', 'recheck', 'overview', 'overview-review', 'overview-fix',
-         'enrich', 'law-en', 'integrity', 'fix-en', 'verify-en']
+         'enrich', 'law-en', 'integrity', 'fix-en', 'verify-en', 'unify-apply', 'unify-confirm']
 res = {}
 for n in names:
     d = data[n]
@@ -78,7 +81,8 @@ for n in names:
         'fill_rejected': (d.get('fill') or {}).get('rejected') or [],
         'other_files': (d.get('fill') or {}).get('other_files') or [],
         'recheck_open': (d.get('recheck') or {}).get('open_questions') or [] if isinstance(d.get('recheck'), dict) else [],
-        'en_unsure': (d.get('fix-en') or {}).get('unsure') or [],
+        'unify_open': ((d.get('unify-apply') or {}).get('open_questions') or []) + ((d.get('unify-confirm') or {}).get('problems') or [] if isinstance(d.get('unify-confirm'), dict) else []),
+        'en_unsure': ((d.get('enrich') or {}).get('unsure') or []) + ((d.get('fix-en') or {}).get('unsure') or []),
         'en_open': (d.get('verify-en') or {}).get('openQuestions') or [],
         'glossary': ((d.get('fix-en') or {}).get('glossary') or []) + ((d.get('verify-en') or {}).get('glossary') or []),
         'verdict': (d.get('verify-en') or {}).get('verdict'),

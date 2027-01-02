@@ -2,11 +2,12 @@
    Wide page: Chinese on the left, the English statement of the same rule on the right, first lines level,
    like a bilingual statute. Narrow page (phone, upright tablet): one column, the English indented under its Chinese.
    Every English paragraph follows its Chinese block in the source, so in a two-column grid it lands in the
-   right-hand cell of the same row. d.js only adds two wrappers: div.zh-run round a passage of several blocks
-   (lead-in, list, closing paragraph), so that its English stands level with the first line of the passage,
-   and div.en-run round English paragraphs that follow one another in a box.
+   right-hand cell of the same row. d.js only adds wrappers: div.zh-run round a passage of several blocks
+   (lead-in, list, closing paragraph), so that its English stands level with the first line of the passage;
+   div.en-run round English paragraphs that follow one another in a box; div.zh-fig round a passage, the figure
+   or table after it and the English after that, so that the English stands beside the passage.
    1. Tokens   2. Page frame   3. Headings   4. Text and English   5. Rule, example, pitfall, California, note
-   6. Tables   7. Figures   8. Other   9. Two columns   10. Small screens */
+   6. Tables   7. Figures   8. Other   9. Two columns   10. One column, phone */
 
 /* ---------- 1. Tokens 变量（浅色、护眼、夜间） ---------- */
 :root {
@@ -97,12 +98,14 @@ body { line-height: var(--lh); }
 .book ol, .book ul { margin: .3rem 0 0; padding-left: 1.5em; }
 .book li { margin: .15rem 0 0; }
 .book li > ol, .book li > ul { margin: .1rem 0 0; }
-.book .topic + :is(p, ul, ol), .book .topic + .zh-run > :first-child { margin-top: .2rem; }
+.book .topic + :is(p, ul, ol), .book .topic + :is(.zh-run, .zh-fig) > :is(p, ul, ol):first-child, .book .topic + .zh-fig > .zh-run:first-child > :first-child { margin-top: .2rem; }
 .ch-intro { margin: .65rem 0 0; font-size: 1rem; }
 .ch-intro > p:first-child { margin-top: 0; }
 .cite { color: inherit; }
-/* English rule sentence, one column: indented under its Chinese, hairline on the left, a small EN in front. */
+/* English rule sentence, one column: indented under its Chinese, hairline on the left, a small EN in front.
+   On an upright tablet the line would run to 130 letters; it stops at about 100. */
 .enl { margin: .3rem 0 0 !important; padding-left: .75rem; border-left: 1px solid var(--line-strong); color: var(--soft); font-size: .9rem; line-height: 1.45; }
+.enl, .box-body p.en { max-width: 44em; }
 .enl::before, .box-body > p.en::before, .en-run > p.en::before { content: "EN"; margin-right: .55em; font: 700 .74rem/1 var(--sans); letter-spacing: .05em; color: var(--muted); }
 
 /* ---------- 5. Rule, example, pitfall, California, note 附属内容 ---------- */
@@ -169,25 +172,29 @@ body { line-height: var(--lh); }
 .home-grid .n, .gl-az a { border-radius: 4px; }
 .gl-letter { margin: 1.3rem 0 .2rem !important; padding: .35rem 0 0; border-bottom: 0; border-top: 1px solid var(--line-strong); }
 
-/* The wrapper that d.js puts round a run of text blocks holds text only: hidden wherever the text is hidden. */
-:root[data-examples="core"] :is(.chapter, .sec, .sub) > .zh-run, :root[data-examples="figs"] :is(.chapter, .sec, .sub) > .zh-run { display: none; }
-:root[data-examples="core"] .chapter.appendix > .zh-run { display: block; }
+/* Text inside the wrappers of d.js is hidden wherever the text is hidden ("只看要点", "只看图表"), as in the base. */
+:root[data-examples="core"] :is(.chapter, .sec, .sub, .zh-fig) > .zh-run, :root[data-examples="core"] .zh-fig > :is(p:not(.enl), ul, ol),
+:root[data-examples="figs"] :is(.chapter, .sec, .sub, .zh-fig) > .zh-run, :root[data-examples="figs"] .zh-fig > :is(p, ul, ol) { display: none; }
+:root[data-examples="core"] .chapter.appendix > .zh-run, :root[data-examples="core"] .chapter.appendix > .zh-fig > :is(p, ul, ol, .zh-run) { display: block; }
 
-/* ---------- 9. Two columns 分栏（版心不小于 54rem） ---------- */
-@container book (min-width: 54rem) {
+/* ---------- 9. Two columns 分栏（版心不小于 58rem） ---------- */
+@container book (min-width: 58rem) {
   /* Every chapter, section and sub-section is a grid of two columns. Text and boxes go left, English right,
      headings, figures and tables across both. An English sentence follows its Chinese block in the source,
      so it is placed in the same row; the two are level on the baseline of their first lines. */
-  .chapter, .sec, .sub, .topic, .ch-head h1, .box:has(.box-title):has(p.en) > .box-body, .box:not(:has(.box-title)):has(p.en) { display: grid; grid-template-columns: minmax(0, 1fr) var(--en-w); column-gap: var(--col-gap); align-items: baseline; }
-  :is(.chapter, .sec, .sub) > * { grid-column: 1 / -1; min-width: 0; }
-  :is(.chapter, .sec, .sub) > :is(p, ul, ol, .zh-run, .ch-intro, .box) { grid-column: 1; }
+  .chapter, .sec, .sub, .zh-fig, .topic, .ch-head h1, .box:has(.box-title):has(p.en) > .box-body, .box:not(:has(.box-title)):has(p.en) { display: grid; grid-template-columns: minmax(0, 1fr) var(--en-w); column-gap: var(--col-gap); align-items: baseline; }
+  :is(.chapter, .sec, .sub, .zh-fig) > * { grid-column: 1 / -1; min-width: 0; }
+  :is(.chapter, .sec, .sub, .zh-fig) > :is(p, ul, ol, .zh-run, .ch-intro, .box) { grid-column: 1; }
   :is(.chapter, .sec, .sub) > .box:has(p.en) { grid-column: 1 / -1; }
-  :is(.chapter, .sec, .sub) > .enl { grid-column: 2; }
+  :is(.chapter, .sec, .sub, .zh-fig) > .enl { grid-column: 2; }
   /* English that is longer than its Chinese runs on beside the next block, unless that block has English of its own. */
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)) { grid-row: span 2; }
   :is(.chapter, .sec, .sub) > .enl:not(:has(+ * + .enl)):not(:has(+ * + * + .enl)) { grid-row: span 3; }
   .enl { margin: 0 !important; padding-left: 0; border-left: 0; }
-  :not(p, ul, ol, .zh-run) + .enl { margin-top: .45rem !important; }
+  :not(p, ul, ol, .zh-run) + .enl { margin-top: .45rem !important; }   /* no Chinese beside it */
+  /* Passage, figure, English (div.zh-fig): the English goes up beside the passage, the figure stays below. */
+  .zh-fig > .enl { grid-row: 1; margin-top: 0 !important; }
+  :root[data-examples="core"] .enl { margin-top: .45rem !important; }   /* "只看要点": the Chinese beside it is hidden */
   .enl::before, .box-body > p.en::before, .en-run > p.en::before { content: none; }
 
   /* Headings: Chinese over the left column, its English at the head of the right column. */
@@ -220,7 +227,12 @@ body { line-height: var(--lh); }
   .ch-toc .en { margin-left: 0; }
 }
 
-/* ---------- 10. Small screens 手机 ---------- */
+/* ---------- 10. One column 单栏 ---------- */
+/* A page too narrow for two columns keeps a line of at most 52 characters. */
+@container book (width < 58rem) {
+  .book > * { max-width: 52rem; margin-inline: auto; }
+}
+/* Phone */
 @container book (max-width: 36rem) {
   .dg { padding: .6rem .5rem; }
   .tbl table { font-size: .84rem; line-height: 1.4; }
