@@ -3,7 +3,7 @@
 import json, os, glob, time, sys, collections
 B = '/root/.claude/projects/-home-user-mbe/31a79d45-63c4-58eb-99aa-00c2f75ad03d/subagents/workflows'
 NAMES = {'wf_ded3f39c-af3': 'glossary', 'wf_5719e34b-30c': 'pilot', 'wf_e627be17-ded': 'torts', 'wf_ea5b6e7d-838': 'evidence', 'wf_8ab94d99-140': 'contracts',
-         'wf_643cb7dd-097': 'criminal', 'wf_1dafb1a7-9f1': 'conlaw', 'wf_a59e72ce-0d1': 'property', 'wf_f96867dc-0fd': 'civpro-a', 'wf_e0b13fcd-045': 'civpro-b'}
+         'wf_643cb7dd-097': 'criminal', 'wf_1dafb1a7-9f1': 'conlaw', 'wf_a59e72ce-0d1': 'property', 'wf_f96867dc-0fd': 'civpro-a', 'wf_e0b13fcd-045': 'civpro-b', 'wf_be837770-ecc': 'en-trial'}
 extra = [a for a in sys.argv[1:] if a.startswith('wf_')]
 verbose = '-v' in sys.argv
 tot = collections.Counter()

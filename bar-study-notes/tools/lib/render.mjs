@@ -179,6 +179,7 @@ export function renderGlossary(subject, rows, records) {
     `<div class="ch-intro"><p>按英文字母顺序列出${esc(subject.name)}的术语和本书采用的中文译名，共 ${rows.length} 条。译名后面的编号是讲解这个术语的章节。</p></div>` +
     `<nav class="gl-az" aria-label="按字母跳转">${letters.map((l) => `<a href="#${id}-${l === '#' ? 'num' : l.toLowerCase()}">${l}</a>`).join('')}</nav>`;
   let linked = 0;
+  const unlinked = [];
   for (const l of letters) {
     const gid = `${id}-${l === '#' ? 'num' : l.toLowerCase()}`;
     html += `<section class="gl-group" id="${gid}"><h2 class="gl-letter">${l}</h2><dl class="gl">`;
@@ -189,12 +190,12 @@ export function renderGlossary(subject, rows, records) {
         linked++;
         const code = hit.p === '科目导读' ? '导读' : hit.p.split(' ')[0];
         ref = `<a class="gl-ref" href="#${hit.i}">${esc(code)}</a>`;
-      }
+      } else unlinked.push(`${row.en} ${row.zh}`);
       html += `<div><dt lang="en">${esc(row.en)}</dt><dd>${esc(row.zh)}${ref}</dd></div>`;
       search.push({ i: gid, p: '英汉术语表', k: '术语', t: `${row.en} ${row.zh}` });
     }
     html += '</dl></section>';
   }
   html += '</section>';
-  return { html, search, linked, toc: { id, code: '附', title: '英汉术语表', en: 'Glossary', sections: [] } };
+  return { html, search, linked, unlinked, toc: { id, code: '附', title: '英汉术语表', en: 'Glossary', sections: [] } };
 }

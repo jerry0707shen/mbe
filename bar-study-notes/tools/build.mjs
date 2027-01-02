@@ -5,6 +5,7 @@
 //   node tools/build.mjs              build every subject
 //   node tools/build.mjs torts        build one subject
 //   node tools/build.mjs --strict     fail when a chapter or section of the outline is missing
+//   node tools/build.mjs --terms      also list the glossary terms whose English never appears in the text
 //
 // The pages are static; GitHub Pages serves the generated files as they are.
 
@@ -114,7 +115,7 @@ for (const { subject, chapters } of built.values()) {
   }
   // The subject ends with its English–Chinese glossary (content/glossary/<subject>.tsv).
   const glossaryPath = join(CONTENT, 'glossary', `${subject.key}.tsv`);
-  let terms = 0;
+  let terms = 0, termsLinked = 0;
   if (existsSync(glossaryPath)) {
     const rows = readFileSync(glossaryPath, 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#'))
       .map((l) => l.split('\t').map((x) => x.trim())).filter((c) => c.length >= 2 && c[0] && c[1]).map(([en, zh]) => ({ en, zh }));
@@ -125,6 +126,8 @@ for (const { subject, chapters } of built.values()) {
       toc.push(g.toc);
       search.push(...g.search);
       terms = rows.length;
+      termsLinked = g.linked;
+      if (args.includes('--terms')) console.log(`${subject.key} 术语表里在正文中找不到英文的术语（${g.unlinked.length} 条）：\n  ${g.unlinked.join('；')}`);
     }
   }
   // Old anchors and the practice app's per-question links keep working.
@@ -159,7 +162,7 @@ for (const { subject, chapters } of built.values()) {
     key: subject.key, name: subject.name, en: subject.en, short: subject.short, v: hash,
     chapters: chapters.filter((c) => c.info.key !== '0').length, done: done.filter((c) => c.info.key !== '0').length,
     sections: totals.sections || 0, figures: totals.diagrams || 0, tables: totals.tables || 0, examples: totals.examples || 0, chars: totals.chars || 0,
-    english: (totals.enRules || 0) + (totals.enLines || 0), terms,
+    english: (totals.enRules || 0) + (totals.enLines || 0), terms, termsLinked,
   });
 }
 writeFileSync(join(ROOT, 'book.json'), JSON.stringify(manifest, null, 1) + '\n');
@@ -174,9 +177,9 @@ if (existsSync(indexPath)) {
 }
 
 if (problems.length) console.log(problems.join('\n'));
-console.log('\n科目        章(完成/总)   节    图    表    例     字数  英文句  术语');
+console.log('\n科目        章(完成/总)   节    图    表    例     字数  英文句  术语(正文有英文/总数)');
 for (const s of manifest.subjects) {
-  console.log(`${s.key.padEnd(10)}  ${String(s.done).padStart(3)}/${String(s.chapters).padEnd(3)}     ${String(s.sections).padStart(4)}  ${String(s.figures).padStart(4)}  ${String(s.tables).padStart(4)}  ${String(s.examples).padStart(4)}  ${String(s.chars).padStart(7)}  ${String(s.english).padStart(6)}  ${String(s.terms).padStart(4)}`);
+  console.log(`${s.key.padEnd(10)}  ${String(s.done).padStart(3)}/${String(s.chapters).padEnd(3)}     ${String(s.sections).padStart(4)}  ${String(s.figures).padStart(4)}  ${String(s.tables).padStart(4)}  ${String(s.examples).padStart(4)}  ${String(s.chars).padStart(7)}  ${String(s.english).padStart(6)}  ${String(s.termsLinked).padStart(4)}/${s.terms}`);
 }
 if (failed) { console.error('\n构建有错误，见上。'); process.exit(1); }
 console.log('\n构建完成。');

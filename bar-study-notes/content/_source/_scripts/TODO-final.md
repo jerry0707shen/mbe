@@ -13,3 +13,11 @@
 3. 收尾清理：删除 content/_source、visuals/*.json；README 增加笔记维护说明；AUTHORING.md 改成长期维护文档（去掉 old.txt / drills.txt 的说法）。
 4. 每科：finish-<subject>.js（四个角度审查 + 补缺 + 科目导读）。跑之前先运行 digest.mjs。
 5. 全书：build --strict；qa-pages.js；test-reader.js；图表抽查（sheet.js）；每节至少一张图或表的统计。
+
+## 英文（用户第二条要求“英文多一些”）
+- 规范：content/ENGLISH.md；样章：content/exemplar-en.md；检查：check.mjs --english
+- 顺序：各科 rewrite 完 → finish（查漏补缺+导读）→ english（补英文，逐单元 5 个 agent）→ 构建、提交
+- 试跑：wf/english-trial.js（_trial/torts-E-1、evidence-D-1 的副本）。看质量和用时后再批量跑
+- 收尾时：exemplar-en.md 覆盖 exemplar.md；AUTHORING.md 里与 ENGLISH.md 冲突的三处改掉
+  （“之后只用中文”“#### 不带编号和英文”“### 后面可以有 :::rule，也可以没有”）
+- build --strict 加上对英文的全书检查；删除 content/_source（含 _trial、*.pre-en.md）
