@@ -7,7 +7,7 @@ part: 1
 # E 过失造成精神痛苦 | Negligent Infliction of Emotional Distress
 
 :::intro
-**过失造成精神痛苦**（negligent infliction of emotional distress，简称 NIED）处理的问题很窄：原告没有因被告的过失受到身体伤害（bodily harm），能否单独就精神痛苦（emotional distress）请求赔偿。普通法的回答是原则上不能，例外只有三类：原告本人险些受害（near miss），原告同时目睹近亲属（immediate family member）受到伤害，或者双方之间存在特别容易造成严重精神损害（serious emotional harm）的关系或事务。本章先说明这一限制的理由和三类请求共通的要求，再分三个小节逐一展开。伴随身体伤害的精神痛苦按过失之诉（negligence claim）的一般赔偿规则处理（见 [[C.22]]），故意或鲁莽（intentionally or recklessly）造成的精神痛苦见 [[A.4]]。
+**过失造成精神痛苦**（negligent infliction of emotional distress，简称 NIED）处理的问题很窄：原告没有因被告的过失受到身体伤害（bodily harm），能否单独就精神痛苦（emotional distress）请求赔偿。普通法的回答是原则上不能，例外只有三类：原告本人险些受害（near miss），原告同时目睹（contemporaneous perception）近亲属（immediate family）受到伤害，或者双方之间存在特别容易造成严重精神损害（serious emotional harm）的关系或事务。本章先说明这一限制的理由和三类请求共通的要求，再分三个小节逐一展开。伴随身体伤害的精神痛苦按过失之诉（negligence claim）的一般赔偿规则处理（见 [[C.22]]），故意或鲁莽（intentionally or recklessly）造成的精神痛苦见 [[A.4]]。
 :::
 
 下图是本章的结构。先看原告有没有受到身体伤害；没有的，再看请求属于三类中的哪一类。
@@ -53,7 +53,7 @@ part: 1
 
 区分的依据是因果的先后。身体伤害在先、精神痛苦随之而来的，是附带损害。精神上的冲击在先、由此引发心脏病或流产（a heart attack or miscarriage）的，仍然属于本章；这些身体后果的作用，是满足传统规则对身体症状（physical symptoms）的要求（见 [[E.1]]）。
 
-> The order of cause and effect controls: distress that follows a bodily injury is parasitic. A heart attack or miscarriage brought on by emotional shock leaves the claim within negligent infliction of emotional distress, where it satisfies the traditional requirement of physical symptoms.
+> The order of cause and effect controls: distress that follows a bodily injury is parasitic. When emotional shock comes first and brings on a heart attack or miscarriage, the claim remains one for negligent infliction of emotional distress, and the bodily consequence satisfies the traditional physical-symptoms requirement.
 
 #### 限制的理由 | Policy Reasons for Limiting Recovery
 
@@ -80,7 +80,7 @@ part: 1
   "top": "限制最严",
   "bottom": "限制最宽",
   "levels": [
-    { "label": "冲击规则", "text": "原告必须受到身体接触，轻微的也算", "note": "impact rule；只有少数几个州保留" },
+    { "label": "冲击规则", "text": "原告必须受到身体冲击，轻微的也算", "note": "impact rule；只有少数几个州保留" },
     { "label": "危险区域规则", "text": "不要求接触，原告本人须面临即时的身体伤害危险", "note": "zone of danger；险些受害一类的通行规则" },
     { "label": "旁观者规则", "text": "原告不必身处危险，但须同时目睹近亲属受伤", "note": "bystander rule；1968 年 *Dillon v. Legg* 首创，现为多数州采纳" }
   ]
@@ -170,7 +170,7 @@ part: 1
 
 表：三类请求的要件比较
 
-| 请求<br>claim | 原告本人在危险区域内<br>within the zone of danger | 同时目睹他人受伤<br>contemporaneous perception | 与受害人是近亲属<br>immediate family member | 身体症状<br>physical symptoms |
+| 请求<br>claim | 原告本人在危险区域内<br>zone of danger | 同时目睹他人受伤<br>contemporaneous<br>perception | 与受害人是近亲属<br>immediate family | 身体症状<br>physical symptoms |
 |---|---|---|---|---|
 | 险些受害<br>near miss | ✓ 必须 | ✗ 不要求 | ✗ 不要求 | △ 传统规则要求；第三次重述 Restatement (Third) 只要求严重的精神损害 serious emotional harm |
 | 旁观者请求<br>bystander claim | △ 多数州不要求，少数州要求 | ✓ 必须，看到或听到 | ✓ 必须 | △ 传统规则要求；第三次重述不要求 |
@@ -188,13 +188,13 @@ part: 1
 
 #### 身体症状 | Physical Symptoms Requirement
 
-传统规则还要求精神痛苦表现为**身体症状**（physical symptoms），也称身体表现（physical manifestation）。依 `Restatement (Second) of Torts § 436A`，过失行为只造成精神上的困扰（emotional disturbance）、没有造成身体伤害（bodily harm）的，行为人不负责任。设置这一要求，是为了筛掉难以查证的请求。
+传统规则还要求精神痛苦表现为**身体症状**（physical symptoms），也称身体表现（physical manifestation）。依 `Restatement (Second) of Torts § 436A`，过失行为只造成精神上的困扰（emotional disturbance）、没有由此造成身体伤害（bodily harm）的，行为人不负责任。设置这一要求，是为了筛掉难以查证的请求。
 
-> Under the traditional rule, emotional distress is compensable only if it is manifested by physical symptoms. Under `Restatement (Second) of Torts § 436A`, negligent conduct that results in emotional disturbance alone, without bodily harm, does not subject the actor to liability.
+> Under the traditional rule, negligently inflicted emotional distress is compensable only if it is manifested by physical symptoms. Under `Restatement (Second) of Torts § 436A`, an actor whose negligent conduct results in emotional disturbance alone, with no resulting bodily harm, is not liable for that disturbance.
 
 身体症状是指精神痛苦引起的身体后果。下图区分了足够与不够的两种情形。
 
-> Physical symptoms are bodily consequences of the distress, such as a heart attack, a miscarriage, a stroke, an ulcer, or long-continued insomnia, nausea, or headaches. Transitory dizziness or vomiting, and purely emotional reactions such as grief, anger, and anxiety, do not suffice.
+> Physical symptoms are bodily consequences of the distress, such as a heart attack, a miscarriage, a stroke, an ulcer, or long-continued insomnia, nausea, or headaches. Transitory dizziness, palpitations, or vomiting, and purely emotional reactions such as grief, anger, and anxiety, do not suffice.
 
 ```diagram
 {
@@ -212,7 +212,7 @@ part: 1
       "title": "不足以满足",
       "sub": "not sufficient",
       "tone": "bad",
-      "items": ["一时的头晕、心慌或呕吐 transitory dizziness or vomiting", "只有难过、气愤、焦虑 grief, anger, or anxiety alone"],
+      "items": ["一时的头晕、心慌或呕吐 transitory dizziness, palpitations, or vomiting", "只有难过、气愤、焦虑 grief, anger, or anxiety alone"],
       "foot": "第三次重述不设这一要求，只看精神损害是否严重 serious emotional harm"
     }
   ]
@@ -380,7 +380,7 @@ part: 1
 
 #### 冲击规则与危险区域规则 | The Impact Rule and the Zone-of-Danger Rule
 
-危险区域规则不要求原告被碰到，跳开躲过、擦身而过都可以。少数州仍然采用**冲击规则**（impact rule），要求原告在事故中受到某种身体接触（physical impact）才能就精神痛苦获赔，接触可以很轻微。在这些州，险些被撞而毫发无伤的原告不能获赔。多数州早已放弃冲击规则，理由是险些被撞和真的被撞同样吓人。MBE 的题目没有特别说明时，按危险区域规则作答。
+危险区域规则不要求原告被碰到，跳开躲过、擦身而过都可以。少数州仍然采用**冲击规则**（impact rule），要求原告在事故中受到某种身体冲击（physical impact）才能就精神痛苦获赔，冲击可以很轻微。在这些州，险些被撞而毫发无伤的原告不能获赔。多数州早已放弃冲击规则，理由是险些被撞和真的被撞同样吓人。MBE 的题目没有特别说明时，按危险区域规则作答。
 
 > The zone-of-danger rule requires no physical impact; most states have abandoned the impact rule because a near miss may be as frightening as a direct hit. A minority of states retain the impact rule, which allows recovery for emotional distress only if the plaintiff sustained some physical impact, however slight.
 
@@ -411,7 +411,7 @@ part: 1
 > The rescue doctrine does not allow a rescuer to recover for emotional distress alone. It establishes that the defendant owes a duty to the rescuer and protects against bodily harm suffered in the rescue; it does not relax the limits on recovery for stand-alone emotional distress.
 
 :::example 施救的路人
-丁站在马路对面，看见一辆超速的汽车撞倒了一名素不相识的行人（a pedestrian he did not know）。丁立刻跑过去为伤者止血（ran over to give first aid），双手和衣服沾满鲜血，伤者仍然当场死亡。丁没有受伤，此后长期失眠，反复想起当时的场面。丁起诉司机，请求赔偿精神痛苦。
+丁站在马路对面，看见一辆超速的汽车撞倒了一名素不相识的行人（a pedestrian he did not know）。丁立刻跑过去为伤者止血（rushed over to stop the bleeding），双手和衣服沾满鲜血，伤者仍然当场死亡。丁没有受伤，此后长期失眠，反复想起当时的场面。丁起诉司机，请求赔偿精神痛苦。
 
 分析：丁不能获赔，四种理由都不能成立。第一，事故发生时丁在马路对面，本人没有面临身体伤害的危险；他赶到时险情已经结束，满身是血不说明他曾身处危险区域。第二，丁同时目睹了事故，但死者是陌生人，旁观者请求不成立。第三，丁与司机之间没有任何既有关系（preexisting relationship）。第四，救助原则只保护救助者在施救中受到的身体伤害，不及于单纯的精神痛苦。
 :::
@@ -487,9 +487,9 @@ part: 1
 
 > Immediate family ordinarily means a spouse, parent, or child, and in most states a sibling; some states list the qualifying relatives, while others ask whether the relationship was in fact close. Most states deny recovery to unmarried cohabitants and fiancés, although a minority, including New Jersey, allow it.
 
-朋友、同事和素不相识的路人在任何州都不能请求，即使亲眼目睹了惨状，还参与了救助。
+朋友、同事和素不相识的路人按通行规则不能请求，即使亲眼目睹了惨状，还参与了救助。
 
-> No state allows a friend, co-worker, or stranger to recover as a bystander, even one who witnessed the injury and helped in the rescue.
+> Under the prevailing rule, a friend, co-worker, or stranger cannot recover as a bystander, even if that person witnessed the injury and helped in the rescue.
 
 :::example 目睹陌生孩子被撞
 甲在路边亲眼看见一辆汽车撞伤了一个素不相识的孩子（a child he did not know），难过得当场呕吐。
@@ -499,13 +499,13 @@ part: 1
 
 #### 同时目睹 | Contemporaneous Perception
 
-**同时目睹**（contemporaneous witness）要求原告在伤害发生时就在现场（present at the scene when the injury occurs），并且通过自己的感官当场感知到伤害正在发生（sensory and contemporaneous perception）。通常是亲眼看到，亲耳听到也算：母亲在厨房里听到院子里的撞击声和孩子的惨叫，知道孩子正在院子里玩，就属于同时目睹。
+**同时目睹**（contemporaneous perception，术语表作 contemporaneous witness）要求原告在伤害发生时就在现场（present at the scene when the injury occurs），并且通过自己的感官当场感知到伤害正在发生（sensory and contemporaneous perception）。通常是亲眼看到，亲耳听到也算：母亲在厨房里听到院子里的撞击声和孩子的惨叫，知道孩子正在院子里玩，就属于同时目睹。
 
 > Contemporaneous perception requires that the plaintiff be present at the scene when the injury occurs and perceive it through the plaintiff's own senses as it happens. Seeing the event is typical, but hearing it is enough.
 
 事后才感知的不算。原告在事故结束后赶到现场看见受伤的亲人、在医院见到亲人、接到电话或者听别人转述，都不满足这一要件。少数州把规则放宽到事故刚刚结束的时候（the immediate aftermath），允许在现场原状未变时赶到的近亲属请求；MBE 的题目按严格的规则作答。
 
-> Perception after the fact is not enough: a plaintiff who arrives after the accident, sees the victim at the hospital, or is told of the injury cannot recover. A minority of states extend the rule to a close family member who arrives in the immediate aftermath, before the scene has materially changed.
+> Perception after the fact is not enough: a plaintiff who arrives after the accident, sees the victim at the hospital, or is told of the injury has no bystander claim. A minority of states extend the rule to a close family member who arrives in the immediate aftermath, before the scene has materially changed.
 
 ```diagram
 {
@@ -547,7 +547,7 @@ part: 1
 
 纽约等少数州不承认危险区域之外的旁观者请求。在这些州，近亲属只有本人也面临身体伤害危险时，才能就目睹亲人受伤的痛苦获赔，旁观者请求实际上并入了危险区域规则。`Restatement (Second) of Torts §§ 313(2), 436(3)` 采取的也是这一立场，《联邦雇主责任法》（FELA）下的请求同样只适用危险区域规则（*Consolidated Rail Corp. v. Gottshall*）。
 
-> A minority of states, including New York, allow no bystander recovery outside the zone of danger. There, a family member recovers for witnessing the injury only if personally in immediate danger of bodily harm; the Restatement (Second) and FELA take the same position.
+> A minority of states, including New York, allow no bystander recovery outside the zone of danger. There, a family member recovers for witnessing the injury only if personally in immediate danger of bodily harm; the Restatement (Second) takes the same position, and the Supreme Court applies the zone-of-danger test to claims under FELA.
 
 MBE 的题目没有特别说明时，按多数规则（majority rule）作答，不要求旁观者身处危险区域。
 
@@ -555,7 +555,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 
 被告故意或鲁莽地（intentionally or recklessly）伤害第三人（third person）时，在场者依故意造成精神痛苦（IIED）的专门规则请求（见 [[A.4(a)]]）。两套规则都允许在场的近亲属请求，其余各项都不同。
 
-> When the defendant intentionally or recklessly harms a third person, persons present at the scene must rely on the third-person rule for intentional infliction of emotional distress. Both rules allow a close family member who is present to recover; they differ in every other respect.
+> When the defendant intentionally or recklessly harms a third person, a person present at the scene may seek recovery under the third-person rule for intentional infliction of emotional distress. Both that rule and the bystander rule allow a close family member who is present to recover; they differ in every other respect.
 
 表：第三人受害时的两套规则
 
@@ -569,7 +569,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 :::trap 套用故意侵权的其他在场者规则
 故意造成精神痛苦的规则允许近亲属以外的在场者（any other person who is present）在精神痛苦导致身体伤害（if such distress results in bodily harm）时获赔。过失案件没有对应的规则，目睹陌生人受伤的路人即使当场心脏病发作（suffered a heart attack at the scene），也不能依旁观者请求获赔。
 
-> The rule allowing any person present to recover if the distress results in bodily harm belongs to intentional infliction of emotional distress. A bystander to negligently caused injury who is not a close family member cannot recover, even if the shock causes bodily harm.
+> The rule allowing any person present to recover if the distress results in bodily harm belongs to intentional infliction of emotional distress. In negligence, a witness who is not a close family member of the injured person has no bystander claim, even if the shock results in bodily harm.
 :::
 
 :::note 近亲属的其他请求
@@ -601,11 +601,15 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 2. 造成伤害的事件发生时原告在场（present at the scene of the injury-producing event at the time it occurs），并且当时意识到该事件正在使受害人受伤（then aware that it is causing injury to the victim）；
 3. 原告因此遭受严重的精神痛苦（serious emotional distress），其反应超出无利害关系的旁观者（disinterested witness）通常会有的反应，又不是对当时情形的异常反应（an abnormal response to the circumstances）。
 
+> In California, a plaintiff may recover as a bystander only if the plaintiff (1) is closely related to the injury victim, (2) is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim, and (3) as a result suffers serious emotional distress. That distress must be a reaction beyond that which would be anticipated in a disinterested witness and must not be an abnormal response to the circumstances.
+
 加州不要求原告本人处于危险区域，也不要求身体症状。密切的亲属关系原则上限于同住的亲属（relatives residing in the same household），以及受害人的父母、子女、兄弟姐妹和祖父母（grandparents）；未婚同居的伴侣不在其内（*Elden v. Sheldon*），登记的家庭伴侣（registered domestic partners）依 `Cal. Civ. Code § 1714.01` 与配偶同等对待。
+
+> California does not require that the plaintiff be within the zone of danger and, unlike the traditional rule, does not require physical symptoms. Absent exceptional circumstances, recovery is limited to relatives residing in the same household and to the victim's parents, siblings, children, and grandparents; unmarried cohabitants are excluded, but registered domestic partners recover to the same extent as spouses.
 
 第二项要件要求原告当时知道亲人正在受伤。家属在手术室外等候，事后才知道手术出了差错的，不满足（*Bird v. Saenz*）。原告不必当时就知道伤害出于被告的过失：母亲在电话里实时听到女儿遭遇车祸，不知道道路的缺陷与事故有关，不妨碍她的请求（*Downey v. City of Riverside*）。
 
-> In California, a bystander may recover only if the plaintiff (1) is closely related to the injury victim, (2) was present at the scene of the injury-producing event when it occurred and was then aware that it was causing injury to the victim, and (3) as a result suffered serious emotional distress beyond that of a disinterested witness. California does not require that the plaintiff be within the zone of danger and, unlike the traditional rule, does not require physical symptoms.
+> In California, the plaintiff must be aware, while the injury-producing event is occurring, that it is causing injury to the victim; a plaintiff who learns only afterward what happened cannot recover as a bystander. The plaintiff need not know at that time that the defendant's negligence caused the injury.
 :::
 
 ### E.1(c) 既有关系与特殊情形 | Preexisting Relationships and Special Circumstances
@@ -626,14 +630,14 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
   "title": "特殊情形的范围 Special Situations",
   "root": {
     "text": "原告主张存在既有关系或特殊情形",
-    "note": "preexisting relationship or special circumstances",
+    "note": "preexisting relationship or special situation",
     "children": [
       {
         "text": "可以成立",
         "tone": "ok",
         "children": [
           { "text": "错误通知死讯", "note": "erroneous report of a death：电报误发，医院通知错了家属" },
-          { "text": "误诊重病", "note": "misdiagnosis of a serious illness：弄混化验单，误告患有绝症" },
+          { "text": "误诊重病", "note": "erroneous report of a serious illness：弄混化验单，误告患有绝症" },
           { "text": "过失处理遗体", "note": "negligent mishandling of a corpse：认错遗体、错误火化、弄丢骨灰" },
           { "text": "食品中的异物", "note": "foreign object in food：部分法院承认", "tone": "warn" }
         ]
@@ -701,7 +705,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
   "title": "精神科医生的义务对象 Psychiatrist's Duties",
   "nodes": [
     { "id": "d", "text": "精神科医生", "note": "psychiatrist", "col": 2, "row": 1 },
-    { "id": "v", "text": "可识别的第三人", "note": "患者威胁对其施暴", "col": 1, "row": 2 },
+    { "id": "v", "text": "可识别的第三人", "note": "identifiable person；患者威胁对其施暴", "col": 1, "row": 2 },
     { "id": "s", "text": "患者 patient", "col": 2, "row": 2 },
     { "id": "f", "text": "患者的家属", "note": "patient's family；事后得知患者自杀", "col": 3, "row": 2, "tone": "bad" }
   ],
@@ -717,7 +721,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 - 对患者可能伤害的第三人：患者对可识别的人构成严重的暴力危险（a serious danger of violence to an identifiable person）时，医生负有保护义务（*Tarasoff v. Regents of the University of California*，见 [[C.8(a)]]）。这一义务防范的是可预见的身体伤害（foreseeable bodily harm）。
 - 对患者的家属：患者只有自杀倾向的，医生对家属因患者死亡而遭受的精神痛苦不负义务（owes no duty）。
 
-> A psychiatrist owes the patient a duty of care in treatment, including reasonable care to prevent suicide, and owes a duty to protect an identifiable person to whom the patient poses a serious danger of violence. When the patient is only suicidal, the psychiatrist owes the patient's family no duty with respect to their distress at the patient's death.
+> A psychiatrist owes the patient a duty of care in treatment, including reasonable care to prevent suicide, and owes a duty to protect an identifiable person to whom the patient poses a serious danger of violence. When the patient is suicidal but threatens no one else, the psychiatrist owes the patient's family no duty with respect to their distress at the patient's death.
 
 前面父亲起诉精神科医生一例（见 [[E.1(b)]]）中，父亲可以主张的四种理由都不能成立：保护义务（duty to protect）只针对患者对他人的暴力，而患者危及的只是自己；父亲本人不在危险区域（zone of danger）之内；父亲没有同时目睹（contemporaneously perceive）儿子死亡；医生固然可以预见家属会悲痛，但可预见性（foreseeability）不足以把医生的义务扩大到患者的家属。
 
@@ -743,7 +747,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 | 过失造成精神痛苦：险些受害<br>NIED: near miss | 原告本人面临即时的身体伤害危险 | 没有任何碰撞的危险 | ✗ 不适用 |
 | 过失造成精神痛苦：旁观者请求<br>NIED: bystander claim | 近亲属在场并同时目睹 | 受惊的是甲本人，没有第三人受伤 | ✗ 不适用 |
 | 侵害隐私<br>invasion of privacy（见 [[H.3]]） | 公开私人事实 public disclosure of private facts 和虚假形象 false light 要求向公众传播 publicity；侵扰独处 intrusion upon seclusion 要求侵入私人领域；盗用姓名或肖像 appropriation of name or likeness 要求为自己的利益使用 | 体检经甲同意，结果只告知甲和公司 | ✗ 不成立 |
-| 过失虚假陈述<br>negligent misrepresentation（见 [[H.5(b)]]） | 商业场合的不实信息，原告正当信赖 justifiable reliance 并受到金钱损失 pecuniary loss | 甲没有据此从事交易，损害来自惊吓 | ✗ 不成立 |
+| 过失虚假陈述（见 [[H.5(b)]]） | 商业场合的不实信息，原告正当信赖 justifiable reliance 并受到金钱损失 pecuniary loss | 甲没有据此从事交易，损害来自惊吓 | ✗ 不成立 |
 | 诽谤<br>defamation（见 [[H.1]]） | 向原告以外的一人传播 publication 即可 | 诊所告知了公司 | △ 传播要件满足，诊所可主张有条件特权 qualified privilege |
 
 :::trap 把处理遗体的责任当作严格责任
@@ -755,7 +759,7 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 :::trap 传播与公开
 诽谤所要求的传播（publication），把陈述告知原告以外的一个人就够了。公开私人事实和虚假形象所要求的公开（publicity），是向公众或相当多的人传播，只告诉雇主一人不够。误报病情的题目中，选项以诊所把结果告诉了雇主为由（because the clinic disclosed the result to his employer）主张侵害隐私的，混淆了这两个概念。
 
-> Publication, for defamation, requires communication to only one person other than the plaintiff. Publicity, for public disclosure of private facts and false light, requires communication to the public at large or to a large number of persons; disclosure to the plaintiff's employer alone is not enough.
+> Publication, for defamation, is satisfied by communication to a single person other than the plaintiff. Publicity, for public disclosure of private facts and false light, requires communication to the public at large or to a large number of persons; disclosure to the plaintiff's employer alone is not enough.
 :::
 
 :::ca 加州的直接受害人
@@ -767,5 +771,5 @@ MBE 的题目没有特别说明时，按多数规则（majority rule）作答，
 
 仅仅因为得知亲人受伤而难过，不能使原告成为直接受害人。药房配错了婴儿的药（a pharmacy filled an infant's prescription incorrectly），父母不是药房的服务对象，不能以直接受害人的身份请求（*Huggins v. Longs Drug Stores California, Inc.*）。
 
-> In California, a plaintiff may recover as a direct victim for serious emotional distress caused by the breach of a duty owed to the plaintiff that is assumed by the defendant, imposed by law, or arises out of a relationship between the two. Unlike the traditional rule, California requires no physical injury, and the bystander requirements do not apply; but merely learning of a relative's injury does not make the plaintiff a direct victim.
+> In California, a plaintiff may recover as a direct victim for serious emotional distress caused by the breach of a duty owed to the plaintiff that is assumed by the defendant or imposed on the defendant as a matter of law, or that arises out of a relationship between the two. Unlike the traditional rule, California requires no physical injury, and the bystander requirements do not apply; but merely learning of a relative's injury does not make the plaintiff a direct victim.
 :::

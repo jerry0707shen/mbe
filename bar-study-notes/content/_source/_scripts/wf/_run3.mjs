@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+const src = fs.readFileSync('/tmp/claude-0/s/947319725202/scratchpad/wf/finish-torts.js', 'utf8').replace(/^export const meta/, 'const meta');
+const calls = [];
+const agent = async (prompt, opts) => { calls.push({ label: opts.label, phase: opts.phase, prompt });
+  if (opts.label.startsWith('audit')) return { gaps: [{ file: 'content/torts/A-2.md', code: 'A.7', topic: 't1', kind: 'missing', detail: 'd', severity: 'high' }, { file: 'C-1', topic: 't2', kind: 'thin', detail: 'd', severity: 'low' }, { file: 'ZZ', topic: 'orphan', kind: 'thin', detail: 'd', severity: 'low' }] };
+  if (opts.label.startsWith('fill')) return { check_passed: true, applied: opts.label.includes('C-1') ? [] : [{ topic: 't', what: 'w' }], rejected: [] };
+  if (opts.label.startsWith('recheck')) return { check_passed: true, problems_fixed: [] };
+  if (opts.label.startsWith('overview-review')) return { issues: [{ problem: 'p', fix: 'f' }] };
+  if (opts.label.startsWith('overview')) return { check_passed: true };
+};
+const parallel = async (ts) => Promise.all(ts.map((t) => t().catch((e) => { console.log('ERR', e.message); return null; })));
+const pipeline = async (items, ...stages) => Promise.all(items.map(async (it, k) => { let v = it; try { for (const st of stages) v = await st(v, it, k); return v; } catch (e) { console.log('ERR', e.message); return null; } }));
+const fn = new AsyncFunction('agent', 'parallel', 'pipeline', 'phase', 'log', src);
+const out = await fn(agent, parallel, pipeline, () => {}, console.log);
+console.log(JSON.stringify(out).slice(0, 900));
+console.log(calls.map((c) => `${c.phase}\t${c.label}\t${c.prompt.length}`).join('\n'));
+fs.writeFileSync('/tmp/claude-0/s/947319725202/scratchpad/wf/_finish_prompts.txt', calls.map((c) => `##### ${c.label}\n${c.prompt}`).join('\n\n'));

@@ -7,7 +7,7 @@ part: 1
 # D 品格证据 | Character Evidence
 
 :::intro
-**品格证据**（character evidence）说明一个人是什么样的人：诚实还是不诚实，平和还是暴躁，谨慎还是鲁莽。本章的规则针对一种特定的推理，即某人有某种品格，所以这一次也照着这种品格行事；联邦证据规则（Federal Rules of Evidence, FRE）原则上禁止这种**倾向推理**（propensity reasoning），再逐项规定例外。本章先讲一般禁令，再分刑事案件和民事案件说明谁可以提出谁的品格，然后是证明品格的方法、其他犯罪与不法行为（other crimes, wrongs, or acts）的非倾向用途、性侵（sexual assault）与儿童猥亵（child molestation）案件的例外，最后是习惯（habit）与惯常做法（routine practice）。证人诚实品格（character for truthfulness）的攻击与支持属于弹劾（impeachment），放在 [[E]]。
+**品格证据**（character evidence）说明一个人是什么样的人：诚实还是不诚实，平和还是暴躁，谨慎还是鲁莽。本章的规则针对一种特定的推理，即某人有某种品格，所以这一次也照着这种品格行事；联邦证据规则（Federal Rules of Evidence, FRE）原则上禁止这种**倾向推理**（propensity reasoning），再逐项规定例外。本章先讲一般禁令，再分刑事案件和民事案件说明谁可以提出谁的品格，然后是证明品格的方法、其他犯罪、不法行为或行为（other crimes, wrongs, or acts）的非倾向用途、性侵（sexual assault）与儿童猥亵（child molestation）案件的例外，最后是习惯（habit）与惯常做法（routine practice）。证人诚实品格（character for truthfulness）的攻击与支持属于弹劾（impeachment），放在 [[E]]。
 :::
 
 ```diagram
@@ -24,7 +24,7 @@ part: 1
         "children": [
           { "text": "刑事案件 criminal cases", "note": "D.2 mercy rule：被告的品格；被害人的品格（一般、杀人、性犯罪）" },
           { "text": "民事案件 civil cases", "note": "D.3 原则上没有例外；性不当行为 sexual misconduct 案件中的被害人" },
-          { "text": "性侵与儿童猥亵案件", "note": "D.6 sexual assault, child molestation：被告以前的同类行为可以证明倾向", "tone": "warn" }
+          { "text": "性侵与儿童猥亵案件", "note": "D.6 sexual assault, child molestation：被告的其他同类行为可以证明倾向", "tone": "warn" }
         ]
       },
       { "text": "证明品格的方法 methods of proving character", "note": "D.4 名声 reputation、意见 opinion、具体行为事例 specific instances" },
@@ -97,7 +97,7 @@ part: 1
 
 法律允许从品格推断行为的情形是逐项列举的，下表按“谁的品格”排列，各行的细节见表后各节。
 
-> The propensity inference is allowed only under enumerated exceptions: a criminal defendant's or alleged victim's pertinent trait, a homicide victim's peacefulness, and a party's other sexual assaults or child molestation. `FRE 412` separately restricts evidence of a victim's sexual behavior, and outside these exceptions no party in a civil case may use character to prove conduct.
+> The propensity inference is allowed only under enumerated exceptions: a criminal defendant's or alleged victim's pertinent trait, a homicide victim's peacefulness, and, in a case based on sexual assault or child molestation, a party's other such acts. `FRE 412` separately restricts evidence of a victim's sexual behavior or sexual predisposition, and outside these exceptions no party in a civil case may use character to prove conduct.
 
 表：用品格证明行为的例外一览
 
@@ -107,13 +107,13 @@ part: 1
 | 刑事案件被害人的品格<br>alleged victim's trait | `FRE 404(a)(2)(B)` | 被告先提出，检方随后反驳 | 检方可证明被害人同一特点良好，还可证明被告有同一特点；性行为另受 `FRE 412` 限制 | 名声或意见 |
 | 杀人案件被害人的平和品格<br>homicide victim's peacefulness | `FRE 404(a)(2)(C)` | 检方 prosecutor | 被告已提出被害人先动手 first aggressor 的证据，不要求是品格证据 | 名声或意见 |
 | 被害人的性行为和性癖性<br>victim's sexual behavior or predisposition | `FRE 412` | 原则上任何一方都不得提出 | 刑事案件有三项例外；民事案件适用反向权衡 reverse balancing；审判前至少 ==14 天==提出动议 motion | 刑事的前两项例外限于具体事例 specific instances；民事案件的名声证据须被害人先置于争议 placed in controversy |
-| 被告以前的性侵或儿童猥亵行为<br>other sexual assault or child molestation | `FRE 413`–`415` | 检方或民事原告 | 本案指控的就是性侵或儿童猥亵；不需要被告开门 defendant need not open the door；审判前至少 ==15 天==披露 disclosure | 具体行为，不要求定罪 no conviction required |
+| 被告的其他性侵或儿童猥亵行为<br>other sexual assault or child molestation | `FRE 413`–`415` | 检方或民事原告 | 本案指控的就是性侵或儿童猥亵；不需要被告开门 defendant need not open the door；审判前至少 ==15 天==披露 disclosure | 具体行为，不要求定罪 no conviction required |
 | 民事案件中其他的品格证据<br>other character evidence in civil cases | `FRE 404(a)(1)` | 任何一方都不得提出 | 品格本身是争点 character in issue 的除外 | 品格是争点时三种方法都可以用 |
 
 :::ca 加州证据法典的对应规定
-加州的品格证据规则在 `Cal. Evid. Code § 1100`–`1109`（California Evidence Code, CEC），框架与联邦规则相同：`§ 1101(a)` 禁止用品格证明行为，`§ 1102` 和 `§ 1103` 规定刑事被告和被害人的例外。主要区别有三点。第一，被害人的品格可以用具体行为事例证明和反驳。第二，检方只有在被告提出被害人的暴力品格（character for violence）之后，才可以证明被告的暴力品格，并且没有杀人案件的特别规则。第三，刑事案件中，被控性犯罪或家庭暴力（domestic violence）的被告以前的同类行为都可以用来证明倾向（propensity），但须通过 `§ 352` 的权衡（见 [[D.6]]）。具体区别在各节末尾说明。
+加州的品格证据规则在 `Cal. Evid. Code § 1100`–`1109`（California Evidence Code, CEC），框架与联邦规则相同：`§ 1101(a)` 禁止用品格证明行为，`§ 1102` 和 `§ 1103` 规定刑事被告和被害人的例外。主要区别有三点。第一，被害人的品格可以用具体行为事例证明和反驳。第二，被告攻击被害人的品格之后，检方据此可以证明的被告品格只限暴力品格（character for violence）；加州也没有杀人案件的特别规则。第三，刑事案件中，被告被控性犯罪或家庭暴力（domestic violence）的，被告的其他同类行为都可以用来证明倾向（propensity），但须通过 `§ 352` 的权衡（见 [[D.6]]）。具体区别在各节末尾说明。
 
-> Unlike the federal rules, California allows a victim's character to be proved and rebutted by specific instances of conduct, allows the prosecution to prove the defendant's violent character only after the defendant offers evidence of the victim's violent character, and has no special homicide rule. In criminal cases, a defendant's other sexual offenses or acts of domestic violence are admissible to show propensity, subject to balancing under `Cal. Evid. Code § 352`.
+> Unlike the federal rules, California allows a victim's character to be proved and rebutted by specific instances of conduct, lets the prosecutor answer an attack on the victim's character with proof of the defendant's own character only as to violence, and has no special rule for homicide cases. When a criminal defendant is accused of a sexual offense or of domestic violence, evidence of the defendant's other such acts is admissible to show propensity, subject to balancing under `Cal. Evid. Code § 352`.
 :::
 
 :::note 与中国法的对照
@@ -168,7 +168,7 @@ part: 1
 }
 ```
 
-#### 品格与倾向推理 | Character and the Propensity Inference
+#### 品格与倾向推理 | Character and Propensity Reasoning
 
 **品格**（character）是一个人在某方面的一般性情，如诚实、平和、谨慎、守法（honesty, peacefulness, carefulness, law-abidingness）；其中的某一方面称为**品格特点**（character trait）。用品格证明行为要经过两步推论：先从证据推出此人有某种品格，再从品格推出他在争议的场合照此行事。第二步就是倾向推理（propensity reasoning），也是 `FRE 404(a)(1)` 禁止的对象。
 
@@ -178,7 +178,7 @@ part: 1
 
 - 不分好坏。用良好品格（good character）证明某人没有实施某一行为，同样是倾向推理。
 - 不分对象。当事人、被害人和案外第三人（third persons）的品格都在禁止之列。
-- 不分形式。名声（reputation）、意见（opinion）和具体行为（specific instances of conduct），只要用来推断行为，都受禁止；用以前的具体行为证明品格再推断行为，由 `FRE 404(b)(1)` 专门禁止（见 [[D.5]]）。
+- 不分形式。名声（reputation）、意见（opinion）和具体行为（specific instances of conduct），只要用来推断行为，都受禁止；用其他犯罪、不法行为或行为证明品格再推断行为，由 `FRE 404(b)(1)` 专门禁止（见 [[D.5]]）。
 - 不分案件类型。民事案件和刑事案件都适用。
 
 > The ban covers good character as well as bad; the character of parties, victims, and third persons; reputation, opinion, and specific acts alike; and civil as well as criminal cases. `FRE 404(b)(1)` separately bars other acts offered to prove character in order to show action in accordance with it.
@@ -186,7 +186,7 @@ part: 1
 :::example 酒吧斗殴案中的暴躁脾气
 被告被控 8 月 5 日在酒吧打伤甲。检方传被告的同事作证：“被告脾气极其暴躁，动不动就跟人动手。”（has a violent temper and often gets into fights）检方想用这一证言证明当晚打人的是被告。
 
-分析：不可采（inadmissible）。这一证言只有经过“被告性情暴躁，所以当晚也动了手”这一步才与本案有关，正是倾向推理。被告没有先提出自己的品格，检方（prosecution）不得主动提出。
+分析：不可采（inadmissible）。这一证言只有经过“被告性情暴躁，所以当晚也动了手”这一步才与本案有关，正是倾向推理。被告没有先提出自己的品格，检方（prosecutor）不得主动提出。
 :::
 
 #### 禁止倾向推理的理由 | Rationale for the Ban
@@ -203,7 +203,7 @@ part: 1
 
 表：品格本身是争点的常见情形
 
-| 案件或抗辩<br>claim or defense | 谁的品格<br>whose character | 品格为什么是要件<br>why character is an element | 可以提出的具体行为举例<br>specific instances |
+| 案件或抗辩<br>claim or defense | 谁的品格<br>whose trait | 品格为什么是要件<br>why character is an element | 可以提出的具体行为举例<br>specific acts |
 |---|---|---|---|
 | **诽谤**（defamation） | 原告 | 被告以所言属实抗辩 defense of truth 时，原告是不是陈述所说的那种人就是待证事实；原告原有的名誉还决定赔偿数额 damages | 被告称原告是小偷，证明原告偷过前雇主的钱 |
 | **过失委托**（negligent entrustment） | 受托人，如借车人 | 受托人不适合驾驶 unfit driver、委托人知道或应当知道 knew or should have known，都是要件 | 借车人此前多次酒后驾车肇事 |
@@ -213,7 +213,7 @@ part: 1
 
 诽谤的真实抗辩见 [[torts:H.1(c)]]，过失委托见 [[torts:C.4]]，警察圈套见 [[criminal:F.9]]。
 
-品格是争点时，证明方法不受限制。`FRE 405(b)` 规定此时“还可以”（may also be proved）用具体行为事例证明，名声和意见仍然可用。具体行为作为**实体证据**（substantive evidence）直接用来认定要件，可以用证人证言、记录等**外部证据**（extrinsic evidence）证明，不要求该行为构成犯罪或重罪（felony），更不要求已经定罪（conviction）。证据仍须与该品格特点相关，并通过 `FRE 403` 的权衡。
+品格是争点时，证明方法不受限制。`FRE 405(b)` 规定此时“还可以”（may also be proved）用具体行为事例证明，名声和意见仍然可用。具体行为作为**实体证据**（substantive evidence）直接用来认定要件，可以用证人证言、记录等**外部证据**（extrinsic evidence）证明，不要求该行为构成犯罪或重罪（felony），更不要求已经定罪（conviction）。证据仍须与该品格特点相关，并通过 `FRE 403` 的权衡（balancing）。
 
 > When character is an essential element, it may be proved by reputation, by opinion, and also by relevant specific instances of the person's conduct (`FRE 405(b)`). Specific instances are substantive evidence and may be proved by extrinsic evidence; the act need not be a crime, a felony, or the subject of a conviction, but `FRE 403` still applies.
 

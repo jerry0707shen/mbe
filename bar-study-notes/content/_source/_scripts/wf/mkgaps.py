@@ -35,6 +35,13 @@ for l in lenses:
             else: orphan.append(g); continue
         g['file']=f
         byfile[f].append(g)
+# items found by hand (wf/manual-gaps.json: {subject: [gap, …]}) go through the same mapping
+import os
+if os.path.exists(WF+'manual-gaps.json'):
+    for g in json.load(open(WF+'manual-gaps.json',encoding='utf8')).get(s,[]):
+        g=dict(g); g.setdefault('lens','manual'); g.setdefault('severity','medium'); g.setdefault('kind','inconsistent')
+        if g.get('file') in names: byfile[g['file']].append(g)
+        else: orphan.append(g)
 json.dump(byfile,open(WF+f'gaps-{s}.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 json.dump(orphan,open(WF+f'gaps-{s}-orphan.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 tot=sum(len(v) for v in byfile.values())

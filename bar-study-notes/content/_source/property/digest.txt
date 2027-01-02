@@ -1,0 +1,2548 @@
+
+===== A-1.md =====
+# A 现有地产与将来权益 | Present Estates and Future Interests
+      导语：普通法把一块土地的所有权按时间切成先后相接的几段：现在有权占有土地的人持有现有地产（present estate），要等前一段结束才能占有的人持有将来权益（future interest）。本章先讲现有地产，包括绝对的非限嗣继承地产及其转让限制、限嗣继承地产、三种可废止地产和终身地产；再讲将来权益，即授予人保留的复归权、复归可能权和重新进入权，以及第三人取得的剩余地产权和执行权益；最后是合并、可毁灭规则等四条源自普通法的规则。反永久权规则见 N，租赁地产见 C，数人同时享有同一地产的共有见 B。
+      [图 tree] 本章的结构：现有地产与将来权益
+    #### 现有地产与将来权益
+    #### 配对分析
+      [表] 五种将来权益（5 行：复归权reversion、复归可能权possibility of reverter、重新进入权right of entry、剩余地产权remainder、执行权益executory interest）
+      [图 columns] 四种常见写法的配对
+    #### 分析顺序
+      [加州] 加州与普通法规则的主要差别：加州以成文法改变了本章的几条普通法规则。加州律师考试的不动产法按一般规则作答，下列差别供对照：
+      [补充] 与中国法的对照
+## A.1 绝对的非限嗣继承地产 | Fee Simple Absolute
+      规则：绝对的非限嗣继承地产是期限无限、不附任何条件的现有地产，是普通法上最完整的土地所有权，后面不跟任何将来权益。持有人可以在生前自由转让，可以用遗嘱处分，未立遗嘱死亡时由继承人继承。现代法推定授予人移转其全部权益，设立这种地产不必写“及其继承人”。 / A fee simple absolute is a present possessory estate of potentially infinite duration that is subject to no condition or limitation and is followed by no future interest. It is freely alienable, devisable, and descendible. At common law the words "and his heirs" were required to create it by deed; today a grantor is presumed to convey his entire estate unless the instrument shows an intent to convey a lesser one.
+      [图 elements] 绝对的非限嗣继承地产的构成
+    #### 地产的内容
+    #### 设立用语
+      [图 columns] “to A and his heirs”的两个部分
+      [表] 设立非限嗣继承地产的用语要求（2 行：传统普通法、现代法）
+      [例] 没有写“及其继承人”的契据
+    #### 继承人在持有人生前的地位
+      [图 timeline] 乙的子女何时取得权利
+      [例] 子女主张买卖无效
+      [例] 无遗嘱继承
+      [例] 推定继承人的放弃契据
+      [例] 两份契据都没有给女儿权益
+      [易错点] “及其继承人”不是对继承人的赠与：选择题常让子女拿着契据上的“及其继承人”阻止父母卖房，或者让买方以“子女没有签字”为由拒绝交割。两种说法都把限定用语当成了指定受让人用语。反过来，现代法下契据没有写“及其继承人”，也不说明受让人只取得终身地产。
+      [易错点] 推定继承人的转让与契据禁反言：推定继承人在被继承人生前转让“继承份额”，受让人当时什么也得不到，用哪一种契据都一样。差别出现在他日后真的继承了土地的时候：当初用的是担保契据的，产权依契据禁反言自动归于受让人（见 I.3）；用的是放弃契据的，出让人从未担保自己有产权，契据禁反言通常不适用。衡平法上，对价公平的，法院可以在出让人继承
+## A.2 转让限制 | Restraints on Alienation
+      规则：转让限制是限制土地权益转让的条款，分为直接限制和间接限制。对非限嗣继承地产的全面直接限制无效，受让人取得的地产不受它约束；只限制部分受让人或者部分转让方式的部分限制，合理的才有效。对终身地产和租赁权益的丧失型、允诺型限制通常有效。间接限制有合理依据即有效。 / A direct restraint on alienation prohibits or penalizes the transfer of an interest in land and takes one of three forms: disabling, forfeiture, or promissory. A total restraint on a fee simple is void, and the grantee holds the estate free of it; a partial restraint is valid only if reasonable in purpose, scope, and duration. Forfeiture and promissory restraints on life estates and leaseholds are generally valid. An indirect restraint is valid unless it lacks a rational justification.
+      [图 tree] 转让限制的种类
+    #### 直接限制与间接限制
+      [例] 业主协会的过户费
+    #### 直接限制的三种形式
+    #### 对非限嗣继承地产的限制
+      [例] 十五年内不得转让
+      [例] 出售即归第三人
+      [图 balance] 部分限制的合理性
+      [例] 相邻业主的优先购买权
+    #### 终身地产和租赁权益上的限制
+      [表] 转让限制的效力（4 行：非限嗣继承地产，全面的直接限制、非限嗣继承地产，部分的直接限制、终身地产和租赁权益的直接限制、间接限制）
+    #### 歧视性的限制
+    #### 转让限制与用途限制
+      [例] 出售附用途限制的土地
+      [图 columns] 三种容易混淆的条款
+      [易错点] 限定年数的全面限制：常见的错误选项是“限制只有十年，期限合理，所以有效”。全面还是部分，看的是限制期间内受让人还能不能转让：期间内一律不得转让的，就是全面限制，十年、十五年这样的年数不改变结论。期限长短是衡量部分限制是否合理的一个因素。
+      [易错点] 以转让为事由的可废止地产：“给乙，但如果乙转让这块地，产权归丙”和“给乙，只要乙不出售这块地”，形式上分别是受执行权益约束的可废止地产和自动终止的可废止地产，内容却是丧失型的转让限制。事由是转让本身的，按转让限制处理，条款无效，乙取得绝对的非限嗣继承地产。事由是土地用途的，按可废止地产处理，条款有效。
+## A.3 限嗣继承地产 | Fee Tail
+      规则：限嗣继承地产由“给甲及其身体所出的继承人”这一用语设立，只能由首位受让人的直系后裔逐代继承；直系后裔断绝时地产终止，土地回到授予人，或者归文书指定的剩余地产权人。绝大多数州已经以成文法废除这种地产，同样的用语在今天通常使首位受让人取得绝对的非限嗣继承地产。 / A fee tail, created by the words "to A and the heirs of his body," descends only to the grantee's lineal descendants and ends when that line runs out, at which point the land passes to the holder of the reversion or remainder. Nearly all states have abolished the fee tail; in most, language that would have created one gives the first taker a fee simple absolute.
+      [图 timeline] 普通法上限嗣继承地产的传承
+    #### 设立用语与特征
+      [例] 没有“身体所出”的契据
+    #### 现行规则
+      [图 columns] “身体所出的继承人”在今天的效力
+      [例] 已经废除限嗣继承地产的州
+      [例] 解除限嗣
+      [易错点] 两种“继承人”用语：“给甲及其继承人”设立非限嗣继承地产，“给甲及其身体所出的继承人”才是限嗣继承地产的用语，差别只在“身体所出”（of his body）几个字。选择题常在前一种用语下让子女主张土地只能在家族内传承，这一主张没有依据。在已经废除限嗣继承地产的州，后一种用语的结论与前一种相同：首位受让人取得绝对的非限嗣
+      [加州] 加州已废除限嗣继承地产：加州已经废除限嗣继承地产。普通法上会被认定为限嗣继承地产的，在加州是非限嗣继承地产；文书没有在它之后另设有效的剩余地产权的，受让人取得绝对的非限嗣继承地产（Cal. Civ. Code § 763）。文书在它之后另设了非限嗣继承的剩余地产权的，该权益作为附在非限嗣继承地产上的或然限制而有效，在首位受
+## A.4 三种可废止地产 | Three Types of Defeasible Fees
+      规则：可废止地产是可能永远存续、但会因约定事件的发生而终止的非限嗣继承地产，必须用明示的期限用语或条件用语设立。按事件发生后土地的去向分为三种：自动回到授予人的，是自动终止的可废止地产；由授予人行使权利才收回的，是附解除条件的可废止地产；自动转归第三人的，是受执行权益约束的可废止地产。 / A defeasible fee is a fee simple that may last forever but will end, or may be ended, on the happening of a stated event. A fee simple determinable, created by durational language, ends automatically, and the grantor holds a possibility of reverter. A fee simple subject to a condition subsequent, created by conditional language, continues until the grantor exercises a right of entry. A fee simple subject to an executory limitation passes automatically to a third party, who holds an executory interest.
+      [图 flow] 认定可废止地产的步骤
+    #### 两个特征
+    #### 三种类型
+      [表] 三种可废止地产（3 行：自动终止的可废止地产、附解除条件的可废止地产、受执行权益约束的可废止地产）
+    #### 目的用语
+      [例] 作为市民公园使用
+      [例] 只要作为市民公园使用
+      [例] 教会把教堂用地卖给开发商
+    #### 限制性契约
+      [例] 永不用于商业经营的允诺
+    #### 慈善信托与近似原则
+      [图 columns] 四种写法及其后果
+    #### 含义不明时的解释
+      [图 ladder] 含义不明时的解释顺序
+      [易错点] “不作其他用途”：看到“and for no other purpose”就认定地产会因改变用途而终止，是常见的错误。判断的依据是文书有没有 so long as、until、but if 一类的期限用语或条件用语，或者明示的收回条款。都没有的，措辞再严厉也只是目的用语，受让人取得绝对的非限嗣继承地产。 / 同样是给
+      [易错点] 把违反允诺当作丧失产权：常见的错误选项是“受让人违反了契据中的限制，土地因此回到授予人”。先要分清这项限制是受让人的允诺，还是地产的期限或条件。只是允诺的，授予人的救济是禁令或损害赔偿，不能收回土地。
+  ### A.4(a) 自动终止的可废止地产 | Fee Simple Determinable
+      规则：自动终止的可废止地产用期限用语设立。约定的事件一发生，地产当即自动终止，土地回到授予人或其继受人手中，不需要任何表示或诉讼。授予人保留的将来权益是复归可能权；文书没有写明的，依法推定保留。复归可能权不受反永久权规则约束。 / A fee simple determinable is created by durational language such as "so long as," "while," "during," or "until." When the stated event occurs, the estate ends automatically and the land reverts to the grantor, who holds a possibility of reverter. The possibility of reverter arises by operation of law and is not subject to the Rule Against Perpetuities.
+    #### 期限用语
+    #### 自动终止的后果
+      [例] 停办后出卖图书馆用地
+      [图 relation] 事件发生后的转让
+      [例] 改建商场后的租金
+    #### 复归可能权
+      [例] 只要用于种植葡萄，否则归丙
+    #### 征收补偿
+      [例] 卖酒之后的征收
+      [图 timeline] 先卖酒，后征收
+    #### 慈善机构与近似原则
+      [例] 教堂用地的三种写法
+      [易错点] 近似原则不能对抗复归可能权：慈善机构停办后，州总检察长或者机构自己请求法院适用近似原则，把土地转给另一家慈善机构继续使用。契据用了 so long as 一类期限用语的，这一请求不成立：地产在停办时已经自动终止，土地已经属于授予人的继受人，法院手里没有可以改作他用的信托财产。反永久权规则也不妨碍这一结果，因为复归可能权不受它约
+      [加州] 加州一律按附解除条件处理：加州以成文法废除了自动终止的可废止地产和复归可能权。普通法上的自动终止的可废止地产，在加州视为附解除条件的可废止地产；复归可能权视为重新进入权，成文法称之为 power of termination。权利人必须主动行使，土地不会自动回到授予人手中（Cal. Civ. Code § 885.020）。
+  ### A.4(b) 附解除条件的可废止地产 | Fee Simple Subject to a Condition Subsequent
+      规则：附解除条件的可废止地产用条件用语设立，并由授予人保留重新进入权。条件成就并不使地产终止；授予人行使重新进入权，受让人的地产才终止。在此之前，受让人仍然是所有人。 / A fee simple subject to a condition subsequent is created by conditional language such as "but if," "provided that," or "on condition that," together with a right of entry (power of termination) reserved to the grantor. The estate does not end when the condition is broken; it continues until the grantor elects to terminate it by exercising the right of entry.
+    #### 条件用语与收回权
+    #### 行使重新进入权
+      [例] 保护区改成停车场
+      [图 timeline] 条件成就与行使权利之间
+      [例] 同一事实下的期限用语
+      [表] 自动终止与附解除条件的比较（6 行：事件发生时的产权、授予人是否须采取行动、事件发生后的收益、受让人此后的占有、受让人此后的转让、授予人的将来权益）
+    #### 含义不明时的推定
+      [例] 两种用语混用的契据
+  ### A.4(c) 受执行权益约束的可废止地产 | Fee Simple Subject to an Executory Limitation
+      规则：文书规定约定的事件发生时土地转归授予人以外的第三人的，受让人取得受执行权益约束的可废止地产，第三人取得执行权益。事件一发生，土地自动移转给第三人，不论文书用的是期限用语还是条件用语。执行权益受反永久权规则约束。 / A fee simple subject to an executory limitation is a fee simple that, on the happening of a stated event, is automatically divested in favor of a third party rather than the grantor. The third party holds an executory interest: a shifting executory interest cuts short the estate of another grantee, and a springing executory interest cuts short the estate of the grantor. An executory interest is subject to the Rule Against Perpetuities.
+    #### 执行权益与剩余地产权
+      [图 flow] 剩余地产权与两种执行权益的区分
+    #### 转移型与跳跃型
+      [例] 改变用途即归第三人
+      [例] 自结婚之日起给丙
+    #### 生前交付的契据
+      [例] 结婚时生效的契据
+      [图 relation] 生前交付的契据与遗嘱
+    #### 前后两个地产之间的空档
+      [例] 毕业与成年之间的空档
+      [图 timeline] 女儿毕业与儿子成年之间的空档
+    #### 截断既得剩余地产权
+      [图 columns] 条件写在哪里决定权益的种类
+      [例] 截断女儿的剩余地产权
+    #### 转让与反永久权规则
+      [例] 以在世的女儿年满 25 岁为条件
+      [例] 以在世的人结婚为条件
+      [易错点] 从文书生效之日起算 21 年：“条件必须在文书生效后 21 年内成就”是对反永久权规则的误读。期间是在世之人的生命加 21 年。只有找不到任何与条件有关的在世之人时，例如两家公司之间没有期限的约定，才只剩下单纯的 21 年。
+      [易错点] 年龄条件与在世之人：条件写的是一个具名的、已经在世的人年满 25 岁或 30 岁的，这个人自己就是衡量生命，权益有效。条件写的是一类人的，例如“我弟弟的子女年满 25 岁时”，结论相反：普通法推定在世的人不论年龄都可能再生子女，日后出生的子女可能在所有在世之人死后超过 21 年才满 25 岁，整项类别赠与无效（见 N.
+    #### 执行权益无效的后果
+      [图 columns] 执行权益无效之后
+      [易错点] 前一地产的名称：对“给乙，只要……，此后给丙”中乙的地产，教材叫法不一：有的称为受执行权益约束的可废止地产，有的仍称自动终止的可废止地产，并注明其后是执行权益。名称不影响结论。答题要确定的是三件事：将来权益归谁，叫什么，是否受反永久权规则约束。
+      [易错点] 把执行权益称为剩余地产权：“给乙，但如果乙在地上卖酒，给丙”中丙的权益不是剩余地产权。剩余地产权不能跟在非限嗣继承地产之后，也从不截断前一地产。这一区分影响反永久权规则下的归属时点：既得剩余地产权在设立时已经归属，执行权益要到取得占有时才归属。
+
+===== A-2.md =====
+## A.5 终身地产 | Life Estates
+      规则：终身地产是以某人的生命为期的现有地产。终身地产人在该生命存续期间有权占有土地、收取收益，也可以转让自己的权益，但不能转让多于自己所有的权益。他对将来权益人负有两项义务：不得毁损土地；在土地的收益或合理租金价值的限度内负担税款、按揭利息和日常修缮。 / A life estate is a present possessory estate measured by the life of a person, either the life tenant's own life or, in a life estate pur autre vie, the life of another. The life tenant may possess the land, take its rents and profits, and transfer the estate, but cannot convey more than he has. He must not commit waste, and he must pay ordinary carrying charges (taxes, mortgage interest, and ordinary repairs) to the extent of the income or reasonable rental value of the land.
+      [图 columns] 终身地产的期限、权利与义务
+    #### 期限与衡量生命
+    #### 处分权的范围
+      [图 relation] 终身地产转让之后的三方关系
+      [例] 越权出卖完整产权
+      [例] 转让之后由谁缴税
+    #### 税款、利息与日常修缮
+      [图 flow] 终身地产人应否负担税款
+      [例] 出租公寓的房地产税
+      [例] 无人占用的空地
+      [例] 占着不种的农场
+    #### 既有按揭与特别受益费
+      [表] 终身地产人与将来权益人之间的费用分担（7 行：房地产税、日常修缮、既有按揭的利息、既有按揭的本金、本息合并偿还的月供、特别受益费、建筑物保险）
+      [例] 附按揭的农场
+      [例] 公寓的月供与修路费
+    #### 毁损
+      [图 columns] 毁损的三种类型
+      [例] 既有的采石场
+      [图 flow] 改建是否构成改良性毁损
+      [例] 拆商铺建写字楼
+      [例] 住宅区变成工业区
+    #### 无收益的土地
+      [易错点] 升值不是毁损的抗辩：选择题常在事实中强调改建后“价值翻倍”“收益更高”。原建筑仍能正常使用、周边环境没有实质且永久的变化、将来权益人又反对的，拆除重建仍是改良性毁损，将来权益人可以请求禁令。将来权益人日后打算怎样使用土地（例如想改成公园），与现在是否构成毁损无关。
+      [易错点] 没有收到租金不等于没有负担：同样是没有收到租金，两种情形的结论相反。空置的市区地块没有收益，终身地产人也不占有，负担的上限是零，将来权益人代缴税款后不能追偿。终身地产人独自占有农场而不耕种、不出租的，上限是农场的合理租金价值，将来权益人代缴后可以追偿。判断时先看终身地产人是否占有土地，再看土地有没有收益或租金价值。
+      [补充] 与中国法上居住权的对照
+## A.6 收回占有之诉的时效 | Statute of Limitations for Recovering Possession
+      规则：收回土地占有的诉讼时效，从权利人有权请求占有之日起算，时效取得的期间与之同步。自动终止的可废止地产在约定的事件发生时当然终止，期间自该日起对复归可能权人进行。附解除条件的可废止地产在权利人行使重新进入权之前继续存在，受让人的占有不具敌意，除成文法另有规定外，期间不起算。 / The limitations period for an action to recover possession of land begins to run when the claimant first has a present right to possession. When the event terminating a fee simple determinable occurs, the estate ends automatically and the period runs at once against the holder of the possibility of reverter. A fee simple subject to a condition subsequent continues until the right of entry is exercised, so the grantee's possession is not adverse before then unless a statute provides otherwise.
+      [图 columns] 将来权益人的时效从何时起算
+    #### 诉权产生的时间
+    #### 自动终止的可废止地产
+      [图 timeline] 学校停办之后（本州的期间为 10 年）
+      [例] 停办后占用十二年
+    #### 附解除条件的可废止地产
+      [例] 保留收回权的校地
+    #### 限制存续期间的成文法
+      [例] 三十五年后改建酒店
+    #### 终身地产之后的将来权益
+      [易错点] 同样的拖延，相反的结论：学校停办后又占用土地超过了法定期间：契据用的是“只要”“直到”等期限用语的，学校已经以时效取得产权；契据用的是“但如果……授予人可以重新进入”的，时效没有起算，学校不能援引时效取得。分析时先看条件成就后土地是否自动回转，再谈时效。
+      [易错点] 事件发生后的转让与收益：自动终止的可废止地产一旦终止，原受让人已经不是所有人。他此后把土地卖给第三人，买方得不到产权，至多承接他的占有（占有期间的合并见 G.1(a)）；在占有人以时效取得产权之前，土地的租金等收益归复归可能权人。附解除条件的可废止地产在权利人行使权利之前仍属受让人，其间的收益归受让人。
+## A.7 复归可能权 | Possibility of Reverter
+      规则：复归可能权是授予人转让自动终止的可废止地产时保留的将来权益。它依法当然产生，不需要明示保留；约定的事件一旦发生，土地自动回到权利人手中。多数州允许它生前转让、遗赠和法定继承。它不受反永久权规则约束。 / A possibility of reverter is the future interest retained by a grantor who conveys a fee simple determinable. It arises by operation of law without express reservation and becomes possessory automatically when the stated event occurs. In most states it is transferable inter vivos, devisable, and descendible, and it is not subject to the Rule Against Perpetuities.
+      [图 flow] 事件发生时复归可能权归谁
+    #### 产生与效力
+    #### 生前转让、遗赠与继承
+      [例] 生前转让之后的遗嘱
+      [例] 遗嘱处分复归可能权
+      [图 timeline] 学区地块上的复归可能权
+    #### 不受反永久权规则约束
+    #### 近似原则不适用
+      [例] 停办的医院援引近似原则
+      [易错点] 慈善机构停办与近似原则：受让人是学校、医院、教会等慈善机构，停办后常见的错误选项是“法院适用近似原则，把土地转给另一家慈善机构”。契据写有期限用语、授予人保留复归可能权的，近似原则不适用，土地自动回到复归可能权人手中。
+      [易错点] 终止之后的转让：事件发生以后，原受让人签发的任何契据都不能转让产权，因为他的地产已经终止。期限用语就写在原受让人据以取得产权的契据里，属于买方产权链的一部分，买方不能主张自己不知情。
+      [加州] 加州：复归可能权改为重新进入权：加州以成文法废除了自动终止的可废止地产和复归可能权（Cal. Civ. Code § 885.020）。普通法上会构成自动终止的可废止地产的转让，在加州一律按附解除条件的可废止地产处理；复归可能权视为重新进入权（加州法称 power of termination），权利人必须主动行使，土地不会自动回
+      [图 timeline] 加州：登记满 30 年的重新进入权
+      [例] 加州：登记三十五年的校地
+## A.8 重新进入权 | Right of Entry
+      规则：重新进入权是授予人转让附解除条件的可废止地产时明示保留的将来权益。条件发生并不使受让人的地产终止，权利人选择行使之后地产才终止。它可以遗赠和法定继承，不受反永久权规则约束；按传统普通法，它不得生前转让。 / A right of entry, also called a power of termination, is the future interest expressly retained by a grantor who conveys a fee simple subject to a condition subsequent. Breach of the condition does not end the grantee's estate; the estate continues until the holder elects to terminate it. The right is devisable and descendible and is not subject to the Rule Against Perpetuities, but at common law it could not be transferred inter vivos.
+      [图 flow] 条件发生之后
+    #### 产生
+    #### 行使
+      [例] 酒吧开业后的第一年
+    #### 遗赠、继承与生前转让
+      [图 columns] 重新进入权的三种移转方式
+      [例] 出售重新进入权
+      [例] 允许生前转让的成文法
+      [例] 概括遗赠中的重新进入权
+      [图 timeline] 重新进入权的流转
+    #### 与复归可能权的比较
+      [表] 复归可能权与重新进入权（9 行：对应的现有地产、典型用语、是否须明示保留、事件或条件发生时、发生之后的收益、时效取得的期间、生前转让、遗赠与法定继承、反永久权规则）
+      [易错点] 两种权益的生前转让：现代多数州允许复归可能权生前转让。重新进入权则不同，题目没有给出成文法时，默认适用禁止生前转让的传统普通法规则，买下重新进入权的人无权收回土地。
+      [易错点] 条件发生不等于产权回转：契据保留的是重新进入权时，“条件发生当天土地已属于授予人”的说法是错的。权利人行使之前，受让人可以继续占有、收取收益；受让人在此期间转让土地，买方取得的仍是附解除条件的可废止地产。
+## A.9 既得与或然剩余地产权 | Vested and Contingent Remainders
+      规则：剩余地产权是同一份文书为授予人以外的人设立的将来权益，在前一地产自然结束时取得占有，不截断前一地产。受让人已经出生并且可以确定，除前一地产自然结束外不附任何先决条件的，是既得剩余地产权；其余都是或然剩余地产权。 / A remainder is a future interest created in a transferee that is capable of becoming possessory upon the natural termination of a prior estate created by the same instrument; it never cuts short the prior estate. A remainder is vested if it is given to a born, ascertained person and is not subject to any condition precedent other than the termination of the prior estate. Otherwise it is contingent.
+      [图 flow] 第三人的将来权益如何定性
+    #### 剩余地产权的含义
+    #### 既得与或然
+      [例] 给在世者的继承人
+    #### 既得剩余地产权的三种
+      [图 columns] 既得剩余地产权的三种
+      [例] 先去世的剩余地产权人
+      [图 timeline] 庄园上的既得剩余地产权
+    #### 先决条件与解除条件
+      [表] 乙的终身地产之后，常见措辞的效果（5 行：“之后给丙”、“之后给丙，如果丙年满 25 岁”、“之后给届时在世的丙”、“之后给丙；但如果丙未满 25 岁死亡，给丁”、“之后给丙，如果丙活过乙；否则给丁”）
+      [例] 作为先决条件的年龄
+      [例] 作为解除条件的年龄
+      [例] 届时在世的丙
+    #### 存活条件的认定
+      [例] 自乙死亡时起给丙
+      [图 columns] 直系后裔的成员在何时确定
+      [例] 给直系后裔的剩余地产权
+    #### 类别赠与
+    #### 处分
+      [例] 剩余地产权人的女儿
+    #### 与反永久权规则的关系
+      [例] 孙子的遗孀与孙子的子女
+      [图 timeline] 孙子的子女的剩余地产权
+      [例] 立遗嘱人自己的遗孀
+      [易错点] 把先去世一律当作权益落空：剩余地产权人先于终身地产人去世，不等于权益消灭，更不触发可毁灭规则。文书没有明示存活条件的，给指名个人的剩余地产权是既得的，进入权利人的遗产；只有文书写了“届时在世”“如果活过乙”之类的先决条件，权益才因权利人先去世而消灭。
+      [易错点] 把可增员的既得当作或然：“之后给丙的子女”，只要丙已有一个孩子，就不是或然剩余地产权。类别还可能增加成员，影响的是份额大小和反永久权规则的适用，不影响已出生成员的权益是既得的。丙还没有子女时，这项剩余地产权才是或然的。
+      [易错点] 遗孀的终身地产与其后的权益：“未出生的遗孀”使之无效的，只是要等遗孀去世才能确定受让人的那一项权益。遗孀本人的终身地产在其丈夫死亡时确定归属，始终有效；其后的剩余地产权没有附“活过遗孀”的条件的，也有效。
+      [补充] 成文法上的存活推定
+## A.10 终身地产之后的剩余地产权人 | Remaindermen After a Life Estate
+      规则：终身地产在衡量生命终结时结束；文书规定了提前终止的事件的，在该事件发生时结束。剩余地产权人自这一刻起取得占有，授予人先去世不影响终身地产的期限。取得占有之前，剩余地产权已经是一项现存的财产权，可以转让、遗赠和继承；第三人对土地的时效占有，在终身地产结束之前不对剩余地产权人起算。 / A remainderman becomes entitled to possession when the life estate ends, whether at the death of the measuring life or upon an earlier event stated in the instrument, and not before. Until then the remainder is a presently existing property interest that may be transferred, devised, or inherited unless it is conditioned on survival. The period of adverse possession does not begin to run against the remainderman until the life estate ends.
+      [图 columns] 剩余地产权人在终身地产结束前后的地位
+    #### 终身地产的结束
+      [例] 授予人先去世
+      [例] 再婚之后的转让
+      [图 columns] 以婚姻为内容的条件
+    #### 取得占有之前的权利
+      [例] 已经卖掉的剩余地产权
+      [例] 遗嘱之后的五步流转
+      [图 timeline] 可废止的终身地产之后的五步流转
+    #### 提前取得占有
+    #### 时效取得
+      [图 timeline] 乙终身、之后给丙：邻居丁的占有（期间 10 年）
+      [例] 邻居占用十二年
+      [易错点] 终身地产人恰好是剩余地产权人的继承人：剩余地产权人先去世、终身地产人是其唯一继承人时，先查明这项剩余地产权在他去世时是否还在遗产之内。已经生前转让或者遗赠给他人的，终身地产人继承不到，不发生合并；仍在遗产之内并由终身地产人继承的，终身地产与剩余地产权合并为完整产权（见 A.12）。
+      [易错点] 占满期间不等于取得全部产权：占有人在终身地产存续期间占满法定期间，取得的只是终身地产人的权益。“丁已占有 12 年，超过 10 年的法定期间，取得完整产权”的说法，忽略了时效对剩余地产权人要到终身地产结束时才起算。
+## A.11 复归权 | Reversion
+      规则：复归权是授予人转让的地产小于自己所有的地产时，依法留在自己手中的将来权益，例如完整产权的所有人只转让终身地产或定期租赁。它不需要保留的文字，自始既得，可以生前转让、遗赠和法定继承，不受反永久权规则约束。 / A reversion is the future interest left in a grantor who conveys a lesser estate than he owns, such as a life estate or a term of years. It arises by operation of law without words of reservation, is always vested, is freely transferable inter vivos, devisable, and descendible, and is not subject to the Rule Against Perpetuities.
+      [图 tree] 授予人保留的三种将来权益
+    #### 产生
+      [图 columns] 授予人是否保留复归权
+    #### 与或然剩余地产权并存
+      [例] 尚未取得律师资格的丙
+    #### 处分
+      [例] 出售复归权
+    #### 遗嘱不能改变已经转出的终身地产
+      [例] 遗嘱中的老宅
+      [图 timeline] 契据与遗嘱各自处分的权益
+    #### 复归权与合并
+      [易错点] 复归权与复归可能权：两个名称相近，对应的地产不同。复归权跟在必然结束的地产（终身地产、定期租赁）之后，取得占有只是时间问题；复归可能权跟在自动终止的可废止地产之后，事件也许永远不发生。“给乙终身”之后授予人保留的是复归权，“给学校，只要用作学校”之后保留的是复归可能权。
+      [易错点] 文书没有写明保留：复归权不以明示保留为条件。“契据只说给姐姐终身，没有说之后归谁，所以姐姐取得完整产权”的说法是错的：终身的期限用语已经表明授予人只转出了终身地产，其余部分依法留在授予人手中。
+## A.12 合并、可毁灭规则、Shelley’s Case 与 Worthier Title | Merger, Destructibility of Contingent Remainders, Shelley's Case, and Worthier Title
+      规则：这四项规则都源自普通法。合并至今通行；其余三项在多数州已被废除，题目说明适用未经修改的普通法时才适用。 / Merger: when one person holds successive vested estates with no intervening vested estate, the lesser merges into the greater. Destructibility: at common law a contingent remainder is destroyed if it has not vested when the preceding estate ends. Rule in Shelley's Case: if one instrument gives a life estate to A and a remainder to A's heirs, the remainder belongs to A. Doctrine of Worthier Title: an inter vivos conveyance of a future interest to the grantor's heirs is void, leaving a reversion in the grantor.
+      [图 flow] 四项规则的适用顺序
+      [表] 四项传统规则及其现行地位（4 行：合并（merger）、可毁灭规则（destructibility of contingent remainders）、Shelley’s Case 规则（Rule in Shelley’s Case）、Worthier Title 原则（D）
+    #### 适用前提
+    #### 合并
+      [图 columns] 是否发生合并
+    #### 或然剩余地产权的可毁灭规则
+      [图 flow] 终身地产结束时条件尚未成就
+      [例] 二十二岁的剩余地产权人
+      [例] 合并消灭或然剩余地产权
+    #### Shelley’s Case 规则
+      [图 elements] Shelley’s Case 规则的适用条件
+      [例] 给儿子的继承人
+      [例] 止赎二十年之后
+      [图 timeline] Shelley’s Case 规则与合并连用
+    #### Worthier Title 原则
+      [例] 给授予人的继承人
+      [例] 遗嘱中的同样措辞
+      [例] 母亲的两份契据
+      [图 timeline] Worthier Title 原则与合并连用
+    #### 两项规则的区别
+      [图 columns] 谁的继承人：两项规则的区别
+      [易错点] 身体所出的继承人：Shelley’s Case 规则遇到“给乙终身，之后给乙身体所出的继承人”时，乙取得的剩余地产权在普通法上是限嗣继承地产，与终身地产合并以后仍是限嗣继承地产。只有在已把限嗣继承地产改为非限嗣继承地产的法域（见 A.3），结果才是完整产权。
+      [易错点] 两步连用：Shelley’s Case 规则和 Worthier Title 原则常与合并连用，分析分两步。第一步适用这两项规则之一，把给继承人的将来权益改归受让人本人或授予人；第二步看终身地产与这项权益是否归于一人，归于一人而中间没有他人的既得权益的，合并为完整产权。漏掉第二步，会把买受人取得的权益误判为终
+      [加州] 加州：三项传统规则均已废除：加州以成文法废除了可毁灭规则、Shelley’s Case 规则和 Worthier Title 原则，文书怎样写，权益就怎样确定。合并在加州仍然适用，但不能借合并消灭他人的将来权益。 / 前面两个例题在加州的结论因此是确定的。“给丁终身，之后给戊，如果戊年满 25 岁”，丁去世时戊 22 岁的，土
+
+===== B-1.md =====
+# B 共有 | Concurrent Ownership
+      导语：共有（concurrent ownership）是指两人以上同时对同一块土地享有占有性的权益，这些人互为共有人（cotenant）。普通法有按份共有、联合共有和夫妻共有三种形式。三种形式下每个共有人都有权占有整块土地，区别在于一人去世后份额归谁、份额能否单方处分、共有关系怎样结束。本章先讲三种形式各自的设立和终止，再讲共有人之间的租金与费用分担、分割与账目清算，最后讲共有人之间的信义关系；共有人之间的时效取得见 G.2，按揭理论见 J.2。
+      [图 tree] 本章的结构
+      [表] 三种共有形式的比较（10 行：主体、设立、份额、一人死亡、单方转让、单方设定按揭、单方出租、单方请求分割、一方个人的债权人、加州）
+    #### 分析顺序
+      [图 flow] 一名共有人去世时份额的归属
+      [补充] 与中国法的对照
+## B.1 按份共有 | Tenancy in Common
+      规则：土地转让或遗赠给两人以上，而文书没有明示生存者取得权的，推定成立按份共有。各共有人持有不分割的份额，份额可以不等，但每人都有权占有整块土地；份额可以自由转让、遗赠和继承，共有人之间没有生存者取得权。 / A conveyance or devise of land to two or more persons is presumed to create a tenancy in common unless the instrument clearly expresses a right of survivorship. Each tenant in common holds a separate undivided interest, which need not be equal, and has the right to possess the whole. The interest is freely alienable, devisable, and descendible; there is no right of survivorship.
+    #### 推定与产生方式
+      [图 tree] 按份共有的来源
+    #### 不分割的份额与占有
+      [例] 份额小的共有人
+    #### 份额的处分与继承
+      [例] 按份共有人的遗嘱
+    #### 一名共有人的行为对其他共有人的效力
+      [图 columns] 按份共有人的单方行为
+      [例] 以整块土地设定按揭
+      [图 relation] 按份共有人以整块土地设定按揭
+      [例] 被否认的界址协议
+      [例] 搬走多年的共有人
+      [易错点] 按份共有与按揭理论：题目说明“该州采留置权理论”或“产权理论”，又问按份共有人单方设定的按揭有什么效力时，按揭理论是与结论无关的信息。在共有的问题上，两种理论只决定联合共有人的单方按揭是否切断联合共有（见 B.3）；按份共有没有生存者取得权可供切断。按份共有人的按揭在任何一种理论下都有效，也都只及于他自己的份额。
+      [易错点] 沉默、搬离与追认：其他共有人知情而没有表态，不等于同意。只有合同对全体共有人有利时才推定追认，并且一经明确否认，推定即被推翻。共有人搬走多年也不等于放弃份额；要使他丧失权利，只能依时效取得，而共有人之间的时效取得以剥夺占有为前提（见 B.5）。
+## B.2 联合共有的设立 | Creation of Joint Tenancy
+      规则：联合共有必须由文书明示设立，并具备时间、权源、权益、占有四个统一。联合共有人享有生存者取得权：一人死亡，他的权益消灭，土地归其余联合共有人，不经遗嘱或继承移转。 / A joint tenancy is created only when the instrument clearly expresses an intent to create a right of survivorship and the four unities of time, title, interest, and possession are present. On the death of a joint tenant, the decedent's interest is extinguished and the surviving joint tenants own the whole; the interest does not pass by will or intestacy.
+      [图 elements] 联合共有的设立要件
+    #### 生存者取得权
+      [例] 联合共有人的遗嘱
+      [例] 两份遗嘱与死亡顺序
+      [图 timeline] 两份遗嘱与死亡顺序
+    #### 四个统一
+      [例] 先后两份契据
+    #### 明示的意思
+      [表] 文书用语与通常的效果（5 行：“给甲和乙，作为享有生存者取得权的联合共有人”（as joint tenants with right of survivorship）、“给甲和乙，作为联合共有人”（as joint tenants）、“给甲和乙共同所有”（jointly）
+    #### 原所有人与他人联合共有
+      [图 relation] 借助中间人设立联合共有
+      [例] 普通法州的直接转让
+      [例] 加州的直接转让
+    #### 共有人之间的书面约定
+      [例] 生存者取得全部的书面协议
+      [易错点] 同时死亡：多数州采纳了《统一同时死亡法》（Uniform Simultaneous Death Act）。联合共有人或夫妻共有人同时死亡的，土地分成两半，一半按甲后死处理，一半按乙后死处理，分别进入两人的遗产。该法的原版以“没有充分证据证明死亡有先后”为条件；修订版和 UPC § 2-702 要求以清楚而有说
+      [易错点] 用遗嘱处分联合共有的权益：选择题中常见的错误选项有两种：“受遗赠人取得死者的份额”，以及“立遗嘱表明了终止联合共有的意思，联合共有转为按份共有”。两者都不对。遗嘱在死亡时才生效，而死者的权益在同一时刻已经消灭。联合共有人想把份额留给家人，必须在生前切断。
+      [加州] 加州：明示声明与直接转让：加州以成文法规定，联合共有必须在设立它的遗嘱或转让文书中明示声明为联合共有（Cal. Civ. Code § 683）；没有这样的声明，数人共同取得的权益是按份共有（Cal. Civ. Code § 686）。§ 683 还允许单独所有人把土地直接转让给自己和他人作为联合共有人，也允许按份共有人把土
+## B.3 联合共有的切断 | Severance of Joint Tenancy
+      规则：联合共有人在生前转让自己的权益，不需要其他共有人同意或知情，该份额上的联合共有即被切断，受让人成为按份共有人，其余联合共有人之间仍是联合共有。遗嘱不切断。单方设定的按揭在产权理论州切断，在留置权理论州不切断；判决留置权在执行拍卖之前不切断。 / A joint tenant may sever the joint tenancy as to his own share by conveying it during his lifetime, without the consent or knowledge of the other joint tenants; the grantee takes as a tenant in common, and the remaining joint tenants continue to hold as joint tenants among themselves. A will does not sever. A mortgage given by one joint tenant severs in a title theory state but not in a lien theory state, and a judgment lien does not sever until the debtor's interest is sold on execution.
+      [图 columns] 切断与不切断的事由
+    #### 生前转让
+      [例] 出卖之后死亡
+      [例] 没有交付的契据
+      [例] 转出后又转回
+      [图 timeline] 转出后又转回
+      [例] 三人联合共有中一人出卖
+      [图 timeline] 三人联合共有中一人出卖
+    #### 遗嘱与买卖合同
+    #### 按揭
+      [图 tree] 联合共有人单方设定按揭的后果
+      [例] 留置权理论州的单方按揭
+      [例] 未设押的一方先死
+    #### 判决留置权
+      [例] 执行拍卖之前死亡的债务人
+      [图 timeline] 判决留置权与债务人的死亡
+    #### 出租
+      [例] 加州的单方出租
+    #### 约定、分割与其他事由
+      [易错点] 同意、知情与通知：选择题中常见的错误选项是“转让未经其他联合共有人同意，所以无效”，或者“其他联合共有人不知情，所以联合共有没有被切断”。联合共有人处分自己的权益是固有的权利，不需要任何人同意，也不需要通知。夫妻共有相反，单方转让无效（见 B.4）。
+      [易错点] 留置权不等于转让：判决留置权的登记和留置权理论州的按揭，都只是在债务人的权益上加了一项负担，产权没有移转，联合共有没有切断。题目给出这类事实之后，还要确认两件事：执行拍卖或止赎拍卖有没有完成，债务人是不是在拍卖之前死亡。拍卖在前，联合共有被切断，买受人取得债务人的份额；死亡在前，负担随权益消灭。
+      [易错点] 三人以上的联合共有：一人转让之后，不能笼统地说“联合共有已被切断，三人都是按份共有人”。被切断的只有转让的那一份，其余的人之间仍是联合共有。计算份额分两步：先确定受让人按份共有的份额，再在剩下的联合共有人之间适用生存者取得权。
+      [加州] 加州的切断规则：
+## B.4 夫妻共有 | Tenancy by the Entirety
+      规则：夫妻共有只存在于婚姻存续中的夫妻之间，只有部分州承认，带有生存者取得权。任何一方不得单方转让、设定负担或请求分割，一方个人的债权人不能执行该财产。它只因一方死亡、离婚、夫妻共同处分或者共同债务的债权人执行而终止。 / A tenancy by the entirety is a concurrent estate with a right of survivorship that can be held only by spouses and is recognized in only some states. Neither spouse acting alone may convey, encumber, or partition the property, and a creditor of only one spouse cannot reach it. The estate ends only on the death of a spouse, divorce, a conveyance or agreement joined in by both spouses, or execution by a joint creditor of both.
+    #### 主体与设立
+    #### 单方处分无效
+      [例] 分居期间的单方出卖
+    #### 单方不得请求分割
+      [例] 分居后的分割请求
+    #### 一方个人的债权人
+      [例] 个人债权人的执行
+      [例] 离婚之后的执行
+      [图 timeline] 婚姻状态与个人债权人的执行
+    #### 终止
+      [图 columns] 夫妻共有是否终止
+      [例] 没有交代法域的单方转让
+      [图 flow] 夫妻一方单方转让后死亡
+      [易错点] 没有说明是否承认夫妻共有：题目没有交代该州的立场时，不带条件的选项“生存配偶取得全部”是错误的。正确的选项通常带有条件，例如“生存配偶取得全部，前提是该州承认夫妻共有”。在不承认夫妻共有的州，契据明示了生存者取得权的，夫妻之间是联合共有，单方转让有效并且切断。
+      [易错点] 知情与分居：两个事实常被用来暗示单方处分有效或者夫妻共有已经结束，其实都不起作用。另一方知道交易而没有同意，处分仍然无效，有效的处分需要双方共同作出。夫妻分居多年而没有离婚，夫妻共有依然存在，一方不能单方转让，不能请求分割，其个人债权人也不能执行。
+      [加州] 加州不承认夫妻共有：加州不承认夫妻共有，夫妻财产适用夫妻共同财产制（community property）。婚姻存续期间取得的财产推定为共同财产（Cal. Fam. Code § 760），夫妻各享有一半；处分属于共同财产的不动产须夫妻双方共同签署（Cal. Fam. Code § 1102）。一方死亡时可以用遗嘱处分
+## B.5 共有人的租金与费用补偿 | Rent and Contribution Among Cotenants
+      规则：每个共有人都有权占有整块土地，占有的共有人不必向其他共有人支付租金，除非另有约定或者他剥夺了其他共有人的占有；但他从第三人收取的净租金须按份额分配。垫付房地产税或按揭还款超过自己份额的，可以请求其他共有人分担；必要修缮的费用一般只在分割或账目清算中抵扣；改良的费用不能请求分担，改良者在分割时取得改良带来的增值。 / Each cotenant may possess the whole, so a cotenant in possession owes no rent to the others absent an agreement or an ouster, but must account for net rents received from third parties. A cotenant who pays more than his share of taxes or mortgage payments may compel contribution; necessary repairs are generally credited only in a partition or accounting; improvements give no right to contribution, but the improver is credited on partition with the value they add.
+      [图 flow] 未占有的共有人能否请求租金或收益
+    #### 占有与自住的租金
+    #### 剥夺占有
+      [图 columns] 剥夺占有的认定
+      [例] 换锁并否认共有权
+    #### 第三人租金与自然资源的收益
+      [例] 自住一套、出租一套
+    #### 单方出租的效力
+      [例] 未经同意的出租
+      [图 relation] 按份共有人单方出租后的关系
+    #### 三类支出
+      [表] 共有人收支的处理（4 行：第三人租金、自然资源的净收益、维持产权所必需的费用、必要修缮、改良）
+    #### 维持产权的费用
+      [例] 独自占有人垫付的税款和利息
+    #### 必要修缮
+      [例] 修屋顶后单独起诉
+    #### 改良
+      [例] 自费加盖车库
+    #### 毁损
+      [易错点] 把独自占有当作应付租金的理由：选择题中常见的错误选项是“未占有的共有人有权获得一半的合理租金，因为对方独占了土地”。独自占有不等于剥夺占有。没有约定、没有剥夺占有时，未占有的共有人不能请求租金；他能做的是回来共同使用，遭到拒绝之后才有租金请求权。
+      [易错点] 净租金与合理租金价值：两个基数不能互换。土地出租给第三人的，其他共有人分得的是实际收到的净租金；共有人被剥夺占有的，获得的是按土地合理租金价值计算的赔偿；独自占有人请求分担税款和按揭利息时，被抵去的也是合理租金价值。
+      [易错点] 改良的花费与增值：题目同时给出改良的花费和改良带来的增值时，分割中归改良者的是增值。花费高于增值的，差额由改良者自己承担；改良反而使土地贬值的，贬值也由改良者承担。
+## B.6 分割与账目清算 | Partition and Accounting
+      规则：按份共有人和联合共有人都有权请求分割，法院必须准许；夫妻共有不能单方请求分割。法院优先实物分割，只有实物分割不可行或者对共有人不公平时，才判令变卖并按份额分配价款。分割时一并进行账目清算，结算各人收取的租金、垫付的费用和改良带来的增值。 / Any tenant in common or joint tenant may compel partition as of right; a tenant by the entirety may not. Courts prefer partition in kind and order partition by sale, with the proceeds divided according to the cotenants' shares, only when physical division is impracticable or would be unfair to the parties. In the partition action the court also conducts an accounting, adjusting the shares for rents collected, carrying costs and repairs paid, and value added by improvements.
+      [图 flow] 分割之诉的判断顺序
+    #### 分割的权利
+    #### 同时享有的权益
+      [例] 终身地产人请求分割
+    #### 实物分割与变卖分割
+      [例] 低于最小建房面积的地块
+      [例] 一块可建、一块不可建
+    #### 账目清算
+      [图 columns] 账目清算中的调整项目
+      [例] 变卖价款的结算
+    #### 份额上的留置权
+      [图 flow] 变卖分割中留置权的去向
+      [例] 未列为当事人的留置权人
+      [例] 列为当事人的留置权人
+      [易错点] 终身地产人与剩余地产权人：选择题中常见的错误选项是让终身地产人或剩余地产权人提起分割之诉，以变卖土地来结束双方的关系。两者是先后享有，不是同时共有，不能分割。终身地产人与剩余地产权人之间的问题按毁损等规则处理（见 A.5）。
+      [易错点] 面积相等不等于公平：实物分割的方案在面积上严格符合份额，并不当然公平。先核对题目给出的分区条例：切分后的地块达不到最小面积或临街宽度，就不能建房，这样的方案不可行或者不公平，法院改判变卖分割。
+      [易错点] 反对不是拒绝分割的理由：选择题中常见的错误选项是“其他共有人反对，而且分割对其不利，法院应当驳回”。按份共有人和联合共有人请求分割，法院必须准许。其他共有人的反对和不便至多影响分割的方式，能够阻止分割的只有有效的不分割约定和夫妻共有。
+      [加州] 加州的分割之诉：加州以成文法规定分割之诉。共有人的分割请求，除非有有效的弃权，法院应当准许（CCP § 872.710）；分割以实物分割为原则（CCP § 872.810），当事人同意变卖，或者变卖并分配价款比实物分割更为公平的，判令变卖（CCP § 872.820）。与一般规则不同，加州允许先后权益的持有人（例如
+      [补充] 继承人财产的分割立法
+## B.7 共有人之间的信义关系与拍卖买回 | Fiduciary Duties Among Cotenants and Repurchase at Auction
+      规则：共有人不因共有而当然互负信义义务。但同时并由同一来源取得土地的共有人之间存在信赖关系：其中一人在税款拍卖或止赎拍卖中买下共有土地，或者在共有期间取得对抗共有产权的权利的，视为为全体共有人取得，其他共有人在合理期间内按份额分担实际支付的价款，即可保有自己的份额。 / Cotenants are not fiduciaries merely because they own land together. But cotenants who acquired their interests at the same time and from the same source stand in a confidential relationship: one who buys the common property at a tax sale or mortgage foreclosure sale, or acquires an outstanding title during the cotenancy, is deemed to have acted for all, and the others may preserve their shares by contributing their proportionate part of the price actually paid within a reasonable time.
+      [图 flow] 共有人在拍卖中买下共有土地
+    #### 信赖关系的范围
+    #### 拍卖买回
+      [例] 税款拍卖中的买回
+      [图 elements] 其他共有人应分担的数额
+    #### 共有之前取得的权利
+      [例] 继承之前取得的按揭
+    #### 信义义务的界限
+      [图 columns] 信义义务的界限
+      [例] 不通知而出卖份额
+      [易错点] 按市价计算分担额：题目同时给出拍卖成交价和土地的市价时，其他共有人分担的基数是买受人实际支付的成交价。按市价的份额计算分担额的选项是错误的。
+      [易错点] 切断联合共有与拍卖买回：两种行为都可能瞒着其他共有人进行，结论相反。联合共有人通过中间人转出再转回，悄悄切断联合共有，处分的是自己的权益，不违反信义义务（见 B.3）。共有人在税款拍卖或止赎拍卖中买下整块共有土地，取得的是对抗其他共有人的产权，受信义义务约束，其他共有人分担买价之后仍然保有份额。
+
+===== C-1.md =====
+# C 出租人与承租人 | Landlord and Tenant
+      导语：租约（lease）使承租人（tenant）在有限的期间内取得对土地或房屋的排他占有，出租人（landlord）保留期满后收回占有的复归权（reversion）。租约既移转一项地产权益，又是一份合同，租赁何时终止、房屋状况由谁负责、租约转手后谁付租金，都要从这两层关系分析。本章先讲租赁的类型和租约的形式，再讲付租义务以及征收、逾期占有对它的影响，然后是出租人的各项义务，最后是转让、转租、出租人转让复归权、购买选择权、交还租约和押金。住房歧视见 M，出租人对人身伤害的侵权责任见 torts:C.13。
+      [图 tree] 本章的结构
+    #### 租赁的双重性质
+    #### 转让与转租
+      [图 columns] 转让与转租
+    #### 分析顺序
+    #### 普通法规则、多数规则与成文法
+      [补充] 与中国法的对照
+## C.1 租赁的类型 | Types of Tenancies
+      规则：租赁地产有四种。定期租赁（tenancy for years）有确定的终止日期，期满自动终止；周期性租赁（periodic tenancy）按固定的周期自动续延，经适当通知才终止；任意租赁（tenancy at will）没有固定期间，任何一方可以随时终止；容忍租赁（tenancy at sufferance）是租赁终止后承租人仍不搬走所形成的占有状态。 / There are four leasehold estates. A tenancy for years lasts for a fixed or computable period and ends automatically without notice. A periodic tenancy continues for successive periods until terminated by proper notice. A tenancy at will has no fixed duration and may be terminated by either party at any time. A tenancy at sufferance arises when a tenant wrongfully remains in possession after the tenancy has ended.
+      [图 flow] 判断租赁的类型
+      [表] 四种租赁的比较（4 行：定期租赁、周期性租赁、任意租赁、容忍租赁）
+    #### 定期租赁
+      [例] 按月付租的一年期租约
+      [例] 十天的度假屋
+      [例] 没有终止日期的按月租住
+    #### 容忍租赁
+      [易错点] 按月付租与逐月租赁：租金按月支付的租约不一定是逐月租赁。租约写明了总的租期或者终止日期的，是定期租赁，期满自动终止，承租人搬走不必通知，出租人不能以没有提前一个月通知为由主张租约延续。最后一个月欠租而不辞而别，也不会把定期租赁变成周期性租赁或逾期占有，出租人能请求的只是欠付的租金。
+  ### C.1(a) 周期性租赁 | Periodic Tenancy
+      规则：周期性租赁按周、月、年等固定周期自动续延，直到任何一方适当通知终止。普通法要求通知至少提前一个完整周期送达，逐年租赁为 6 个月；终止日必须是某一周期的最后一天。 / A periodic tenancy continues from period to period until terminated by proper notice. At common law, notice must be given at least one full period in advance (six months for a tenancy from year to year), and the tenancy can end only on the last day of a period.
+      [图 tree] 周期性租赁的成立方式
+    #### 成立方式
+    #### 通知的期限与终止日
+      [图 timeline] 逐月租赁：3 月 10 日送达的通知
+      [例] 周期开始前送达的通知
+      [例] 周期开始后送达的通知
+      [例] 逐年租赁的农场
+      [例] 按周租赁的口头通知
+    #### 通知的形式
+      [例] 成文法要求书面通知
+    #### 终止的理由
+      [易错点] 从通知之日起数三十天：逐月租赁的通知在月中送达的，终止日既不是当月月底，也不是通知满三十天的那一天，而是下一个完整月份的最后一天。计算承租人应付的租金时，当期和下一期都要算进去。常见的错误选项或者只算一期，或者按通知后的天数折算。
+      [加州] 逐月租赁的终止通知：加州以成文法取代了普通法的通知规则。逐月租赁的任何一方须提前至少 30 天书面通知；通知可以在任何一天发出，终止日不必是周期的最后一天，租金算到终止之日（Cal. Civ. Code § 1946）。 / 住宅租赁另有两项规定。承租人已住满 1 年的，出租人须提前至少 60 天通知（Cal. Civ
+  ### C.1(b) 任意租赁 | Tenancy at Will
+      规则：任意租赁没有固定期间，只在双方都愿意时存续。普通法上任何一方可以随时终止，不必提前通知；任何一方死亡，或者出租人把自己的现有地产转让给第三人，任意租赁自动终止。多数州的成文法现在要求终止须提前通知。 / A tenancy at will has no fixed duration and lasts only as long as both parties desire. At common law either party may terminate it at any time without notice, and it terminates by operation of law on the death of either party or the landlord's conveyance of the property. Most states now require advance notice by statute.
+    #### 成立
+    #### 终止
+      [图 tree] 任意租赁的终止
+      [例] 出售小屋
+      [例] 保留终身地产后的转让
+      [例] 附先决条件的转让
+      [图 relation] 附先决条件的转让之后
+    #### 作物原则
+      [图 elements] 作物原则的三个要件
+      [例] 租赁终止后的玉米
+      [例] 不适用作物原则的两种情形
+      [易错点] 出租人转让对各类租赁的影响：出租人出售出租物，对不同的租赁后果不同。定期租赁和周期性租赁不受影响，买方附着租约取得产权，承租人改向买方付租（见 C.13）。任意租赁因出租人转让现有地产而自动终止。出租人只转让将来权益的，连任意租赁也不终止，出租人仍是出租人。
+      [补充] 与中国法的对照
+## C.2 租约与反欺诈法 | Leases and the Statute of Frauds
+      规则：多数州的反欺诈法（Statute of Frauds）要求，租期超过 一年的租约须有书面凭证，并由被请求强制执行的一方签字；一年或一年以下的租约可以口头订立。承租人依形式不合格的口头租约入住并按期付租、出租人收取租金的，双方成立周期性租赁。 / In most states, a lease for a term of more than one year must be in writing and signed by the party to be charged. A tenant who enters under an oral lease that violates the Statute of Frauds is a tenant at will; once the landlord accepts periodic rent, a periodic tenancy arises by operation of law.
+      [图 flow] 口头租约的效力
+    #### 适用范围与书面的内容
+    #### 恰好一年的租约
+      [图 timeline] 将来起租的一年期口头租约
+      [例] 一年期的口头租约
+    #### 形式不合格的后果
+      [例] 三年的口头租约
+    #### 部分履行
+      [例] 自费改造店面
+    #### 营业附着物的拆除期限
+      [易错点] 把口头长期租约当作完全无效：违反反欺诈法的后果是不能按约定的租期强制执行，不是双方之间没有任何租赁关系。承租人入住并按期付租后，既不是侵入者，也不是可以随时被赶走的任意承租人，而是周期性租赁的承租人，出租人须按周期性租赁的规则提前通知才能终止。承租人也不能主张完整的约定租期，除非符合部分履行例外。
+## C.3 承租人的付租义务 | Tenant's Duty to Pay Rent
+      规则：承租人负有按租约支付租金的义务，这一义务随土地移转。承租人欠租的，出租人可以诉请已到期的租金，并可依租约的终止条款或成文法，经司法程序终止租约、收回占有。按多数规则，出租人不能在租期届满前请求尚未到期的租金，除非租约订有租金加速到期条款。 / A tenant has a duty to pay the rent reserved in the lease, and the covenant to pay rent runs with the land. Upon default, the landlord may sue for rent as it comes due and, under a forfeiture clause or statute, may terminate the lease and evict the tenant through judicial process. Under the majority rule, the landlord may not recover future rent that has not yet accrued unless the lease contains a rent acceleration clause.
+      [图 tree] 承租人不付租金时出租人的选择
+    #### 付租义务的内容
+    #### 承租人仍占有而欠租
+      [例] 先催告再驱逐
+    #### 承租人弃租
+    #### 尚未到期的租金
+      [图 columns] 租期届满前能否请求将来租金
+      [例] 中途请求全部剩余租金
+      [例] 租金加速到期条款
+      [例] 三十天终止条款
+      [图 timeline] 三十天终止条款下的租金
+    #### 付租义务的中止与消灭
+      [表] 付租义务中止或消灭的情形（8 行：实际驱逐：出租人把承租人逐出全部租赁物、部分实际驱逐：出租人把承租人逐出一部分租赁物、产权优于出租人的第三人把承租人逐出一部分、推定驱逐、住宅不适合居住、租赁物被全部征收、租赁物非因承租人的过错毁损、出租人接受交还）
+      [易错点] 起诉的时点：同样是请求剩余租金，起诉的时间不同，适用的规则也不同。出租人在租期届满之后起诉的，各期租金都已到期，争点是出租人有没有尽减损义务（见 C.10）。出租人在租期中途起诉的，后面各期尚未到期，争点才是多数规则不允许请求将来租金。
+      [易错点] 把合同法的预期违约用于租赁：一般合同中，一方明确表示不再履行，对方可以立即请求全部期待利益的损害赔偿。多数州不把这一规则适用于租赁：承租人即使声明以后一概不付租，出租人在起诉时也只能取得已经到期的租金。计算出租人至多能得到多少，先确定起诉时已到期而未付的租金，再看租约有没有加速到期条款，以及租约是否已经依约定终止。
+      [加州] 欠租通知、自力驱逐与将来租金：加州的出租人因欠租请求收回占有的，须先送达书面通知，要求承租人在 3 天内（不计周末和法定假日）付清欠租或交还占有，然后才能提起非法占有之诉（Cal. Code Civ. Proc. § 1161(2)）。出租人不得以换锁、断水断电等方式迫使住宅承租人搬走（Cal. Civ. Code § 789.
+## C.4 租赁物被征收 | Condemnation of Leased Property
+      规则：政府征收全部租赁物的，租约终止，承租人不再付租，并可从征收补偿中分得其租赁权益的价值，即剩余租期内市场租值超过约定租金的部分。征收只涉及租赁物的一部分，或者只是临时征用的，按普通法规则租约继续，承租人仍须支付全额租金，但可以分得相应的补偿。租约对征收另有约定的，从其约定。 / If the entire leasehold is taken by eminent domain, the lease terminates, the tenant's duty to pay rent ends, and the tenant shares in the condemnation award to the extent that the fair rental value of the remaining term exceeds the rent reserved. If the taking is partial or temporary, at common law the lease continues and the tenant must keep paying full rent, but is entitled to a share of the award. A condemnation clause in the lease controls.
+      [表] 征收对租约的影响（3 行：全部征收：全部租赁物、整个剩余租期、部分征收或临时征用（普通法规则）、部分征收（重述和部分州的规则））
+    #### 全部征收
+      [例] 二十年租约的全部征收
+      [图 timeline] 二十年租约在第十年末被全部征收
+    #### 部分征收与临时征用
+      [图 elements] 部分征收时承租人分得的补偿
+      [例] 前院绿化带被征收
+    #### 租约中的征收条款
+      [例] 补偿全归出租人的条款
+      [例] 部分征收即终止的条款
+    #### 与安宁享用担保的关系
+      [易错点] 部分征收不当然减租：租赁物被征收一部分，承租人常主张租金应当按面积相应减少。普通法规则不支持这一主张：租约继续，租金照付全额，承租人的损失通过分享补偿来弥补。只有在采重述规则或者有成文法的法域，才按比例减租。
+      [易错点] 忽略租约的征收条款：全部征收时租约终止、承租人分得租赁权益的价值，部分征收时租约继续、承租人照付租金并分享补偿，这些都只在租约没有约定时适用。租约写明征收时租约终止、补偿归出租人的，即使只是部分征收，承租人也分不到补偿。
+      [加州] 加州的征收规则：加州以成文法作了与普通法不同的规定。全部租赁物被征收的，租约终止（Cal. Code Civ. Proc. § 1265.110）。部分征收的，租约就被征收的部分终止，其余部分继续，与被征收部分相应的租金免除（§ 1265.120）；余下的部分已不适合租约目的的，法院可以依当事人的申请终止整个租约（
+## C.5 逾期占有的承租人 | Holdover Tenants
+      规则：租期届满后承租人仍不搬走的，成为容忍租赁的承租人。出租人可以在两种处理中选择一种：依法驱逐并请求占用期间的损害赔偿，或者把承租人留作新的承租人。出租人收取期满之后的租金，即选择了后者，双方成立周期性租赁，其余条款沿用原租约。 / A tenant who remains in possession after the lease expires becomes a tenant at sufferance. The landlord may either evict the tenant and recover damages for the holdover period, or hold the tenant to a new periodic tenancy on the terms of the expired lease. Accepting rent after expiration is an election to create a new tenancy.
+      [图 flow] 租期届满后承租人不搬走
+    #### 逾期占有的性质
+    #### 出租人的两种选择
+      [例] 期满后不收租而起诉
+      [例] 收租后反悔
+      [例] 按周期通知终止
+      [图 timeline] 收租之后的终止
+    #### 新租赁的条款
+      [例] 期满前通知涨租
+    #### 新租赁的期间
+      [图 columns] 新租赁的周期怎样确定
+      [例] 逾期占有十八个月后的终止
+      [易错点] 收租之后再主张逾期占有：出租人一面收取期满之后的租金，一面以承租人逾期占有为由要求立即搬离，两者不能并存。收租就是选择了留住承租人，此后要收回占有，只能按周期性租赁的规则，在一个完整周期开始之前通知。
+      [易错点] 误认为续了一个同样长的租期：原租期五年的承租人逾期占有、出租人收租之后，承租人得到的不是又一个五年，出租人也不受五年的约束。新成立的是周期性租赁，周期最长一年，任何一方都可以按周期通知终止。
+      [加州] 加州对续租的推定：承租人期满后继续占有、出租人收取租金的，加州法推定双方按相同的条款续租，续租的期间与原租期相同，但租金按月支付的不超过 一个月，任何情况下不超过 一年（Cal. Civ. Code § 1945）。定期租约期满后承租人不搬的，出租人不必先行通知即可提起非法占有之诉（Cal. Code Civ. Pr
+## C.6 居住适宜默示担保 | Implied Warranty of Habitability
+      规则：多数州通过判例或成文法，在每一份住宅租约中加入居住适宜默示担保：出租人担保房屋在起租时适合人居住，并在整个租期内保持这一状态。这一担保不得放弃。房屋出现非由承租人造成的实质性缺陷，出租人接到通知后在合理时间内不修复的，承租人可以搬走并终止租约、扣付或减付租金、自行修理后从租金中扣除，或者继续居住并请求损害赔偿。 / Under the implied warranty of habitability, the landlord of residential premises warrants that they are fit for human habitation at the start of the lease and will remain so throughout the term. The warranty cannot be waived. If the landlord fails to repair a substantial defect within a reasonable time after notice, the tenant may terminate the lease, withhold or reduce rent, repair and deduct the cost, or remain in possession and sue for damages.
+      [图 flow] 主张居住适宜默示担保的前提
+    #### 适用范围与标准
+    #### 实质性缺陷
+      [例] 掉漆和开裂的瓷砖
+    #### 不得放弃
+      [例] 放弃担保的条款
+    #### 通知与合理的修缮时间
+      [例] 通知当天即停付租金
+    #### 承租人的救济
+      [图 columns] 违反居住适宜默示担保的四种救济
+    #### 商业租约
+      [例] 商铺承租人留住扣租
+    #### 与推定驱逐的区别
+      [表] 居住适宜默示担保与推定驱逐（5 行：依据、适用的租约、能否约定排除、承租人是否必须搬走、典型事实）
+      [易错点] 留住扣租与搬走停租：住宅承租人遇到停水、停电、停暖，通知出租人并等待合理时间后，不必搬走就可以扣付租金，依据是居住适宜默示担保。主张推定驱逐则必须搬走，继续占有就丧失这一抗辩。承租人没有搬走的，推定驱逐不成立，只能看居住适宜默示担保是否适用；租约又是商业租约的，这一担保也不适用，承租人停付租金即违约。
+      [加州] 加州的修理抵扣与不适居抗辩：加州在 Green v. Superior Court（1974）中承认了居住适宜默示担保，承租人可以在出租人提起的非法占有之诉中以房屋不适居作为抗辩；法院认定出租人实质性违反的，按房屋的实际状况核减租金（Cal. Code Civ. Proc. § 1174.2）。 / 成文法另外规定了出租人保持
+      [补充] 违法租约
+      [补充] 与中国法的对照
+
+===== C-2.md =====
+## C.7 报复性驱逐 | Retaliatory Eviction
+      规则：承租人善意行使法律赋予的权利，例如向主管机关举报房屋违反住房法规，出租人不得以终止租赁、拒绝续租、加租或削减服务相报复。报复的动机一经认定，终止通知即使形式和期限都合乎要求也不生效，承租人可以据此对抗收回占有之诉。 / A landlord may not terminate a tenancy, refuse to renew it, raise the rent, or reduce services in retaliation for a tenant's good-faith exercise of a legal right, such as reporting housing code violations to a government agency. Retaliation is a defense to an action for possession even when the landlord's notice of termination is otherwise proper.
+      [图 elements] 报复性驱逐的成立条件
+    #### 规则的来源
+      [图 columns] 受保护的行为与被禁止的措施
+    #### 成立的条件
+      [例] 举报之后的终止通知
+      [图 timeline] 举报之后的终止通知：时间关系
+      [例] 扣租胜诉之后的终止通知
+    #### 动机的证明
+      [例] 举报之后拖欠租金
+      [例] 整栋拆除重建
+    #### 与住房歧视的区别
+      [易错点] 通知合格不等于终止有效：周期性租赁的终止通知要提前一个完整的周期发出，终止日落在周期的最后一天；逐年租赁只须提前 6 个月（见 C.1(a)）。通知符合这些要求，只说明它在程序上没有瑕疵。事实如果显示承租人刚刚举报或胜诉就收到通知，还要审查出租人的动机。选择题中常见的错误选项是“出租人胜诉，因为通知的期限和形式都合乎要求”
+      [易错点] 承租人自己违约：报复抗辩以承租人没有实质违约为前提。承租人举报之后无故拖欠租金，出租人因欠租而驱逐的，不构成报复。依居住适宜默示担保扣租则不同，扣租有法律依据，不算违约，出租人不能借“欠租”之名行报复之实。
+      [加州] 180 天的保护期间：Cal. Civ. Code § 1942.5 规定：承租人没有拖欠租金的，在其善意就房屋的适居状况向出租人或主管机关投诉、依法通知将自行修理并抵租，或者就适居问题提起诉讼、仲裁之后的 180 天内，出租人不得为报复而收回占有、迫使承租人搬离、加租或削减服务。有几个起算日的，从最晚的一个起算。承租人
+## C.8 推定驱逐 | Constructive Eviction
+      规则：每一份租约都默示包含安宁享用担保，出租人不得干扰承租人对租赁物的占有和使用。出租人没有把承租人赶走，但其违反义务的行为使租赁物实质上无法使用，经承租人通知后在合理期间内仍不补救，承租人因此在合理期间内搬离的，视同被驱逐：承租人可以终止租约，不再支付此后的租金，并请求损害赔偿。 / Every lease contains an implied covenant of quiet enjoyment. A tenant is constructively evicted, and may terminate the lease and stop paying rent, if the landlord's breach of duty substantially interferes with the tenant's use and enjoyment of the premises, the tenant gives notice, the landlord fails to cure within a reasonable time, and the tenant then vacates within a reasonable time.
+      [图 flow] 判断推定驱逐是否成立
+    #### 安宁享用担保
+      [图 columns] 干扰的来源与出租人的责任
+    #### 实际驱逐
+      [图 tree] 驱逐的种类与租金
+      [例] 出租人占用车库
+    #### 推定驱逐的要件
+      [例] 水管滴水
+      [例] 写字楼空调停机
+      [图 timeline] 写字楼空调停机：四个时间点
+      [例] 留在原处却停付租金
+    #### 成立与不成立的后果
+    #### 不搬离时的救济
+      [表] 出租人违约时承租人能否停付租金（5 行：全部实际驱逐、出租人的部分实际驱逐、推定驱逐、居住适宜默示担保、出租人违反其他约定）
+      [易错点] 商业租约中的两种默示担保：商业租约没有居住适宜默示担保，但有安宁享用担保。商业承租人要以出租人不修缮为由停付租金，只能主张推定驱逐：先确定出租人对这项修缮负有义务（租约约定、公共区域或重大结构），再通知、等待合理期间、搬离。选择题中常见的错误选项是让仍在营业的商业承租人“依居住适宜默示担保扣租”。
+      [易错点] 三条规则对搬离的要求：推定驱逐要求搬离。居住适宜默示担保不要求，承租人可以留住并扣付租金。出租人没有交付占有的，承租人的请求也不以搬离为要件，因为他根本没能进入（见 C.9）。
+  ### C.8(a) 出租人的修缮与告知义务 | Landlord's Duties to Repair and Disclose
+      规则：普通法上出租人对租赁物不负一般的修缮义务。例外是：出租人须维护自己控制的公共区域，履行租约约定的修缮义务，对住宅还须遵守居住适宜默示担保。出租人知道或有理由知道租赁物在承租人取得占有时存在危险的潜在瑕疵，而承租人经合理检查无法发现的，必须告知；没有告知的，对由此造成的人身伤害负责。 / At common law a landlord has no general duty to repair the leased premises, except to maintain common areas under the landlord's control, to make repairs the landlord has covenanted to make, and, in residential leases, to comply with the implied warranty of habitability. A landlord who knows or has reason to know of a concealed dangerous condition existing when the tenant takes possession must disclose it, and is liable for physical harm caused by a failure to do so.
+    #### 修缮义务的分配
+      [表] 住宅租约与商业租约中出租人的修缮义务（5 行：租赁物本身的修缮、重大结构的修缮、公共区域、潜在瑕疵、出租人不修时承租人的救济）
+      [例] 餐馆的下水管
+      [例] 暴风雨掀掉屋顶
+    #### 对潜在瑕疵的告知义务
+      [图 elements] 告知义务的三项条件
+      [例] 谷仓的蛀空地板
+      [例] 已经告知的瑕疵
+    #### 出租人对危险状况的侵权责任
+      [图 tree] 出租人须负侵权责任的六种情形
+    #### 转让租赁物之后的责任
+      [图 timeline] 出售租赁物之后由谁对潜在瑕疵负责
+      [例] 过户后第二天的事故
+      [易错点] 租约里的修缮约定与告知义务：出租人在租约中承诺负责结构维修，同时又明知隐蔽的危险而没有告知的，承租人受伤后最直接的依据是告知义务：它不取决于租约怎么写，也不要求承租人先通知出租人修理。以修缮约定为依据请求人身伤害赔偿，还要证明出租人没有以合理注意履行约定。
+      [加州] 出租人的侵权责任标准：加州不采“原则上不负责、例外才负责”的结构，出租人与其他土地占有人一样负一般的合理注意义务（Cal. Civ. Code § 1714，Rowland v. Christian）。 / 加州最高法院曾在 Becker v. IRM Corp.（1985）中让住宅出租人对房屋的缺陷负严格责任，又在 P
+      [补充] 与中国法的对照
+## C.9 交付占有的义务 | Duty to Deliver Possession
+      规则：租期开始时，出租人必须使承租人取得占有。按多数州采用的英国规则，出租人须交付实际占有，前承租人逾期不走或者他人强占的，出租人违约。按少数州采用的美国规则，出租人只须交付法律上的占有权，清除无权占有人是承租人自己的事。 / Under the majority (English) rule, the landlord must put the tenant in actual possession of the premises at the beginning of the lease term, so a landlord who fails to remove a holdover tenant or trespasser is in breach. Under the minority (American) rule, the landlord need only deliver the legal right to possession.
+      [图 flow] 起租日无法入住：出租人是否违约
+    #### 两种规则
+      [表] 交付占有的两种规则（4 行：出租人须交付什么、前承租人逾期不走，或陌生人强占、前承租人的租约尚未届满、承租人向谁主张）
+    #### 承租人的救济
+      [例] 前承租人逾期不走
+      [图 timeline] 前承租人逾期不走：时间关系
+      [例] 前租约尚未届满
+    #### 租期开始之后的干扰
+      [例] 入住之后被人强占
+      [易错点] 出租人胜诉的那一种规则：前承租人逾期不走、新承租人起诉出租人而出租人胜诉的，适用的是美国规则，理由是出租人只须交付法律上的占有权。题目没有说明采哪一种规则时，按多数州的英国规则作答。
+      [易错点] 把未交付占有当作推定驱逐：承租人从未取得占有，谈不上“搬离”。英国规则下，他对出租人的请求不以搬离为要件，也不因为他自己去起诉占有人而丧失。推定驱逐处理的是承租人入住之后出租人违反义务的情形，要求通知、等待和搬离。
+## C.10 出租人的减损义务 | Landlord's Duty to Mitigate Damages
+      规则：承租人无正当理由弃租、出租人拒绝接受交还的，租约继续有效。普通法上出租人可以任由房屋空置并追讨全部租金。现代多数州要求出租人采取合理措施另行出租；没有尽合理努力的，本可避免的租金损失不得追讨。 / At common law, a landlord had no duty to mitigate damages when a tenant abandoned the premises and could recover the full rent as it came due. Under the modern majority rule, the landlord must make reasonable efforts to relet the premises, and may not recover rent for any period in which the loss could have been avoided by such efforts.
+      [图 columns] 承租人弃租之后：普通法与现代规则
+    #### 从普通法到现代规则
+    #### 合理努力的内容
+      [图 columns] 合理努力要求做到什么
+    #### 赔偿的计算
+      [图 elements] 出租人可以追讨的数额
+      [例] 拒绝所有问询
+      [例] 努力招租而没有成功
+      [例] 得知弃租之前的租金
+      [图 timeline] 养老院案：12 个月租约的三段
+      [易错点] 把努力与成功混为一谈：出租人只要尽了合理努力，即使房屋一直没有租出去，也可以追讨空置期间的全部租金。反过来，出租人什么也没做的，并不是一分钱也拿不到：得知弃租之前已到期的租金照付，扣减的只是合理努力本可以收回的部分。
+      [加州] 由承租人证明可以避免的损失：Cal. Civ. Code § 1951.2 规定，承租人违约并弃租的，租约终止，出租人可以请求终止时已到期的欠租，以及此后的租金超过“承租人证明本可合理避免的租金损失”的部分。减损规则在加州同样适用，但可以避免的数额由承租人举证，例如提出同期本可找到替代承租人的证据。 / 出租人也可以不终止租约
+      [例] 加州：承租人举证不足
+## C.11 租约转让 | Assignment of Leases
+      规则：承租人把剩余租期的全部权益转给第三人，自己不保留复归权的，构成租约转让。受让人与出租人之间成立财产相对性，在持有租赁地产期间对租金和其他随土地移转的约定负责；原承租人基于合同相对性继续负责，除非出租人明示免除。 / An assignment is a transfer of the tenant's entire remaining interest in the leasehold. The assignee comes into privity of estate with the landlord and is liable on all lease covenants that run with the land, including the covenant to pay rent, for as long as the assignee holds the leasehold. The original tenant remains liable in privity of contract unless released by the landlord.
+      [图 relation] 转让之后的三方关系
+    #### 转让与转租的区分
+      [图 flow] 转让还是转租
+    #### 受让人的责任
+    #### 原承租人的责任
+      [表] 转让之后各方对出租人的责任（3 行：原承租人、没有承担租约义务的受让人、明示承担的受让人）
+      [例] 受让人欠租后搬走
+      [图 timeline] 24 个月的租约：各人负责的期间
+      [例] 再转让之后的欠租
+    #### 出租人的义务同样移转
+      [例] 受让人要求出租人修缮
+      [易错点] 搬走与再转让：受让人要结束自己的责任，靠搬走没有用，必须把租约再转让给下一手，而且前提是他没有明示承担过原租约。选择题中常见的错误选项是“受让人已经搬离，所以只对搬离之前的租金负责”。
+      [易错点] 收下受让人的租金不等于免除原承租人：出租人收了受让人的租金而没有表示异议，至多说明他不再反对这次转让（见 C.11(a)），不说明他放弃了对原承租人的合同请求权。免除必须明示。受让人不付租时，出租人仍然可以向原承租人请求全部欠租。
+  ### C.11(a) 转让须经出租人同意 | Landlord Consent to Assignment
+      规则：租约可以约定转让须经出租人同意，这种条款有效，但按字面严格解释。出租人明知承租人擅自转让仍接受受让人的租金的，放弃了对该次转让提出异议的权利，但并不因此免除原承租人的责任。条款没有写明同意标准的，传统规则允许出租人以任何理由拒绝，现代规则要求拒绝必须有合理依据。 / A lease clause requiring the landlord's consent to an assignment is valid but strictly construed. A landlord who knows of an unauthorized assignment and accepts rent from the assignee waives the right to object to that transfer, but does not thereby release the original tenant. If the clause states no standard for consent, the traditional rule lets the landlord refuse for any reason, while the modern rule permits refusal only on reasonable grounds.
+      [图 flow] 擅自转让之后出租人的权利
+    #### 限制转让的条款
+      [例] 只禁止转让的条款
+    #### 弃权与免除
+      [图 columns] 弃权与免除
+      [例] 知情后照收租金
+      [例] 弃权之后向原承租人追租
+    #### 未设标准的同意条款
+      [图 columns] 未设标准的同意条款：出租人能否任意拒绝
+      [加州] 商业租约中的合理性标准：加州最高法院在 Kendall v. Ernest Pestana, Inc.（1985）中认定，商业租约要求转让须经出租人同意的，出租人只有在具有商业上合理的理由时才能拒绝。Cal. Civ. Code § 1995.260 把这一规则写入成文法：商业租约的同意条款没有约定标准的，解释为出租人不得
+      [例] 仅以不想换人为由拒绝
+## C.12 转租 | Subleases
+      规则：承租人把剩余租期中的一部分转给第三人，自己保留复归权的，构成转租。次承租人与出租人之间既没有合同相对性，也没有财产相对性，出租人不能直接向次承租人追讨租金，除非次承租人明示承担了原租约的义务。原承租人对出租人的责任不变。 / A sublease is a transfer of less than the tenant's entire remaining term, with the tenant retaining a reversion. A sublessee is in neither privity of contract nor privity of estate with the landlord, so the landlord cannot recover rent from the sublessee unless the sublessee expressly assumed the obligations of the main lease. The original tenant remains fully liable to the landlord.
+      [图 relation] 转租之后的三方关系
+    #### 转租的构成
+    #### 次承租人的地位
+      [例] 次承租人弃租
+      [图 timeline] 三年租约中的转租：谁欠谁租金
+      [例] 次承租人明示承担
+      [例] 转租人收租后不转交
+    #### 转让与转租的比较
+      [表] 转让与转租的比较（6 行：转出的期间、原承租人是否保留复归权、第三人与出租人的相对性、出租人能否直接向第三人追讨租金、原承租人是否仍对出租人负责、第三人能否要求出租人履行租约）
+    #### 转租与许可
+      [表] 转租与许可的区别（5 行：对方取得什么、常见的事实、是否收费、其他例子、是否受禁止转让和转租条款的限制）
+      [例] 牧场的两项安排
+      [易错点] 名称不决定性质：合同写的是“转租”，转出的却是全部剩余租期的，按多数州的标准是转让，第三人与出租人之间有财产相对性，出租人可以直接向他追讨租金（Ernst v. Conditt 即是如此）。反过来，合同写的是“转让”，承租人却保留了最后一段期间的，是转租。
+      [易错点] 出租人对次承租人的判决数额：出租人起诉次承租人追讨租金的，先算期间确认是转租，再看次承租人有没有明示承担原租约的义务。没有承担的，出租人对次承租人一分钱也得不到，全部欠租只能向原承租人追讨。同样的事实如果是转让，出租人可以向受让人和原承租人任何一人请求全部。
+      [补充] 与中国法的对照
+## C.13 出租人转让复归权 | Landlord's Transfer of the Reversion
+      规则：出租人可以自由转让租赁物的所有权连同复归权，不需要承租人同意，受让人取得的产权受现有租约约束。租约中关涉土地的约定，其利益和负担随复归权移转给新出租人；原出租人基于合同相对性，对自己在租约中作出的约定继续负责。 / A landlord may freely transfer the reversion without the tenant's consent, and the transferee takes subject to the existing lease. The benefits and burdens of lease covenants that touch and concern the leased land run to the transferee, who is in privity of estate with the tenant; the original landlord remains liable on the lease covenants in privity of contract.
+      [图 elements] 租约约定随复归权移转的条件
+    #### 转让的自由与租约的存续
+      [图 columns] 出租人转让产权对各类租赁的影响
+      [例] 买受人要求承租人搬走
+    #### 租约约定的移转
+      [图 columns] 出售租赁物之后：哪些权利移转
+      [例] 园区道路的维护费
+      [图 relation] A 地出售之后的三方关系
+      [例] 没有看过租约的买受人
+      [例] 过户之前的欠租
+      [易错点] 租金归新出租人，不等于一切款项都归新出租人：出租人卖掉出租的地块、保留相邻的土地的，要逐项看约定关涉哪一块地。关涉被出售地块的约定（租金、该地块的维修）随之移转；关涉保留地的约定（如分担保留地上道路的维护费）不移转，原出租人仍可收取。选择题中常见的错误选项是“原出租人已经不是出租人，所以无权再向承租人收取任何款项”。
+## C.14 租约中的购买选择权与优先购买权 | Purchase Options and Rights of First Refusal in Leases
+      规则：购买选择权使承租人有权在约定期间内按约定价格买下租赁物，所有人不得拒绝。优先购买权只在所有人决定出售时才能行使，持有人有权以同等条件优先买下。租约中的选择权随租约一并移转给受让人；按多数规则，它不能脱离租约单独转让。 / An option to purchase gives the tenant the power to compel a sale of the leased property at the agreed price during the option period. A right of first refusal gives its holder only a preemptive right to buy on the same terms if the owner decides to sell. An option contained in a lease passes to an assignee of the lease; under the majority rule it cannot be assigned separately from the lease.
+      [图 columns] 购买选择权与优先购买权
+    #### 两种权利的区别
+      [例] 所有人不打算出售
+    #### 选择权的转让
+      [图 columns] 租约中的购买选择权：三个问题
+      [例] 随租约转让的选择权
+    #### 受租约约束的范围
+      [图 flow] 选择权被单独出售之后买方能否拒绝交割
+      [例] 单独出售的选择权
+    #### 与反永久权规则的关系
+      [易错点] 把优先购买权当作选择权：租约只给承租人优先购买权的，所有人不卖，承租人出多高的价也不能强买。只有购买选择权才使承租人有权单方面促成买卖。分析时先确定租约给的是哪一种权利，再看行使的条件是否具备。
+      [补充] 与中国法的对照
+## C.15 交还租约 | Surrender of a Lease
+      规则：交还租约是出租人与承租人合意提前结束租约。承租人无正当理由弃租，等于向出租人提出交还的要约；出租人明示同意，或者以与租约继续存在不相容的行为（如收回房屋自用）表示接受的，租约终止，承租人只对接受之前已到期的租金负责。出租人拒绝的，租约继续有效。 / A surrender is a termination of the lease by mutual agreement of landlord and tenant. A tenant's unjustified abandonment is an offer to surrender, which the landlord may accept expressly or by conduct inconsistent with the continuation of the tenancy, such as retaking the premises for the landlord's own use. Upon surrender the tenant remains liable for rent already accrued but not for future rent.
+      [图 flow] 承租人提前搬离之后
+    #### 交还的构成
+    #### 弃租之后出租人的选择
+    #### 另行出租是否构成接受
+      [图 columns] 出租人的行为是否构成接受交还
+      [例] 未经通知直接另租
+      [例] 通知后为承租人另租
+      [例] 拒绝交还后任其空置
+      [例] 收回自用
+    #### 与推定驱逐的区别
+      [易错点] 租约终止的原因：承租人以微不足道的瑕疵为由搬走，出租人随即收回房屋并另行出租的，租约确实终止了，承租人也确实不必再付以后的租金。但原因是出租人接受了交还，不是推定驱逐成立。选择题中常见的错误选项给出正确的结论，却配上“因为承租人被推定驱逐”这一错误的理由。
+      [易错点] 交出钥匙不等于交还：交还需要出租人接受。承租人寄回钥匙、搬空房屋，只是要约；出租人没有明示同意、也没有作出与租约继续存在不相容的行为的，租约继续有效，承租人对此后的租金仍须负责，数额受减损义务的限制。
+## C.16 押金 | Security Deposits
+      规则：押金是担保承租人履行租约的款项，不是预付的租金。租赁结束时，出租人只能从中扣除未付的租金和承租人造成的、超出正常损耗的损坏的修复费用，余额必须退还。约定不论实际损失多少一律没收押金的条款属于罚金，不能强制执行；实际损失超过押金的，出租人可以就差额另行请求。 / A security deposit secures the tenant's performance of the lease; it is not prepaid rent. At the end of the tenancy the landlord may retain only the amount needed to cover unpaid rent and damage beyond ordinary wear and tear, and must return the balance. A clause forfeiting the entire deposit regardless of actual loss is an unenforceable penalty, and the deposit does not cap the tenant's liability.
+      [图 flow] 退租时押金的结算
+    #### 押金的性质
+      [例] 用押金抵最后一个月的租金
+    #### 可以扣除的项目
+      [图 columns] 押金可以扣什么
+      [例] 欠租、涂鸦与旧地毯
+      [例] 损失超过押金
+      [例] 迟交钥匙半天
+    #### 退还的期限
+    #### 租赁物出售之后的退还义务
+      [图 columns] 租赁物出售之后由谁退还押金
+      [例] 出售时没有移交押金
+      [易错点] 正常损耗与损坏：出租人不能要求承租人负担把房屋恢复到全新状态的费用。墙面轻微褪色、地毯因日常走动变旧，是正常使用的结果，不得从押金中扣除；涂鸦、砸坏的橱柜是承租人造成的损坏，可以扣除。题目列出几项费用时，要逐项归类，再计算应退的余额。
+      [加州] 住宅押金的上限与退还：Cal. Civ. Code § 1950.5 对住宅押金的规定比多数州具体：
+
+===== D-1.md =====
+# D 不动产契约与衡平地役 | Real Covenants and Equitable Servitudes
+      导语：土地所有人就自己土地的使用作出的允诺，在订约双方之间只是一份合同；本章讨论土地易手之后，这一允诺在什么条件下约束负担地的后手、惠及受益地的后手。原告请求金钱赔偿时按不动产契约（real covenant）分析，请求禁令时按衡平地役（equitable servitude）分析，后者还可以从开发商的共同计划中默示产生。本章依次讲这两种制度、共同计划原则、终止与抗辩，最后是公寓、合作公寓和业主协会。地役权见 E，登记与通知见 I.5，分区条例与私人限制的关系见 K.2。
+      [图 flow] 土地使用允诺的两条执行路径
+    #### 基本用语
+    #### 分析顺序
+      [补充] 与中国法的对照
+## D.1 不动产契约 | Real Covenants
+      规则：不动产契约是关于土地使用的书面允诺，它在普通法上随土地移转，违反时的救济是金钱赔偿。负担要约束允诺人的后手，须具备六项要件：书面、约束后手的意思、关涉土地、原始当事人之间的横向相对性、允诺人与后手之间的纵向相对性，以及通知。利益要移转给受诺人的后手，只须具备书面、意思、关涉土地和纵向相对性。 / A real covenant is a written promise concerning the use of land that runs with the land at law and is enforced by an action for damages. The burden binds the promisor's successor only if there is a writing, intent that the covenant run, touch and concern, horizontal privity between the original parties, vertical privity between the promisor and the successor, and notice. The benefit runs to the promisee's successor if there is a writing, intent, touch and concern, and vertical privity.
+      [图 elements] 负担随土地移转的六项要件
+    #### 概念与种类
+    #### 利益与负担两侧
+      [图 relation] 四方当事人与两种相对性
+    #### 书面与意思
+    #### 关涉土地
+      [例] 与土地无关的允诺
+    #### 横向相对性
+    #### 纵向相对性
+      [图 columns] 纵向相对性在两侧的宽严
+      [例] 共用码头的维修费
+      [例] 负担地的承租人
+      [例] 没有土地转让的邻居协议
+    #### 通知
+      [图 flow] 负担地的后手是否因通知而受约束
+      [图 relation] 母地契据在现任所有人的产权链内
+      [例] 母地契据里的住宅限制
+      [例] 继承人与未登记的契约
+    #### 利益的移转
+      [例] 旅馆旁的货车场
+      [例] 时效取得受益地的人
+    #### 救济
+      [易错点] 把负担一侧的要件用于利益一侧：横向相对性和通知只是负担移转的要件。选择题中常见的错误选项是：原告事先不知道契约，原告取得受益地的文件没有提到契约，或者原告与被告之间没有合同关系，所以原告不能起诉。这些都不是利益移转的条件。反过来，被告是原始允诺人时，负担一侧的要件不必检查。
+      [易错点] 无偿取得人以未登记、不知情抗辩：负担地由子女继承、契约又从未登记时，常见的错误选项是“继承人没有通知，所以不受约束”。登记法只保护支付了对价的买受人，以继承、遗赠或赠与取得土地的人不在其列。
+      [易错点] 后手的契据没有重述限制：限制只要写在一份已登记、处于后手产权链内的契据里，就约束此后的每一任所有人。中间历次转让的契据没有重抄限制，现任所有人没有查阅记录，都不使限制失效。
+      [易错点] 承租人在两侧的不同地位：受益地的承租人可以依不动产契约请求赔偿，因为利益一侧的纵向相对性从宽。负担地的承租人不负不动产契约上的赔偿责任，因为负担一侧从严；但他只要有通知，仍然受衡平地役的禁令约束。
+      [加州] 土地所有人之间的契约：加州以成文法规定契约随土地移转的条件。Cal. Civ. Code § 1468 不限于授予人与受让人之间的契约：两个土地所有人订立的契约，只要文件具体描述了受益地和负担地，明示约束后手，内容涉及土地的使用、修缮、维护、改良或税费的负担，并且已经登记，就约束双方土地的后手。因此在加州，邻居之间没有土
+## D.2 衡平地役 | Equitable Servitudes
+      规则：衡平地役是衡平法院对负担地的后手强制执行的土地使用允诺，通常的救济是禁令。负担移转须具备四项要件：书面（共同计划之下可以默示）、约束后手的意思、关涉土地，以及后手取得土地时有实际通知、登记通知或查询通知。不要求横向相对性，也不要求纵向相对性；利益的移转不要求通知。 / An equitable servitude is a covenant that equity will enforce, usually by injunction, against a successor to the burdened land who took with notice of it. The burden runs if the covenant is in writing (or is implied from a common scheme), the original parties intended it to bind successors, it touches and concerns the land, and the successor had actual, record, or inquiry notice. Neither horizontal nor vertical privity is required, and a successor to the benefited land needs no notice.
+      [图 elements] 衡平地役约束后手的四项要件
+    #### 与不动产契约的关系
+      [表] 不动产契约与衡平地役的要件（7 行：救济、书面、约束后手的意思、关涉土地、横向相对性、纵向相对性、通知）
+      [例] 邻居之间的禁商协议
+      [例] 储物棚协议下的赔偿请求
+    #### 书面与受让人的签字
+      [图 relation] 利益与负担在衡平法上同时移转
+      [例] 受让人没有签字的契据
+    #### 通知的认定
+      [例] 未登记的限高约定
+      [例] 加油站的不竞争允诺
+      [例] 母亲赠与子女的地块
+    #### 同一授予人出具的契据
+      [图 relation] 同一授予人先后出售相邻地块
+      [图 columns] 相邻地块的契据是否在产权链内
+      [例] 同一授予人的相邻地块
+    #### 救济与存续
+      [易错点] 请求禁令时讨论相对性：题目写明原告请求禁令（enjoin、injunction）时，按衡平地役分析。以“原始当事人之间没有横向相对性”或者“被告没有承继全部地产”为理由的选项都是错的，这两项只在请求金钱赔偿时才有意义。
+      [易错点] 契据上没有受让人的签名：“契据上只有卖方的签名，买方没有签字，所以允诺不符合反欺诈法”是错误的推理。契据本来就只由授予人签字，受让人以接受契据的行为承担其中的允诺。
+      [易错点] 授予人保留的土地是否同受限制：授予人在契据中限制所售地块，不意味着他保留的地块也受同样的限制。除非授予人就保留地另有明示的允诺，或者存在共同计划，限制只约束契据指明的那块地。授予人在保留地上做了所售地块不得做的事，也不构成不洁之手。
+      [补充] 第三次重述的统一处理
+## D.3 共同计划原则 | Common Scheme Doctrine
+      规则：开发商按照一项适用于整个小区的共同计划分块出售土地时，契据里没有写限制的地块也可以受同样的限制约束，这种限制称为默示互惠消极地役。它有两项条件：出售该地块时共同计划已经存在；该地块的取得人有实际通知、登记通知或查询通知。默示的只能是消极的使用限制，并且只能以衡平救济执行。 / Under the common scheme doctrine, when a developer sells lots in a subdivision under a general plan of restrictions, a lot whose deed omits the restriction is nevertheless bound by an implied reciprocal negative servitude if (1) the common scheme existed when that lot was sold and (2) its purchaser had actual, record, or inquiry notice of the restriction. Only negative restrictions can be implied, and they are enforced in equity.
+      [图 elements] 默示互惠消极地役的两项条件
+    #### 默示互惠消极地役
+    #### 共同计划及其形成时间
+      [图 columns] 共同计划对三类地块的效力
+      [例] 漏写限制的第 29 块地
+      [例] 开发商保留的街角地块
+      [图 timeline] 计划形成之前售出的 1 号地
+      [例] 计划形成之前售出的 1 号地
+    #### 通知
+    #### 适用范围
+      [例] 道路维护费
+    #### 没有共同计划时的执行
+      [图 relation] 五块相邻地块分批出售
+      [例] 先后出售的五块相邻地块
+      [易错点] 出售顺序与缴费义务：同一组事实常见两种变化。一种是调换出售的顺序：先无限制售出、后来才设限的，已售出的地块不受约束；先设限、后来漏写的，漏写的地块只要取得人有通知就受约束。分析时先排出每一块地的出售时间，再看共同计划何时形成。另一种是把“不得建公寓”换成“每年缴纳道路维护费”：共同计划不能默示任何积极义务，结论随之相反
+      [易错点] 统一的外观不等于共同计划：几块地碰巧都建了独栋住宅，只说明买受人各自的选择。共同计划要求开发商在出售时有意让全部地块受同一限制；统一的外观是认定查询通知的依据，不能代替计划本身。
+      [易错点] 明示的限制不必借助共同计划：每一块地的契据都写明了限制的，是明示的衡平地役，直接按四项要件分析。授予人在相邻地块的契据里明示允诺限制保留地的，争点是后来的买受人有没有登记通知。只有系争地块的产权文件里找不到任何书面限制时，才需要用共同计划来默示。
+      [加州] 限制须见于登记的文件：加州传统上不承认仅凭共同计划默示的限制：地块的契据和已登记的文件中都没有限制的，即使买受人知道开发商的整体计划，也不受约束（Riley v. Bear Creek Planning Committee）。但开发商在出售之前登记了载明共同计划的宣言，其中描述了受约束的土地并声明约束全体买受人的，买受人
+## D.4 契约与衡平地役的终止 | Termination of Covenants and Equitable Servitudes
+      规则：契约和衡平地役可以无限期存续，终止的事由有：期限届满、书面放弃、混同、抛弃、负担地被征收，以及情势变更，即情况的变化已使限制无法再实现其目的。原告请求禁令时，被告还可以主张不洁之手、默许、禁反言和懈怠等衡平抗辩。单纯不行使权利，或者分区条例后来允许被限制的用途，都不使限制终止。 / A covenant or equitable servitude may be terminated by expiration under its own terms, a written release, merger of the benefited and burdened estates, abandonment, condemnation of the burdened land, or changed conditions so radical that the restriction can no longer serve its purpose. A suit for an injunction is also subject to the equitable defenses of unclean hands, acquiescence, estoppel, and laches. Mere nonenforcement, or a zoning change permitting the restricted use, does not end the restriction.
+      [图 columns] 终止事由、衡平抗辩与不构成终止的情形
+    #### 存续期间
+    #### 情势变更
+      [图 columns] 情势变更的适用界限
+      [例] 沦为商业带的沿街住宅区
+      [例] 马路对面的购物中心
+      [例] 五英亩限制与半英亩分区
+    #### 其他终止事由
+      [例] 普遍违反之后的限制
+    #### 衡平抗辩
+      [例] 自己先违反限制的原告
+    #### 不构成终止的情形
+      [表] 分区条例与私人限制并存时的结果（3 行：分区条例允许，私人限制禁止、分区条例禁止，私人限制允许、遵守私人限制必然违反分区条例）
+      [例] 分区条例允许开设餐馆
+    #### 不得执行的限制
+      [易错点] 以分区条例或建筑许可抗辩：“分区条例已经允许这一用途”“被告取得了合法的建筑许可”都不能对抗有效的私人限制。分区条例允许某种用途，只表示政府不禁止；建筑许可只证明方案符合分区条例和建筑规范。私人限制比分区条例更严时，两者并不冲突，因为按较严的限制使用土地可以同时满足两者。
+      [易错点] 把衡平抗辩当作终止事由：不洁之手、默许、懈怠和禁反言通常只针对提出请求的那一位原告，也只阻却衡平救济。限制本身仍然存在，其他受益人照样可以执行。
+## D.5 公寓、合作公寓与业主协会 | Condominiums, Cooperatives, and Homeowners Associations
+      规则：在共有利益社区中，业主因拥有单元或地块而负有缴纳分摊费的义务，并受已登记的宣言约束；宣言中的限制和缴费义务作为契约和衡平地役随土地移转。公寓业主单独拥有单元，并与其他业主按份共有共有部分；合作公寓由公司拥有整栋建筑，住户持有公司股份和所住单元的占用租约。协会享有法律和设立文件授予的权力，并可以为保护共有财产制定合理的规则。 / In a common interest community, ownership of a unit or lot carries an obligation to pay assessments and to comply with the recorded declaration, whose restrictions run with the land as covenants and equitable servitudes. A condominium owner holds title to a unit plus an undivided interest in the common elements; in a cooperative, a corporation owns the building and each resident holds shares and a proprietary lease. An association may adopt reasonable rules to protect the common property.
+    #### 共有利益社区
+      [表] 三种共有利益社区的比较（5 行：业主拥有什么、共有部分归谁、按揭、他人违约的后果、转让）
+    #### 公寓
+    #### 合作公寓
+      [例] 股份与占用租约分开转让
+      [图 relation] 合作公寓的概括按揭与止赎
+      [例] 概括按揭被止赎
+      [图 columns] 止赎对租约的效力
+    #### 业主协会
+    #### 协会的权力
+      [例] 禁止安装洗衣机的规则
+      [例] 统一地板颜色的规则
+    #### 法院的审查
+      [图 flow] 协会的限制和规则是否有效
+      [例] 宣言中的禁养宠物条款
+      [易错点] 按时缴费的合作公寓住户：“住户一直按时缴费，所以止赎买受人不能终止他的租约”是错误的选项：占用租约劣后于概括按揭，公司违约的后果由全体住户承担。相反的说法“住户是股东，所以要对公司的按揭债务负个人责任”同样错误：股东对公司的债务不负个人责任。
+      [易错点] 宣言没有规定时协会的立规权：两种相反的错误选项都常见。“宣言没有授权，所以协会无权制定任何规则”是错的，保护共有财产的合理规则属于默示权力。“协会可以为社区利益对单元内部作任何规定”也是错的，没有宣言的明确授权，协会不能为了美观或整齐而规范单元内部。
+      [加州] 共有利益开发项目的宣言：加州以专门的立法规范共有利益开发项目（Davis-Stirling Common Interest Development Act，Cal. Civ. Code § 4000 以下）。已登记宣言中的契约和限制，除不合理的以外，作为衡平地役可以强制执行，约束并惠及全体业主（Cal. Civ. Code
+
+===== E-1.md =====
+# E 地役权、许可与收益权 | Easements, Licenses, and Profits
+      导语：本章讲使用他人土地的三种依据：地役权（easement）、许可（license）和收益权（profit）。地役权的篇幅最大，依次说明它的种类和设立方式、使用范围、消极地役权和终止事由；之后是许可和收益权，最后是土地所有权本身附带的支撑权和水权。以允诺约束土地使用的不动产契约和衡平地役见 D，使用人取得土地所有权的时效取得见 G。
+      [图 tree] 本章的结构
+      [表] 地役权、许可与收益权的比较（6 行：内容、是否土地权益、设立的形式、能否任意撤销、土地转让或当事人死亡、能否依必要设立）
+    #### 分析顺序
+      [图 flow] 使用他人土地的分析顺序
+## E.1 地役权 | Easements
+      规则：地役权是非占有性的土地权益：权利人可以为特定目的、以有限的方式使用他人占有的土地，或者限制该土地的使用，占有人不得妨碍。为一块土地的利益而设的是从属地役权，随该土地移转；为权利人本人而设的是在人役权；性质不明时推定为从属地役权。 / An easement is a nonpossessory interest in land that entitles its holder to make a limited use of land possessed by another, or to restrict the use of that land, and obligates the possessor not to interfere with the authorized use. An easement appurtenant benefits its holder as owner of a particular parcel (the dominant estate) and passes with that parcel; an easement in gross benefits its holder personally. In case of doubt, an easement is presumed appurtenant.
+      [图 tree] 地役权的分类
+    #### 性质
+    #### 需役地与供役地
+    #### 积极地役权与消极地役权
+    #### 从属地役权与在人役权
+    #### 利益与负担的移转
+      [图 relation] 从属地役权的利益与负担随土地移转
+      [例] 未写进契据的排水管地役权
+      [例] 未登记的地下排水管
+      [例] 空地上的检查井盖
+      [例] 海滨步道与需役地的买受人
+      [例] 架线权与散步权
+      [易错点] 登记和通知只影响供役地一侧：判断地役权未登记或后手不知情有没有影响，先看转让的是哪一块地。转让的是需役地，受让人取得利益不以登记、契据记载或知情为条件。转让的是供役地，才需要看受让人是不是对地役权没有通知的善意有偿买受人。选择题中常见的错误选项是“需役地的买受人不知道有地役权，所以不能主张”。
+      [易错点] 在人役权没有需役地：在人役权的受益人是权利人本人，不附属于任何土地。权利人碰巧在附近有一块地，不使在人役权变成从属地役权；他卖掉这块地，权利也不随之移转。在人役权的负担随供役地移转，与它的利益能不能转让，是两个独立的问题。
+    #### 设立方式
+      [图 flow] 判断地役权依哪种方式设立
+      [补充] 与中国法的对照
+  ### E.1(a) 明示授予的地役权 | Easements by Express Grant
+      规则：明示地役权以书面文件设立：文件须由授予人签字，写明所涉的土地和当事人，并表明设立地役权的意思。土地所有人转让土地时，也可以在契据中为自己保留的土地保留地役权。只有口头同意的，至多产生一项可以随时撤销的许可。 / An express easement must be created by a writing that satisfies the Statute of Frauds: it must be signed by the grantor, identify the land and the parties, and manifest an intent to create an easement. An easement may be granted to another or reserved by the grantor over the land conveyed. An oral grant creates at most a revocable license.
+      [图 elements] 明示地役权的书面要件
+    #### 书面要件
+      [例] 电话里答应借道
+      [例] 签字的通行授予书
+    #### 明示保留
+      [例] 卖地时保留的通行权
+    #### 为第三人保留
+      [图 columns] 授予、保留与为第三人保留
+    #### 范围与位置
+      [加州] 为第三人保留地役权：加州不采普通法规则。加州最高法院在 Willard v. First Church of Christ, Scientist 中认定，授予人可以在契据中为第三人保留地役权，是否有效取决于授予人的意思。
+  ### E.1(b) 时效地役权 | Prescriptive Easements
+      规则：未经所有人准许，公开而显著地持续使用他人土地满法定期间的，使用人取得时效地役权。使用不必排他，也不必出于必要。使用人取得的是期间内实际行使的那种使用权，不是土地的所有权。 / A prescriptive easement is acquired by a use of another's land that is open and notorious, adverse to the owner (made without permission), and continuous and uninterrupted for the statutory period. The use need not be exclusive. The easement is limited in scope to the use made during the prescriptive period.
+      [图 elements] 时效地役权的要件
+    #### 要件
+    #### 敌意与准许
+      [例] 赶牛踩出的小路
+      [例] 所有人说过不介意
+    #### 排他与必要
+      [表] 时效地役权与时效取得的比较（5 行：取得的权利、公开、持续、敌意、满法定期间、排他、必要、权利的范围）
+      [例] 与所有人共用的小路
+    #### 特殊关系中的敌意
+      [表] 敌意在特殊关系中的起算（3 行：承租人使用出租人的土地、共有人之间、终身地产存续期间，对将来权益人）
+      [例] 承租人穿行出租人的停车场
+      [图 timeline] 承租人穿行停车场：敌意从何时起算
+    #### 取得的权利
+      [易错点] 经准许的长期使用：事实写明使用人事先征得所有人同意，之后的使用年数超过了法定期间，仍然不成立时效地役权。这时应当转而检查禁反言：有准许，又有合理信赖和重大投入的，成立不可撤销的许可（见 E.5）。时效地役权以没有准许为前提，禁反言地役权以有准许为前提，两者不会同时成立。
+      [易错点] 把排他或必要当作要件：选择题中常见的两个错误选项是：“所有人自己也走这条路，使用不排他，所以不成立时效地役权”；“使用人另有通路，没有必要，所以不成立时效地役权”。排他是时效取得所有权的要件，必要是必要地役权的要件，都不是时效地役权的要件。
+      [加州] 加州的时效地役权：加州的法定期间为 5 年（Cal. Civ. Code § 1007，Cal. Code Civ. Proc. § 321）。时效取得所有权另外要求占有人在这五年内缴清对土地征收的全部税款（Cal. Code Civ. Proc. § 325）；时效地役权只取得特定的使用权，不要求缴税，除非该地役权
+  ### E.1(c) 依既存使用默示的地役权 | Easements Implied from Prior Use
+      规则：土地原属同一人，所有人用其中一部分为另一部分服务；土地分开转让时，这种使用已经存在、持续且明显，并且对受益部分的使用和享有合理必要的，即使契据没有提到，也成立默示地役权。 / When an owner conveys part of a tract, an easement is implied from prior use if (1) the parcels were in common ownership before the conveyance, (2) one part of the tract was then being used for the benefit of the other, (3) the use was apparent and continuous at the time of severance, and (4) continuing the use is reasonably necessary to the enjoyment of the benefited parcel.
+      [图 elements] 依既存使用默示的地役权的要件
+    #### 准地役权与分离
+    #### 要件
+    #### 默示授予与默示保留
+      [图 columns] 默示授予与默示保留
+      [例] 穿过邻院的污水管
+      [图 relation] 污水管案：默示保留的地役权随需役地移转
+      [例] 地面没有痕迹的暗管
+      [例] 穿过前院的车道
+    #### 范围、移转与维修
+      [例] 两栋楼共用的楼梯
+      [加州] 加州民法典第 1104 条：加州把这一规则写进了成文法：不动产的转让，使附属于它的地役权一并移转；转让人在转让时为该不动产的利益“明显而永久地”使用自己的其他土地的，受让人取得按同样方式和程度继续使用的地役权（Cal. Civ. Code § 1104）。
+  ### E.1(d) 必要地役权 | Easements by Necessity
+      规则：同一所有人的土地被分开转让，分离之时使其中一块地除了穿过另一块地以外无路通往公路的，被围困的地块依法取得穿过另一块地的必要地役权。它不要求分离前已有使用，只在必要存续期间存在。 / An easement by necessity arises when a conveyance severs a tract that was in common ownership and, at the time of severance, leaves one parcel with no access to a public road except over the other parcel. No prior use is required, and the easement ends when the necessity ends.
+      [图 flow] 判断必要地役权是否成立
+    #### 同一所有人与分离
+      [例] 四面被围的地块
+    #### 严格必要
+      [例] 分割林地造成的围困
+      [例] 绕远的土路
+    #### 默示授予与默示保留
+      [例] 出卖人把自己围困
+    #### 位置、范围与存续
+      [表] 两种默示地役权的比较（5 行：同一所有人与分离、分离前已有使用、必要性的程度、必要消失以后、位置）
+    #### 混同之后重新分割
+      [例] 回购之后再次出售
+      [例] 继承造成的混同
+      [图 timeline] 继承造成的混同与新的必要地役权
+      [易错点] 被围困不等于有通行权：地块四面被围、无路可走，本身不产生必要地役权。还要看它与被主张的土地是否曾属同一人，并由该所有人分开转让。反过来，已有合法的道路可以到达公路，只是不够方便的，也达不到严格必要。
+      [易错点] 必要消失只终止必要地役权：“权利人后来有了别的通路，所以地役权终止”这一结论只适用于必要地役权。明示地役权、时效地役权和依既存使用默示的地役权都不以必要的存续为条件，只因 E.4 所列的事由终止。
+## E.2 地役权的范围、位置、使用与维修 | Scope, Location, Use, and Maintenance of Easements
+      规则：地役权人可以按设立的目的、以合理必要的方式使用供役地，使用的方式、频率和强度可以随需役地的正常发展而变化，但不得给供役地造成不合理的负担，也不得为需役地以外的土地使用。供役地所有人可以继续使用自己的土地，但不得对地役权的行使造成不合理的妨碍。没有约定时，维修由地役权人负责；共同使用的各方按使用量分担费用。 / An easement holder may use the servient estate as reasonably necessary to enjoy the easement, and the manner, frequency, and intensity of use may change with normal development of the dominant estate, but the holder may not unreasonably burden the servient estate or use the easement to benefit other land. The servient owner may make any use that does not unreasonably interfere with the easement. Absent agreement, the holder must maintain the easement, and those who share its use share the cost in proportion to use.
+    #### 使用范围
+      [表] 各类地役权的使用范围（4 行：明示、必要、依既存使用默示、时效）
+      [例] 从住宅到养老院
+    #### 超出范围的使用
+      [图 flow] 判断使用是否超出范围
+      [例] 为新买的地块借道
+    #### 位置的确定
+      [图 flow] 地役权位置的确定顺序
+    #### 位置的迁移
+      [图 columns] 迁移地役权的两种规则
+      [例] 地役权人想换一条路线
+      [例] 要求车道改走南边
+    #### 供役地所有人的使用
+      [图 balance] 供役地所有人与地役权人的使用
+      [例] 车道中间的隔离柱
+    #### 维修与费用分担
+      [例] 共用车道的修路费
+      [例] 洪水冲毁的旧路
+      [图 columns] 三方共用道路的修路费分担
+      [易错点] 超出范围不等于终止：地役权人用通行权为后来买的地块服务，或者使用的强度超出范围，选择题中常见的错误选项是“地役权因过度负担而终止”“地役权因滥用被没收”。后果只有禁令和损害赔偿，地役权在原有的范围内继续存在。E.4 所列的终止事由里没有“超出范围使用”这一项。
+      [易错点] 供役地所有人要求改道：位置确定以后，按多数规则，谁出钱都不能单方迁移。按《第三次重述》的规则，能够主张迁移的只有供役地所有人，费用必须由他承担，新的路线也不能让地役权人绕远。供役地所有人要求地役权人自费改道，或者新路明显更长的，在两种规则之下都不成立。
+      [加州] 加州民法典的规定：
+
+===== E-2.md =====
+## E.3 消极地役权与光线权 | Negative Easements and Rights to Light
+      规则：消极地役权使权利人有权阻止供役地所有人在自己的土地上从事某种本来合法的行为。它只能以签字的书面文件明示设立，不能依既存使用默示、依必要或依时效取得。美国法不承认古老光线权原则：没有明示的地役权、限制性契约或成文法，土地所有人对越过邻地而来的光线、空气和景观不享有权利。 / A negative easement entitles its holder to prevent the servient owner from making an otherwise lawful use of the servient land. It can be created only expressly, by a writing signed by the grantor; it cannot arise by implication, necessity, or prescription. American courts reject the doctrine of ancient lights: absent an express easement, a covenant, or a statute, a landowner has no right to light, air, or view across adjoining land.
+      [图 tree] 消极地役权的种类
+    #### 含义与种类
+    #### 设立方式的限制
+      [例] 朝向空地的落地窗
+    #### 与限制性契约的区别
+      [表] 消极地役权、不动产契约与衡平地役（4 行：性质、设立、约束供役地后手的条件、主要救济）
+    #### 古老光线权原则
+      [图 flow] 邻地建筑遮光时的分析顺序
+      [例] 加盖三层的邻居
+      [例] 遮住泳池的酒店副楼
+    #### 妨害与泄愤围墙
+      [例] 6 米高的木墙
+      [例] 被遮挡的太阳能集热板
+    #### 政府批准与私人权利
+      [例] 持建筑许可违反限高
+      [易错点] 原告败诉的理由：邻人合法盖楼遮光，原告败诉，是因为原告本来就没有采光权，不是因为被告取得了政府批准或者符合分区条例。“建筑符合分区条例并取得了许可，所以原告败诉”这样的选项结论对而理由错：同样合规的建筑，违反一项有效的消极地役权时照样会被禁止。正确的理由是原告没有以书面明示设立的采光地役权。
+      [易错点] 长期采光与时效：“原告多年来一直享有充足的阳光，已经依时效取得采光地役权”，或者“采光对住宅合理必要，因而成立默示地役权”，都是错误的选项。消极地役权不能依时效、既存使用或必要取得。这三种方式只适用于通行、排水、管线等积极地役权。
+      [加州] 加州关于采光的成文法：加州同样不承认依默示或时效取得采光、空气和景观的权利，上诉法院在 Sher v. Leiderman（Cal. Ct. App. 1986）中拒绝采纳 Prah v. Maretti 的做法。成文法提供了三种有限的保护：
+      [补充] 与中国法的对照
+## E.4 地役权的终止 | Termination of Easements
+      规则：地役权是土地权益，推定为永久存续，不因单纯不使用、权利人死亡或过度使用而消灭。它因下列事由终止：约定的期限届满，书面放弃，抛弃，混同，时效，禁反言，必要消失，征收，以及供役地非因其所有人的行为而毁灭。 / An easement is presumed to be perpetual; mere nonuse, the holder's death, or overuse does not end it. An easement terminates by expiration of its stated term, written release, abandonment (physical acts showing an intent never to use it again), merger of the dominant and servient estates in one owner, prescription by the servient owner, estoppel, the end of the necessity that created it, condemnation, or involuntary destruction of the servient estate.
+      [图 tree] 地役权的终止事由
+    #### 不导致终止的情形
+    #### 期限届满与必要消失
+      [例] 新修的公路
+    #### 书面放弃
+      [例] 女儿代签的放弃书
+    #### 抛弃
+      [例] 闲置 20 年与封死入口
+    #### 禁反言
+      [例] 电话里的表示与通道上的温室
+    #### 时效消灭
+      [例] 上锁的围栏
+      [图 timeline] 上锁的围栏：时效消灭的经过
+      [表] 抛弃、禁反言与时效消灭（4 行：行为人、要件、法定期间、不足以成立的情形）
+    #### 混同
+      [图 flow] 需役地与供役地归同一人之后
+      [例] 买下供役地后再卖出
+      [例] 时效取得供役地之后
+      [例] 终身地产阻止混同
+      [图 timeline] 终身地产阻止混同：暂停与恢复
+      [例] 二次分离后的近路
+    #### 征收
+      [例] 高架桥征收供役地
+    #### 供役地毁灭
+      [例] 烧毁的楼梯
+    #### 登记法与止赎
+      [易错点] 多年不使用：20 年没有走过一条通道，单凭这一事实不能认定地役权已经抛弃。抛弃要求有表明永不再用的有形行为；只是不用，或者只是口头说不要了，都不够。以长期不使用为由认定地役权终止的选项通常是错的，除非事实里另有封死入口一类的行为，或者供役地所有人的阻断已满法定期间。
+      [易错点] 混同之后的再次分离：两块地一度归同一人完整所有，地役权即已消灭，之后再分开出售，旧地役权不会恢复。此时要问的是新的分离有没有产生新的地役权：造成围困的，成立必要地役权；只是少了一条近路的，什么也没有。反过来，同一人在其中一块地上只有终身地产或租赁权的，地役权没有消灭，只是暂停。
+      [加州] 依时效取得的地役权因不使用而消灭：Cal. Civ. Code § 811 列举了役权消灭的四种事由：役权与供役地归于同一人；供役地毁灭；役权人实施或同意实施与役权的性质或行使不相容的行为；依时效取得的役权，权利人不使用的时间达到取得时效所需的期间。最后一项与通行规则不同：在加州，依时效取得的地役权，权利人连续 5 年不使用即消灭，
+      [补充] 与中国法的对照
+## E.5 许可 | Licenses
+      规则：许可是土地所有人给予他人的、以特定方式进入或使用土地的准许。它不是土地权益：不需要书面文件，许可人可以随时撤销，任何一方死亡或许可人转让土地时自动终止。例外有两种：被许可人合理信赖许可并作出重大投入的，许可不可撤销；许可与另一项财产权益结合的，在该权益存续期间不可撤销。 / A license is a revocable privilege to enter or use another's land for a particular purpose. It is not an interest in land: it need not be in writing, and it ends on revocation, on the death of either party, or on conveyance of the licensor's land. A license becomes irrevocable when the licensee, in reasonable reliance on it, makes substantial expenditures of money or labor (an easement by estoppel), or when it is coupled with an interest.
+      [图 columns] 可撤销的许可与两种不可撤销的许可
+    #### 性质与后果
+      [例] 口头同意停放的房车
+      [例] 经同意走了 12 年的小路
+      [图 timeline] 口头许可的产生与终止
+    #### 与地役权、租赁的区别
+      [表] 许可、地役权与租赁（6 行：性质、内容、书面、撤销、所有人转让土地、征收补偿）
+    #### 付费的许可
+      [例] 征集签名的季票持有人
+    #### 不可撤销的许可
+      [图 elements] 禁反言地役权的要件
+      [表] 禁反言地役权与时效地役权（3 行：所有人的准许、使用人的投入、期间）
+      [例] 自费修建的混凝土车位
+      [例] 出资重建的码头
+      [图 tree] 码头使用权的四种可能依据
+    #### 与权益结合的许可
+      [例] 买下立木后的进山砍伐
+      [易错点] 付了钱的许可：“持票人支付了对价，因此取得不可撤销的入场权”是错误的选项。对价只产生合同上的请求权，许可仍然可以撤销。使许可不可撤销的只有两种情形：被许可人因合理信赖而作出重大投入，或者许可与另一项财产权益结合。
+      [易错点] 准许使用与土地转让：事实写明使用人征得所有人口头同意，此后连续使用了十几年，年数超过法定期间，仍然不成立时效地役权（见 E.1(b)）。使用人只有许可：所有人一撤回或者土地一转让，许可即告终止；使用人把自己的土地卖给他人，买受人也无从继受。只有使用人因信赖准许而作出了重大投入，才转到禁反言地役权。
+      [易错点] 口头借道的效力：口头准许通行不符合反欺诈法，结论不是准许“无效”，而是它只构成可以撤销的许可。被许可人在撤销之前的通行是合法的，不构成侵入；他缺少的只是一项可以对抗所有人及其后手的土地权益。
+## E.6 收益权 | Profits à Prendre
+      规则：收益权是进入他人土地并取走土地的一部分或其出产物的权利，例如矿产、石油、木材、砂石、猎物和鱼。它与地役权一样是非占有性的土地权益，设立、范围和终止适用地役权的规则，主要的差别是收益权不能依必要设立。 / A profit à prendre is a nonpossessory interest in land that entitles its holder to enter the servient land and remove the soil or a product of it, such as minerals, oil, timber, or game. Profits are created and terminated in the same ways as easements, except that a profit cannot be created by necessity.
+      [图 columns] 收益权的设立方式
+    #### 性质
+    #### 设立方式
+      [例] 以工厂需要为由的主张
+      [例] 10 年公开伐木
+      [例] 经口头同意的伐木
+    #### 范围与终止
+      [例] 锯木厂买下林地又卖出
+      [图 timeline] 锯木厂的收益权：混同与默示新设
+    #### 征收补偿
+      [图 columns] 土地被征收时谁有权获得补偿
+      [例] 水库征收的河滩
+      [易错点] 必要不能设立收益权：地役权可以因土地被围困而依必要设立，收益权不可以。以“没有这些木材、矿石，权利人的工厂无法经营”为由认定必要收益权成立的选项是错的。同样的事实下应当改查另外三条路径：有没有书面授予，有没有未经准许的长期取用，分离之前有没有明显而持续的既存使用。
+      [易错点] 非排他的收益权与征收：收益权人“没有支付对价”或者“权利不排他”，都不是拒绝补偿的理由。能否获得补偿只看权利人有没有土地权益。非排他的收益权也是土地权益；付了费的许可仍然不是。
+## E.7 收益权与在人役权的转让与分拆 | Transfer and Apportionment of Profits and Easements in Gross
+      规则：收益权和在人役权的利益能否转让，取决于它是否专属于权利人个人：为营业而设立的可以转让，基于个人关系、为个人便利而设立的不能转让。可转让的权利能否分拆给数人，取决于它是否排他：排他的权利可以分拆，但全体受让人只能作为“一股”共同行使，合计的使用不得超过原权利的范围；非排他的权利不能分拆。 / The benefit of a profit or an easement in gross is transferable unless it is personal to the holder; commercial easements in gross and profits are freely assignable. A transferable, exclusive profit or easement in gross may be apportioned among several holders, but they must exercise it as "one stock," so that the combined use does not exceed what the original grant allowed. A nonexclusive one may not be apportioned.
+      [图 flow] 转让与分拆的两步判断
+    #### 利益的转让
+      [例] 老猎友的周末打猎权
+      [表] 各类权利的转让与分拆（4 行：从属的地役权、收益权、商业性的在人役权、个人性的在人役权、在人性质的收益权）
+    #### 分拆
+      [例] 非排他的采石权
+    #### 一股规则
+      [例] 狩猎向导公司的转让与分拆
+      [图 relation] 狩猎权的转让与分拆
+      [例] 分给两户的种麦权
+      [易错点] 转让与分拆的判断标准：能否整体转让给一个受让人，看权利是否专属于个人；能否分给数人，看权利是否排他。两个标准不能互换。以“权利是非排他的”为由否定整体转让，或者以“权利是商业性的”为由直接肯定分拆，都用错了标准。
+      [易错点] 负担移转、登记与可转让性：两组问题要分开。第一，在人役权的负担随供役地移转，供役地的后手所有人受约束；它的利益能不能转让给别人，是另一个问题，不能从前者推出后者。第二，收益权可以登记，登记的作用是使权利可以对抗供役地的后手买受人，不决定这项权利本身能否转让；专属于个人的收益权即使登记了也不能转让。
+## E.8 侧面支撑与地下支撑 | Lateral and Subjacent Support
+      规则：土地所有人有权要求相邻的土地和地表以下的土地继续支撑自己处于自然状态的土地。邻人开挖撤除侧面支撑、致使自然状态的土地沉陷的，不论有无过失都要负责；沉陷是由地上建筑物的重量造成的，邻人只在有过失时负责。地下权利人对地表和分离时已有的建筑物负严格责任，对分离之后新建的建筑物只负过失责任。 / A landowner has an absolute right to have land in its natural state supported by adjoining land; a neighbor whose excavation withdraws that lateral support is strictly liable for the resulting subsidence. If the land would not have subsided but for the weight of structures on it, the excavator is liable only for negligence. A subjacent owner is strictly liable for subsidence of the surface and of structures existing when the subjacent estate was severed, and liable only for negligence as to later structures.
+      [图 columns] 两种支撑权
+    #### 支撑权的性质
+      [例] 30 年的老房子
+    #### 侧面支撑
+      [图 flow] 邻地开挖致沉陷时的责任
+      [例] 没有过失的开挖
+      [例] 被房屋压塌的地基
+    #### 地下支撑
+      [例] 采煤造成的塌陷
+      [图 timeline] 地下支撑：以分离时为界
+    #### 合规与审批
+      [易错点] 先问土地自己会不会沉陷：侧面支撑的题目常在事实里写明施工没有任何过失、取得了全部许可，看上去开挖人不应负责。这时要先问：没有建筑物的重量，土地是否也会沉陷。会，就是严格责任，过失和许可都无关；不会，才进入过失的分析。
+      [易错点] 两种支撑的分界点：侧面支撑针对相邻地块的开挖人，分界点是沉陷是否由建筑物的重量造成。地下支撑针对地表之下的权利人，通说的分界点是建筑物建于分离之前还是之后。两个分界点适用于不同的情形，不能互换。
+      [加州] 加州的开挖成文法：加州以 Cal. Civ. Code § 832 修改了普通法规则。相邻土地的所有人仍然享有侧面支撑和地下支撑，但邻人有权为建筑或改良进行适当而通常的开挖，条件是：
+## E.9 水权 | Water Rights
+      规则：水道和湖泊的用水权按两种制度之一分配。沿岸权原则下，水权属于沿岸土地的所有人，各所有人均可合理使用，但不得对其他沿岸所有人造成不合理的妨碍，家庭用途优先于商业用途，水权不能与土地分离。先占原则下，水权属于最先把水用于有益用途的人，与土地是否临水无关，取得在先的权利优先，水权可以单独转让。 / Under the riparian doctrine, water rights belong to the owners of land bordering the watercourse; each may make reasonable use of the water so long as the use does not unreasonably interfere with other riparian owners, and domestic uses prevail over commercial ones. Under the prior appropriation doctrine, rights are acquired by putting water to a beneficial use, regardless of land ownership; priority in time gives priority in right, and the right may be transferred apart from the land.
+      [图 tree] 水权规则的体系
+    #### 沿岸权原则
+      [图 ladder] 沿岸权原则下的用途顺序
+      [例] 上游工厂与下游农场
+      [例] 用水在先的下游工厂
+    #### 先占原则
+      [例] 不临河的工厂
+      [表] 沿岸权原则与先占原则（7 行：适用地区、权利归属、分配标准、用途、缺水时、不使用、与土地分离转让）
+    #### 地下水
+    #### 地表漫流水
+      [图 columns] 排除地表漫流水的三种规则
+      [易错点] 先辨认法域的制度：水权的题目先看题干设定的是沿岸权原则还是先占原则。沿岸权原则下只问使用是否合理、是否属于家庭用途，用水的先后不相干；先占原则下只问谁先把水用于有益用途，土地是否临水不相干。错误选项常把一种制度的标准搬到另一种制度里，例如在沿岸权法域说“先用水的一方优先”，或者在先占法域说“沿岸所有人优先”。
+      [加州] 加州：两种制度并存：加州同时承认沿岸权和先占权，称为加州原则（California doctrine），由 Lux v. Haggin（Cal. 1886）确立。不论权利的来源是哪一种，取水和用水都受合理而有益使用的限制，这一要求写在 Cal. Const. art. X, § 2 里。
+
+===== F-1.md =====
+# F 附着物 | Fixtures
+      导语：附着物（fixture）原本是动产（personal property），因安装在土地或建筑物上而成为不动产（real property）的一部分。一件物品是不是附着物，决定它是否随土地出售、是否落入土地上按揭（mortgage）的范围，以及租约（lease）或终身地产（life estate）结束时安装人（annexor）能否把它拆走。本章只有一节：先讲认定标准，再按安装人与土地的关系说明各方的权利，最后是附着物上的担保权益（security interest）和土地上的作物（crops）。租赁的类型见 C.1，终身地产见 A.5，按揭见 J。
+      [图 tree] 本章的结构 Fixtures
+    #### 分析顺序 | Order of Analysis
+      [图 flow] 附着物问题的分析顺序
+## F.1 附着物 | Fixtures
+      规则：附着物（fixture）是原为动产、因附着于土地或建筑物而成为不动产一部分的物品，随土地移转并受土地上的按揭约束。是否构成附着物，按安装人的客观意思判断，从物品的性质、附着方式、拆除造成的损害和为该不动产专门配置的程度推断。承租人为经营而安装的营业附着物是例外：拆除不造成实质损坏的，承租人可以在租赁结束前拆走，并应修复拆除造成的损坏。 / A fixture is a chattel so affixed to land that it has ceased to be personal property and has become part of the realty. Whether a chattel is a fixture depends on the annexor's objective intent, shown by the nature of the article, the manner of annexation, the damage removal would cause, and its adaptation to the land. Fixtures pass with the land, but a tenant may remove trade fixtures before the tenancy ends if removal causes no substantial damage and the tenant repairs any damage done.
+    #### 定义与后果 | Definition and Consequences
+    #### 客观意思 | Objective Intent of the Annexor
+    #### 判断因素 | Factors Showing Intent
+      [图 columns] 推断客观意思的四项因素
+    #### 推定附着 | Constructive Annexation
+    #### 附合 | Accession
+    #### 安装人与土地的关系 | Relationship of the Annexor to the Land
+      [图 ladder] 认定为附着物的倾向
+    #### 当事人的约定 | Agreement of the Parties
+      [例] 没有看过租约的新出租人
+    #### 出卖人与买受人 | Seller and Buyer
+      [图 columns] 合同未列明时住宅里的常见物品
+      [例] 出售住宅时未列明的物品
+    #### 按揭人与按揭权人 | Mortgagor and Mortgagee
+      [例] 按揭之后安装的锅炉
+    #### 承租人与营业附着物 | Tenants and Trade Fixtures
+      [例] 住宅承租人的书架与整体衣柜
+    #### 拆除权的限制 | Limits on the Tenant's Right of Removal
+      [图 flow] 承租人能否拆走自己安装的物品
+      [例] 咖啡馆的展示架、烘焙机与石材台面
+      [例] 口头十年租约期满后的拆除
+      [图 timeline] 口头十年租约与设备的拆除
+      [表] 承租人安装的三类物品（4 行：含义、判断依据、归属ownership、承租人能否拆走removal）
+    #### 终身地产人安装的物品 | Annexations by a Life Tenant
+      [例] 终身地产人的水晶吊灯
+      [图 columns] 拆除期限随权益的类型而不同
+    #### 被许可人与侵入者 | Licensees and Trespassers
+      [例] 误建在邻地上的车库
+    #### 附着物上的担保权益 | Security Interests in Fixtures
+      [例] 不用工具就能拆下的货架
+    #### 担保权益优先的情形 | When the Security Interest Has Priority
+      [图 flow] 设备出卖人与按揭权人的顺位
+    #### 担保权人的拆除与赔偿 | Removal and Reimbursement
+      [例] 中央空调与在先的按揭
+      [图 relation] 在先的按揭与设备上的担保权益
+    #### 土地上的作物 | Crops and Emblements
+      [表] 土地上作物的归属（4 行：自然生长的草木fructus naturales、人工耕作，定期租赁tenancy for years、人工耕作，租期不确定，因承租人过错终止、人工耕作，租期不确定，终止非因承租人过错）
+      [例] 逐月租赁终止后的南瓜
+      [例] 租期届满时未成熟的冬小麦
+      [易错点] 以固定方式判断营业附着物：选择题中常见的错误选项是“货架用螺栓固定在墙上，所以已成为附着物，承租人不得拆走”（because the shelves were bolted to the wall, they became fixtures）。营业附着物能否拆走，看的是拆除会不会对建筑造成实质损坏，不看物品是不是用螺栓、底座
+      [易错点] 把租期理解为租约写明的期限：营业附着物须在租赁结束前拆走，这里的租赁指实际存续的租赁关系。口头长期租约因违反反欺诈法而转为周期性租赁，或者期满后出租人继续收租（accepted rent after the term expired）而成立周期性租赁的，拆除权一直延续到该周期性租赁终止。不能因为原定的期限已过，就认为设备归了出
+      [易错点] 先看约定，再看附着程度：租约或买卖合同对某件物品的归属或拆除有明文约定（an express provision on removal）的，按约定处理，螺栓拧得多紧、是否嵌入、是否定做都不再重要。常见的错误是跳过约定，直接分析附着的程度。只有在没有约定时，才按安装人与土地的关系适用默认规则：出租人与承租人之间看拆除是否造成
+      [易错点] 所有人安装与承租人安装：同一件物品，安装人不同，结论可以相反。所有人自己安装的吊扇、嵌入式烤箱，在合同没有约定时随房屋归买受人，因为所有人通常是为了永久使用。商业承租人安装的炉灶、理发椅、货架和霓虹灯招牌即使钉在墙上或地上，也是营业附着物，可以在租赁结束前拆走。错误的选项往往只看固定的方式，不问物品是谁装的（who ann
+      [易错点] 不是附着物时不必比较顺位：在先的按揭权人与设备出卖人争一件设备时，第一步是判断设备是不是附着物。设备不用工具就能拆下搬走、没有并入建筑的，不是附着物，不动产按揭不及于它，设备出卖人直接胜出。只有设备已经成为附着物，才需要看它是不是购置款担保权益、附着物登记是否在 20 天内完成（a fixture filing within
+      [易错点] 终身地产终止之后的拆除：终身地产人去世后，剩余地产权人常主张终身地产已经终止，屋内固定的一切都归自己。这一主张不成立：终身地产人没有永久附着的意思、拆除又不造成实质损坏的，遗产代理人在其去世后的合理期间内（within a reasonable time after the life tenant's death）仍可拆走
+      [易错点] 定期租赁与作物原则：作物原则只保护租期不确定的承租人和终身地产人。定期租赁的承租人明知到期日（knew when the term would end），仍然种下期满后才成熟的作物，期满未收割的归出租人。租期不确定的承租人在收到终止通知之后才播种，或者租赁因其违约而终止的，同样不受保护。 / Emblements pr
+      [加州] 加州民法典的规定：加州以成文法规定附着物。Cal. Civ. Code § 660 列举了附着的方式：以根系长在土地上，嵌入土地，永久地置于土地之上，或者用水泥、灰泥、钉子、螺栓、螺钉永久固定在上述物上。法院在个案中仍综合附着方式、对不动产用途的适配和安装人的意思三项因素，以意思为主。 / 把自己的物品附着在他人土地
+      [补充] 与中国法的对照
+
+===== G-1.md =====
+# G 时效取得 | Adverse Possession
+      导语：时效取得（adverse possession）是指占有人未经所有人准许而占有他人的土地，占有的方式和持续的时间都符合法律要求时，依法取得该土地的产权。本章先讲占有必须具备的五项要件和期间的起算，再讲前后占有人的期间合并、期间届满时取得的产权和权利外观对取得范围的影响，最后讲所有人无行为能力、将来权益、共有、已分离的矿产权和政府土地几种特殊情形。以同样的方式取得使用权而不是所有权的，是时效地役权，见 E.1(b)；可废止地产终止之后期间的起算，见 A.6。
+      [图 tree] 本章的结构
+    #### 制度的依据
+    #### 分析顺序
+      [图 flow] 时效取得的分析顺序
+      [补充] 与中国法的对照
+## G.1 时效取得 | Adverse Possession
+      规则：占有人未经所有人准许，实际、公开而显著、排他地占有他人的土地，并且持续满成文法规定的期间的，期间届满时依法取得该土地的产权。期间从全部要件具备之日起算。多数州不问占有人的主观认识，误以为土地属于自己和明知土地属于他人，都可以成立。 / A possessor acquires title to another's land by adverse possession when the possession is actual, open and notorious, exclusive, continuous for the statutory period, and hostile, meaning without the owner's permission. Under the majority rule the possessor's state of mind is irrelevant. When the period expires, title vests in the possessor by operation of law.
+      [图 elements] 时效取得的要件
+    #### 法定期间与起算
+    #### 实际占有
+      [例] 不能建筑的沙砾地
+    #### 公开而显著
+      [例] 伸到邻地下方的溶洞
+    #### 排他
+      [例] 共同占有的两人
+    #### 持续
+      [图 columns] 占有的持续与中断
+      [例] 出国一年与托人代种
+      [例] 每年停机检修的水厂
+    #### 敌意
+      [图 columns] 敌意的三种标准
+      [例] 看错图纸的篱笆
+      [例] 经所有人同意的借用
+      [表] 经准许开始的占有何时转为敌意（4 行：承租人、被许可人、共有人、转让后留在土地上的授予人）
+      [例] 租期届满后的承租人
+    #### 善意、权利外观与缴税
+      [易错点] 所有人的不知情与沉默：选择题中常见的错误选项是“所有人住在外地，不知道有人占有，期间不起算”，或者“所有人从未表示反对，占有不具敌意”。公开而显著只要求占有足以被合理的所有人发现，不要求所有人实际知情。敌意以所有人没有准许为前提，所有人的沉默不是准许，也不使期间停止。
+      [易错点] 从借用、租赁开始的长期占有：事实写明占有始于借用、租赁或者看管的，年数再长也不成立时效取得，除非占有人后来明确否认所有人的权利并让所有人知道。分析时先看占有是怎样开始的，再计算年数。
+      [易错点] 中断之后的年数：占有中断以后，不能把中断前后的年数相加，也不是从总年数里扣除空档。中断使此前的年数全部作废，期间从重新占有之日另行起算；所有人在那一天是否未成年或者无行为能力，也要重新判断（见 G.2）。
+      [易错点] 把善意、缴税或契据当作要件：选项称“占有人明知土地属于他人，不能取得产权”“占有人从未缴税，不能取得产权”或者“占有人没有契据，不能取得产权”的，按多数规则都不正确。只有题目给出的成文法写明这些要求时，才需要检查。
+      [加州] 加州：五年期间与缴税：加州的法定期间为 5 年（Cal. Code Civ. Proc. §§ 318, 321）。除实际、公开、排他、持续、敌意的占有之外，占有人还必须证明自己或者前手在这五年内按时缴清了对该土地征收的全部州、县、市税款，并以县税务机关的核证记录证明（Cal. Code Civ. Proc. § 325
+      [补充] 地界争议的其他依据
+  ### G.1(a) 期间合并、所得产权与推定占有 | Tacking, Title Acquired, and Constructive Possession
+      规则：前后占有人之间有承继关系的，各自的占有期间合并计算。期间届满时，占有人依法取得一项新的产权，不需要判决，范围以实际占有的土地为限。占有人依权利外观进入并实际占有其中相当一部分的，推定占有文书所描述的整块土地。 / Successive adverse possessors may tack their periods of possession if they are in privity, that is, if possession passed from one to the next by a voluntary transfer such as a deed, will, or descent. When the period expires the possessor acquires a new title by operation of law to the land actually possessed. A possessor who enters under color of title and actually occupies a significant part of the tract described is in constructive possession of the whole.
+    #### 期间合并
+      [图 flow] 前后占有人的期间能否合并
+      [例] 遗嘱承接的占有
+      [例] 强占前手的人
+      [例] 契据没有描述的地带
+    #### 所得产权
+      [例] 期满之后的强占与口头放弃
+      [图 timeline] 农场的产权归属（法定期间 10 年）
+    #### 推定占有
+      [图 nest] 权利外观与取得的范围
+      [例] 伪造契据与四十英亩
+      [图 flow] 推定占有的条件
+      [例] 从未去过的谷仓地
+      [例] 无效契据与偶尔打猎
+      [表] 两块争议土地的比较（4 行：书面文件、使用方式、持续与排他、结论）
+      [易错点] 权利外观的作用：权利外观不是时效取得的要件，也不能代替占有。它只在一个问题上起作用：占有人实际占有了文书所描述土地的一部分时，把取得的范围扩大到整块土地。持有无效的契据而没有实际、持续地占有其中任何部分的，什么也得不到；没有任何文书而具备全部要件的，照样取得实际占有的部分。
+      [易错点] 期间届满之后的事件：题目在期间届满之后又写占有人搬走、被人赶走或者向原所有人口头认错的，这些事实不改变产权的归属。占有人在届满时已经依法取得产权，此后要使产权易主，须有符合反欺诈法的书面转让、遗嘱或者继承，或者另一次完整的时效取得。
+      [易错点] 取得产权与产权适销：占有人在期间届满时已经是所有人，但在确权判决作出之前，他的产权没有登记可以佐证。他出卖土地时，买方可以以产权不适销为由拒绝受让；这并不说明他没有产权（见 H.3(a)）。
+      [加州] 加州：有无书面依据与占有的范围：加州成文法按占有人有无书面依据区分取得的范围。依书面文件或者法院判决主张产权的，持续占有文件所载土地的一部分，即视为占有文件所载的全部土地；但土地已经分成若干地块的，占有其中一块不视为占有其他地块（Cal. Code Civ. Proc. § 322）。没有书面依据的，只有实际占有的部分视为时效占有
+## G.2 时效取得的特殊情形 | Special Cases of Adverse Possession
+      规则：期间只对当下有权请求占有并且能够起诉的人进行。所有人在占有开始时未成年或者无行为能力的，期间依成文法中止或者延长，事后发生的障碍不予考虑。对将来权益人，期间自其权益变成现实的占有权时起算；共有人之间，自一方剥夺另一方的占有时起算。占有地表不及于进入之前已经分离的矿产权；政府所有的土地不能时效取得。 / A disability of the owner, such as minority or mental incapacity, extends the period only if it existed when the adverse possession began. The period does not run against the holder of a future interest until the interest becomes possessory, nor against a cotenant until ouster. Possession of the surface does not reach mineral rights severed before entry, and government land cannot be acquired by adverse possession.
+      [图 columns] 特殊情形涉及的四个问题
+    #### 所有人无行为能力
+      [图 flow] 所有人有法定障碍时期间的计算
+      [例] 宽限期的计算
+      [例] 出国一年之后的无行为能力
+      [图 timeline] 中断之后重新判断障碍（法定期间 21 年）
+    #### 将来权益人
+      [例] 改向继承人交租的承租人
+      [图 relation] 终身地产结束之后占有归属于谁
+      [例] 公园改建停车场
+    #### 共有人
+      [例] 独住十五年的共有人
+    #### 已分离的矿产权
+      [表] 矿产权分离的时间与取得的范围（3 行：尚未分离，与地表同属一人、进入之后才分离、进入之前已经分离）
+      [例] 出售采煤权之后
+    #### 政府土地
+      [例] 州有林地上的木屋
+      [易错点] 事后的障碍与障碍的接续：选项称“所有人后来精神失常，期间中止”或者“所有人去世，继承人尚未成年，期间中止”的，都不正确。只有占有开始时已经存在的障碍才延长期间；后来发生的障碍和继承人自身的障碍都不予考虑，也不能接在原有的障碍之后。
+      [易错点] 占满期间不等于取得全部权利：占有人占满法定期间，取得的只是期间所对抗的那个人的权利。终身地产存续期间占满期间的，剩余地产权和复归权不受影响；只占有地表的，得不到进入之前已经分离的矿产权；共有人没有剥夺占有的，得不到其他共有人的份额。
+      [易错点] 签订矿产租约不是占有矿产：占有地表的人与钻井公司签订矿产租约，公司尚未动工的，占有人对矿产没有任何实际占有。对已经分离的矿产权，期间要到实际开采或者钻井时才起算。
+      [加州] 加州：障碍的上限与公有土地：所有人在诉因产生时未成年或者无行为能力的，障碍存续的时间不计入 5 年的期间，但不计入的时间最长为 20 年；障碍消除或者该人去世后，应当在 5 年内起诉（Cal. Code Civ. Proc. § 328）。 / 属于州或者其他公共机构的土地，以及公用事业单位供公共使用的财产，占有多久都不能依时
+
+===== H-1.md =====
+# H 土地买卖 | Land Sale Contracts
+      导语：土地买卖分两步完成：双方先签订买卖合同，经过一段待履行期间（executory period），再在交割（closing）时以契据移转产权。本章按交易的先后展开：合同的书面要求及其例外，卖方的适销产权担保，待履行期间土地毁损的风险，履行期限，违约救济与定金，最后是房屋质量方面的建造人担保和卖方披露义务，以及经纪人的佣金。契据、产权担保和登记见 I，按揭和分期付款土地买卖合同见 J。
+      [图 timeline] 土地买卖的四个时点与本章各节
+    #### 交易的过程
+    #### 交割这一分界
+      [表] 交割前后的请求依据（4 行：产权瑕疵、房屋的物理缺陷、意外毁损、一方不履行）
+    #### 分析顺序
+      [加州] 本章涉及的加州规定：加州在下列问题上有自己的成文法规定，分别在相应的节里说明：
+      [补充] 与中国法的对照
+## H.1 土地买卖合同的要件与合并原则 | Land Sale Contract Requirements and the Merger Doctrine
+      规则：土地买卖合同受反欺诈法约束：要强制执行，须有书面凭证载明当事人、土地和价款，并由被请求履行的一方签字。交割时买方接受契据的，合同中有关产权的约定并入契据，此后买方就产权瑕疵只能依契据中的担保请求；与产权无关的独立允诺和欺诈请求不受影响。 / A contract for the sale of land is unenforceable under the statute of frauds unless it is evidenced by a writing that identifies the parties, describes the land, states the price, and is signed by the party to be charged. Under the merger doctrine, once the buyer accepts the deed at closing, the contract provisions relating to title merge into the deed, and the buyer may sue only on the deed covenants; collateral promises and fraud claims survive the closing.
+      [图 elements] 可以强制执行的土地买卖合同
+    #### 反欺诈法的适用范围
+    #### 书面凭证
+    #### 必要条款
+      [例] 餐巾纸上的字条
+      [例] 位置待定的一百英亩
+    #### 被请求方的签字
+      [例] 两封电子邮件
+    #### 对价与定金
+    #### 订立、变更与解除
+      [表] 反欺诈法对四种行为的要求（4 行：订立买卖合同、变更合同、交割前合意解除、交割后把土地退回卖方）
+      [例] 交割前的口头解除
+      [例] 交割后撕毁契据
+    #### 欠缺书面的效果
+    #### 合并原则
+      [图 timeline] 交割前后的请求依据
+      [例] 交割半年后发现的地役权
+      [例] 只按合同起诉的投资人
+    #### 不因合并而消灭的请求
+      [图 columns] 合并原则的范围
+      [例] 交割后修围墙的允诺
+      [例] 不通公路的林地
+      [易错点] 交割后仍以合同为依据：选择题常见的错误选项是“买方胜诉，因为卖方违反了买卖合同默示的适销产权担保”，而事实里买方已经接受了契据。交割之后，产权问题只能依契据担保；买方接受的是放弃契据的，除非卖方有欺诈，否则没有救济。另一类错误选项走到相反的方向，说“合同已经并入契据，买方的一切请求都已消灭”，忽略了房屋物理状况、附随允诺
+      [易错点] 合并原则与地役权的混同：两者的英文都是 merger，内容没有关系。合并原则处理买卖合同与契据的关系，回答交割后还能不能依合同起诉。地役权的混同是指需役地与供役地的全部权益归于同一人，地役权因此消灭（见 E.4）。地产的合并（见 A.12）和按揭的混同（见 J.13）用的也是这个词。
+      [加州] 代理人签约须有书面授权：加州的反欺诈法规定，土地买卖合同由被请求方的代理人签署的，代理人的授权本身必须采用书面形式，并由本人签字（Cal. Civ. Code §§ 1624(a)(3)、2309）。经纪人只凭口头委托代卖方签下的买卖合同，不能对卖方强制执行。
+## H.2 反欺诈法的部分履行例外 | Part Performance Exception to the Statute of Frauds
+      规则：口头的土地买卖合同本来不能强制执行。买方已经依合同作出履行行为，而这些行为足以表明双方之间确有买卖合同的，衡平法院可以判令特定履行。多数州要求具备取得占有、支付价款、作出实质改良三类行为中的至少两类；只付了价款不够。 / Under the doctrine of part performance, a court of equity may order specific performance of an oral contract for the sale of land when the buyer's acts in reliance on the contract unequivocally indicate that the contract exists. Most states require at least two of the following: possession of the land, payment of all or part of the purchase price, and substantial improvements. Payment alone is not sufficient.
+      [图 flow] 口头土地买卖合同能否强制执行
+    #### 例外的根据
+    #### 三类履行行为
+      [图 columns] 三类履行行为
+      [例] 付款、入住并翻修
+      [例] 只汇了首付款
+    #### 行为与买卖合同的对应
+      [例] 继续付租的承租人
+      [例] 姐妹之间的口头买卖
+    #### 救济的范围
+      [例] 请求赔偿差价的买方
+    #### 卖方的请求
+      [易错点] 付清全款仍不构成部分履行：错误选项常说“买方已经支付了全部价款，因此合同可以强制执行”。付款的多少不改变结论：没有占有或实质改良相配合，付款可以用返还补救，不构成部分履行。买方可以要回价款，不能要求过户。
+      [易错点] 原有占有人的继续占有：题目中的买方原本就是承租人、共有人或者卖方的家庭成员时，“买方一直住在房屋里”不足以满足占有这一项。要找的是订立口头合同之后新出现、并且只能用买卖解释的行为。
+      [补充] 与中国法的对照
+## H.3 适销产权担保 | Covenant of Marketable Title
+      规则：除合同另有约定外，每一份土地买卖合同都默示卖方将在交割时移转适销产权，即合理谨慎的买方愿意接受、没有合理疑问、不致引发诉讼的产权。产权不必完美无缺；卖方签约时不必已有适销产权，交割时具备即可。 / Unless the contract provides otherwise, every contract for the sale of land contains an implied covenant that the seller will convey marketable title at closing. Marketable title is title reasonably free from doubt, which a reasonably prudent buyer would accept; it need not be perfect, but it must not expose the buyer to an unreasonable risk of litigation.
+      [图 flow] 卖方是否违反适销产权担保
+    #### 适销产权的标准
+    #### 判断的时点
+      [图 timeline] 适销产权担保的时间线
+      [例] 签约时土地还在第三人名下
+    #### 担保的排除与限定
+      [例] 约定以放弃契据过户
+    #### 依时效取得的产权
+      [例] 按揭、网上的主张和边角地
+      [易错点] 有效的产权与适销的产权：时效取得的期间届满，卖方取得的产权是有效的，可以对抗原所有人。但有效不等于适销：没有确权判决，卖方不能强迫买方接受这样的产权。选择题中“卖方胜诉，因为时效期间已经届满，卖方是土地的所有人”是常见的错误选项。
+    #### 适销产权担保与契据担保
+      [表] 适销产权担保与三类契据的担保（4 行：来源、起作用的期间、担保的范围、发现瑕疵的后果）
+  ### H.3(a) 不适销的情形与买方的选择 | Unmarketable Title and the Buyer's Options
+      规则：产权链有缺陷，或者土地上存在买方没有同意承受的负担，产权即不适销。卖方到交割时仍不能补正的，买方可以拒绝交割、撤销合同并取回定金，也可以放弃瑕疵、照约交割；卖方不得以自己的产权有瑕疵为由拒绝履行。 / Title is unmarketable if there is a defect in the record chain of title or an encumbrance that the buyer has not agreed to accept. If the seller cannot cure the defect by the time of closing, the buyer may rescind and recover the earnest money, or may waive the defect and close; the seller may not rely on a defect in the seller's own title to avoid the contract.
+    #### 两类瑕疵
+      [图 tree] 使产权不适销的两类瑕疵
+      [表] 常见事项与产权的适销性（11 行：按揭、金钱留置权，能用价款清偿、按揭、留置权，交割时无法清偿、他人的通行地役权、明显可见、为本地块服务的公用事业地役权、限制性契约、衡平地役、未到期的租约、依时效取得、未经确权的产权、可废止地产、重大的越界、土地没有通往公路的通道、毫无根据）
+    #### 按揭与金钱留置权
+      [例] 用价款清偿的按揭
+    #### 地役权、限制性契约、租约与越界
+    #### 分区条例、分区违规与建筑规范
+      [图 columns] 公法限制与产权的适销性
+      [例] 想建商场的买方
+      [例] 改建的车库和小区的限制
+      [易错点] 分区条例与限制性契约：两者的内容可以完全相同，都规定“只能用于独栋住宅”，结论却相反。分区条例是公法上的普遍限制，本身不影响适销性，只有现存的违规才影响。限制性契约是私人的权利负担，只要合同没有列明由买方承受，它的存在就使产权不适销。
+    #### 可废止地产与将来权益
+      [表] 地产的种类与产权的适销性（4 行：绝对的非限嗣继承地产、自动终止的可废止地产、附解除条件的可废止地产、受执行权益约束的可废止地产）
+      [例] 只能用于教会目的的土地
+    #### 登记的买卖合同与在后的判决留置权
+      [例] 登记在先的买卖合同
+      [图 timeline] 登记的买卖合同与在后的判决留置权
+    #### 买方的选择
+      [图 flow] 交割时产权仍有瑕疵：买方的选择
+      [例] 想反悔的卖方
+    #### 分期付款土地买卖合同
+      [图 timeline] 分期付款合同中交付适销产权的时点
+      [例] 第三年查出的按揭
+      [易错点] 卖方援引自己的产权瑕疵：“卖方胜诉，因为产权不适销，合同无法履行”是错误选项。产权不适销只使买方有权退出。买方愿意接受瑕疵时，卖方拒绝交割就是违约，买方可以请求特定履行。
+## H.4 违反适销产权担保的损害赔偿 | Damages for Breach of the Covenant of Marketable Title
+      规则：交割之前卖方不能移转适销产权的，买方可以撤销合同并取回已付的价款，可以请求特定履行并按瑕疵减价，也可以请求损害赔偿，数额一般是违约时的市价减去合同价，另加附带损失。交割之后，合同上的担保已经并入契据，买方只能依契据中的产权担保请求赔偿，数额以卖方收到的价款为限。 / If the seller cannot convey marketable title at closing, the buyer may rescind and recover the payments made, obtain specific performance with an abatement of the price, or recover damages measured by the difference between the market value of the land at the time of breach and the contract price, plus incidental damages. After closing, the buyer may sue only on the covenants in the deed, and recovery is limited to the purchase price received by the seller.
+      [图 tree] 产权瑕疵的救济：以交割为界
+    #### 交割之前的三种救济
+    #### 卖方善意时的赔偿范围
+      [图 columns] 卖方善意时的两种赔偿规则
+      [例] 交割前发现的通行地役权
+    #### 交割之后的契据担保
+      [表] 一般担保契据的六项产权担保（6 行：所有权担保（covenant of seisin）、转让权担保（covenant of right to convey）、无负担担保、安宁享用担保（covenant of quiet enjoyment）、担保条款（covenant of ）
+      [图 columns] 现时担保与未来担保
+      [例] 交割后才发现的通行地役权
+      [例] 交割后才发现的分区违规
+      [易错点] 差价公式的方向：卖方违约时，买方的损失是市价减合同价；买方违约时，卖方的损失是合同价减市价（见 H.8）。两个公式的方向相反，用的都是违约时的市价，不按签约时或者判决时的市价计算。
+      [易错点] 接受放弃契据之后：交割之前查出限制性契约、未经确权的时效产权等瑕疵的，买方可以拒绝交割并取回定金。交割之后才查出的，结论取决于契据：接受一般担保契据的买方可以依无负担担保等条款请求；接受放弃契据的买方，合同上的担保已经并入契据，契据里又没有担保，通常没有任何请求权。
+      [加州] 加州的赔偿范围：加州以成文法规定卖方不移转不动产时的赔偿范围：已付的价款，查阅产权和准备文件的费用，约定价款与违约时土地价值之间的差额，为进入土地所作准备的费用，经证明的间接损失，以及利息（Cal. Civ. Code § 3306）。1983 年修订之前，差价损失只在卖方恶意时才能请求；现行条文不再区分卖方是否善
+## H.5 衡平转换与风险负担 | Equitable Conversion and Risk of Loss
+      规则：土地买卖合同一经签订并可以请求特定履行，衡平法即把买方看作土地的所有人：买方取得衡平产权，属于不动产；卖方保留法定产权作为价款的担保，他的权益是收取价款的权利，属于动产。合同没有约定、也没有成文法的，多数州让买方承担待履行期间土地意外毁损的风险；少数州让卖方承担到交割之时，采用《统一买卖双方风险法》的州让卖方承担到法定产权或占有移转给买方之时。 / Under equitable conversion, once an enforceable land sale contract is signed, the buyer holds equitable title (real property) and the seller holds legal title as security for the price (personal property). Absent a contrary agreement or statute, most states place the risk of casualty loss before closing on the buyer. A minority leave it on the seller until closing; under the Uniform Vendor and Purchaser Risk Act, it stays on the seller until legal title or possession passes to the buyer.
+      [图 columns] 衡平转换之后双方的地位
+    #### 转换的前提与效果
+    #### 风险负担的三种规则
+      [图 columns] 风险负担的三种规则
+      [图 flow] 待履行期间房屋意外毁损：风险由谁承担
+      [例] 无条件签约后的雷击
+      [图 timeline] 雷击案的三个日期
+      [例] 贷款条件成就前的火灾
+      [例] 提前入住的买方
+    #### 保险
+      [例] 卖方撤销了火灾保险
+    #### 一方在交割前死亡
+      [图 relation] 一方在交割前死亡时权益的归属
+      [例] 交割前去世的卖方
+      [例] 付清价款后去世的买方
+      [图 timeline] 买方在交付契据前去世
+      [易错点] 占有和保险不改变多数规则的结论：“买方还没有入住，所以风险在卖方”“卖方是登记的所有人并且有保险，所以风险在卖方”，在多数规则下都是错误选项。多数规则只看合同在毁损时是否已经可以强制执行，买方是否占有、谁投了保险都不相干。占有只在题目给出《统一买卖双方风险法》一类成文法时才起作用。
+      [易错点] 取得全部不动产的人与卖房的价款：卖方签约后死亡，错误选项常把价款判给遗嘱中取得“全部不动产”的人，理由是卖方死亡时契据尚未交付，土地还在卖方名下。衡平转换在签约时已经发生，卖方留下的是收取价款的权利，按动产分配。买方死亡的情形正好相反：买方留下的是对土地的衡平产权，按不动产分配。
+      [加州] 加州采用《统一买卖双方风险法》：加州以成文法确定风险的归属（Cal. Civ. Code § 1662），合同另有明确约定的除外。法定产权和占有都没有移转给买方，标的物的全部或重大部分非因买方的过错毁损、或者被征收的，卖方不能强制执行合同，买方有权取回已付的价款。法定产权或占有已经移转给买方，标的物非因卖方的过错毁损、或者被征收的
+      [补充] 与中国法的对照
+
+===== H-2.md =====
+## H.6 履行期限 | Time for Performance
+      规则：土地买卖合同中，时间原则上不是合同要素。一方在约定的交割日没有履行，只要在此后的合理期间内提出履行，仍然可以请求对方履行合同，但应当赔偿迟延造成的损失。合同明示、订约时的情事表明，或者一方以合理通知限定了最后期限的，时间成为合同要素：届期不提出履行即构成重大违约，对方可以解除合同。 / Time is not of the essence in a land sale contract unless the contract so provides, the circumstances show that the parties so intended, or one party gives the other reasonable notice fixing a date for performance. A party who is late may still enforce the contract by tendering performance within a reasonable time after the closing date, but is liable for damages caused by the delay. When time is of the essence, failure to tender on the date fixed is a material breach that discharges the other party.
+      [图 flow] 交割日没有履行的后果
+    #### 交割日的默认效力
+      [例] 晚十天办妥的产权文件
+      [例] 交割日之后才继承到的农场
+      [图 timeline] 交割日之后取得产权的时间线
+    #### 履行的提出
+    #### 时间成为合同要素的途径
+      [图 elements] 时间成为合同要素的三种途径
+      [例] 写明时间是合同要素的合同
+      [例] 延期通知之后的车祸
+      [图 timeline] 以通知使时间成为合同要素
+    #### 时间是合同要素时的后果
+      [例] 晚了两周的共有人签字
+    #### 融资条件
+      [图 flow] 融资条件没有成就时的处理
+      [例] 三家银行都拒绝放贷
+    #### 与其他合同的比较
+      [图 columns] 三类合同对履行时间的要求
+      [易错点] 把交割日当作严格的期限：合同只写“8 月 19 日交割”，一方晚了几天，另一方宣布合同作废。选择题中“买方胜诉，因为卖方没有在约定的日期交割”是常见的错误选项。没有使时间成为合同要素的约定、情事或通知，逾期只是轻微违约，双方仍有合理的时间完成交割。
+      [易错点] 宽限不等于没有责任：时间不是合同要素，只说明迟延不足以让对方解除合同。迟延仍然是违约，迟延方须赔偿对方因此多付的利息、租金和仓储费。“卖方在合理期间内完成了交割，因此不负任何责任”的说法不对。
+      [易错点] 缺少交割日与缺少土地描述：书面合同没有写交割日的，法院推定在合理期间内履行，合同照样可以强制执行。书面没有写明卖的是哪一块地的，欠缺反欺诈法要求的必要条款，合同不能强制执行。两者都是“合同没写”，后果相反。
+      [易错点] 购买选择权的行使期限：本节的宽限只适用于双方已经受拘束的买卖合同。购买选择权（purchase option）须在约定的期限内、按约定的方式行使；期限届满，选择权即告消灭，不适用合理期间的宽限（见 C.14）。
+      [加州] 加州：迟延履行的成文规定：加州把这些衡平法规则写进了《民法典》，方向与通行规则一致。合同没有约定履行时间的，给予合理的时间（Cal. Civ. Code § 1657）。迟延可以用金钱完全补偿、合同又没有明示时间是合同要素的，债务人在到期之后仍然可以提出履行，同时提出相应的补偿（§ 1492）。一方因没有遵守合同条款而丧失权
+## H.7 特定履行 | Specific Performance
+      规则：每一块土地都被视为独一无二，金钱赔偿推定为不充分。土地买卖合同可以强制执行，原告已经履行或者准备好并有能力履行的，法院可以判令特定履行：卖方违约时判令其交付契据，多数州在买方违约时也判令其支付价款。卖方只能移转部分土地或产权的，买方可以请求特定履行并相应减价。土地已经移转给善意有偿买受人的，不能再判令交付土地，买方只能请求损害赔偿。 / Because each parcel of land is regarded as unique, damages are presumed inadequate, and a party to an enforceable land sale contract who has performed or is ready, willing, and able to perform may obtain specific performance. Most states grant the remedy to sellers as well as buyers. If the seller cannot convey all that was promised, the buyer may elect specific performance with an abatement of the price. Specific performance is unavailable once the land has been conveyed to a bona fide purchaser.
+      [图 elements] 请求特定履行的条件
+    #### 土地的独特性
+      [例] 继承之后的更高报价
+      [图 columns] 卖方事后取得产权的两种情形
+    #### 原告的履行与衡平法上的抗辩
+    #### 合同权利的转让
+      [图 relation] 买方转让合同权利之后的关系
+      [例] 地铁站开通后的商铺
+    #### 附减价的特定履行
+      [例] 十英亩中的两英亩
+    #### 卖方请求特定履行
+      [例] 户型相同的公寓单元
+    #### 土地已经移转给第三人
+      [图 flow] 卖方把土地另卖他人之后
+      [例] 转卖给不知情的第三人
+      [易错点] 买方的身份和用途：“买方是专业的投资人，买地只为转售，金钱赔偿足以补偿”通常是错误选项。土地的独特性是推定的，不因买方的职业和用途而改变；受让合同的投资人同样可以请求特定履行。
+      [易错点] 不洁之手针对的对象：不洁之手要求请求人本人在这笔交易中有不当行为。受让人明知卖方已经违约仍然受让合同，买方在地价上涨后坚持要求履行，都不是不当行为。卖方自己违约在先，更不能以此抗辩。
+      [易错点] 货物买卖中的特定履行：土地的独特性是推定的，货物则相反。货物的买方原则上只能请求金钱赔偿，货物独特或者有其他适当情形时，才可以请求特定履行（UCC § 2-716）。把土地买卖的推定套用到普通货物上是错误的。
+      [加州] 加州：金钱赔偿不充分的推定：加州以成文法确认了土地的独特性。违反不动产移转合同的，推定金钱赔偿不足以补偿；标的是请求人拟自住的独户住宅的，这一推定不可推翻，其他不动产的推定可以用证据推翻（Cal. Civ. Code § 3387）。被告没有得到充分的对价，或者合同对被告而言并非公平合理的，不得对其判令特定履行（§ 3391）
+      [补充] 与中国法的对照
+## H.8 土地买卖合同的违约救济与定金 | Remedies for Breach of Land Sale Contracts and Earnest Money
+      规则：土地买卖合同的一方违约的，对方可以在三种救济中选择：撤销合同并请求返还，特定履行，或者损害赔偿。损害赔偿按合同价与违约时市价的差额计算，另加附带损失和可以预见的间接损失。合同约定买方违约时定金归卖方的，只要定金的数额与订约时可以预见的损失合理相当，就是有效的约定违约金，卖方可以保留全部定金；数额过高的构成罚金，卖方只能保留相当于实际损失的部分。 / On breach of a land sale contract, the nonbreaching party may rescind and recover restitution, obtain specific performance, or recover damages equal to the difference between the contract price and the market value of the land on the date of breach, plus incidental and foreseeable consequential damages. A clause letting the seller keep the buyer's earnest money is enforceable as liquidated damages if the amount is reasonable in light of the loss anticipated at contracting; an excessive forfeiture is a penalty.
+      [表] 买卖双方的违约救济（4 行：撤销合同并返还、特定履行、损害赔偿、定金）
+    #### 三种救济的选择
+    #### 损害赔偿的计算
+      [图 elements] 损害赔偿的组成
+      [例] 卖方反悔不卖
+      [例] 半年后的低价转卖
+    #### 定金与约定违约金
+      [图 elements] 没收定金条款有效的条件
+      [图 ladder] 定金占价款的比例与没收条款的效力
+      [例] 5% 与 50% 的定金
+      [例] 一千美元的定金
+      [例] 转卖反而多卖了钱
+      [例] 买方去世后的一半价款
+      [图 flow] 买方违约时定金的归属
+    #### 合同没有约定定金的归属
+      [例] 只写抵作价款的定金
+    #### 返还与留置权
+    #### 交割争议的分析层次
+      [图 flow] 没有按期交割：分析的三个层次
+      [易错点] 转卖价与违约时的市价：差价损失按违约时的市价计算。卖方半年后低价转卖的，不能直接拿转卖价与合同价的差额当作损失。两个公式的方向也不能弄反：买方违约是合同价减市价，卖方违约是市价减合同价。
+      [易错点] 事后的损失与条款的效力：“卖方转卖时没有亏损，所以必须退还定金”是常见的错误选项。约定违约金的合理性按订约时判断，数额合理的定金不因卖方事后损失很小或者没有损失而退还。反过来，数额过高的定金也不因卖方确有一些损失而全部有效，卖方只能保留实际损失的部分。
+      [易错点] 一方死亡与没收条款：一方在交割前死亡，合同并不终止：买方死亡的，取得其不动产的人承受对土地的衡平产权；卖方死亡的，价款归取得其动产的人（见 H.5）。但由此得不出卖方可以依没收条款留下买方已付的全部款项。合同是否继续有效是衡平转换的问题，没收条款是不是罚金要另行判断，两个问题都要回答。
+      [易错点] 货物买卖中违约买方的预付款：货物买卖另有成文规则。合同没有约定违约金条款的，违约的买方可以取回预付款中超过法定数额的部分，法定数额是合同总价的 20% 与 500 美元两者中较小的一个（UCC § 2-718(2)，见 contracts:H.8）。这一规则不适用于土地买卖。
+      [加州] 加州：住宅买方的定金：加州以成文法规定不动产买卖中约定违约金条款的效力（Cal. Civ. Code §§ 1675–1678）。 / 买方违约时卖方的损失，是合同约定的应付数额超出土地对卖方的价值的部分，另加间接损失和利息（§ 3307）。卖方违约时的赔偿范围见 H.4。
+      [补充] 与中国法的对照
+## H.9 建造人默示担保 | Builder's Implied Warranties
+      规则：建造并出售新住宅的建造人、开发商，在出售时默示担保房屋的设计和施工合乎工艺标准，并且安全、适于居住。担保针对的是合理检查不能发现、在出售后合理期间内显现的潜在瑕疵，不问建造人是否知情、有无过失。多数州允许后手买受人直接向建造人主张，不要求双方有合同关系。 / A builder-vendor of a new home impliedly warrants that the home was designed and constructed in a reasonably workmanlike manner and is safe and fit for human habitation. The warranty covers latent defects that a reasonable inspection would not reveal and that appear within a reasonable time, regardless of the builder's knowledge or fault. In most jurisdictions it may be enforced by subsequent purchasers without privity of contract.
+      [图 elements] 建造人默示担保的适用条件
+    #### 担保的内容
+    #### 义务人与适用的房屋
+    #### 潜在瑕疵与合理期间
+    #### 救济
+      [例] 不知情的开发商
+    #### 后手买受人
+      [图 relation] 后手买受人对建造人的请求
+      [例] 转手之后开裂的水管
+      [例] 以放弃契据转手的新房
+    #### 担保的排除
+    #### 与相近制度的区别
+      [表] 三种容易混淆的担保（5 行：适用的交易、义务人、担保的内容、受保护的人、主要的救济）
+      [例] 六十年的老房子
+      [易错点] 名称相同的两种担保：题目里的 implied warranty of habitability 可能指两种制度：卖新房的建造人对买方负担的担保，或者出租人对住宅承租人负担的担保。判断的依据是交易的类型，即买卖还是租赁、新房还是二手房，不是担保的名称。
+      [易错点] 以担保契据主张房屋质量：一般担保契据的六项担保全部针对产权，包括进一步保证在内，没有一项涉及地基、屋顶或管道。“买方胜诉，因为卖方交付的是担保契据”在物理缺陷的题目里是错误选项。同理，前手用放弃契据转让，也不妨碍后手买受人向建造人主张质量担保。
+      [易错点] 向二手房卖方主张建造人默示担保：二手房的卖方明知排污管有隐蔽的毛病而不告知，买方胜诉的依据是卖方违反披露义务，不是建造人默示担保；后者只约束以建房售房为业的人。选择题常把这两个依据并列为选项，结论相同而理由不同，须选对理由。
+      [加州] 加州：默示担保与《修缮权法》：加州最高法院在 Pollard v. Saxe & Yolles Development Co. 中承认，建造人出售新建房屋时默示担保房屋的设计和施工合乎工艺标准；买方发现瑕疵后，应当在合理的时间内通知建造人。 / 2003 年 1 月 1 日以后出售的新建住宅，另适用《修缮权法》（Right to
+## H.10 卖方的披露义务与“as is”条款 | Seller's Duty to Disclose and “As Is” Clauses
+      规则：普通法实行买者自慎：卖方对房屋的物理缺陷没有披露义务，但须对虚假陈述和积极隐瞒负责。现在多数州要求住宅的卖方披露他明知的、买方经合理检查不能发现的重大瑕疵。明确的“as is”条款可以免除卖方单纯不披露的责任，不能免除欺诈性虚假陈述和积极隐瞒的责任。 / At common law the rule was caveat emptor: a seller of land had no duty to disclose defects but was liable for misrepresentation and active concealment. Most states now require a seller of residential property to disclose known material defects that a buyer could not discover by reasonable inspection. An "as is" clause may relieve the seller of liability for mere nondisclosure, but it does not protect a seller who makes a fraudulent misrepresentation or actively conceals a defect.
+      [图 ladder] 卖方的四种行为与责任
+    #### 买者自慎及其限制
+    #### 住宅卖方的披露义务
+      [图 elements] 住宅卖方负披露义务的条件
+      [例] 旱季看房
+      [例] 只告诉了自己的经纪人
+      [例] 冲水时渗出的污水
+    #### “as is”条款
+      [图 columns] “as is”条款的效力
+      [例] 加上“as is”条款之后
+      [例] 从未到过现场的卖方
+    #### 买方的救济
+      [例] 没有说出的停用令
+      [表] 不披露与两种错误的区别（3 行：虚假陈述或明知而不披露、共同错误（mutual mistake）、单方错误（unilateral mistake））
+    #### 物理缺陷的分析顺序
+      [图 flow] 房屋有物理缺陷时的请求依据
+      [易错点] 卖方胜诉的理由：二手房的卖方胜诉时，“买方已经验过房”和“卖方已经告诉了自己的经纪人”都不是正确的理由：验房不免除披露义务，向自己的代理人说明不是向买方披露。正确的理由通常是合同有明确的“as is”条款而卖方没有欺诈，或者卖方根本不知情。
+      [易错点] 产权担保与房屋状况：担保契据和合并原则处理的都是产权。交割后发现白蚁或漏水，买方拿到的是一般担保契据并不能帮助他，合并原则也不妨碍他：物理状况的请求既不来自契据担保，也不因接受契据而消灭。
+      [易错点] 披露义务以明知为前提：披露义务只及于卖方已经知道的瑕疵。卖方不知情的，即使瑕疵重大而隐蔽，即使合同没有“as is”条款，卖方也不违反披露义务。不问知情与否的只有建造人默示担保，而它只适用于新建住宅的建造人。
+      [加州] 加州：法定披露与“as is”条款：
+      [补充] 与中国法的对照
+## H.11 不动产经纪人与佣金 | Real Estate Brokers and Commissions
+      规则：不动产经纪人依挂牌协议为卖方寻找买方，是卖方的代理人，对卖方负信义义务。按传统的多数规则，除协议另有约定外，经纪人在挂牌期内促成一个准备好、有意愿并且有能力按卖方的条件买受的买方，佣金即已取得，交易最终没有交割也不影响；少数州要求实际交割，但因卖方的过错没有交割的除外。独家出售权协议下，房屋在挂牌期内售出的，即使买方是卖方自己找到的，经纪人也取得佣金。 / A real estate broker is the seller's agent and owes the seller fiduciary duties. Under the traditional majority rule, the broker earns the commission upon procuring, during the listing period, a buyer who is ready, willing, and able to buy on the seller's terms, even if the sale never closes; a minority of states requires a closing unless it fails through the seller's fault. Under an exclusive right to sell, the commission is due even if the owner finds the buyer.
+      [图 flow] 经纪人能否取得佣金
+    #### 经纪人的地位
+    #### 三种挂牌协议
+      [表] 三种挂牌协议（3 行：开放式挂牌（open listing）、独家代理（exclusive agency）、独家出售权（exclusive right to sell））
+      [例] 卖方自己找到的买方
+      [图 timeline] 挂牌期与佣金：卖方自己找到买方
+    #### 佣金取得的时点
+      [图 columns] 佣金取得时点的两种规则
+      [例] 签约后反悔的买方
+    #### 挂牌期满之后的出售
+      [例] 差一千美元的报价
+    #### 经纪人的信义义务
+      [图 relation] 经纪人隐瞒亲属买受与转售
+      [例] 经纪人的女儿
+    #### 双方代理与对买方的义务
+      [易错点] 独家代理与独家出售权：两种协议下卖方都不得另行委托其他经纪人，区别只在卖方自己找到买方的情形：独家代理协议下卖方不付佣金，独家出售权协议下照付全额。题目通常写明协议的名称，答案取决于这个名称。
+      [易错点] 交割晚于挂牌期满：按传统规则，佣金在挂牌期内促成买方或者签订买卖合同时取得，交割发生在期满之后不影响佣金。“交割时挂牌期已经届满，所以经纪人没有佣金”是错误选项。即使按实际交割规则，只要交易最终完成了交割，经纪人同样取得佣金。
+      [易错点] 足额成交与信义义务：“卖方拿到了挂牌价，没有损失，所以经纪人可以保留佣金”是错误的。丧失佣金是对违反忠实义务的制裁，不以卖方受到损失为要件。
+      [加州] 加州：书面委托与经纪人的义务：
+      [补充] 与中国法的对照
+
+===== I-1.md =====
+# I 产权移转：契据与登记 | Conveyancing: Deeds and Recording
+      导语：土地的产权通过契据（deed）从一个人移转给另一个人。本章前三节处理授予人与受让人之间的问题：契据是否有效并已交付，契据附带哪些产权担保，授予人转让了自己尚未拥有的土地、事后才取得产权时如何处理。其后三节处理第三人：同一块土地先后转让给不同的人时，依产权链、登记法和善意有偿买受人规则决定谁优先。最后两节是产权保险和以遗嘱移转不动产。交割之前买卖合同阶段的规则见 H，按揭见 J。
+      [图 tree] 本章的结构
+    #### 分析顺序
+      [图 flow] 同一块土地先后转让给甲和乙：乙能否优先
+    #### 登记法概览
+      [表] 同一组事实在三类登记法下的结果（3 行：乙不知情；甲 5 月 8 日登记，乙 5 月 10 日登记、乙不知情；乙 5 月 6 日登记，甲 5 月 8 日登记、乙知情；乙 5 月 6 日登记，甲 5 月 8 日登记）
+      [图 columns] 三种通知
+      [加州] 加州的登记法：加州采用善意竞先型登记法（Cal. Civ. Code § 1214）：在先的转让没有登记的，不能对抗此后善意、支付了有价值的对价并且自己的文件先行适当登记的买受人或按揭权人（详见 I.5）。MBE 的题目通常直接给出法条，应当按所给法条的措辞判断它属于哪一类。
+      [补充] 与中国法的对照
+## I.1 契据的要件 | Requirements for a Valid Deed
+      规则：契据是授予人把土地上的权益移转给受让人的书面文件。有效的契据须为书面并由授予人签字，能够确定授予人、受让人和土地，并含有表示转让的用语；契据经交付并为受让人接受，产权即移转。对价、受让人的签字、公证确认和登记，都不是契据在双方之间生效的要件。 / A deed is valid if it is in writing, is signed by the grantor, identifies the grantor and the grantee, adequately describes the land, and contains words expressing a present intent to convey. Title passes when the deed is delivered and accepted. Consideration, the grantee's signature, acknowledgment, and recording are not required for the deed to be effective between the parties.
+      [图 elements] 契据移转产权的要件
+    #### 契据的作用
+    #### 书面与授予人签字
+      [例] 只有买方签字的契据
+    #### 当事人的确定
+      [表] 受让人和土地的描述是否足够确定（2 行：受让人、土地）
+      [例] 尚未设立的公司
+      [例] 共同受让人之一已故
+      [图 relation] 共同受让人之一已故时的法定产权
+      [例] 登记在已故之人名下的公寓楼
+      [图 relation] 受让人先已死亡的契据
+      [例] “我的好朋友们”
+    #### 土地的描述
+      [图 ladder] 描述互相矛盾时的取舍顺序
+      [例] 距离与界标不符
+      [例] 山坡南边的一小块地
+    #### 转让用语
+    #### 对价与登记
+      [表] 对价在不同场合的作用（5 行：土地买卖合同、以契据移转产权、主张登记法的保护、已经履行完毕的赠与、货物买卖中商人的确定要约、合同的修改）
+      [例] 写明已收价款而实际未付
+    #### 无效契据与可撤销契据
+      [图 columns] 无效契据与可撤销契据
+      [例] 夹在税务文件里的契据
+      [图 relation] 事实欺诈之下的产权流向
+      [例] 受骗低价卖出的农场
+      [易错点] 把未付价款或未登记当作契据无效：选择题中常见的错误选项是“买方分文未付，所以契据无效”或者“受让人没有登记，所以产权没有移转”。两者都不对。价款未付是债务问题，授予人只能请求支付；没有登记只影响受让人与后来的第三人之间的顺位。
+      [易错点] 名义对价与契据的效力：契据写明对价为 1 美元，不使契据无效，赠与本来就不需要对价。名义对价的后果在另一处：受让人不是有偿买受人，不能主张登记法的保护。题目中一条转让链条全部落空，原因通常是源头的契据没有交付或者出于伪造，不是对价太少。
+      [易错点] 登记不能补救无效的契据：契据经过公证并登记，只产生已经交付的推定。受让人已故、受让人无法确定、签名出于伪造的，登记之后契据仍然无效。判断时先检查形式要件，再看交付。
+      [易错点] 付款人与法定产权：数名受让人中有一人在交付前已经去世，题目又说明全部价款由在世的受让人支付。问法定产权的归属时，在世的受让人仍然只取得契据给他的那一份，已故者的份额留在授予人手里，不因谁付了钱而改变。
+  ### I.1(a) 转让意思与契据交付 | Intent to Convey and Delivery of a Deed
+      规则：契据经交付才生效。交付取决于授予人的意思：授予人以言词或行为表明，要让这份契据现在就发生移转权益的效力。把契据递到受让人手里既不是必要条件，也不是充分条件。契据直接交给受让人的，多数州不承认口头附加的条件；条件只能写进契据，或者通过把契据交给第三人托管来设定。交付并经受让人接受后，产权移转即告完成，退还或毁掉契据不能使产权回转。 / A deed takes effect only upon delivery. Delivery requires words or conduct showing the grantor's present intent that the deed be operative to transfer an interest in the land; physical transfer of the instrument is neither necessary nor sufficient. In most states, an oral condition attached to a deed handed directly to the grantee is disregarded. Once the deed is delivered and accepted, title passes, and returning or destroying the deed does not revest title in the grantor.
+      [图 flow] 契据的去向与交付
+    #### 现在生效的意思
+      [例] 保留终身居住权的契据
+    #### 交付的推定
+      [例] 出国前交人登记的赠与契据
+      [例] 从抽屉里偷走的契据
+      [图 timeline] 被偷走的契据：每一步的效力
+    #### 直接交给受让人时的条件
+      [例] 尾款付清才算数
+      [例] “等我死后再去登记”
+      [例] 附信写明去世时才生效
+      [图 timeline] 附信否定了现在生效的意思
+    #### 交给第三人
+      [图 columns] 契据交给第三人的三种情形
+      [例] 交给产权公司托管的契据
+      [例] 托管期间卖方去世
+      [图 timeline] 托管中的溯及规则
+      [例] 托管人提前交出契据
+    #### 以授予人死亡为条件的托管
+      [例] 请朋友代侄子收下
+      [例] 交给自己的律师保管
+      [例] 不可取回的死亡托管
+      [表] 以授予人死亡为条件的几种安排（6 行：把无条件的契据亲手交给受让人，口头说“我死后再去登记”、契据写明“于授予人死亡时生效”，交给受让人、交给独立的第三人，指示死后转交，没有保留取回权、交给第三人或自己的律师，保留取回或更改指示的权利、寄给受让人，附信说明“我去世时契据才生效”）
+    #### 接受
+    #### 交付完成后的效果
+      [例] 退还并撕毁的契据
+    #### 契据、死因赠与和遗嘱
+      [表] 契据、死因赠与和遗嘱的比较（4 行：可以处分的财产、生效时间、能否撤销、形式）
+      [例] 手术前赠与的果园
+      [易错点] 退还或撕毁契据：“受让人把契据还给了授予人”“授予人当面撕毁了契据”在选择题里常被写成产权回转的理由。交付完成之后，契据这张纸的去向与产权无关，产权回转只能靠受让人另立新契据。
+      [易错点] 直接交付时的口头条件：契据已经交到受让人本人手里，授予人口头说的“尾款付清才算数”“等你毕业才生效”都不生效。授予人想让条件有效，应当把条件写进契据，或者把契据交给第三人托管。同样的话如果是授予人把契据锁在自己抽屉里时说的，结论相反：契据没有离开授予人的控制，没有交付，条件日后成就也不使契据自动生效。
+      [易错点] 保留取回权与“撤销”：授予人把契据交给自己的律师，交代“我死后拿去登记，除非我另有指示”，后来又立遗嘱把土地给了别人。土地归遗嘱受益人，理由是契据从未交付，不是遗嘱撤销了契据。反过来，契据已经有效交付的，后立的遗嘱不能把土地给别人。
+      [易错点] 源头没有交付时的下游转让：题目有时在一份未交付的契据之后安排一连串转让：受让人的配偶偷偷登记，再通过中间人转让以切断联合共有，或者转卖给支付了对价的第三人。源头的契据无效，其后的每一步都没有可以移转的产权，不必逐一分析下游的规则。
+      [加州] 可撤销的死亡时移转契据：普通法不承认生前可以撤销、到死亡时才移转产权的契据。加州以成文法设了例外：住宅的所有人可以签署可撤销的死亡时移转契据（revocable transfer on death deed，Cal. Prob. Code § 5600 以下），指定受益人在自己死亡时取得房产。这种契据须符合法定的形式，其中
+## I.2 三类契据 | Three Types of Deeds
+      规则：契据按授予人所作的产权担保分为三类。一般担保契据担保产权没有瑕疵，不论瑕疵产生于授予人持有期间还是更早；特别担保契据只担保授予人自己持有期间没有造成瑕疵；放弃契据不作任何担保，只移转授予人实际拥有的权益。三类契据移转产权的效力相同，区别在于受让人事后发现产权瑕疵时，能否向授予人请求赔偿。 / Deeds are classified by the covenants of title they contain. A general warranty deed warrants against all defects in title, whether they arose before or during the grantor's ownership. A special warranty deed warrants only against defects arising by, through, or under the grantor. A quitclaim deed contains no covenants and conveys only whatever interest the grantor has.
+      [图 flow] 买方发现产权瑕疵后的请求依据
+    #### 产权担保的性质
+    #### 三类契据的比较
+      [表] 三类契据的比较（7 行：担保的内容、前手造成的瑕疵、授予人自己造成的瑕疵、移转产权的效力、契据禁反言（见 I.3）、受让人能否成为善意有偿买受人、常见的使用者）
+      [易错点] 把担保当作顺位规则：持有一般担保契据，不能使受让人在与在先权利人的冲突中胜出；持有放弃契据，也不使受让人在登记法下处于不利地位。担保回答的是输了之后能否向授予人索赔，登记法回答的是谁优先。
+      [加州] 加州的授予契据：加州的住宅交易通常使用授予契据（grant deed）。依 Cal. Civ. Code § 1113，契据使用 grant 一词移转非限嗣继承地产的，除契据另有限制外，默示授予人作出两项担保，并且只有这两项：授予人此前没有把同一地产或其中的任何权益转让给他人；该地产在契据签署时没有授予人本人或经由
+  ### I.2(a) 一般担保契据 | General Warranty Deeds
+      规则：一般担保契据含有六项产权担保，担保的范围及于土地的全部历史。所有权担保、转让权担保和无负担担保是现时担保，只可能在契据交付时违反，多数州不随土地移转。担保条款、安宁享用担保和进一步保证是未来担保，随土地移转给后手受让人；前两项在持有优先产权的第三人实际或推定地驱逐受让人时违反，进一步保证在授予人拒绝补全产权时违反。 / A general warranty deed contains six covenants of title covering defects arising at any time. The present covenants (seisin, right to convey, against encumbrances) are breached, if at all, when the deed is delivered and in most states do not run with the land. The future covenants (warranty, quiet enjoyment, further assurances) run with the land; the first two are breached only when the grantee is actually or constructively evicted by a holder of paramount title.
+      [图 columns] 一般担保契据的六项担保
+    #### 三项现时担保
+      [例] 只有一半份额的授予人
+    #### 三项未来担保
+    #### 违反的时点与诉讼时效
+      [图 timeline] 两类担保的违反时点与时效
+      [例] 十五年后才发现的矿产权
+    #### 后手受让人的请求权
+      [例] 前手的按揭与两类担保
+      [图 relation] 前手的按揭与后手的请求权
+      [例] 中间夹着一份放弃契据
+    #### 只担保合法的产权主张
+      [例] 邻居败诉后的律师费
+    #### 只担保产权
+      [例] 白蚁与没有出路的地块
+    #### 损害赔偿
+      [表] 违反各项担保的赔偿（4 行：所有权担保、转让权担保、无负担担保、担保条款、安宁享用担保、进一步保证）
+      [例] 升值与改良不在赔偿之列
+      [易错点] 后手以现时担保起诉最初的授予人：题目的典型结构是：甲以一般担保契据卖给乙，土地上有前手留下的按揭；乙转卖给丁；丁因银行止赎失去土地后起诉甲。丁以无负担担保起诉，在多数州不能成立，因为这项担保不随土地移转；丁以担保条款或安宁享用担保起诉，则可以成立。选项之间的差别往往只在所依据的担保不同。
+      [易错点] 优先产权存在不等于违反未来担保：受让人查出土地上有他人的优先产权，但对方尚未主张，受让人的占有没有受到干扰。此时担保条款和安宁享用担保还没有违反；现时担保虽然在交付时已经违反，却可能已过时效。
+      [易错点] 胜诉之后向卖方索要律师费：受让人打赢了第三人提起的产权诉讼，再向授予人请求偿付律师费的，不能成立。第三人的主张不合法，说明授予人交付的产权没有瑕疵。
+  ### I.2(b) 特别担保契据 | Special Warranty Deeds
+      规则：特别担保契据的授予人只担保自己持有土地期间没有造成产权瑕疵：没有把同一地产另行转让给他人，也没有在土地上设定负担。授予人取得土地之前已经存在的瑕疵，不在担保之内。 / In a special warranty deed, the grantor warrants only against defects in title arising by, through, or under the grantor: that the grantor has not previously conveyed the same estate to another and has not encumbered the land. The grantor is not liable for defects that arose before the grantor acquired title.
+      [图 columns] 特别担保契据的担保范围
+      [例] 自己设的按揭与前手设的地役权
+      [图 timeline] 两项负担产生的时间
+      [例] 前手留下的税收留置权
+      [例] 授予人的判决债权人
+      [易错点] 特别担保不是没有担保：错误有两个方向。一是把特别担保契据当作放弃契据，认为授予人对任何瑕疵都不负责；授予人自己造成的瑕疵，他要负责。二是把它当作一般担保契据，让授予人为前手留下的瑕疵负责。判断时只需要查明瑕疵产生在谁的持有期间。
+  ### I.2(c) 放弃契据 | Quitclaim Deeds
+      规则：放弃契据把授予人在交付时对土地实际拥有的一切权益移转给受让人，不含任何产权担保。授予人没有权益的，受让人一无所得，也不能依契据向授予人索赔。 / A quitclaim deed conveys whatever right, title, or interest the grantor has in the land at the time of delivery and contains no covenants of title. If the grantor has no interest, the grantee takes nothing and has no claim against the grantor on the deed.
+      [图 columns] 放弃契据的影响范围
+    #### 移转的范围
+      [例] 授予人本无权益
+    #### 放弃契据与登记法
+      [图 relation] 以放弃契据取得土地的后手买受人
+      [例] 持放弃契据的善意买受人
+    #### 放弃契据与买卖合同中的产权义务
+      [例] 明示的适销产权与放弃契据
+    #### 放弃契据的其他后果
+      [易错点] 放弃契据与善意有偿买受人：错误选项常说“后手持放弃契据，所以不是善意有偿买受人”，或者“放弃契据使后手负有查询义务”。按多数规则，契据的种类不影响买受人在登记法下的地位，要看的仍是对价和通知。方向相反的错误选项是“后手持一般担保契据，所以优先于在先的权利人”。
+      [易错点] 约定放弃契据不等于接受有瑕疵的产权：卖方以“合同约定的是放弃契据”为由，主张买方无权因产权瑕疵拒绝交割的，不能成立；只有合同把出售的标的限定为卖方现有的权益时，买方才承担产权的风险。时间是另一个要看的因素：同一项瑕疵，交割前发现可以拒绝交割，接受放弃契据之后才发现则没有救济。
+      [易错点] 把放弃契据当作效力较弱的契据：放弃契据与担保契据移转产权的效力相同。授予人有完整的产权时，受让人取得完整的产权；受让人缺少的只是事后向授予人索赔的权利。
+
+===== I-2.md =====
+## I.3 契据禁反言 | Estoppel by Deed
+      规则：授予人以担保契据声称转让一项自己当时并不拥有的地产，日后取得了这项产权的，产权自动归于受让人，不需要另签契据。这一规则约束授予人和从授予人处承继权益的人；多数州不用它对抗嗣后的善意有偿买受人。以放弃契据转让的，通常不适用。 / Under the doctrine of estoppel by deed, if a grantor purports to convey by warranty deed an estate in land that the grantor does not then own, any title the grantor later acquires passes automatically to the grantee. The doctrine binds the grantor and those claiming under the grantor, but in most states not a subsequent bona fide purchaser, and it generally does not apply to a quitclaim deed.
+      [图 elements] 契据禁反言的适用条件
+    #### 适用条件
+      [例] 推定继承人出售祖宅
+      [图 timeline] 推定继承人先卖后得
+      [例] 终身地产人出售完整产权
+      [图 relation] 终身地产人出售完整产权
+    #### 产权的自动归属与受让人的选择
+      [例] 尚未买到手的农场
+      [例] 以放弃契据出售未到手的农场
+    #### 对授予人一方与对第三人的效力
+      [图 flow] 契据禁反言的分析顺序
+      [例] 到手之后再卖给不知情的人
+      [易错点] 以先登记解释受让人的胜诉：受让人对授予人本人或其继承人、受遗赠人主张产权时，胜诉的理由是契据禁反言。选项写“因为受让人先登记了契据”的，理由不对：登记法处理的是同一块地上相互冲突的权利人之间的顺位，契据在授予人与受让人之间的效力不取决于登记。受让人即使从未登记，对授予人照样胜诉。
+      [易错点] 看错起决定作用的契据：规则是否适用，看的是授予人当初交给受让人的那份契据有没有产权担保。授予人后来从真正的权利人手中取得产权时，对方用的是担保契据还是放弃契据，不影响结果；只要对方确有这项权益，权益一到授予人手中就归于受让人。
+      [易错点] 把对授予人的结论套用到第三人：同一组事实往往要分两步判断。第一步，在受让人与授予人之间适用契据禁反言，受让人胜。第二步，出现了从授予人手中有偿取得土地的第三人时，改用登记法和产权链的规则：受让人提前登记的契据多数州认为不构成登记通知，第三人没有通知的，反而优先。只做第一步就认定“受让人取得产权”，在第三人是善意有偿买受人的题目上
+      [加州] 加州民法典的嗣后取得产权规则：Cal. Civ. Code § 1106 规定：以适当的文书声称授予非限嗣继承地产的人，日后取得该土地的任何产权或产权主张的，该产权依法律运作归于受让人或其继受人。这一条以契据“声称授予非限嗣继承地产”为条件，不要求契据附有明示的产权担保；放弃契据只移转授予人现有的权益，不在其列。
+## I.4 产权链与链外契据 | Chain of Title and Deeds Outside the Chain
+      规则：登记通知只来自已经适当登记、并且处在买受人产权链之内的文件，也就是按通常方法检索授予人索引和受让人索引能够查到的文件。落在产权链之外的文件，即使登记处存有记录，对该买受人也视同没有登记。 / A recorded instrument gives record notice to a subsequent purchaser only if it is properly recorded and within the purchaser's chain of title, so that a reasonable search of the grantor and grantee indexes would disclose it. An instrument recorded outside the chain of title, such as a wild deed or a deed recorded before its grantor acquired title, is treated as unrecorded as against that purchaser.
+    #### 登记索引与检索步骤
+      [图 flow] 产权检索的标准步骤
+    #### 登记通知的范围
+      [图 nest] 哪些文件构成登记通知
+    #### 链外契据
+      [图 relation] 链外契据的形成
+      [例] 前手没有登记的契据
+    #### 提前登记的契据
+      [例] 继承之前登记的契据
+      [图 timeline] 提前登记的契据与检索的起点
+    #### 迟延登记的契据
+      [例] 补办登记的在先契据
+      [图 timeline] 迟延登记的契据与检索的终点
+    #### 同一授予人出具的契据
+      [例] 写在一号地契据里的二号地限制
+      [例] 五英亩与九十五英亩
+      [表] 落在产权链之外的四类文件（4 行：链外契据、提前登记的契据、迟延登记的契据、同一授予人出具的契据）
+      [易错点] 已登记不等于有登记通知：链外契据本身已经登记，问题不在登记手续，而在沿着产权链检索时找不到它。选项说“丙的契据没有适当登记”，或者说“丁有登记通知，因为丙的契据在登记处存档”，都不准确。正确的表述是：这份契据在丁的产权链之外，不构成登记通知。
+      [易错点] 链外契据并非无效：落在产权链之外只影响登记通知，不影响契据本身的效力。在契据的当事人之间，它照样移转产权。后来的取得人有实际通知或查询通知的，或者没有支付对价的，在先的受让人仍然优先。
+## I.5 三类登记法与通知 | Three Types of Recording Statutes and Notice
+      规则：普通法上，同一块土地上相互冲突的权益，设立在先的优先。登记法为后来的有偿买受人修改了这一规则：竞先型登记法下，先登记的买受人优先，不问是否知情；善意型登记法下，取得权益时对在先权益没有通知的买受人优先，不必先登记；善意竞先型登记法下，买受人必须在取得时没有通知，并且先于在先权利人登记。通知包括实际通知、登记通知和查询通知。 / At common law, the first interest in time prevails. Recording acts protect certain subsequent purchasers for value: under a race statute, the first to record prevails regardless of notice; under a notice statute, a subsequent purchaser who takes without actual, record, or inquiry notice prevails even without recording first; under a race-notice statute, a subsequent purchaser prevails only by taking without notice and recording first.
+    #### 普通法规则与登记法的作用
+    #### 三类登记法
+      [图 columns] 三类登记法
+      [表] 登记法条文的典型写法（3 行：竞先型登记法、善意型登记法、善意竞先型登记法）
+      [例] 同一块地先后卖给两人
+      [图 timeline] 一地二卖的四个日期
+      [表] 同一组日期在三类登记法下的结果（3 行：基本事实：丙不知情；乙 5 月 8 日登记，丙 5 月 10 日登记、丙不知情，并在 5 月 6 日抢先登记、丙付款前听说过乙的买受，但在 5 月 6 日抢先登记）
+      [例] 只写先登记的登记法
+      [例] 迟了五天登记的买受人
+    #### 受保护的人
+      [表] 对价与登记法的保护（4 行：受赠人，未登记、受赠人，未登记、买受人，未登记、买受人，未登记）
+      [例] 两个受赠人
+    #### 适用的权益范围
+      [图 columns] 登记法适用与不适用的权益
+      [例] 时效地役权与不知情的买受人
+    #### 三种通知
+      [图 tree] 通知的种类
+      [例] 住在农舍里的在先买受人
+      [例] 已经使用的车道与银行的按揭
+      [图 timeline] 未登记的地役权与银行的按揭
+      [例] 尚未修建的车道
+      [例] 契据提到的未登记协议
+    #### 判断通知的时间
+      [易错点] 用错登记法的类型：“在先的权利人抢先登记，所以优先”只在竞先型和善意竞先型登记法下成立；在善意型登记法下，后手取得时没有通知就已经胜出，对方此后登记没有用。“后手没有登记自己的契据，所以不受保护”同样只在后两类登记法下成立。判断之前先读条文：有没有 without notice，有没有 first recorded。
+      [易错点] 竞先型登记法下的知情：竞先型登记法不问后手是否善意。有偿的后手明知在先权益的存在，只要先登记就优先。选项以“买受人有实际通知”为由判在先权利人胜诉，在这类登记法下是错的。
+      [易错点] 只查登记簿不看现场：登记簿上查不到在先权益，不等于没有通知。他人占有土地、地面上有在用的车道，都产生查询通知，买受人是否到过现场在所不问。反过来，权益既未登记、现场又毫无痕迹、买受人事实上也不知情的，三种通知都不存在。
+      [易错点] 受赠人之间比较登记先后：后手是受赠人、继承人或受遗赠人的，登记法根本不适用。选项写“后手先登记，所以优先”或者“后手不知情，所以优先”都不对；正确的理由是后手没有支付对价，适用先到先得。
+      [加州] 加州采善意竞先型登记法：加州采善意竞先型登记法。Cal. Civ. Code § 1214 规定，不动产的转让没有登记的，不得对抗有偿、善意并且其转让先行适当登记的后手买受人或按揭权人。后手要取代较早而未登记的转让，须同时满足三项条件：支付了对价，取得时没有通知，先完成适当登记。Cal. Civ. Code § 1213 
+      [补充] 与中国法的对照
+## I.6 善意有偿买受人与庇护规则 | Bona Fide Purchasers for Value and the Shelter Rule
+      规则：善意有偿买受人是支付了有价值的对价、在取得权益时对在先权益没有实际通知、登记通知和查询通知的人。依庇护规则，从善意有偿买受人手中取得土地的人承继其在登记法上的优先地位，即使本人知情或者没有支付对价。登记法不补正无效的契据：伪造的、从未交付的契据不移转任何产权；仅仅可撤销的契据在被撤销之前，可以使善意有偿买受人取得完好的产权。 / A bona fide purchaser is one who pays valuable consideration for an interest in land and takes without actual, record, or inquiry notice of a prior interest. Under the shelter rule, a transferee from a bona fide purchaser succeeds to the purchaser's priority even if the transferee has notice or gives no value. A void deed, such as a forged or undelivered deed, passes no title even to a bona fide purchaser; a voidable deed passes good title to a bona fide purchaser who takes before it is set aside.
+      [图 elements] 善意有偿买受人的要件
+    #### 对价
+      [图 columns] 有价值的对价
+      [例] 为旧债补设的按揭
+    #### 没有通知
+    #### 庇护规则
+      [图 relation] 善意型登记法下的庇护规则
+      [例] 持放弃契据的邻居与知情的朋友
+      [例] 继承了土地的知情女儿
+      [例] 善意竞先型登记法下受赠的儿子
+      [图 timeline] 善意竞先型登记法与庇护规则
+      [例] 买回土地的原所有人
+    #### 在先权益被取代的范围
+      [例] 未登记的按揭与后来的银行
+      [图 timeline] 买受人取代未登记的按揭
+    #### 无效契据与可撤销契据
+      [图 columns] 无效契据与可撤销契据
+      [例] 伪造的契据与被偷走的契据
+      [例] 受骗签字的出卖人
+      [例] 被添改的按揭解除文件
+      [图 timeline] 被添改的按揭解除文件
+    #### 信托等衡平权益
+      [图 relation] 受托人擅自出售信托土地
+      [例] 没有登记的信托声明
+    #### 判决债权人
+      [例] 迟了四天登记与判决债权人
+      [例] 保护判决债权人的登记法
+    #### 综合分析顺序
+      [图 flow] 在后取得人能否取代未登记的在先权益
+      [易错点] 以登记补正伪造的契据：登记法只在两份有效的转让之间决定先后，不能使伪造的、被添改的或被偷走而从未交付的契据生效。选项说“买受人是善意有偿买受人并已登记，所以取得产权”，在产权链上有无效契据时是错的。先检查契据是无效还是可撤销，再谈登记法。
+      [易错点] 未登记的按揭降为第二顺位：善意有偿买受人买下的是所有权时，未登记的在先按揭对这块土地完全消灭。选项说它“仍然有效，但顺位排在后来的按揭之后”，混淆了两种情形：只有后手取得的也是一项按揭时，在先的未登记按揭才是退居其后。
+      [易错点] 只看最后一个取得人：产权链上有人知情或者没有支付对价，不等于在先权利人胜诉。要先看他前面有没有一位已经依登记法取代在先权益的买受人；有的话，后面的人无论知情与否、有偿与否，都受庇护。反过来，前手本来就不受登记法保护的，后手无从受庇护。
+      [易错点] 把判决债权人当作买受人：判决债权人先备案，并不当然优先于未登记的在先契据。标准的登记法只保护有偿买受人，判决债权人不在其中；只有条文明文列入债权人时，才按条文处理。选项以“买受人迟延登记”为由判判决债权人优先的，通常是错的。
+## I.7 产权保险 | Title Insurance
+      规则：产权保险是保险人与被保险人之间的补偿合同：保险人在保额之内，赔偿被保险人因保单签发时已经存在、保单没有列为除外事项的产权瑕疵所受的损失，并为被保险的产权提供抗辩。业主保单只保护记名被保险人及其继承人、受遗赠人，不随土地移转；被保险人以担保契据转让土地之后，保单继续承保他的担保责任。贷款人保单保护按揭权人及其受让人，贷款清偿时终止。 / Title insurance is a contract of indemnity: the insurer must pay the insured, up to the policy amount, for loss from title defects that exist on the policy date and are not excepted from coverage, and must defend the insured title. An owner's policy protects only the named insured and the insured's heirs and devisees; it does not run with the land, but it still covers an insured who remains liable on deed warranties. A lender's policy protects the mortgagee and its assignees and ends when the loan is repaid.
+    #### 承保范围与保险人的义务
+      [图 flow] 保险人应否赔付
+    #### 业主保单与贷款人保单
+      [图 columns] 业主保单与贷款人保单
+    #### 业主保单的被保险人
+      [例] 受遗赠人的索赔
+    #### 转让之后保单的存续
+      [例] 保单漏列的通行地役权
+      [例] 买受人向前手的保险人索赔
+      [图 relation] 担保契据转让之后的求偿
+      [例] 清偿贷款并转让之后的保单
+      [图 timeline] 两份保单的存续
+    #### 契据担保与产权保险
+      [表] 受让人遇到产权瑕疵时的救济（2 行：担保契据、放弃契据）
+      [例] 放弃契据与没有投保的朋友
+      [易错点] 把业主保单当作随土地移转：业主保单保护的是记名的人及其继承人、受遗赠人，不是土地。选项说“保单在签发时承保了这项瑕疵，所以现任所有人可以索赔”，忽略了现任所有人是不是被保险人。买受人和生前受赠的人都不是；他们只能依契据担保向前手求偿，由仍负担保责任的前手向保险人索赔。
+      [易错点] 以保费的来源判断被保险人：谁出钱投保，与谁受保单保护无关。儿子代父亲付了保费，不因此成为被保险人；他后来可以索赔，是因为他以受遗赠人的身份承继了父亲的权益。买方为银行付了贷款人保单的保费，也不因此受这份保单保护。
+      [易错点] 用产权保险回答顺位问题：产权保险不决定冲突的权利人之间谁优先，也不使有瑕疵的产权变得完好。两个权利人争执顺位时，答案在登记法；保险只在被保险人败诉受损之后给予金钱补偿。
+## I.8 以遗嘱移转不动产 | Transfer of Real Property by Will
+      规则：遗嘱在立遗嘱人死亡时才生效，此前立遗嘱人可以自由处分遗嘱提到的土地，受遗赠人只有期待。立遗嘱人死亡时，特定遗赠的土地已不在遗产之中的，遗赠消灭；受遗赠人先于立遗嘱人死亡的，遗赠失效，除非反失效法规定由其直系后裔替代取得。普通法上，特定受遗赠人可以请求以其他遗产清偿土地上的按揭，现代成文法多规定他连同按揭一并取得。遗产不足时，依次削减未经遗嘱处分的财产、剩余遗赠、一般遗赠和特定遗赠。 / A will takes effect only at the testator's death. A specific devise is adeemed if the property is no longer in the estate at death. A devise lapses if the devisee predeceases the testator, unless an anti-lapse statute substitutes the devisee's issue. At common law a specific devisee could have a mortgage on the land paid from the residue; most modern statutes pass the land subject to the mortgage. If assets are insufficient, intestate property abates first, then residuary, general, and specific devises.
+    #### 遗嘱的生效时间与遗赠的种类
+      [图 tree] 遗赠的四种类型
+      [表] 遗嘱移转土地的四项规则（4 行：遗赠消灭、遗赠失效、负担免除、遗赠削减）
+    #### 遗赠因标的灭失而消灭
+      [图 flow] 特定遗赠的土地是否消灭
+      [例] 卖掉别墅之后买下的公寓
+      [例] 止赎之后的盈余款
+      [图 timeline] 生前止赎与特定遗赠
+    #### 遗赠因已给付而消灭
+    #### 遗赠失效
+      [图 flow] 受遗赠人先于立遗嘱人死亡时遗赠的去向
+      [例] 先去世的朋友
+      [图 columns] “给工人，以妻子的生命为期，之后归表亲”
+      [例] 以妻子的生命为期的农场
+    #### 反失效法
+      [例] 先去世的侄子留有一子
+    #### 类别赠与
+      [例] 给孙子女的房屋
+      [图 tree] “我的孙子女”：成员与份额
+    #### 负担免除
+      [例] 附有按揭的别墅
+    #### 遗赠削减
+      [图 ladder] 遗产不足时的削减顺序
+      [例] 遗产不足以满足全部遗赠
+    #### 遗嘱的解释
+      [易错点] 遗赠消灭与遗赠失效互换：遗赠消灭说的是财产在立遗嘱人死亡之前离开了遗产，遗赠失效说的是受遗赠人先于立遗嘱人死亡。错误选项常把两个词对调：土地被卖掉却说“遗赠失效”，或者受遗赠人先死亡却说“遗赠消灭”。先分清不在了的是财产还是人，再选规则。
+      [易错点] 认为遗赠消灭对特定受遗赠人有利：遗赠消灭的结果是特定受遗赠人一无所得，价款和用价款买来的新财产归剩余受遗赠人。选项说“依遗赠消灭规则，特定受遗赠人取得替代的财产”，把结果说反了。只有题目给出缓和普通法的成文法时，特定受遗赠人才可能取得未付的价款、保险金或征收补偿。
+      [易错点] 反失效法的替代取得人：反失效法让先死亡者的直系后裔替代取得，不让遗赠进入先死亡者的遗产。先死亡者的母亲、配偶或他在遗嘱里指定的人都不能依反失效法取得。先死亡者虽然是受保护的亲属，却没有留下直系后裔的，遗赠照样失效。
+      [易错点] 终身地产失效之后的土地：终身地产人先于立遗嘱人死亡或者拒绝接受遗赠的，不要把土地判给剩余受遗赠人或法定继承人。只要其后有有效的剩余地产权，剩余地产权人直接取得占有；前面的地产落空不使后面的权益落空。
+      [加州] 加州遗嘱检验法典的相应规定：
+      [补充] 与中国法的对照
+
+===== J-1.md =====
+# J 按揭与其他担保方式 | Mortgages and Other Security Devices
+      导语：按揭（mortgage）是为担保债务的履行而在不动产上设定的权益：债务人不履行时，债权人可以依法定程序变卖土地，从价款中受偿。本章先讲按揭的设立、性质和止赎前的占有，再讲同一块土地上各项担保权益的顺位，然后是信托契据等功能相同的担保方式、土地和债权的转让，最后是止赎、差额判决、赎回与提前还款。各节反复用到登记法的规则（见 I.5、I.6）。
+      [图 tree] 本章的结构
+    #### 基本用语
+    #### 分析顺序
+    #### 止赎的基本后果
+      [图 ladder] 止赎对各顺位权益的影响
+      [图 flow] 止赎拍卖价款的分配顺序
+      [表] J.7 以后各节的主要规则（8 行：承担按揭、附按揭受让、转让即到期条款、按揭本票的转让、衡平赎回权、法定赎回权、代替止赎的契据、政府的税收拍卖）
+      [加州] 加州的按揭法：加州在本章有几处与一般规则不同，细节见相应各节：
+      [补充] 与中国法的对照
+## J.1 按揭的有效要件 | Requirements for a Valid Mortgage
+      规则：按揭是土地上的权益，须符合反欺诈法：有书面文件，由按揭人签字，合理指明当事人和土地，并表明以该土地担保一项债务的意思。按揭只提供担保，不取代债务；对债务负个人责任的，只是在本票上签字或者另行允诺清偿的人。没有任何人负个人责任的按揭同样有效。 / A mortgage is a conveyance or retention of an interest in real property as security for performance of an obligation. Because it creates an interest in land, it must satisfy the statute of frauds: a writing, signed by the mortgagor, that reasonably identifies the parties and the land and shows an intent that the land secure the obligation. A mortgage is enforceable whether or not any person is personally liable on the obligation.
+      [图 elements] 按揭的有效要件
+    #### 本票与按揭的分工
+      [图 columns] 本票与按揭的分工
+    #### 反欺诈法的要件
+      [例] 书面按揭与口头约定
+    #### 登记与效力
+      [例] 没有登记的按揭
+    #### 被担保的债务
+    #### 个人责任与担保物
+      [例] 母亲的公寓与女儿的借款
+      [图 relation] 为他人的债务设定按揭
+      [例] 未签本票的汽车旅馆
+    #### 按揭财产的范围
+      [例] 插电即用的制冰机
+      [易错点] 按揭上的签字与个人责任：选择题常把“在按揭上签字”当作“对债务负个人责任”的依据，或者反过来，以“没有签本票”为由否定止赎。两个推论都不对。签按揭的后果是土地可以被止赎；签本票或者允诺清偿的后果是以全部财产对债务和差额负责。同样的区分也适用于买受已设按揭土地的人：只是附按揭受让的买方不负个人责任，但土地仍可被止赎；明示承担
+      [易错点] 把登记当作生效要件：按揭没有登记，不影响它在按揭人与按揭权人之间的效力，按揭人不能以此对抗止赎。登记只决定按揭能否对抗后来的买受人和其他担保权人，以及排在什么顺位。贷款人没有在按揭上签字同样不是瑕疵，反欺诈法只要求按揭人签字。
+## J.2 按揭理论与止赎前的占有 | Mortgage Theories and Possession Before Foreclosure
+      规则：按揭权人在止赎完成之前能否占有土地，取决于该州采用的按揭理论。留置权理论（多数州）下，按揭权人只有留置权，止赎完成前无权占有。产权理论下，按揭权人持有法定产权，可以随时请求占有。中间理论下，按揭人违约之后，按揭权人即可请求占有。无论采哪一种理论，按揭人抛弃土地或者同意的，按揭权人都可以占有；占有中的按揭权人须妥善管理、以收益抵债，并像所有人一样对第三人负责。 / In a lien theory state (the majority), the mortgagee holds only a lien and has no right to possession before foreclosure. In a title theory state, the mortgagee holds legal title and may take possession on demand; in an intermediate theory state, it may do so upon default. Under any theory, the mortgagee may take possession if the mortgagor consents or abandons the property. A mortgagee in possession must manage the property prudently and account for the rents, and it bears an owner's liability to third parties.
+      [表] 三种按揭理论（3 行：留置权理论（多数州）、产权理论（少数州）、中间理论（少数州））
+      [图 flow] 止赎完成前按揭权人能否占有土地
+    #### 三种理论
+      [例] 中间理论下的最早占有时点
+    #### 抛弃与同意
+      [例] 业主失联的公寓楼
+      [例] 只逾期一期的业主
+    #### 占有中的按揭权人
+      [例] 松脱的楼梯扶手
+      [例] 占有期间的出租
+    #### 接管人
+      [图 columns] 亲自占有与申请接管人
+    #### 按揭人的毁损
+      [易错点] 违约与占有的权利：“按揭人已经违约，所以按揭权人有权占有”这一推论只在中间理论和产权理论的州成立。在留置权理论的州，违约只使按揭权人可以启动止赎；止赎完成之前，除非按揭人抛弃土地或者同意，按揭权人无权占有，只能请求法院指定接管人。
+      [易错点] 合法占有之后的责任：按揭权人有权占有，不等于占有没有代价。选择题常在按揭权人合法接管之后加上一起事故或一项损坏，问由谁负责。占有中的按揭权人要像所有人一样对访客和承租人负侵权责任，要为管理不善造成的毁损向按揭人赔偿，收到的租金要抵债。法院指定的接管人管理期间发生的事故，不由按揭权人负责。
+      [加州] 加州：留置权理论：加州采留置权理论。留置权不移转产权（Cal. Civ. Code § 2888）；除非按揭明文授权，按揭权人无权占有担保物，设定按揭之后按揭人可以另行同意移交占有（Cal. Civ. Code § 2927）。债权人仅凭按揭，通常不能在止赎完成前接管房屋；需要保全担保物或截留租金的，应当请求法院指定
+## J.3 购置款按揭 | Purchase-Money Mortgages
+      规则：购置款按揭是为支付所购不动产的价款、在取得产权的同一交易中以该不动产设定的按揭，持有人可以是卖方，也可以是提供购地款的第三方贷款人。无论是否登记，它都优先于买方取得产权之前针对买方产生的按揭、留置权和其他请求；对此后产生的权益，仍依登记法确定顺位。卖方的购置款按揭与第三方贷款人的购置款按揭并存的，除当事人另有约定或登记法另有结果外，卖方优先。 / A purchase-money mortgage is given, in the same transaction in which title is acquired, to the vendor for the unpaid price or to a third-party lender whose loan is used to acquire title. Whether or not recorded, it has priority over any mortgage, lien, or other claim that arises against the purchaser before the purchaser acquires title. As between two purchase-money mortgages, the vendor's has priority absent a contrary agreement and subject to the recording acts.
+      [图 elements] 购置款按揭的认定
+    #### 认定标准
+    #### 对买方在先债权人的优先
+      [图 timeline] 购置款按揭与在先的判决留置权
+      [例] 公寓上的判决留置权
+    #### 优先的界限
+      [例] 装修贷款与卖方留下的按揭
+      [例] 没有登记的购置款按揭
+      [图 ladder] 买方取得土地时各项权益的顺位
+    #### 两份购置款按揭之间的顺位
+      [例] 卖方与银行的两份购置款按揭
+    #### 卖方衡平留置权
+      [图 relation] 无担保的本票与银行的购置款按揭
+      [例] 卖方手中的无担保本票
+      [表] 卖方衡平留置权与两种购置款按揭（3 行：产生方式、三者之间的顺位、对买方的后手）
+      [易错点] 购置款按揭优先的范围：“购置款按揭优先于此前的一切按揭和留置权”是常见的错误表述。它超越的只是针对买方产生、在买方取得产权之前已经存在的请求。卖方或前手设定的按揭、地役权和限制性契约排在它前面；买方取得产权之后产生的权益，则依登记法与它排序。
+      [易错点] 用登记先后和知情否定购置款按揭：在先的判决留置权已经备案、贷款人放款时已经查到，这两点在登记法的一般分析中对后来者不利，却不能用来否定购置款按揭的顺位。反过来，贷款没有用于支付购地价款的，即使贷款人不知情、登记及时，也排在已经附着的判决留置权之后。
+      [加州] 加州：购置款担保：加州以成文法确认购置款担保的顺位：在转让之时为价款设定的按揭或信托契据，优先于针对买方产生的其他一切留置权，但受登记法约束（Cal. Civ. Code § 2898）。卖方衡平留置权也有成文法依据：卖方就未付且没有其他担保的价款享有留置权，它不能对抗善意有偿的买受人和担保权人（Cal. Civ. 
+## J.4 判决留置权 | Judgment Liens
+      规则：金钱判决本身不是土地上的负担。债权人依成文法把判决在土地所在的县备案之后，判决才成为债务人在该县的不动产上的留置权；依典型的成文法，它及于债务人备案时所有和此后取得的不动产，在法定期间内有效。留置权只附着于债务人实际享有的权益，顺位按备案的时间与其他权益排列，但劣后于债务人日后取得土地时设定的购置款按揭。 / A judgment lien is created by statute. Under the typical statute, a money judgment that is properly docketed or recorded in the county where the land lies becomes, for the statutory period, a lien on all real property the judgment debtor then owns or later acquires in that county. The lien attaches only to the interest the debtor actually holds, and its priority dates from filing, except that a purchase-money mortgage on after-acquired land is senior.
+      [图 flow] 判决留置权是否附着于一块土地
+    #### 产生与范围
+    #### 附着的范围
+      [图 timeline] 契据交付与判决备案的先后
+      [例] 备案之前已经交付的契据
+      [例] 备案在先的判决
+    #### 登记法与判决债权人
+      [图 columns] 登记法是否保护判决债权人
+      [例] 列明判决债权人的登记法
+    #### 与按揭之间的顺位
+      [例] 买地之后设定的按揭
+    #### 按揭权人依本票取得的判决
+      [图 relation] 判决留置权及于债务人的其他不动产
+      [例] 酒店与停车楼
+    #### 税收留置权
+      [图 columns] 税收留置权与判决留置权的顺位
+      [例] 欠缴的县房地产税
+      [例] 尚未备案的联邦税收留置权
+      [易错点] 宣判日与契据登记日：判断判决留置权是否附着于一块已经转让的土地，只比较契据交付的日期和判决备案的日期。题目给出的宣判日和契据登记日是干扰信息：宣判不产生留置权，契据不登记也不妨碍产权移转。“受让人登记在判决之后，所以留置权优先”和“判决作出在受让人登记之前，所以留置权优先”都是错误的推论。
+      [易错点] 判决债权人与登记法：判决债权人在一般的登记法下不是受保护的买受人，不能凭先备案胜过在先的未登记契据或按揭。但这只是条文没有列明判决债权人时的结论；题目引用的登记法写明保护判决债权人的，没有通知而先备案的判决债权人优先。作答之前要先读题目给出的条文。
+      [加州] 加州：判决留置权与一诉规则：
+## J.5 未来垫款按揭 | Future Advance Mortgages
+      规则：一份按揭可以同时担保已经发放的贷款和日后陆续发放的款项，后续的垫款不必另行设定按揭。贷款人依合同负有放款义务的垫款是义务性垫款；放款与否由贷款人自行决定的是任意性垫款。这一区分决定后续垫款相对于中间留置权的顺位。 / A mortgage may secure advances to be made in the future as well as sums already lent, and no new mortgage is required for each advance. An advance is obligatory if the mortgagee is contractually bound to make it, even if the duty is subject to conditions; it is optional if the mortgagee may decline to make it without breaching the loan agreement.
+      [图 columns] 义务性垫款与任意性垫款
+    #### 用途
+    #### 义务性垫款与任意性垫款
+      [例] 按工程进度拨付的建筑贷款
+      [例] 银行酌情追加的周转贷款
+      [补充] 概括担保条款
+  ### J.5(a) 未来垫款的顺位 | Priority of Future Advances
+      规则：义务性垫款不论何时发放，都取得原按揭登记时的顺位，贷款人放款时知道中间留置权也不受影响。任意性垫款，依多数规则，只有贷款人在实际知道中间留置权之后发放的部分才劣后于该留置权；少数规则以中间留置权已经登记为准。不少州的成文法和《重述》让已登记的未来垫款按揭下的全部垫款都取得原顺位。 / Obligatory advances take the priority of the original mortgage no matter when they are made or what the mortgagee knows. Under the majority rule, an optional advance is junior to an intervening lien only if the mortgagee had actual notice of that lien when it made the advance; a minority treats record notice as enough. Many statutes, and the Restatement, give every advance under a recorded future-advance mortgage the original priority.
+      [图 flow] 后续垫款相对于中间留置权的顺位
+    #### 中间留置权
+    #### 义务性垫款
+      [例] 拨款之前出现的判决留置权
+    #### 任意性垫款
+      [图 timeline] 任意性垫款：知情前后的两笔放款
+      [例] 知情前后的两笔放款
+      [表] 同一事实在不同规则下的结果（4 行：多数规则：实际通知、少数规则：登记通知、成文法：登记的未来垫款按揭下全部垫款取得原顺位、假设两笔都是义务性垫款）
+    #### 保全担保物的垫款
+      [补充] 联邦税收留置权之后的垫款
+      [易错点] 登记通知与实际知情：按多数规则，中间留置权已经登记，并不使此后的任意性垫款劣后；要看贷款人放款时是否实际知道。“乙的按揭登记在 5 月的放款之前，所以 5 月的放款劣后”是少数规则的结论，题目没有说明采少数规则时不能这样选。义务性垫款则连实际知情也不受影响。
+      [易错点] 附条件的放款义务：建筑贷款按工程进度拨付，每一期都以验收合格为条件，这并不使它变成任意性垫款。区分的标准是条件成就之后贷款人能否拒绝：不能拒绝的是义务性垫款，可以自行决定的才是任意性垫款。
+## J.6 顺位的变动：变更、劣后约定与代位 | Changes in Priority: Modification, Subordination, and Subrogation
+      规则：土地上各项权益的顺位原则上按产生的时间先后、依登记法确定。三种情况会改变这一结果：先顺位按揭事后变更的，在变更实质损害后顺位权益的限度内丧失优先；先顺位权利人可以约定把自己排到另一项权益之后；第三人全额清偿先顺位按揭、并有正当理由期待取得其顺位的，依代位取得被清偿按揭的顺位。 / Priority is ordinarily fixed by order of creation, as adjusted by the recording acts. A modified senior mortgage keeps its priority except to the extent the modification materially prejudices junior interests. A senior mortgagee may subordinate its lien by agreement. One who pays another's mortgage debt in full, reasonably expecting a security interest with the same priority, is subrogated to the discharged mortgage and its priority to the extent necessary to prevent unjust enrichment.
+      [图 columns] 改变顺位的三种情形
+    #### 顺位的一般规则
+    #### 先顺位按揭的变更
+      [表] 先顺位按揭的变更对顺位的影响（5 行：延长还款期限、降低每期还款额、降低利率、减免本金、提高利率、增加本金、依原按揭保留的变更权所作的变更，或依原合同发放的义务性垫款）
+      [例] 延长期限与提高利率
+      [例] 增加本金之后的分配
+      [易错点] 后顺位按揭权人与保证人：先顺位贷款的变更对两类人的影响要分开看。对后顺位的按揭权人，单纯延期推定无害，先顺位按揭保持顺位；加息或增加本金的，只有增加的部分劣后。对原按揭人则不同：土地转让给承担按揭的买方之后，原按揭人处于保证人的地位，贷款人未经他同意与买方变更贷款条件的，按传统规则他完全免责，即使变更只是延期；《重述》只在
+    #### 劣后约定
+      [图 columns] 劣后约定前后的顺位
+      [例] 卖方与银行的劣后约定
+      [例] 后顺位卖方提起的止赎
+    #### 代位
+      [图 flow] 清偿先顺位按揭的人能否代位
+      [例] 再融资贷款人的代位
+      [图 columns] 再融资前后的顺位
+      [例] 知情的贷款人与超出的数额
+      [易错点] 清偿并注销之后的顺位：先顺位按揭被清偿、注销，并不当然使后顺位权益升位。清偿的资金来自新的贷款人、新贷款人又预期取得原顺位的，要先检查代位。反过来，代位也不让新贷款人取得比旧按揭更好的地位：它只及于实际清偿的数额，新增的贷款和更重的条件排在中间权益之后。
+      [易错点] 劣后约定之下的干扰事实：题目给出劣后约定之后，往往还强调卖方的按揭登记在先，或者它是卖方购置款按揭。这两点在没有约定时决定顺位，有了有效的劣后约定就不再起作用。随后的止赎中，先顺位的按揭权人不是必要当事人，不列入并不构成程序瑕疵，其按揭也不因后顺位的止赎而消灭。
+
+===== J-2.md =====
+## J.7 信托契据 | Deeds of Trust
+      规则：信托契据是与按揭功能相同的担保文书，有三方当事人：借款人为担保债务，把土地的产权移转给受托人，受托人为贷款人的利益持有。债务清偿后，受托人必须把产权回转给借款人；借款人违约的，受托人可以依出售权条款，按成文法规定的通知程序公开出售土地，不必经过诉讼。在其他方面，信托契据一般适用与按揭相同的规则。 / A deed of trust is a security instrument by which the borrower (trustor) conveys title to real property to a third-party trustee, who holds it as security for the debt owed to the lender (beneficiary). The trustee must reconvey title when the debt is paid and, on default, may sell the property at a public sale under a power of sale without a judicial proceeding. In most other respects a deed of trust is treated as a mortgage.
+      [图 relation] 信托契据的三方关系
+    #### 三方当事人
+      [例] 自有办公楼的周转借款
+    #### 清偿与回转
+    #### 出售权与非司法止赎
+      [图 flow] 信托契据的两种结局
+      [例] 仓库贷款的两种结局
+      [例] 唯一的竞买人
+    #### 与按揭的比较
+      [表] 按揭与信托契据的比较（4 行：当事人、担保的形式、清偿之后、通常的止赎方式）
+      [易错点] 受托人名下的产权：受托人名义上持有产权，这一产权只用于担保。选择题中常见的错误选项是“产权已经移转给受托人，借款人在清偿之前无权占有或处分土地”，或者“受托人是所有人，可以自行决定出售”。借款人在清偿之前仍是实质上的所有人。受托人只有在借款人违约、贷款人作出指示并且履行了法定的通知程序之后，才能出售。
+      [易错点] 不经法院不等于不受审查：非司法止赎不经过法院，但有成文法规定的程序。受托人没有依法通知或公告的，出售可以被撤销；借款人认为自己没有违约或者程序违法的，可以起诉请求禁止出售。程序合法时，仅以成交价低于市价为由不能推翻出售。
+      [加州] 加州的信托契据与受托人出售：加州的不动产贷款通常用信托契据担保。契据载有出售权的，受托人可以依 Cal. Civ. Code § 2924 以下各条进行非司法出售：先登记违约通知，至少 3 个月之后才能发出出售通知，出售通知须在出售日之前至少 20 天公告和送达。借款人在出售日之前的第 5 个营业日以前补足欠款和费用的，贷款恢
+      [图 timeline] 加州：受托人出售的时间顺序
+## J.8 按揭的替代形式：衡平按揭与分期付款土地买卖合同 | Mortgage Alternatives: Equitable Mortgages and Installment Land Contracts
+      规则：法院按交易的实质而不按文书的名称确定其性质。表面上无条件转让土地的契据，当事人的真实意思是担保债务的，构成衡平按揭：受让人只是担保权人，必须通过止赎实现担保，授予人在止赎出售之前可以清偿债务赎回土地；担保的意思可以用口头证据证明。在分期付款土地买卖合同中，卖方保留法定产权作为价款的担保；传统规则允许卖方在买方违约时依没收条款收回土地并没收已付价款，现代法院则给买方类似按揭人的保护。 / A deed absolute on its face is an equitable mortgage if the parties intended it as security for a debt; parol evidence is admissible to prove that intent, and the grantee must foreclose rather than claim the land as owner. Under an installment land contract the seller retains legal title until the price is paid. Forfeiture on the buyer's default is traditionally enforced, but many courts now allow the buyer to redeem, order restitution of payments exceeding the seller's damages, or require foreclosure.
+      [图 tree] 按揭之外的担保方式
+    #### 实质重于形式
+    #### 以绝对契据作担保
+      [图 flow] 绝对契据与衡平按揭
+      [例] 农庄的无条件契据
+      [例] 十年还清后拒绝转回
+      [图 timeline] 以绝对契据作担保的十年
+    #### 贷款人把土地转卖给第三人
+      [图 relation] 贷款人转卖时借款人的处境
+      [例] 贷款人把农庄卖给第三人
+    #### 售后回租与附买回条件的买卖
+      [例] 厂房的售后回租
+    #### 分期付款土地买卖合同
+      [图 columns] 分期付款合同的买方违约之后
+      [例] 付了八年之后漏付两期
+      [表] 卖方购置款按揭与分期付款土地买卖合同的比较（5 行：法定产权、买方的权益、买方违约、赎回、出售的余款）
+    #### 卖方衡平留置权
+      [易错点] 以反欺诈法或合并原则否定口头约定：选择题在以绝对契据作担保的事实后面，常给出两个错误选项：还清后转回的约定是口头的，因反欺诈法而不能执行；或者该约定在交付契据时已经并入契据而消灭。两者都不成立。法院认定的是契据本身的性质，口头证据正是用来证明这一点的。
+      [易错点] 贷款人自居所有人或出租人：绝对契据和售后回租被认定为衡平按揭之后，贷款人的身份是按揭权人。他不能主张“违约后土地即归我所有”，也不能按出租人对承租人的简易程序收回土地。借款人已付的款项是还款，不是租金；土地价值超过债务的部分属于借款人。
+      [易错点] 补足欠款与付清余款：分期付款合同的买方要保住土地，现代规则给他的是赎回权，条件是付清全部未付价款。题目问法院最不可能采取哪一种处理时，答案通常是“买方补上拖欠的几期后继续占有”。止赎、退还超额的已付款、付清余款后取得产权，都是法院可能给予的保护。
+      [加州] 加州：分期付款合同买方的赎回：加州法院不按字面执行没收条款。买方即使是故意违约，只要付清全部未付价款并赔偿卖方因迟延所受的损失，仍然可以请求特定履行（MacFadden v. Walker，1971）。已经支付相当部分价款的买方，有权在判决之前付清余款和卖方的损失而取得产权（Petersen v. Hartell，1985）。买
+      [补充] 与中国法的对照
+## J.9 承担按揭与附按揭受让 | Assumption of a Mortgage and Taking Subject to a Mortgage
+      规则：按揭土地可以转让。转让之后按揭继续附着于土地，原按揭人在本票上的个人责任也不消灭。受让人是否对债务负个人责任，取决于他有没有允诺清偿：承担了按揭债务的受让人成为主债务人，贷款人可以直接向他请求，原按揭人退居保证人的地位；只是附按揭受让的受让人不负个人责任。原按揭人只有经贷款人免除或者成立合同更替，才脱离债务。 / When mortgaged land is transferred, the mortgage remains on the land and the mortgagor remains personally liable on the note. A grantee who assumes the mortgage becomes primarily liable, and the mortgagee may enforce the promise as a third-party beneficiary; the original mortgagor remains secondarily liable as a surety. A grantee who merely takes subject to the mortgage is not personally liable. Only a release or novation by the mortgagee discharges the original mortgagor.
+      [图 flow] 受让人是否对按揭债务负个人责任
+    #### 转让之后的三个问题
+    #### 明示承担
+    #### 原按揭人的保证人地位
+      [图 relation] 承担之后的三方关系
+      [例] 未在契据上签字的受让人
+      [例] 代付两期之后的追偿
+      [例] 承担人破产
+    #### 免除与合同更替
+      [例] 买卖合同中的承担约定
+    #### 贷款条件的变更
+      [例] 未经原按揭人同意的展期
+    #### 默示承担
+      [表] 附按揭受让、承担与合同更替的比较（5 行：成立、受让人的个人责任、原按揭人的个人责任、贷款人可以向谁追讨差额、土地）
+      [易错点] 把承担当作合同更替：“买方已经承担了按揭，所以卖方不再负责”是常见的错误选项。承担只是增加了一个债务人，原按揭人仍负次位责任。判断原按揭人是否免责，只看贷款人有没有明示免除或同意更替；贷款人同意出售、收下买方的还款，都不够。
+      [易错点] 以禁反言认定承担：受让人没有在契据上签字而要对差额负责，理由是他接受了载有承担条款的契据，不是“他已经还过几期，所以不得否认责任”。代付还款在任何情形下都不构成承担，也不产生禁反言。附按揭的受让人付得再久，也不因此负个人责任。
+      [加州] 加州：承担须有书面：加州的反欺诈法把买方清偿所购不动产上按揭或信托契据所担保债务的约定，列为必须有书面的合同，除非转让文书已经明确载明由买方承担（Cal. Civ. Code § 1624(a)(6)）。在加州，口头的承担约定不能强制执行；契据写明承担的，买方接受契据即受约束。
+      [补充] 与中国法的对照
+  ### J.9(a) 附按揭受让 | Taking Subject to a Mortgage
+      规则：附按揭受让的受让人只取得负有按揭的土地，没有允诺清偿债务，因而不负个人责任：债务不清偿时土地可以被止赎，止赎之后的差额不能向他追讨。原按揭人仍负个人责任。受让人自愿代付还款、占有土地或者登记契据，都不构成承担。 / A grantee who takes subject to a mortgage does not become personally liable on the mortgage debt. The land remains security for the debt and may be foreclosed upon default, but a deficiency may be recovered only from the original mortgagor or from a grantee who assumed the debt. A grantee's payments on the mortgage do not, without more, amount to an assumption.
+      [图 columns] 附按揭受让人的风险范围
+    #### 附按揭受让的含义
+    #### 土地仍受按揭约束
+    #### 不构成承担的事实
+      [例] 代付两年的还款
+      [例] 被列为止赎被告的受让人
+    #### 连续转让
+      [图 relation] 连续转让之后谁对差额负责
+      [例] 乙附按揭而丙承担
+      [例] 乙承担而丙附按揭
+    #### 承担链条的中断
+    #### 与租约受让人的区别
+      [表] 租约受让人与按揭土地受让人的比较（3 行：与对方的关系、没有承担时的个人责任、明示承担之后）
+      [例] 贷款人起诉受让人个人
+      [易错点] 与个人责任无关的事实：贷款人向受让人个人追讨还款或差额时，需要回答的只有一个问题：受让人有没有承担。受让人付过多少期、住了多久、是否被列为止赎被告、按揭里有没有转让即到期条款，都不影响结论。
+## J.10 转让即到期条款与加速到期条款 | Due-on-Sale and Acceleration Clauses
+      规则：加速到期条款使贷款人在借款人违约时有权宣布全部未偿本息立即到期。转让即到期条款使贷款人在按揭土地或其中任何权益未经其事先同意而转让时，有权宣布全部余额到期。两种条款都有效。依联邦《加恩-圣杰曼法》，转让即到期条款可以不受州法限制地执行，但对不足 5 户的住宅贷款，法律列举的几类移转不得作为加速的理由。加速只使债务提前到期，不改变谁对债务负个人责任。 / An acceleration clause permits the mortgagee, upon the mortgagor's default, to declare the entire unpaid balance immediately due. A due-on-sale clause permits the mortgagee, at its option, to declare the balance due if the property or any interest in it is sold or transferred without the mortgagee's prior written consent. Under the Garn-St Germain Act, due-on-sale clauses are enforceable despite contrary state law, except upon certain exempt transfers of residential property with fewer than five dwelling units.
+      [图 columns] 按揭文书中的四种常见条款
+    #### 加速到期条款
+      [图 timeline] 未缴保险费引起的加速到期
+      [例] 补救期间届满之后的补缴
+    #### 毁损担保物
+      [例] 拆除旧楼重建
+    #### 转让即到期条款
+      [图 flow] 贷款人能否依转让即到期条款加速
+    #### 住宅贷款的豁免移转
+      [图 columns] 住宅贷款中的移转与转让即到期条款
+      [例] 把木屋赠与朋友
+      [例] 以分期付款合同出售
+      [例] 出租设有按揭的住宅
+      [例] 丧偶与生前信托
+    #### 再设负担即到期条款与解除条款
+      [易错点] 条款名称中的“出售”：条款的英文名称是 due on sale，适用范围却不限于出售。判断是否触发，看土地上有没有权益未经同意移转给他人；赠与、分期付款合同、长期租赁都算。判断是否豁免，看不动产的类型和受让人的身份：豁免只保护住宅贷款中向配偶、子女、亲属的移转和法律列举的其他情形，朋友和生意伙伴不在其内。
+      [易错点] 把加速与个人责任混在一起：贷款人因转让而加速之后，可以要求清偿全部余额，并在不获清偿时就土地止赎。受让人没有承担的，贷款人不能以转让违反了条款为由向受让人个人追讨；原按揭人也不因土地已经转让而免责。
+      [易错点] 加速之后补足欠款：贷款人有效加速之后，债务的全部余额已经到期。借款人此时补上拖欠的还款、税款或保费，不能使贷款恢复原状，除非成文法规定了恢复按揭的权利，或者贷款人同意。选择题中常见的错误选项是“借款人已经补足欠款，违约已经纠正”。
+      [补充] 立法背景与配套规章
+## J.11 止赎与受偿顺序 | Foreclosure and Priority of Payment
+      规则：止赎是把按揭土地出售以清偿债务的程序。有效的止赎消灭按揭人的权益，以及顺位在被止赎按揭之后、其权利人已经依法被列为当事人或得到通知的一切权益；顺位在先的权益不受影响，买受人取得的土地仍受其约束。出售价款依次用于：止赎和出售的费用；被止赎按揭所担保的债务；被消灭的后顺位权益，按其相互间的顺位；余款归按揭人。 / A valid foreclosure sale terminates the mortgagor's interest and all interests junior to the mortgage being foreclosed whose holders were properly joined or given notice; it does not affect senior interests, and the purchaser takes subject to them. The proceeds are applied first to the expenses of the sale, then to the debt secured by the foreclosed mortgage, then to junior lienholders in order of priority, and any surplus goes to the mortgagor.
+      [图 columns] 止赎对三类权益的效果
+    #### 止赎的方式
+      [图 columns] 止赎的三种方式
+    #### 后顺位权益的消灭
+    #### 先顺位权益不受影响
+    #### 价款的分配顺序
+      [图 ladder] 止赎价款的分配顺序
+      [例] 余款归第二按揭权人
+      [例] 漏列与后顺位止赎
+      [例] 三个顺位的分配
+      [表] 第二顺位止赎时 40 万美元价款的分配（4 行：第一按揭、第二按揭（止赎）、第三按揭、按揭人）
+      [例] 每一顺位以债权额为限
+    #### 买回与后顺位按揭的复活
+      [图 timeline] 没有串通的买回
+      [例] 农场主买回农场
+    #### 出售价格与出售的撤销
+      [图 flow] 止赎出售能否撤销
+      [例] 相当于市价六成的信用出价
+    #### 排序清偿
+      [图 relation] 两项资金规则
+      [例] 两块地与一块地
+      [例] 分三块出售的按揭土地
+      [图 timeline] 逆转让顺序规则：三块地的出售顺序
+      [易错点] 先顺位按揭权人参与分配：后顺位按揭止赎时，错误选项常把价款先分给第一按揭权人。止赎只处理被止赎的按揭和它后面的权益。先顺位按揭不因后顺位止赎而受偿，也不消灭，它跟着土地到买受人手里。
+      [易错点] 按揭人先于后顺位债权人取得余款：被止赎的债务清偿之后还有余款的，先给被消灭的后顺位权利人，最后才轮到按揭人。即使按揭人对后顺位债务不负个人责任，顺序也不变。反过来，后顺位债权人最多受偿到债权额，超出的部分归按揭人。
+      [易错点] 未被列入的后顺位权利人：“止赎消灭一切后顺位权益”这句话有一个条件：权利人被列为当事人，或者得到了法定的通知。被遗漏的后顺位按揭继续存在。相反，得到通知而不参加的，权益照样消灭。
+      [易错点] 只有一块土地时主张排序清偿：后顺位债权人主张两项资金规则时，先数清先顺位债权人有几项各自独立的担保财产。只有一块土地的，无论它多大、价值多高、是否便于分割，都不适用。
+      [补充] 税收止赎的余款
+      [补充] 住宅止赎中的联邦规则
+      [补充] 与中国法的对照
+  ### J.11(a) 差额判决 | Deficiency Judgments
+      规则：止赎出售的净价款不足以清偿被止赎的债务的，不足的部分是差额。按揭权人可以请求法院作出差额判决，就责任人的其他财产受偿。差额只能向对债务负个人责任的人请求：签了本票的原按揭人，以及承担了按揭的受让人。附按揭受让的受让人、没有允诺清偿的供地人和无追索权贷款的借款人不负责。许多州以成文法限制或禁止差额判决。 / If the proceeds of a foreclosure sale are insufficient to satisfy the mortgage debt, the mortgagee may obtain a deficiency judgment for the balance against any person who is personally liable on the debt, such as the original mortgagor or an assuming grantee, but not against a grantee who took subject to the mortgage. Many states limit or prohibit deficiency judgments by statute, for example on purchase-money mortgages or after a nonjudicial sale.
+      [图 flow] 能否取得差额判决
+    #### 差额的计算
+      [例] 差额的追讨
+    #### 对差额负责的人
+    #### 成文法的限制
+      [图 columns] 各州限制差额判决的四种方式
+      [加州] 加州对差额判决的限制：三条规则叠加的结果是：加州的贷款人要取得差额判决，必须选择司法止赎，贷款不能是 § 580b 所说的购置款贷款，差额还以债务超过土地公平价值的部分为限。
+      [例] 加州：自住房的购置贷款
+      [易错点] 把土地上的负担当作个人责任：按揭附着于土地，差额判决针对个人。受让人买下负有按揭的土地，承受的是土地被止赎的风险；要他对差额负责，必须另有清偿的允诺。选择题中常见的错误选项是“受让人是登记的所有人并一直在还款，所以应当承担差额”。
+      [易错点] 题目没有给出反差额法：反差额法、公平价值规则和一诉规则都是各州的成文法，内容不一。题目没有写明适用这类成文法的，不要自行假定差额判决受到限制；写明了的，按题目给出的法条作答。
+
+===== J-3.md =====
+## J.12 赎回：衡平赎回权、阻碍赎回与法定赎回权 | Redemption: Equitable Redemption, Clogging, and Statutory Redemption
+      规则：止赎出售完成之前，按揭人可以清偿全部到期债务，使土地脱离按揭，这项权利称为衡平赎回权。债务已经加速到期的，须清偿全部余额，只补足拖欠的分期款不够，除非成文法或按揭文书允许恢复按揭。衡平赎回权不得在设定按揭时预先放弃，这类约定因阻碍赎回而无效；按揭设定之后，按揭人可以为公平的对价放弃。出售完成后衡平赎回权消灭；只有州成文法规定了法定赎回权的，按揭人才可以在法定期间内支付出售成交价，赎回土地。 / Until the foreclosure sale, the mortgagor may redeem the land by paying the full amount due, which after acceleration is the entire balance of the debt. This equity of redemption cannot be waived in the mortgage itself; such a provision is void as a clog on the equity of redemption, although the mortgagor may later release the right for fair consideration. After the sale, the mortgagor may redeem only under a statute granting statutory redemption, by paying the foreclosure sale price within the statutory period.
+      [图 timeline] 违约之后各阶段的赎回权与数额
+    #### 衡平赎回权
+      [例] 第二按揭权人清偿第一按揭
+    #### 加速到期之后赎回的数额
+      [图 columns] 赎回与恢复按揭
+      [例] 出售前三天补缴三期
+      [例] 起诉状送达的次日
+    #### 共同设定的按揭须整体赎回
+      [图 relation] 共有人赎回共同设定的按揭
+      [例] 共有人只付一半
+      [表] 共同设定的按揭与单方设定的按揭（4 行：按揭的范围、违约后的止赎、赎回、对联合共有的影响）
+    #### 禁止阻碍赎回
+      [图 columns] 放弃赎回权的两个时点
+      [例] 逾期 30 天自动过户的条款
+      [例] 借款当日预签的契据
+    #### 法定赎回权
+      [表] 衡平赎回权与法定赎回权（6 行：来源、行使期间、须支付的数额、向谁支付、能否预先放弃、行使的结果）
+      [例] 度假屋出售两个月之后
+      [例] 银行自己买下之后
+      [易错点] 把提起止赎当作赎回权的终点：衡平赎回权的终点是止赎出售完成，不是贷款人加速到期、提起诉讼或送达起诉状。选择题中常见的错误选项是“止赎程序已经开始，按揭人不能再赎回”。按揭人在这一阶段败诉，通常是因为提出的数额不够：债务已经加速，他只补了拖欠的几期。
+      [易错点] 出售之后主张清偿债务取回土地：出售完成之后，按揭人不能再凭清偿原债务取回土地，买受人是第三人还是按揭权人本人都一样。这时只有法定赎回权可用，前提是该州有成文法，数额是出售成交价。把两种赎回权的期间和数额对调，是常见的错误。
+      [加州] 加州的赎回规则：
+      [补充] 联邦政府的赎回权
+      [补充] 与中国法的对照
+## J.13 代替止赎的契据与混同 | Deeds in Lieu of Foreclosure and Merger
+      规则：按揭人违约后，可以与按揭权人约定不经止赎，以契据把土地转让给按揭权人抵偿债务。代替止赎的契据须经双方同意；它在按揭设定之后作出并有公平的对价的，不构成阻碍赎回。它不消灭土地上的后顺位权益，按揭权人取得的土地仍负有这些权益。依传统的混同规则，按揭权人取得所有权之后，其按揭并入所有权而消灭，后顺位权益顺势升位；多数法院不当然适用混同，但按揭权人明知有后顺位权益而接受契据的，不得再凭原按揭把它消灭。 / A deed in lieu of foreclosure is a defaulting mortgagor's voluntary conveyance of the mortgaged land to the mortgagee to satisfy the debt. If fair and made after the mortgage was created, it is not a clog on the equity of redemption. It does not extinguish junior interests; the mortgagee takes subject to them. Traditionally the mortgage merges into the fee and is extinguished. Most courts find no merger absent intent, but a mortgagee that took the deed knowing of a junior lien may not foreclose to eliminate it.
+      [图 elements] 代替止赎的契据有效的条件
+    #### 代替止赎的契据
+    #### 效力的审查
+      [图 columns] 把契据交给贷款人的三种安排
+      [例] 商铺跌价之后的抵债
+      [例] 签了契据而债务照旧
+    #### 后顺位权益不受影响
+      [图 relation] 代替止赎的契据与第二按揭
+      [例] 卖方收回土地之后的第二按揭
+    #### 混同
+      [图 flow] 接受契据之后能否消灭后顺位按揭
+      [例] 事后才发现的第二按揭
+      [例] 明知有第二按揭仍接受契据
+    #### 与短售、止赎出售的比较
+      [表] 代替止赎的契据、短售与止赎出售（5 行：土地归谁、是否需要双方同意、后顺位权益、先顺位权益、不足清偿的部分）
+      [易错点] 以为契据与止赎一样清除后顺位负担：代替止赎的契据不消灭任何后顺位权益。“按揭权人接受契据之后，第二按揭随之消灭”这一类选项总是错的。题目写明土地上没有其他留置权的，是在说明按揭权人接受契据没有这一风险；写明有后顺位按揭的，接着要看适用哪一种混同规则，以及按揭权人接受契据时是否实际知情。
+      [易错点] 英文同为 merger 的几项规则：不动产法中有四项规则的英文都是 merger，内容互不相关。
+      [加州] 加州：短售之后的差额：加州规定，以不超过 4 户的住宅担保的贷款，贷款人书面同意短售并收到约定的价款的，不得再就余额向借款人请求差额（CCP § 580e）。止赎之后的差额限制见 J.11(a)。
+      [补充] 与中国法的对照
+## J.14 按揭本票的转让 | Transfer of the Mortgage Note
+      规则：按揭是债务的从属担保，随本票移转。本票有效转让的，即使转让文件没有提到按揭、没有登记，也没有通知按揭人，受让人也取得按揭，可以在按揭人违约时止赎。只转让按揭而不转让本票的，传统规则认为无效，《重述》推定债权一并转让；无论采哪一种规则，只有有权执行本票的人才能执行按揭。可流通本票以背书并交付的方式转让，不可流通本票以单独的书面转让文件转让。 / The mortgage follows the note: a valid transfer of the note automatically transfers the mortgage securing it, even if the mortgage is not mentioned and no assignment is recorded, and the transferee may foreclose on default. An assignment of the mortgage without the note is traditionally a nullity. A mortgage may be enforced only by a person entitled to enforce the obligation it secures. A negotiable note is transferred by indorsement and delivery, a nonnegotiable note by a separate written assignment.
+      [图 columns] 转让的三种组合
+    #### 按揭随本票
+      [图 relation] 只转让本票时按揭的去向
+      [例] 转让文件只提到本票
+      [例] 只背书交付本票的转让
+    #### 可流通本票与不可流通本票
+      [图 flow] 本票的受让人能否止赎
+      [例] 背书交付不可流通本票
+    #### 受让人的地位
+      [表] 普通受让人与正当持票人（5 行：适用的本票、取得的条件、人的抗辩、物的抗辩、按揭）
+      [例] 没有放足款项的本票
+    #### 重复转让
+      [图 relation] 同一笔贷款转让两次
+      [例] 银行把同一笔贷款卖了两次
+      [补充] 本票的买卖与 UCC 第九编
+    #### 转让之后的付款
+      [表] 转让之后向原贷款人付款的效力（3 行：不可流通本票、可流通本票，修正前的 UCC、可流通本票，《重述》和修正后的 UCC）
+      [例] 没有收到通知的两期付款
+      [例] 收到书面通知之后的错付
+      [易错点] 以登记簿上的名义否定受让人：受让人没有登记转让文件、转让文件没有提到按揭、按揭人没有同意转让，都不妨碍受让人止赎。选择题中常见的错误选项是“登记的按揭权人仍是原银行，受让人无权止赎”。决定受让人能否止赎的，是本票有没有有效地转让给他。
+      [易错点] 只看背书和交付：背书并交付只对可流通本票完成转让。题目写明本票不可流通，或者本票写有受另一份合同约束的字样的，背书和交付不够，受让人也不能成为正当持票人。本票只写明由按揭担保的，流通性不受影响。
+      [易错点] 把登记当作对按揭人的通知：转让文件的登记使在后的受让人和买受人有登记通知，但不构成对按揭人的通知。按揭人在实际收到通知之前向原贷款人付款，其效力按上文的规则确定，不因转让文件已经登记而受影响。
+      [加州] 加州关于贷款转让的规定：
+      [补充] 联邦法上的通知义务
+      [补充] 与中国法的对照
+## J.15 提前还款 | Prepayment
+      规则：贷款文书没有约定提前还款的，依普通法的按期清偿规则，借款人无权在到期之前清偿；《重述》和越来越多的州采相反的推定，允许提前清偿。文书可以禁止提前还款，也可以把支付一笔费用作为提前还款的条件，这类条款原则上有效，市场利率上升、贷款人没有损失的，也不例外。成文法对住宅贷款另有限制：依联邦法，不属于合格按揭的住宅按揭贷款不得约定提前还款罚金，合格按揭的罚金只能在贷款成立后三年内收取，并有逐年递减的上限。 / Under the common-law rule of perfect tender in time, a mortgagor may not pay the debt before maturity unless the loan documents allow it; the Restatement presumes the opposite. A clause prohibiting prepayment or conditioning it on a fee is generally enforceable, even if the lender suffers no loss. Under federal law, a residential mortgage loan that is not a qualified mortgage may not carry a prepayment penalty, and a qualified mortgage may carry one only during the first three years.
+      [图 flow] 借款人能否提前还款
+    #### 文书没有约定
+      [例] 本票没有提到提前还款
+    #### 限制提前还款的条款
+      [例] 物流仓库贷款的锁定期
+    #### 加速到期之后的清偿
+      [例] 加速之后再收提前还款费用
+    #### 成文法对住宅贷款的限制
+      [图 timeline] 合格按揭提前还款罚金的法定上限
+      [图 columns] 提前还款条款在两类贷款中的效力
+      [例] 住宅贷款的两种违法约定
+      [易错点] 以贷款人没有损失否定条款：提前还款条款的效力不取决于贷款人是否受损。题目强调市场利率已经上升、贷款人可以把收回的款项以更高的利率贷出，是为了引出“条款没有保护任何正当利益，因此不能执行”这一错误选项。商业贷款没有适用的成文法的，锁定期和提前还款费用都按约定执行。
+      [易错点] 把住宅贷款的限制用到商业贷款上：联邦法的三年期限和比例上限只适用于消费者以住宅担保的贷款，各州的限制也大多以住宅贷款为对象。题目写明担保物是商用房产、当地没有适用的成文法的，不要援引这些限制；题目给出成文法的，按法条作答。
+      [加州] 加州对提前还款的规定：
+      [补充] 与中国法的对照
+
+===== K-1.md =====
+# K 分区 | Zoning
+      导语：分区（zoning）是地方政府用分区条例（zoning ordinance）把辖区划成若干分区、分别规定土地用途和建筑尺度的公法管制。本章先讲分区条例的效力和它与私人限制的关系，再讲条例不允许某一用途时所有人可以依靠的五种途径：变通许可（variance）、特别例外（special exception）、重新分区（rezoning）、条例变更前已经存在的不符用途（nonconforming use），以及已获批准并已动工的项目享有的既得权利（vested right）。分区规制过度是否构成征收属于宪法的内容，本章只划出界限，详见 conlaw:L.1(a)；限制性契约和衡平地役见 D，分区违规对适销产权的影响见 H.3(a)。
+      [图 tree] 一项用途在分区法上的出路
+    #### 五种途径的比较
+      [表] 条例不允许某一用途时的五种途径（5 行：变通许可、特别例外、重新分区、既存的不符用途、既得权利）
+    #### 分析顺序
+      [补充] 与中国法的对照
+## K.1 分区条例的效力 | Validity of Zoning Ordinances
+      规则：分区是州治安权的行使，通常由州以授权法授予市、县等地方政府。分区条例推定有效：只有明显任意、不合理，与公共健康、安全、道德或一般福利没有实质关联的，才违宪。证明责任在提出质疑的土地所有人；土地因分区而贬值，本身不使条例无效。 / Zoning is an exercise of the state's police power, ordinarily delegated to local governments by an enabling act. A zoning ordinance is presumed valid and will be struck down only if the challenger shows that it is clearly arbitrary and unreasonable, having no substantial relation to the public health, safety, morals, or general welfare. A loss in the value of the regulated land does not by itself invalidate the ordinance.
+      [图 flow] 分区条例效力的审查
+    #### 权力来源与实施机关
+      [图 columns] 制定和实施分区的机关
+    #### 审查标准
+      [例] 湖边小镇的加油站
+    #### 用途限制与尺度限制
+      [图 columns] 分区条例的两类限制
+    #### 累积分区与非累积分区
+      [图 ladder] 累积分区中的用途等级
+      [表] 累积分区与非累积分区（2 行：累积分区、非累积分区）
+      [例] 楼上公寓、楼下鞋店
+      [例] 工业区里的住宅
+    #### 宪法和联邦法上的其他限制
+      [表] 分区条例受到的其他限制（6 行：实质正当程序、平等保护、言论自由、宗教活动、《公平住房法》、征收条款）
+    #### 家庭的定义
+      [例] 同住者的限制
+    #### 平等保护、排斥性分区与增长控制
+    #### 成人场所与标牌
+      [例] 成人影院的选址
+    #### 宗教场所与残障人士的住所
+    #### 分区与征收的界限
+      [图 columns] 土地使用规制与征收
+      [例] 五栋变四栋
+      [易错点] 以贬值或利润下降质疑条例：选择题中常见的错误选项是“分区使土地大幅贬值，所以条例违宪”或者“所以构成征收”。两种说法都不成立。条例是否有效，看它与公共目的有无合理关联；是否构成征收，看土地是否还有经济用途。只要土地仍然可以合理使用，贬值、利润下降、不能作最赚钱的用途都不是理由。所有人应当转而主张不符用途，或者申请特别例外、变
+      [易错点] 累积分区的方向：累积分区只让较高的用途进入较低的分区。住宅可以建在商业区，商店不能开在单户住宅区。一栋楼里既有住宅又有商店的，两种用途分别判断，住宅符合条例不能使商店也符合。条例采用非累积分区的，连住宅也不能进入工业区。
+      [补充] 分区与适销产权
+      [加州] 分区权的来源与总体规划：加州的市和县直接从州宪法取得治安权，可以在辖区内制定和执行不与一般法律相抵触的地方性法规（Cal. Const. art. XI, § 7），分区权并不依赖授权法；州的《规划与分区法》（Cal. Gov. Code § 65000 起）只规定最低限度的统一标准。 / 每个市、县必须制定总体规划（ge
+## K.2 分区与私人限制的关系 | Zoning and Private Restrictions
+      规则：分区条例与限制性契约、衡平地役各自独立，土地的用途必须同时符合两者，实际起作用的是较严的一个。分区条例允许某种用途，或者所有人取得了建筑许可，都不免除有效的私人限制。只有遵守私人限制必然违反分区条例时，私人限制才在冲突的范围内不能执行。 / Zoning ordinances and private restrictions (restrictive covenants and equitable servitudes) operate independently, and land must comply with both; in effect, the more restrictive one controls. Neither a zoning ordinance that permits a use nor a building permit relieves the owner of a valid private restriction. A private restriction is unenforceable only to the extent that compliance with it would require a violation of the zoning ordinance.
+      [图 flow] 分区条例与私人限制并存时的判断
+    #### 两套独立的限制
+      [表] 分区条例与私人限制的比较（5 行：性质和来源、谁可以执行、如何放宽、情势变更原则、对适销产权的影响）
+      [例] 契约宽松而分区更严
+    #### 分区条例的允许与建筑许可
+      [图 relation] 建筑许可与私人限制
+      [例] 分区允许双户、契据限定单户
+    #### 直接冲突
+      [例] 必须建双户住宅的契约
+    #### 情势变更原则的适用范围
+      [例] 商业街上的住宅地块
+      [易错点] 以分区条例或建筑许可对抗私人限制：题目常写明“买受人已经依法取得建筑许可，新方案完全符合现行分区条例”，然后给出“邻居无权请求禁令”的选项。这个选项是错的。建筑许可和分区条例只解决公法上能不能建的问题，不影响有效的限制性契约或衡平地役；私人限制更严而又不与条例冲突的，照样执行。
+      [易错点] 用情势变更对抗分区条例：情势变更是私人限制的终止事由，不是质疑分区条例的理由。周边已经商业化的地块仍然划在住宅分区的，法院不会因此宣告分区失效，所有人应当申请重新分区或变通许可。反过来，分区条例放宽也不当然说明情势已经变更，私人限制是否终止仍按 D.4 的标准判断。
+## K.3 变通许可 | Variances
+      规则：变通许可是行政机关准许特定地块偏离分区条例的个案救济，通常由分区上诉委员会决定。申请人必须证明两点：严格适用条例会造成不必要的困难，困难出自这块地自身的特殊情况，不是申请人自己造成的；准予变通不损害公共福利，不改变邻里的基本性质。用途变通许可的标准严于面积与尺度变通许可。 / A variance is administrative permission, usually granted by a board of zoning appeals, for a particular parcel to depart from the zoning ordinance. The applicant must show that (1) strict application of the ordinance would cause unnecessary hardship arising from conditions unique to the property and not created by the applicant, and (2) the variance would not be contrary to the public welfare or alter the essential character of the neighborhood. A use variance is harder to obtain than an area variance.
+      [图 elements] 变通许可的条件
+    #### 性质与审批机关
+    #### 两类变通许可
+      [图 columns] 两类变通许可
+    #### 不必要的困难
+      [例] 陡坡地块的退界
+      [例] 全区统一的限高
+      [例] 住宅改餐馆
+      [图 columns] 困难的认定
+      [例] 患病后的车库改建
+    #### 不损害公共福利
+      [例] 委员会批准的新用途
+      [易错点] 个人的困难与土地的困难：变通许可只看土地，不看所有人。土地本身可以正常使用的，所有人患病、缺钱、家里人口多，都不能支持变通许可；所有人自己分割土地、违规建造，或者明知限制而买入、想改作被禁止的用途的，困难是自己造成的，同样不够。“所有人确有困难，所以应当准予”的选项，要先问这是谁的困难。
+      [易错点] 变通许可与其他途径的混淆：委员会批准一项条例不允许的新用途，批准的是变通许可。它不是不符用途：条例变更之前没有开始的用途，不可能是既存的不符用途。它也不是重新分区：变通许可不修改分区图，作决定的是行政机关而不是立法机关。它与特别例外的区别在于条例的态度，见 K.4。
+      [加州] 加州不允许用途变通许可：加州法律规定，只有当地块因面积、形状、地形、位置或周围环境等特殊情况，严格适用条例会使它享受不到附近同一分区内其他土地享有的待遇时，才可以准予变通许可；变通许可必须附加条件，保证它不构成给予该地块的特权。变通许可不得准许该分区的规定没有明文允许的用途或活动（Cal. Gov. Code § 6590
+## K.4 特别例外、重新分区与点状分区 | Special Exceptions, Rezoning, and Spot Zoning
+      规则：特别例外是分区条例预先列明、须经个别批准才能在某一分区内进行的用途；申请人证明条例所列条件已经满足的，审批机关应当批准，不要求证明困难。重新分区是地方立法机关对分区图或条例文字的修改，属于立法行为，推定有效，但必须符合综合规划。只为个别所有人的利益，把一小块地划成与周围地区和综合规划都不相容的分区，是点状分区，无效。 / A special exception (special-use permit or conditional use) is a use the ordinance itself allows upon administrative approval; an applicant who meets the ordinance's conditions is entitled to the permit and need not show hardship. Rezoning is a legislative amendment of the ordinance, presumed valid but required to conform to the comprehensive plan. Spot zoning, which singles out a small parcel for a classification inconsistent with its surroundings and the plan for its owner's private benefit, is invalid.
+    #### 特别例外
+      [图 flow] 特别例外的审批
+      [例] 心理咨询师的家庭办公室
+      [例] 清单之外的咖啡馆
+    #### 重新分区
+    #### 点状分区
+      [图 columns] 点状分区的判断因素
+      [例] 住宅区中央的商业地块
+      [例] 按规划设置的社区医疗点
+    #### 合同分区与附条件分区
+      [图 columns] 合同分区与附条件分区
+      [例] 以承诺换取重新分区
+    #### 浮动分区、集群分区与规划单元开发
+      [图 columns] 三种灵活的分区手段
+      [易错点] 以没有困难为由拒绝特别例外：特别例外的题目中，委员会常以“申请人没有证明不批准就会遭受不必要的困难”为由驳回申请。这一理由不成立。不必要的困难是变通许可的条件；条例写明“经批准可以进行”的用途是特别例外，申请人满足条例列明的条件，审批机关就应当批准。
+      [易错点] 面积小不等于点状分区：认定点状分区，看的是改划是否脱离综合规划、只为个别所有人的私利，不是地块的大小。选项只凭“改划的地块只有一小块”就认定无效的，理由不充分；按综合规划为社区的公共需要改划一小块地，是有效的重新分区。
+      [加州] 加州：重新分区一律是立法行为：加州最高法院认为，重新分区不论涉及的地块大小，都是立法行为（Arnel Development Co. v. City of Costa Mesa）。因此它可以由选民以创制或复决作出或推翻，法院只审查它是否任意、是否与总体规划一致。 / 变通许可和附条件用途许可（conditional use pe
+## K.5 既存的不符用途 | Existing Nonconforming Uses
+      规则：分区条例制定或修改之前已经合法存在、依新条例不再允许的用途，是不符用途。所有人可以继续这一用途，这项保护随土地移转给受让人和继承人。不符用途不得实质性地扩大，也不得改成另一种不符用途。用途被抛弃、建筑物毁损达到条例规定的程度，或者条例规定的合理摊销期届满的，保护终止。 / A nonconforming use is a use that lawfully existed when a zoning ordinance was enacted or amended and that the ordinance now prohibits. The use may continue, and the right to continue it runs with the land, but the use may not be substantially expanded or changed to a different nonconforming use. The right ends if the use is abandoned, if the structure is destroyed to the extent specified in the ordinance, or when a reasonable amortization period provided by the ordinance expires.
+      [图 elements] 不符用途受保护的前提
+    #### 保护的理由与前提
+      [例] 重划之后才开张的店
+    #### 随土地移转
+      [例] 汽修厂的继承
+    #### 维修与扩大
+      [图 columns] 不符用途可以怎样变化
+      [例] 更换升降机与加建车间
+      [图 timeline] 鞋店楼房在三个时点的地位
+      [例] 鞋店的继承与变化
+    #### 保护的终止
+      [图 tree] 不符用途保护的终止
+      [例] 停业三年后重开
+      [例] 火灾之后的重建
+      [例] 五年的摊销期
+      [易错点] 不符用途随土地而不随人：原来的店主把依旧例保留的店铺卖给买受人，选项说“不符用途随原店主离场而终止”。这是错的。保护附着于土地，买受人、受赠人、继承人和承租人继续同一用途的，都受保护。使保护终止的是抛弃、改作他用等事由，不是所有权的变动。
+      [易错点] 题目没有给出的摊销期：题目没有提到条例规定了摊销期或登记要求，选项却说“政府可以适用摊销期要求他停业”。这是错的。摊销期是条例设定的终止方式，不是普通法上自动适用的规则，不能假定存在。摊销期也不是取得新用途的途径，与变通许可、特别例外无关。
+      [易错点] 维修与扩大：更换设备、翻修屋顶、重铺地面是维修，受保护。加建车间、把二楼改成卖场、延伸到邻地是扩大，不受保护。允许原用途继续，不等于允许它扩张；选项以“该用途依旧例保留”为由支持扩建的，混淆了两者。
+      [加州] 加州承认合理的摊销期：加州法院承认摊销条款的效力：给所有人一段合理的期间之后终止不符用途，不构成征收，期间是否合理按个案判断。City of Los Angeles v. Gage 维持了要求住宅区内的商业用途在五年内停止的条例。
+## K.6 计划用途与既得权利 | Planned Uses and Vested Rights
+      规则：分区变更时尚未开始的用途，原则上适用新条例，除非所有人在变更生效时已经取得既得权利。多数州要求两点：所有人在变更生效前善意取得了所需的政府批准，通常是建筑许可；并且基于该批准已经有实质的进展，例如已经开工或者有大额支出。少数州只要求取得批准。买地、设计、测量等准备行为不产生既得权利。 / A use that has not yet begun when the zoning changes is governed by the new ordinance unless the owner has acquired a vested right. Under the majority rule, the right vests when, before the change takes effect, the owner has obtained a building permit or other required approval in good faith and has made substantial progress in reliance on it, by beginning construction or incurring substantial expenditures. A minority of states require only the permit. Buying land, preparing plans, and surveying are not enough.
+      [图 flow] 计划中的用途能否按旧条例完成
+    #### 既存用途与计划用途
+      [图 timeline] 开发过程中权利何时固定
+    #### 多数规则的两项条件
+      [例] 取得许可并浇筑地基
+    #### 少数规则与成文法
+    #### 不产生既得权利的行为
+      [例] 只买地和画图
+    #### 没有既得权利时的出路
+      [例] 取得许可后搁置三年
+      [易错点] 买地时的分区：“买地时旧条例允许这样建”不是对抗新条例的理由。既得权利不来自买地、画图或测量，而来自变更生效前取得的许可和基于许可的实质投入。选项强调所有人已经支付设计费、买地的价格是按旧分区计算的，都不足以使他免受新条例约束。
+      [易错点] 只有许可或只有投入：多数规则的两项条件缺一不可。取得了建筑许可而迟迟没有开工的，没有既得权利；没有许可就擅自开工的，投入再多也没有。只有在采少数规则的州，许可本身才足够。
+      [加州] 加州：Avco 规则与成文法上的保障：加州采用严格的多数规则：所有人必须已经取得建筑许可，并且基于对许可的善意信赖完成了实质的工程、承担了实质的债务，才有既得权利；重新分区的批准、土地分割图的批准、平整土地的许可等前期批准都不够（Avco Community Developers, Inc. v. South Coast Regiona
+
+===== L-1.md =====
+# L 冲突法 | Conflict of Laws
+      导语：冲突法（conflict of laws）处理法律选择（choice of law）问题：一宗纠纷与几个州都有联系时，法院适用哪一州的法律。不动产案件的基本规则是所在地规则（situs rule）：土地上的权益由土地所在地（situs）的法律决定，当事人之间的合同义务和个人债务则另按合同的冲突法规则处理。本章只有一节，先讲所在地规则的内容、适用范围和界限，再讲合同、按揭贷款和继承中怎样划分这两类问题，最后讲土地所在州以外的法院所作判决的效力。联邦法院适用哪一州的冲突法规则见 civpro:E.1，遗嘱处分土地的实体规则见 I.8，按揭与止赎见 J。
+      [图 columns] 三类争点与各自适用的法律
+    #### 州际法律冲突的产生
+    #### 分析顺序
+      [图 flow] 跨州不动产纠纷的分析顺序
+      [例] 土地的归属与本票上的欠款
+## L.1 不动产案件的法律选择 | Choice of Law in Real Property Cases
+      规则：直接决定土地上权益的问题，包括转让是否有效、设立的是哪一种权益、土地怎样继承、按揭怎样设立和止赎，适用土地所在州的法院会适用的法律，通常就是所在州的实体法；当事人的住所、文书的签署地和法院地都不改变这一点。土地只是合同的附带事项时，例如经纪人的佣金、本票的效力、贷款人能否不经止赎直接起诉借款人，争议的是合同义务或个人债务，适用当事人有效选定的法律；没有选定的，适用与交易和当事人有最重要联系的州的法律。 / Whether a conveyance, will, or mortgage transfers an interest in land, and the nature of that interest, are determined by the law that would be applied by the courts of the situs, usually the situs's own local law. Issues that do not affect an interest in the land, such as the validity of the note or the right to sue on the debt before foreclosing, are governed by the law the parties chose or, absent an effective choice, the law of the state with the most significant relationship to the transaction and the parties.
+    #### 所在地规则
+      [例] 只有一名见证人的契据
+    #### 所在州法院会适用的法律
+      [图 flow] 所在地规则指向的法律
+      [例] 承认外州签署方式的成文法
+    #### 三种冲突法方法
+      [图 columns] 三种冲突法方法对土地权益的处理
+    #### 适用范围
+      [图 tree] 所在地规则的适用范围
+    #### 不起决定作用的联系
+      [例] 重新进入权的生前转让
+      [图 timeline] 重新进入权的两次移转
+    #### 不适用所在州实体法的五类问题
+    #### 合同义务与法律选择条款
+      [图 flow] 合同争点适用的法律
+      [表] 各类文书的法律选择（5 行：契据与按揭文书、处分土地的遗嘱、土地买卖合同、经纪合同、本票与贷款合同）
+      [例] 经纪人的佣金
+      [例] 法律选择条款与契据的形式
+    #### 按揭与本票
+      [图 columns] 按揭贷款中的两类争点
+      [例] 不经止赎直接起诉借款人
+      [例] 止赎之后的差额
+    #### 遗嘱与继承
+      [表] 不动产与动产的继承（5 行：适用的法律、法定继承、遗嘱继承、财产分布在几个州、典型财产）
+      [例] 木屋与股票
+      [图 relation] 一份遗嘱，两套法律
+      [例] 没有遗嘱的遗产
+      [例] 没有见证人的自书遗嘱
+    #### 所在州以外的法院所作的判决
+      [图 relation] 外州法院对土地的间接权力
+      [例] 离婚判决与外州的土地
+      [易错点] 住所地与法院地：选择题中常见的错误选项是“双方都住在 B 州，诉讼也在 B 州提起，所以适用 B 州法”，或者“转让人终身住在 B 州，所以适用 B 州法”。当事人的住所关系到法院对他有没有对人管辖，法院地决定由哪一州的冲突法规则来选法，两者都不决定土地上的权益适用哪一州的实体法。土地在哪一州，这类问题就适用哪一州
+      [易错点] 与土地有关不等于土地上的权益：案件里出现了土地，不等于争点就是土地上的权益。经纪人追讨佣金、贷款人依本票追讨欠款、买方请求违约赔偿，判决都只确定一方应否付款，不变动土地上的权利，应当按合同的冲突法规则另行选法。把这类争点一律归入所在地规则是错误的。反过来，把契据的形式、遗赠是否失效这类问题当作合同问题，也是错误的。
+      [易错点] 止赎与追偿债务：“与按揭有关的问题都适用土地所在地法”的说法过宽。处分土地的问题，即按揭的效力、止赎的程序和拍卖后的产权，适用所在地法。追究借款人个人责任的问题，即能否不经止赎先行起诉、止赎之后能否请求差额，适用支配债务的法律。两类问题可以出现在同一笔贷款里，分别适用不同州的法律。
+      [易错点] 最重要联系与缔约地：两个选项都得出适用 B 州法的结论，一个的理由是“本票在 B 州签署”，另一个的理由是“B 州与交易和当事人有最重要联系”，应当选后者。缔约地是《冲突法重述（第一次）》的标准，在现代方法下只是若干联系中的一项，决定准据法的是综合全部联系之后的判断。同样，所在州恰好也是最重要联系州时，债务问题适用该州
+      [易错点] 不动产与动产的继承：遗嘱处分分布在几个州的财产时，立遗嘱人在哪里去世、受遗赠人和替代取得人住在哪里，都与选法无关。只需分清财产的种类：土地适用各自所在州的法律，动产适用立遗嘱人死亡时的住所地法。住所地法支配的是动产和位于住所地州的土地，不支配别州的土地。
+      [易错点] 先适用法院地的冲突法规则：完整的推理有两步：法院先适用法院地的冲突法规则，这一规则指向土地所在州以后，再适用所在州法院会适用的法律。州法院用本州的冲突法规则，联邦法院审理分散管辖案件时用法院所在州的冲突法规则。“联邦法院适用联邦的冲突法规则”和“法院直接适用本州的财产法”都是错误的说法。
+      [加州] 加州的成文规定：
+      [补充] 与中国法的对照
+
+===== M-1.md =====
+# M 公平住房与住房歧视 | Fair Housing and Housing Discrimination
+      导语：住房歧视（housing discrimination）是指在住宅的买卖、租赁及相关活动中，因法律列举的个人特征而拒绝交易或区别对待。联邦法上有两部法律禁止这种行为：《公平住房法》（Fair Housing Act，简称 FHA）针对七类特征，只适用于住宅，并为小业主、宗教组织、私人俱乐部和老年住房留有豁免；源自一八六六年《民权法》（Civil Rights Act of 1866）的 42 U.S.C. § 1982 只禁止种族歧视，却适用于一切财产交易，没有任何豁免。本章先讲《公平住房法》的适用范围、受保护的特征、被禁止的行为、豁免、歧视性广告和救济，再讲 § 1982 以及两部法律的配合。出租人因承租人投诉而报复见 C.7，种族限制性契约见 D.4，国会禁止私人歧视的宪法依据见 conlaw:C.2。
+      [图 tree] 本章的结构
+    #### 规范的层次
+    #### 分析顺序
+      [图 flow] 住房歧视问题的分析顺序
+      [补充] 与中国法的对照
+## M.1 《公平住房法》与住房歧视 | The Fair Housing Act and Housing Discrimination
+      规则：《公平住房法》禁止任何人在住宅的出售、出租及相关活动中，因种族、肤色、宗教、性别、残障、家庭状况或原国籍而拒绝交易、在条件上区别对待、谎称住宅不可得，或者发布表明偏好的广告、通知和陈述。业主不经经纪人自行租售的独栋住宅、业主自住的四户以内的小楼、宗教组织和私人俱乐部的非商业住宿、老年住房，在各自的限度内豁免；前两项豁免不及于歧视性的广告和陈述。 / Under the Fair Housing Act, it is unlawful to refuse to sell or rent, or otherwise make unavailable or deny, a dwelling, or to discriminate in the terms, conditions, or privileges of a sale or rental, because of race, color, religion, sex, handicap, familial status, or national origin. It is also unlawful to make, print, or publish any notice, statement, or advertisement indicating a preference, limitation, or discrimination on those grounds, even when the transaction is exempt under 42 U.S.C. § 3603(b).
+      [图 elements] 违反《公平住房法》的构成
+    #### 适用范围
+    #### 七类受保护的特征
+      [图 timeline] 七类受保护特征的形成
+      [例] 只拒绝有幼儿的家庭
+      [例] 统一的收入标准
+    #### 被禁止的行为
+      [图 tree] 《公平住房法》禁止的行为
+      [例] 撤下空置的单元
+      [例] 对测试人谎称已经租出
+      [例] 经纪人上门游说
+    #### 差别对待与差别影响
+      [图 flow] 差别影响的举证顺序
+      [例] 每套公寓限住两人
+    #### 残障人士的特别保护
+      [图 columns] 对残障人士的三项特别义务
+      [例] 自费安装浴室扶手
+      [例] 禁养宠物的规定与助听犬
+    #### 豁免的两组条文
+      [表] 五项豁免的范围（5 行：独栋住宅§ 3603(b)(1)、业主自住的小楼§ 3603(b)(2)、宗教组织§ 3607(a)、私人俱乐部§ 3607(a)、老年住房§ 3607(b)）
+    #### 独栋住宅豁免
+      [图 elements] 独栋住宅豁免的条件
+      [例] 委托经纪人出租独栋住宅
+    #### 业主自住小楼豁免
+      [图 columns] 业主自住小楼豁免的户数计算
+      [例] 自住四单位楼的拒租与广告
+    #### 宗教组织与私人俱乐部
+      [例] 教会的退休公寓
+    #### 老年住房
+      [图 tree] 三类老年住房
+      [例] 老年社区拒绝少数族裔夫妇
+    #### 歧视性的广告、通知和陈述
+      [图 flow] 广告或陈述是否违反 § 3604(c)
+      [例] 内容中立的广告
+      [例] 为促进多元而写明偏好
+      [例] 招合住室友的广告
+    #### 执行与救济
+      [图 columns] 《公平住房法》的三条执行途径
+      [易错点] 户数包括业主自住的一户：业主自住小楼豁免要求全楼不超过 4 户，业主自己住的一户计算在内。题目写“业主自住一套，另外出租四套”的，全楼共 5 户，豁免不成立；写“4 单位的楼，业主住其中一套”的，才是 4 户。业主不住在楼里的，无论几户都没有这项豁免。
+      [易错点] 豁免成立不等于可以登广告：选择题常把拒绝出租和登广告放在同一道题里。符合 § 3603(b) 豁免的业主可以因家庭状况、性别或宗教拒绝出租，但不能在广告里写出来，也不能对申请人或经纪人说出来，因为豁免条文把 § 3604(c) 排除在外。“她符合豁免，所以广告也不违法”是错误选项。反过来，业主自住小楼的业主登了歧视性广告，并
+      [易错点] 老年住房豁免的范围：老年住房豁免不是对《公平住房法》的一般豁免，它只使有关家庭状况的规定不适用。合格的老年社区可以拒绝带孩子的家庭，但因种族、宗教、性别、残障或原国籍拒绝一位 65 岁的申请人，仍然违法。55 岁以上的社区还要核对全部三项条件，只满足 80% 的比例是不够的。
+      [易错点] 宗教组织与私人俱乐部的豁免：这两项都不是对整部法律的豁免。宗教组织只能在它非商业目的拥有或经营的住宅上优待同一宗教的人，而且该宗教的成员资格不得因种族、肤色或原国籍受限；它不能据此因其他特征歧视。私人俱乐部的豁免只及于附带提供的非商业住宿，只准许优待会员。
+      [易错点] 独栋住宅豁免的条件：只记住“不超过 3 栋、不用经纪人”是不够的，还有两项：没有发布歧视性广告；出售时业主不住在该房屋内、也不是最近的居住人的，24 个月内只能用一次。“不使用经纪人”只是独栋住宅豁免的条件，业主自住小楼豁免的条文里没有这一条。请律师、托管人、产权公司办理产权移转，不算使用经纪人。
+      [易错点] 合理改造与合理便利：合理改造改的是房屋，出租人的义务是准许，费用由残障承租人负担，“出租人必须出钱安装扶手”是错误选项。合理便利改的是规则和服务，义务在出租人，不得另外收费，“禁养宠物的条款对所有承租人一律适用，所以不构成歧视”也是错误选项。恢复原状的条件只能针对室内，并且要合理。
+      [加州] 加州法保护的特征更多，豁免更窄：加州的《公平就业与住房法》（Fair Employment and Housing Act，简称 FEHA）在联邦法之外另行适用，与联邦法有三点不同。 / 因此，在联邦法下因豁免而合法的拒绝出租，在加州可能违法。分析加州的事实时，同样把出租决定和广告分开审查：表明偏好的广告、通知和陈述一律禁止（§ 
+## M.2 源自一八六六年《民权法》的种族歧视禁令 | Prohibition of Racial Discrimination Under the Civil Rights Act of 1866
+      规则：42 U.S.C. § 1982 规定，美国全体公民在各州享有与白人公民同等的继承、购买、租赁、出售、持有和转让不动产与动产的权利。该条禁止财产的出售和出租中的一切种族歧视，私人之间的交易也在其内；它不要求州行为，也没有《公平住房法》那样的豁免。 / Under 42 U.S.C. § 1982, all citizens of the United States have the same right as is enjoyed by white citizens to inherit, purchase, lease, sell, hold, and convey real and personal property. The statute bars all racial discrimination, private as well as public, in the sale or rental of property; it requires no state action and contains none of the exemptions found in the Fair Housing Act.
+      [图 elements] § 1982 的适用条件
+    #### 条文与立法依据
+    #### 适用的交易与当事人
+      [例] 自住三单位楼因种族拒租
+      [例] 自行出售唯一的独栋住宅
+      [例] 因种族拒绝出租商铺
+    #### 种族的含义
+      [例] 因族裔拒租
+      [例] 自住三单位楼因性别拒租
+    #### 故意歧视与救济
+    #### 两部法律的配合
+      [图 nest] 两部法律覆盖的交易
+      [表] 《公平住房法》与 § 1982 的比较（7 行：禁止的歧视理由、适用的财产、豁免、广告和陈述、差别影响、执行、立法依据）
+      [表] 小业主的行为在两部法律下的结果（6 行：自住 3 单位楼，因种族拒租，没有广告或陈述、同上，因性别或家庭状况拒租、同上，并登出“不接待带小孩的家庭”、自行出售唯一的独栋住宅，因种族拒售、自住 5 单位楼，因家庭状况拒租、出租商铺，因种族拒租）
+      [易错点] 题目问的是哪一部法律：同一个行为在两部法律下的结论可能相反，要先看清题目或选项针对的是哪一部法律。只问“《公平住房法》是否禁止她拒绝出租”的，按该法的豁免作答，符合小业主豁免就是不禁止。选项说她“没有违反任何联邦法律”的，还要检查两点：她有没有发布带歧视内容的广告或陈述，这违反《公平住房法》§ 3604(c)；她拒绝的理
+      [易错点] 把 § 1982 当作一般的反歧视条款：§ 1982 只针对种族。小业主因性别、宗教、残障或家庭状况拒绝出租的，只能依《公平住房法》追究，因此要先核对豁免；豁免成立而又没有歧视性广告或陈述的，联邦法下不违法。反过来，只要理由是种族，即使是业主自住的 2 户小楼，或者业主自行出售唯一的住宅，也没有豁免。
+      [易错点] 以没有州行为为由认定私人歧视合法：选择题中常见的错误选项是“卖方是私人，没有州行为，所以不违法”。州行为是第十四修正案平等保护条款的要件，不是 § 1982 和《公平住房法》的要件。这两部法律分别以第十三修正案第 2 款和商业条款为依据，直接约束私人。
+
+===== N-1.md =====
+# N 反永久权规则 | Rule Against Perpetuities
+      导语：反永久权规则（Rule Against Perpetuities，简称 RAP）限制将来权益可以悬而未决的时间：一项权益最终归谁，必须在设立时某个在世之人死亡后 21 年内确定，否则自始无效。本章先讲普通法规则本身，依次是允许的期间、归属的含义、按设立时的可能性检验的方法、四种典型的无效情形和违反规则的后果；再讲哪些权益受约束、哪些不受约束，以及购买选择权、优先购买权和指定权的特别规则；最后讲各州的现代改革和加州的规定。适用这一规则以将来权益的分类为前提，见 A.9 和 A.4(c)。
+      [图 tree] 本章的结构
+    #### 规则的目的
+    #### 分析顺序
+      [图 flow] 反永久权规则的分析顺序
+      [补充] 与中国法的对照
+## N.1 反永久权规则 | Rule Against Perpetuities
+      规则：一项将来权益如果会归属，必须在设立时某个在世之人死亡后 21 年内归属。判断以设立时的各种可能性为准，不看后来实际发生了什么：只要有一种可能，使这项权益在上述期间届满以后才归属，它就自始无效。 / No interest is good unless it must vest, if at all, not later than twenty-one years after some life in being at the creation of the interest. Validity is determined as of the creation of the interest by what might happen, not by what actually happens; an interest that might vest after the period is void from the outset.
+      [图 timeline] 允许的期间：在世之人的生命加 21 年
+    #### 规则的内容
+      [例] 可能永远不会归属的权益
+    #### 允许的期间
+    #### 归属的含义
+      [图 columns] 三类权益何时算作归属
+    #### 设立的时间
+      [例] 遗嘱与契据中的孙辈
+    #### 按设立时的可能性检验
+      [图 flow] 检验的方法：构造一个超期归属的情形
+      [例] 实际结果不能补救
+    #### 衡量生命
+      [例] 受让人本人作衡量生命
+    #### 四种典型的无效情形
+      [表] 普通法上的四种典型情形（4 行：超过 21 岁的年龄条件、高龄仍可生育fertile octogenarian、未出生的遗孀unborn widow、行政性条件administrative contingency）
+    #### 超过 21 岁的年龄条件
+      [例] 年满 21 岁与年满 25 岁
+      [图 timeline] “年满 25 岁”何以可能超期
+      [例] 遗嘱生效时甲已经去世
+    #### 高龄仍可生育
+      [例] 八十岁的甲的孙辈
+      [图 relation] 高龄仍可生育：设立后出生的一支
+    #### 未出生的遗孀
+      [例] 遗孀死亡时在世的子女
+      [图 columns] “未出生的遗孀”：三项权益各自的效力
+    #### 行政性条件
+      [例] 遗产分配完毕与砂石采尽
+    #### 违反规则的后果
+      [图 columns] 删去无效的权益之后
+      [例] 学校停办后归乙
+      [易错点] 从设立之日起算 21 年：“权益必须在文书生效后 21 年内归属”是对规则的误读。期间是在世之人的生命加 21 年，长短取决于衡量生命活多久。“给乙，直到乙的女儿丙结婚为止；此后给丁”，丙在世，她即使 50 年后才结婚，也在她自己一生之内，丁的权益有效。只有找不到任何有关的在世之人时，期间才是单纯的 21 年。
+      [易错点] 以实际结果代替可能性：常见的错误选项是“权益事实上在期间内已经归属，所以有效”。普通法只看设立时的可能性。反过来，“条件很可能在几年内成就”也不是理由，再不合常理的可能也要算进去。只有题目写明本州采用等待观察规则或类似的改革时，实际结果才有意义（见 N.1(b)）。
+      [易错点] 把存续时间或占有时间当作检验对象：规则不问权益会存续多久，也不问什么时候取得占有。“这项地产可能延续几百年”“丙要等 21 年以上才能占有”都不说明违反规则。既得剩余地产权在设立时已经归属，占有再晚也有效；执行权益要到取得占有才归属。两者的标准不同，不能混用。
+      [易错点] 年龄超过 21 岁一律无效：年龄条件本身不违反规则。“给乙，如果乙年满 30 岁”，乙在世，有效；“给甲年满 30 岁的子女”，甲在世，无效。区别在于要达到年龄的人是否可能是设立之后才出生的人。遗嘱生效时甲已经去世的，甲的子女全部是在世之人，后一种写法也有效。
+      [易错点] 遗孀的终身地产与其后的权益：“未出生的遗孀”使之无效的，只是要等遗孀死亡才能确定受让人的那一项权益。遗孀本人的终身地产在其丈夫死亡时确定归属，始终有效。选项说“给遗孀的权益因她可能尚未出生而无效”的，是把两项权益弄混了。
+      [易错点] 一项无效则整份文书无效：违反规则的后果是删去那一项权益，不是整份契据或遗嘱无效。前面的现有地产和其他有效的将来权益照旧存在；删除之后空出来的部分由授予人保留，或者并入前一受让人的地产。
+      [补充] 文书中的保留条款
+  ### N.1(a) 反永久权规则的适用范围 | Scope of the Rule Against Perpetuities
+      规则：反永久权规则约束尚未归属的将来权益：或然剩余地产权、执行权益，以及类别尚未封闭的类别赠与。普通法上，不附属于租约的购买选择权、优先购买权和指定权也受约束。现有地产，授予人保留的复归权、复归可能权和重新进入权，已经归属的其他剩余地产权，以及由一家慈善机构转归另一家慈善机构的赠与，不受约束。 / The Rule Against Perpetuities applies to contingent remainders, executory interests, and vested remainders subject to open. At common law it also applies to options to purchase and rights of first refusal not appurtenant to a lease, and to powers of appointment. It does not apply to present estates, to the grantor's retained interests (reversions, possibilities of reverter, and rights of entry), to other vested remainders, or to a gift over from one charity to another.
+      [图 tree] 受约束与不受约束的权益
+    #### 受约束的三种将来权益
+    #### 类别赠与与全有或全无规则
+      [例] 已满 25 岁的大女儿
+      [图 columns] 年龄条件对类别赠与的影响
+      [例] 设立时已有一个孙子
+    #### 授予人保留的权益
+      [图 columns] 重新进入权与回购选择权
+      [例] 一千美元的回购权
+      [例] 止赎中的回购权
+    #### 慈善转慈善
+      [图 columns] 慈善例外只适用于慈善转慈善
+      [例] 图书馆停办后归侄女
+    #### 其他不受约束的权益
+    #### 购买选择权与优先购买权
+      [图 flow] 购买选择权与优先购买权的效力
+      [例] 契据中的优先购买权
+      [例] 相互的优先购买权
+    #### 指定权
+      [图 columns] 两类指定权与期间的起点
+      [例] 以概括遗嘱条款行使指定权
+      [图 flow] 信托中的办公楼归谁
+      [易错点] 慈善机构的权益一律不受约束：慈善例外只保护从一家慈善机构转归另一家慈善机构的权益。“给图书馆，只要用作图书馆，此后给侄女”和“给乙，只要用于耕种，此后给某慈善医院”中，后一受让人的执行权益都受约束。选项只说“受让人是慈善机构，所以不受反永久权规则限制”的，要看前一受让人是不是也是慈善机构。
+      [易错点] 授予人保留的一切权利都不受约束：不受约束的只有复归权、复归可能权和重新进入权。授予人在契据里保留的回购选择权和优先购买权，普通法上受规则约束。辨别的依据是文书的用语：写“可以重新进入并收回土地”（may re-enter and retake）的是重新进入权；写“有权以若干美元买回”（right to repurchase）的是选
+      [易错点] 类别中已有成员取得既得权益：“既得剩余地产权不受反永久权规则约束”这句话对类别赠与不成立。类别还可能增加成员，或者还有成员的条件没有结果的，整项赠与仍要检验。已经满足条件的成员主张“至少我的份额有效”也不成立；例外只有给小类别的赠与和给每人固定数额的赠与。
+      [易错点] 以登记、书面形式或对价补救无效的选择权：选择权或优先购买权违反规则的，自始无效。条款写在已经登记的契据里、后手知情、权利人已经提存价款，都不能使它变为有效。反欺诈法、登记法和口头证据规则解决的是另外的问题。
+      [易错点] 租约中的选择权一律不受约束：例外只适用于附属于租约、只能在租期内行使的购买选择权。选择权可以在租约终止之后行使，或者已经与租约分离、成为独立的权利的，仍按普通法规则检验。
+      [易错点] 关于指定权的三种错误说法：“反永久权规则不适用于指定权”是错误的，指定权本身和指定的结果都要检验。“终身权益加上指定权等于完整的所有权”也不对：持有遗嘱指定权的终身受益人生前不能把财产给自己，两者不会合并成所有权。指定权人在遗嘱里声明“不给某人任何财产”，不等于行使了指定权；行使指定权要指明由谁取得财产。
+  ### N.1(b) 反永久权规则的现代改革 | Modern Reforms to the Rule Against Perpetuities
+      规则：多数州已经用成文法或判例缓和了普通法规则。等待观察规则按实际发生的情况判断权益是否在期间内归属。《统一法定反永久权规则》在普通法检验之外另设 90 年的等待期：权益通过普通法检验，或者在设立后 90 年内实际归属或终止的，都有效；否则由法院改写。另有成文法把超过 21 岁的年龄条件降为 21 岁，或者授权法院依近似原则改写违反规则的处分。题目没有说明本州采用改革的，按普通法规则作答。 / Most states have modified the common-law Rule. Under the wait-and-see approach, validity is judged by actual events rather than by possibilities. Under the Uniform Statutory Rule Against Perpetuities, an interest is valid if it satisfies the common-law Rule or actually vests or terminates within 90 years after its creation; otherwise a court reforms it to approximate the transferor's plan. Other reforms reduce age contingencies to 21 or permit reformation under the cy pres doctrine.
+      [表] 四种改革的比较（4 行：等待观察规则wait-and-see approach、《统一法定反永久权规则》USRAP、年龄条件缩减reduction of age contingencies、近似原则（改写）cy pres, reformation）
+    #### 等待观察规则
+    #### 《统一法定反永久权规则》
+      [图 flow] 《统一法定反永久权规则》的两步检验
+    #### 年龄条件缩减
+    #### 近似原则与改写
+      [例] 三十岁才分配的遗嘱信托
+      [图 timeline] 近似原则对年龄条件的改写
+    #### 两种近似原则
+      [例] 给私人孙辈的遗嘱
+    #### 同一项权益在各州的结果
+      [例] 年满 30 岁的第一个子女
+      [图 columns] 同一份契据在四种制度下的结果
+    #### 废除与延长
+    #### 考试中的默认规则
+      [易错点] 自行适用 90 年的等待期：题干写明普通法反永久权规则未经成文法修改的，正确答案按普通法规则得出。“权益在 90 年内必然归属，所以有效”只在题目给出《统一法定反永久权规则》或类似立法时才成立。
+      [易错点] 近似原则下的两类错误选项：题目写明本州以近似原则修正反永久权规则的，错误选项有两类：一类说近似原则允许信托照原条款继续执行；另一类说权益无效、信托终止，理由或者是近似原则救不了它，或者是近似原则只适用于慈善赠与。正确的处理是改写，把归属的时间缩到期间的边界上，通常是衡量生命死后满 21 年之时。
+      [易错点] 等待观察与改写：等待观察规则不改动文书，只是推迟判断的时间，权益最后仍然可能无效。改写不等待，直接改动条款使它合规。《统一法定反永久权规则》两者兼有：先等 90 年，期满仍未归属的再改写。
+      [加州] 加州采用《统一法定反永久权规则》：加州以成文法采用《统一法定反永久权规则》，取代了普通法规则（Cal. Prob. Code §§ 21200–21231）。 / 加州法另有两点不同。第一，法定规则不适用于非赠与性的转让（§ 21225），商业交易中的购买选择权和优先购买权不因反永久权规则而无效。第二，作普通法检验时，文书所称某个在

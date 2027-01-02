@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """mkcomplete.py audit <subject>                      → audit-<subject>.js
    mkcomplete.py complete <subject> <gaps.json> <parts> [--no-overview]  → complete-<subject>-<k>.js
+   mkcomplete.py complete <subject> <gaps.json> --like post-<base>-<k>.js [--plus A-1,G-4] [--overview]
+                                                       → complete-<subject>-<tag>.js with the same units as that post script
    gaps.json: {"A-2": [gap, …], …} (the byFile value returned by the audit workflow)"""
 import json, sys, re
 ROOT='/home/user/mbe/bar-study-notes/content/'
@@ -30,7 +32,9 @@ if mode=='audit':
     print(f'audit-{s}.js', len(files), 'files')
 else:
     gaps=json.load(open(sys.argv[3],encoding='utf8'))
-    parts=int(sys.argv[4])
+    like=sys.argv[sys.argv.index('--like')+1] if '--like' in sys.argv else ''
+    plus=[x for x in (sys.argv[sys.argv.index('--plus')+1].split(',') if '--plus' in sys.argv else []) if x]
+    parts=1 if like else int(sys.argv[4])
     nextof={f['name']:f['next'] for f in files}
     def mk(u):
         return {"subject":s,"subjectName":NAMES[s],"name":u['name'],"chapter":u['chapter'],"code":u['code'],"title":u['title'],"en":u['en'],
@@ -39,18 +43,29 @@ else:
     ov=[mk(u) for u in allu if u['chapter']=='0']
     # files with gaps take longer; spread them evenly, and put the overview in the first group
     todo.sort(key=lambda u: -len(gaps.get(u['name'],[])))
-    groups=[[] for _ in range(parts)]
-    for i,u in enumerate(todo): groups[i%parts].append(u)
-    if ov and '--no-overview' not in sys.argv: groups[0]=ov+groups[0]
+    tags=[str(k+1) for k in range(parts)]
+    if like:
+        # one group with the units of a post-<base>-<k>.js script (plus --plus names; the overview only with --overview)
+        m=re.search(r'^const units = (\[.*\])\s*$',open(WF+like,encoding='utf8').read(),re.M)
+        want=[x['name'] for x in json.loads(m.group(1))]+plus
+        missing=[n for n in want if n not in {u['name'] for u in todo}]
+        assert not missing, missing
+        groups=[[u for u in todo if u['name'] in want]]
+        tags=[re.sub(r'^post-[a-z]+-?','',re.sub(r'\.js$','',like)) or '1']
+        if ov and '--overview' in sys.argv: groups[0]=ov+groups[0]
+    else:
+        groups=[[] for _ in range(parts)]
+        for i,u in enumerate(todo): groups[i%parts].append(u)
+        if ov and '--no-overview' not in sys.argv: groups[0]=ov+groups[0]
     base=open(WF+'complete-units.js',encoding='utf8').read()
     adding=[{"file":n,"code":g.get('code',''),"topic":g['topic']} for n,v in gaps.items() for g in v if g.get('kind')=='missing' or g.get('severity')=='high']
     for a in ("/*ARGS*/{}","/*UNITS*/[]","/*GAPS*/{}","/*ADDING*/[]","name: 'complete-units'"): assert base.count(a)==1, a
     for k,g in enumerate(groups):
         names={u['name'] for u in g}
         t=base.replace("/*ARGS*/{}",json.dumps(args,ensure_ascii=False)).replace("/*UNITS*/[]",json.dumps(g,ensure_ascii=False)) \
-              .replace("/*ADDING*/[]",json.dumps(adding,ensure_ascii=False) if any(u['overview'] for u in g) else '[]').replace("/*GAPS*/{}",json.dumps({n:v for n,v in gaps.items() if n in names},ensure_ascii=False)).replace("name: 'complete-units'",f"name: 'complete-{s}-{k+1}'")
+              .replace("/*ADDING*/[]",json.dumps(adding,ensure_ascii=False) if any(u['overview'] for u in g) else '[]').replace("/*GAPS*/{}",json.dumps({n:v for n,v in gaps.items() if n in names},ensure_ascii=False)).replace("name: 'complete-units'",f"name: 'complete-{s}-{tags[k]}'")
         if '--detail' in sys.argv: t=t.replace("const detail = false","const detail = true")
-        open(WF+f'complete-{s}-{k+1}.js','w',encoding='utf8').write(t)
-        print(f'complete-{s}-{k+1}.js', len(g), ' '.join(u['name']+(f"({len(gaps.get(u['name'],[]))})" if gaps.get(u['name']) else '') for u in g))
+        open(WF+f'complete-{s}-{tags[k]}.js','w',encoding='utf8').write(t)
+        print(f'complete-{s}-{tags[k]}.js', len(g), ' '.join(u['name']+(f"({len(gaps.get(u['name'],[]))})" if gaps.get(u['name']) else '') for u in g))
     unknown=[n for n in gaps if n not in {u['name'] for u in todo}]
     if unknown: print('!! gaps for unknown files:', unknown)

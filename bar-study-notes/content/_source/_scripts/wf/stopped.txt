@@ -1,3 +1,7 @@
 run-torts
 run-civpro-b
 run-civpro-a
+run-property
+run-contracts
+run-evidence
+run-conlaw

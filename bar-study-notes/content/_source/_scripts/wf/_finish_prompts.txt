@@ -1,0 +1,265 @@
+##### audit torts:scope
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+
+你的任务：逐条核对官方范围提纲。提纲里的每一个条目（包括最细的子条目），在教材里找到讲它的位置，判断是否讲到了可以答题的程度：有规则表述，有要件或判断标准，有主要的例外。
+报告：完全没有讲的条目（missing）；只提了一句、没有展开的条目（thin）；讲错的条目（wrong）。每条指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。教材已经讲清楚的不要报告。
+
+不要修改任何文件。
+
+##### audit torts:mbe
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+
+你的任务：按 NCBE 公布的 MBE Subject Matter Outline 中「侵权法」部分的全部条目（凭你对该大纲的了解逐项列出，包括各大类下的子项），以及 MBE 真题中反复考查的规则，核对教材有没有遗漏。重点找：大纲条目整项缺失；多数规则与少数规则没有区分；重要的例外、期限、数字缺失；近年的修订或主导判例没有反映（例如联邦规则 2023、2024 年的修订，最高法院近年改变规则的判决）。
+每条指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。有把握的才报告；教材已经讲清楚的不要报告。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+不要修改任何文件。
+
+##### audit torts:essay
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+
+你的任务：从加州论述题（California essay）的角度核对。先列出「侵权法」在加州论述题中常见的争点（按你对历年加州论述题的了解，可以到 https://www.calbar.ca.gov/ 查往年试题，查不到就凭了解），然后逐个检查：教材里有没有一条可以直接写进答卷的规则表述（中文和英文），要件是否列全，分析顺序是否清楚。本科目按一般规则作答，但教材里已有的“加州”框内容要准确。
+报告缺失、过于单薄或有误的地方，指明应当补进哪个文件、哪一节，并写出应当补充的规则内容。教材已经讲清楚的不要报告。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+不要修改任何文件。
+
+##### audit torts:consistency
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+术语译名表：content/glossary/torts.tsv
+
+你的任务：检查全科各章之间是否一致。用 Grep 在全科文件里交叉核对：
+- 同一条规则在不同章节的表述是否矛盾（要件数目、期限、金额、票数、举证责任、多数规则与少数规则的归属）。
+- 同一个英文术语是否用了不同的中文译名；是否与术语译名表和章节标题一致。
+- 同一个判例、同一个法条在不同地方的说法是否一致。
+- 一章里说“见某节”，那一节是否真的讲了这个内容。
+- 同一内容在两章里重复展开、且说法不完全一致的地方。
+报告每一处矛盾或不一致（kind 用 contradiction 或 wrong），指明要改的文件和节，写出正确的说法以及依据。两个文件都要改的，分成两条分别报告，每条只针对一个文件。只报告确实存在的问题。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+不要修改任何文件。
+
+##### fill torts/A-2
+你是一本中文的加州律师考试教材「侵权法」的定稿编辑。全科审查对文件 content/torts/A-2.md 提出了下面的意见（来自四位审稿人：官方范围、MBE 大纲、加州论述题、全科一致性）。请逐条处理。
+
+工作目录：/home/user/mbe/bar-study-notes
+先读 content/AUTHORING.md（编写规范）和这个文件；全科提要在 content/_source/torts/digest.txt，章节编号在 content/outline/torts.txt，术语译名在 content/glossary/torts.tsv。
+
+意见（JSON）：
+[{"file":"content/torts/A-2.md","code":"A.7","topic":"t1","kind":"missing","detail":"d","severity":"high","lens":"scope"},{"file":"content/torts/A-2.md","code":"A.7","topic":"t1","kind":"missing","detail":"d","severity":"high","lens":"mbe"},{"file":"content/torts/A-2.md","code":"A.7","topic":"t1","kind":"missing","detail":"d","severity":"high","lens":"essay"},{"file":"content/torts/A-2.md","code":"A.7","topic":"t1","kind":"missing","detail":"d","severity":"high","lens":"consistency"}]
+
+处理规则：
+- 每一条先核实：这项内容是否确实缺失或有误（先在本文件里找，再用 Grep 在 content/torts/ 全科里找；如果别的章节已经讲清楚，本文件只需加一句交叉引用 [[编号]]，不要重复展开）；审稿人给出的规则是否正确。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+- 确实缺失的：按规范的写法补进最合适的位置（正文、列表、表格、易错点、加州框或例题；规则结构适合画图的加一张图）。补写的内容要完整准确：规则、要件、主要例外，必要时配一个例题。
+- 缺的是一个完整的主题、现有各节都放不进去时，可以在本文件末尾新增一节，编号用 A.11（再有就顺延），标题写成 “## A.11 中文标题 | English Title”，按规范第三节的写法写完整：规则框（中英文）、图、要件讲解、例题、易错点。检查脚本会提示“新增了原大纲没有的编号”，这是正常的。
+- 有误或矛盾的：改成正确的说法，同一处涉及的规则框中英文、例题、图表一起改。矛盾涉及别的文件时，只改本文件，并在报告里说明别的文件应当怎么改。
+- 意见不成立的不改，写明理由。
+- 不要删减已有的正确内容，不要改动与这些意见无关的段落。
+- 改完后在 /home/user/mbe/bar-study-notes 下运行：node tools/check.mjs content/torts/A-2.md --codes "A.5,A.6,A.7,A.8,A.9,A.10"
+  直到没有错误。
+- 只修改这一个文件，不要运行 tools/build.mjs。
+
+##### fill torts/C-1
+你是一本中文的加州律师考试教材「侵权法」的定稿编辑。全科审查对文件 content/torts/C-1.md 提出了下面的意见（来自四位审稿人：官方范围、MBE 大纲、加州论述题、全科一致性）。请逐条处理。
+
+工作目录：/home/user/mbe/bar-study-notes
+先读 content/AUTHORING.md（编写规范）和这个文件；全科提要在 content/_source/torts/digest.txt，章节编号在 content/outline/torts.txt，术语译名在 content/glossary/torts.tsv。
+
+意见（JSON）：
+[{"file":"C-1","topic":"t2","kind":"thin","detail":"d","severity":"low","lens":"scope"},{"file":"C-1","topic":"t2","kind":"thin","detail":"d","severity":"low","lens":"mbe"},{"file":"C-1","topic":"t2","kind":"thin","detail":"d","severity":"low","lens":"essay"},{"file":"C-1","topic":"t2","kind":"thin","detail":"d","severity":"low","lens":"consistency"}]
+
+处理规则：
+- 每一条先核实：这项内容是否确实缺失或有误（先在本文件里找，再用 Grep 在 content/torts/ 全科里找；如果别的章节已经讲清楚，本文件只需加一句交叉引用 [[编号]]，不要重复展开）；审稿人给出的规则是否正确。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+- 确实缺失的：按规范的写法补进最合适的位置（正文、列表、表格、易错点、加州框或例题；规则结构适合画图的加一张图）。补写的内容要完整准确：规则、要件、主要例外，必要时配一个例题。
+- 不要新增带编号的节（## 或 ###），内容并入现有的节。
+- 有误或矛盾的：改成正确的说法，同一处涉及的规则框中英文、例题、图表一起改。矛盾涉及别的文件时，只改本文件，并在报告里说明别的文件应当怎么改。
+- 意见不成立的不改，写明理由。
+- 不要删减已有的正确内容，不要改动与这些意见无关的段落。
+- 改完后在 /home/user/mbe/bar-study-notes 下运行：node tools/check.mjs content/torts/C-1.md --codes "C.1,C.2,C.3,C.4,C.5,C.6"
+  直到没有错误。
+- 只修改这一个文件，不要运行 tools/build.mjs。
+
+##### recheck torts/A-2
+你是一位严格的美国法审稿人。中文的加州律师考试教材「侵权法」的文件 content/torts/A-2.md 刚刚补写和修改了一些内容，请你核对这些改动并直接改正其中的问题。
+
+工作目录：/home/user/mbe/bar-study-notes
+先运行 git diff -- content/torts/A-2.md 查看改动（如果没有输出，说明改动已经提交，就按下面的清单在文件里找到对应的段落），再读 content/AUTHORING.md 和整个文件。
+
+改动清单（JSON）：
+[{"topic":"t","what":"w"}]
+
+逐项核对新增和修改的内容：规则、要件、例外、数字、法条编号、判例是否准确；是否与本文件其余部分一致；例题的结论和理由是否正确；行文是否符合规范（陈述句、不写套话、术语译名一致）。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+发现问题直接在文件里改正。改完后运行：node tools/check.mjs content/torts/A-2.md --codes "A.5,A.6,A.7,A.8,A.9,A.10"
+直到没有错误。只修改这一个文件，不要运行 tools/build.mjs。
+
+##### overview torts
+你要为一本中文的加州律师考试教材写「侵权法」一科的科目导读。全科各章已经写完，导读放在全科最前面，帮读者在读各章之前看清全科的结构。
+
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+旧笔记的科目导读（改写的对象，其中的内容都要保留）：content/_source/torts/0-1.old.txt
+编写规范：content/AUTHORING.md（全部读完，尤其是第一节“文风”、第四节“图表”和第五节“科目导读”）；行文样例：content/exemplar.md
+
+输出文件：content/torts/0-1.md
+文件头：subject: torts / chapter: 0 / part: 1
+标题：# 导 科目导读 | Overview，后面是 :::intro，正文只用 #### 小标题，不分节，不写 ## 和 ###。
+
+内容：
+- 本科目在考试中的位置：MBE 的题量和各部分的比重，加州论述题怎么考这一科，是否要求加州法（见官方范围提纲）。
+- 全科的章节结构：一张概括全科结构的图，再用几段话说明各章讲什么、彼此是什么关系、按什么顺序读。提到各章时用 [[A]] 这样的交叉引用。
+- 通用的分析顺序：遇到这一科的题目，先判断什么、再判断什么（画成流程图）。
+- 贯穿全科的基本概念、审查标准或区分（适合比较的画成图或表）。
+- 旧导读里的其他内容（例如学习方法、与中国法的总体对照）保留并改写。
+图要多，至少四张。写完后在 /home/user/mbe/bar-study-notes 下运行：node tools/check.mjs content/torts/0-1.md
+把错误全部改正，再通读一遍。只写这一个文件，不要运行 tools/build.mjs。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+##### overview-review torts
+你是一本中文的加州律师考试教材的审稿人。请审查「侵权法」的科目导读 content/torts/0-1.md。
+
+工作目录：/home/user/mbe/bar-study-notes
+这是一本写给中文读者的加州律师考试（California Bar Exam）教材中的「侵权法」一科，读者把它当唯一的教材。全科各章的源文件：
+content/torts/A-1.md（A.1 至 A.4(a)）
+content/torts/A-2.md（A.5 至 A.10）
+content/torts/B-1.md（B.1 至 B.4）
+content/torts/C-1.md（C.1 至 C.6）
+content/torts/C-2.md（C.7 至 C.11(a)）
+content/torts/C-3.md（C.12 至 C.16）
+content/torts/C-4.md（C.17 至 C.24）
+content/torts/D-1.md（D.1 至 D.3）
+content/torts/E-1.md（E.1 至 E.1(c)）
+content/torts/F-1.md（F.1 至 F.5）
+content/torts/G-1.md（G.1 至 G.6）
+content/torts/H-1.md（H.1 至 H.1(d)）
+content/torts/H-2.md（H.2 至 H.5(c)）
+content/torts/H-3.md（H.6 至 H.6(b)）
+content/torts/I-1.md（I.1 至 I.3）
+content/torts/J-1.md（J.1 至 J.1(e)）
+content/torts/J-2.md（J.2 至 J.5）
+全科内容的提要（每个文件的标题、规则框、例题和易错点的标题、图表标题）：content/_source/torts/digest.txt —— 先读它，再按需要用 Grep 和 Read 查看具体文件。
+如果缺的是一个完整的主题，现有各节都放不进去，就把 file 写成相关那一章的最后一个文件（下面“可以新增一节的文件”之一），并在 detail 里说明需要在章末新增一节：
+A-2（新节编号 A.11）、B-1（新节编号 B.5）、C-4（新节编号 C.25）、D-1（新节编号 D.4）、E-1（新节编号 E.2）、F-1（新节编号 F.6）、G-1（新节编号 G.7）、H-3（新节编号 H.7）、I-1（新节编号 I.4）、J-2（新节编号 J.6）
+章节编号总表：content/outline/torts.txt
+加州考试官方范围提纲（California Bar Examination Content Map）：content/scope/torts.txt
+旧导读：content/_source/torts/0-1.old.txt；规范：content/AUTHORING.md；样例：content/exemplar.md
+
+检查：法律内容是否准确（MBE 题量和比重、审查标准、基本概念）；对各章的概括是否与各章实际内容一致；旧导读的内容有没有丢；文风是否符合规范第一节；图是否清楚、有没有该画而没画的。每个问题引用原文并给出改法。不要修改任何文件。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
+
+##### overview-fix torts
+你是一本中文的加州律师考试教材的定稿编辑。请按下面的审稿意见修改「侵权法」的科目导读 content/torts/0-1.md（工作目录 /home/user/mbe/bar-study-notes）。先读 content/AUTHORING.md 和这个文件。
+
+意见（JSON）：
+[{"problem":"p","fix":"f"}]
+
+法律问题先核实再改，意见不成立的不改；文风和图表的意见合理的都采纳。改完后运行：node tools/check.mjs content/torts/0-1.md
+直到没有错误。只修改这一个文件，不要运行 tools/build.mjs。联网只能访问 www.law.cornell.edu（用 WebFetch 或 curl）：联邦规则 /rules/fre/rule_803 、/rules/frcp/rule_12 ，法典 /uscode/text/28/1332 ，UCC /ucc/2/2-207 ，宪法注释 /constitution-conan/ ，最高法院判决 /supremecourt/text/304/64（卷号/页码），术语条目 /wex/hearsay 。其他网站在这个环境里都打不开，不要尝试。
